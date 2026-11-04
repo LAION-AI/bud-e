@@ -1,3 +1,4 @@
+import { CODE_DOWNLOAD_INSTRUCTIONS } from "../../utils/codeDownload.ts";
 import { Handlers } from "$fresh/server.ts";
 import { readOpenRouterBalance } from "../../utils/openrouterBalance.ts";
 import { gradingFailureCode } from "../../utils/gradingFeedback.ts";
@@ -596,6 +597,7 @@ function instructions(cfg: ClassroomConfig): string {
   const off = FEATURES.filter((f) => f !== "chat" && !cfg.enabled[f]);
   return `Du bist Buddy, ein hilfreicher Lernbegleiter für Schülerinnen und Schüler. ` +
     `Antworte verständlich, freundlich und altersgerecht. ` +
+    CODE_DOWNLOAD_INSTRUCTIONS + "\n" +
     (off.length
       ? `Diese Funktionen sind hier zurzeit deaktiviert: ${off.join(", ")}. ` +
         `Wenn jemand sie nutzen möchte, sage, dass die Lehrkraft oder Administration sie erst aktivieren muss. `

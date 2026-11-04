@@ -1,3 +1,4 @@
+import { CODE_DOWNLOAD_INSTRUCTIONS } from "./codeDownload.ts";
 /** Personal inference goes directly to the provider. No Buddy proxy or API key storage. */
 import {
   buildSpeechPrompt,
@@ -271,8 +272,8 @@ export async function personalComplete(
         message.pdf.name.length > 120)
     ) throw new Error("Bitte PDF-Dateien bis 20 MB wählen.");
   }
-  const system = systemOverride ??
-    "Du bist Bud-E, ein freundlicher und sorgfältiger persönlicher Assistent. Antworte auf Deutsch, wenn nicht anders gewünscht. Formatiere Code als vollständige Markdown-Codeblöcke. Behaupte keine Aktionen oder Editorzugriffe, für die kein Werkzeug verfügbar ist.";
+  const system = (systemOverride ??
+    "Du bist Bud-E, ein freundlicher und sorgfältiger persönlicher Assistent. Antworte auf Deutsch, wenn nicht anders gewünscht. Formatiere Code als vollständige Markdown-Codeblöcke. Behaupte keine Aktionen oder Editorzugriffe, für die kein Werkzeug verfügbar ist.") + "\n\n" + CODE_DOWNLOAD_INSTRUCTIONS;
   const limit = Math.max(1, Math.min(maxOutput, model?.maxOutput ?? 8192));
   if (settings.provider === "google") {
     const data = await googleGenerateContent(

@@ -1,5 +1,23 @@
 # Persönliche Räume auf Buddy
 
+## Code herunterladen und fremde Korrekturseiten
+
+Normale Chats, Klassenräume und private Räume verwenden denselben Code-Renderer:
+neben Kopieren steht ein Download-Symbol mit Endung (.html, .py, .java usw.).
+Die Datei enthält nur den angezeigten Quellcode, keine Markdown-Begrenzer.
+Unbekannte Sprachen werden vorsichtig als .txt gespeichert; unvollständige
+offene Codeblöcke sind nicht zum Download freigegeben. HTML bleibt im Chat
+inert. Das Herunterladen startet kein Programm. Die Modellinstruktionen
+verlangen die tatsächliche Sprache am Codeblock und vollständige Dateien.
+
+Bei Korrekturen empfiehlt die Zuordnung eindeutig sachfremde Beilagen zum
+Auslassen. Automatisch werden diese nicht bewertet, bleiben aber mit Original
+und Begründung in der Prüfmappe. Mit Prüfpause erscheint eine hervorgehobene
+Rückfrage: Seiten wieder aufnehmen oder die Auslassung ausdrücklich bestätigen.
+Die Bestätigung gilt nur für die aktuelle Seitenauswahl; nach Sicherungsimport
+wird bei manueller Bearbeitung erneut gefragt. Schwache/falsche Antworten,
+unleserliche Scans oder ein fehlender Name allein sind niemals Ausschlussgründe.
+
 Diese Funktion ist auf Buddy und School Bud-E verfügbar. Beide verwenden
 dieselbe browserseitige Verschlüsselungsarchitektur, aber getrennte Datenbanken
 und Raumadressen. Ein Raum auf bud-e.ai ist nicht automatisch unter derselben

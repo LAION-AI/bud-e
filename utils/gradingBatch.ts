@@ -1,3 +1,4 @@
+import { GRADING_SELECTION_INSTRUCTIONS } from "./gradingSelection.ts";
 /** Three-stage correction: every physical page, one grouping call, parallel
  * pupil jobs with the same rubric and complete original papers attached. */
 import { degrees, PDFDocument } from "npm:pdf-lib@1.17.1";
@@ -594,6 +595,7 @@ export async function transcribeRoomWork(
               JSON.stringify(digest) + "\nENDE ABSCHRIFTEN\n" +
               "Verwende als pages-Werte ausschließlich die physischen Original-IDs aus den Abschriften. Eine aufgedruckte Angabe wie ‚Version E · Seite 5/5‘ kann die Nummer innerhalb eines Vorlagensatzes sein: daraus keine fehlenden Schülerseiten oder Zusammengehörigkeit erfinden. Bei unsicherer Identität Original-IDs im Gruppennamen/Zuordnungshinweis nennen.\n" +
               "Seitenauswahl: Leere unbenannte Druckvorlagen und gemäß Lehrkraftauftrag ausdrücklich nicht verwendete Zweittests/Rückseiten als eigene Gruppe(n) mit ignored:true und konkreter Begründung unter note führen. Das sind KEINE Schülerarbeiten. Jede dieser Seiten bleibt im Verzeichnis nachweisbar; jede Seite muss weiterhin genau einmal vorkommen. Tatsächlich bearbeitete Arbeiten ohne sicher lesbaren Namen NICHT ausschließen, sondern mit Unsicherheitskennzeichnung behalten. Eine leere Arbeit MIT Name kann ein echter Versuch sein: NICHT bloß wegen fehlender Antworten ausschließen. Versionen nicht vermischen; ein nur minimal angefangener Zweittest darf nur bei entsprechender Anweisung und erkennbarer zugehöriger Hauptarbeit ausgeschlossen werden. Nicht ausgeschlossene Gruppen erhalten ignored:false.\n" +
+              GRADING_SELECTION_INSTRUCTIONS + "\n" +
               (criteria
                 ? `BEGINN LEHRKRAFTAUFTRAG ZUR SEITENAUSWAHL\n${
                   criteria.slice(0, 30000)

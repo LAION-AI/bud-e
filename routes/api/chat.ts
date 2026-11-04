@@ -1,3 +1,4 @@
+import { CODE_DOWNLOAD_INSTRUCTIONS } from "../../utils/codeDownload.ts";
 // routes/api/chat.ts
 import { Handlers } from "$fresh/server.ts";
 import { ServerSentEventStream } from "https://deno.land/std@0.210.0/http/server_sent_event_stream.ts";
@@ -825,6 +826,7 @@ async function getModelResponseStream(
   // append arbitrary instructions to the system prompt.
   const toolSection = buildToolSection(toolFlags, lang);
   if (toolSection) useThisSystemPrompt += "\n\n" + toolSection;
+  useThisSystemPrompt += "\n\n" + CODE_DOWNLOAD_INSTRUCTIONS;
   messages.unshift({ role: "system", content: useThisSystemPrompt });
 
   // 4b) Sanitize multimodal content before forwarding upstream.

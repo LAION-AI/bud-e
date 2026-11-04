@@ -1,3 +1,4 @@
+import { gradingSelectionSignature } from "../utils/gradingSelection.ts";
 import { useEffect, useRef, useState } from "preact/hooks";
 import ClassroomCodeContent from "./ClassroomCodeContent.tsx";
 import GradingBudgetPanel from "./GradingBudgetPanel.tsx";
@@ -178,6 +179,8 @@ export default function RoomGradingBatch(
     [feedback, setFeedback] = useState(""),
     [automatic, setAutomatic] = useState(true),
     [reviewed, setReviewed] = useState(false);
+  const [selectionApproval, setSelectionApproval] = useState("");
+  const selectionQuestion = useRef<HTMLDivElement>(null);
   const [groups, setGroups] = useState<GroupEdit[]>([]),
     [steps, setSteps] = useState<string[]>([]),
     [status, setStatus] = useState<GradingStatus | null>(null);
@@ -260,6 +263,14 @@ export default function RoomGradingBatch(
     session.pages.length === session.sources.length &&
     !session.pendingPages?.length;
   const criteriaQuestions = gradingCriteriaQuestions(criteria);
+  const selectionSignature = gradingSelectionSignature(groups);
+  const selectionPending = !automatic && groups.some((g) => g.ignored) && selectionApproval !== selectionSignature;
+  useEffect(() => {
+    if (ready && !busy && selectionPending && !tutorialOpen) {
+      selectionQuestion.current?.scrollIntoView({ block: "center", behavior: "smooth" });
+      selectionQuestion.current?.focus({ preventScroll: true });
+    }
+  }, [ready, busy, selectionPending, tutorialOpen]);
   useEffect(() => {
     // Feedback saved in chat does not include the original scans/transcripts.
     if (!session?.pages.length) return;
@@ -335,6 +346,7 @@ export default function RoomGradingBatch(
       updateWork(saved.work);
       setSources(saved.work.sources);
       setCriteria(saved.criteria);
+      setSelectionApproval("");
       setCriteriaClarification("");
       setFeedback(saved.feedback);
       // Loading alone never starts a paid call. Restore the teacher's workflow.
@@ -408,6 +420,11 @@ export default function RoomGradingBatch(
   }
   async function run(mark: boolean, reviewOnly = false) {
     if (busy) return;
+    if (mark && selectionPending) {
+      selectionQuestion.current?.scrollIntoView({ block: "center" });
+      selectionQuestion.current?.focus();
+      return;
+    }
     setErrorCode("");
     if ((mark || automatic) && criteriaQuestions.length) {
       setError(
@@ -902,7 +919,7 @@ export default function RoomGradingBatch(
                     text="Ohne Häkchen laufen die drei Stufen nacheinander. Mit Häkchen hält Bud-E nach Abschrift und Zuordnung an. Du kannst sie dann verbessern, bestätigen und die Bewertung starten. Fehlende Kriterien oder technische Fehler können auch den automatischen Ablauf anhalten."
                   />
                   <p class="mt-2 text-xs text-slate-600">
-                    Standard: Nach deinem Start laufen Abschrift, Zuordnung und
+                    Standard: Eindeutig fremde Beilagen werden mit Begründung ausgelassen; bei aktivierter Prüfpause bestätigst du die Auswahl selbst. Nach deinem Start laufen Abschrift, Zuordnung und
                     Bewertung automatisch nacheinander durch. Trage vorher die
                     Korrekturkriterien ein. Nur mit diesem Häkchen hält Bud-E
                     zwischendurch an. Unsichere Lesestellen und fehlende
@@ -1378,6 +1395,27 @@ export default function RoomGradingBatch(
                   ))}
                 </div>
               </details>
+              {!report && ready && groups.some((g) => g.ignored) && (
+                <div ref={selectionQuestion} tabIndex={-1} role="region" aria-label="Rückfrage zur Seitenauswahl" aria-live="polite" class="mt-4 rounded-xl border-2 border-amber-400 bg-amber-50 p-4 text-sm text-amber-950">
+                  <h3 class="font-bold">{automatic ? "Diese Seiten werden nicht bewertet" : "Gehören diese Seiten wirklich zur Arbeit?"}</h3>
+                  <p class="mt-2">{automatic
+                    ? "Bud-E lässt eindeutig testfremde Beilagen aus. Die Originale bleiben in der Prüfmappe mit Begründung erhalten."
+                    : "Bud-E schlägt vor, die folgenden Seiten auszulassen. Prüfe die Begründungen. Nimm passende Seiten wieder auf oder bestätige die Auswahl unten. Ohne deine Bestätigung startet keine Bewertung."}</p>
+                  <ul class="mt-3 space-y-3">
+                    {groups.map((group, at) => group.ignored && <li key={at} class="rounded-lg bg-white p-3">
+                      <p class="font-semibold">Originalseite(n) {group.pages}</p><p>{group.note}</p>
+                      {!automatic && <button type="button" class={control + " mt-2"} disabled={busy} onClick={() => {
+                        setGroups(groups.map((g, n) => n === at ? { ...g, ignored: false } : g));
+                        setReviewed(false);
+                      }}>Seite(n) {group.pages} doch bewerten</button>}
+                    </li>)}
+                  </ul>
+                  {!automatic && <button type="button" class={primary + " mt-3"} disabled={busy || !selectionPending} onClick={() => setSelectionApproval(selectionSignature)}>
+                    {selectionPending ? "Auswahl bestätigen: diese Seiten nicht bewerten" : "Auswahl bestätigt"}
+                  </button>}
+                  <p class="mt-2 text-xs">Unsichere Handschrift oder falsche Antworten allein sind kein Grund zum Auslassen. Originale findest du unter „Abschrift prüfen“.</p>
+                </div>
+              )}
               {!report && ready && (
                 <div class="mt-4 rounded-xl border border-slate-200 p-4">
                   <details open={!automatic && !busy}>
@@ -1530,7 +1568,7 @@ export default function RoomGradingBatch(
                     type="button"
                     class={primary + " mt-3"}
                     disabled={busy || criteriaQuestions.length > 0 ||
-                      (!reviewed && !automatic) ||
+                      (!reviewed && !automatic) || selectionPending ||
                       groups.every((g) => g.ignored)}
                     onClick={() => void run(true)}
                   >

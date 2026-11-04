@@ -1,4 +1,5 @@
 import { type ComponentChildren, Fragment } from "preact";
+import CodeBlock from "./CodeBlock.tsx";
 import { marked, type Token, type Tokens } from "npm:marked@18.1.0";
 
 /** Only render trusted element types, never HTML supplied by a model. */
@@ -204,12 +205,7 @@ function blocks(tokens: Token[]): ComponentChildren {
         );
       }
       case "code":
-        return (
-          <pre
-            key={key}
-            class="my-2 overflow-x-auto rounded bg-slate-900 p-3 text-sm text-white"
-          ><code>{(token as Tokens.Code).text}</code></pre>
-        );
+        return <CodeBlock key={key} code={(token as Tokens.Code).text} language={(token as Tokens.Code).lang} index={key + 1} />;
       // React/Preact text escaping makes raw HTML inert, including script tags.
       default:
         return <span key={key} class="whitespace-pre-wrap">{token.raw}</span>;

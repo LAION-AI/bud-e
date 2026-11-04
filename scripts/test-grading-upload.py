@@ -91,7 +91,10 @@ async def main():
         elif args.automatic and await dialog.get_by_role('checkbox',name='Alle drei Stufen automatisch durchführen',exact=False).count():  # old UI compatibility
             await dialog.get_by_role('checkbox',name='Alle drei Stufen automatisch durchführen',exact=False).check()
         if args.recheck_selection:
-            await dialog.get_by_role('button',name='Zuordnung mit aktuellem Auftrag erneut prüfen',exact=True).click()
+            selection = dialog.get_by_role('button',name='Zuordnung mit aktuellem Auftrag erneut prüfen',exact=True)
+            if not await selection.is_visible():
+                await dialog.locator('summary').filter(has_text='Zuordnung und Reihenfolge prüfen').click()
+            await selection.click()
         if args.walkthrough:
             before = await criteria.input_value()
             await dialog.get_by_role('button',name='Kurzanleitung – in 5 Schritten',exact=True).click()
@@ -173,6 +176,9 @@ async def main():
                         print('REVIEW READY', path, flush=True)
                         break
                     await review.check()
+                    await dialog.get_by_role('button', name='Korrekturvorschläge erstellen', exact=True).click()
+                    started_mark = True
+                elif args.automatic and args.recheck_selection and not started_mark and await review.count() and await review.is_enabled():
                     await dialog.get_by_role('button', name='Korrekturvorschläge erstellen', exact=True).click()
                     started_mark = True
             else:
