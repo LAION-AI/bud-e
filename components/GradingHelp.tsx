@@ -168,7 +168,7 @@ export function GradingWalkthrough({ privateRoom, busy, onReturn }: {
       invitation:
         "Welche Rückmeldung gehört zu welchem Test? Die Prüfmappe hält alles zusammen.",
       paragraphs: [
-        "Lade die Prüfmappe als PDF oder Word herunter: je Arbeit Originalseite, dazugehörige Abschrift und danach die Rückmeldung auf einer neuen Seite. Prüfe Namen, Zuordnung, Lesestellen und Punkte. KI-Vorschläge sind keine verbindlichen Bewertungen. Die getrennten Schüler-Rückmeldungen kannst du nach deiner Prüfung weitergeben.",
+        "Lade „Feedback mit Originalen“ als PDF oder Word herunter: je Schüler zuerst das gesamte Feedback, danach alle Originalseiten seiner Arbeit in Lesereihenfolge. Abschriften sind nicht dabei; sie bleiben im Fenster und Zwischenstand. Prüfe Namen, Zuordnung, Lesestellen und Punkte. Gib jedem Schüler nur seinen eigenen Teil. KI-Vorschläge sind keine verbindlichen Bewertungen.",
         "Zum Weiterarbeiten brauchst du „Zwischenstand herunterladen“. Diese .json-Datei enthält Originale, Abschriften, Zuordnung und bisherige Ergebnisse, aber keine Passwörter oder API-Keys. Öffne später die Korrektur, klappe „Schon angefangen? Zwischenstand laden“ auf und wähle diese Datei. Erst dein Klick auf Fortsetzen startet weitere KI-Anfragen.",
         privateRoom
           ? "Im privaten Raum wird der fertige Gesamtbericht im Chat verschlüsselt gespeichert. Originale und Zwischenstände werden dort nicht automatisch mitgesichert. Für die Korrektur werden ausgewählte Inhalte an deinen KI-Anbieter übermittelt. Heruntergeladene PDF-, Word- und JSON-Dateien sind unverschlüsselt: bewahre sie geschützt auf. Die Prüfmappe und Sicherungsdatei gehören nicht in den Klassenchat."

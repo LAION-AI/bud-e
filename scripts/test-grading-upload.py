@@ -17,6 +17,7 @@ parser.add_argument('--auftrag', required=True, type=Path)
 parser.add_argument('--output', required=True, type=Path)
 parser.add_argument('--checkpoint', type=Path)
 parser.add_argument('--feedback', type=Path)
+parser.add_argument('--answer', type=Path, help='Explicit answer to a saved teacher question; never invents an answer')
 parser.add_argument('--finish', action='store_true')
 parser.add_argument('--automatic', action='store_true')
 parser.add_argument('--walkthrough', action='store_true', help='Exercise the help without losing selected files or criteria before starting')
@@ -120,7 +121,16 @@ async def main():
         try:
             review = dialog.get_by_role('checkbox', name='Ich habe Abschrift und Seitenzuordnung geprüft.', exact=True)
             already_finished=await dialog.get_by_role('heading',name=re.compile('Korrekturvorschläge fertig')).count()
-            if already_finished:
+            pending_question=dialog.get_by_role('region',name='Rückfrage beantworten',exact=True)
+            if args.answer:
+                if not await pending_question.is_visible():
+                    raise RuntimeError('--answer requires a visible saved teacher question')
+                await pending_question.get_by_role('textbox',name='Deine Antwort auf die Rückfrage',exact=True).fill(read_text(args.answer))
+                if not args.automatic:
+                    await review.check()
+                await pending_question.get_by_role('button',name='Antwort übernehmen und fortsetzen',exact=True).click()
+                started_mark=True
+            elif already_finished:
                 pass
             elif args.automatic and await review.count():
                 await dialog.get_by_role('button',name='Korrekturvorschläge erstellen',exact=True).click()
@@ -161,16 +171,18 @@ async def main():
                 finished = dialog.get_by_role('heading', name=re.compile('Korrekturvorschläge fertig'))
                 if await finished.count():
                     path = await checkpoint('fertig')
-                    for kind, filename in [('Word', 'Korrekturvorschlaege-alle.docx'), ('PDF', 'Korrekturvorschlaege-alle.pdf')]:
-                        async with page.expect_download(timeout=60000) as download:
-                            await dialog.get_by_role('button', name=f'Korrekturvorschlag als {kind} herunterladen', exact=True).click()
-                        await (await download.value).save_as(args.output / filename)
                     for kind, ext in [('PDF','pdf'),('Word','docx')]:
-                        target=dialog.get_by_role('button',name=f'Prüfmappe als {kind} herunterladen',exact=True)
+                        target=dialog.get_by_role('button',name=f'Feedback mit Originalen als {kind} herunterladen',exact=True)
                         if await target.count():
                             async with page.expect_download(timeout=240000) as download:
                                 await target.click()
-                            await (await download.value).save_as(args.output / f'Pruefmappe-Originale-Abschriften-Feedback.{ext}')
+                            await (await download.value).save_as(args.output / f'Korrekturvorschlaege-mit-Originalen.{ext}')
+                    await dialog.locator('summary').filter(has_text='Weitere Downloads: nur Feedback').click()
+                    for kind, ext in [('Word', 'docx'), ('PDF', 'pdf')]:
+                        async with page.expect_download(timeout=60000) as download:
+                            await dialog.get_by_role('button', name=f'Nur Feedback als {kind} herunterladen', exact=True).click()
+                        await (await download.value).save_as(args.output / f'Nur-Feedback-ohne-Originale.{ext}')
+                    await dialog.locator('summary').filter(has_text='Weitere Downloads: nur Feedback').click()
                     await page.screenshot(path=args.output / 'ui-fertig.png', full_page=True)
                     print('DONE', path, flush=True)
                     break

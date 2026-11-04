@@ -32,15 +32,15 @@ function runsXml(runs: Run[], size?: number, strong = false): string {
     ).join("");
   }).join("");
 }
-function p(runs: Run[], style = "Normal"): string {
+function p(runs: Run[], style = "Normal", pageBreakBefore = false): string {
   style = style === "Title"
     ? "Heading1"
     : style === "TaskHeading"
     ? "Heading2"
     : style;
-  return `<w:p><w:pPr><w:pStyle w:val="${style}"/></w:pPr>${
-    runsXml(runs)
-  }</w:p>`;
+  return `<w:p><w:pPr><w:pStyle w:val="${style}"/>${
+    pageBreakBefore ? "<w:pageBreakBefore/>" : ""
+  }</w:pPr>${runsXml(runs)}</w:p>`;
 }
 function table(block: Extract<RichBlock, { kind: "table" }>): string {
   const rows = block.rows.map((r) => r.map(cellText));
@@ -57,12 +57,12 @@ function table(block: Extract<RichBlock, { kind: "table" }>): string {
         }" w:type="dxa"/><w:shd w:fill="${
           at === 0 && block.head ? "EAF0F7" : at % 2 === 0 ? "F8FAFC" : "FFFFFF"
         }"/><w:vAlign w:val="center"/></w:tcPr><w:p><w:pPr><w:pStyle w:val="TableText"/></w:pPr>${
-          runsXml(cell, 18, at === 0 && block.head === true)
+          runsXml(cell, 20, at === 0 && block.head === true)
         }</w:p></w:tc>`
       ).join("")
     }</w:tr>`
   ).join("");
-  return `<w:tbl><w:tblPr><w:tblW w:w="10106" w:type="dxa"/><w:tblLayout w:type="fixed"/><w:tblCellMar><w:top w:w="45" w:type="dxa"/><w:bottom w:w="45" w:type="dxa"/><w:left w:w="85" w:type="dxa"/><w:right w:w="85" w:type="dxa"/></w:tblCellMar><w:tblBorders><w:top w:val="single" w:sz="4" w:color="D6E0EB"/><w:bottom w:val="single" w:sz="4" w:color="D6E0EB"/><w:insideH w:val="single" w:sz="3" w:color="E2E8F0"/></w:tblBorders></w:tblPr><w:tblGrid>${
+  return `<w:tbl><w:tblPr><w:tblW w:w="10106" w:type="dxa"/><w:tblLayout w:type="fixed"/><w:tblCellMar><w:top w:w="90" w:type="dxa"/><w:bottom w:w="90" w:type="dxa"/><w:left w:w="100" w:type="dxa"/><w:right w:w="100" w:type="dxa"/></w:tblCellMar><w:tblBorders><w:top w:val="single" w:sz="4" w:color="D6E0EB"/><w:bottom w:val="single" w:sz="4" w:color="D6E0EB"/><w:insideH w:val="single" w:sz="3" w:color="E2E8F0"/></w:tblBorders></w:tblPr><w:tblGrid>${
     widths.map((w) => `<w:gridCol w:w="${w}"/>`).join("")
   }</w:tblGrid>${content}</w:tbl>`;
 }
@@ -92,12 +92,15 @@ export function buildStudentGradingWord(
   const media: { name: string; data: Uint8Array }[] = [];
   const imageRels: string[] = [];
   const body = sheets.map((sheet, at) => {
-    const start = at ? '<w:p><w:r><w:br w:type="page"/></w:r></w:p>' : "";
-    return start + p(
+    // A separate page-break paragraph can spill onto the next page itself,
+    // creating a blank sheet when feedback just fills a page. Break on the
+    // next heading instead so its scan always stays attached to that heading.
+    return p(
       header(sheet)[0].kind === "h1"
         ? (header(sheet)[0] as { runs: Run[] }).runs
         : [],
       "Title",
+      at > 0,
     ) +
       (sheet.showMetadata === false
         ? ""
@@ -143,12 +146,12 @@ export function buildStudentGradingWord(
   }).join("");
   const styles =
     `<?xml version="1.0" encoding="UTF-8"?><w:styles xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main">
-<w:docDefaults><w:rPrDefault><w:rPr><w:rFonts w:ascii="Calibri" w:hAnsi="Calibri"/><w:sz w:val="21"/><w:color w:val="24364B"/></w:rPr></w:rPrDefault></w:docDefaults>
-<w:style w:type="paragraph" w:styleId="Normal" w:default="1"><w:name w:val="Normal"/><w:pPr><w:spacing w:after="65" w:line="245" w:lineRule="auto"/><w:widowControl/></w:pPr></w:style>
+<w:docDefaults><w:rPrDefault><w:rPr><w:rFonts w:ascii="Calibri" w:hAnsi="Calibri"/><w:sz w:val="22"/><w:color w:val="24364B"/></w:rPr></w:rPrDefault></w:docDefaults>
+<w:style w:type="paragraph" w:styleId="Normal" w:default="1"><w:name w:val="Normal"/><w:pPr><w:spacing w:after="140" w:line="336" w:lineRule="auto"/><w:widowControl/></w:pPr></w:style>
 <w:style w:type="paragraph" w:styleId="Title"><w:name w:val="Feedback Title"/><w:basedOn w:val="Normal"/><w:pPr><w:keepNext/><w:spacing w:before="0" w:after="90"/><w:pBdr><w:top w:val="single" w:sz="18" w:space="8" w:color="4B668C"/></w:pBdr></w:pPr><w:rPr><w:b/><w:sz w:val="30"/><w:color w:val="203A5B"/></w:rPr></w:style>
 <w:style w:type="paragraph" w:styleId="Metadata"><w:name w:val="Feedback Metadata"/><w:basedOn w:val="Normal"/><w:pPr><w:keepNext/><w:spacing w:after="140"/></w:pPr><w:rPr><w:sz w:val="18"/><w:color w:val="53657A"/></w:rPr></w:style>
 <w:style w:type="paragraph" w:styleId="TaskHeading"><w:name w:val="Task Heading"/><w:basedOn w:val="Normal"/><w:pPr><w:keepNext/><w:spacing w:before="125" w:after="65"/></w:pPr><w:rPr><w:b/><w:sz w:val="23"/><w:color w:val="203A5B"/></w:rPr></w:style>
-<w:style w:type="paragraph" w:styleId="TableText"><w:name w:val="Feedback Table"/><w:basedOn w:val="Normal"/><w:pPr><w:spacing w:after="0" w:line="220" w:lineRule="auto"/></w:pPr><w:rPr><w:sz w:val="18"/></w:rPr></w:style>
+<w:style w:type="paragraph" w:styleId="TableText"><w:name w:val="Feedback Table"/><w:basedOn w:val="Normal"/><w:pPr><w:spacing w:after="0" w:line="312" w:lineRule="auto"/></w:pPr><w:rPr><w:sz w:val="20"/></w:rPr></w:style>
 <w:style w:type="paragraph" w:styleId="Points"><w:name w:val="Your Points"/><w:basedOn w:val="Normal"/><w:pPr><w:spacing w:before="80" w:after="95"/><w:shd w:fill="EAF0F7"/><w:ind w:left="100" w:right="100"/></w:pPr><w:rPr><w:b/><w:sz w:val="21"/><w:color w:val="203A5B"/></w:rPr></w:style>
 </w:styles>`;
   const enc = new TextEncoder();

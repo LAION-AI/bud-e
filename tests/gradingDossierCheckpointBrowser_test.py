@@ -13,7 +13,7 @@ args=p.parse_args();args.output.mkdir(parents=True,exist_ok=True)
 with sync_playwright() as pw:
     browser=pw.chromium.launch(headless=True)
     ctx=browser.new_context(viewport={'width':1360,'height':1100})
-    ctx.add_init_script("localStorage.setItem('school-bud-e-agreement','true');localStorage.setItem('bud-e-agreement','true')")
+    ctx.add_init_script("try {localStorage.setItem('school-bud-e-agreement','true');localStorage.setItem('bud-e-agreement','true')} catch {}")
     forbidden=[]
     def block_paid(route):
         if route.request.method=='POST' and route.request.post_data_json.get('grading'):
@@ -37,10 +37,15 @@ with sync_playwright() as pw:
     mapping.locator('summary').click()
     if args.download:
         for kind,ext in [('PDF','pdf'),('Word','docx')]:
-            for button,filename in [(f'Prüfmappe als {kind} herunterladen',f'Pruefmappe-Originale-Abschriften-Feedback.{ext}'),(f'Korrekturvorschlag als {kind} herunterladen',f'Korrekturvorschlaege-alle.{ext}')]:
-                with page.expect_download(timeout=240000) as download:
-                    dialog.get_by_role('button',name=button,exact=True).click()
-                download.value.save_as(args.output/filename)
+            with page.expect_download(timeout=240000) as download:
+                dialog.get_by_role('button',name=f'Feedback mit Originalen als {kind} herunterladen',exact=True).click()
+            download.value.save_as(args.output/f'Korrekturvorschlaege-mit-Originalen.{ext}')
+        dialog.locator('summary').filter(has_text='Weitere Downloads: nur Feedback').click()
+        for kind,ext in [('PDF','pdf'),('Word','docx')]:
+            with page.expect_download(timeout=240000) as download:
+                dialog.get_by_role('button',name=f'Nur Feedback als {kind} herunterladen',exact=True).click()
+            download.value.save_as(args.output/f'Nur-Feedback-ohne-Originale.{ext}')
+        dialog.locator('summary').filter(has_text='Weitere Downloads: nur Feedback').click()
     dialog.locator('summary').filter(has_text='Abschrift prüfen').click()
     dialog.get_by_role('button',name='Originalseite 1 ansehen',exact=True).click()
     original=dialog.get_by_role('img',name='Originalseite 1 ·',exact=False)

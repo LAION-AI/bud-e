@@ -2,6 +2,20 @@
 
 ## Code herunterladen und fremde Korrekturseiten
 
+Standard-Download der Korrektur ist „Feedback mit Originalen“ (PDF/DOCX):
+pro Arbeit zuerst das gesamte Feedback, danach sämtliche Originalseiten in
+bestätigter Lesereihenfolge. Namen, Arbeitsnummer und Original-IDs verbinden
+beide Teile; Beilagen bleiben mit Ausschlussgrund erhalten. Keine Abschriftseiten
+in diesem Export. Abschriften bleiben im Fenster und im JSON-Zwischenstand.
+Feedback hat größere Zeilen-/Tabellenabstände und wird nicht verkleinert,
+um es auf weniger PDF-Seiten zu zwingen. Reines Feedback ist nur als ausdrücklich
+bezeichneter Zusatzdownload verfügbar. Im wiedergeöffneten Chat fehlen Originale;
+dort erklärt der Download, dass für Scans der Zwischenstand nötig ist.
+Die Korrekturanweisungen unterscheiden Vorlagensatz-Fußzeilen („Version A ·
+Seite 1/5“) von tatsächlich fehlenden Fortsetzungsseiten. Selbst hergeleitete
+Lösungsschlüssel dürfen Aufgaben nicht durch ungefragte Zusatzanforderungen
+verschärfen; ausdrücklich vorgegebene Lehrkraftkriterien behalten Vorrang.
+
 Rückfragen zu Kriterien besitzen ein eigenes Freitextfeld direkt unter der
 Frage. „Antwort übernehmen und fortsetzen“ ergänzt Frage und Antwort als
 verbindliche, auf die betroffene Aufgabe beschränkte Klärung und setzt fort,

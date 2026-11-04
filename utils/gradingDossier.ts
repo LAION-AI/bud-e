@@ -1,4 +1,5 @@
-/** Deterministic evidence chain: source -> transcription -> content-bound report.
+/** Deterministic handout: complete feedback -> all originals in reading order.
+ * Transcripts remain in the checkpoint, not in the PDF/Word handout.
  * Never infer provenance from an LLM's name or from report completion order. */
 import type { PageTranscript, SourceDoc, StudentPaper } from "./grading.ts";
 import {
@@ -96,71 +97,6 @@ export async function gradingDossierSheets(
     sheets: GradingSheet[] = [];
   let done = 0;
   for (const work of works) {
-    for (const [at, { source, transcript }] of work.pages.entries()) {
-      progress(
-        `Originalseite ${++done} von ${session.sources.length} wird übernommen · ${work.id}`,
-      );
-      const reference = `${work.id} · Original-ID ${source.index}`;
-      const sourceLine = `Quelle: ${source.name} · Blatt ${
-        at + 1
-      } von ${work.pages.length} dieser Arbeit`;
-      const original = sheet(
-        `${work.id} · Original ${source.index}`,
-        reference,
-      );
-      original.blocks = [
-        para(
-          `Zuordnung: ${work.paper.student}${
-            work.paper.ignored ? " · nicht bewertet" : ""
-          }`,
-        ),
-        para(sourceLine),
-      ];
-      if (source.kind === "text") {
-        original.blocks.push(
-          para(
-            "Textabschnitt aus der hochgeladenen Datei; die ursprüngliche Word-Seitengestaltung ist hier nicht abgebildet.",
-          ),
-          para(source.content),
-        );
-      } else {
-        const image = await render(source);
-        const scale = Math.min(665 / image.width, 760 / image.height);
-        original.fullPageImage = true;
-        original.blocks.push({
-          kind: "image",
-          align: "center",
-          src: image.src,
-          widthPx: image.width * scale,
-          heightPx: image.height * scale,
-          alt: `${reference} · ${source.name}`,
-        });
-      }
-      sheets.push(original);
-      const copy = sheet(`${work.id} · Abschrift ${source.index}`, reference);
-      copy.blocks = [
-        para(`Zuordnung: ${work.paper.student}`),
-        para(sourceLine),
-        para(
-          "KI-Abschrift – bitte mit der unmittelbar vorhergehenden Originalseite vergleichen. Unsichere Stellen sind keine gesicherten Schülerfehler.",
-        ),
-        // Keep literal markers (including crossed-out words), not a rewritten version.
-        ...transcript.transcript.split(/\n\s*\n/).map(para),
-        ...(transcript.figures?.length
-          ? [
-            para("Beschreibungen von Zeichnungen / Skizzen:"),
-            ...transcript.figures.map(para),
-          ]
-          : []),
-        ...(transcript.studentEvidence
-          ? [para(`Hinweis zur Namenszuordnung: ${transcript.studentEvidence}`)]
-          : []),
-        ...(work.paper.note
-          ? [para(`Hinweis zur Gruppierung: ${work.paper.note}`)]
-          : []),
-      ];
-      sheets.push(copy);
-    }
     if (work.paper.ignored) {
       const excluded = sheet(`${work.id} · Nicht bewertet`, work.id);
       excluded.blocks = [
@@ -201,6 +137,48 @@ export async function gradingDossierSheets(
         }
         sheets.push(report);
       }
+    }
+    for (const [at, { source }] of work.pages.entries()) {
+      progress(
+        `Originalseite ${++done} von ${session.sources.length} wird übernommen · ${work.id}`,
+      );
+      const reference = `${work.id} · Original-ID ${source.index}`;
+      const sourceLine = `Quelle: ${source.name} · Blatt ${
+        at + 1
+      } von ${work.pages.length} dieser Arbeit`;
+      const original = sheet(
+        `${work.id} · Original ${source.index}`,
+        reference,
+      );
+      original.blocks = [
+        para(
+          `Zuordnung: ${work.paper.student}${
+            work.paper.ignored ? " · nicht bewertet" : ""
+          }`,
+        ),
+        para(sourceLine),
+      ];
+      if (source.kind === "text") {
+        original.blocks.push(
+          para(
+            "Textabschnitt aus der hochgeladenen Datei; die ursprüngliche Word-Seitengestaltung ist hier nicht abgebildet.",
+          ),
+          para(source.content),
+        );
+      } else {
+        const image = await render(source);
+        const scale = Math.min(665 / image.width, 800 / image.height);
+        original.fullPageImage = true;
+        original.blocks.push({
+          kind: "image",
+          align: "center",
+          src: image.src,
+          widthPx: image.width * scale,
+          heightPx: image.height * scale,
+          alt: `${reference} · ${source.name}`,
+        });
+      }
+      sheets.push(original);
     }
   }
   return sheets;

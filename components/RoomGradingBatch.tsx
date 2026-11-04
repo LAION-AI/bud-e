@@ -94,7 +94,7 @@ export function GradingReportDownload(
       >
         {transcript
           ? "Abschrift als Word herunterladen"
-          : "Korrekturvorschlag als Word herunterladen"}
+          : "Nur Feedback als Word herunterladen"}
       </button>
       <button
         type="button"
@@ -104,8 +104,14 @@ export function GradingReportDownload(
       >
         {transcript
           ? "Abschrift als PDF herunterladen"
-          : "Korrekturvorschlag als PDF herunterladen"}
+          : "Nur Feedback als PDF herunterladen"}
       </button>
+      {!transcript && (
+        <span class="basis-full text-xs text-slate-600">
+          Ohne Originalseiten. Feedback mit Scans erhältst du im Korrekturfenster;
+          nach dem Schließen kannst du dafür deinen gesicherten Zwischenstand laden.
+        </span>
+      )}
       {working && (
         <span role="status" class="text-xs text-indigo-700">
           Datei wird erstellt …
@@ -1601,18 +1607,15 @@ export default function RoomGradingBatch(
                   criteria={joinedCriteria()}
                 />
               )}
-              <h4 class="mt-4 font-semibold">
-                Nur die Rückmeldungen für deine Schüler
-              </h4>
-              <p class="mt-2 text-xs text-slate-600">
-                Diese beiden Downloads enthalten nur die Schüler-Feedbacks,
-                getrennt nach Arbeiten. Word-Datei: .docx. Bitte vor der
-                Weitergabe prüfen.
-              </p>
-              <div class="my-3 max-h-96 overflow-y-auto text-sm">
-                <ClassroomCodeContent content={report} />
-              </div>
-              <GradingReportDownload text={report} />
+              <details class="my-4 rounded-xl border border-slate-200 bg-white p-3">
+                <summary class="cursor-pointer font-semibold">
+                  Weitere Downloads: nur Feedback (ohne Originale)
+                </summary>
+                <div class="my-3 max-h-96 overflow-y-auto text-sm">
+                  <ClassroomCodeContent content={report} />
+                </div>
+                <GradingReportDownload text={report} />
+              </details>
               <button
                 type="button"
                 class={control + " mt-2"}
@@ -1636,8 +1639,8 @@ export default function RoomGradingBatch(
               {saved
                 ? (
                   <p class="mt-3 text-xs text-slate-500">
-                    Rückmeldungen im Chat verfügbar. Originalseiten und
-                    Abschriften bitte als Prüfmappe oder Zwischenstand sichern.
+                    Rückmeldungen im Chat verfügbar. Lade „Feedback mit Originalen“
+                    für die Scans herunter; Abschriften bleiben im Zwischenstand.
                     Bitte vor Verwendung prüfen.
                   </p>
                 )

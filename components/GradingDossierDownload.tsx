@@ -63,13 +63,13 @@ export default function GradingDossierDownload(
       );
       const link = document.createElement("a");
       link.href = url;
-      link.download = `Pruefmappe-Originale-Abschriften-Feedback.${
+      link.download = `Korrekturvorschlaege-mit-Originalen.${
         pdf ? "pdf" : "docx"
       }`;
       link.click();
       setTimeout(() => URL.revokeObjectURL(url), 60_000);
       setStatus(
-        "Prüfmappe heruntergeladen. Sie enthält alle Arbeiten – nicht vollständig an einzelne Schüler weitergeben.",
+        "Feedback mit Originalen heruntergeladen. Die Datei enthält alle Arbeiten – gib jedem Schüler nur seinen eigenen Teil.",
       );
     } catch (cause) {
       setError(
@@ -87,12 +87,40 @@ export default function GradingDossierDownload(
       aria-label="Prüfmappe herunterladen"
     >
       <h4 class="font-semibold text-indigo-950">
-        Alles nachvollziehen: deine Prüfmappe
+        Fertig zum Prüfen: Feedback mit Originalen
         <GradingInfo
           label="Prüfmappe und Schüler-Feedback"
-          text="Die Prüfmappe ist für dich: Sie verbindet Originale, Abschriften und Rückmeldungen der ganzen Klasse. Word (.docx) kannst du bearbeiten, PDF ansehen und drucken. Die getrennten Schüler-Feedbacks sind zum Weitergeben nach deiner Prüfung gedacht. Alle Downloads sind unverschlüsselt."
+          text="Je Schüler zuerst die gesamte Rückmeldung, danach alle zugehörigen Originalseiten. Die Abschriften sind nicht enthalten. Word (.docx) kannst du bearbeiten, PDF ansehen und drucken. Namen und Original-IDs verbinden Feedback und Scans. Prüfe alles vor der Weitergabe und teile nur den Teil der jeweiligen Person. Downloads sind unverschlüsselt."
         />
       </h4>
+      <p class="mt-2 text-sm text-slate-700">
+        Je Schüler:{" "}
+        <strong>gesamtes Feedback → alle zugehörigen Originalseiten</strong>.
+        Auch mehrseitige Arbeiten bleiben zusammen und in der richtigen
+        Reihenfolge. Keine Abschriften dazwischen.
+      </p>
+      <div class="mt-3 flex flex-wrap gap-2">
+        <button
+          type="button"
+          class={button}
+          disabled={working}
+          onClick={() => void download(true)}
+        >
+          Feedback mit Originalen als PDF herunterladen
+        </button>
+        <button
+          type="button"
+          class={button}
+          disabled={working}
+          onClick={() => void download(false)}
+        >
+          Feedback mit Originalen als Word herunterladen
+        </button>
+      </div>
+      {status && (
+        <p role="status" class="mt-2 text-sm text-indigo-800">{status}</p>
+      )}
+      {error && <p role="alert" class="mt-2 text-sm text-red-800">{error}</p>}
       <details
         class="mt-3 rounded-xl border border-slate-200 bg-white p-3 text-sm"
         aria-label="Übersicht der Seitenzuordnung"
@@ -158,43 +186,16 @@ export default function GradingDossierDownload(
           </details>
         </div>
       )}
-      <p class="mt-2 text-sm text-slate-700">
-        Je Schülerarbeit: Originalseite → Abschrift auf einer neuen Seite. Bei
-        mehreren Blättern wiederholt sich dieses Paar. Danach folgt das
-        Schüler-Feedback auf einer neuen Seite. Original-IDs verbinden die Teile
-        eindeutig; nicht bewertete Seiten bleiben mit Begründung enthalten.
-      </p>
-      <div class="mt-3 flex flex-wrap gap-2">
-        <button
-          type="button"
-          class={button}
-          disabled={working}
-          onClick={() => void download(true)}
-        >
-          Prüfmappe als PDF herunterladen
-        </button>
-        <button
-          type="button"
-          class={button}
-          disabled={working}
-          onClick={() => void download(false)}
-        >
-          Prüfmappe als Word herunterladen
-        </button>
-      </div>
       <p class="mt-2 text-xs text-slate-600">
         Wird auf deinem Gerät erstellt, ohne neue KI-Anfrage. Enthält die
-        Arbeiten aller Schüler. Vor dem Schließen herunterladen oder den
-        Zwischenstand sichern.
+        Arbeiten aller Schüler; ausgelassene Beilagen bleiben mit Begründung
+        enthalten. Vor dem Schließen herunterladen oder den Zwischenstand
+        sichern.
       </p>
       <p class="mt-2 text-xs text-slate-600">
         Auch ohne Warnung sind richtige Lesung, Zuordnung und Punktvergabe nicht
         garantiert. Die Prüfung am Original bleibt nötig.
       </p>
-      {status && (
-        <p role="status" class="mt-2 text-sm text-indigo-800">{status}</p>
-      )}
-      {error && <p role="alert" class="mt-2 text-sm text-red-800">{error}</p>}
     </section>
   );
 }

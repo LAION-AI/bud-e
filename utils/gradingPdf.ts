@@ -67,7 +67,7 @@ export async function buildStudentGradingPdf(
   const drawSheet = async (sheet: GradingSheet, scale: number) => {
     const pages: PDFPage[] = [];
     let page!: PDFPage, y = 0;
-    const size = 10.3 * scale, tableSize = 9.1 * scale, leading = size * 1.30;
+    const size = 11 * scale, tableSize = 10 * scale, leading = size * 1.45;
     const next = () => {
       page = pdf.addPage([...PAGE]);
       pages.push(page);
@@ -138,7 +138,7 @@ export async function buildStudentGradingPdf(
         });
         y -= leading;
       }
-      y -= summary ? 11 * scale : 5 * scale;
+      y -= summary ? 13 * scale : 8 * scale;
     };
     next();
     for (let index = 0; index < sheet.blocks.length; index++) {
@@ -164,7 +164,8 @@ export async function buildStudentGradingPdf(
         const height = image.height * factor;
         ensure(height + 12);
         page.drawImage(image, {
-          x: LEFT,
+          x: LEFT +
+            (block.align === "center" ? (WIDTH - image.width * factor) / 2 : 0),
           y: y - height,
           width: image.width * factor,
           height,
@@ -187,8 +188,8 @@ export async function buildStudentGradingPdf(
           continue;
         }
         const widths = gradingColumnWidths(rows, WIDTH),
-          rowLeading = tableSize * 1.27,
-          pad = 3.5 * scale;
+          rowLeading = tableSize * 1.4,
+          pad = 5 * scale;
         const cells = (row: string[], head = false) =>
           row.map((text, n) =>
             wrap(text, widths[n] - 12 * scale, head ? bold : regular, tableSize)
@@ -263,7 +264,7 @@ export async function buildStudentGradingPdf(
             offset += count;
           }
         }
-        y -= 8 * scale;
+        y -= 14 * scale;
         continue;
       }
       if (!("runs" in block)) continue;
@@ -308,13 +309,9 @@ export async function buildStudentGradingPdf(
     return pages.length;
   };
   for (const sheet of sheets) {
-    for (const scale of [1, .97, .94]) {
-      const before = pdf.getPageCount(), count = await drawSheet(sheet, scale);
-      if (count === 1 || scale === .94) break;
-      while (pdf.getPageCount() > before) {
-        pdf.removePage(pdf.getPageCount() - 1);
-      }
-    }
+    // Never squeeze longer feedback onto fewer pages. All continuation pages
+    // finish before the next sheet (in particular before its original scans).
+    await drawSheet(sheet, 1);
   }
   if (!pdf.getPageCount()) pdf.addPage([...PAGE]);
   pdf.setTitle("Rückmeldungen zu deinen Aufgaben");

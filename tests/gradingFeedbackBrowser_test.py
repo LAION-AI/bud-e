@@ -111,9 +111,9 @@ with sync_playwright() as p:
     dialog.get_by_role('button',name='Noch einmal versuchen').click()
     expect(dialog.get_by_role('heading',name=re.compile('Korrekturvorschläge fertig'))).to_be_visible(timeout=30000)
     assert state['transcripts']==4,'Resume purchased completed transcriptions again'
-    with page.expect_download() as pdf:dialog.get_by_role('button',name='Korrekturvorschlag als PDF herunterladen',exact=True).click()
+    with page.expect_download() as pdf:dialog.get_by_role('button',name='Feedback mit Originalen als PDF herunterladen',exact=True).click()
     assert pdf.value.path().read_bytes().startswith(b'%PDF')
-    with page.expect_download() as doc:dialog.get_by_role('button',name='Korrekturvorschlag als Word herunterladen',exact=True).click()
+    with page.expect_download() as doc:dialog.get_by_role('button',name='Feedback mit Originalen als Word herunterladen',exact=True).click()
     assert doc.value.path().read_bytes().startswith(b'PK')
     page.set_viewport_size({'width':390,'height':844})
     assert page.evaluate('document.documentElement.scrollWidth<=innerWidth')

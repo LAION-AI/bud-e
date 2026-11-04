@@ -10,6 +10,7 @@ import {
 import { blockText, cellText } from "../utils/gradingPresentation.ts";
 import { type GradingSession, markRoomWork } from "../utils/gradingBatch.ts";
 import {
+  GRADING_CLARIFICATION_POLICY,
   gradingClarificationQuestions,
   STUDENT_FEEDBACK_INSTRUCTIONS,
 } from "../utils/gradingStudentFeedback.ts";
@@ -147,4 +148,15 @@ Deno.test("clarification object wrappers are accepted but ordinary feedback is n
   );
   assert(STUDENT_FEEDBACK_INSTRUCTIONS.includes("Du-Form"));
   assert(STUDENT_FEEDBACK_INSTRUCTIONS.includes("Unterschrift"));
+  assert(GRADING_CLARIFICATION_POLICY.includes("Version A · Seite 1/5"));
+  assert(
+    GRADING_CLARIFICATION_POLICY.includes(
+      "Allein diese Angabe belegt KEINE fehlenden Seiten",
+    ),
+  );
+  assert(
+    GRADING_CLARIFICATION_POLICY.includes(
+      "notwendige Fortsetzung konkret fehlt",
+    ),
+  );
 });

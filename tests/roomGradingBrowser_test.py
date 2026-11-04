@@ -158,46 +158,50 @@ with sync_playwright() as p:
             review.check();dialog.get_by_role('button',name='Korrekturvorschläge erstellen').click()
         dialog.get_by_role('heading',name=re.compile('Korrekturvorschläge fertig')).wait_for(timeout=240000)
         dialog.get_by_text('Rückmeldungen im Chat verfügbar.',exact=False).wait_for(timeout=30000)
+        dialog.locator('summary').filter(has_text='Weitere Downloads: nur Feedback').click()
         with page.expect_download() as download:
-            dialog.get_by_role('button',name='Korrekturvorschlag als Word herunterladen',exact=True).click()
+            dialog.get_by_role('button',name='Nur Feedback als Word herunterladen',exact=True).click()
         data=download.value.path().read_bytes()
         with zipfile.ZipFile(io.BytesIO(data)) as document:xml=document.read('word/document.xml').decode()
         assert '12' in xml and re.search('kugel',xml,re.I), 'Word document missing the actual correction'
         for name in expected_names:assert name in xml,'Word missing pupil '+name
-        with page.expect_download() as pdf_download:dialog.get_by_role('button',name='Korrekturvorschlag als PDF herunterladen',exact=True).click()
+        with page.expect_download() as pdf_download:dialog.get_by_role('button',name='Nur Feedback als PDF herunterladen',exact=True).click()
         pdf_text=subprocess.run(['pdftotext',str(pdf_download.value.path()),'-'],capture_output=True,text=True,check=True).stdout
         for name in expected_names:assert name in pdf_text,'PDF missing pupil '+name
-        # Proof dossiers must render PDF pages locally and include each source,
-        # its own transcription, then the report for the full pupil group.
+        dialog.locator('summary').filter(has_text='Weitere Downloads: nur Feedback').click()
+        # All feedback pages first, then every original in group reading order.
+        # No transcription pages. A failed render must be recoverable.
         if BATCH:
             failed_asset='**/pdfjs/5.4.624/build/pdf.min.mjs*'
             page.context.route(failed_asset,lambda route:route.abort('internetdisconnected'))
-            dialog.get_by_role('button',name='Prüfmappe als PDF herunterladen',exact=True).click()
+            dialog.get_by_role('button',name='Feedback mit Originalen als PDF herunterladen',exact=True).click()
             expect(dialog.get_by_role('alert')).to_contain_text('Deine Ergebnisse bleiben erhalten',timeout=30000)
             page.context.unroute(failed_asset)
         with page.expect_download(timeout=120000) as proof:
-            dialog.get_by_role('button',name='Prüfmappe als PDF herunterladen',exact=True).click()
+            dialog.get_by_role('button',name='Feedback mit Originalen als PDF herunterladen',exact=True).click()
         proof_text=subprocess.run(['pdftotext',str(proof.value.path()),'-'],capture_output=True,text=True,check=True).stdout
         proof.value.save_as('/tmp/grading-dossier-fixture.pdf')
         for n in range(1,expected_pages+1):
-            assert f'Original {n}' in proof_text and f'Abschrift {n}' in proof_text, f'Missing original/transcript pair {n}'
+            assert f'Original {n}' in proof_text and f'Abschrift {n}' not in proof_text, f'Missing original or unexpected transcript {n}'
         if BATCH:
-            assert proof_text.index('Arbeit 01 · Original 3') < proof_text.index('Arbeit 01 · Abschrift 3') < proof_text.index('Arbeit 01 · Original 1') < proof_text.index('Arbeit 01 · Deine Rückmeldung')
+            assert proof_text.index('Arbeit 01 · Deine Rückmeldung') < proof_text.index('Arbeit 01 · Original 3') < proof_text.index('Arbeit 01 · Original 1') < proof_text.index('Arbeit 02 · Deine Rückmeldung')
         mapping=dialog.get_by_label('Übersicht der Seitenzuordnung',exact=True)
         mapping.locator('summary').click()
         expect(mapping).to_contain_text('keine bestätigte Klassenliste')
         for n in expected_names:expect(mapping).to_contain_text(n)
         mapping.locator('summary').click()
         with page.expect_download(timeout=120000) as proof_word:
-            dialog.get_by_role('button',name='Prüfmappe als Word herunterladen',exact=True).click()
+            dialog.get_by_role('button',name='Feedback mit Originalen als Word herunterladen',exact=True).click()
         with zipfile.ZipFile(proof_word.value.path()) as document:
             proof_xml=document.read('word/document.xml').decode()
             assert len([n for n in document.namelist() if n.startswith('word/media/')])==expected_pages-(2 if ZIP else 0)
         proof_word.value.save_as('/tmp/grading-dossier-fixture.docx')
-        for n in range(1,expected_pages+1):assert f'Abschrift {n}' in proof_xml
+        for n in range(1,expected_pages+1):assert f'Original {n}' in proof_xml and f'Abschrift {n}' not in proof_xml
+        if BATCH:
+            assert proof_xml.index('Arbeit 01 · Deine Rückmeldung') < proof_xml.index('Arbeit 01 · Original 3') < proof_xml.index('Arbeit 01 · Original 1') < proof_xml.index('Arbeit 02 · Deine Rückmeldung')
         expect(dialog.get_by_role('progressbar')).to_have_attribute('aria-valuenow','100')
         dialog.get_by_role('button',name='Korrektur schließen').click()
-        page.get_by_role('button',name='Korrekturvorschlag als Word herunterladen',exact=True).wait_for()
+        page.get_by_role('button',name='Nur Feedback als Word herunterladen',exact=True).wait_for()
         return xml
     run_workflow(page)
     composer=page.locator('textarea:visible').first
@@ -235,7 +239,7 @@ with sync_playwright() as p:
     private.get_by_role('button',name='Sperren',exact=False).click()
     private.get_by_label('Passwort',exact=True).fill(PASSWORD)
     private.get_by_role('button',name='Mit Passwort entsperren').click()
-    private.get_by_role('button',name='Korrekturvorschlag als Word herunterladen',exact=True).wait_for(timeout=30000)
+    private.get_by_role('button',name='Nur Feedback als Word herunterladen',exact=True).wait_for(timeout=30000)
     assert private.evaluate('document.documentElement.scrollWidth<=innerWidth')
     print('PASS private: direct provider correction, ciphertext-only server requests, saved result restored after lock, mobile layout'+(' (REAL MODEL)' if REAL else ''),flush=True)
     if not REAL:

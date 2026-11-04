@@ -81,6 +81,10 @@ Deno.test("five variant solution keys expose ten progressing steps and checkpoin
       );
       assert(prompt.includes("1 von 2 Punkten"));
       assert(prompt.includes("Echte halbe Punkte"));
+      assert(prompt.includes("SEITENUMFANG"));
+      assert(prompt.includes("BEWERTUNGSMASSSTAB"));
+      assert(prompt.includes("keine nicht gefragten Zusatzdetails"));
+      assert(prompt.includes("Allein diese Angabe belegt KEINE fehlenden Seiten"));
       return Promise.resolve(
         prompt.startsWith("GEMEINSAMER")
           ? "Lösung\n<!-- BUDE_MASSSTAB_FERTIG -->"

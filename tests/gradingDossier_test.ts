@@ -40,7 +40,7 @@ async function fixture(): Promise<GradingSession> {
   s.cache!.checked!.push(id);
   return s;
 }
-Deno.test("proof dossier follows group reading order, preserves each source and excludes no ignored original", async () => {
+Deno.test("handout starts with complete feedback, then all originals in group reading order, without transcripts", async () => {
   const s = await fixture(), works = await gradingDossierWorks(s, criteria);
   assertEquals(works[0].pages.map((p) => p.source.index), [3, 1]);
   assertEquals(works[1].report, undefined);
@@ -51,18 +51,16 @@ Deno.test("proof dossier follows group reading order, preserves each source and 
     () => Promise.resolve({ src: png, width: 100, height: 140 }),
   );
   assertEquals(sheets.map((s) => s.title), [
-    "Arbeit 01 · Original 3",
-    "Arbeit 01 · Abschrift 3",
-    "Arbeit 01 · Original 1",
-    "Arbeit 01 · Abschrift 1",
     "Arbeit 01 · Deine Rückmeldung",
-    "Arbeit 02 · Original 2",
-    "Arbeit 02 · Abschrift 2",
+    "Arbeit 01 · Original 3",
+    "Arbeit 01 · Original 1",
     "Arbeit 02 · Nicht bewertet",
+    "Arbeit 02 · Original 2",
   ]);
   const word = await buildStudentGradingWord(sheets),
     text = await docxToText(word);
-  assert(text.includes("~~falsch~~"));
+  assert(!text.includes("~~falsch~~"));
+  assert(!text.includes("Abschrift"));
   assert(text.includes("Unbeschriebene alternative"));
   assert(text.includes("Original-IDs: 3, 1"));
   const entries = await readZip(word);
@@ -73,7 +71,18 @@ Deno.test("proof dossier follows group reading order, preserves each source and 
   const xml = new TextDecoder().decode(
     entries.find((e) => e.name === "word/document.xml")!.data,
   );
-  assertEquals((xml.match(/w:type="page"/g) || []).length, 7);
+  assertEquals((xml.match(/w:pageBreakBefore/g) || []).length, 4);
+  assert(
+    !xml.includes('w:br w:type="page"'),
+    "No orphanable page-break paragraphs",
+  );
+  assert(xml.indexOf("Deine Rückmeldung") < xml.indexOf("Original 3"));
+  assert(xml.indexOf("Original 3") < xml.indexOf("Original 1"));
+  const styles = new TextDecoder().decode(
+    entries.find((e) => e.name === "word/styles.xml")!.data,
+  );
+  assert(styles.includes('w:line="336"'));
+  assert(styles.includes('w:line="312"'));
   const fonts = await Promise.all(
     ["DejaVuSans.ttf", "DejaVuSans-Bold.ttf"].map((n) =>
       Deno.readFile("static/fonts/" + n)
@@ -82,7 +91,42 @@ Deno.test("proof dossier follows group reading order, preserves each source and 
   const pdf = await PDFDocument.load(
     await buildStudentGradingPdf(sheets, fonts),
   );
-  assertEquals(pdf.getPageCount(), 8);
+  assertEquals(pdf.getPageCount(), 5);
+});
+
+Deno.test("long feedback is fully paginated before the scans; every scan is retained once", async () => {
+  const s = await fixture(),
+    id = await gradingPaperKey(s, criteria, s.papers[0]);
+  s.cache!.reports[id] = "Name: Lea\n\n### Aufgabe 1\n\n" +
+    Array.from(
+      { length: 100 },
+      (_, n) =>
+        `Abschnitt ${
+          n + 1
+        }: Du hast den Zusammenhang erkannt. Erkläre als Nächstes, warum das auch in deinem Beispiel funktioniert.`,
+    ).join("\n\n");
+  const sheets = await gradingDossierSheets(
+    s,
+    criteria,
+    () => {},
+    () => Promise.resolve({ src: png, width: 100, height: 140 }),
+  );
+  assertEquals(sheets[0].title, "Arbeit 01 · Deine Rückmeldung");
+  assertEquals(sheets[1].title, "Arbeit 01 · Original 3");
+  assertEquals(sheets.filter((s) => s.fullPageImage).length, 3);
+  const fonts = await Promise.all(
+    ["DejaVuSans.ttf", "DejaVuSans-Bold.ttf"].map((n) =>
+      Deno.readFile("static/fonts/" + n)
+    ),
+  ) as [Uint8Array, Uint8Array];
+  const feedback = await PDFDocument.load(
+    await buildStudentGradingPdf([sheets[0]], fonts),
+  );
+  const all = await PDFDocument.load(
+    await buildStudentGradingPdf(sheets, fonts),
+  );
+  assert(feedback.getPageCount() > 3);
+  assertEquals(all.getPageCount(), feedback.getPageCount() + 4);
 });
 Deno.test("stale rubric, edited transcription, missing report and unchecked feedback cannot be silently mismatched", async () => {
   const s = await fixture();
