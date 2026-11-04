@@ -1,3 +1,4 @@
+import { answerGradingClarification, MAX_GRADING_ANSWER } from "../utils/gradingClarification.ts";
 import { gradingSelectionSignature } from "../utils/gradingSelection.ts";
 import { useEffect, useRef, useState } from "preact/hooks";
 import ClassroomCodeContent from "./ClassroomCodeContent.tsx";
@@ -197,6 +198,16 @@ export default function RoomGradingBatch(
   const [checkpointBusy, setCheckpointBusy] = useState(false);
   const [checkpointMessage, setCheckpointMessage] = useState("");
   const [criteriaClarification, setCriteriaClarification] = useState("");
+  const [clarificationAnswer, setClarificationAnswer] = useState("");
+  const [clarificationError, setClarificationError] = useState("");
+  const clarificationPanel = useRef<HTMLDivElement>(null);
+  const clarificationInput = useRef<HTMLTextAreaElement>(null);
+  const reviewInput = useRef<HTMLInputElement>(null);
+  const runInFlight = useRef(false);
+  const focusClarification = () => {
+    clarificationPanel.current?.scrollIntoView({ block: "center", behavior: "smooth" });
+    clarificationInput.current?.focus({ preventScroll: true });
+  };
   const [errorCode, setErrorCode] = useState("");
   const [clock, setClock] = useState(Date.now());
   const [startedAt, setStartedAt] = useState(0);
@@ -234,14 +245,8 @@ export default function RoomGradingBatch(
     }
   }, [error]);
   useEffect(() => {
-    if (criteriaClarification) {
-      criteriaInput.current?.scrollIntoView({
-        block: "center",
-        behavior: "smooth",
-      });
-      criteriaInput.current?.focus({ preventScroll: true });
-    }
-  }, [criteriaClarification]);
+    if (criteriaClarification && !busy && !tutorialOpen) focusClarification();
+  }, [criteriaClarification, busy, tutorialOpen]);
   useEffect(() => {
     if (!busy) return;
     const timer = setInterval(() => setClock(Date.now()), 1000);
@@ -266,11 +271,11 @@ export default function RoomGradingBatch(
   const selectionSignature = gradingSelectionSignature(groups);
   const selectionPending = !automatic && groups.some((g) => g.ignored) && selectionApproval !== selectionSignature;
   useEffect(() => {
-    if (ready && !busy && selectionPending && !tutorialOpen) {
+    if (ready && !busy && selectionPending && !tutorialOpen && !criteriaClarification) {
       selectionQuestion.current?.scrollIntoView({ block: "center", behavior: "smooth" });
       selectionQuestion.current?.focus({ preventScroll: true });
     }
-  }, [ready, busy, selectionPending, tutorialOpen]);
+  }, [ready, busy, selectionPending, tutorialOpen, criteriaClarification]);
   useEffect(() => {
     // Feedback saved in chat does not include the original scans/transcripts.
     if (!session?.pages.length) return;
@@ -295,6 +300,7 @@ export default function RoomGradingBatch(
       criteria,
       feedback,
       automatic,
+      ...(criteriaClarification ? { clarification: { question: criteriaClarification, answer: clarificationAnswer } } : {}),
       groups,
       status,
       steps,
@@ -347,7 +353,9 @@ export default function RoomGradingBatch(
       setSources(saved.work.sources);
       setCriteria(saved.criteria);
       setSelectionApproval("");
-      setCriteriaClarification("");
+      setCriteriaClarification(saved.clarification?.question ?? "");
+      setClarificationAnswer(saved.clarification?.answer ?? "");
+      setClarificationError("");
       setFeedback(saved.feedback);
       // Loading alone never starts a paid call. Restore the teacher's workflow.
       setAutomatic(saved.automatic);
@@ -402,8 +410,8 @@ export default function RoomGradingBatch(
       if (next) setStatus(next);
     }
   };
-  const joinedCriteria = () =>
-    criteria.trim() +
+  const joinedCriteria = (base = criteria) =>
+    base.trim() +
     (feedback.trim()
       ? "\n\nKorrekturen und Feedback der Lehrkraft zur Abschrift/Zuordnung (diese berichtigen die ursprüngliche Lesung):\n" +
         feedback.trim()
@@ -418,20 +426,24 @@ export default function RoomGradingBatch(
     await onComplete(result, next.sources, usedCriteria);
     if (!disposed.current) setSaved(true);
   }
-  async function run(mark: boolean, reviewOnly = false) {
-    if (busy) return;
+  async function run(mark: boolean, reviewOnly = false, resolvedCriteria?: string) {
+    if (busy || runInFlight.current) return;
+    if (criteriaClarification && resolvedCriteria === undefined) { focusClarification(); return; }
+    if (mark && !automatic && !reviewed) { reviewInput.current?.scrollIntoView({ block: "center" }); reviewInput.current?.focus(); return; }
     if (mark && selectionPending) {
       selectionQuestion.current?.scrollIntoView({ block: "center" });
       selectionQuestion.current?.focus();
       return;
     }
     setErrorCode("");
-    if ((mark || automatic) && criteriaQuestions.length) {
+    const questions = gradingCriteriaQuestions(resolvedCriteria ?? criteria);
+    if ((mark || automatic) && questions.length) {
       setError(
-        "Vor der Bewertung bitte klären: " + criteriaQuestions.join(" "),
+        "Vor der Bewertung bitte klären: " + questions.join(" "),
       );
       return;
     }
+    runInFlight.current = true;
     const abort = new AbortController();
     controller.current = abort;
     setBusy(true);
@@ -441,6 +453,8 @@ export default function RoomGradingBatch(
     setStartedAt(Date.now());
     setLastMessageAt(Date.now());
     setCriteriaClarification("");
+    setClarificationAnswer("");
+    setClarificationError("");
     setLastAction(mark ? "mark" : "transcribe");
     try {
       let next = workRef.current;
@@ -462,7 +476,7 @@ export default function RoomGradingBatch(
           abort.signal,
           next ?? undefined,
           updateWork,
-          joinedCriteria(),
+          joinedCriteria(resolvedCriteria),
         );
         abort.signal.throwIfAborted();
         if (disposed.current) return;
@@ -491,7 +505,7 @@ export default function RoomGradingBatch(
       }
       if (next) {
         setLastAction("mark");
-        const used = joinedCriteria();
+        const used = joinedCriteria(resolvedCriteria);
         const result = await markRoomWork(
           next,
           used,
@@ -510,11 +524,9 @@ export default function RoomGradingBatch(
           cause.code === "criteria_clarification"
         ) {
           setCriteriaClarification(cause.message);
-          criteriaInput.current?.focus();
-          criteriaInput.current?.scrollIntoView({
-            block: "center",
-            behavior: "smooth",
-          });
+          setClarificationAnswer("");
+          setClarificationError("");
+          progress("Bewertung pausiert: Deine Antwort auf die Rückfrage wird benötigt. Bitte direkt im Antwortfeld antworten; Abschriften bleiben erhalten.");
           return;
         }
         setError(
@@ -533,6 +545,7 @@ export default function RoomGradingBatch(
         );
       }
     } finally {
+      runInFlight.current = false;
       if (!disposed.current) {
         const current = workRef.current;
         if (current?.papers.length) {
@@ -825,23 +838,7 @@ export default function RoomGradingBatch(
                   placeholder="Welche Antworten erwartest du? Wie viele Punkte gibt es je Teilaufgabe, wann Teilpunkte? Beispiel: Aufgabe 1 je richtige Lücke 1 Punkt; Aufgabe 2 je 2 Punkte, richtiger Ansatz 1 Teilpunkt. Notenschlüssel nur falls gewünscht."
                 />
               </label>
-              {criteriaClarification && (
-                <div
-                  role="alert"
-                  class="mt-3 rounded-xl border border-amber-300 bg-amber-50 p-3 text-sm text-amber-900"
-                >
-                  <p class="font-semibold">Rückfrage an dich als Lehrkraft</p>
-                  <p class="mt-2 whitespace-pre-wrap">
-                    {criteriaClarification}
-                  </p>
-                  <p class="mt-2 text-xs">
-                    Die Bewertung pausiert. Ergänze die Kriterien oben und
-                    starte die Korrekturvorschläge anschließend erneut. Fertige
-                    Abschriften bleiben erhalten; es wird keine Punktregel
-                    erfunden.
-                  </p>
-                </div>
-              )}
+
               <p class="mt-2 text-xs text-slate-600">
                 Der Maßstab gilt für alle Arbeiten. Fehlende Punkte werden nicht
                 erfunden; ohne Notenschlüssel gibt es keine Note. Rückmeldungen
@@ -1025,25 +1022,29 @@ export default function RoomGradingBatch(
           {(session || busy) && (
             <>
               <div
-                class="sticky top-0 z-10 mt-4 flex flex-wrap items-center gap-2 rounded-2xl border border-indigo-100 bg-white p-3 shadow-sm"
+                class={`sticky top-0 z-10 mt-4 flex flex-wrap items-center gap-2 rounded-2xl border p-3 shadow-sm ${criteriaClarification ? "border-amber-500 bg-amber-100" : "border-indigo-100 bg-white"}`}
                 aria-label="Sichern und Fortsetzen"
               >
-                <span class="mr-auto text-sm font-semibold text-slate-800">
+                <span role={criteriaClarification ? "status" : undefined} class="mr-auto text-sm font-semibold text-slate-800">
                   {report
                     ? "Ergebnisse fertig"
+                    : criteriaClarification
+                    ? "Bewertung pausiert – deine Antwort fehlt"
                     : busy
                     ? "Korrektur läuft – dieses Fenster offen lassen"
                     : session?.pages.length
                     ? "Dein Zwischenstand ist noch in diesem Fenster"
                     : "Schritt für Schritt durch deine Korrektur"}
                 </span>
+                {criteriaClarification && <button type="button" class={control} onClick={focusClarification}>Zur Rückfrage</button>}
                 <button
                   type="button"
                   class={control}
+                  aria-label="Zwischenstand herunterladen"
                   disabled={checkpointBusy || (!sources.length && !session)}
                   onClick={exportCheckpoint}
                 >
-                  Zwischenstand herunterladen
+                  {criteriaClarification ? "Stand sichern" : "Zwischenstand herunterladen"}
                 </button>
                 {busy && (
                   <button
@@ -1054,13 +1055,13 @@ export default function RoomGradingBatch(
                     Pausieren
                   </button>
                 )}
-                <button
+                {!criteriaClarification && <button
                   type="button"
                   class="px-2 py-2 text-sm font-semibold text-indigo-700 underline"
                   onClick={() => setShowResumeHelp(!showResumeHelp)}
                 >
                   Wie sichere ich und mache später weiter?
-                </button>
+                </button>}
               </div>
             </>
           )}
@@ -1178,6 +1179,35 @@ export default function RoomGradingBatch(
               kein Editor-Häkchen erforderlich.
             </p>
           </details>
+          {criteriaClarification && (
+            <div ref={clarificationPanel} role="region" aria-label="Rückfrage beantworten" class="my-4 scroll-mt-40 rounded-2xl border-2 border-amber-500 bg-amber-50 p-4 sm:p-5">
+              <h3 class="text-lg font-bold text-amber-950">Rückfrage an dich als Lehrkraft</h3>
+              <p class="mt-2 font-semibold text-amber-900">Die Bewertung wartet auf deine Antwort – sie ist nicht eingefroren.</p>
+              <p class="my-3 whitespace-pre-wrap text-sm text-slate-900">{criteriaClarification}</p>
+              <label class="block text-sm font-semibold">Deine Antwort auf die Rückfrage
+                <textarea ref={clarificationInput} aria-label="Deine Antwort auf die Rückfrage" class={input + " min-h-24 mt-1"} maxLength={MAX_GRADING_ANSWER} value={clarificationAnswer} disabled={busy}
+                  placeholder="Zum Beispiel: Aufgabe 2 bitte mit 3 Punkten bewerten. Für die anderen Erklärungsaufgaben bleiben es 2 Punkte."
+                  onInput={(event) => { setClarificationAnswer(event.currentTarget.value); setClarificationError(""); }} />
+              </label>
+              <p class="mt-2 text-xs text-slate-700">Du kannst ganz normal in eigenen Worten antworten. Deine Antwort wird zusammen mit der Frage dem Bewertungsmaßstab hinzugefügt. Du musst nicht den gesamten Auftrag neu schreiben.</p>
+              {clarificationError && <p role="alert" class="mt-2 text-sm font-semibold text-red-800">{clarificationError}</p>}
+              {(!automatic && !reviewed || selectionPending) && <p class="mt-2 text-sm text-amber-950">Im manuellen Modus bestätige außerdem die Abschrift und die Seitenauswahl.
+                <button type="button" class="ml-2 underline" onClick={() => { const target = selectionPending ? selectionQuestion.current : reviewInput.current; target?.scrollIntoView({ block: "center" }); target?.focus(); }}>Zur Seitenprüfung</button>
+              </p>}
+              <div class="mt-3 flex flex-wrap gap-2">
+                <button type="button" class={primary} disabled={busy || checkpointBusy || !clarificationAnswer.trim() || selectionPending || (!automatic && !reviewed)} onClick={() => {
+                  try {
+                    const resolved = answerGradingClarification(criteria, criteriaClarification, clarificationAnswer);
+                    setCriteria(resolved);
+                    setClarificationError("");
+                    void run(true, false, resolved);
+                  } catch (cause) { setClarificationError(cause instanceof Error ? cause.message : "Antwort konnte nicht übernommen werden."); }
+                }}>Antwort übernehmen und fortsetzen</button>
+                <button type="button" class={control} disabled={checkpointBusy} onClick={exportCheckpoint}>Frage und Zwischenstand sichern</button>
+              </div>
+              <p class="mt-3 text-xs text-slate-700">Abschriften und Zuordnung bleiben erhalten. Geänderte Punktregeln können eine erneute Prüfung der Lösungsschlüssel und Bewertungen nötig machen; weitere KI-Anfragen können Kosten verursachen. Sichern allein startet keine Anfrage.</p>
+            </div>
+          )}
           {status && (
             <div
               ref={progressRef}
@@ -1201,9 +1231,9 @@ export default function RoomGradingBatch(
                     ? "Stufe 2: alle Seiten werden gruppiert"
                     : "Seiten werden vorbereitet"}
                 </span>
-                <span>{percent}%</span>
+                <span>{criteriaClarification ? "Wartet auf dich" : `${percent}%`}</span>
               </div>
-              {status.stage === "guidance" && (
+              {status.stage === "guidance" && !criteriaClarification && (
                 <p class="mb-3 text-sm text-slate-600">
                   Bevor Bud-E einzelne Schüler bewertet, erstellt und prüft es
                   für jede Testversion eine gemeinsame Lösung. Das verhindert
@@ -1213,7 +1243,7 @@ export default function RoomGradingBatch(
               )}
               {steps.length > 0 && (
                 <p class="mb-2 text-xs text-slate-600" aria-live="polite">
-                  {steps.at(-1)}
+                  {criteriaClarification ? "Pausiert – bitte die Rückfrage beantworten. Es wird gerade nicht bewertet." : steps.at(-1)}
                 </p>
               )}
               <div
@@ -1222,6 +1252,7 @@ export default function RoomGradingBatch(
                 aria-valuemin={0}
                 aria-valuemax={100}
                 aria-valuenow={percent}
+                aria-valuetext={criteriaClarification ? "Pausiert – Antwort der Lehrkraft erforderlich" : undefined}
                 class="h-3 overflow-hidden rounded-full bg-slate-200"
               >
                 <div
@@ -1264,29 +1295,7 @@ export default function RoomGradingBatch(
                     : "Bereit zum Fortsetzen: Nur die noch fehlenden Schritte werden bearbeitet."}
                 </p>
               )}
-              {criteriaClarification && (
-                <div class="mt-3 rounded-xl border border-amber-300 bg-amber-50 p-3 text-sm text-amber-950">
-                  <p class="whitespace-pre-line">{criteriaClarification}</p>
-                  <button
-                    type="button"
-                    class={control + " mt-2"}
-                    onClick={() => {
-                      criteriaInput.current?.scrollIntoView({
-                        block: "center",
-                        behavior: "smooth",
-                      });
-                      criteriaInput.current?.focus({ preventScroll: true });
-                    }}
-                  >
-                    Rückfragen beantworten
-                  </button>
-                  <p class="mt-2 text-xs">
-                    Ergänze deine Antworten im Kriterienfeld. Danach
-                    „Korrekturvorschläge erstellen“ anklicken. Du musst die
-                    Dateien nicht erneut hochladen.
-                  </p>
-                </div>
-              )}
+              {criteriaClarification && <button type="button" class={control + " mt-2"} onClick={focusClarification}>Rückfragen beantworten</button>}
             </div>
           )}
           {steps.length > 0 && (
@@ -1558,6 +1567,7 @@ export default function RoomGradingBatch(
                   <label class="mt-3 flex gap-2 text-sm">
                     <input
                       type="checkbox"
+                      ref={reviewInput}
                       checked={reviewed}
                       disabled={busy}
                       onChange={(event) =>

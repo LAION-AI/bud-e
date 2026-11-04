@@ -138,6 +138,10 @@ async def main():
                 if now - last_save > 55:
                     await checkpoint('laufend')
                     last_save = now
+                question = dialog.get_by_role('region', name='Rückfrage beantworten', exact=True)
+                if await question.count() and await question.is_visible():
+                    await checkpoint('rueckfrage')
+                    raise RuntimeError('Paused safely for a teacher answer; question and draft preserved in checkpoint')
                 alerts = dialog.locator('[role=alert]')
                 if await alerts.count():
                     error = '\n'.join(await alerts.all_inner_texts())

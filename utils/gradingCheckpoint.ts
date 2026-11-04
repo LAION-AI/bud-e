@@ -1,3 +1,4 @@
+import type { GradingClarification } from "./gradingClarification.ts";
 /** Portable, local-only snapshots. Never include credentials or room settings. */
 import type { PageTranscript, SourceDoc } from "./grading.ts";
 import type { GradingSession, GradingStatus } from "./gradingBatch.ts";
@@ -15,6 +16,7 @@ export type GradingCheckpoint = {
   criteria: string;
   feedback: string;
   automatic: boolean;
+  clarification?: GradingClarification;
   groups: Array<
     { student: string; pages: string; note: string; ignored?: boolean }
   >;
@@ -225,7 +227,14 @@ export function parseGradingCheckpoint(text: string): GradingCheckpoint {
       total: Number(item.total),
     };
   }
+  const clarification = root.clarification === undefined ? undefined : record(root.clarification);
+  const pending = clarification ? {
+    question: string(clarification.question, 20000),
+    answer: string(clarification.answer ?? "", 4000),
+  } : undefined;
+  if (pending && !pending.question.trim()) throw new Error("Rückfrage im Zwischenstand ist leer.");
   return {
+    ...(pending ? { clarification: pending } : {}),
     format: "bude-grading",
     version: 1,
     createdAt: string(root.createdAt, 100),

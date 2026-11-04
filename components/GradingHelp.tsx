@@ -138,7 +138,7 @@ export function GradingWalkthrough({ privateRoom, busy, onReturn }: {
       paragraphs: [
         "Schreibe im Feld „Erwartungshorizont / Korrekturkriterien“ die erwarteten Antworten und deine Punktregeln auf. Wichtig sind Punkte je Teilaufgabe und Regeln für teilweise richtige Antworten. Ohne Punktbewertung? Klicke ausdrücklich auf „Ohne Punkte bewerten“.",
         "Beispiel: „Aufgabe 1: je richtige Lücke 1 Punkt. Aufgabe 2: richtiger Rechenansatz 1 Punkt, richtiges Ergebnis mit Einheit 1 Punkt. Keine Note.“ Wenn Lösungen fehlen, kannst du Bud-E erlauben, sie aus den Aufgaben herzuleiten. Diese Lösungen musst du später ebenfalls prüfen.",
-        "Normalerweise laufen alle drei Stufen automatisch nacheinander. Möchtest du die Abschrift vorher selbst prüfen, setze das Häkchen „Prüfpause einlegen“. Fehlende Kriterien können auch im automatischen Ablauf eine Rückfrage auslösen.",
+        "Normalerweise laufen alle drei Stufen automatisch nacheinander. Möchtest du die Abschrift vorher selbst prüfen, setze das Häkchen „Prüfpause einlegen“. Fehlende oder widersprüchliche Kriterien können eine Rückfrage auslösen. Schreibe deine Antwort direkt in das Feld unter der Frage und klicke „Antwort übernehmen und fortsetzen“. Neue Sicherungen enthalten auch die offene Frage und deinen noch nicht abgesendeten Antwortentwurf.",
       ],
     },
     {

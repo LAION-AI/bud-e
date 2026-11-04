@@ -2,6 +2,16 @@
 
 ## Code herunterladen und fremde Korrekturseiten
 
+Rückfragen zu Kriterien besitzen ein eigenes Freitextfeld direkt unter der
+Frage. „Antwort übernehmen und fortsetzen“ ergänzt Frage und Antwort als
+verbindliche, auf die betroffene Aufgabe beschränkte Klärung und setzt fort,
+ohne fertige Abschriften neu anzufordern. Geänderte Kriterien können eine
+erneute Bewertung nötig machen (Kostenhinweis im Dialog). Ein hervorgehobener
+Status zeigt „Bewertung pausiert – deine Antwort fehlt“ statt eines scheinbar
+laufenden Fortschritts. Neue JSON-Sicherungen erhalten offene Frage und
+Antwortentwurf; Import allein startet keine Modellanfrage. Alte v1-Sicherungen
+bleiben lesbar, enthalten aber möglicherweise keine rekonstruierbare Rückfrage.
+
 Normale Chats, Klassenräume und private Räume verwenden denselben Code-Renderer:
 neben Kopieren steht ein Download-Symbol mit Endung (.html, .py, .java usw.).
 Die Datei enthält nur den angezeigten Quellcode, keine Markdown-Begrenzer.
