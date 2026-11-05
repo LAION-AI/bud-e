@@ -11,10 +11,12 @@ import { blockText, cellText } from "../utils/gradingPresentation.ts";
 import { type GradingSession, markRoomWork } from "../utils/gradingBatch.ts";
 import {
   GRADING_CLARIFICATION_POLICY,
+  GRADING_TOTAL_POLICY,
   gradingClarificationQuestions,
   STUDENT_FEEDBACK_INSTRUCTIONS,
 } from "../utils/gradingStudentFeedback.ts";
 import { GradingFailure } from "../utils/gradingProtocol.ts";
+import { buildGradingDocx, markPrompt } from "../utils/grading.ts";
 
 const sample = `# Korrekturvorschläge für alle 2 Schülerarbeiten
 > KI-Vorschläge, keine verbindlichen Bewertungen.
@@ -98,6 +100,35 @@ const session = (): GradingSession => ({
   pages: [{ page: 1, student: "Test", transcript: "Antwort" }],
   papers: [{ student: "Test", pages: [1] }],
 });
+Deno.test("definite totals exclude unreadable items without guessing; rationale stays teacher-only in PDF/Word sheets", async () => {
+  const feedback =
+    `Name: Test\n\n### Aufgabe 1\n\n|Lücke|Dein Eintrag|Rückmeldung|Punkte|\n|---|---|---|---|\n|1|[unleserlich]|nicht gewertet|nicht gewertet|\n\nInsgesamt: 12,5 von 18 Punkten\n\nPrüfhinweis für die Lehrkraft: Lücke 1 und 2 mit je 1 Punkt wegen unlesbarer Handschrift nicht gewertet; 20 minus 2 ergibt 18 gewertete Höchstpunkte.`;
+  const [sheet] = gradingExportSheets(gradingExportBlocks(feedback));
+  assertEquals(sheet.teacherNotes.length, 1);
+  assert(sheet.teacherNotes[0].includes("20 minus 2"));
+  assert(!sheet.blocks.map(blockText).join("\n").includes("20 minus 2"));
+  const word = await docxToText(await buildGradingWord(feedback));
+  assert(word.includes("12,5 von 18 Punkten"));
+  assert(!word.includes("20 minus 2"));
+  assert(!word.includes("Prüfhinweis"));
+  const legacyWord = await docxToText(
+    await buildGradingDocx("Test", [feedback], "de"),
+  );
+  assert(!legacyWord.includes("20 minus 2"));
+  for (const lang of ["de", "en"]) {
+    assert(
+      markPrompt(lang, "Test", "Aufgabe 1: 1 Punkt").includes(
+        GRADING_TOTAL_POLICY,
+      ),
+    );
+  }
+  assert(STUDENT_FEEDBACK_INSTRUCTIONS.includes(GRADING_TOTAL_POLICY));
+  assert(GRADING_TOTAL_POLICY.includes("Zähler UND Nenner"));
+  assert(
+    GRADING_TOTAL_POLICY.includes("eindeutig leere oder fachlich falsche"),
+  );
+  assert(GRADING_TOTAL_POLICY.includes("0 von 0"));
+});
 Deno.test("missing point policy is asked before any model call; semantic model questions stop without retry", async () => {
   let calls = 0;
   await assertRejects(() =>
@@ -130,6 +161,31 @@ Deno.test("missing point policy is asked before any model call; semantic model q
   assert(error instanceof GradingFailure);
   assertEquals(error.code, "criteria_clarification");
   assertEquals(calls, 1);
+});
+Deno.test("draft and independent review both receive the definite-total policy without old open-total instructions", async () => {
+  const prompts: string[] = [];
+  await markRoomWork(
+    session(),
+    "Aufgabe 1: 1 Punkt. Keine Note.",
+    (prompt) => {
+      prompts.push(prompt);
+      return Promise.resolve(
+        "### Aufgabe 1\nDu hast richtig geantwortet.\n\nInsgesamt: 1 von 1 Punkten\n<!-- BUDE_BEWERTUNG_FERTIG -->",
+      );
+    },
+    () => {},
+    new AbortController().signal,
+  );
+  for (const stage of ["BEWERTUNG EINER", "QUALITAETSPRUEFUNG EINER"]) {
+    const prompt = prompts.find((p) => p.startsWith(stage));
+    assert(prompt);
+    assert(prompt.includes(GRADING_TOTAL_POLICY));
+    assert(
+      !prompt.includes("sichere Punkte und offene Punkte getrennt nennen"),
+    );
+    assert(!prompt.includes("Punkte offenlassen"));
+    assert(!prompt.includes("Unleserliches offenlassen"));
+  }
 });
 Deno.test("clarification object wrappers are accepted but ordinary feedback is not a teacher question", () => {
   const question =

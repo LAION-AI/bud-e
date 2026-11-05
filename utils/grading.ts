@@ -29,6 +29,7 @@
  */
 
 import { type Block, buildDocx, markdownToBlocks } from "./docx.ts";
+import { GRADING_TOTAL_POLICY } from "./gradingStudentFeedback.ts";
 
 /* ================================ types ================================ */
 
@@ -282,6 +283,7 @@ Wenn dir die Abschrift an einer Stelle nicht reicht, um zu bewerten, sieh dir
 die Seite noch einmal an - sie liegt dir als Bild bei - und sage in der
 Rückmeldung, worauf du dich stützt.
 
+${GRADING_TOTAL_POLICY}
 Schreibe auf Deutsch, in Markdown. Beginne mit "## ${student}".`
     : `You are marking the paper of ${student}.
 
@@ -307,6 +309,8 @@ At the end:
 Where the transcript is not enough to judge, look at the page again - it is
 attached as an image - and say in the feedback what you based your reading on.
 
+Apply this scoring contract; keep the pupil-facing response in English:
+${GRADING_TOTAL_POLICY}
 Write in Markdown. Start with "## ${student}".`;
 }
 
@@ -375,7 +379,12 @@ export async function buildGradingDocx(
 
   parts.forEach((md, i) => {
     if (i > 0) blocks.push({ kind: "pagebreak" });
-    blocks.push(...markdownToBlocks(md));
+    blocks.push(
+      ...markdownToBlocks(md).filter((block) =>
+        !("text" in block &&
+          /^Prüfhinweise? für die Lehrkraft:/i.test(block.text))
+      ),
+    );
   });
   return await buildDocx(blocks);
 }

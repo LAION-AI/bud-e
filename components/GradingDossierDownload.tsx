@@ -1,4 +1,4 @@
-import { useEffect, useState } from "preact/hooks";
+import { useEffect, useMemo, useRef, useState } from "preact/hooks";
 import type { GradingSession } from "../utils/gradingBatch.ts";
 import {
   buildGradingDossier,
@@ -7,17 +7,81 @@ import {
 import { gradingEvidenceWarnings } from "../utils/gradingEvidence.ts";
 import type { SourceDoc } from "../utils/grading.ts";
 import { gradingOriginalImage } from "../utils/gradingOriginals.ts";
+import {
+  createGradingFileCache,
+  type OriginalRenderer,
+} from "../utils/gradingDownloadCache.ts";
+import {
+  gradingExportBlocks,
+  gradingExportSheets,
+} from "../utils/gradingExports.ts";
 import { GradingInfo } from "./GradingHelp.tsx";
 
 const button =
   "rounded-xl border border-indigo-300 bg-white px-4 py-2 text-sm font-semibold text-indigo-800 disabled:opacity-40";
 export default function GradingDossierDownload(
-  { session, criteria }: { session: GradingSession; criteria: string },
+  { session, criteria, renderOriginal = gradingOriginalImage }: {
+    session: GradingSession;
+    criteria: string;
+    renderOriginal?: OriginalRenderer;
+  },
 ) {
   const [working, setWorking] = useState(false),
     [status, setStatus] = useState(""),
     [error, setError] = useState("");
   const [warnings, setWarnings] = useState<string[]>([]);
+  const [teacherNotes, setTeacherNotes] = useState<string[]>([]);
+  const [preparation, setPreparation] = useState(
+    "Downloads werden im Hintergrund vorbereitet …",
+  );
+  const files = useMemo(
+    () =>
+      createGradingFileCache((pdf, progress) =>
+        buildGradingDossier(session, criteria, pdf, progress, renderOriginal)
+      ),
+    [session, criteria, renderOriginal],
+  );
+  const currentFiles = useRef<typeof files | null>(files);
+  currentFiles.current = files;
+  useEffect(() => {
+    let stopped = false;
+    setPreparation("PDF und Word werden im Hintergrund vorbereitet …");
+    const timer = setTimeout(() => {
+      void (async () => {
+        for (const pdf of [true, false]) {
+          if (stopped) return;
+          try {
+            await files.get(pdf, (message) => {
+              if (!stopped) setPreparation(message);
+            });
+            if (!stopped) {
+              setPreparation(
+                pdf
+                  ? "PDF bereit · Word wird vorbereitet …"
+                  : files.has(true) && files.has(false)
+                  ? "PDF und Word sind zum Download vorbereitet."
+                  : "Die Seiten sind vorbereitet. Sehr große Dateien werden zum Schutz des Browsers beim Download zusammengestellt.",
+              );
+            }
+          } catch {
+            if (!stopped) {
+              setPreparation(
+                "Die Vorbereitung ist noch nicht vollständig. Beim Klick auf Download wird es erneut versucht; deine Korrektur bleibt erhalten.",
+              );
+            }
+            return;
+          }
+          await new Promise((resolve) => setTimeout(resolve, 20));
+        }
+      })();
+    }, 100);
+    return () => {
+      stopped = true;
+      clearTimeout(timer);
+      files.dispose();
+      if (currentFiles.current === files) currentFiles.current = null;
+    };
+  }, [files]);
   const uncertainGroups = session.papers.filter((paper) =>
     !paper.ignored &&
     /unsicher|unbekannt|unleser|im Zweifel|nicht sicher|möglicherweise|ungeklärt|\[\?/i
@@ -27,6 +91,19 @@ export default function GradingDossierDownload(
     let stopped = false;
     void gradingDossierWorks(session, criteria).then((works) => {
       if (!stopped) {
+        setTeacherNotes(
+          works.flatMap((work) =>
+            work.report
+              ? gradingExportSheets(gradingExportBlocks(work.report)).flatMap((
+                sheet,
+              ) =>
+                sheet.teacherNotes.filter((note) =>
+                  /^Prüfhinweise? für die Lehrkraft:/i.test(note)
+                ).map((note) => `${work.id} · ${work.paper.student}: ${note}`)
+              )
+              : []
+          ),
+        );
         setWarnings(
           works.flatMap((work) =>
             work.report
@@ -48,12 +125,10 @@ export default function GradingDossierDownload(
     setError("");
     setStatus("Seitenzuordnung wird geprüft …");
     try {
-      const bytes = await buildGradingDossier(
-        session,
-        criteria,
-        pdf,
-        setStatus,
-      );
+      // Validate even a prepared file; never hand out mismatched/stale reports.
+      await gradingDossierWorks(session, criteria);
+      const bytes = await files.get(pdf, setStatus);
+      if (currentFiles.current !== files) return;
       const url = URL.createObjectURL(
         new Blob([bytes], {
           type: pdf
@@ -72,13 +147,14 @@ export default function GradingDossierDownload(
         "Feedback mit Originalen heruntergeladen. Die Datei enthält alle Arbeiten – gib jedem Schüler nur seinen eigenen Teil.",
       );
     } catch (cause) {
+      if (currentFiles.current !== files) return;
       setError(
         (cause instanceof Error ? cause.message : "Download fehlgeschlagen.") +
           " Deine Ergebnisse bleiben erhalten. Du kannst den Download erneut versuchen oder zuerst den Zwischenstand sichern.",
       );
       setStatus("");
     } finally {
-      setWorking(false);
+      if (currentFiles.current) setWorking(false);
     }
   }
   return (
@@ -117,10 +193,35 @@ export default function GradingDossierDownload(
           Feedback mit Originalen als Word herunterladen
         </button>
       </div>
+      <p
+        role="status"
+        aria-label="Download-Vorbereitung"
+        class="mt-2 text-sm text-indigo-800"
+      >
+        {preparation}
+      </p>
       {status && (
         <p role="status" class="mt-2 text-sm text-indigo-800">{status}</p>
       )}
       {error && <p role="alert" class="mt-2 text-sm text-red-800">{error}</p>}
+      {teacherNotes.length > 0 && (
+        <details
+          class="mt-3 rounded-xl border border-amber-300 bg-amber-50 p-3 text-sm"
+          aria-label="Bewertungshinweise für die Lehrkraft"
+        >
+          <summary class="cursor-pointer font-semibold">
+            Hinweise zur Punktvergabe · nur für dich als Lehrkraft
+          </summary>
+          <p class="mt-2">
+            Nicht lesbare Teile werden nicht gewertet und verringern die
+            erreichbare Punktzahl. Prüfe diese Entscheidungen am Original. Diese
+            Hinweise stehen nicht auf dem Schülerblatt.
+          </p>
+          <ul class="mt-2 list-disc space-y-2 pl-5">
+            {teacherNotes.map((note, at) => <li key={at}>{note}</li>)}
+          </ul>
+        </details>
+      )}
       <details
         class="mt-3 rounded-xl border border-slate-200 bg-white p-3 text-sm"
         aria-label="Übersicht der Seitenzuordnung"
@@ -200,11 +301,24 @@ export default function GradingDossierDownload(
   );
 }
 
-export function GradingOriginalPreview({ source }: { source: SourceDoc }) {
+export function GradingOriginalPreview(
+  { source, renderOriginal = gradingOriginalImage }: {
+    source: SourceDoc;
+    renderOriginal?: OriginalRenderer;
+  },
+) {
   const [open, setOpen] = useState(false),
     [image, setImage] = useState(""),
     [error, setError] = useState(""),
     [loading, setLoading] = useState(false);
+  const currentSource = useRef(source.content);
+  currentSource.current = source.content;
+  useEffect(() => {
+    setOpen(false);
+    setImage("");
+    setError("");
+    setLoading(false);
+  }, [source.content]);
   async function show() {
     if (open) {
       setOpen(false);
@@ -215,7 +329,8 @@ export function GradingOriginalPreview({ source }: { source: SourceDoc }) {
     setLoading(true);
     setError("");
     try {
-      setImage((await gradingOriginalImage(source)).src);
+      const rendered = await renderOriginal(source);
+      if (currentSource.current === source.content) setImage(rendered.src);
     } catch (cause) {
       setError(
         cause instanceof Error

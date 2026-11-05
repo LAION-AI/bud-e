@@ -1,6 +1,7 @@
 import { answerGradingClarification, MAX_GRADING_ANSWER } from "../utils/gradingClarification.ts";
 import { gradingSelectionSignature } from "../utils/gradingSelection.ts";
 import { useEffect, useRef, useState } from "preact/hooks";
+import { createGradingOriginalCache } from "../utils/gradingDownloadCache.ts";
 import ClassroomCodeContent from "./ClassroomCodeContent.tsx";
 import GradingBudgetPanel from "./GradingBudgetPanel.tsx";
 import { GradingInfo, GradingWalkthrough } from "./GradingHelp.tsx";
@@ -199,6 +200,13 @@ export default function RoomGradingBatch(
   const controller = useRef<AbortController | null>(null),
     disposed = useRef(false);
   const workRef = useRef<GradingSession | null>(null);
+  const originalsRef = useRef<ReturnType<typeof createGradingOriginalCache>>();
+  const originals = originalsRef.current ??= createGradingOriginalCache();
+  useEffect(() => {
+    // Only split, single-page sources. OCR may rotate/replace a source later;
+    // warm() compares actual content, never a reused page number.
+    if (session?.prepared) void originals.warm(session.sources);
+  }, [session]);
   const [lastAction, setLastAction] = useState<"transcribe" | "mark">(
     "transcribe",
   );
@@ -407,6 +415,7 @@ export default function RoomGradingBatch(
   }
   useEffect(() => () => {
     disposed.current = true;
+    originals.dispose();
     controller.current?.abort();
     onBusyChange(false);
   }, []);
@@ -1232,6 +1241,7 @@ export default function RoomGradingBatch(
               ref={progressRef}
               class="my-4 scroll-mt-36 rounded-xl bg-slate-50 p-4"
             >
+              {session?.prepared && <p class="mb-2 text-xs text-slate-600">Die Originalseiten für PDF und Word werden bereits nebenbei auf deinem Gerät vorbereitet – ohne zusätzliche KI-Kosten.</p>}
               <div class="mb-2 flex justify-between text-sm font-semibold">
                 <span>
                   {criteriaClarification
@@ -1363,6 +1373,7 @@ export default function RoomGradingBatch(
                       </p>
                       {session.sources.find((s) => s.index === page.page) && (
                         <GradingOriginalPreview
+                          renderOriginal={originals.render}
                           source={session.sources.find((s) =>
                             s.index === page.page
                           )!}
@@ -1625,6 +1636,7 @@ export default function RoomGradingBatch(
                 <GradingDossierDownload
                   session={session}
                   criteria={joinedCriteria()}
+                  renderOriginal={originals.render}
                 />
               )}
               <details class="my-4 rounded-xl border border-slate-200 bg-white p-3">

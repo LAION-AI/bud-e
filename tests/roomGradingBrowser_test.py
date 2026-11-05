@@ -40,6 +40,8 @@ with sync_playwright() as p:
         def proxy(route):
             request=route.request
             url=request.url.replace(origin,backend,1)
+            if not REAL and '/api/classroom' in request.url and 'action=public' in request.url:
+                route.fulfill(json={'exists':True,'active':True,'expiresAt':9999999999999,'enabled':{'chat':True}});return
             if request.method in ['POST','PUT'] and '/api/personal' in request.url:
                 body=request.post_data or ''
                 assert KEY not in body and PASSWORD not in body and 'Die Erde ist eine Scheibe' not in body,'Private plaintext sent to Buddy'
@@ -53,6 +55,9 @@ with sync_playwright() as p:
             response=route.fetch(url=url,headers=headers,timeout=480000)
             route.fulfill(response=response)
         context.route(origin+'/**',proxy)
+        if BATCH:
+            # Block before warmup, not after cached downloads are already ready.
+            context.route('**/pdfjs/5.4.624/build/pdf.min.mjs*',lambda route:route.abort('internetdisconnected'))
         context.on('page',lambda page:page.on('pageerror',lambda error:errors.append(str(error))))
         if not REAL:
             def provider(route):
@@ -173,7 +178,6 @@ with sync_playwright() as p:
         # No transcription pages. A failed render must be recoverable.
         if BATCH:
             failed_asset='**/pdfjs/5.4.624/build/pdf.min.mjs*'
-            page.context.route(failed_asset,lambda route:route.abort('internetdisconnected'))
             dialog.get_by_role('button',name='Feedback mit Originalen als PDF herunterladen',exact=True).click()
             expect(dialog.get_by_role('alert')).to_contain_text('Deine Ergebnisse bleiben erhalten',timeout=30000)
             page.context.unroute(failed_asset)

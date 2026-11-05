@@ -188,8 +188,15 @@ export async function buildGradingDossier(
   criteria: string,
   pdf: boolean,
   progress: (message: string) => void,
+  render: (source: SourceDoc) => Promise<GradingPageImage> =
+    gradingOriginalImage,
 ): Promise<Uint8Array> {
-  const sheets = await gradingDossierSheets(session, criteria, progress);
+  const sheets = await gradingDossierSheets(
+    session,
+    criteria,
+    progress,
+    render,
+  );
   progress(`${pdf ? "PDF" : "Word-Datei"} wird zusammengestellt …`);
   return pdf
     ? buildStudentGradingPdf(sheets, await loadGradingFonts())

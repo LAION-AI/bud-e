@@ -12,6 +12,24 @@ manuell bleiben Abschrift- und Beilagenbestätigung erforderlich. Fehlende
 Bestätigungen werden unmittelbar am Bewertungsknopf erklärt. Gedruckte Punkte
 können ausdrücklich per Zusatzknopf gewählt werden; sie werden nicht erfunden.
 
+Die Originalbilder für die Downloads werden nach der Seitenaufteilung bereits
+während der Korrektur lokal im Hintergrund vorbereitet (eine Seite gleichzeitig,
+mit UI-Pausen). PDF, Word und Vorschau teilen denselben inhaltsgebundenen Cache;
+gedrehte oder ersetzte Seiten werden neu gerendert. Bei fertigem Feedback werden
+beide Dateien vorab zusammengestellt. Die Anzeige meldet den Vorbereitungsstand.
+Bild- und Dateicache sind je auf 64 MiB begrenzt und werden beim Schließen
+verworfen; keine neuen KI-Aufrufe, keine Speicherung auf dem Server. Fehler
+bleiben erneut versuchbar; geänderte Ergebnisse verwerfen vorbereitete Dateien.
+
+Neue Schülerrückmeldungen nennen genau eine Gesamtpunktzahl. Wirklich unlesbare
+Teilaufgaben werden weder als falsch noch als richtig geraten, sondern aus
+erreichten und erreichbaren Punkten ausgeschlossen (z. B. 12,5 von 18 statt
+20 möglichen Punkten plus zwei offenen Punkten). Leere/falsche Antworten bleiben
+normal bewertet. Der Modellprompt verlangt einen separaten Absatz
+„Prüfhinweis für die Lehrkraft:“ mit den ausgeschlossenen Teilen; die UI zeigt
+ihn separat, PDF/Word lassen ihn weg. Ausdrückliche Lehrkraftregeln gehen vor.
+Bestehende gespeicherte Bewertungen werden nicht still umgerechnet.
+
 Standard-Download der Korrektur ist „Feedback mit Originalen“ (PDF/DOCX):
 pro Arbeit zuerst das gesamte Feedback, danach sämtliche Originalseiten in
 bestätigter Lesereihenfolge. Namen, Arbeitsnummer und Original-IDs verbinden
