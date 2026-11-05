@@ -2,6 +2,7 @@ import { assertEquals } from "$std/assert/mod.ts";
 import {
   DERIVE_SOLUTIONS_POLICY,
   gradingCriteriaQuestions,
+  PRINTED_POINTS_POLICY,
 } from "../utils/gradingCriteria.ts";
 
 Deno.test("missing teacher policy yields targeted questions", () => {
@@ -25,6 +26,12 @@ Deno.test("explicit points, original rubric references and no-points are accepte
       "No points, feedback only.",
       "Maximum 10 points.",
       "Pro Lücke einen Punkt, je Rechnung zwei Punkte.",
+      "Punkte wie auf dem Test. Rechtschreibung nicht bewerten.",
+      "Nutze die aufgedruckten Punktzahlen und bewerte freundlich.",
+      "Die Höchstpunkte stehen auf dem Arbeitsblatt.",
+      "Bewerte nach dem Punkteschlüssel in der Klassenarbeit.",
+      "Nimm die angegebenen Punkte; sinngemäß Richtige zählen.",
+      PRINTED_POINTS_POLICY,
     ]
   ) assertEquals(gradingCriteriaQuestions(criteria), [], criteria);
 });

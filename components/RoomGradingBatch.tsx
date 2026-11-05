@@ -31,6 +31,7 @@ import { GRADING_PARALLEL, GradingFailure } from "../utils/gradingProtocol.ts";
 import {
   DERIVE_SOLUTIONS_POLICY,
   gradingCriteriaQuestions,
+  PRINTED_POINTS_POLICY,
 } from "../utils/gradingCriteria.ts";
 import {
   type GradingCheckpoint,
@@ -444,9 +445,11 @@ export default function RoomGradingBatch(
     setErrorCode("");
     const questions = gradingCriteriaQuestions(resolvedCriteria ?? criteria);
     if ((mark || automatic) && questions.length) {
-      setError(
-        "Vor der Bewertung bitte klären: " + questions.join(" "),
-      );
+      setError("");
+      setLastAction(mark ? "mark" : "transcribe");
+      setCriteriaClarification(questions.join("\n\n"));
+      setClarificationAnswer("");
+      setClarificationError("");
       return;
     }
     runInFlight.current = true;
@@ -851,6 +854,11 @@ export default function RoomGradingBatch(
                 richten sich freundlich direkt an die Schüler.
               </p>
               <div class="mt-3 flex flex-wrap gap-2">
+                <button type="button" class={control}
+                  disabled={busy || criteria.includes(PRINTED_POINTS_POLICY)}
+                  onClick={() => setCriteria(criteria.trim() + "\n\n" + PRINTED_POINTS_POLICY)}>
+                  Punkte vom Aufgabenblatt übernehmen
+                </button>
                 <button
                   type="button"
                   class={control}
@@ -895,9 +903,11 @@ export default function RoomGradingBatch(
                     ))}
                   </ul>
                   <p class="mt-2 text-xs">
-                    Ergänze deine Antworten im Feld oben. Abschrift und
-                    Zuordnung sind auch vorher möglich: Aktiviere dafür unten
-                    die Prüfpause.
+                    Du musst keine Prüfpause aktivieren. Ergänze die Punktregeln
+                    oben oder klicke auf Start: Dann kannst du die Rückfrage
+                    direkt beantworten. Mit „Punkte vom Aufgabenblatt übernehmen“
+                    verwendest du die aufgedruckten Punkte; fehlen sie dort,
+                    fragt Bud-E nach.
                   </p>
                 </div>
               )}
@@ -950,8 +960,7 @@ export default function RoomGradingBatch(
               <button
                 type="button"
                 class={primary}
-                disabled={busy || checkpointBusy || !sources.length ||
-                  (automatic && criteriaQuestions.length > 0)}
+                disabled={busy || checkpointBusy || !sources.length}
                 onClick={() => void run(false)}
               >
                 {session
@@ -1197,16 +1206,20 @@ export default function RoomGradingBatch(
               </label>
               <p class="mt-2 text-xs text-slate-700">Du kannst ganz normal in eigenen Worten antworten. Deine Antwort wird zusammen mit der Frage dem Bewertungsmaßstab hinzugefügt. Du musst nicht den gesamten Auftrag neu schreiben.</p>
               {clarificationError && <p role="alert" class="mt-2 text-sm font-semibold text-red-800">{clarificationError}</p>}
-              {(!automatic && !reviewed || selectionPending) && <p class="mt-2 text-sm text-amber-950">Im manuellen Modus bestätige außerdem die Abschrift und die Seitenauswahl.
+              {criteriaQuestions.length > 0 && <div class="mt-3 flex flex-wrap gap-2">
+                <button type="button" class={control} disabled={busy} onClick={() => setClarificationAnswer(PRINTED_POINTS_POLICY)}>Antwort einsetzen: Punkte vom Aufgabenblatt</button>
+                <button type="button" class={control} disabled={busy} onClick={() => setClarificationAnswer("Leite die fachlich richtigen Lösungen aus den Aufgaben ab. Ohne Punkte bewerten. Nur fachliche Rückmeldung, keine Note.")}>Antwort einsetzen: ohne Punkte</button>
+              </div>}
+              {(ready && !automatic && !reviewed || selectionPending) && <p class="mt-2 text-sm text-amber-950">Im manuellen Modus bestätige außerdem die Abschrift und die Seitenauswahl.
                 <button type="button" class="ml-2 underline" onClick={() => { const target = selectionPending ? selectionQuestion.current : reviewInput.current; target?.scrollIntoView({ block: "center" }); target?.focus(); }}>Zur Seitenprüfung</button>
               </p>}
               <div class="mt-3 flex flex-wrap gap-2">
-                <button type="button" class={primary} disabled={busy || checkpointBusy || !clarificationAnswer.trim() || selectionPending || (!automatic && !reviewed)} onClick={() => {
+                <button type="button" class={primary} disabled={busy || checkpointBusy || !clarificationAnswer.trim() || selectionPending || (ready && !automatic && !reviewed)} onClick={() => {
                   try {
                     const resolved = answerGradingClarification(criteria, criteriaClarification, clarificationAnswer);
                     setCriteria(resolved);
                     setClarificationError("");
-                    void run(true, false, resolved);
+                    void run(ready, false, resolved);
                   } catch (cause) { setClarificationError(cause instanceof Error ? cause.message : "Antwort konnte nicht übernommen werden."); }
                 }}>Antwort übernehmen und fortsetzen</button>
                 <button type="button" class={control} disabled={checkpointBusy} onClick={exportCheckpoint}>Frage und Zwischenstand sichern</button>
@@ -1570,7 +1583,7 @@ export default function RoomGradingBatch(
                       />
                     </label>
                   </details>
-                  <label class="mt-3 flex gap-2 text-sm">
+                  <label hidden={automatic} class={automatic ? "hidden" : "mt-3 flex gap-2 text-sm"}>
                     <input
                       type="checkbox"
                       ref={reviewInput}
@@ -1583,13 +1596,20 @@ export default function RoomGradingBatch(
                   <button
                     type="button"
                     class={primary + " mt-3"}
-                    disabled={busy || criteriaQuestions.length > 0 ||
+                    disabled={busy || checkpointBusy ||
                       (!reviewed && !automatic) || selectionPending ||
                       groups.every((g) => g.ignored)}
                     onClick={() => void run(true)}
                   >
                     Korrekturvorschläge erstellen
                   </button>
+                  {!busy && <div class="mt-2 text-sm text-slate-700" role="status" aria-label="Hinweis zum Start der Bewertung">
+                    {!automatic && !reviewed && <p>Bitte setze das Bestätigungshäkchen direkt über dem Knopf: „Ich habe Abschrift und Seitenzuordnung geprüft.“</p>}
+                    {selectionPending && <p>Bestätige außerdem, welche Beilagen ausgelassen werden sollen. <button type="button" class="underline" onClick={() => { selectionQuestion.current?.scrollIntoView({ block: "center" }); selectionQuestion.current?.focus(); }}>Zur offenen Seitenauswahl</button></p>}
+                    {groups.every((g) => g.ignored) && <p>Alle Seiten sind als „nicht bewerten“ markiert. Nimm unter „Zuordnung und Reihenfolge prüfen“ mindestens eine Arbeit wieder auf.</p>}
+                    {criteriaQuestions.length > 0 && <p>Die Punktvergabe ist noch offen. Beim Klick auf „Korrekturvorschläge erstellen“ kannst du direkt antworten; deine fertigen Abschriften bleiben erhalten.</p>}
+                    {automatic && !criteriaQuestions.length && !groups.every((g) => g.ignored) && <p>Keine Prüfpause aktiv: Du kannst ohne zusätzliches Bestätigungshäkchen fortsetzen.</p>}
+                  </div>}
                 </div>
               )}
             </div>

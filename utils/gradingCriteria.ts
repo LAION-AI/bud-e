@@ -13,9 +13,16 @@ export function gradingCriteriaQuestions(criteria: string): string[] {
   const numericPoints =
     /\d\s*(?:[.,]\d+\s*)?(?:punkte?|P\.?\b|BE\b|points?\b)|(?:punkte?|bepunktung|points?)\s*(?:je\s+\w+\s*)?[:=]?\s*\d|(?:je|jeweils|pro)\s*\d+[^.\n]{0,40}punkt/i
       .test(text);
-  const referencedPoints =
-    /(?:punkte|bepunktung|bewertungsraster)[^.\n]{0,100}(?:original|aufgabenblatt|vorlage|erwartungshorizont|rubrik)|(?:original|aufgabenblatt|vorlage)[^.\n]{0,100}(?:punkte|bepunktung)/i
-      .test(text);
+  // This only recognizes a reference, not the correctness of its rubric.
+  // Teachers commonly say "auf dem Test" or "aufgedruckte Punktzahlen".
+  const pointTerm =
+    "(?:punkte?(?:zahl(?:en)?|schlüssel)?|höchstpunkte|rohpunkt(?:e|zahl)|bepunktung|bewertungsraster)";
+  const sourceTerm =
+    "(?:original|aufgabenblatt|arbeitsblatt|aufgabentext|vorlage|erwartungshorizont|rubrik|klassenarbeit|klausur|test|blatt|scan|pdf|aufgedruckt|gedruckt|angegeben|vorgegeben)";
+  const referencedPoints = new RegExp(
+    `${pointTerm}[^.\\n]{0,120}${sourceTerm}|${sourceTerm}[^.\\n]{0,120}${pointTerm}`,
+    "i",
+  ).test(text);
   const writtenPoints =
     /(?:ein(?:en)?|zwei|drei|vier|fünf|sechs|sieben|acht|neun|zehn|halb(?:en)?)\s+(?:punkte?|BE\b)|(?:one|two|three|four|five|half)\s+points?/i
       .test(text);
@@ -26,3 +33,6 @@ export function gradingCriteriaQuestions(criteria: string): string[] {
 
 export const DERIVE_SOLUTIONS_POLICY =
   "Die fachlich richtigen Lösungen dürfen aus dem gedruckten Aufgabentext abgeleitet werden. Schülerantworten sind keine Musterlösung. Punkte und Teilpunkte ausschließlich nach meinen ausdrücklichen Vorgaben; fehlende oder widersprüchliche Regeln zuerst gezielt erfragen, nicht selbst festlegen.";
+
+export const PRINTED_POINTS_POLICY =
+  "Verwende die aufgedruckten Punkte je (Teil-)Aufgabe im Original. Leite die fachlich richtigen Lösungen aus den Aufgaben ab. Wenn Punkte oder nötige Bewertungsregeln fehlen oder widersprüchlich sind, frage vor der Bewertung nach; nicht selbst erfinden. Ohne Notenschlüssel keine Note.";

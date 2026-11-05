@@ -116,7 +116,7 @@ with sync_playwright() as p:
         dialog.get_by_label('Arbeiten hochladen',exact=True).set_input_files(fixture)
         pause=dialog.get_by_role('checkbox',name='Prüfpause einlegen',exact=False)
         expect(pause).not_to_be_checked()
-        expect(dialog.get_by_role('button',name='Alle drei Stufen starten')).to_be_disabled()
+        expect(dialog.get_by_role('button',name='Alle drei Stufen starten')).to_be_enabled()
         criteria=dialog.get_by_label('Erwartungshorizont / Korrekturkriterien')
         criteria.fill('Richtig ist 7 + 5 = 12; die Erde ist annähernd kugelförmig. Gib höchstens 100 Wörter konkrete freundliche Rückmeldung je Schüler zu beiden Aufgaben. Keine Punkte und keine Note. Kennzeichne unsichere Lesestellen.')
         if not AUTO:pause.check()

@@ -2,6 +2,16 @@
 
 ## Code herunterladen und fremde Korrekturseiten
 
+Start/Fortsetzen der Korrektur wird nicht mehr durch die einfache Texterkennung
+der Punktregeln ausgegraut. Formulierungen wie „Punkte auf dem Test“ oder
+„aufgedruckte Punktzahlen“ werden erkannt. Fehlt eine Regel, führt der Start
+zur sichtbaren Rückfrage mit Antwortfeld/Einsetzhilfe, ohne vorher Modellkosten
+zu verursachen. Die Antwort setzt am richtigen Schritt fort, auch vor der
+ersten Abschrift oder nach Sicherungsimport. Automatik braucht kein Prüf-Häkchen;
+manuell bleiben Abschrift- und Beilagenbestätigung erforderlich. Fehlende
+Bestätigungen werden unmittelbar am Bewertungsknopf erklärt. Gedruckte Punkte
+können ausdrücklich per Zusatzknopf gewählt werden; sie werden nicht erfunden.
+
 Standard-Download der Korrektur ist „Feedback mit Originalen“ (PDF/DOCX):
 pro Arbeit zuerst das gesamte Feedback, danach sämtliche Originalseiten in
 bestätigter Lesereihenfolge. Namen, Arbeitsnummer und Original-IDs verbinden

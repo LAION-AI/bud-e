@@ -84,7 +84,7 @@ with sync_playwright() as p:
     expect(dialog.get_by_text('Zwischenstand geladen:',exact=False)).to_be_visible()
     assert state['calls']==before,'Import started an unwanted paid call'
     state['fault']='criteria'
-    dialog.get_by_role('checkbox',name='Ich habe Abschrift und Seitenzuordnung geprüft.').check()
+    expect(dialog.get_by_role('checkbox',name='Ich habe Abschrift und Seitenzuordnung geprüft.')).not_to_be_visible()
     dialog.get_by_role('button',name='Korrekturvorschläge erstellen',exact=True).click()
     expect(dialog.get_by_text('Rückfrage – bitte ergänze den Bewertungsmaßstab',exact=True)).to_be_visible(timeout=30000)
     dialog.get_by_role('button',name='Rückfragen beantworten',exact=True).click()

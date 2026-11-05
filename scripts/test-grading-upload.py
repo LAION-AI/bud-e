@@ -120,6 +120,7 @@ async def main():
         started = time.monotonic()
         try:
             review = dialog.get_by_role('checkbox', name='Ich habe Abschrift und Seitenzuordnung geprüft.', exact=True)
+            mark_button = dialog.get_by_role('button',name='Korrekturvorschläge erstellen',exact=True)
             already_finished=await dialog.get_by_role('heading',name=re.compile('Korrekturvorschläge fertig')).count()
             pending_question=dialog.get_by_role('region',name='Rückfrage beantworten',exact=True)
             if args.answer:
@@ -132,7 +133,7 @@ async def main():
                 started_mark=True
             elif already_finished:
                 pass
-            elif args.automatic and await review.count():
+            elif args.automatic and await mark_button.count():
                 await dialog.get_by_role('button',name='Korrekturvorschläge erstellen',exact=True).click()
                 started_mark=True
             elif not args.recheck_selection and not await review.count():
@@ -194,7 +195,7 @@ async def main():
                     await review.check()
                     await dialog.get_by_role('button', name='Korrekturvorschläge erstellen', exact=True).click()
                     started_mark = True
-                elif args.automatic and args.recheck_selection and not started_mark and await review.count() and await review.is_enabled():
+                elif args.automatic and args.recheck_selection and not started_mark and await mark_button.count() and await mark_button.is_enabled():
                     await dialog.get_by_role('button', name='Korrekturvorschläge erstellen', exact=True).click()
                     started_mark = True
             else:
