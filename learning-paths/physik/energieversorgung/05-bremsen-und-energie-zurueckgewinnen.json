@@ -1,0 +1,222 @@
+{
+  "key": "phys-rekuperation",
+  "title": {
+    "de": "Bremsen und dabei Energie zurückgewinnen?",
+    "en": "Can braking recover energy?"
+  },
+  "summary": {
+    "de": "Entdecke, warum ein E-Bus beim Bremsen laden kann und trotzdem Energie braucht.",
+    "en": "Discover why an electric bus can charge while braking and still needs energy."
+  },
+  "icon": "🚌",
+  "accent": "sky",
+  "minutes": 15,
+  "screens": [
+    {
+      "key": "bremsen",
+      "title": {
+        "de": "Wo bleibt das Tempo?",
+        "en": "Where does the motion go?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Warum werden Fahrradbremsen warm, obwohl du gerade weniger schnell wirst? Ein fahrendes Rad besitzt Bewegungsenergie. Beim Bremsen nimmt diese Energie ab. Sie verschwindet aber nicht. Reibung zwischen Bremsbelag und Bremsscheibe erhöht vor allem deren innere Energie: Die Bauteile werden wärmer.",
+            "en": "Why do bicycle brakes warm up while you slow down? A moving bicycle has kinetic energy. Braking reduces that energy, but does not destroy it. Friction between brake pads and a disc mainly increases their internal energy: the parts become warmer."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Auch Reifen, Straße und Luft erhalten Energie. Wenn die Bremse danach abkühlt, gibt sie Energie an die Umgebung ab. Mit dieser verteilten Wärme lässt sich das Rad nicht einfach wieder beschleunigen. Energie bleibt erhalten, doch nicht jede Form ist gleich gut für einen bestimmten Zweck nutzbar. Unser Wunsch beim Bus wäre deshalb: Einen Teil der Bewegungsenergie so speichern, dass er beim nächsten Anfahren hilft.",
+            "en": "Tyres, the road and air receive energy too. As the brake cools afterwards, it transfers energy to its surroundings. This spread-out warmth cannot simply speed the bicycle up again. Energy is conserved, but different forms are not equally useful for a particular purpose. For a bus, we would therefore like to store some of the energy of motion in a form that helps it start again."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Zeichne zwei Pfeile vom fahrenden Rad zu den Orten, an denen beim Bremsen Energie ankommt.",
+            "en": "Draw two arrows from the moving bicycle to places that receive energy during braking."
+          }
+        }
+      ]
+    },
+    {
+      "key": "generator",
+      "title": {
+        "de": "Der Motor bekommt eine zweite Aufgabe",
+        "en": "The motor gets a second job"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Wie kann ein Elektrobus beim Bremsen seinen Akku laden? Seine elektrische Maschine kann nicht nur als Motor arbeiten. Beim Antrieb überträgt sie elektrische Energie in Bewegung. Beim geeigneten Bremsbetrieb treiben die rollenden Räder die Maschine an. Sie arbeitet jetzt als Generator und liefert elektrische Energie.",
+            "en": "How can an electric bus charge its battery while braking? Its electrical machine can do more than act as a motor. During propulsion it turns electrical energy into motion. During suitable braking, the rolling wheels drive the machine. It now acts as a generator and supplies electrical energy."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Die Elektronik leitet einen Teil davon zum Akku. Dort nimmt die chemisch gespeicherte Energie zu. Diese Rückgewinnung heißt Rekuperation. Der Generator bremst die Räder dabei: Seine Gegenwirkung entzieht der Bewegung Energie. Er liefert sie also nicht kostenlos. Die Räder müssen dafür auch nicht rückwärts laufen. Derselbe Vorwärtslauf kann den Motor antreiben oder beim Generatorbetrieb langsamer werden.",
+            "en": "Electronics directs some of this energy to the battery, increasing its chemical energy store. This recovery is called regenerative braking. The generator brakes the wheels: its opposing effect takes energy out of the motion. It therefore does not supply free energy. The wheels do not have to turn backwards either. The same forward rotation can be powered by the motor or slow down while driving the generator."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Beschreibe die Energiekette vom rollenden Bus bis zum wieder stärker geladenen Akku.",
+            "en": "Describe the energy chain from the moving bus to the battery with more stored energy."
+          }
+        }
+      ]
+    },
+    {
+      "key": "grenzen",
+      "title": {
+        "de": "Warum braucht der Bus trotzdem Bremsen?",
+        "en": "Why does the bus still need brakes?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Kann ein voller Akku beliebig viel Bremsenergie aufnehmen? Nein. Sein Ladezustand und seine Temperatur begrenzen, wie viel er aufnehmen kann. Auch die elektrische Maschine und ihre Elektronik können nur eine begrenzte Leistung verarbeiten. Leistung bedeutet hier: übertragene Energie pro Zeit.",
+            "en": "Can a full battery accept unlimited braking energy? No. Its state of charge and temperature limit what it can accept. The electrical machine and its electronics also handle only a limited power. Power here means energy transferred per unit of time."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Bei kräftigem Bremsen oder ungünstigen Bedingungen müssen Reibungsbremsen mithelfen. Außerdem wird nicht die ganze Bewegungsenergie zurückgewonnen: Reifen und Luft erhalten weiterhin Energie, und elektrische Bauteile werden warm. Wie viel zurückkommt, hängt deshalb von Fahrzeug, Strecke und Fahrt ab. Eine einzige Prozentzahl für alle Fahrten wäre irreführend. Regeneratives Bremsen ist eine Ergänzung des Bremssystems, keine Einladung, Bremsversuche im Verkehr zu machen.",
+            "en": "Friction brakes must help during strong braking or unsuitable conditions. Not all the kinetic energy is recovered either: tyres and air still receive energy, and electrical parts warm up. The amount recovered therefore depends on the vehicle, route and journey. One percentage for every journey would be misleading. Regenerative braking is part of a braking system, not a reason to try braking experiments in traffic."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Warum kann eine kurze starke Bremsung andere Anforderungen stellen als eine lange sanfte mit derselben abgegebenen Energie?",
+            "en": "Why can a short, hard stop place different demands on a system than a long, gentle one releasing the same energy?"
+          }
+        }
+      ]
+    },
+    {
+      "key": "fahrt",
+      "title": {
+        "de": "Weniger bremsen oder mehr zurückgewinnen?",
+        "en": "Brake less or recover more?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Wäre ständiges Beschleunigen und Rekuperieren eine clevere Lademethode? Stell dir zwei Busfahrten über dieselbe Strecke vor. Ein Bus fährt möglichst gleichmäßig. Der andere beschleunigt immer wieder und bremst stark. Beim zweiten wird öfter Energie in Bewegung und wieder zurück umgewandelt.",
+            "en": "Would repeated acceleration and regeneration be a clever charging method? Imagine two bus journeys along the same route. One bus travels as steadily as possible. The other repeatedly speeds up and brakes hard. The second converts energy into motion and back again more often."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Bei jeder Umwandlung wird ein Teil der Energie an die Umgebung abgegeben. Rückgewinnung macht diese zusätzlichen Umwege nicht verlustfrei. Sie hilft besonders dann, wenn ohnehin gebremst werden muss. Bergab kann außerdem Lageenergie von Bus und Erde zum Laden beitragen. Bergauf musste diese Energie zuvor bereitgestellt werden. Der interessante Trick ist also nicht Energieerzeugung, sondern ein zweiter Nutzen für Energie, die sonst überwiegend als Wärme verteilt würde.",
+            "en": "Each conversion transfers some energy to the surroundings. Recovery does not make these extra conversions lossless. It is especially useful when slowing down is necessary anyway. Downhill, gravitational potential energy of the bus and Earth can also help charge the battery. Energy had to be supplied earlier to climb that hill. The clever feature is therefore not creating energy, but getting a second use from energy that would otherwise mostly become dispersed warmth."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Bewerte den Werbesatz: „Je öfter du bremst, desto weniger Energie brauchst du.“ Welche Bedingung fehlt?",
+            "en": "Evaluate the slogan: “The more often you brake, the less energy you need.” What condition is missing?"
+          }
+        },
+        {
+          "kind": "sources",
+          "items": [
+            {
+              "label": {
+                "de": "U.S. Department of Energy: How Hybrids Work",
+                "en": "U.S. Department of Energy: How Hybrids Work"
+              },
+              "url": "https://fueleconomy.gov/feg/hybridtech.shtml"
+            },
+            {
+              "label": {
+                "de": "U.S. Department of Energy: Vehicle Energy Flows",
+                "en": "U.S. Department of Energy: Vehicle Energy Flows"
+              },
+              "url": "https://www.energy.gov/cmei/vehicles/articles/fotw-1360-sept-16-2024-typical-ev-87-91-efficient-compared-30-conventional"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "kind": "cloze",
+      "title": {
+        "de": "1. Lückentext",
+        "en": "1. Fill in the blanks"
+      },
+      "intro": {
+        "de": "Ergänze passende Begriffe aus dem Pfad.",
+        "en": "Complete the terms from this path."
+      },
+      "text": {
+        "de": "Ein fahrender Bus besitzt ___. Reibungsbremsen erhöhen die innere ___ ihrer Bauteile. Eine elektrische Maschine treibt als ___ die Räder an. Beim Bremsen kann sie als ___ arbeiten. Im Akku wird Energie ___ gespeichert. Die Rückgewinnung heißt ___. Energie pro Zeit nennt man ___. Bergab kann zusätzlich ___ abgegeben werden.",
+        "en": "A moving bus has ___. Friction brakes increase their parts’ internal ___. An electrical machine drives the wheels as a ___. During braking it can act as a ___. In the battery, energy is stored ___. Energy recovery during braking is called ___. Energy per unit of time is ___. Going downhill can also release gravitational ___."
+      }
+    },
+    {
+      "kind": "compare",
+      "title": {
+        "de": "2. Vergleichen und erklären",
+        "en": "2. Compare and explain"
+      },
+      "intro": {
+        "de": "Antworte in drei kurzen Sätzen.",
+        "en": "Answer in three short sentences."
+      },
+      "text": {
+        "de": "Vergleiche Reibungsbremsung und Rekuperation: Wo landet Energie jeweils, und was lässt sich wieder zum Anfahren nutzen?",
+        "en": "Compare friction braking and regeneration: where does energy go, and what can help the vehicle start again?"
+      }
+    },
+    {
+      "kind": "reflect",
+      "title": {
+        "de": "3. Deine Idee",
+        "en": "3. Your idea"
+      },
+      "intro": {
+        "de": "Begründe deine Idee in drei kurzen Sätzen.",
+        "en": "Explain your idea in three short sentences."
+      },
+      "text": {
+        "de": "Entwirf einen ehrlichen Satz für ein Busplakat zur Rekuperation. Nenne einen Vorteil und eine Grenze.",
+        "en": "Write an honest bus-poster slogan about regeneration. Include one benefit and one limitation."
+      }
+    }
+  ]
+}

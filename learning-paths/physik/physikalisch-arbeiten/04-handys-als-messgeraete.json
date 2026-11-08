@@ -1,0 +1,271 @@
+{
+  "key": "phys-handys-als-messgeraete",
+  "title": {
+    "de": "Was kann dein Handy wirklich messen?",
+    "en": "What can your phone really measure?"
+  },
+  "summary": {
+    "de": "Unterscheide Sensorwert und Deutung, ohne Aufnahmen oder Daten hochzuladen.",
+    "en": "Separate sensor readings from interpretations, without recording people or uploading data."
+  },
+  "icon": "📱",
+  "accent": "sky",
+  "minutes": 15,
+  "screens": [
+    {
+      "key": "sensoren",
+      "title": {
+        "de": "Ein kleines Messlabor in der Tasche",
+        "en": "A small laboratory in your pocket"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Woher weiß ein Handy, dass du es quer hältst? Im Gerät stecken Sensoren: Bauteile, die auf eine physikalische Größe reagieren und ein elektrisches Signal liefern. Ein Beschleunigungssensor hilft bei der Lageerkennung. Ein Drehratensensor erfasst, wie schnell sich das Gerät dreht. Die Software verbindet solche Informationen zu einer nützlichen Anzeige.",
+            "en": "How does a phone know that you are holding it sideways? It contains sensors: components that respond to physical quantities and produce electrical signals. An accelerometer helps detect orientation. A rotation-rate sensor measures how quickly the device turns. Software combines this information into a useful display."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Die angezeigte Größe ist deshalb nicht immer unmittelbar gemessen. Eine Schrittzahl ist zum Beispiel eine Deutung von Bewegungsmustern, kein Blick auf deine Füße. Verschiedene Geräte können dieselbe Bewegung unterschiedlich zählen. Für diesen Pfad genügt ein bereitgestelltes Messbild oder ein freigegebenes Gerät. Kamera, Mikrofon, Standort und persönliche Aufzeichnungen brauchen wir nicht. Auch ein Konto oder das Hochladen von Daten gehört nicht zur Untersuchung.",
+            "en": "The displayed quantity is therefore not always measured directly. A step count, for example, interprets movement patterns rather than looking at your feet. Different devices may count the same movement differently. A supplied measurement image or an approved device is enough for this path. We do not need a camera, microphone, location or personal recordings. Creating an account or uploading data is not part of the investigation either."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Ordne „Drehrate“ und „Schrittzahl“ zu: direkte Sensorgröße oder daraus abgeleitete Deutung?",
+            "en": "Classify “rotation rate” and “step count”: a sensor quantity or an interpretation derived from it?"
+          }
+        }
+      ]
+    },
+    {
+      "key": "ruhe",
+      "title": {
+        "de": "Eine überraschende Zahl auf dem Tisch",
+        "en": "A surprising reading on the table"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Warum zeigt „Beschleunigung mit g“ auf dem ruhenden Tisch ungefähr 9,8 m/s² statt null? Im Sensor sitzt eine winzige bewegliche Masse. Die Unterlage hält das Handy gegen die Schwerkraft fest. Der Sensor reagiert auf diese Stützwirkung. Sein Rohwert ist deshalb nicht einfach die Tempoänderung des Handys im Raum.",
+            "en": "Why does “acceleration with g” show about 9.8 m/s² on a stationary table instead of zero? The sensor contains a tiny movable mass. The surface supports the phone against gravity. The sensor responds to this supporting effect. Its raw reading is therefore not simply the phone’s change of speed through space."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Die Einheit m/s² gehört zur Beschleunigung. Apps können zusätzlich eine berechnete Anzeige „ohne g“ anbieten. Dabei versucht die Software, den Einfluss der Schwerkraft herauszurechnen. Das klappt nicht in jeder Bewegung gleich gut. Auf dem Tisch sollten die beiden Anzeigen deshalb nicht blind miteinander verglichen werden. Schon der Name des gewählten Messmodus gehört zum Ergebnis. Ein überraschender Wert ist zunächst eine Frage an die Messmethode, nicht automatisch ein Defekt.",
+            "en": "The unit m/s² belongs to acceleration. Apps may additionally offer a calculated reading “without g”. Software then tries to remove the gravity contribution. This does not work equally well during every movement. The two displays on a table should therefore not be compared blindly. The selected measurement mode is already part of the result. A surprising value first raises a question about the method; it does not automatically mean a fault."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Welche Zusatzinformation brauchst du, bevor du eine Anzeige von ungefähr null mit einer von ungefähr 9,8 m/s² vergleichst?",
+            "en": "What extra information do you need before comparing a reading near zero with one near 9.8 m/s²?"
+          }
+        }
+      ]
+    },
+    {
+      "key": "achsen",
+      "title": {
+        "de": "Warum eine Drehung die Zahlen tauscht",
+        "en": "Why turning swaps the readings"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Warum ändert langsames Kippen die drei Beschleunigungswerte? Das Handy beschreibt Richtungen mit drei eigenen Achsen: x, y und z. Sie drehen sich mit dem Gehäuse. Derselbe Einfluss der Schwerkraft verteilt sich dadurch anders auf die Achsen. Eine einzelne Kurve kann sich ändern, obwohl das Gerät am Ende wieder ruht.",
+            "en": "Why does slow tilting change three acceleration readings? The phone describes directions using its own three axes: x, y and z. They turn with the case. The same gravitational influence is then distributed differently among the axes. An individual curve can change even though the device ends at rest again."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Ein Drehratensensor, auch Gyroskop genannt, reagiert dagegen auf die Drehung selbst. Nach dem Kippen und Stillhalten geht seine Drehrate wieder ungefähr auf null. Du kannst beide Vorhersagen an zwei vorgegebenen Messbildern prüfen. Falls ein Gerät verwendet wird, bleibt es sicher in der Hand dicht über einer weichen Unterlage; Werfen ist nicht nötig.",
+            "en": "A rotation-rate sensor, also called a gyroscope, instead responds to the turning itself. After tilting and holding still, its rotation rate returns to approximately zero. You can test both predictions using two supplied measurement images. If a device is used, hold it securely just above a soft surface; throwing it is unnecessary."
+          }
+        },
+        {
+          "kind": "table",
+          "caption": {
+            "de": "Kurz gemerkt",
+            "en": "Quick reminder"
+          },
+          "head": [
+            {
+              "de": "Anzeige",
+              "en": "Reading"
+            },
+            {
+              "de": "Wichtig zu wissen",
+              "en": "Remember"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "de": "Beschleunigung mit g",
+                "en": "Acceleration with g"
+              },
+              {
+                "de": "Ruhe bedeutet nicht null",
+                "en": "Rest does not mean zero"
+              }
+            ],
+            [
+              {
+                "de": "Drehrate",
+                "en": "Rotation rate"
+              },
+              {
+                "de": "Drehen statt Ortswechsel",
+                "en": "Turning, not changing position"
+              }
+            ],
+            [
+              {
+                "de": "Schrittzahl",
+                "en": "Step count"
+              },
+              {
+                "de": "Software deutet Muster",
+                "en": "Software interprets patterns"
+              }
+            ]
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Welche Anzeige verrät eher eine laufende Drehung, welche kann eine neue ruhende Lage anzeigen?",
+            "en": "Which reading is more useful for ongoing rotation, and which can indicate a new resting orientation?"
+          }
+        }
+      ]
+    },
+    {
+      "key": "fair",
+      "title": {
+        "de": "Ist das wirklich ein Unterschied?",
+        "en": "Is that really a difference?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Zwei Handys zeigen auf demselben Tisch leicht verschiedene Werte: Welches hat recht? Zuerst prüfst du, ob beide denselben Modus, dieselbe Einheit und dieselbe Lage verwenden. Danach hilft Wiederholen. Schwanken die Werte schon im Stillstand, gehört diese Streuung zur Beurteilung eines Unterschieds.",
+            "en": "Two phones show slightly different values on the same table: which is right? First check whether both use the same mode, unit and orientation. Then repeat the observation. If readings already vary while stationary, this scatter matters when judging a difference."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Ein Messgerät kann außerdem dauerhaft etwas zu viel oder zu wenig anzeigen. Ein Vergleich mit einem bekannten Referenzwert hilft, eine solche Abweichung zu erkennen. Kalibrieren bedeutet, den Zusammenhang zwischen Anzeige und Referenz festzustellen; nicht jede App kann den Sensor selbst verbessern. Mehr Nachkommastellen machen eine Messung nicht automatisch genauer. Für ein gutes Ergebnis beschreibst du deshalb Aufbau und Unsicherheit, statt nur die längste Zahl abzuschreiben.",
+            "en": "An instrument may also consistently read slightly too high or too low. Comparing it with a known reference helps identify such a deviation. Calibration establishes the relationship between a reading and a reference; not every app can improve the sensor itself. More decimal places do not automatically make a measurement more accurate. A good result therefore describes the setup and uncertainty instead of merely copying the longest number."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Plane einen fairen Vergleich zweier bereitgestellter Sensorkurven. Nenne zwei Bedingungen, die übereinstimmen müssen.",
+            "en": "Plan a fair comparison of two supplied sensor traces. Name two conditions that must match."
+          }
+        },
+        {
+          "kind": "sources",
+          "items": [
+            {
+              "label": {
+                "de": "RWTH Aachen / phyphox: Sensor Inputs",
+                "en": "RWTH Aachen / phyphox: Sensor Inputs"
+              },
+              "url": "https://phyphox.org/docs/file-format/input/"
+            },
+            {
+              "label": {
+                "de": "RWTH Aachen / phyphox: Acceleration with g",
+                "en": "RWTH Aachen / phyphox: Acceleration with g"
+              },
+              "url": "https://phyphox.org/wiki/index.php/Sensor%3A_Acceleration_with_g"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "kind": "cloze",
+      "title": {
+        "de": "1. Lückentext",
+        "en": "1. Fill in the blanks"
+      },
+      "intro": {
+        "de": "Ergänze passende Begriffe aus dem Pfad.",
+        "en": "Complete the terms from this path."
+      },
+      "text": {
+        "de": "Ein Bauteil zur Erfassung einer physikalischen Größe heißt ___. Es liefert ein elektrisches ___. Eine Schrittzahl entsteht durch die Deutung von ___. Die Anzeige „mit g“ berücksichtigt die ___. Die Richtungen x, y und z heißen ___. Ein Gyroskop misst die ___. Schwankungen wiederholter Werte nennt man ___. Den Vergleich mit einer Referenz zur Bestimmung des Anzeigezusammenhangs nennt man ___.",
+        "en": "A component detecting a physical quantity is a ___. It produces an electrical ___. A step count comes from interpreting movement ___. The reading “with g” includes the effect of ___. The x, y and z directions are called ___. A gyroscope measures ___. Variation among repeated values is called ___. Establishing how readings relate to a reference is called ___."
+      }
+    },
+    {
+      "kind": "compare",
+      "title": {
+        "de": "2. Vergleichen und erklären",
+        "en": "2. Compare and explain"
+      },
+      "intro": {
+        "de": "Antworte in drei kurzen Sätzen.",
+        "en": "Answer in three short sentences."
+      },
+      "text": {
+        "de": "Vergleiche Beschleunigung mit g und Drehrate beim langsamen Kippen und anschließenden Stillhalten.",
+        "en": "Compare acceleration with g and rotation rate during slow tilting followed by holding still."
+      }
+    },
+    {
+      "kind": "reflect",
+      "title": {
+        "de": "3. Deine Idee",
+        "en": "3. Your idea"
+      },
+      "intro": {
+        "de": "Begründe deine Idee in drei kurzen Sätzen.",
+        "en": "Explain your idea in three short sentences."
+      },
+      "text": {
+        "de": "Eine App behauptet: „Sechs Nachkommastellen bedeuten eine genaue Messung.“ Entwirf eine kurze Antwort mit einem sinnvollen Prüfschritt.",
+        "en": "An app claims: “Six decimal places mean an accurate measurement.” Write a short response including a useful check."
+      }
+    }
+  ]
+}

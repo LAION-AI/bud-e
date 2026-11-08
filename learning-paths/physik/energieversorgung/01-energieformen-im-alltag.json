@@ -5,13 +5,183 @@
     "en": "Where can you find energy?"
   },
   "summary": {
-    "de": "Vom rollenden Ball bis zum Sonnenlicht: Entdecke acht Energieformen.",
-    "en": "From rolling balls to sunlight: discover eight forms of energy."
+    "de": "Vom rollenden Ball bis zum Sonnenlicht: Energieformen verstehen und in einer Merktabelle wiederfinden.",
+    "en": "From rolling balls to sunlight: understand energy forms and revisit them in a memory table."
   },
   "icon": "🔋",
   "accent": "emerald",
   "minutes": 12,
   "screens": [
+    {
+      "key": "quelle-form",
+      "title": {
+        "de": "Deine Merktabelle: Energieformen im Alltag",
+        "en": "Your memory table: everyday energy forms"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Welche Energie steckt im Fahrrad, im Akku oder im Sonnenlicht? Finde zu jeder Energieform ein Alltagsbeispiel. Die nächsten Seiten erklären dir diese Beispiele genauer.",
+            "en": "What energy is involved in a bicycle, battery or sunlight? Match each energy form with an everyday example. The following pages explain them."
+          }
+        },
+        {
+          "kind": "table",
+          "caption": {
+            "de": "Energieformen auf einen Blick",
+            "en": "Energy forms at a glance"
+          },
+          "highlightFirst": true,
+          "head": [
+            {
+              "de": "Energieform",
+              "en": "Energy form"
+            },
+            {
+              "de": "Bedeutung und Beispiel",
+              "en": "Meaning and example"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "de": "Bewegungsenergie (kinetisch)",
+                "en": "Kinetic energy"
+              },
+              {
+                "de": "Etwas bewegt sich. Beispiel: Fahrendes Fahrrad.",
+                "en": "Something moves. Example: Moving bicycle."
+              }
+            ],
+            [
+              {
+                "de": "Lageenergie (potenziell)",
+                "en": "Gravitational potential energy"
+              },
+              {
+                "de": "Erhöhte Lage im Schwerefeld. Beispiel: Wasser im Stausee.",
+                "en": "Raised position in gravity. Example: Water in a reservoir."
+              }
+            ],
+            [
+              {
+                "de": "Spannenergie (elastisch)",
+                "en": "Elastic potential energy"
+              },
+              {
+                "de": "Elastische Verformung. Beispiel: Gespannte Feder.",
+                "en": "Elastic deformation. Example: Stretched spring."
+              }
+            ],
+            [
+              {
+                "de": "Chemische Energie",
+                "en": "Chemical energy"
+              },
+              {
+                "de": "Stoffe können reagieren. Beispiel: Nahrung, geladener Akku.",
+                "en": "Substances can react. Example: Food, charged battery."
+              }
+            ],
+            [
+              {
+                "de": "Thermische Energie (Teil der inneren Energie)",
+                "en": "Thermal energy (part of internal energy)"
+              },
+              {
+                "de": "Ungeordnete Bewegung von Teilchen. Beispiel: Heißes Wasser.",
+                "en": "Random particle motion. Example: Hot water."
+              }
+            ],
+            [
+              {
+                "de": "Elektrische Energie",
+                "en": "Electrical energy"
+              },
+              {
+                "de": "Elektrische Ladungen und Felder. Beispiel: Kondensator: elektrischer Ladungsspeicher.",
+                "en": "Electric charges and fields. Example: Capacitor: an electric charge store."
+              }
+            ],
+            [
+              {
+                "de": "Magnetische Energie",
+                "en": "Magnetic energy"
+              },
+              {
+                "de": "Energie im Magnetfeld. Beispiel: Spule: aufgewickelter Draht mit Strom.",
+                "en": "Energy in a magnetic field. Example: Coil: wire carrying current."
+              }
+            ],
+            [
+              {
+                "de": "Strahlungsenergie (auch Lichtenergie)",
+                "en": "Radiant energy (including light)"
+              },
+              {
+                "de": "Elektromagnetische Wellen. Beispiel: Sonnenlicht.",
+                "en": "Electromagnetic waves. Example: Sunlight."
+              }
+            ],
+            [
+              {
+                "de": "Kernenergie",
+                "en": "Nuclear energy"
+              },
+              {
+                "de": "Zusammenhalt der Atomkerne. Beispiel: Kernfusion in der Sonne.",
+                "en": "Binding of atomic nuclei. Example: Fusion in the Sun."
+              }
+            ],
+            [
+              {
+                "de": "Drehenergie (Bewegungsenergie)",
+                "en": "Rotational energy (kinetic energy)"
+              },
+              {
+                "de": "Etwas dreht sich. Beispiel: Drehendes Rad.",
+                "en": "Something rotates. Example: Spinning wheel."
+              }
+            ],
+            [
+              {
+                "de": "Schallenergie (mechanische Energie)",
+                "en": "Sound energy (mechanical energy)"
+              },
+              {
+                "de": "Schwingungen in einem Stoff. Beispiel: Schall eines Lautsprechers.",
+                "en": "Vibrations in a material. Example: Sound from a speaker."
+              }
+            ]
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "note",
+          "title": {
+            "de": "Begriffe gehören zusammen",
+            "en": "Some terms belong together"
+          },
+          "text": {
+            "de": "Lage- und Spannenergie sind potenzielle Energie. Dreh- und Schallenergie sind mechanische Sonderfälle. „Sonnenenergie“ nennt die Quelle, also die Herkunft. Wärme bezeichnet eine Energieübertragung.",
+            "en": "Gravitational and elastic energy are potential energy. Rotation and sound are mechanical cases. “Solar energy” names the source. Heat describes energy transfer."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Wähle einen Gegenstand aus deinem Alltag. Nenne seine Energiequelle und eine passende Energieform. Ist auch ein Speicher beteiligt?",
+            "en": "Choose an everyday object. Name its energy source and one suitable energy form. Is storage involved too?"
+          }
+        }
+      ]
+    },
     {
       "key": "ball",
       "title": {
@@ -149,76 +319,6 @@
             "de": "Beschreibe die Energieformen vom Inneren der Sonne bis zum warmen Stein. Warum ist „Sonne“ selbst keine Energieform?",
             "en": "Describe the energy forms from inside the Sun to the warm stone. Why is Sun not itself an energy form?"
           }
-        }
-      ]
-    },
-    {
-      "key": "quelle-form",
-      "title": {
-        "de": "Woher und in welcher Form?",
-        "en": "Where from and in what form?"
-      },
-      "blocks": [
-        {
-          "kind": "lead",
-          "text": {
-            "de": "Jemand sagt: „Unsere Energie kommt aus Wind.“ Was erfährst du damit? Wind nennt die Quelle. Die Energieform ist die Bewegungsenergie der Luft. Quelle und Form beantworten also verschiedene Fragen: Woher kommt die Energie, und wie liegt sie gerade vor? Das hilft beim Vergleichen von Geräten und Kraftwerken.",
-            "en": "Someone says our energy comes from wind. What does that tell you? Wind names the source. The form is the kinetic energy of the air. Source and form answer different questions: where does energy come from, and what form does it currently have? This helps compare devices and power stations."
-          }
-        },
-        {
-          "kind": "paragraph",
-          "text": {
-            "de": "Ein und dieselbe Quelle kann mehrere Nutzungen ermöglichen. Sonnenstrahlung kann Wasser erwärmen oder eine Solarzelle versorgen. Umgekehrt kann dieselbe Energieform aus verschiedenen Quellen stammen: Bewegungsenergie steckt in Wind, Wasser und einem fahrenden Fahrrad. Ein Speicher ist noch etwas anderes. Er bewahrt vorher zugeführte Energie für später auf. Bei deiner Beschreibung sollten deshalb Quelle, Speicher und Energieform nicht durcheinandergeraten.",
-            "en": "The same source can serve different uses. Sunlight can warm water or supply a solar cell. Conversely, the same energy form can come from different sources: moving air, water and a bicycle all have kinetic energy. Storage is a different idea again. It keeps previously supplied energy available for later. Your description should therefore distinguish source, storage and energy form."
-          }
-        },
-        {
-          "kind": "table",
-          "head": [
-            {
-              "de": "Quelle oder Speicher",
-              "en": "Source or store"
-            },
-            {
-              "de": "Energieform",
-              "en": "Energy form"
-            }
-          ],
-          "rows": [
-            [
-              {
-                "de": "Wind",
-                "en": "Wind"
-              },
-              {
-                "de": "Bewegungsenergie",
-                "en": "Kinetic energy"
-              }
-            ],
-            [
-              {
-                "de": "Geladener Akku",
-                "en": "Charged battery"
-              },
-              {
-                "de": "Chemische Energie",
-                "en": "Chemical energy"
-              }
-            ]
-          ]
-        },
-        {
-          "kind": "callout",
-          "tone": "try",
-          "title": {
-            "de": "Dein Denkstopp",
-            "en": "Pause and think"
-          },
-          "text": {
-            "de": "Wähle einen Gegenstand aus deinem Alltag. Nenne seine Energiequelle und eine passende Energieform. Ist auch ein Speicher beteiligt?",
-            "en": "Choose an everyday object. Name its energy source and one suitable energy form. Is storage involved too?"
-          }
         },
         {
           "kind": "sources",
@@ -229,6 +329,13 @@
                 "en": "EIA: forms of energy"
               },
               "url": "https://www.eia.gov/energyexplained/what-is-energy/forms-of-energy.php"
+            },
+            {
+              "label": {
+                "de": "OpenStax / Rice University: Energie im Magnetfeld",
+                "en": "OpenStax / Rice University: energy in a magnetic field"
+              },
+              "url": "https://openstax.org/books/university-physics-volume-2/pages/14-3-energy-in-a-magnetic-field"
             },
             {
               "label": {

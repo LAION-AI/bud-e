@@ -95,7 +95,7 @@ with sync_playwright() as p:
                          for block in screen['blocks'] if block['kind'] == 'diagram'}
     assert diagrams == expected_diagrams, (diagrams, expected_diagrams)
     if not smoke:
-        assert len(diagrams) == 12, diagrams
+        assert len(diagrams) >= 12, diagrams
     assert printed
     print('PASS', len(targets), 'paths,', screens, 'screens,', len(diagrams), 'diagram types, share links and worksheet PDF', flush=True)
     context.close()

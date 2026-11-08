@@ -69,6 +69,58 @@
           }
         },
         {
+          "kind": "table",
+          "caption": {
+            "de": "Stromstärke oder Spannung?",
+            "en": "Current or voltage?"
+          },
+          "highlightFirst": true,
+          "head": [
+            {
+              "de": "Größe",
+              "en": "Quantity"
+            },
+            {
+              "de": "Das beschreibt sie",
+              "en": "What it describes"
+            },
+            {
+              "de": "Einheit",
+              "en": "Unit"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "de": "Stromstärke I",
+                "en": "Current I"
+              },
+              {
+                "de": "Ladungsmenge pro Sekunde",
+                "en": "Charge per second"
+              },
+              {
+                "de": "Ampere (A)",
+                "en": "Ampere (A)"
+              }
+            ],
+            [
+              {
+                "de": "Spannung U",
+                "en": "Voltage U"
+              },
+              {
+                "de": "Energie pro Ladungsmenge",
+                "en": "Energy per unit charge"
+              },
+              {
+                "de": "Volt (V)",
+                "en": "Volt (V)"
+              }
+            ]
+          ]
+        },
+        {
           "kind": "callout",
           "tone": "try",
           "title": {

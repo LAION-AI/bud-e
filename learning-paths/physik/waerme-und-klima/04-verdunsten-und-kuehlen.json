@@ -35,6 +35,86 @@
           }
         },
         {
+          "kind": "table",
+          "caption": {
+            "de": "Vier häufige Zustandswechsel",
+            "en": "Four common changes of state"
+          },
+          "highlightFirst": true,
+          "head": [
+            {
+              "de": "Vorgang",
+              "en": "Process"
+            },
+            {
+              "de": "Zustandswechsel",
+              "en": "Change of state"
+            },
+            {
+              "de": "Energie des Stoffs",
+              "en": "Energy of the substance"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "de": "Schmelzen",
+                "en": "Melting"
+              },
+              {
+                "de": "fest → flüssig",
+                "en": "solid → liquid"
+              },
+              {
+                "de": "nimmt zu",
+                "en": "increases"
+              }
+            ],
+            [
+              {
+                "de": "Erstarren",
+                "en": "Freezing"
+              },
+              {
+                "de": "flüssig → fest",
+                "en": "liquid → solid"
+              },
+              {
+                "de": "nimmt ab",
+                "en": "decreases"
+              }
+            ],
+            [
+              {
+                "de": "Verdampfen / Verdunsten",
+                "en": "Vaporising / evaporating"
+              },
+              {
+                "de": "flüssig → gasförmig",
+                "en": "liquid → gas"
+              },
+              {
+                "de": "nimmt zu",
+                "en": "increases"
+              }
+            ],
+            [
+              {
+                "de": "Kondensieren",
+                "en": "Condensing"
+              },
+              {
+                "de": "gasförmig → flüssig",
+                "en": "gas → liquid"
+              },
+              {
+                "de": "nimmt ab",
+                "en": "decreases"
+              }
+            ]
+          ]
+        },
+        {
           "kind": "callout",
           "tone": "try",
           "title": {

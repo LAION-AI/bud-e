@@ -1,0 +1,265 @@
+{
+  "key": "exoplaneten-finden",
+  "title": {
+    "de": "Wie findet man Welten ohne ein Foto?",
+    "en": "How can we find worlds without a photograph?"
+  },
+  "summary": {
+    "de": "Entdecke Planeten in Lichtkurven und unterscheide Messung von Wunschbild.",
+    "en": "Discover planets in light curves and distinguish measurements from imagined pictures."
+  },
+  "level": "sek1",
+  "icon": "🔎",
+  "accent": "sky",
+  "minutes": 12,
+  "screens": [
+    {
+      "key": "lichtkurve",
+      "title": {
+        "de": "Ein Planet verrät sich durch fehlendes Licht",
+        "en": "A planet reveals itself through missing light"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Wie findet man einen Planeten, der auf einem Foto gar nicht zu erkennen ist? Zieht er aus unserer Sicht vor seinem Stern vorbei, verdeckt er einen kleinen Teil des Sternlichts. Dieser Vorübergang heißt Transit. Das Teleskop misst dann eine vorübergehende Abnahme der Helligkeit. Ein Planet außerhalb unseres Sonnensystems heißt Exoplanet.",
+            "en": "How can we find a planet that cannot be distinguished in a photograph? If it passes in front of its star from our viewpoint, it blocks a small part of the starlight. This passage is a transit. A telescope measures a temporary decrease in brightness. A planet outside our Solar System is called an exoplanet."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Eine Lichtkurve trägt gemessene Helligkeit gegen die Zeit auf. Sie ist kein Bild der Planetenoberfläche. Ein regelmäßig wiederkehrender Einbruch kann auf eine Umlaufbahn hinweisen. Bei einem einfachen Modell bedeutet ein größerer Planet vor demselben Stern einen tieferen Einbruch. Auch die Sterngröße muss bekannt sein, bevor daraus eine Planetengröße wird. Fehlendes Licht kann also eine messbare Information sein.",
+            "en": "A light curve plots measured brightness against time. It is not an image of the planet's surface. A regularly repeated dip can indicate an orbit. In a simple model, a larger planet crossing the same star produces a deeper dip. The star's size must also be known before the planet's size can be inferred. Missing light can therefore carry measurable information."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Zeichne eine Lichtkurve mit drei ähnlichen Einbrüchen. Welche Achse zeigt die Umlaufzeit indirekt?",
+            "en": "Draw a light curve with three similar dips. Which axis indirectly reveals the orbital period?"
+          }
+        }
+      ]
+    },
+    {
+      "key": "auswahl",
+      "title": {
+        "de": "Warum bleibt mancher Planet unsichtbar?",
+        "en": "Why do some planets remain hidden?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Kein Einbruch in der Lichtkurve: Hat dieser Stern keine Planeten? Das folgt daraus nicht. Eine Umlaufbahn kann aus unserem Blickwinkel oberhalb oder unterhalb des Sterns vorbeiführen. Dann entsteht kein Transit. Ein weit außen kreisender Planet kann außerdem so lange für einen Umlauf brauchen, dass die Beobachtungszeit nicht reicht.",
+            "en": "No dip in the light curve: does that star have no planets? That does not follow. From our viewpoint, an orbit may pass above or below the star. No transit then occurs. A planet on a distant orbit may also take so long to complete one revolution that the observing time is insufficient."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Die Methode findet manche Systeme leichter als andere. Das nennt man einen Auswahleffekt: Die Entdeckungsliste ist durch die Messmethode mitgeprägt. Große, häufig vorbeiziehende Planeten sind leichter zu bemerken als kleine mit seltenen Vorübergängen. Deshalb darfst du die häufigsten Entdeckungen nicht ohne Weiteres für die häufigsten Planeten überhaupt halten. Eine andere Methode kann andere Lücken schließen.",
+            "en": "The method finds some systems more easily than others. This is a selection effect: the measurement method helps shape the discovery list. Large planets that transit frequently are easier to notice than small planets with rare passages. The most frequent discoveries therefore need not be the most frequent planets overall. Another method can fill different gaps."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Vergleiche zwei gleich große Planeten: Einer braucht Tage, der andere viele Jahre für einen Umlauf. Welcher ist in einer kurzen Messreihe leichter zu finden?",
+            "en": "Compare equal-sized planets with orbital periods of days and many years. Which is easier to find in a short observing run?"
+          }
+        }
+      ]
+    },
+    {
+      "key": "pruefen",
+      "title": {
+        "de": "Ein verdächtiger Punkt braucht Gegenproben",
+        "en": "A suspicious signal needs cross-checks"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Kann auch etwas anderes einen Stern dunkler erscheinen lassen? Ja. Sternflecken, ein zweiter Stern oder ein Messfehler können ähnliche Auffälligkeiten erzeugen. Eine Entdeckung braucht deshalb mehr als einen hübschen Einbruch. Forschende vergleichen Wiederholungen, verschiedene Messgeräte und weitere Eigenschaften des Signals. Aus einem Kandidaten wird erst nach sorgfältiger Prüfung eine überzeugende Erklärung.",
+            "en": "Can something else make a star appear dimmer? Yes. Starspots, a second star or an instrumental error can create similar features. A discovery therefore needs more than an attractive dip. Researchers compare repeated events, different instruments and other signal properties. A candidate becomes a convincing explanation only after careful checking."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Ein zusätzlicher Hinweis kann die Bewegung des Sterns sein. Stern und Planet bewegen sich um einen gemeinsamen Schwerpunkt. Diese Bewegung kann die Wellenlängen bekannter Linien im Sternlicht verschieben. Das heißt Dopplereffekt. Die Kombination verschiedener Methoden ist besonders hilfreich: Sie untersucht nicht zweimal genau denselben Hinweis. Man kann so beispielsweise Größen- und Masseninformationen zusammenbringen.",
+            "en": "An additional clue can come from the star's motion. Star and planet move around a shared centre of mass. This motion can shift the wavelengths of known lines in starlight: the Doppler effect. Combining methods is especially helpful because they do not simply test the same clue twice. Size and mass information can, for example, be brought together."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Warum ist eine passende zweite Messmethode überzeugender als eine bloße Wiederholung derselben Überschrift?",
+            "en": "Why is a suitable second measurement method more convincing than repeating the same headline?"
+          }
+        }
+      ]
+    },
+    {
+      "key": "leben",
+      "title": {
+        "de": "Eine neue Welt ist noch kein Lebensnachweis",
+        "en": "A new world is not yet evidence of life"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Warum zeigen Nachrichten oft bunte Planetenbilder, obwohl nur Messkurven vorliegen? Solche Bilder sind häufig künstlerische Darstellungen. Messungen können Größe, Umlaufzeit und manchmal Hinweise auf eine Atmosphäre liefern. Farbe, Wolken und Landschaften im Bild sind damit nicht automatisch beobachtet. Prüfe deshalb, ob eine Abbildung als Aufnahme, Modell oder Illustration beschriftet ist.",
+            "en": "Why do news stories often show colourful planets when the data are only curves? These images are often artists' impressions. Measurements can reveal size, orbital period and sometimes clues about an atmosphere. Colours, clouds and landscapes in the picture are not automatically observations. Check whether the image is labelled as a photograph, model or illustration."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Die bewohnbare Zone beschreibt Abstände, in denen unter passenden Atmosphärenbedingungen flüssiges Wasser an einer Planetenoberfläche möglich sein könnte. Sie verspricht weder Wasser noch Leben. Atmosphäre, Temperaturverteilung und viele weitere Bedingungen zählen. Auch ein interessantes Gas im Lichtsignal braucht mehrere mögliche Erklärungen. Wissenschaftliche Neugier wird stärker, wenn du Beobachtung und Schlussfolgerung auseinanderhältst.",
+            "en": "The habitable zone describes distances where suitable atmospheric conditions might allow liquid water on a planet's surface. It promises neither water nor life. Atmosphere, temperature distribution and many other conditions matter. Even an interesting gas in a light signal needs consideration of alternative explanations. Scientific curiosity becomes stronger when observation and inference remain distinct."
+          }
+        },
+        {
+          "kind": "table",
+          "head": [
+            {
+              "de": "Hinweis",
+              "en": "Clue"
+            },
+            {
+              "de": "Noch kein Beweis für",
+              "en": "Not yet proof of"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "de": "Transit",
+                "en": "Transit"
+              },
+              {
+                "de": "Eine Landschaft",
+                "en": "A landscape"
+              }
+            ],
+            [
+              {
+                "de": "Bewohnbare Zone",
+                "en": "Habitable zone"
+              },
+              {
+                "de": "Vorhandenes Leben",
+                "en": "Existing life"
+              }
+            ]
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Formuliere eine spannende, aber ehrliche Bildunterschrift für eine künstlerisch dargestellte neu entdeckte Welt.",
+            "en": "Write an exciting but honest caption for an artist's impression of a newly discovered world."
+          }
+        },
+        {
+          "kind": "sources",
+          "items": [
+            {
+              "label": {
+                "de": "NASA: What is a transit?",
+                "en": "NASA: What is a transit?"
+              },
+              "url": "https://science.nasa.gov/exoplanets/whats-a-transit/"
+            },
+            {
+              "label": {
+                "de": "NASA: Finding and characterizing exoplanets",
+                "en": "NASA: Finding and characterizing exoplanets"
+              },
+              "url": "https://science.nasa.gov/exoplanets/how-we-find-and-characterize/"
+            },
+            {
+              "label": {
+                "de": "NASA: Habitable zone",
+                "en": "NASA: Habitable zone"
+              },
+              "url": "https://science.nasa.gov/exoplanets/habitable-zone/"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "kind": "cloze",
+      "title": {
+        "de": "1. Lückentext",
+        "en": "1. Fill in the blanks"
+      },
+      "intro": {
+        "de": "Ergänze Begriffe aus dem Pfad.",
+        "en": "Complete using terms from the path."
+      },
+      "text": {
+        "de": "Ein Planet außerhalb des Sonnensystems heißt ___. Sein Vorübergang vor einem Stern heißt ___. Helligkeit gegen Zeit zeigt eine ___. Wiederholungen geben Hinweise auf die ___. Die Messmethode erzeugt einen ___. Stern und Planet bewegen sich um einen gemeinsamen ___. Bewegungsbedingte Linienverschiebungen heißen ___. Ein gemaltes Planetenbild ist eine ___.",
+        "en": "A planet outside the Solar System is an ___. Its passage across a star is a ___. Brightness against time forms a light ___. Repetition gives clues to an orbital ___. The measurement method creates a selection ___. Star and planet move around a shared centre of ___. Motion-related line shifts are the Doppler ___. A painted planet image is an ___."
+      }
+    },
+    {
+      "kind": "compare",
+      "title": {
+        "de": "2. Vergleichen und erklären",
+        "en": "2. Compare and explain"
+      },
+      "intro": {
+        "de": "Begründe in wenigen Sätzen.",
+        "en": "Explain your reasoning in a few sentences."
+      },
+      "text": {
+        "de": "Vergleiche einen Transitnachweis mit einer künstlerischen Darstellung. Was lässt sich jeweils tatsächlich ablesen, und wo brauchst du zusätzliche Messungen?",
+        "en": "Compare transit evidence with an artist's impression. What can each actually tell you, and where are additional measurements needed?"
+      }
+    },
+    {
+      "kind": "reflect",
+      "title": {
+        "de": "3. Deine Alltagsidee",
+        "en": "3. Your everyday idea"
+      },
+      "intro": {
+        "de": "Entwickle und begründe deine Idee.",
+        "en": "Develop and explain your idea."
+      },
+      "text": {
+        "de": "Gestalte eine Nachricht über einen Planetenfund mit drei Teilen: Beobachtung, begründete Schlussfolgerung und offene Frage.",
+        "en": "Design a news item about a planet discovery with three parts: observation, supported inference and an unanswered question."
+      }
+    }
+  ]
+}

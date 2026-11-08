@@ -1,0 +1,258 @@
+{
+  "key": "stadthitze-und-kuehle-wege",
+  "title": {
+    "de": "Warum kühlt die Stadt nachts langsamer ab?",
+    "en": "Why does the city cool more slowly at night?"
+  },
+  "summary": {
+    "de": "Folge gespeicherter Energie und prüfe, welche Temperatur eine Karte wirklich zeigt.",
+    "en": "Follow stored energy and check which temperature a map actually shows."
+  },
+  "level": "sek1",
+  "icon": "🔎",
+  "accent": "sky",
+  "minutes": 12,
+  "screens": [
+    {
+      "key": "abend",
+      "title": {
+        "de": "Warum bleibt die Straße nachts warm?",
+        "en": "Why does the street stay warm at night?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Warum fühlt sich eine dicht bebaute Straße nach Sonnenuntergang oft wärmer an als eine Wiese? Tagsüber nehmen Gebäude und Straßen Sonnenenergie auf. Ihre Materialien speichern Energie und geben sie später wieder ab. Die Sonne ist schon weg, aber Wände und Boden können die Luft weiterhin erwärmen und Wärmestrahlung abgeben. Eine solche wärmere Stadtregion nennt man städtische Wärmeinsel.",
+            "en": "Why can a built-up street feel warmer than a meadow after sunset? Buildings and roads absorb solar energy during the day. Their materials store energy and release it later. The Sun has gone, but walls and ground can still warm the air and emit thermal radiation. Such a warmer urban area is called an urban heat island."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Der Unterschied ist nicht überall gleich. Gebäudeform, Wind, Vegetation und Wetter spielen zusammen. Auch Verkehr, Klimaanlagen und andere Geräte geben Energie an die Umgebung ab. Eine Klimaanlage kühlt einen Innenraum, transportiert dessen Energie aber nach draußen und fügt elektrische Energie hinzu. Ein kühles Zimmer bedeutet deshalb nicht automatisch eine kühlere Straße.",
+            "en": "The difference is not identical everywhere. Building shape, wind, vegetation and weather interact. Traffic, air conditioners and other equipment also release energy to the surroundings. An air conditioner cools an interior but transfers its energy outside while adding electrical energy. A cool room therefore does not automatically mean a cooler street."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Zeichne einen Energiepfeil am Mittag und einen nach Sonnenuntergang. Welche Rolle spielt dieselbe Hauswand jeweils?",
+            "en": "Draw an energy arrow at midday and one after sunset. What role does the same wall play in each?"
+          }
+        }
+      ]
+    },
+    {
+      "key": "himmel",
+      "title": {
+        "de": "Wie viel Himmel sieht eine Straße?",
+        "en": "How much sky can a street see?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Warum kühlt eine enge Straßenschlucht manchmal langsamer aus? Zwischen hohen Häusern sehen Oberflächen wenig freien Himmel. Sie tauschen Strahlung stark mit anderen, ebenfalls warmen Wänden aus. Das kann ihre Abkühlung verändern. Gebäude können außerdem die Luftströmung behindern oder umlenken. Eine Straße ist deshalb nicht bloß eine dunkle Fläche, sondern ein räumlicher Aufbau.",
+            "en": "Why can a narrow street canyon cool more slowly? Between tall buildings, surfaces see little open sky. They exchange considerable radiation with other walls that are warm too. This can affect their cooling. Buildings can also obstruct or redirect airflow. A street is therefore not merely a dark surface but a three-dimensional arrangement."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Tagsüber kann dieselbe Bebauung hilfreichen Schatten liefern. Eine Maßnahme kann zu verschiedenen Zeiten unterschiedliche Wirkungen haben. Bäume spenden Schatten und können durch Wasserverdunstung kühlen, brauchen dafür jedoch verfügbares Wasser. Die beste Idee hängt vom Ort ab. Prüfe deshalb sowohl den sonnigen Nachmittag als auch die warme Nacht, statt nur ein einziges Foto zu bewerten.",
+            "en": "During the day, the same buildings may provide helpful shade. One feature can have different effects at different times. Trees provide shade and can cool through evaporation, but this requires available water. The best idea depends on the location. Consider both the sunny afternoon and the warm night rather than judging a single photograph."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Warum kann „mehr Schatten“ eine gute Tagesidee sein, aber allein noch keine vollständige Erklärung der Nachttemperatur?",
+            "en": "Why can more shade be useful during the day without fully explaining night-time temperature?"
+          }
+        }
+      ]
+    },
+    {
+      "key": "messen",
+      "title": {
+        "de": "Welche Temperatur zeigt die Karte?",
+        "en": "Which temperature does the map show?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Eine Karte färbt ein Dach dunkelrot. Ist die Luft daneben genauso heiß? Nicht unbedingt. Eine Wärmebildkamera erfasst infrarote Strahlung von Oberflächen. Daraus wird mit Annahmen eine Oberflächentemperatur geschätzt. Ein Luftthermometer misst dagegen seine eigene Temperatur nach dem Austausch mit der Umgebung. Direktes Sonnenlicht kann es zusätzlich erwärmen und die Luftmessung verfälschen.",
+            "en": "A map colours a roof dark red. Is the nearby air equally hot? Not necessarily. A thermal camera detects infrared radiation from surfaces. Assumptions are then used to estimate surface temperature. An air thermometer instead measures its own temperature after exchanging energy with its surroundings. Direct sunlight can additionally heat it and distort an air-temperature measurement."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Für einen fairen Ortsvergleich brauchst du dieselbe Messmethode, ähnliche Messhöhe und möglichst gleiche Uhrzeit. Luftmessungen sollten vor direkter Strahlung geschützt und gut belüftet sein. Notiere auch Wind und Bewölkung. Ein heißes Pflaster und kühlere Luft darüber widersprechen sich nicht: Es sind verschiedene Messgrößen. Auch die Farbskala einer Wärmebildkarte muss gleich bleiben, wenn Bilder verglichen werden.",
+            "en": "A fair comparison between locations needs the same method, similar measurement height and preferably the same time. Air measurements should be shielded from direct radiation and well ventilated. Record wind and cloud cover too. Hot paving with cooler air above is not a contradiction: these are different quantities. Thermal-image colour scales must also match when images are compared."
+          }
+        },
+        {
+          "kind": "table",
+          "head": [
+            {
+              "de": "Messung",
+              "en": "Measurement"
+            },
+            {
+              "de": "Beschreibt",
+              "en": "Describes"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "de": "Wärmebild",
+                "en": "Thermal image"
+              },
+              {
+                "de": "Oberflächenstrahlung",
+                "en": "Surface radiation"
+              }
+            ],
+            [
+              {
+                "de": "Luftthermometer",
+                "en": "Air thermometer"
+              },
+              {
+                "de": "Luft bei passendem Strahlungsschutz",
+                "en": "Air with suitable radiation shielding"
+              }
+            ]
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Zwei Karten zeigen unterschiedlich viel Rot. Welche Angaben prüfst du, bevor du einen Ort heißer nennst?",
+            "en": "Two maps contain different amounts of red. What details do you check before calling one location hotter?"
+          }
+        }
+      ]
+    },
+    {
+      "key": "weg",
+      "title": {
+        "de": "Ein kühler Weg ist mehr als eine Zahl",
+        "en": "A cool route is more than one number"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Warum kann sich ein Weg unter Bäumen angenehmer anfühlen, obwohl die Lufttemperatur kaum anders ist? Dein Körper tauscht Energie auch durch Strahlung mit der Umgebung aus. Weniger direkte Sonne und weniger heiße Flächen können diesen Austausch deutlich verändern. Luftbewegung beeinflusst zusätzlich die Abgabe von Wärme und die Verdunstung an der Haut.",
+            "en": "Why can a tree-lined route feel more comfortable even if air temperature hardly differs? Your body also exchanges energy with its surroundings through radiation. Less direct sunlight and fewer hot surfaces can strongly change this exchange. Moving air additionally affects heat transfer and evaporation from the skin."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Eine Karte angenehmer Wege sollte deshalb mehr als Lufttemperaturen sammeln. Schatten, Sitzgelegenheiten, kurze Wegstrecken und zugängliche Übergänge zählen ebenfalls. Du kannst eine vorhandene Karte am Schreibtisch bewerten, ohne dich für Messungen absichtlich großer Hitze auszusetzen. Gute Stadtplanung verbindet physikalische Wirkung mit tatsächlicher Nutzbarkeit. Ein schattiger Umweg hilft wenig, wenn er für Menschen mit eingeschränkter Beweglichkeit nicht zugänglich ist.",
+            "en": "A map of comfortable routes should therefore record more than air temperature. Shade, seating, short distances and accessible crossings matter too. You can assess an existing map at a desk without deliberately exposing yourself to extreme heat for measurements. Good urban planning combines physical effects with practical usability. A shaded detour helps little if people with limited mobility cannot access it."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Plane auf einer einfachen Karte zwei Beobachtungen, mit denen du einen angenehmen Weg begründen würdest.",
+            "en": "Plan two observations on a simple map that would support your choice of a comfortable route."
+          }
+        },
+        {
+          "kind": "sources",
+          "items": [
+            {
+              "label": {
+                "de": "US EPA: Heat islands",
+                "en": "US EPA: Heat islands"
+              },
+              "url": "https://www.epa.gov/heatislands/what-are-heat-islands"
+            },
+            {
+              "label": {
+                "de": "US EPA: Trees and vegetation",
+                "en": "US EPA: Trees and vegetation"
+              },
+              "url": "https://www.epa.gov/heatislands/using-trees-and-vegetation-reduce-heat-islands"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "kind": "cloze",
+      "title": {
+        "de": "1. Lückentext",
+        "en": "1. Fill in the blanks"
+      },
+      "intro": {
+        "de": "Ergänze Begriffe aus dem Pfad.",
+        "en": "Complete using terms from the path."
+      },
+      "text": {
+        "de": "Eine wärmere Stadtregion heißt ___. Gebäude speichern tagsüber ___. Später geben sie unter anderem ___ ab. Zwischen Häusern verändert sich die ___. Bäume können durch ___ kühlen. Eine Wärmebildkamera erfasst Strahlung von ___. Eine Luftmessung braucht passenden ___. Für vergleichbare Karten muss die ___ übereinstimmen.",
+        "en": "A warmer urban area is a heat ___. Buildings store ___ during the day. Later they release thermal ___ among other transfers. Buildings change the ___. Trees can cool through ___. A thermal camera detects radiation from ___. Air measurement needs suitable radiation ___. Comparable maps need the same colour ___."
+      }
+    },
+    {
+      "kind": "compare",
+      "title": {
+        "de": "2. Vergleichen und erklären",
+        "en": "2. Compare and explain"
+      },
+      "intro": {
+        "de": "Begründe in wenigen Sätzen.",
+        "en": "Explain your reasoning in a few sentences."
+      },
+      "text": {
+        "de": "Vergleiche eine warme Hauswand und die Luft davor. Warum können ihre Temperaturen verschieden sein, und welches Gerät passt zu welcher Frage?",
+        "en": "Compare a warm wall with the air in front of it. Why can their temperatures differ, and which instrument suits each question?"
+      }
+    },
+    {
+      "kind": "reflect",
+      "title": {
+        "de": "3. Deine Alltagsidee",
+        "en": "3. Your everyday idea"
+      },
+      "intro": {
+        "de": "Entwickle und begründe deine Idee.",
+        "en": "Develop and explain your idea."
+      },
+      "text": {
+        "de": "Entwirf einen schattigen Weg für dein Wohnumfeld. Begründe zwei physikalische Vorteile und eine Anforderung an die Zugänglichkeit.",
+        "en": "Design a shaded route in your neighbourhood. Explain two physical benefits and one accessibility requirement."
+      }
+    }
+  ]
+}

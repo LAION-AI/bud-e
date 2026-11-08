@@ -1,0 +1,285 @@
+{
+  "key": "phys2-wirbelstroeme",
+  "title": {
+    "de": "Wie bremst ein Magnet ohne Berührung?",
+    "en": "How can a magnet brake without touching?"
+  },
+  "summary": {
+    "de": "Verfolge Wirbelströme vom Bremsblech bis zum Kochtopf und zum Transformator.",
+    "en": "Follow eddy currents from a braking plate to a cooking pot and a transformer."
+  },
+  "icon": "🌀",
+  "accent": "sky",
+  "minutes": 15,
+  "screens": [
+    {
+      "key": "schleifen",
+      "title": {
+        "de": "Stromkreise ohne aufgewickelten Draht",
+        "en": "Current loops without wound wire"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Warum kann ein Aluminiumblech zwischen Magnetpolen abgebremst werden, obwohl Aluminium nicht wie Eisen am Magneten haftet? Bewegt sich das Blech in einen räumlich begrenzten Feldbereich, ändert sich der magnetische Fluss durch mögliche Stromschleifen im Blech. Fluss beschreibt, vereinfacht, wie viel Magnetfeld eine gewählte Fläche durchsetzt. Seine Änderung kann eine elektrische Umlaufwirkung erzeugen: Induktion.",
+            "en": "Why can an aluminium plate be slowed between magnetic poles even though aluminium does not stick to a magnet like iron? As the plate enters a spatially limited field region, magnetic flux through possible current loops within it changes. Roughly, flux describes how much magnetic field passes through a chosen area. Its change can produce an electrical driving effect around a loop: induction."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Das zusammenhängende Metall bietet viele geschlossene Wege für Ladungsträger. Darin entstehen Wirbelströme. Sie heißen so, weil ihre Wege Schleifen bilden, nicht weil das Metall wie Wasser sichtbar herumwirbelt. Ihre Magnetfelder wirken gemäß der Lenzschen Regel der verursachenden Flussänderung entgegen. Beim Ein- und Austreten kann dadurch eine bremsende Kraft entstehen. Nicht jede Bewegung eines Leiters in jedem Feld führt jedoch zu dauernden Wirbelströmen: Entscheidend sind Feldverteilung, Geometrie und geschlossene Stromwege. Ein völlig gleichförmiges Feld über einer gleichförmig bewegten Platte ist deshalb kein ausreichendes Bild für jede Wirbelstrombremse.",
+            "en": "The continuous metal provides many closed paths for charge carriers. Eddy currents develop within them. Their name refers to looping paths, not to the metal visibly swirling like water. Their magnetic fields oppose the flux change that caused them, according to Lenz’s law. A braking force can therefore occur on entering and leaving the field. Not every conductor moving in every field produces continuous eddy currents, however: field distribution, geometry and closed current paths matter. A perfectly uniform field covering a uniformly moving plate is therefore not a sufficient picture of every eddy-current brake."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Ergänze eine Zeichnung mit begrenztem Magnetfeld und eintretender Metallplatte um mögliche Stromschleifen. Welche Änderung löst sie aus?",
+            "en": "Add possible current loops to a drawing of a metal plate entering a limited magnetic field. What change causes them?"
+          }
+        }
+      ]
+    },
+    {
+      "key": "waerme",
+      "title": {
+        "de": "Kontaktlos heißt nicht verlustfrei",
+        "en": "Contactless does not mean lossless"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Wohin geht die Bewegungsenergie bei einer Wirbelstrombremse? Die induzierten Ströme fließen durch Metall mit elektrischem Widerstand. Dabei erhöht sich seine innere Energie: Das Bremsmaterial wird warm. Die magnetische Wechselwirkung vermittelt also eine Umwandlung von Bewegungsenergie in Wärme, obwohl keine Bremsbeläge auf einer Scheibe reiben müssen.",
+            "en": "Where does kinetic energy go in an eddy-current brake? The induced currents flow through metal with electrical resistance. Its internal energy increases: the braking material warms up. Magnetic interaction therefore mediates a conversion from kinetic energy into heat even though brake pads need not rub against a disc."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Diese Bremse ist nicht dasselbe wie Rekuperation. Dort wird ein Teil der Energie gezielt elektrisch weitergeleitet und gespeichert; hier verteilt sich die Energie vor allem als Wärme im Leiter. Verschleiß durch Reibkontakt kann kleiner sein, aber Kühlung bleibt wichtig. Wird der Leiter im unveränderten Magnetfeld relativ zu den Magneten vollständig ruhig, endet diese bewegungsbedingte Induktion. Eine solche Wirbelstrombremse kann das Fahrzeug deshalb nicht allein dauerhaft im Stand festhalten. Für den Stillstand braucht es eine andere Haltevorrichtung. „Magnetisch“ verrät also noch nicht, ob ein System Energie speichert, erwärmt oder eine Last im Stand hält.",
+            "en": "This is not the same as regenerative braking. Regeneration deliberately transfers and stores part of the energy electrically; here it mainly becomes heat in the conductor. Wear from rubbing contact can be reduced, but cooling still matters. If the conductor becomes completely stationary relative to the magnets in an unchanged field, this motion-induced effect ends. Such an eddy-current brake therefore cannot hold a vehicle stationary by itself. Another holding mechanism is needed at rest. “Magnetic” alone does not tell us whether a system stores energy, heats up or holds a stationary load."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Vergleiche im Pfeilbild die Energieziele einer Wirbelstrombremse und einer rückspeisenden Generatorbremse. Warum brauchen beide eine vollständige Energiebilanz?",
+            "en": "Compare the energy destinations of an eddy-current brake and a regenerative generator brake using arrows. Why do both need a complete energy account?"
+          }
+        }
+      ]
+    },
+    {
+      "key": "schlitze",
+      "title": {
+        "de": "Warum Schlitze eine Bremse schwächen können",
+        "en": "Why slots can weaken a brake"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Warum bremst ein geschlitztes Metallpendel oft viel schwächer im selben Magnetfeld als eine geschlossene Platte? Die Schlitze unterbrechen große Stromwege. Kleinere oder ungünstigere Schleifen bleiben möglich, aber die ursprünglichen Wirbelströme können nicht mehr ungehindert fließen. So lässt sich im Vergleich zwischen zwei vorbereiteten Darstellungen erkennen, dass die Stromwege eine entscheidende Rolle spielen.",
+            "en": "Why is a slotted metal pendulum often damped much less in the same magnetic field than a solid plate? Slots interrupt large current paths. Smaller or less effective loops may remain, but the original eddy currents can no longer flow freely. Comparing two prepared diagrams therefore reveals that current paths play a crucial role."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Bei einem Transformator ist dieser Gedanke besonders nützlich. Sein veränderlicher Magnetfluss soll eine Spannung in einer zweiten Spule induzieren, nicht unnötig den Kern erhitzen. Viele Kerne für niedrige Frequenzen bestehen deshalb aus dünnen, gegeneinander isolierten Blechen. Die Isolierschichten erschweren große Wirbelstromschleifen quer durch den Stapel. Das verringert bestimmte Verluste, beseitigt aber nicht jeden Energieverlust. Kernmaterial, Frequenz und Aufbau müssen zusammenpassen. Wir betrachten nur Schnittzeichnungen; Netzgeräte werden dafür weder geöffnet noch verändert.",
+            "en": "This idea is especially useful in a transformer. Its changing magnetic flux should induce voltage in a second coil, not unnecessarily heat the core. Many low-frequency cores therefore consist of thin sheets electrically insulated from one another. The insulating layers obstruct large eddy-current loops across the stack. This reduces certain losses without eliminating every energy loss. Core material, frequency and construction must be matched. We examine cross-sectional drawings only; mains-powered devices are neither opened nor modified."
+          }
+        },
+        {
+          "kind": "table",
+          "caption": {
+            "de": "Kurz gemerkt",
+            "en": "Quick reminder"
+          },
+          "head": [
+            {
+              "de": "Anordnung",
+              "en": "Arrangement"
+            },
+            {
+              "de": "Gewünschte Wirkung",
+              "en": "Desired effect"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "de": "Bremsplatte",
+                "en": "Brake plate"
+              },
+              {
+                "de": "Wirbelströme bremsen",
+                "en": "Eddy currents slow motion"
+              }
+            ],
+            [
+              {
+                "de": "Geschlitzte Platte",
+                "en": "Slotted plate"
+              },
+              {
+                "de": "Große Schleifen unterbrochen",
+                "en": "Large loops interrupted"
+              }
+            ],
+            [
+              {
+                "de": "Isolierte Kernbleche",
+                "en": "Insulated core sheets"
+              },
+              {
+                "de": "Weniger unerwünschte Erwärmung",
+                "en": "Less unwanted heating"
+              }
+            ]
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Ein Kern soll Magnetfluss gut führen, große Stromschleifen aber verhindern. Warum erfüllt ein Blechstapel beide Aufgaben besser als ein massiver Metallblock?",
+            "en": "A core should guide magnetic flux but prevent large current loops. Why can stacked sheets serve both purposes better than a solid metal block?"
+          }
+        }
+      ]
+    },
+    {
+      "key": "kochen",
+      "title": {
+        "de": "Wenn dieselbe Erwärmung erwünscht ist",
+        "en": "When the same heating is useful"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Warum wird ein geeigneter Topf auf einem Induktionskochfeld warm, obwohl kein Heizdraht den Topfboden berührt? Eine Spule unter der Oberfläche wird mit Wechselstrom betrieben. Ihr Magnetfeld ändert sich dadurch ständig. Im leitenden Topfboden werden Ströme induziert, deren elektrische Wirkung das Material erwärmt. Der Topf darf dabei relativ zur Spule stillstehen: Diesmal ändert sich das Feld selbst.",
+            "en": "Why does a suitable pot warm up on an induction hob even though no heating wire touches its base? A coil beneath the surface carries alternating current. Its magnetic field therefore changes continuously. Currents are induced in the conducting base and heat the material through electrical resistance. The pot can remain stationary relative to the coil: this time the field itself changes."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Übliche Haushaltsgeräte sind für geeignete, magnetisch gut ansprechende Topfböden ausgelegt. Nicht jeder Metalltopf funktioniert gleich gut. Bei solchen Materialien kann neben Wirbelströmen auch das wiederholte Ändern ihrer Magnetisierung zur Erwärmung beitragen. Die Energie kommt aus der elektrischen Versorgung, nicht aus einem sich verbrauchenden Magneten. Außerdem kann die Glasfläche durch den heißen Topf heiß werden. Kontaktlose Energieübertragung bedeutet also weder eine kalte Oberfläche noch gefahrloses Berühren. Der Vergleich mit der Bremse zeigt einen wichtigen Technikgedanken: Derselbe physikalische Effekt kann je nach Ziel erwünscht oder störend sein.",
+            "en": "Typical household appliances are designed for suitable bases that respond strongly to a magnetic field. Not every metal pot works equally well. In such materials, repeated changes of magnetisation can contribute to heating alongside eddy currents. Energy comes from the electrical supply, not from a magnet being used up. The glass surface can also become hot from the pot. Contactless energy transfer therefore means neither a cold surface nor safe touching. Comparing the hob with the brake illustrates an important engineering idea: the same physical effect can be useful or unwanted depending on the goal."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Ordne Bremsplatte, Transformatorenkern und Topfboden nach ihrer gewünschten Erwärmung. Welche konstruktive Entscheidung folgt daraus jeweils?",
+            "en": "Classify a brake plate, transformer core and pot base by whether heating is desired. What design decision follows in each case?"
+          }
+        },
+        {
+          "kind": "sources",
+          "items": [
+            {
+              "label": {
+                "de": "OpenStax: Eddy Currents",
+                "en": "OpenStax: Eddy Currents"
+              },
+              "url": "https://openstax.org/books/university-physics-volume-2/pages/13-5-eddy-currents"
+            },
+            {
+              "label": {
+                "de": "University of Toronto: Magnetic Damping",
+                "en": "University of Toronto: Magnetic Damping"
+              },
+              "url": "https://ugdemos.physics.utoronto.ca/db/demos/magnetic-damping"
+            },
+            {
+              "label": {
+                "de": "OpenStax: Transformers",
+                "en": "OpenStax: Transformers"
+              },
+              "url": "https://openstax.org/books/college-physics-2e/pages/23-7-transformers"
+            },
+            {
+              "label": {
+                "de": "U.S. Department of Energy: Induction Cooking",
+                "en": "U.S. Department of Energy: Induction Cooking"
+              },
+              "url": "https://www.energy.gov/articles/making-switch-induction-stoves-or-cooktops"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "kind": "cloze",
+      "title": {
+        "de": "1. Lückentext",
+        "en": "1. Fill in the blanks"
+      },
+      "intro": {
+        "de": "Ergänze passende Begriffe aus dem Pfad.",
+        "en": "Complete the terms from this path."
+      },
+      "text": {
+        "de": "Eine Änderung des magnetischen ___ kann Induktion verursachen. Geschlossene Stromschleifen in einem Metall heißen ___. Ihre Wirkung folgt der ___ Regel. Elektrischer ___ führt zur Erwärmung des Leiters. Die Bewegungsenergie wird dabei vor allem in ___ Energie umgewandelt. Große Stromwege lassen sich durch ___ unterbrechen. Dünne Kernbleche sind gegeneinander elektrisch ___. Beim Kochfeld erzeugt ___ das veränderliche Magnetfeld. Elektrische Energie zurückzuspeichern heißt ___.",
+        "en": "A change in magnetic ___ can cause induction. Closed current loops within metal are called ___. Their effect follows ___ law. Electrical ___ causes the conductor to heat up. Kinetic energy is mainly converted into ___ energy. Large current paths can be interrupted by ___. Thin core sheets are electrically ___ from one another. In a hob, ___ produces the changing magnetic field. Recovering energy electrically during braking is called ___."
+      }
+    },
+    {
+      "kind": "compare",
+      "title": {
+        "de": "2. Vergleichen und erklären",
+        "en": "2. Compare and explain"
+      },
+      "intro": {
+        "de": "Antworte in drei kurzen Sätzen.",
+        "en": "Answer in three short sentences."
+      },
+      "text": {
+        "de": "Vergleiche Induktionskochfeld und Wirbelstrombremse: Was ändert jeweils den Fluss, woher kommt Energie und wo landet sie?",
+        "en": "Compare an induction hob and an eddy-current brake: what changes the flux, where does energy come from, and where does it go?"
+      }
+    },
+    {
+      "kind": "reflect",
+      "title": {
+        "de": "3. Deine Idee",
+        "en": "3. Your idea"
+      },
+      "intro": {
+        "de": "Begründe deine Idee in drei kurzen Sätzen.",
+        "en": "Explain your idea in three short sentences."
+      },
+      "text": {
+        "de": "Entwirf eine technische Begründung für isolierte Kernbleche. Erkläre auch, warum derselbe Wunsch nach kleinen Wirbelströmen nicht für einen erhitzten Topfboden gilt.",
+        "en": "Write a design explanation for insulated core sheets. Also explain why the same desire for small eddy currents does not apply to a heated pot base."
+      }
+    }
+  ]
+}

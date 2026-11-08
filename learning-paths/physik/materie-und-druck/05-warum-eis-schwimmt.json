@@ -1,0 +1,268 @@
+{
+  "key": "phys-warum-eis-schwimmt",
+  "title": {
+    "de": "Warum schwimmt Eis oben?",
+    "en": "Why does ice float?"
+  },
+  "summary": {
+    "de": "Vom Eiswürfel zum Wintersee: Entdecke eine ungewöhnliche Eigenschaft von Wasser.",
+    "en": "From an ice cube to a winter lake: discover an unusual property of water."
+  },
+  "icon": "🧊",
+  "accent": "sky",
+  "minutes": 15,
+  "screens": [
+    {
+      "key": "eiswuerfel",
+      "title": {
+        "de": "Gleicher Stoff, anderer Platzbedarf",
+        "en": "Same substance, different space"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Warum bleibt ein Eiswürfel oben im Wasserglas, obwohl er aus demselben Stoff besteht? Entscheidend ist die Dichte: Masse pro Volumen. Zwei gleich große Portionen können unterschiedlich schwer sein. Eis hat unter Alltagsbedingungen eine geringere Dichte als flüssiges Wasser. Eine gleich große Portion Eis enthält deshalb weniger Masse.",
+            "en": "Why does an ice cube stay at the top of a glass of water even though both are the same substance? Density matters: mass per volume. Two portions of the same size can have different masses. Under everyday conditions, ice has a lower density than liquid water. An equal-sized portion of ice therefore contains less mass."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Beim Gefrieren ordnen sich die Wassermoleküle zu einem vergleichsweise offenen Gerüst. Moleküle sind kleine Teilchengruppen; ein Wassermolekül besteht aus zwei Wasserstoffatomen und einem Sauerstoffatom. Das Gerüst braucht mehr Platz als dieselbe Wassermenge zuvor. Es kommen weder neue Teilchen hinzu, noch werden die einzelnen Moleküle plötzlich riesig. Der Abstand und die Anordnung verändern den Platzbedarf der ganzen Portion.",
+            "en": "During freezing, water molecules form a relatively open framework. Molecules are small groups of atoms; a water molecule contains two hydrogen atoms and one oxygen atom. The framework needs more space than the same amount of water did before. No new particles appear, and the individual molecules do not suddenly become enormous. Their spacing and arrangement change how much room the whole portion needs."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Skizziere dieselbe Anzahl Punkte einmal dicht und einmal als offenes Gerüst. Was stellt das Modell dar, und was nicht?",
+            "en": "Sketch the same number of dots packed closely and then in an open framework. What does your model represent, and what does it leave out?"
+          }
+        }
+      ]
+    },
+    {
+      "key": "schwimmen",
+      "title": {
+        "de": "Warum nur ein kleiner Teil herausragt",
+        "en": "Why only a little sticks out"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Warum versteckt sich der größte Teil eines Eisbergs unter Wasser? Wasser übt eine Auftriebskraft nach oben aus. Sie entspricht der Gewichtskraft des verdrängten Wassers. Schwimmendes Eis taucht so weit ein, bis diese Kraft seine eigene Gewichtskraft ausgleicht. Deshalb hängt der eingetauchte Anteil vom Dichteverhältnis ab.",
+            "en": "Why is most of an iceberg hidden underwater? Water exerts an upward buoyant force. It equals the weight of the displaced water. Floating ice sinks in until this force balances its own weight. The submerged fraction therefore depends on the ratio of the densities."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Für reines Eis in Süßwasser sind grob neun Zehntel des Volumens unter Wasser. Der genaue Anteil hängt von den Dichten ab, etwa von Salzgehalt und eingeschlossener Luft. Bei gleichem Dichteverhältnis bleibt der eingetauchte Volumenanteil gleich. Die Form bestimmt dagegen mit, wie das Eis liegt und welcher Gipfel sichtbar ist. Aus dem sichtbaren Teil kannst du deshalb nicht einfach die genaue Form unter Wasser ableiten.",
+            "en": "For pure ice in fresh water, roughly nine tenths of its volume is submerged. The exact fraction depends on the densities, affected by salt content and trapped air. At the same density ratio, the submerged volume fraction stays the same. Shape instead affects the floating orientation and which peak is visible. The visible part therefore does not simply reveal the exact shape underwater."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Ein kleiner und ein großer Eiswürfel aus demselben reinen Eis schwimmen in Süßwasser. Vergleiche den eingetauchten Anteil, nicht die absolute Menge.",
+            "en": "A small and a large cube made from the same pure ice float in fresh water. Compare their submerged fractions, not the absolute amounts."
+          }
+        }
+      ]
+    },
+    {
+      "key": "viergrad",
+      "title": {
+        "de": "Wasser macht kurz vor dem Frieren etwas Besonderes",
+        "en": "Water behaves unusually before freezing"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Warum liegt im Winter oft flüssiges Wasser unter einer Eisdecke? Süßwasser ist bei ungefähr 4 °C am dichtesten. Kühlt wärmeres Wasser bis dahin ab, wird es dichter und kann absinken. Kühlt es von 4 °C weiter Richtung 0 °C ab, wird es dagegen wieder weniger dicht.",
+            "en": "Why is there often liquid water beneath winter ice? Fresh water is densest at about 4 °C. As warmer water cools towards that temperature, it becomes denser and can sink. As it cools further from 4 °C towards 0 °C, however, it becomes less dense again."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "So kann sehr kaltes Wasser oben bleiben und dort gefrieren. Die Eisdecke bremst anschließend den Energieaustausch mit der kalten Luft. Ein See friert dadurch nicht zwangsläufig vollständig zu. Seine Tiefe, Wind und Wetter spielen ebenfalls eine Rolle. Die Erklärung beschreibt eine typische Situation, keine Temperaturgarantie für jeden See.",
+            "en": "Very cold water can therefore remain at the surface and freeze there. The ice layer then slows energy transfer to the cold air. A lake consequently does not necessarily freeze solid. Its depth, wind and weather also matter. This describes a typical situation, not a temperature guarantee for every lake."
+          }
+        },
+        {
+          "kind": "table",
+          "caption": {
+            "de": "Kurz gemerkt",
+            "en": "Quick reminder"
+          },
+          "head": [
+            {
+              "de": "Süßwasser abkühlen",
+              "en": "Cooling fresh water"
+            },
+            {
+              "de": "Dichte",
+              "en": "Density"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "de": "Über 4 °C in Richtung 4 °C",
+                "en": "Above 4 °C towards 4 °C"
+              },
+              {
+                "de": "Nimmt zu",
+                "en": "Increases"
+              }
+            ],
+            [
+              {
+                "de": "Unter 4 °C in Richtung 0 °C",
+                "en": "Below 4 °C towards 0 °C"
+              },
+              {
+                "de": "Nimmt ab",
+                "en": "Decreases"
+              }
+            ]
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Zeichne eine typische Schichtung im Wintersee und beschrifte oben und unten.",
+            "en": "Draw a typical winter layering in a lake and label the top and bottom."
+          }
+        }
+      ]
+    },
+    {
+      "key": "alltag",
+      "title": {
+        "de": "Mehr Platz kann zum Problem werden",
+        "en": "Needing more space can cause trouble"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Warum soll eine Wasserflasche nicht randvoll und fest verschlossen ins Gefrierfach? Gefrierendes Wasser braucht mehr Raum. Kann es sich nicht ausdehnen, entstehen große Kräfte auf die Hülle. Eine Flasche kann beschädigt werden. Das ist eine Erklärung, kein Versuchsvorschlag mit geschlossenen Behältern.",
+            "en": "Why should a water bottle not go into the freezer completely full and tightly sealed? Freezing water needs more room. If it cannot expand, large forces can act on the container. A bottle can be damaged. This explains the effect; it is not an experiment to try with sealed containers."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "In Felsspalten kann gefrierendes Wasser ebenfalls zur Verwitterung beitragen: Gestein wird durch wiederholte Vorgänge verändert und zerlegt. Im Alltag reicht ein Eiswürfel im offenen Glas, um das Schwimmen zu beobachten. Eine Eisdecke auf einem See ist dagegen kein geeigneter Untersuchungsort. Aus der Tatsache, dass Eis schwimmt, folgt nichts über seine Tragfähigkeit. Dünnes und dickes Eis können beide schwimmen; Menschen sicher tragen ist eine ganz andere Frage.",
+            "en": "Freezing water in rock cracks can also contribute to weathering: repeated processes change and break down rock. An ice cube in an open glass is enough to observe floating at home. A frozen lake, however, is not a suitable place for this investigation. Floating tells you nothing about whether ice can support a person. Thin and thick ice can both float; safely carrying people is a completely different question."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Erkläre den Unterschied zwischen den Aussagen „Eis schwimmt“ und „Diese Eisdecke trägt Menschen“.",
+            "en": "Explain the difference between “Ice floats” and “This layer of ice can support people.”"
+          }
+        },
+        {
+          "kind": "sources",
+          "items": [
+            {
+              "label": {
+                "de": "USGS: Water Density",
+                "en": "USGS: Water Density"
+              },
+              "url": "https://www.usgs.gov/water-science-school/science/water-density"
+            },
+            {
+              "label": {
+                "de": "British Geological Survey: Weathering",
+                "en": "British Geological Survey: Weathering"
+              },
+              "url": "https://www.bgs.ac.uk/discovering-geology/geological-processes/weathering/"
+            },
+            {
+              "label": {
+                "de": "NOAA: Can the Ocean Freeze?",
+                "en": "NOAA: Can the Ocean Freeze?"
+              },
+              "url": "https://oceanservice.noaa.gov/facts/oceanfreeze.html"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "kind": "cloze",
+      "title": {
+        "de": "1. Lückentext",
+        "en": "1. Fill in the blanks"
+      },
+      "intro": {
+        "de": "Ergänze passende Begriffe aus dem Pfad.",
+        "en": "Complete the terms from this path."
+      },
+      "text": {
+        "de": "Masse pro Volumen heißt ___. Eis besteht wie Wasser aus ___. Beim Gefrieren entsteht ein offenes ___. Dadurch braucht dieselbe Wassermenge mehr ___. Wasser übt nach oben eine ___ aus. Beim Schwimmen gleicht sie die ___ aus. Süßwasser ist bei ungefähr ___ Grad Celsius am dichtesten. Die Eisdecke bremst den Austausch von ___ mit der Luft.",
+        "en": "Mass per volume is called ___. Like liquid water, ice consists of ___. Freezing forms an open ___. The same amount of water therefore needs more ___. Water exerts an upward ___. During floating it balances the object's ___. Fresh water is densest at about ___ degrees Celsius. Ice slows the transfer of ___ to the air."
+      }
+    },
+    {
+      "kind": "compare",
+      "title": {
+        "de": "2. Vergleichen und erklären",
+        "en": "2. Compare and explain"
+      },
+      "intro": {
+        "de": "Antworte in drei kurzen Sätzen.",
+        "en": "Answer in three short sentences."
+      },
+      "text": {
+        "de": "Vergleiche eine gleich schwere Portion flüssiges Wasser und Eis: Teilchenzahl, Volumen und Dichte.",
+        "en": "Compare equal masses of liquid water and ice: particle number, volume and density."
+      }
+    },
+    {
+      "kind": "reflect",
+      "title": {
+        "de": "3. Deine Idee",
+        "en": "3. Your idea"
+      },
+      "intro": {
+        "de": "Begründe deine Idee in drei kurzen Sätzen.",
+        "en": "Explain your idea in three short sentences."
+      },
+      "text": {
+        "de": "Entwirf eine Bildunterschrift für einen Wintersee, die das flüssige Wasser unter dem Eis erklärt, aber keine sichere Begehbarkeit verspricht.",
+        "en": "Write a winter-lake caption that explains liquid water beneath ice without implying that walking on the ice is safe."
+      }
+    }
+  ]
+}

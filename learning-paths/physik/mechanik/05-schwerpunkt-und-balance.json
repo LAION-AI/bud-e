@@ -1,0 +1,271 @@
+{
+  "key": "phys-schwerpunkt-und-balance",
+  "title": {
+    "de": "Warum kippt ein Rucksack dich nach hinten?",
+    "en": "Why can a backpack tip you backwards?"
+  },
+  "summary": {
+    "de": "Entdecke Schwerpunkt, Standfläche und den Trick hinter sicherer Balance.",
+    "en": "Discover centre of gravity, support area and the idea behind balance."
+  },
+  "icon": "⚖️",
+  "accent": "sky",
+  "minutes": 15,
+  "screens": [
+    {
+      "key": "schwerpunkt",
+      "title": {
+        "de": "Ein Punkt für die ganze Gewichtskraft",
+        "en": "One point for the whole weight"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Warum lehnst du dich mit einem schweren Rucksack oft etwas nach vorn? Für die Wirkung der Schwerkraft können wir die Masse von Körper und Rucksack gedanklich in einem Punkt zusammenfassen: dem Schwerpunkt. In Erdnähe wirkt die gesamte Gewichtskraft so, als würde sie dort nach unten angreifen.",
+            "en": "Why do you often lean forward slightly with a heavy backpack? For the effect of gravity, we can imagine the mass of your body and backpack concentrated at one point: the centre of gravity. Near Earth’s surface, the total weight acts as if it were applied downwards there."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Der Schwerpunkt ist kein festes Organ. Seine Lage hängt davon ab, wie die Masse verteilt ist. Ein Rucksack verschiebt den gemeinsamen Schwerpunkt nach hinten. Deine veränderte Haltung kann ihn wieder über die Füße bringen. Auch das Ausstrecken eines Arms verändert die Verteilung. Bei einem gleichmäßigen Lineal liegt der Schwerpunkt ungefähr in der Mitte; bei einem Hammer näher am schweren Kopf. Die geometrische Mitte allein reicht also nicht.",
+            "en": "The centre of gravity is not a fixed organ. Its position depends on how mass is distributed. A backpack shifts the combined centre backwards. Changing your posture can bring it back over your feet. Extending an arm also changes the distribution. For a uniform ruler, the centre is approximately halfway along; for a hammer, it is closer to the heavy head. The geometric middle alone is therefore not enough."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Markiere den vermuteten Schwerpunkt in Skizzen eines gleichmäßigen Lineals und eines Hammers. Begründe den Unterschied.",
+            "en": "Mark the likely centre of gravity in sketches of a uniform ruler and a hammer. Explain the difference."
+          }
+        }
+      ]
+    },
+    {
+      "key": "standflaeche",
+      "title": {
+        "de": "Ein unsichtbarer Rand unter den Füßen",
+        "en": "An invisible boundary under your feet"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Warum stehst du mit etwas Abstand zwischen den Füßen oft stabiler? Die Standfläche umfasst die Kontaktstellen zum Boden und den Bereich dazwischen. Solange die senkrechte Linie vom Schwerpunkt innerhalb dieser Fläche liegt, kann ein ruhender Körper auf waagerechtem Boden grundsätzlich im Gleichgewicht bleiben.",
+            "en": "Why is standing with your feet slightly apart often more stable? The support area includes the ground contact points and the region between them. While the vertical line through the centre of gravity stays within this area, a stationary body on level ground can in principle remain balanced."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Wandert die Linie über den Rand hinaus, entsteht durch die Gewichtskraft eine Kippwirkung um die äußere Kontaktkante. Der Körper beginnt zu kippen, wenn nichts anderes ihn hält. Ein Mensch kann reagieren, etwa mit einem Schritt; eine starre Kiste kann das nicht. Unser einfaches Bild beschreibt vor allem ruhiges Stehen. Beim Laufen und Springen verändern sich Kontakte und Bewegung ständig. Dort reicht ein eingefrorenes Standbild nicht für jede Erklärung.",
+            "en": "If the line moves beyond the edge, weight creates a turning effect about the outer contact edge. The body starts tipping unless something else supports it. A person can respond by taking a step; a rigid box cannot. Our simple picture mainly describes standing still. During running and jumping, contacts and motion change continually. A frozen snapshot is therefore not enough to explain everything."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Zeichne eine Kiste kurz vor dem Kippen. Wo liegen Schwerpunktlinie und Kippkante zueinander?",
+            "en": "Draw a box just before tipping. How are the centre-of-gravity line and tipping edge positioned?"
+          }
+        }
+      ]
+    },
+    {
+      "key": "kippen",
+      "title": {
+        "de": "Warum breite Möbel oft weniger leicht kippen",
+        "en": "Why wide furniture often tips less easily"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Welcher Turm kippt bei derselben langsamen Neigung eher: ein hoher schmaler oder ein niedriger breiter? Entscheidend ist, wann die Schwerpunktlinie den Rand erreicht. Ein tiefer Schwerpunkt und eine breite Standfläche lassen im einfachen Modell mehr Neigung zu. Das erklärt viele Formen von Ständern und Sockeln.",
+            "en": "Which tower tips sooner under the same slow tilt: a tall narrow one or a low wide one? What matters is when the centre-of-gravity line reaches the edge. A low centre and broad support area allow more tilt in the simple model. This explains many shapes of stands and bases."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Gleiche Masse bedeutet deshalb nicht gleiche Kippsicherheit. Auch die Verteilung zählt. Du kannst die Idee mit zwei gezeichneten Türmen prüfen; schwere Möbel werden nicht gekippt. Rutschen ist außerdem etwas anderes als Kippen: Dabei verschiebt sich der Kontakt zum Boden, statt dass sich der Gegenstand zunächst um eine Kante dreht.",
+            "en": "Equal mass therefore does not mean equal resistance to tipping. Distribution matters too. Test the idea with two drawn towers; do not tilt heavy furniture. Sliding is also different from tipping: the contact moves across the floor instead of the object initially rotating about an edge."
+          }
+        },
+        {
+          "kind": "table",
+          "caption": {
+            "de": "Kurz gemerkt",
+            "en": "Quick reminder"
+          },
+          "head": [
+            {
+              "de": "Veränderung",
+              "en": "Change"
+            },
+            {
+              "de": "Im einfachen Kippmodell",
+              "en": "In the simple tipping model"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "de": "Standfläche breiter",
+                "en": "Wider support area"
+              },
+              {
+                "de": "Rand wird später erreicht",
+                "en": "Edge is reached later"
+              }
+            ],
+            [
+              {
+                "de": "Schwerpunkt tiefer",
+                "en": "Lower centre of gravity"
+              },
+              {
+                "de": "Mehr Neigung möglich",
+                "en": "More tilt is possible"
+              }
+            ],
+            [
+              {
+                "de": "Zusatzmasse oben",
+                "en": "Extra mass at the top"
+              },
+              {
+                "de": "Kann Kippen erleichtern",
+                "en": "Can make tipping easier"
+              }
+            ]
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Wähle eine Verbesserung für einen gezeichneten hohen Ständer und erkläre, wie sie die Schwerpunktlinie beeinflusst.",
+            "en": "Choose an improvement for a drawing of a tall stand and explain its effect on the centre-of-gravity line."
+          }
+        }
+      ]
+    },
+    {
+      "key": "ausserhalb",
+      "title": {
+        "de": "Ein Schwerpunkt muss nicht im Material liegen",
+        "en": "The centre need not lie inside the material"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Wo liegt der Schwerpunkt eines gleichmäßigen Rings? In seiner Mitte – also in einem Loch! Der Schwerpunkt beschreibt eine Massenverteilung. Deshalb muss an diesem Ort kein Material vorhanden sein. Das überraschende Beispiel hilft, den Punkt nicht als eingebauten kleinen Gegenstand misszuverstehen.",
+            "en": "Where is the centre of gravity of a uniform ring? At its centre – in a hole! The centre describes a distribution of mass. There does not have to be any material at that location. This surprising example helps us avoid imagining it as a tiny object built into the body."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Bei manchen Balancierspielzeugen liegen zusätzliche Massen seitlich und weit unten. Dadurch kann der gemeinsame Schwerpunkt unter dem Auflagepunkt liegen. Wird das Spielzeug leicht ausgelenkt, hebt sich der Schwerpunkt. Die Schwerkraft wirkt dann zurück zur tiefsten Lage. Das ist stabiles Gleichgewicht: Nach einer kleinen Störung wirkt eine Rückkehrbewegung. Reibung bremst das anschließende Wackeln. Entscheidend ist die gesamte Anordnung, nicht nur die Stelle, an der das Spielzeug scheinbar auf seiner Spitze steht.",
+            "en": "Some balancing toys have extra masses to the sides and far below. Their combined centre can then lie below the support point. A slight displacement raises the centre, so gravity acts back towards its lowest position. This is stable equilibrium: after a small disturbance there is a restoring tendency. Friction damps the subsequent wobbling. The whole arrangement matters, not just the spot where the toy seems to balance on its tip."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Skizziere ein Balancierspielzeug mit tief liegenden Zusatzmassen. Markiere Auflagepunkt und möglichen gemeinsamen Schwerpunkt.",
+            "en": "Sketch a balancing toy with low additional masses. Mark its support point and a possible combined centre of gravity."
+          }
+        },
+        {
+          "kind": "sources",
+          "items": [
+            {
+              "label": {
+                "de": "OpenStax: Stability",
+                "en": "OpenStax: Stability"
+              },
+              "url": "https://openstax.org/books/college-physics-ap-courses-2e/pages/9-3-stability"
+            },
+            {
+              "label": {
+                "de": "NASA Glenn: Center of Gravity",
+                "en": "NASA Glenn: Center of Gravity"
+              },
+              "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/center-of-gravity/"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "kind": "cloze",
+      "title": {
+        "de": "1. Lückentext",
+        "en": "1. Fill in the blanks"
+      },
+      "intro": {
+        "de": "Ergänze passende Begriffe aus dem Pfad.",
+        "en": "Complete the terms from this path."
+      },
+      "text": {
+        "de": "Die Massenverteilung lässt sich für die Gewichtswirkung durch den ___ beschreiben. Die Schwerkraft wirkt als ___ nach unten. Kontaktstellen und ihr Zwischenbereich bilden die ___. Beim Kippen dreht sich ein Gegenstand zunächst um eine ___. Eine tiefere Schwerpunktlage kann die ___ erhöhen. Ein ruhender ausgeglichener Zustand heißt ___. Eine Rückkehrtendenz kennzeichnet ein ___ Gleichgewicht. Beim gleichmäßigen Ring liegt der Schwerpunkt im ___.",
+        "en": "The mass distribution can be represented for gravity by the ___. Gravity acts downwards as ___. Contact points and the region between them form the ___. During tipping, an object initially turns about an ___. A lower centre of gravity can increase ___. A balanced state at rest is called ___. A restoring tendency characterises ___ equilibrium. A uniform ring’s centre of gravity lies in its ___."
+      }
+    },
+    {
+      "kind": "compare",
+      "title": {
+        "de": "2. Vergleichen und erklären",
+        "en": "2. Compare and explain"
+      },
+      "intro": {
+        "de": "Antworte in drei kurzen Sätzen.",
+        "en": "Answer in three short sentences."
+      },
+      "text": {
+        "de": "Vergleiche zwei gleich schwere Ständer mit gleicher Standfläche: Einer trägt die meiste Masse oben, der andere unten. Welcher verträgt im Modell mehr langsame Neigung?",
+        "en": "Compare two equally heavy stands with the same support area: one carries most mass high up, the other low down. Which tolerates more slow tilt in the model?"
+      }
+    },
+    {
+      "kind": "reflect",
+      "title": {
+        "de": "3. Deine Idee",
+        "en": "3. Your idea"
+      },
+      "intro": {
+        "de": "Begründe deine Idee in drei kurzen Sätzen.",
+        "en": "Explain your idea in three short sentences."
+      },
+      "text": {
+        "de": "Entwirf auf Papier einen stabilen Handyhalter. Begründe zwei Merkmale mit Schwerpunkt und Standfläche.",
+        "en": "Design a stable phone stand on paper. Explain two features using centre of gravity and support area."
+      }
+    }
+  ]
+}

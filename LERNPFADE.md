@@ -284,7 +284,7 @@ Kein freier HTML-/SVG-Code in der JSON-Datei; nur geprüfte Kennungen aus
 
 Kennungen: `atom`, `circuit`, `short-circuit`, `ammeter-voltmeter`,
 `series-parallel`, `two-way-switch`, `induction`, `shadow`, `reflection`,
-`refraction`, `motion-graphs`, `energy-chain`. Eine verständliche Bildunterschrift
+`refraction`, `motion-graphs`, `energy-chain`, `huygens`, `light-clock`. Eine verständliche Bildunterschrift
 in beiden Sprachen ist Pflicht. Physik-Sek-I-Pfade verwenden vier bis fünf
 kompakte Leseseiten mit Alltagsfrage und Denkauftrag, meist etwa 110–180 Wörter
 pro Sprache und Seite. Das historische 200-Wörter-Minimum gilt hier nicht.
@@ -295,6 +295,10 @@ dürfen vorkommen; Rechenserien gehören in zusätzliche Übungen. Keine Seite
 wird für ein Wortminimum aufgefüllt. Neue Fachbegriffe werden beim ersten
 Auftauchen am Beispiel erklärt. Themenbereiche bieten möglichst drei bis fünf
 inhaltlich unterscheidbare Pfade, statt denselben Text mehrfach zu zeigen.
+Breitere Vertiefungsbereiche können mehr Pfade enthalten, insbesondere die
+zusätzlichen Themen der Oberstufe zu Raumzeit und Relativität. Auch interessante
+Anwendungen bleiben fachlich sauber: bestätigte Messungen, Modelle und bisher
+nicht nachgewiesene Möglichkeiten (z. B. Wurmlöcher) werden unterschieden.
 Abgleich mit Mittel- und Studienstufenplänen sowie ergänzende Themen:
 `docs/physics-expansion-20261108.json`.
 
@@ -365,6 +369,10 @@ die Datei mit `Content-Disposition: attachment` wirklich herunterladen lassen.
 
 **Jede Zeile muss genau so viele Zellen haben wie es Überschriften gibt.**
 Das ist der häufigste Fehler; die Prüfung sagt dir Zeile und Anzahl.
+Für Merktabellen eignen sich kurze Erklärungen und ein greifbares Beispiel pro
+Zeile. Wenn eine Gesamtübersicht angekündigt wird, müssen alle im Pfad genannten
+Formen darin vorkommen. Unterformen kennzeichnen, statt sie als unabhängige
+Grundformen zu zählen. Lange Tabellenzellen dürfen auch auf dem Handy umbrechen.
 
 ```json
 {

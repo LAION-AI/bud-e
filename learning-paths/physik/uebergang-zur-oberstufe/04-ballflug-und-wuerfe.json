@@ -1,0 +1,278 @@
+{
+  "key": "phys-ballflug-und-wuerfe",
+  "title": {
+    "de": "Warum fliegt ein Ball im Bogen?",
+    "en": "Why does a ball follow an arc?"
+  },
+  "summary": {
+    "de": "Zerlege einen Wurf in zwei Bewegungen und prüfe, wann das einfache Modell reicht.",
+    "en": "Split a throw into two motions and test when the simple model is enough."
+  },
+  "icon": "🏀",
+  "accent": "sky",
+  "minutes": 15,
+  "screens": [
+    {
+      "key": "zwei",
+      "title": {
+        "de": "Zwei Richtungen, eine gemeinsame Uhr",
+        "en": "Two directions, one shared clock"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Was macht ein Basketball nach dem Loslassen? Deine Hand übt dann keine weitere Schubkraft aus. Im ersten Modell wirkt nur die Gewichtskraft nach unten. Wir lassen Luftwiderstand und Drehung zunächst weg. Der Ball bewegt sich trotzdem vorwärts: Bewegung braucht keine dauernde Kraft in Bewegungsrichtung.",
+            "en": "What does a basketball do after release? Your hand no longer provides a pushing force. In our first model, only weight acts downwards. We initially leave out air resistance and spin. The ball still moves forwards: motion does not require a continuous force in its direction."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Wir zerlegen die Bewegung in einen waagerechten und einen senkrechten Anteil. Waagerecht bleibt die Geschwindigkeit im Modell gleich. Senkrecht ändert die Schwerkraft sie fortlaufend. Beide Anteile gehören zu demselben Ball und derselben Zeit. Denk an transparente Zeichnungen, die übereinandergelegt eine gemeinsame Spur ergeben. Die waagerechte Bewegung schaltet das Fallen nicht aus. Sie sorgt nur dafür, dass der fallende Ball zugleich weiter nach vorn gelangt.",
+            "en": "We split the motion into horizontal and vertical components. Horizontally, velocity stays constant in the model. Vertically, gravity changes it continuously. Both components belong to the same ball and the same time. Think of transparent drawings laid over one another to produce a combined track. Horizontal motion does not switch falling off. It simply means that the falling ball also travels farther forwards."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Zeichne drei gleich lange Zeitschritte eines waagerecht gestarteten Balls. Was bleibt waagerecht gleich, was verändert sich senkrecht?",
+            "en": "Draw three equal time steps for a ball launched horizontally. What stays equal horizontally, and what changes vertically?"
+          }
+        }
+      ]
+    },
+    {
+      "key": "oben",
+      "title": {
+        "de": "Am höchsten Punkt steht nicht alles still",
+        "en": "Not everything stops at the top"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Ist ein schräg geworfener Ball am höchsten Punkt für einen Moment bewegungslos? Dort ist nur sein senkrechter Geschwindigkeitsanteil null. Der waagerechte Anteil bleibt im einfachen Modell erhalten. Deshalb fliegt der Ball am Scheitelpunkt weiter nach vorn. Die Gewichtskraft wirkt auch dort unverändert nach unten.",
+            "en": "Is a ball thrown at an angle motionless for a moment at the top? Only its vertical velocity component is zero there. Its horizontal component remains in the simple model. The ball therefore continues forwards at the highest point. Weight still acts downwards there."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Beschleunigung bedeutet Änderung der Geschwindigkeit, nicht unbedingt wachsendes Tempo. Auf dem Weg nach oben wird der senkrechte Anteil kleiner, danach wächst er nach unten. Die Bahn ist im Modell eine Parabel, eine bestimmte symmetrische Kurve. Symmetrisch sind Aufstieg und Abstieg nur zwischen gleich hohen Punkten. Wenn der Korb höher als die Abwurfstelle liegt, endet die betrachtete Flugbahn nicht am Spiegelpunkt des Starts. Höhe gehört deshalb zu jeder brauchbaren Skizze.",
+            "en": "Acceleration means a change in velocity, not necessarily increasing speed. On the way up, the vertical component gets smaller; afterwards it grows downwards. The model trajectory is a parabola, a particular symmetric curve. Ascent and descent are symmetric only between points at equal heights. If the basket is above the release point, the flight does not end at the mirrored starting point. Height therefore belongs in every useful sketch."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Markiere am höchsten Punkt einen Geschwindigkeitspfeil und einen Kraftpfeil. Warum zeigen sie in verschiedene Richtungen?",
+            "en": "At the highest point, mark a velocity arrow and a force arrow. Why do they point in different directions?"
+          }
+        }
+      ]
+    },
+    {
+      "key": "winkel",
+      "title": {
+        "de": "Ist 45 Grad immer am besten?",
+        "en": "Is 45 degrees always best?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Solltest du jeden Ball unter 45 Grad abwerfen? Diese bekannte Aussage meint eine besondere Frage: maximale waagerechte Reichweite bei festem Anfangstempo, gleicher Start- und Landhöhe und ohne Luftwiderstand. Unter diesen Bedingungen ergibt das Modell 45 Grad. Ein höher liegender Korb erfüllt die Bedingungen nicht.",
+            "en": "Should you throw every ball at 45 degrees? That familiar statement answers a particular question: maximum horizontal range at fixed initial speed, equal launch and landing heights, and no air resistance. Under these conditions, the model gives 45 degrees. An elevated basket does not meet those conditions."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Im Sport ist zudem nicht nur die größte Weite wichtig. Der Ball soll eine bestimmte Stelle erreichen, vielleicht über eine Abwehr hinweg. Auch das erreichbare Anfangstempo kann sich mit der Wurftechnik ändern. Eine Modellregel ist hilfreich, wenn wir ihre Bedingungen mitnennen; als allgemeiner Trainingstipp wäre sie zu grob.",
+            "en": "In sport, maximum range is not the only goal. The ball must reach a particular place, perhaps over a defender. The achievable initial speed can also change with throwing technique. A model rule is useful when we state its conditions; as universal coaching advice, it would be too crude."
+          }
+        },
+        {
+          "kind": "table",
+          "caption": {
+            "de": "Kurz gemerkt",
+            "en": "Quick reminder"
+          },
+          "head": [
+            {
+              "de": "Frage",
+              "en": "Question"
+            },
+            {
+              "de": "Zusätzlich beachten",
+              "en": "Also consider"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "de": "Wie weit?",
+                "en": "How far?"
+              },
+              {
+                "de": "Anfangstempo und Höhen",
+                "en": "Initial speed and heights"
+              }
+            ],
+            [
+              {
+                "de": "Über ein Hindernis?",
+                "en": "Over an obstacle?"
+              },
+              {
+                "de": "Höhe der Flugbahn",
+                "en": "Height of the trajectory"
+              }
+            ],
+            [
+              {
+                "de": "Durch den Korb?",
+                "en": "Through the basket?"
+              },
+              {
+                "de": "Zielhöhe und Eintrittsrichtung",
+                "en": "Target height and entry direction"
+              }
+            ]
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Nenne eine Basketballsituation, in der maximale Reichweite nicht das eigentliche Ziel ist.",
+            "en": "Name a basketball situation in which maximum range is not the actual goal."
+          }
+        }
+      ]
+    },
+    {
+      "key": "luft",
+      "title": {
+        "de": "Warum echte Bälle vom Bogen abweichen",
+        "en": "Why real balls deviate from the arc"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Warum kann ein angeschnittener Fußball seitlich um eine Mauer fliegen? Luft wirkt auf einen bewegten Ball. Luftwiderstand bremst seine Bewegung relativ zur Luft. Bei einem rotierenden Ball kann zusätzlich eine seitliche Kraft entstehen: der Magnus-Effekt. Die Drehung verändert die Strömung um den Ball und damit die Kräfte.",
+            "en": "Why can a spinning football curve around a wall of players? Air acts on a moving ball. Drag opposes its motion relative to the air. A spinning ball may also experience a sideways force: the Magnus effect. Rotation changes the airflow around the ball and therefore the forces."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Wie stark die Bahn abweicht, hängt unter anderem von Tempo, Drehung, Oberfläche und Luftbewegung ab. Es gibt keine Regel, dass zwei Luftportionen hinter dem Ball gleichzeitig ankommen müssen. Der einfache Wurf bleibt trotzdem nützlich: Er liefert eine Vergleichsbahn. Erst die Abweichung zeigt, welche zusätzliche Wirkung wichtig sein könnte. Ein Standbild beweist aber weder die Drehung noch ihre Ursache. Dafür bräuchte man passende Beobachtungen über die Zeit.",
+            "en": "The deviation depends on speed, spin, surface and air motion, among other factors. There is no rule requiring two portions of air to meet behind the ball at the same time. The simple projectile model remains useful: it provides a reference trajectory. Deviations reveal which extra effects might matter. One still image, however, proves neither rotation nor its cause. Suitable observations over time would be needed."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Welche Beobachtung würde helfen, einen seitlich gekrümmten Flug genauer zu erklären: nur der Endpunkt oder auch Drehung und Wind? Begründe.",
+            "en": "Which observation would help explain a sideways-curving flight: only its endpoint, or also its spin and the wind? Explain."
+          }
+        },
+        {
+          "kind": "sources",
+          "items": [
+            {
+              "label": {
+                "de": "OpenStax: Projectile Motion",
+                "en": "OpenStax: Projectile Motion"
+              },
+              "url": "https://openstax.org/books/college-physics-2e/pages/3-4-projectile-motion"
+            },
+            {
+              "label": {
+                "de": "OpenStax University Physics: Projectile Motion",
+                "en": "OpenStax University Physics: Projectile Motion"
+              },
+              "url": "https://openstax.org/books/university-physics-volume-1/pages/4-3-projectile-motion"
+            },
+            {
+              "label": {
+                "de": "NASA Glenn: Lift of a Baseball",
+                "en": "NASA Glenn: Lift of a Baseball"
+              },
+              "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-of-a-baseball/"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "kind": "cloze",
+      "title": {
+        "de": "1. Lückentext",
+        "en": "1. Fill in the blanks"
+      },
+      "intro": {
+        "de": "Ergänze passende Begriffe aus dem Pfad.",
+        "en": "Complete the terms from this path."
+      },
+      "text": {
+        "de": "Nach dem Loslassen wirkt im einfachen Wurfmodell nur die ___. Die Bewegung wird in zwei ___ zerlegt. Der waagerechte Geschwindigkeitsanteil bleibt ___. Am höchsten Punkt ist nur der ___ Anteil null. Die idealisierte Flugbahn heißt ___. Die maximale waagerechte Weite nennt man ___. Reale Luft kann durch ___ bremsen. Eine zusätzliche Kraft durch Rotation in einer Strömung beschreibt der ___-Effekt.",
+        "en": "After release, the simple projectile model includes only ___. The motion is split into two ___. The horizontal velocity stays ___. At the top, only the ___ component is zero. The ideal trajectory is a ___. Maximum horizontal distance is called ___. Real air can slow the ball through ___. An additional force on a rotating ball in airflow is described by the ___ effect."
+      }
+    },
+    {
+      "kind": "compare",
+      "title": {
+        "de": "2. Vergleichen und erklären",
+        "en": "2. Compare and explain"
+      },
+      "intro": {
+        "de": "Antworte in drei kurzen Sätzen.",
+        "en": "Answer in three short sentences."
+      },
+      "text": {
+        "de": "Vergleiche Geschwindigkeit und Beschleunigung am höchsten Punkt eines schrägen Wurfs ohne Luftwiderstand.",
+        "en": "Compare velocity and acceleration at the highest point of an angled throw without air resistance."
+      }
+    },
+    {
+      "kind": "reflect",
+      "title": {
+        "de": "3. Deine Idee",
+        "en": "3. Your idea"
+      },
+      "intro": {
+        "de": "Begründe deine Idee in drei kurzen Sätzen.",
+        "en": "Explain your idea in three short sentences."
+      },
+      "text": {
+        "de": "Eine Sportgrafik sagt nur: „45 Grad ist der perfekte Wurf.“ Ergänze die nötigen Bedingungen und nenne eine Situation, in der der Satz nicht hilft.",
+        "en": "A sports graphic simply says: “45 degrees is the perfect throw.” Add the necessary conditions and name a situation where it is unhelpful."
+      }
+    }
+  ]
+}

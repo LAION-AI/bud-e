@@ -1,0 +1,282 @@
+{
+  "key": "strahlung-und-messdetektive",
+  "title": {
+    "de": "Warum klickt es auch ohne sichtbare Quelle?",
+    "en": "Why does it click with no visible source?"
+  },
+  "summary": {
+    "de": "Lies Umweltmessungen mit Boden, Höhe, Radon und Wetter im Blick.",
+    "en": "Read environmental measurements with ground, altitude, radon and weather in mind."
+  },
+  "level": "sek1",
+  "icon": "🔎",
+  "accent": "sky",
+  "minutes": 12,
+  "screens": [
+    {
+      "key": "hintergrund",
+      "title": {
+        "de": "Warum zählt ein Detektor im leeren Raum?",
+        "en": "Why does a detector count in an empty room?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Ein Strahlungsdetektor klickt, obwohl keine Quelle danebenliegt. Ist er kaputt? Nicht unbedingt. Zur natürlichen Hintergrundstrahlung gehören Beiträge aus dem Boden und aus dem Weltall. Bestimmte Atomkerne in Gesteinen zerfallen und senden ionisierende Strahlung aus. Sie kann Elektronen aus Atomen lösen. Auch natürliche radioaktive Stoffe gelangen über Luft und Nahrung in den Körper.",
+            "en": "A radiation detector clicks although no source is beside it. Is it broken? Not necessarily. Natural background radiation includes contributions from the ground and space. Certain atomic nuclei in rocks decay and emit ionising radiation. This can remove electrons from atoms. Naturally radioactive substances also enter the body through air and food."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Ein Messgerät erfasst jedoch nicht alles gleich gut. Bauart, Strahlungsart und Energie beeinflussen, welche Ereignisse es registriert. Die Zählrate nennt die Zahl der registrierten Ereignisse pro Zeit. Sie ist noch nicht automatisch die Dosis eines Menschen. Für diesen Pfad nutzt du veröffentlichte Messdaten oder Modelle; echte Strahlungsquellen gehören nur in beaufsichtigten Unterricht.",
+            "en": "A detector does not detect everything equally well. Its construction, radiation type and energy affect which events it registers. Count rate means the number of detected events per unit time. It is not automatically a person's dose. Use published measurements or models for this path; real radiation sources belong only in supervised teaching."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Warum beweist eine Anzeige von null Ereignissen in kurzer Zeit nicht, dass überhaupt keine Strahlung vorhanden ist?",
+            "en": "Why does a display showing zero events over a short interval not prove that no radiation exists?"
+          }
+        }
+      ]
+    },
+    {
+      "key": "hoehe",
+      "title": {
+        "de": "Was verändert sich auf einem Berg?",
+        "en": "What changes on a mountain?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Warum spielt die Höhe bei kosmischer Strahlung eine Rolle? Energiereiche Teilchen aus dem All treffen auf die Atmosphäre. Dort entstehen bei Wechselwirkungen weitere Teilchen. Die Luftschicht verändert und schwächt diese Strahlung. In größerer Höhe liegt weniger Atmosphäre über einem Ort. Deshalb ist der kosmische Beitrag dort im Allgemeinen höher als nahe dem Meeresspiegel.",
+            "en": "Why does altitude matter for cosmic radiation? Energetic particles from space strike the atmosphere. Interactions there produce further particles. The air layer changes and weakens this radiation. At higher altitude, less atmosphere lies above a location. The cosmic contribution is therefore generally higher than near sea level."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Ein Vergleich zweier Gesamtmesswerte braucht trotzdem mehr Angaben. Untergrund und Messgerät können ebenfalls verschieden sein. Eine höhere Anzeige auf einem Berg beweist allein noch nicht, welcher Anteil aus dem All stammt. Auch Messdauer und zufällige Schwankungen zählen. Eine gute Untersuchung verändert möglichst eine Bedingung und hält andere gleich oder berücksichtigt sie bei der Auswertung.",
+            "en": "Comparing two total measurements still requires more information. Ground materials and detectors may also differ. A higher reading on a mountain does not by itself prove which part came from space. Measurement duration and random fluctuations matter too. A good investigation changes one condition where possible and keeps others constant or accounts for them during analysis."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Zwei Messbilder zeigen verschiedene Zählraten. Welche Angaben brauchst du, bevor du die Höhe als Ursache nennst?",
+            "en": "Two measurement images show different count rates. What information do you need before naming altitude as the cause?"
+          }
+        }
+      ]
+    },
+    {
+      "key": "radon",
+      "title": {
+        "de": "Ein Gas passt durch kleine Öffnungen",
+        "en": "A gas can enter through small openings"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Warum wird Radon in Häusern gemessen? Radon ist ein natürlich entstehendes radioaktives Gas. Es kann aus dem Boden durch Risse oder Öffnungen in Gebäude gelangen und sich dort ansammeln. Seine radioaktiven Zerfallsprodukte können mit der Atemluft in die Lunge gelangen. Entscheidend ist deshalb nicht nur, ob ein Stoff natürlich vorkommt, sondern auch, wie Menschen ihm ausgesetzt sind.",
+            "en": "Why is radon measured in homes? Radon is a naturally occurring radioactive gas. It can enter buildings from the ground through cracks or openings and accumulate indoors. Its radioactive decay products can enter the lungs with inhaled air. What matters is therefore not only whether a substance is natural but also how people are exposed to it."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Man kann Radon nicht zuverlässig sehen oder riechen. Eine geeignete Messung über längere Zeit liefert bessere Informationen als ein kurzer Eindruck. Konzentrationen können mit Lüftung, Wetter und Gebäudebedingungen schwanken. Eine Karte beschreibt ein Gebiet, ersetzt aber keine Messung eines einzelnen Hauses. Welche Schutzmaßnahmen sinnvoll sind, wird anhand geeigneter Messwerte und fachlicher Beratung entschieden.",
+            "en": "You cannot reliably see or smell radon. A suitable measurement over an extended period gives better information than a brief impression. Concentrations can vary with ventilation, weather and building conditions. A map describes an area but cannot replace measurement of an individual home. Suitable protective measures are determined using appropriate measurements and professional advice."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Warum kann ein Haus auf einer unauffälligen Gebietskarte trotzdem einen eigenen Messwert brauchen?",
+            "en": "Why might a house in an unremarkable area on a map still need its own measurement?"
+          }
+        }
+      ]
+    },
+    {
+      "key": "daten",
+      "title": {
+        "de": "Ein Ausschlag ist noch keine Geschichte",
+        "en": "A spike is not yet an explanation"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Eine Umweltmesskurve steigt nach Regen kurz an. Bedeutet das automatisch einen Unfall? Nein. Regen kann natürliche radioaktive Zerfallsprodukte aus der Luft auf den Boden bringen. Dadurch kann die gemessene Strahlung vorübergehend zunehmen. Für die Erklärung braucht man Wetterdaten, benachbarte Stationen und den zeitlichen Verlauf. Eine einzelne Zahl erzählt diese Geschichte nicht allein.",
+            "en": "An environmental measurement curve briefly rises after rain. Does that automatically mean an accident? No. Rain can carry natural radioactive decay products from the air onto the ground. Measured radiation can temporarily increase. Explaining this requires weather records, neighbouring stations and the time pattern. One number cannot tell that story on its own."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Eine Messgröße ist die Ortsdosisleistung: Sie beschreibt eine Dosisgröße pro Zeit an einem Ort unter festgelegten Messbedingungen. Sie ist nicht die persönliche Gesamtdosis aller dort lebenden Menschen. Beim Lesen einer Kurve prüfst du deshalb Einheit, Zeitraum und Messmethode. Verdächtige Daten werden untersucht, nicht vorschnell als Gefahr oder als harmlos abgestempelt.",
+            "en": "One quantity is ambient dose rate: a defined dose quantity per unit time at a location under specified measurement conditions. It is not the total personal dose of everyone living there. When reading a graph, check its unit, time interval and measurement method. Unusual data need investigation rather than an immediate label of dangerous or harmless."
+          }
+        },
+        {
+          "kind": "table",
+          "head": [
+            {
+              "de": "Angabe",
+              "en": "Information"
+            },
+            {
+              "de": "Hilft bei",
+              "en": "Helps with"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "de": "Einheit",
+                "en": "Unit"
+              },
+              {
+                "de": "Was wurde gemessen?",
+                "en": "What was measured?"
+              }
+            ],
+            [
+              {
+                "de": "Zeitraum",
+                "en": "Time interval"
+              },
+              {
+                "de": "Kurzer Ausschlag oder Trend?",
+                "en": "Brief spike or trend?"
+              }
+            ],
+            [
+              {
+                "de": "Wetter",
+                "en": "Weather"
+              },
+              {
+                "de": "Mögliche Erklärung prüfen",
+                "en": "Testing a possible explanation"
+              }
+            ]
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Formuliere zwei Rückfragen zu einem geteilten Screenshot mit der Überschrift „Strahlung stark gestiegen“.",
+            "en": "Write two questions about a shared screenshot headed Radiation rises sharply."
+          }
+        },
+        {
+          "kind": "sources",
+          "items": [
+            {
+              "label": {
+                "de": "BfS: Radon messen",
+                "en": "BfS: Radon messen"
+              },
+              "url": "https://www.bfs.de/DE/themen/ion/umwelt/radon/schutz/messen.html"
+            },
+            {
+              "label": {
+                "de": "BfS: Ortsdosisleistung",
+                "en": "BfS: Ortsdosisleistung"
+              },
+              "url": "https://odlinfo.bfs.de/"
+            },
+            {
+              "label": {
+                "de": "Baden-Württemberg: Natürliche Strahlenexposition",
+                "en": "Baden-Württemberg: Natürliche Strahlenexposition"
+              },
+              "url": "https://um.baden-wuerttemberg.de/de/umwelt-natur/kernenergie/strahlenschutz/informationen-zum-strahlenschutz/strahlenexposition-in-deutschland"
+            },
+            {
+              "label": {
+                "de": "NLWKN: Ortsdosisleistung und Niederschlag",
+                "en": "NLWKN: Ambient dose rate and precipitation"
+              },
+              "url": "https://www.odlonlinebs.nlwkn.niedersachsen.de/EZN/Hinweis"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "kind": "cloze",
+      "title": {
+        "de": "1. Lückentext",
+        "en": "1. Fill in the blanks"
+      },
+      "intro": {
+        "de": "Ergänze Begriffe aus dem Pfad.",
+        "en": "Complete using terms from the path."
+      },
+      "text": {
+        "de": "Zur natürlichen Umgebung gehört ___. Ein Detektor registriert einzelne ___. Ihre Anzahl pro Zeit heißt ___. Teilchen aus dem All treffen auf die ___. Ein radioaktives Gas aus dem Boden heißt ___. Es gelangt durch Öffnungen in ___. Aus der Luft bringt manchmal ___ Zerfallsprodukte zu Boden. Für eine Kurve brauchst du die passende ___.",
+        "en": "Natural surroundings include background ___. A detector registers individual ___. Their number per time is the ___. Particles from space strike the ___. A radioactive gas from the ground is ___. It can enter ___ through openings. Sometimes ___ carries decay products from air to the ground. A graph needs the appropriate ___."
+      }
+    },
+    {
+      "kind": "compare",
+      "title": {
+        "de": "2. Vergleichen und erklären",
+        "en": "2. Compare and explain"
+      },
+      "intro": {
+        "de": "Begründe in wenigen Sätzen.",
+        "en": "Explain your reasoning in a few sentences."
+      },
+      "text": {
+        "de": "Vergleiche eine kurze Zählmessung mit einer langfristigen Radonmessung. Welche verschiedenen Fragen beantworten sie, und warum darfst du die Anzeigen nicht direkt gleichsetzen?",
+        "en": "Compare a short count measurement with a long-term radon measurement. What different questions do they answer, and why should their readings not be treated as equivalent?"
+      }
+    },
+    {
+      "kind": "reflect",
+      "title": {
+        "de": "3. Deine Alltagsidee",
+        "en": "3. Your everyday idea"
+      },
+      "intro": {
+        "de": "Entwickle und begründe deine Idee.",
+        "en": "Develop and explain your idea."
+      },
+      "text": {
+        "de": "Gestalte eine Prüfliste für einen Strahlungs-Screenshot im Klassenchat. Welche Angaben verhindern sowohl Panik als auch voreilige Entwarnung?",
+        "en": "Design a checklist for a radiation screenshot shared in a class chat. Which details prevent both panic and premature reassurance?"
+      }
+    }
+  ]
+}

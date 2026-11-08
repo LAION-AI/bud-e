@@ -1,0 +1,274 @@
+{
+  "key": "phys2-gleichzeitig-und-verkuerzt",
+  "title": {
+    "de": "Was heißt gleichzeitig – und wie lang ist ein fahrender Zug?",
+    "en": "What does simultaneous mean, and how long is a moving train?"
+  },
+  "summary": {
+    "de": "Zwei Blitze, ein Netz aus Uhren und eine Längenmessung zeigen, warum „jetzt“ kein universeller Schnappschuss ist.",
+    "en": "Two flashes, a clock network and a length measurement show why “now” is not a universal snapshot."
+  },
+  "icon": "📏",
+  "accent": "sky",
+  "minutes": 18,
+  "screens": [
+    {
+      "key": "uhren-abgleichen",
+      "title": {
+        "de": "Zwei Orte brauchen eine Abmachung",
+        "en": "Two places need a shared procedure"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Zeigen zwei entfernte Uhren dasselbe an, wenn du beide gleichzeitig auf einem Bildschirm siehst? Nicht unbedingt: Ihre Bilder können verschieden lange unterwegs gewesen sein. Um Zeiten an getrennten Orten zu vergleichen, brauchst du eine Synchronisation, also ein Verfahren zum Abgleichen der Uhren. Stelle dir entlang eines ruhenden Bahnsteigs viele Uhren vor. Sie sollen gemeinsam angeben können, wann ein Zug an jeder Stelle vorbeikommt, ohne dass ein Mensch erst zwischen den Uhren hin- und herläuft.",
+            "en": "Do two distant clocks agree if you see matching displays simultaneously on a screen? Not necessarily: their images may have travelled for different times. Comparing times at different locations requires synchronisation, a procedure for matching clocks. Imagine many clocks fixed along a platform. Together they should tell when a train passes each position, without someone first running between them."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Ein Verfahren benutzt Licht: Uhr A sendet einen Puls zu B, wo er sofort zurückgespiegelt wird. Liegen Absendung und Rückkehr bei A fest, ordnet man der Reflexion bei B die Mitte dieser beiden Zeiten zu. Dabei verwendet man die gleiche Lichtgeschwindigkeit für Hin- und Rückweg in diesem Inertialsystem. So entsteht ein zusammenpassendes Uhrnetz. Eine Aussage wie „beide Türen schließen gleichzeitig“ bezieht sich dann auf dieses Netz, nicht auf den Zeitpunkt, zu dem ihre Bilder irgendwo gemeinsam eintreffen.",
+            "en": "One procedure uses light: clock A sends a pulse to B, where it is immediately reflected. Knowing departure and return times at A, the reflection at B is assigned the midpoint of those times. This uses equal light speed outwards and back in that inertial frame. It establishes a consistent clock network. “Both doors close simultaneously” then refers to that network, not to when their images happen to arrive together somewhere."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "title": {
+            "de": "Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Welche Information fehlt einem Video mit zwei Uhren? Erkläre, warum gleiche Bildankunft und gleiche Ereigniszeit unterschiedliche Aussagen sind.",
+            "en": "What information is missing from a video of two clocks? Explain why equal image-arrival time differs from equal event time."
+          }
+        }
+      ]
+    },
+    {
+      "key": "zwei-blitze",
+      "title": {
+        "de": "Ein gemeinsames Jetzt hat Grenzen",
+        "en": "A shared now has limits"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Zwei Blitze treffen die Enden eines langen Bahnsteigs. Sind sie für alle gleichzeitig? Wähle die Blitze so, dass sie im Bahnsteigsystem gleichzeitig sind. Ihr Licht trifft gleichzeitig an der dort ruhenden Mitte ein. Eine Person im fahrenden Zug ist beim Blitzen ebenfalls an dieser Mitte, bewegt sich aber anschließend dem einen Lichtpuls entgegen und vom anderen weg. Sie empfängt die Pulse nicht gleichzeitig. Bis hierhin genügt noch die Veränderung ihres Ortes zur Erklärung.",
+            "en": "Lightning strikes both ends of a long platform. Must the strikes be simultaneous for everyone? Choose strikes simultaneous in the platform frame. Their light reaches its stationary midpoint together. A train passenger is also at that midpoint when the strikes occur but then moves towards one pulse and away from the other. The passenger receives them at different times. So far, changing position alone explains this."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Die eigentliche Aussage reicht weiter: Auch nach Korrektur aller Lichtlaufzeiten ordnet das im Zug ruhende, synchronisierte Uhrnetz den entfernten Blitzen unterschiedliche Zeiten zu. Beide Uhrnetze sind nach derselben Lichtregel aufgebaut, aber gegeneinander bewegt. Das heißt Relativität der Gleichzeitigkeit. Niemand hat einen Beobachtungsfehler gemacht. Beim Vergleich werden verschiedene Aufteilungen in „jetzt an entfernten Orten“ verwendet. Treffen zwei Ereignisse dagegen am selben Ort zusammen, ist dieses Zusammentreffen für alle dasselbe Ereignis. Es wird nicht durch einen Perspektivwechsel aufgehoben.",
+            "en": "The deeper statement goes further: even after correcting all light travel times, the train’s stationary, synchronised clock network assigns different times to the distant strikes. Both networks follow the same light procedure but move relative to each other. This is relativity of simultaneity. Neither observer has made an observational error. They divide distant events into “now” differently. If two happenings coincide at one location, however, everyone agrees on that coincidence. Changing perspective cannot undo it."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "title": {
+            "de": "Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Trenne zwei Gründe für unterschiedliche Zeitangaben: Empfangsverzögerung und anderes Uhrnetz. Warum erklärt nur der erste noch keine Relativität der Gleichzeitigkeit?",
+            "en": "Separate two reasons for different time readings: reception delay and a different clock network. Why does the first alone not establish relativity of simultaneity?"
+          }
+        }
+      ]
+    },
+    {
+      "key": "enden-messen",
+      "title": {
+        "de": "Länge braucht zwei Orte zur selben Zeit",
+        "en": "Length needs two places at the same time"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Wie misst du die Länge eines fahrenden Zugs, ohne mit ihm mitzufahren? Im Bahnsteigsystem musst du die Positionen seiner beiden Enden gleichzeitig bestimmen. Wartest du zwischen Vorder- und Hinterende, ist der Zug inzwischen weitergefahren. Die Ruhelänge L₀ misst dagegen jemand, für den der Zug stillsteht. Sie heißt auch Eigenlänge. Beide Messungen sind sorgfältig, verwenden aber unterschiedliche Gleichzeitigkeit an den Enden.",
+            "en": "How do you measure a moving train’s length without travelling with it? In the platform frame, you must determine both end positions simultaneously. Waiting between the front and rear lets the train move meanwhile. Rest length L₀ is instead measured by someone for whom the train is stationary. It is also called proper length. Both measurements are careful but use different simultaneity at the ends."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Die spezielle Relativität sagt L = L₀/γ voraus, mit γ = 1/√(1−v²/c²). v ist die Relativgeschwindigkeit. Die bewegte Länge L ist daher kleiner als die Ruhelänge. Diese Längenkontraktion betrifft die Richtung der Bewegung, nicht automatisch Höhe und Breite. Der Zug wird nicht wie eine Feder zusammengedrückt. In seinem eigenen Ruhesystem bleiben seine Maßstäbe unverändert. Bei gewöhnlichem Zugtempo ist der Unterschied winzig. Für sehr schnelle Teilchen kann eine im Laborsystem lange Strecke im mitbewegten System deutlich kürzer sein; das ergänzt die Zeitdilatation konsistent.",
+            "en": "Special relativity predicts L = L₀/γ, with γ = 1/√(1−v²/c²). Here v is relative speed. Moving length L is therefore smaller than rest length. This length contraction concerns the direction of motion, not automatically height and width. The train is not compressed like a spring. Its rulers remain unchanged in its own rest frame. At ordinary train speeds the difference is tiny. For very fast particles, a long laboratory distance can be much shorter in the moving frame, consistently complementing time dilation."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "title": {
+            "de": "Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Warum gehört „gleichzeitig“ zur Messanleitung für eine Länge? Erkläre zusätzlich, warum der Zug nicht in seinem eigenen System zusammengedrückt ist.",
+            "en": "Why must a length-measurement procedure specify “simultaneously”? Also explain why the train is not compressed in its own frame."
+          }
+        }
+      ]
+    },
+    {
+      "key": "foto-und-messung",
+      "title": {
+        "de": "Ein Foto sammelt Licht, nicht ein universelles Jetzt",
+        "en": "A photograph collects light, not a universal now"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Würde ein Foto eines sehr schnellen Raumschiffs einfach eine zusammengeschobene Kopie zeigen? Nicht unbedingt. Eine Kamera sammelt Licht, das gleichzeitig bei ihr ankommt. Von verschieden entfernten Teilen des Schiffs wurde es zu unterschiedlichen Zeiten ausgesendet. Währenddessen bewegte sich das Schiff weiter. Das aufgenommene Aussehen und die durch gleichzeitige Endpositionen definierte Länge sind deshalb verschiedene Fragen. Ein schönes Bild ersetzt keine Angabe zum Messverfahren.",
+            "en": "Would a photograph of a very fast spacecraft simply show a squashed copy? Not necessarily. A camera collects light arriving together. Different distances mean different parts of the spacecraft emitted that light at different times. The spacecraft moved meanwhile. Its recorded appearance and length defined by simultaneous endpoint positions are therefore different questions. An attractive image cannot replace a measurement procedure."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Auch „nicht gleichzeitig“ heißt nicht „jede Reihenfolge ist möglich“. Kann ein Ereignis ein anderes durch Licht oder ein langsameres Signal verursachen, bleibt ihre ursächliche Reihenfolge erhalten. Nur genügend weit getrennte Ereignisse ohne solche mögliche Verbindung können in verschiedenen Systemen anders geordnet werden. Kausalität bezeichnet diese Beziehung zwischen Ursache und Wirkung. Für eine Ausstellung sind daher drei Beschriftungen hilfreicher als ein pauschales „alles ist relativ“:",
+            "en": "Nor does “not simultaneous” mean every order is possible. If one event can cause another through light or a slower signal, their causal order is preserved. Only sufficiently separated events without such a possible connection can be ordered differently by different frames. Causality names this relationship between cause and effect. Three labels therefore serve an exhibit better than the vague claim “everything is relative”:"
+          }
+        },
+        {
+          "kind": "table",
+          "head": [
+            {
+              "de": "Frage",
+              "en": "Question"
+            },
+            {
+              "de": "Entscheidend",
+              "en": "What matters"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "de": "Was kommt an?",
+                "en": "What arrives?"
+              },
+              {
+                "de": "Signallaufzeiten",
+                "en": "Signal travel times"
+              }
+            ],
+            [
+              {
+                "de": "Was ist gleichzeitig?",
+                "en": "What is simultaneous?"
+              },
+              {
+                "de": "Synchronisiertes Uhrnetz",
+                "en": "Synchronised clock network"
+              }
+            ],
+            [
+              {
+                "de": "Was verursacht was?",
+                "en": "What causes what?"
+              },
+              {
+                "de": "Mögliche Signalverbindung",
+                "en": "Possible signal connection"
+              }
+            ]
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "title": {
+            "de": "Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Du gestaltest ein Bild eines schnellen Schiffs. Welche Legende macht klar, ob es eine Kameraansicht oder eine Längenmessung zeigt?",
+            "en": "Design an image of a fast spacecraft. What legend clarifies whether it shows a camera view or a length measurement?"
+          }
+        },
+        {
+          "kind": "sources",
+          "items": [
+            {
+              "label": {
+                "de": "Max-Planck-Institut: Die Definition von jetzt",
+                "en": "Max Planck Institute: the definition of now"
+              },
+              "url": "https://www.einstein-online.info/en/spotlight/now/"
+            },
+            {
+              "label": {
+                "de": "Max-Planck-Institut: Längenkontraktion",
+                "en": "Max Planck Institute: length contraction"
+              },
+              "url": "https://www.einstein-online.info/en/explandict/length-contraction/"
+            },
+            {
+              "label": {
+                "de": "Max-Planck-Institut: Lichtuhren und Uhrenvergleich",
+                "en": "Max Planck Institute: light clocks and clock comparison"
+              },
+              "url": "https://www.einstein-online.info/en/spotlight/light-clocks-time-dilation/"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "kind": "cloze",
+      "title": {
+        "de": "1. Lückentext",
+        "en": "1. Fill in the blanks"
+      },
+      "intro": {
+        "de": "Ergänze acht Begriffe aus dem Gelesenen.",
+        "en": "Complete eight terms from the reading."
+      },
+      "text": {
+        "de": "Das Abgleichen entfernter Uhren heißt ___. Dazu kann ein ___ hin- und zurücklaufen. Seine Reisedauer heißt ___. Zusammenpassende Uhren bilden ein ___. Verschiedene bewegte Systeme unterscheiden sich in der ___. Die Länge im Ruhesystem heißt ___. Eine bewegte Länge ist entlang der Bewegung durch ___ verändert. Die Beziehung zwischen Ursache und Wirkung heißt ___.",
+        "en": "Matching distant clocks is called ___. A ___ can travel out and back for this purpose. Its journey takes a travel ___. Coordinated clocks form a clock ___. Differently moving frames disagree about ___. Length measured at rest is proper ___. Moving length changes along motion through ___. The relationship between cause and effect is ___."
+      }
+    },
+    {
+      "kind": "compare",
+      "title": {
+        "de": "2. Erklären und vergleichen",
+        "en": "2. Explain and compare"
+      },
+      "intro": {
+        "de": "Begründe in drei bis vier Sätzen. Du brauchst nichts auszurechnen.",
+        "en": "Explain in three or four sentences. No calculation is needed."
+      },
+      "text": {
+        "de": "Vergleiche ein Foto eines fahrenden Zugs mit einer Messung seiner Länge durch zwei gleichzeitig bestimmte Endpositionen. Erkläre, welche Rolle Lichtlaufzeit und Uhrnetz jeweils spielen. Warum bedeutet Längenkontraktion keine mechanische Stauchung?",
+        "en": "Compare a photograph of a moving train with measuring its length through simultaneous endpoint positions. Explain the roles of light travel and the clock network. Why is length contraction not mechanical compression?"
+      }
+    },
+    {
+      "kind": "reflect",
+      "title": {
+        "de": "3. Deine Idee",
+        "en": "3. Your idea"
+      },
+      "intro": {
+        "de": "Entwickle eine eigene begründete Idee in drei bis vier Sätzen.",
+        "en": "Develop your own reasoned idea in three or four sentences."
+      },
+      "text": {
+        "de": "Entwirf eine kurze Animation für einen Museumsbildschirm: Sie soll „gleichzeitig angekommen“ und „gleichzeitig passiert“ unterscheiden. Wähle eine Alltagsszene und begründe, welche Beschriftungen nötig sind, damit die Animation nicht selbst täuscht.",
+        "en": "Design a brief museum animation distinguishing “arrived together” from “happened together”. Choose an everyday scene and justify the labels needed to avoid misleading the viewer."
+      }
+    }
+  ]
+}

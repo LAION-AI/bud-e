@@ -22,7 +22,7 @@ with sync_playwright() as p:
     physics = next(s for s in report['subjects'] if s['key'] == 'physik')
     upper = [m for m in physics['modules'] if m.get('level') == 'sek2']
     acoustics = next(m for m in physics['modules'] if m['key'] == 'akustik')
-    assert len(upper) >= 3 if partial else len(upper) == 4
+    assert len(upper) >= (3 if partial else 5)
     assert sum(len(m['paths']) for m in upper) >= (10 if partial else 16)
     assert len(acoustics['paths']) == 5
     page.goto(origin, wait_until='domcontentloaded')
@@ -38,6 +38,11 @@ with sync_playwright() as p:
         targets = [(module, path) for module, path in targets if path['key'] in [
             'phys2-warum-elektronik-zeit-braucht', 'phys2-wellen-als-massstab',
             'phys2-geschichte-des-universums', 'phys2-elektronen-und-moeglichkeiten',
+            'phys2-lichtuhr-und-zeitdehnung', 'phys2-gleichzeitig-und-verkuerzt',
+            'phys2-zwillinge-auf-verschiedenen-wegen', 'phys2-gravitation-veraendert-zeit',
+            'phys2-schwarze-loecher-verstehen', 'phys2-wurmloecher-zwischen-modell-und-beleg',
+            'phys2-huygens-und-beugung', 'phys2-aufloesung-und-mikroskope',
+            'phys2-tunneleffekt-und-rastermikroskop', 'phys2-laser-und-lichtordnung',
         ]]
     for module, path in targets:
         page.goto(origin + '/?lernpfad=physik/' + module['key'] + '/' + path['key'], wait_until='domcontentloaded')
@@ -45,6 +50,12 @@ with sync_playwright() as p:
         expect(page.get_by_text('Seite 1 von ' + str(pages), exact=True)).to_be_visible(timeout=20000)
         for index, screen in enumerate(path['screens']):
             expect(page.get_by_role('heading', name=screen['title']['de'], exact=True)).to_be_visible()
+            for block in screen['blocks']:
+                if block['kind'] == 'diagram':
+                    image = page.locator('[data-learning-diagram="' + block['id'] + '"] img')
+                    image.scroll_into_view_if_needed()
+                    image.evaluate('(img) => img.decode()')
+                    assert image.evaluate('(img) => img.naturalWidth > 0')
             if index == 0:
                 page.get_by_role('button', name='Link zu diesem Lernpfad kopieren', exact=True).click()
                 expect(page.get_by_text('Link kopiert. Er öffnet diesen Lernpfad auf Seite 1.', exact=True)).to_be_visible()

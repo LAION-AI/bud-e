@@ -1,0 +1,268 @@
+{
+  "key": "polarisation-und-blendung",
+  "title": {
+    "de": "Warum wird das Display durch die Brille dunkel?",
+    "en": "Why does a screen go dark through glasses?"
+  },
+  "summary": {
+    "de": "Entdecke eine unsichtbare Lichtordnung hinter Spiegelungen und Bildschirmen.",
+    "en": "Explore hidden light orientation behind reflections and displays."
+  },
+  "level": "sek1",
+  "icon": "🔎",
+  "accent": "sky",
+  "minutes": 12,
+  "screens": [
+    {
+      "key": "filter",
+      "title": {
+        "de": "Warum verschwindet die Spiegelung?",
+        "en": "Why does the reflection fade?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Warum hilft eine polarisierende Sonnenbrille gegen manche Spiegelungen auf Wasser? Licht besitzt neben Farbe und Helligkeit eine Schwingungsrichtung. Gemeint ist die Richtung seines elektrischen Feldes, nicht ein seitliches Wackeln des ganzen Lichtstrahls. Bei linear polarisiertem Licht bleibt diese Richtung fest. Ein Polarisationsfilter lässt einen passenden Anteil durch und schwächt den quer dazu gerichteten Anteil ab.",
+            "en": "Why can polarising sunglasses reduce reflections on water? Light has an oscillation direction as well as colour and brightness. This means the direction of its electric field, not the whole beam wobbling sideways. In linearly polarised light, this direction stays fixed. A polarising filter transmits a suitable component and weakens the component at right angles to it."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Unpolarisiertes Licht enthält wechselnde Schwingungsrichtungen. Nach einem idealen Filter bleibt eine bevorzugte Richtung übrig. Ein zweiter Filter kann dieses Licht weiter abschwächen. Drehst du ihn quer zum ersten, wird die Kombination besonders dunkel. Die Filter erzeugen dabei keine neue Lichtfarbe. Du kannst das als Zeichnung mit Richtungen vergleichen; Lichtstrahlen und Schwingungsrichtungen brauchen verschiedene Pfeile.",
+            "en": "Unpolarised light contains changing oscillation directions. After an ideal filter, one preferred direction remains. A second filter can weaken this light further. Turning it perpendicular to the first makes the pair particularly dark. The filters do not create a new light colour. Compare this using a drawing of directions: beam direction and oscillation direction need different arrows."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Zeichne einen Lichtweg und zwei Filterrichtungen. Welche Richtung änderst du beim Drehen eines Filters?",
+            "en": "Draw a light path and two filter directions. Which direction changes when you turn a filter?"
+          }
+        }
+      ]
+    },
+    {
+      "key": "wasser",
+      "title": {
+        "de": "Nicht jede Reflexion verschwindet",
+        "en": "Not every reflection disappears"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Warum funktioniert die Brille nicht bei jeder Blickrichtung gleich? Wird Licht an Wasser oder Glas reflektiert, kann es teilweise polarisiert werden. Wie stark, hängt unter anderem vom Einfallswinkel ab. Eine passende Filterrichtung schwächt den störenden Reflex stärker als manche anderen Lichtanteile. Dadurch können Einzelheiten unter der Wasseroberfläche besser erkennbar werden.",
+            "en": "Why do the glasses not work equally well from every viewing angle? Light reflected from water or glass can become partially polarised. The amount depends partly on the angle of incidence. A suitable filter orientation weakens the unwanted reflection more than some other light components. Details beneath the water surface may then become easier to see."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Die Brille entfernt aber nicht einfach jede Spiegelung. Metallische Oberflächen verhalten sich anders als Wasser, und mehrere Reflexionen können zusammenkommen. Auch die Umgebung wird dunkler. Wichtig ist deshalb der Kontrast: Wie gut hebt sich ein Detail von seiner Umgebung ab? Weniger Licht kann mehr erkennbaren Unterschied bedeuten, wenn gerade der blendende Anteil stärker abgeschwächt wird.",
+            "en": "But the glasses do not simply remove every reflection. Metallic surfaces behave differently from water, and several reflections may overlap. The surroundings also become darker. Contrast therefore matters: how clearly does a detail stand out against its surroundings? Less light can mean a more visible difference if the dazzling component is reduced more strongly."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Erkläre, warum weniger Licht im Auge trotzdem mehr sichtbare Einzelheiten bedeuten kann.",
+            "en": "Explain why less light entering the eye can nevertheless reveal more detail."
+          }
+        }
+      ]
+    },
+    {
+      "key": "display",
+      "title": {
+        "de": "Warum wird der Bildschirm dunkel?",
+        "en": "Why does the screen go dark?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Warum kann ein Display durch eine gedrehte Sonnenbrille fast verschwinden? Viele Flüssigkristallbildschirme, kurz LCDs, arbeiten mit Polarisationsfiltern. Flüssigkristalle beeinflussen zwischen ihnen den Polarisationszustand des Lichts. Elektrische Signale steuern diese Wirkung. So werden Bildpunkte heller oder dunkler. Die Farbe entsteht zusätzlich durch passende Farbfilter und die Beleuchtung.",
+            "en": "Why can a display almost disappear through rotated sunglasses? Many liquid-crystal displays, or LCDs, use polarising filters. Liquid crystals between them affect the light's polarisation state. Electrical signals control this effect, making pixels brighter or darker. Suitable colour filters and illumination also determine the colour."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Nicht jeder Bildschirm ist gleich aufgebaut. Deshalb ist eine ausbleibende Verdunkelung kein Beweis gegen Polarisation. Für eine sichere Beobachtung genügt ein gewöhnlicher Bildschirm bei angenehmer Helligkeit und eine vorhandene polarisierende Brille. Drehe nur die Brille, nicht deine Blickrichtung in eine starke Lichtquelle. Vergleiche dieselbe Bildschirmstelle, damit ein wechselndes Bild das Ergebnis nicht verfälscht.",
+            "en": "Not all screens have the same construction. A screen failing to darken therefore does not disprove polarisation. A normal display at comfortable brightness and existing polarising glasses are enough for a safe observation. Rotate only the glasses; do not turn towards a powerful light source. Compare the same screen area so that changing content does not confuse the result."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Welche zwei Bedingungen würdest du beim Vergleich verschiedener Filterstellungen gleich halten?",
+            "en": "Which two conditions would you keep unchanged when comparing filter orientations?"
+          }
+        }
+      ]
+    },
+    {
+      "key": "schutz",
+      "title": {
+        "de": "Dunkel, entspiegelt und geschützt sind verschieden",
+        "en": "Dark, glare-reduced and protected are different"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Schützt eine besonders dunkle Brille automatisch besonders gut? Dunkelheit beschreibt zunächst, wie viel sichtbares Licht durchkommt. Polarisationswirkung beschreibt die Auswahl nach Schwingungsrichtung. UV-Schutz betrifft dagegen unsichtbare ultraviolette Strahlung. Diese drei Eigenschaften sind nicht dasselbe. Aus einer gelungenen Bildschirmbeobachtung kannst du deshalb keinen zuverlässigen UV-Schutz ablesen.",
+            "en": "Do especially dark glasses automatically offer especially good protection? Darkness first describes how much visible light passes through. Polarisation describes selection by oscillation direction. UV protection instead concerns invisible ultraviolet radiation. These three properties are different. A successful display observation therefore cannot establish reliable UV protection."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Eine Filterbeobachtung beantwortet nur die Frage, die sie tatsächlich prüft. Das ist ein nützlicher Gedanke auch bei Produktwerbung: Welche Eigenschaft wird gezeigt, welche nur behauptet? Gewöhnliche Sonnenbrillen eignen sich niemals zum direkten Betrachten der Sonne. Für diesen Pfad bleiben Bildschirm und Zeichnung die Beobachtungsmodelle. Deine Erklärung soll Filterwirkung und Schutzangaben auseinanderhalten, statt alles unter „gutes Glas“ zusammenzufassen.",
+            "en": "A filter observation answers only the question it actually tests. This is useful when judging advertising too: which property is demonstrated and which merely claimed? Ordinary sunglasses are never suitable for looking directly at the Sun. This path uses a screen and drawings as observation models. Your explanation should separate filtering behaviour from protection claims instead of grouping everything under good lenses."
+          }
+        },
+        {
+          "kind": "table",
+          "head": [
+            {
+              "de": "Eigenschaft",
+              "en": "Property"
+            },
+            {
+              "de": "Betrifft",
+              "en": "Concerns"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "de": "Tönung",
+                "en": "Tint"
+              },
+              {
+                "de": "Sichtbare Helligkeit",
+                "en": "Visible brightness"
+              }
+            ],
+            [
+              {
+                "de": "Polarisation",
+                "en": "Polarisation"
+              },
+              {
+                "de": "Schwingungsrichtung",
+                "en": "Oscillation direction"
+              }
+            ],
+            [
+              {
+                "de": "UV-Schutz",
+                "en": "UV protection"
+              },
+              {
+                "de": "Ultraviolette Strahlung",
+                "en": "Ultraviolet radiation"
+              }
+            ]
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Entwirf drei getrennte Fragen zu einer Brille: eine zu Helligkeit, eine zu Spiegelungen und eine zu UV-Schutz.",
+            "en": "Write three separate questions about glasses: one about brightness, one about reflections and one about UV protection."
+          }
+        },
+        {
+          "kind": "sources",
+          "items": [
+            {
+              "label": {
+                "de": "OpenStax / Rice University: Polarization",
+                "en": "OpenStax / Rice University: Polarization"
+              },
+              "url": "https://openstax.org/books/university-physics-volume-3/pages/1-7-polarization"
+            },
+            {
+              "label": {
+                "de": "FDA: Sunglasses",
+                "en": "FDA: Sunglasses"
+              },
+              "url": "https://www.fda.gov/consumers/consumer-updates/tips-stay-safe-sun-sunscreen-sunglasses"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "kind": "cloze",
+      "title": {
+        "de": "1. Lückentext",
+        "en": "1. Fill in the blanks"
+      },
+      "intro": {
+        "de": "Ergänze Begriffe aus dem Pfad.",
+        "en": "Complete using terms from the path."
+      },
+      "text": {
+        "de": "Beim Licht schwingt ein elektrisches ___. Eine feste Schwingungsrichtung kennzeichnet lineare ___. Eine Richtung wählt ein ___ aus. Licht vom Wasser kann bei der ___ teilweise polarisiert werden. Sichtbare Unterschiede beschreibt der ___. Viele Displays enthalten ___. Die sichtbare Dunkelheit bestimmt die ___. Unsichtbare ultraviolette Strahlung verlangt passenden ___.",
+        "en": "Light has an oscillating electric ___. A fixed oscillation direction describes linear ___. A ___ selects an orientation. Light from water can become partially polarised through ___. Visible differences are described by ___. Many displays contain ___. Visible darkness is affected by ___. Invisible ultraviolet radiation requires appropriate ___."
+      }
+    },
+    {
+      "kind": "compare",
+      "title": {
+        "de": "2. Vergleichen und erklären",
+        "en": "2. Compare and explain"
+      },
+      "intro": {
+        "de": "Begründe in wenigen Sätzen.",
+        "en": "Explain your reasoning in a few sentences."
+      },
+      "text": {
+        "de": "Vergleiche einen dunklen Farbfilter mit einem Polarisationsfilter. Welche Beobachtung beim Drehen kann die beiden unterscheiden, und welche Schutzfrage bleibt offen?",
+        "en": "Compare a dark coloured filter with a polariser. What observation during rotation can distinguish them, and what protection question remains unanswered?"
+      }
+    },
+    {
+      "kind": "reflect",
+      "title": {
+        "de": "3. Deine Alltagsidee",
+        "en": "3. Your everyday idea"
+      },
+      "intro": {
+        "de": "Entwickle und begründe deine Idee.",
+        "en": "Develop and explain your idea."
+      },
+      "text": {
+        "de": "Entwirf eine kleine Infokarte für einen Bildschirmplatz am Fenster. Erkläre, wann Umstellen und wann ein Filter helfen könnte.",
+        "en": "Design a short information card for a screen beside a window. Explain when repositioning and when a filter might help."
+      }
+    }
+  ]
+}

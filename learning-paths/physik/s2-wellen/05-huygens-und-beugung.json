@@ -1,0 +1,231 @@
+{
+  "key": "phys2-huygens-und-beugung",
+  "title": {
+    "de": "Warum kommen Wellen um die Ecke?",
+    "en": "Why do waves spread around corners?"
+  },
+  "summary": {
+    "de": "Konstruiere Wellenfronten und verstehe den Einzelspalt als Überlagerung.",
+    "en": "Construct wavefronts and understand a single slit through superposition."
+  },
+  "level": "sek2",
+  "icon": "🔎",
+  "accent": "sky",
+  "minutes": 16,
+  "screens": [
+    {
+      "key": "front",
+      "title": {
+        "de": "Warum hörst du hinter der Tür weiter?",
+        "en": "Why can you still hear behind a doorway?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Warum gelangt Schall hinter eine Türöffnung, obwohl keine gerade Verbindung zum Lautsprecher besteht? Eine reine Strahlenzeichnung beschreibt diese Situation schlecht. Eine Wellenfront verbindet Punkte im gleichen Schwingungszustand, beispielsweise gleichzeitig ankommende Wellenberge. Nach dem Huygens-Prinzip kann jeder Punkt einer solchen Front als Ausgangspunkt einer Elementarwelle gedacht werden. Das ist eine kleine weiterlaufende Welle im Modell, kein zusätzlich eingebauter Lautsprecher.",
+            "en": "Why can sound reach beyond a doorway when there is no straight line to the loudspeaker? A ray diagram alone describes this poorly. A wavefront connects points in the same oscillation state, such as wave crests arriving simultaneously. Huygens's principle treats each point on a front as the starting point of a secondary wavelet. This is a small onward-moving wave in the model, not an extra loudspeaker physically installed there."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Nach einer kurzen Zeit berühren die Elementarwellen gemeinsam die neue Front. Diese Einhüllende liefert die geometrische Konstruktion. In einer ebenen, ungestörten Welle bleibt die Front eben; ihre Ausbreitungsrichtung steht senkrecht darauf. An einer Öffnung fehlen Beiträge aus dem verdeckten Bereich. Die verbleibenden Beiträge können sich auch seitlich ausbreiten. Genau hier erweitert das Wellenmodell die Vorstellung gerader Strahlen. Es erzeugt keine Energie aus zusätzlichen Quellen: Die Elementarwellen beschreiben zusammen dieselbe vorhandene Welle.",
+            "en": "After a short time, the secondary wavelets collectively touch the new front. This envelope provides the geometrical construction. For an undisturbed plane wave, the front remains plane and its propagation direction is perpendicular to it. An opening removes contributions from the blocked region. The remaining contributions can also spread sideways. This is where the wave model extends the idea of straight rays. It creates no energy from additional sources: together, the wavelets describe the same existing wave."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Zeichne drei gleich große Elementarwellen auf einer geraden Front. Wo verläuft ihre neue gemeinsame Front?",
+            "en": "Draw three equal wavelets starting on a straight front. Where is their new common front?"
+          }
+        }
+      ]
+    },
+    {
+      "key": "spalt",
+      "title": {
+        "de": "Die Öffnung zählt relativ zur Wellenlänge",
+        "en": "An opening matters relative to wavelength"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Warum biegt sich Schall an einer Tür deutlich aus, sichtbares Licht aber kaum? Entscheidend ist das Verhältnis von Öffnungsbreite und Wellenlänge, dem Abstand benachbarter Wellenberge. Beugung bedeutet die Ausbreitung in Bereiche, die eine reine Strahlenzeichnung als Schatten behandeln würde. Wird eine Öffnung vergleichbar klein zur Wellenlänge, ist die seitliche Ausbreitung besonders deutlich. Bei viel größerer Öffnung bleibt der Hauptanteil stärker vorwärts gerichtet.",
+            "en": "Why does sound spread noticeably around a doorway while visible light hardly does? The important quantity is opening width relative to wavelength, the spacing of neighbouring crests. Diffraction means spreading into regions that a ray-only diagram would treat as shadow. Sideways spreading becomes especially noticeable when an opening is comparable in size to the wavelength. A much wider opening leaves the main contribution more strongly directed forwards."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Eine engere Öffnung lässt gleichzeitig meist weniger Energie hindurch. Ein breiteres Beugungsmuster bedeutet deshalb nicht automatisch mehr Helligkeit oder Lautstärke an jedem Ort. In einer Wasserwellensimulation kannst du zuerst die Öffnung, dann die Wellenlänge verändern. Halte jeweils die andere Größe konstant. Das trennt Ursache und Beobachtung. Die Zeichnung zeigt Wellenfronten, nicht Bahnen einzelner Wasserteilchen: Diese bewegen sich lokal und reisen nicht einfach mit jedem gezeichneten Kreisbogen durch den ganzen Raum.",
+            "en": "A narrower opening usually also transmits less energy. A wider diffraction pattern therefore does not automatically mean greater brightness or loudness everywhere. In a water-wave simulation, change opening width first and wavelength second, keeping the other quantity fixed each time. This separates cause from observation. The drawing shows wavefronts rather than individual water-particle paths. Those particles move locally; they do not simply travel across the whole region with each drawn circular arc."
+          }
+        },
+        {
+          "kind": "diagram",
+          "id": "huygens",
+          "caption": {
+            "de": "Elementarwellen konstruieren neue Fronten; hinter einem engen Spalt wird seitliche Ausbreitung deutlich. Keine Teilchenbahnen.",
+            "en": "Secondary wavelets construct new fronts; sideways spreading becomes clear beyond a narrow slit. These are not particle paths."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Vergleiche zwei Simulationen mit gleicher Öffnung, aber verschiedenen Wellenlängen. Bei welcher erwartest du mehr seitliche Ausbreitung?",
+            "en": "Compare simulations with the same opening but different wavelengths. Which should show more sideways spreading?"
+          }
+        }
+      ]
+    },
+    {
+      "key": "interferenz",
+      "title": {
+        "de": "Warum ist hinter einem Spalt nicht alles hell?",
+        "en": "Why is the region beyond a slit not all bright?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Wie entstehen dunkle Streifen hinter nur einer Öffnung? Für ihre Helligkeit reicht die reine Konstruktion einer neuen Front nicht. Im Huygens-Fresnel-Modell werden die Beiträge mit ihrer Phase überlagert. Phase bezeichnet die Stellung im Schwingungsablauf. Für manche Richtungen treffen Beiträge aus verschiedenen Spaltteilen gegensätzlich ein und schwächen sich ab. So verbindet sich Beugung mit Interferenz, der geordneten Verstärkung und Abschwächung überlagerter Wellen.",
+            "en": "How can dark fringes form behind just one opening? Constructing a new front alone does not determine their brightness. The Huygens–Fresnel model combines contributions with their phases. Phase means position within an oscillation cycle. In certain directions, contributions from different parts of the slit arrive oppositely and weaken one another. Diffraction is thus connected to interference: organised reinforcement and weakening of overlapping waves."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Für einen gleichmäßig beleuchteten Spalt der Breite b liegen im Fernfeld die Minima bei b sin θ = mλ, mit m = 1, 2, … . θ ist der Winkel zur Vorwärtsrichtung und λ die Wellenlänge. Diese Beziehung gilt unter passenden Modellbedingungen, nicht für jede beliebige Öffnung. Das zentrale Maximum reicht zwischen die ersten Minima. Engeres b macht es breiter. Eine dunkle Stelle bedeutet nicht verschwundene Energie; die Verteilung auf die verschiedenen Richtungen hat sich geändert.",
+            "en": "For a uniformly illuminated slit of width b, far-field minima satisfy b sin θ = mλ, with m = 1, 2, … . Here θ is angle from the forward direction and λ is wavelength. This relation requires suitable model conditions; it is not a rule for every opening shape. The central maximum lies between the first minima. Reducing b broadens it. A dark position does not mean energy has vanished; its distribution among directions has changed."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Erkläre ohne Rechnung, was bei halbierter Spaltbreite mit dem zentralen Muster geschieht. Welche Annahme muss gleich bleiben?",
+            "en": "Explain without calculation what halving slit width does to the central pattern. Which condition must remain unchanged?"
+          }
+        }
+      ]
+    },
+    {
+      "key": "modell",
+      "title": {
+        "de": "Ein Strahl ist manchmal die passende Abkürzung",
+        "en": "A ray can be a useful shortcut"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Warum funktionieren Spiegelzeichnungen mit geraden Strahlen trotzdem oft gut? Sind Öffnungen und Hindernisse sehr groß gegenüber der Wellenlänge, sind Beugungseffekte für viele Alltagsfragen klein. Die geometrische Optik ist dann eine hilfreiche Näherung. Sie zeigt beispielsweise, wohin ein Spiegel den Hauptanteil des Lichts lenkt. Für feinste Strukturen oder kleine Blenden reicht diese Näherung nicht mehr.",
+            "en": "Why do mirror diagrams with straight rays nevertheless often work well? When openings and obstacles are very large compared with wavelength, diffraction effects are small for many everyday questions. Geometrical optics is then a useful approximation. It can show where a mirror redirects the main light contribution. For very fine structures or small apertures, that approximation is no longer sufficient."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Ein Modell wird also nicht dadurch besser, dass es immer komplizierter ist. Es muss die Beobachtung erklären, die gerade wichtig ist. Für einen Schulflur kann ein Wellenmodell die Hörbarkeit um eine Ecke erklären; für ein klares Spiegelbild genügt oft die Strahlenkonstruktion. Beim Vergleich nennst du die relevante Größenordnung. Auch das Wellenbild ist nicht grenzenlos: Es braucht Angaben zu Quelle, Material und Randbedingungen. Nutze fertige Messbilder oder Simulationen; ein eigener Laseraufbau ist für diesen Modellvergleich nicht nötig.",
+            "en": "A model is not better simply because it is always more complicated. It must explain the observation that matters. A wave model can explain hearing around a corridor corner, while a ray construction often suffices for a clear mirror image. State the relevant size scale when comparing them. A wave picture also needs conditions: source, material and boundaries must be specified. Use supplied measurements or simulations; building a laser experiment is unnecessary for this model comparison."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Entscheide für Türöffnung und Spiegelbild, welches Modell zuerst hilft. Begründe jeweils mit Größe und Wellenlänge.",
+            "en": "Choose a useful starting model for a doorway and a mirror image. Explain each choice using size and wavelength."
+          }
+        },
+        {
+          "kind": "sources",
+          "items": [
+            {
+              "label": {
+                "de": "OpenStax / Rice University: Huygens’s principle",
+                "en": "OpenStax / Rice University: Huygens’s principle"
+              },
+              "url": "https://openstax.org/books/university-physics-volume-3/pages/1-6-huygenss-principle"
+            },
+            {
+              "label": {
+                "de": "OpenStax / Rice University: Single-slit diffraction",
+                "en": "OpenStax / Rice University: Single-slit diffraction"
+              },
+              "url": "https://openstax.org/books/university-physics-volume-3/pages/4-1-single-slit-diffraction"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "kind": "cloze",
+      "title": {
+        "de": "1. Lückentext",
+        "en": "1. Fill in the blanks"
+      },
+      "intro": {
+        "de": "Ergänze Begriffe aus dem Pfad.",
+        "en": "Complete using terms from the path."
+      },
+      "text": {
+        "de": "Punkte gleicher Phase bilden eine ___. Das Huygens-Modell verwendet ___. Ihre gemeinsame Berührungsfläche heißt ___. Seitliche Ausbreitung an Öffnungen heißt ___. Der Abstand benachbarter Wellenberge ist die ___. Den Schwingungsstand beschreibt die ___. Geordnete Überlagerung führt zu ___. Dunkle Richtungen sind im Muster ___.",
+        "en": "Points of equal phase form a ___. Huygens's model uses secondary ___. Their common touching surface is the ___. Sideways spreading at openings is ___. The spacing of neighbouring crests is the ___. Position within an oscillation is described by ___. Organised superposition produces ___. Dark directions in the pattern are ___."
+      }
+    },
+    {
+      "kind": "compare",
+      "title": {
+        "de": "2. Vergleichen und erklären",
+        "en": "2. Compare and explain"
+      },
+      "intro": {
+        "de": "Begründe in wenigen Sätzen.",
+        "en": "Explain your reasoning in a few sentences."
+      },
+      "text": {
+        "de": "Vergleiche dieselbe Türöffnung für Schall und sichtbares Licht. Warum kann eine gemeinsame Wellenerklärung trotzdem sehr verschiedene Beobachtungen vorhersagen?",
+        "en": "Compare the same doorway for sound and visible light. Why can one wave explanation predict very different observations?"
+      }
+    },
+    {
+      "kind": "reflect",
+      "title": {
+        "de": "3. Deine Alltagsidee",
+        "en": "3. Your everyday idea"
+      },
+      "intro": {
+        "de": "Entwickle und begründe deine Idee.",
+        "en": "Develop and explain your idea."
+      },
+      "text": {
+        "de": "Plane eine Simulation, die zwischen „schmaler lässt weniger durch“ und „schmaler beugt stärker“ unterscheidet. Welche zwei Beobachtungen brauchst du?",
+        "en": "Plan a simulation distinguishing narrower transmits less from narrower diffracts more. Which two observations are needed?"
+      }
+    }
+  ]
+}

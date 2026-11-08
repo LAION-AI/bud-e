@@ -1,0 +1,281 @@
+{
+  "key": "phys2-exoplaneten-detektive",
+  "title": {
+    "de": "Wie wird aus einem kleinen Lichtsignal eine ferne Welt?",
+    "en": "How does a tiny light signal reveal a distant world?"
+  },
+  "summary": {
+    "de": "Lies Transitkurven und Sternbewegungen zusammen: Entdecke, was Größe, Dichte und Atmosphärenspuren tatsächlich verraten.",
+    "en": "Read transit curves together with stellar motion and discover what size, density and atmospheric clues really reveal."
+  },
+  "icon": "🪐",
+  "accent": "sky",
+  "minutes": 18,
+  "screens": [
+    {
+      "key": "transitkurve",
+      "title": {
+        "de": "Ein Schatten ohne scharfes Planetenfoto",
+        "en": "A shadow without a sharp planet photograph"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Ein Stern wird regelmäßig ein wenig dunkler. Ist damit schon ein Planet gefunden? Ein Transit entsteht, wenn ein Planet aus unserer Blickrichtung vor seinem Stern vorbeizieht. Eine Lichtkurve trägt die gemessene Helligkeit gegen die Zeit auf. Bei wiederholten ähnlichen Einbrüchen kann ihr Abstand auf die Umlaufzeit hinweisen. Die Tiefe des Einbruchs zeigt, welchen Anteil der Sternscheibe der Planet verdeckt. Dafür muss der Planet nicht als eigener Punkt auf einem Foto erkennbar sein.",
+            "en": "A star regularly dims slightly. Does that already establish a planet? A transit occurs when a planet passes in front of its star from our viewpoint. A light curve plots measured brightness against time. Repeated similar dips can reveal orbital period through their spacing. Dip depth indicates the fraction of the stellar disc hidden. The planet need not appear as a separate point in a photograph."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Für eine vereinfachte gleichmäßig helle Sternscheibe gilt: relative Abnahme ≈ (Planetenradius/Sternradius)². Ein großer Planet vor einem großen Stern kann also ähnlich wirken wie ein kleiner vor einem kleineren Stern. Für seine Größe brauchst du Informationen über den Stern. Flecken auf der Sternoberfläche, ein sich gegenseitig verdeckendes Sternpaar oder Messstörungen können ebenfalls Helligkeit verändern. Wiederholung, Form und weitere Beobachtungen helfen beim Unterscheiden. Die Methode bevorzugt passende Bahnausrichtungen; ohne Transit darfst du deshalb nicht „kein Planet“ schließen.",
+            "en": "For a simplified uniformly bright stellar disc, fractional dimming ≈ (planet radius/star radius)². A large planet before a large star can therefore resemble a smaller planet before a smaller star. Determining size requires information about the star. Surface spots, an eclipsing pair of stars or measurement disturbances can also change brightness. Repetition, shape and further observations help distinguish causes. The method favours suitable orbital alignments; no transit therefore does not mean no planet."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "title": {
+            "de": "Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Zwei gleich tiefe Lichtkurven gehören zu verschieden großen Sternen. Warum beweisen sie nicht gleich große Planeten? Welche Gegenprobe wäre hilfreich?",
+            "en": "Two equally deep light curves belong to differently sized stars. Why do they not prove equal planet sizes? What cross-check would help?"
+          }
+        }
+      ]
+    },
+    {
+      "key": "sternwackeln",
+      "title": {
+        "de": "Auch der Stern bewegt sich",
+        "en": "The star moves too"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Kann ein unsichtbarer Planet die Bewegung seines Sterns verraten? Beide Körper umkreisen ihren gemeinsamen Schwerpunkt, den durch ihre Massen bestimmten Mittelpunkt der gemeinsamen Bewegung. Der Stern bewegt sich dabei meist viel weniger als der Planet. Geht seine Bewegung etwas auf uns zu oder von uns weg, verschieben sich bekannte Linien seines Spektrums. Ein Spektrum ordnet das empfangene Licht nach Wellenlänge. Wiederkehrende Linienverschiebungen messen den Bewegungsanteil entlang unserer Sichtlinie: die Radialgeschwindigkeit.",
+            "en": "Can an unseen planet reveal itself through its star’s motion? Both bodies orbit their shared centre of mass, the centre of their combined motion determined by their masses. Usually the star moves much less than the planet. Motion towards or away from us shifts known lines in its spectrum. A spectrum arranges received light by wavelength. Repeated line shifts measure the component of motion along our line of sight: radial velocity."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Dieser Dopplereffekt liefert andere Hinweise als ein Transit. Stärke und Rhythmus des Sternwackelns helfen, die Planetenmasse einzugrenzen. Ohne bekannte Bahnneigung bleibt eine Mehrdeutigkeit: Eine größere Masse bei ungünstiger Ausrichtung kann ähnlich erscheinen wie eine kleinere bei günstiger. Häufig erhält man deshalb zunächst eine Mindestmasse. Ein zusätzlicher Transit verrät viel über die Orientierung und verbessert den gemeinsamen Schluss. Auch Sternaktivität kann Spektrallinien beeinflussen. Ein echter Kandidat muss daher mehr erklären als eine einzelne verschobene Linie.",
+            "en": "This Doppler effect provides clues different from a transit. The strength and rhythm of stellar wobble constrain planetary mass. Without known orbital inclination, ambiguity remains: a larger mass at an unfavourable angle can resemble a smaller mass at a favourable one. Often the first result is therefore a minimum mass. An additional transit reveals much about orientation and improves the joint inference. Stellar activity can also affect spectral lines. A genuine candidate must therefore explain more than one shifted line."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "title": {
+            "de": "Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Warum ergänzen sich Transit und Radialgeschwindigkeit, statt nur dieselbe Messung zu wiederholen? Ordne Größe, Masse und Orientierung zu.",
+            "en": "Why do transit and radial velocity complement rather than merely repeat each other? Relate size, mass and orientation to the methods."
+          }
+        }
+      ]
+    },
+    {
+      "key": "dichte",
+      "title": {
+        "de": "Zwei Messspuren erzählen mehr als eine",
+        "en": "Two kinds of evidence tell more than one"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Woran würdest du einen großen Gasplaneten von einer dichten Gesteinswelt unterscheiden? Größe allein genügt nicht. Mit geschätzter Masse und Radius lässt sich eine mittlere Dichte bestimmen: Masse geteilt durch Volumen. Ein ausgedehnter Planet kann eine relativ geringe Dichte besitzen. Eine hohe Dichte deutet auf einen größeren Anteil dichter Stoffe hin. Dabei ist „mittlere Dichte“ keine Probe vom Boden: Sie fasst die gesamte Welt einschließlich einer möglichen tiefen Atmosphäre zusammen.",
+            "en": "How would you distinguish a large gas planet from a dense rocky world? Size alone is insufficient. Estimated mass and radius give average density: mass divided by volume. An extended planet can have relatively low density. Higher density suggests a greater proportion of dense material. But average density is no sample from the ground: it summarises the entire world, including a possible deep atmosphere."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Verschiedene Mischungen aus Gestein, Metall, Eis und Gas können ähnliche Gesamtwerte erzeugen. Auch Messunsicherheiten und die Eigenschaften des Sterns gehen in die Auswertung ein. Eine plausible Zusammensetzung ist deshalb ein modellgestützter Schluss, keine direkt fotografierte Landschaft. Auffällig viele kurz umlaufende Planeten in einem Katalog können außerdem zur Suchmethode passen: Ihre Signale wiederholen sich während einer begrenzten Messzeit häufiger. Der Katalog zeigt nicht ungefiltert, welche Welten im Universum am häufigsten sind.",
+            "en": "Different mixtures of rock, metal, ice and gas can produce similar overall values. Measurement uncertainty and stellar properties also enter the analysis. A plausible composition is therefore a model-supported inference, not a directly photographed landscape. Many short-period planets in a catalogue can also reflect the search method: their signals repeat more often during limited observing time. A catalogue does not show the universe’s most common worlds without selection effects."
+          }
+        },
+        {
+          "kind": "table",
+          "head": [
+            {
+              "de": "Hinweis",
+              "en": "Clue"
+            },
+            {
+              "de": "Hilft bei",
+              "en": "Helps infer"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "de": "Transittiefe",
+                "en": "Transit depth"
+              },
+              {
+                "de": "Radiusverhältnis",
+                "en": "Radius ratio"
+              }
+            ],
+            [
+              {
+                "de": "Sternbewegung",
+                "en": "Stellar motion"
+              },
+              {
+                "de": "Masse mit Bahnmodell",
+                "en": "Mass with an orbital model"
+              }
+            ],
+            [
+              {
+                "de": "Masse und Radius",
+                "en": "Mass and radius"
+              },
+              {
+                "de": "Mittlere Dichte",
+                "en": "Average density"
+              }
+            ]
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "title": {
+            "de": "Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Du zeichnest einen neu entdeckten Planeten. Welche Eigenschaften sind datenbasiert, welche künstlerische Ergänzung? Begründe eine ehrliche Bildunterschrift.",
+            "en": "Draw a newly discovered planet. Which properties are data-based and which are artistic additions? Justify an honest caption."
+          }
+        }
+      ]
+    },
+    {
+      "key": "atmosphaere",
+      "title": {
+        "de": "Eine Molekülspur ist noch kein Lebensbeweis",
+        "en": "A molecular clue is not yet proof of life"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Kann Sternlicht etwas über die Luft eines Planeten verraten? Bei einem Transit durchquert ein kleiner Teil des Lichts die mögliche Atmosphäre am Planetenrand. Bestimmte Moleküle nehmen bestimmte Wellenlängen stärker auf. Vergleicht man Spektren während und außerhalb des Transits, können zusätzliche Absorptionsmerkmale sichtbar werden. Dieses Verfahren heißt Transmissionsspektroskopie: Man untersucht Licht, das durch Material hindurchgegangen ist. Die Signale sind klein und liegen über dem viel stärkeren Sternlicht.",
+            "en": "Can starlight reveal a planet’s air? During a transit, a small fraction passes through any atmosphere at the planet’s edge. Particular molecules absorb some wavelengths more strongly. Comparing spectra during and outside transit can reveal additional absorption features. This is transmission spectroscopy: studying light that has passed through material. The signals are small and superimposed on much stronger starlight."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Wolken können Merkmale verdecken, Sternflecken zusätzliche Unterschiede erzeugen. Ein einzelner auffälliger Datenpunkt genügt deshalb nicht. Wiederholte Messungen und mehrere zusammenpassende Spektralbereiche machen eine Deutung belastbarer. Eine Biosignatur ist ein möglicher Hinweis auf biologische Vorgänge. Doch manche dafür diskutierten Moleküle können auch ohne Leben entstehen. Bevor man von Leben spricht, müssen chemische Alternativen, Messfehler und die gesamte Planetenumgebung geprüft werden. Eine Welt in der habitablen Zone – dem möglichen Bereich flüssigen Oberflächenwassers unter passenden Bedingungen – ist dadurch noch keine zweite Erde.",
+            "en": "Clouds can hide features, while starspots can add differences. One unusual data point is therefore insufficient. Repeated measurements and several matching spectral regions strengthen interpretation. A biosignature is a possible indication of biological processes. Some proposed molecules can also form without life. Claims about life therefore require checks of chemical alternatives, measurement errors and the planetary environment as a whole. Being in the habitable zone, where surface liquid water may be possible under suitable conditions, does not establish a second Earth."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "title": {
+            "de": "Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Formuliere eine spannende, aber faire Nachricht über eine Atmosphärenspur. Welche nächste Beobachtung würde deine bevorzugte Erklärung besonders herausfordern?",
+            "en": "Write an exciting but fair report about an atmospheric clue. Which next observation would particularly challenge your preferred explanation?"
+          }
+        },
+        {
+          "kind": "sources",
+          "items": [
+            {
+              "label": {
+                "de": "ESA/Cheops: Wie man Exoplaneten charakterisiert",
+                "en": "ESA/Cheops: characterising exoplanets"
+              },
+              "url": "https://www.esa.int/Science_Exploration/Space_Science/Cheops/How_to_characterise_an_exoplanet"
+            },
+            {
+              "label": {
+                "de": "NASA Exoplanet Archive: Radialgeschwindigkeit",
+                "en": "NASA Exoplanet Archive: radial velocity"
+              },
+              "url": "https://exoplanetarchive.ipac.caltech.edu/docs/rv.html"
+            },
+            {
+              "label": {
+                "de": "ESA/Ariel: Atmosphären untersuchen",
+                "en": "ESA/Ariel: studying atmospheres"
+              },
+              "url": "https://www.esa.int/Science_Exploration/Space_Science/Ariel/Studying_exoplanet_atmospheres_with_Ariel"
+            },
+            {
+              "label": {
+                "de": "ESA: Lebensspuren kritisch prüfen",
+                "en": "ESA: assessing possible signs of life"
+              },
+              "url": "https://www.esa.int/articles/about-us/directorates/science/exoplanets/life-on-exoplanets"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "kind": "cloze",
+      "title": {
+        "de": "1. Lückentext",
+        "en": "1. Fill in the blanks"
+      },
+      "intro": {
+        "de": "Ergänze acht Begriffe aus dem Gelesenen.",
+        "en": "Complete eight terms from the reading."
+      },
+      "text": {
+        "de": "Ein Vorübergang vor dem Stern heißt ___. Helligkeit gegen Zeit zeigt die ___. Der Abstand ähnlicher Einbrüche kann die ___ verraten. Stern und Planet bewegen sich um ihren gemeinsamen ___. Linienverschiebungen messen die ___. Masse geteilt durch Volumen ergibt die ___. Licht durch eine Atmosphäre untersucht die ___. Ein möglicher biologischer Hinweis heißt ___.",
+        "en": "A passage in front of a star is a ___. Brightness against time forms a light ___. Spacing of similar dips can reveal the orbital ___. Star and planet orbit their shared centre of ___. Line shifts measure radial ___. Mass divided by volume gives ___. Light passing through an atmosphere is studied by transmission ___. A possible biological clue is a ___."
+      }
+    },
+    {
+      "kind": "compare",
+      "title": {
+        "de": "2. Erklären und vergleichen",
+        "en": "2. Explain and compare"
+      },
+      "intro": {
+        "de": "Begründe in drei bis vier Sätzen. Du brauchst nichts auszurechnen.",
+        "en": "Explain in three or four sentences. No calculation is needed."
+      },
+      "text": {
+        "de": "Vergleiche Transitkurve und Radialgeschwindigkeitsmessung. Erkläre, warum ihre Kombination mehr über Größe, Masse und Dichte verrät als eine Methode allein. Warum folgt aus einer passenden Dichte noch keine eindeutige Oberflächenbeschreibung?",
+        "en": "Compare a transit curve with radial-velocity measurement. Explain why combining them reveals more about size, mass and density than either alone. Why does a suitable density still not uniquely describe a surface?"
+      }
+    },
+    {
+      "kind": "reflect",
+      "title": {
+        "de": "3. Deine Idee",
+        "en": "3. Your idea"
+      },
+      "intro": {
+        "de": "Entwickle eine eigene begründete Idee in drei bis vier Sätzen.",
+        "en": "Develop your own reasoned idea in three or four sentences."
+      },
+      "text": {
+        "de": "Du stellst einer interessierten Gruppe eine ferne Welt vor. Wähle drei Felder für deine Entdeckungskarte: gemessen, erschlossen, unbekannt. Begründe deine Einträge und entscheide, welche zusätzliche Beobachtung du als Nächstes besonders wertvoll fändest.",
+        "en": "Present a distant world to an interested group. Use three fields on a discovery card: measured, inferred and unknown. Justify your entries and decide which additional observation you would value most next."
+      }
+    }
+  ]
+}

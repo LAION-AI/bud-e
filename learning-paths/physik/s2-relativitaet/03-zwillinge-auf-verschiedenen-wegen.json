@@ -1,0 +1,264 @@
+{
+  "key": "phys2-zwillinge-auf-verschiedenen-wegen",
+  "title": {
+    "de": "Können Zwillinge nach einer Reise verschieden alt sein?",
+    "en": "Can twins be different ages after a journey?"
+  },
+  "summary": {
+    "de": "Verfolge zwei Uhren von der Trennung bis zum Wiedersehen und löse das scheinbare Paradoxon ohne Zauber der Beschleunigung.",
+    "en": "Follow two clocks from departure to reunion and resolve the apparent paradox without treating acceleration as magic."
+  },
+  "icon": "🚀",
+  "accent": "indigo",
+  "minutes": 18,
+  "screens": [
+    {
+      "key": "wiedersehen",
+      "title": {
+        "de": "Am Ende liegen die Uhren nebeneinander",
+        "en": "The clocks end up side by side"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Eine Person bleibt an einer Raumstation, ihr Zwilling fliegt fort und kehrt zurück. Können beide beim Wiedersehen verschieden viel Zeit erlebt haben? Ja. Betrachte zunächst eine ideale Situation ohne wichtige Gravitationseinflüsse: Die Station bewegt sich gleichförmig, die Rakete fliegt hinaus, kehrt um und kommt wieder. Beide starten mit gleich eingestellten, zuverlässigen Uhren. Beim Wiedersehen werden die Anzeigen unmittelbar nebeneinander verglichen. Dafür brauchst du keine Korrektur langer Signalwege mehr.",
+            "en": "One twin stays at a space station while the other flies away and returns. Can they have experienced different durations at reunion? Yes. First consider an ideal situation without important gravitational effects: the station moves uniformly while the rocket travels out, turns and comes back. Both begin with reliable clocks set alike. At reunion, their displays are compared directly side by side. No correction for long signal paths is needed then."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Im beschriebenen Fall zeigt die Reiseuhr weniger verstrichene Zeit. Die gemessene Eigenzeit ist keine bloße Anzeige eines bestimmten Uhrentyps: Alle idealen mitgeführten Uhren und biologischen Abläufe sammeln auf diesem Weg entsprechend weniger Zeit. „Zwillingsparadoxon“ heißt die Geschichte, weil zwei zunächst plausible Behauptungen zu widersprechen scheinen. Wenn Bewegung relativ ist, könnte doch jede Person die andere als reisend bezeichnen? Entscheidend wird sein, ob die vollständigen Wege wirklich dieselbe Form besitzen – nicht nur, wer zwischendurch Bewegung sieht.",
+            "en": "In this situation the travelling clock records less elapsed time. Proper time is not merely the display of one particular clock type: all ideal carried clocks and biological processes accumulate correspondingly less time along that path. The story is called the twin paradox because two initially plausible claims seem to conflict. If motion is relative, could each person not call the other the traveller? The crucial question is whether their complete paths truly have the same form, not simply who sees motion along the way."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "title": {
+            "de": "Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Warum ist das Wiedersehen für die Erklärung so hilfreich? Unterscheide einen direkten Anzeigenvergleich von einer Beobachtung aus großer Entfernung.",
+            "en": "Why is reunion helpful in this explanation? Distinguish direct comparison of readings from observation across a large distance."
+          }
+        }
+      ]
+    },
+    {
+      "key": "weltlinien",
+      "title": {
+        "de": "Die Uhr sammelt Zeit entlang ihres Weges",
+        "en": "A clock accumulates time along its path"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Wie würdest du eine ganze Reise auf einer einzigen Zeichnung festhalten? Eine Weltlinie verbindet die Ereignisse entlang des Weges eines Körpers durch Raum und Zeit. In einer einfachen Zeichnung steht waagerecht der Ort und senkrecht die Zeit im Stationssystem. Die dort ruhende Station hat eine senkrechte Linie. Die Rakete zieht eine schräg nach außen und anschließend zurücklaufende Linie. Beide Linien beginnen und enden bei denselben Begegnungen.",
+            "en": "How could one drawing record an entire journey? A worldline connects events along an object’s path through space and time. A simple diagram puts position horizontally and time in the station frame vertically. The stationary station has a vertical line. The rocket has an outward-sloping line followed by a returning line. Both begin and end at the same meetings."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Jede kurze Reiseetappe trägt zur Eigenzeit bei. In einem Inertialsystem gilt für eine gleichförmige Etappe Δτ = Δt√(1−v²/c²). Dabei ist Δt die Stationszeit, v das Tempo relativ zu dieser Station und c die Lichtgeschwindigkeit. Für wechselndes Tempo werden die Beiträge vieler kleiner Etappen zusammengesetzt. So hängt das Ergebnis vom gesamten Bewegungsverlauf ab. In flacher Raumzeit sammelt die gerade, unbeschleunigte Weltlinie zwischen zwei Begegnungen die größte Eigenzeit. Eine längere gezeichnete Linie auf Papier bedeutet dagegen nicht automatisch mehr Uhrzeit: Papierlänge ist nicht die richtige Messgröße.",
+            "en": "Each short stage contributes to proper time. For a uniform stage in an inertial frame, Δτ = Δt√(1−v²/c²). Here Δt is station time, v is speed relative to that station and c is light speed. For changing speed, contributions from many short stages are combined. The complete motion therefore determines the result. In flat spacetime, the straight, unaccelerated worldline between two meetings accumulates the greatest proper time. A longer line drawn on paper does not automatically mean more clock time: paper length is not the relevant measure."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "title": {
+            "de": "Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Zeichne beide Weltlinien und markiere Start, Umkehr und Treffen. Warum reicht die reine Entfernung der Reise nicht für einen Uhrenvergleich?",
+            "en": "Draw both worldlines and mark departure, turnaround and reunion. Why is travel distance alone insufficient for comparing clocks?"
+          }
+        }
+      ]
+    },
+    {
+      "key": "keine-spiegelreise",
+      "title": {
+        "de": "Die Rollen lassen sich nicht einfach vertauschen",
+        "en": "The roles cannot simply be exchanged"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Warum darf der reisende Zwilling nicht einfach dieselbe Rechnung spiegelverkehrt verwenden? Die Station bleibt in einem einzigen Inertialsystem. Die Rakete wechselt zwischen Hin- und Rückflug ihre Bewegung. Ihr mitbewegtes Uhrnetz vor der Umkehr ist nicht dasselbe wie danach. Insbesondere ändert sich, welche entfernten Stationsereignisse sie als gleichzeitig einordnet. Eine vollständige Rechnung aus Reisesicht berücksichtigt diesen Wechsel und liefert dieselben Anzeigen beim Treffen.",
+            "en": "Why can the travelling twin not simply mirror the same argument? The station stays in one inertial frame. The rocket changes motion between outward and return journeys. Its moving clock network before turnaround differs from the one afterwards. In particular, which distant station events it assigns as simultaneous changes. A complete calculation from the travelling viewpoint includes this switch and gives the same reunion readings."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Die Umkehr ist damit wichtig für die fehlende Symmetrie. Trotzdem ist „Beschleunigung macht jünger“ keine allgemeine Erklärung. Man kann zwei Reisen mit ähnlichen kurzen Umkehrmanövern, aber verschieden langen gleichförmigen Flugphasen vergleichen. Ihre Altersunterschiede können deutlich verschieden sein. Entscheidend ist die aufsummierte Eigenzeit, nicht ein einzelner Beschleunigungswert. Die geänderte Zuordnung eines entfernten „Jetzt“ bedeutet außerdem nicht, dass die Stationsuhr beim Umkehren plötzlich vorwärtsspringt. Ihre örtliche Anzeige läuft stetig weiter; nur die Beschreibung entfernter Gleichzeitigkeit wechselt.",
+            "en": "Turnaround matters because it breaks the symmetry. Nevertheless, “acceleration makes you younger” is not a general explanation. Two journeys can have similar brief turnaround manoeuvres but very different lengths of uniform coasting. Their age differences can differ substantially. Accumulated proper time matters, not one acceleration value. A changed assignment of distant “now” also does not make the station clock suddenly jump forwards during turnaround. Its local reading continues smoothly; the description of distant simultaneity changes."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "title": {
+            "de": "Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Vergleiche zwei Reisen mit gleicher Umkehr, aber verschieden langer Flugphase. Welche Behauptung über das Altern wäre zu einfach?",
+            "en": "Compare two journeys with the same turnaround but different coasting durations. Which claim about ageing would be too simple?"
+          }
+        }
+      ]
+    },
+    {
+      "key": "nachrichten",
+      "title": {
+        "de": "Was sehen die Zwillinge unterwegs?",
+        "en": "What do the twins see along the way?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Könnten die Zwillinge ihre Zeitunterschiede an regelmäßig verschickten Lichtsignalen erkennen? Die an der Station eintreffenden Pulse wurden zu früheren Reisezeiten ausgesendet. Während des Wegfliegens ausgesendete Pulse kommen dort seltener an; auf dem Rückweg ausgesendete dichter. Den Wechsel sieht die Station erst, wenn das Licht von der Umkehr angekommen ist. Das ist der relativistische Dopplereffekt. Ein verzögertes Videobild zeigt deshalb nicht unmittelbar die gesamte spätere Altersdifferenz.",
+            "en": "Could the twins track time differences through regularly sent light signals? Pulses reaching the station were sent at earlier stages of the journey. Those sent during the outward journey arrive less frequently; those sent on the return journey arrive more frequently. The station sees the change only when light from the turnaround reaches it. This is the relativistic Doppler effect. A delayed video therefore does not directly show the complete later age difference."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Beim Wiedersehen passen die Signalgeschichten zur direkten Uhrenbilanz. Keine Person muss dafür eine absolut richtige Weltraumuhr besitzen. Für reale Flugzeug- oder Satellitenuhren kommen Gravitationsunterschiede hinzu; der reine Raketenvergleich trennt zunächst die Wirkung der Bewegung ab. Das scheinbare Paradoxon löst sich damit auf: Zwischen denselben Begegnungen können verschiedene Wege unterschiedliche Eigenzeiten sammeln.",
+            "en": "At reunion, the signal histories agree with direct comparison of clocks. Neither person needs an absolutely correct universal clock. Real aircraft or satellite clocks also experience gravitational differences; the simple rocket comparison first isolates motion. The apparent paradox is resolved: different paths between the same meetings can accumulate different proper times."
+          }
+        },
+        {
+          "kind": "table",
+          "head": [
+            {
+              "de": "Während der Reise",
+              "en": "During travel"
+            },
+            {
+              "de": "Beim Treffen",
+              "en": "At reunion"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "de": "Empfangstakt hängt auch vom Lichtweg ab.",
+                "en": "Reception rhythm also depends on light travel."
+              },
+              {
+                "de": "Uhren direkt nebeneinander vergleichen.",
+                "en": "Compare clocks directly side by side."
+              }
+            ],
+            [
+              {
+                "de": "Mitbewegtes Uhrnetz kann wechseln.",
+                "en": "The moving clock network can change."
+              },
+              {
+                "de": "Alle Beschreibungen ergeben dieselbe Differenz.",
+                "en": "All descriptions give the same difference."
+              }
+            ]
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "title": {
+            "de": "Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Plane eine kurze Filmsequenz über das Wiedersehen. Welche Anzeige müsste sichtbar sein, damit die Szene mehr zeigt als unterschiedlich verzögerte Videos?",
+            "en": "Plan a short reunion scene. Which display would make it demonstrate more than differently delayed videos?"
+          }
+        },
+        {
+          "kind": "sources",
+          "items": [
+            {
+              "label": {
+                "de": "Max-Planck-Institut: Die reisenden Zwillinge",
+                "en": "Max Planck Institute: the travelling twins"
+              },
+              "url": "https://www.einstein-online.info/en/spotlight/twins/"
+            },
+            {
+              "label": {
+                "de": "Max-Planck-Institut: Zeitdilatation",
+                "en": "Max Planck Institute: time dilation"
+              },
+              "url": "https://www.einstein-online.info/en/explandict/time-dilation/"
+            },
+            {
+              "label": {
+                "de": "NIST: Relativität mit Uhren prüfen",
+                "en": "NIST: testing relativity with clocks"
+              },
+              "url": "https://www.nist.gov/atomic-clocks/a-powerful-tool-for-science/putting-einstein-test"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "kind": "cloze",
+      "title": {
+        "de": "1. Lückentext",
+        "en": "1. Fill in the blanks"
+      },
+      "intro": {
+        "de": "Ergänze acht Begriffe aus dem Gelesenen.",
+        "en": "Complete eight terms from the reading."
+      },
+      "text": {
+        "de": "Die mitgeführte Uhr misst die ___. Eine ganze Raumzeitreise beschreibt eine ___. Beide Reisen teilen Start und ___. Die Station bleibt im Modell in einem einzigen ___. Die Rakete verändert ihre Bewegung bei der ___. Das Ergebnis hängt vom gesamten ___ ab. Der empfangene Signaltakt verändert sich durch den ___. Bei realen Satelliten wirkt zusätzlich die ___.",
+        "en": "A carried clock measures ___. A complete spacetime journey is described by a ___. Both journeys share departure and ___. The model station remains in one inertial ___. The rocket changes motion at ___. The result depends on the complete travel ___. Received signal rhythm changes through the ___. Real satellites are also affected by ___."
+      }
+    },
+    {
+      "kind": "compare",
+      "title": {
+        "de": "2. Erklären und vergleichen",
+        "en": "2. Explain and compare"
+      },
+      "intro": {
+        "de": "Begründe in drei bis vier Sätzen. Du brauchst nichts auszurechnen.",
+        "en": "Explain in three or four sentences. No calculation is needed."
+      },
+      "text": {
+        "de": "Vergleiche die Weltlinien von Station und Rakete zwischen denselben Begegnungen. Erkläre, warum die Rollen nicht vollständig symmetrisch sind. Warum wäre „alle Unterschiede entstehen nur während der Beschleunigung“ trotzdem falsch?",
+        "en": "Compare station and rocket worldlines between the same meetings. Explain why their roles are not fully symmetric. Why would “all the difference is produced only during acceleration” still be wrong?"
+      }
+    },
+    {
+      "kind": "reflect",
+      "title": {
+        "de": "3. Deine Idee",
+        "en": "3. Your idea"
+      },
+      "intro": {
+        "de": "Entwickle eine eigene begründete Idee in drei bis vier Sätzen.",
+        "en": "Develop your own reasoned idea in three or four sentences."
+      },
+      "text": {
+        "de": "Du darfst eine verbreitete Filmszene zum Zwillingsparadoxon verbessern. Wähle Weltlinien, regelmäßige Nachrichten oder den direkten Uhrenvergleich. Begründe, was deine Darstellung verständlicher macht und welche technische Fantasie du vom gesicherten Zeiteffekt trennst.",
+        "en": "Improve a familiar movie scene about the twin paradox. Choose worldlines, regular messages or direct clock comparison. Explain what your depiction clarifies and which technological fantasy you separate from the established timing effect."
+      }
+    }
+  ]
+}

@@ -1,0 +1,237 @@
+{
+  "key": "phys2-lichtuhr-und-zeitdehnung",
+  "title": {
+    "de": "Kann Licht zeigen, warum Zeit unterschiedlich vergeht?",
+    "en": "Can light show why time passes differently?"
+  },
+  "summary": {
+    "de": "Baue eine Uhr im Kopf: Aus zwei Spiegeln und der Lichtgeschwindigkeit entsteht eine überraschende Aussage über Zeit.",
+    "en": "Build a clock in your mind: two mirrors and light speed reveal a surprising fact about time."
+  },
+  "icon": "⏱️",
+  "accent": "violet",
+  "minutes": 18,
+  "screens": [
+    {
+      "key": "ein-tempo",
+      "title": {
+        "de": "Licht spielt nicht nach der Ballregel",
+        "en": "Light does not follow the ball rule"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Wenn du im Zug einen Ball nach vorn wirfst, bewegt er sich gegenüber dem Bahnsteig schneller als gegenüber dir. Gilt das auch für eine Taschenlampe? Für Licht im Vakuum lautet die Antwort nein. Alle gleichförmig gegeneinander bewegten Beobachter messen dieselbe Lichtgeschwindigkeit c. Ein solches unbeschleunigtes Bezugssystem heißt Inertialsystem. Ein Bezugssystem legt fest, mit welchen Uhren und Maßstäben du Ereignisse beschreibst. Ein Ereignis ist etwas an einem bestimmten Ort zu einer bestimmten Zeit, etwa ein Lichtblitz.",
+            "en": "Throw a ball forwards inside a train and it moves faster relative to the platform than relative to you. Does a torch work the same way? For light in vacuum, no. All observers moving uniformly relative to each other measure the same light speed c. Such an unaccelerated reference frame is called an inertial frame. A reference frame specifies the clocks and rulers used to describe events. An event happens at a particular place and time, such as a light flash."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Die spezielle Relativitätstheorie verbindet diese Lichtregel mit einem zweiten Gedanken: In allen Inertialsystemen gelten dieselben Naturgesetze. Keines ist die einzig wahre Ruhestation des Universums. Daraus folgt nicht, dass Messwerte überall gleich sind. Gerade Zeitabstände und Längen können verschieden ausfallen. Die gemeinsame Konstante beträgt ungefähr 300 000 Kilometer pro Sekunde. In Glas breitet sich Licht langsamer aus; die Aussage über c bezieht sich ausdrücklich auf das Vakuum.",
+            "en": "Special relativity combines this light rule with another idea: the same physical laws apply in all inertial frames. None is the universe’s uniquely true resting station. That does not make every measured quantity identical. Time intervals and lengths can differ precisely because of these shared laws. The common constant is approximately 300,000 kilometres per second. Light propagates more slowly through glass; the statement about c specifically concerns vacuum."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "title": {
+            "de": "Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Beschreibe den Unterschied zwischen Ball und Lichtpuls aus Sicht des Bahnsteigs. Welche gewohnte Rechenidee funktioniert beim Licht nicht?",
+            "en": "Describe the difference between a ball and light pulse from the platform. Which familiar addition rule fails for light?"
+          }
+        }
+      ]
+    },
+    {
+      "key": "zwei-spiegel",
+      "title": {
+        "de": "Eine Uhr ohne Zahnräder",
+        "en": "A clock without gears"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Könntest du eine Uhr nur aus Licht und Spiegeln denken? Stelle dir zwei parallele Spiegel vor, zwischen denen ein kurzer Lichtpuls hin- und herläuft. Eine vollständige Hin-und-zurück-Reise zählt als Takt. Neben der Uhr stehend siehst du einen geraden Lichtweg zwischen den Spiegeln. Jetzt fährt die gesamte Uhr seitlich an dir vorbei. Damit der Puls den bewegten gegenüberliegenden Spiegel trifft, verläuft seine Bahn in deinem Bezugssystem schräg.",
+            "en": "Could you imagine a clock made only from light and mirrors? Picture two parallel mirrors with a short light pulse bouncing between them. One complete round trip counts as a tick. Standing beside the clock, you describe a straight path between the mirrors. Now the whole clock travels sideways past you. To reach the moving opposite mirror, the pulse follows a diagonal path in your reference frame."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Der schräge Weg ist länger, die Lichtgeschwindigkeit bleibt c. Also muss zwischen denselben Takten in deinem System mehr Zeit liegen. Du ordnest der vorbeifliegenden Uhr einen langsameren Gang zu. Ihr Spiegelabstand quer zur Bewegung bleibt dabei gleich. Wer mit der Uhr reist, beschreibt weiterhin den kurzen senkrechten Weg. Beide beschreiben dieselben Ankunftsereignisse, aber mit verschiedenen Zeit- und Ortsangaben. Die Uhr wird nicht durch Fahrtwind gebremst: Das Gedankenexperiment findet im leeren Raum statt.",
+            "en": "The diagonal path is longer, while light speed remains c. More time must therefore separate the same ticks in your frame. You assign the passing clock a slower rate. Its mirror separation perpendicular to motion remains unchanged. Someone travelling with it still describes the shorter vertical path. Both describe the same arrival events but assign different positions and times. Air resistance is not slowing the clock: this thought experiment takes place in empty space."
+          }
+        },
+        {
+          "kind": "diagram",
+          "id": "light-clock",
+          "caption": {
+            "de": "Dieselben Lichtankünfte: gerader Weg im Ruhesystem, schräger Weg beim seitlichen Vorbeiflug.",
+            "en": "The same light arrivals: straight paths in the rest frame, diagonal paths during sideways motion."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "title": {
+            "de": "Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Zeichne einen halben Takt in beiden Bezugssystemen. Was muss gleich bleiben, obwohl die eingezeichneten Wege verschieden lang sind?",
+            "en": "Draw half a tick in both frames. What must stay equal although the drawn paths have different lengths?"
+          }
+        }
+      ]
+    },
+    {
+      "key": "eigenzeit",
+      "title": {
+        "de": "Deine Uhr fühlt sich normal an",
+        "en": "Your own clock feels normal"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Würdest du beim schnellen Reisen bemerken, dass deine Sekunden langsamer werden? Neben deiner Uhr läuft alles vertraut ab. Deine mitgeführte Uhr misst Eigenzeit: die Zeit entlang ihres eigenen Weges. Die unterschiedliche Zuordnung entsteht beim Vergleich mit anderen Uhren. Zeitdilatation bedeutet diese Dehnung eines Zeitabstands zwischen Bezugssystemen, nicht ein subjektiv längeres Warten. Auch Herzschläge und andere physikalische Abläufe sind betroffen; eine Lichtuhr ist nur ein besonders durchsichtiges Modell.",
+            "en": "Would you notice your seconds slowing during fast travel? Beside your own clock, everything feels familiar. Your carried clock measures proper time: time along its own path. The difference appears when it is compared with other clocks. Time dilation means this stretching of an interval between frames, not a subjective feeling of waiting longer. Heartbeats and other physical processes are affected too; a light clock is simply a particularly transparent model."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Für gleichförmige Bewegung gilt Δt = γΔτ. Δτ ist der Abstand zweier Takte auf der mitreisenden Uhr; Δt beschreibt ihn im anderen Inertialsystem. Der Faktor γ = 1/√(1−v²/c²) hängt von der Relativgeschwindigkeit v ab und ist mindestens eins. Bei alltäglichem Tempo liegt er extrem nahe bei eins. Deshalb braucht man sehr genaue Messgeräte. Es gibt keine Geschwindigkeit, bei der der Effekt plötzlich anfängt: Er wächst kontinuierlich und wird nahe c besonders groß.",
+            "en": "For uniform motion, Δt = γΔτ. Δτ is the interval between ticks on the travelling clock; Δt describes it in the other inertial frame. The factor γ = 1/√(1−v²/c²) depends on relative speed v and is at least one. At everyday speeds it is extremely close to one, requiring highly precise instruments. There is no speed at which the effect suddenly begins: it grows continuously and becomes especially large near c."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "title": {
+            "de": "Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Warum wäre „Die reisende Uhr ist kaputt“ keine Erklärung? Unterscheide ihren eigenen Takt vom Vergleich mit einem anderen Uhrnetz.",
+            "en": "Why would “the travelling clock is broken” fail as an explanation? Distinguish its own ticking from comparison with another clock network."
+          }
+        }
+      ]
+    },
+    {
+      "key": "messen-statt-sehen",
+      "title": {
+        "de": "Ein langsames Bild ist noch kein Uhrenvergleich",
+        "en": "A slow-looking image is not yet a clock comparison"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Geht eine Uhr wirklich langsamer, nur weil ihre Videobilder verspätet ankommen? Nein: Zuerst musst du die Signallaufzeit unterscheiden. Entfernt sich eine Uhr, braucht jedes neue Bild länger bis zu dir. Schon dadurch verändert sich der empfangene Takt. Zeitdilatation bleibt dagegen auch nach korrekter Berücksichtigung der Lichtwege bestehen. Messung bedeutet hier deshalb mehr als direktes Hinschauen: Orte, Uhranzeigen und Übertragungswege müssen gemeinsam bekannt sein.",
+            "en": "Does a clock really run slower just because its video arrives late? No: first distinguish signal travel time. If a clock moves away, each new image takes longer to reach you, changing the received rhythm by itself. Time dilation remains after correctly accounting for light travel. Measurement therefore means more than looking directly: positions, clock readings and transmission paths must be known together."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Präzise Atomuhren nutzen wiederholbare Vorgänge in Atomen als Taktgeber. Mit ihnen lassen sich relativistische Unterschiede prüfen; auch Satellitennavigation benötigt entsprechende Korrekturen. Dort wirkt zusätzlich Gravitation, die später einen eigenen Pfad bekommt. Überraschend ist die Gegenseitigkeit bei rein gleichförmigem Vorbeiflug: Beide Inertialbeobachter können die jeweils bewegte Uhr als langsamer beschreiben. Sie vergleichen dabei verschiedene Netze entfernter, synchronisierter Uhren. Das ist noch kein Urteil darüber, welche Uhr nach einer Reise und Rückkehr weniger Zeit zeigt.",
+            "en": "Precise atomic clocks use repeatable atomic processes as a rhythm. They allow relativistic differences to be tested; satellite navigation also needs corresponding corrections. Gravity contributes there as well and has its own later pathway. Uniform passing motion has a surprising symmetry: each inertial observer can describe the other’s moving clock as slower. They use different networks of distant synchronised clocks. This does not yet decide which clock would show less time after a journey and return."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "title": {
+            "de": "Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Entwirf zwei Beschriftungen für eine Uhrenanimation: eine für empfangene Bilder und eine für korrigierte Messwerte. Warum braucht es beide?",
+            "en": "Design two labels for a clock animation: one for received images and one for corrected measurements. Why are both needed?"
+          }
+        },
+        {
+          "kind": "sources",
+          "items": [
+            {
+              "label": {
+                "de": "Max-Planck-Institut: Von Lichtuhren zur Zeitdilatation",
+                "en": "Max Planck Institute: from light clocks to time dilation"
+              },
+              "url": "https://www.einstein-online.info/en/spotlight/light-clocks-time-dilation/"
+            },
+            {
+              "label": {
+                "de": "Max-Planck-Institut: Zeitdilatation",
+                "en": "Max Planck Institute: time dilation"
+              },
+              "url": "https://www.einstein-online.info/en/explandict/time-dilation/"
+            },
+            {
+              "label": {
+                "de": "NIST: Einstein experimentell prüfen",
+                "en": "NIST: putting Einstein to the test"
+              },
+              "url": "https://www.nist.gov/atomic-clocks/a-powerful-tool-for-science/putting-einstein-test"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "kind": "cloze",
+      "title": {
+        "de": "1. Lückentext",
+        "en": "1. Fill in the blanks"
+      },
+      "intro": {
+        "de": "Ergänze acht Begriffe aus dem Gelesenen.",
+        "en": "Complete eight terms from the reading."
+      },
+      "text": {
+        "de": "Ein unbeschleunigtes Bezugssystem heißt ___. Licht im Vakuum besitzt für diese Beobachter dieselbe ___. Eine Lichtuhr verwendet zwei ___. Bei seitlicher Bewegung wächst der beschriebene ___ des Lichts. Die mitgeführte Uhr misst ihre ___. Die Dehnung eines verglichenen Zeitabstands heißt ___. Vor einem Uhrenvergleich berücksichtigt man die ___ der Signale. Atomuhren verwenden Vorgänge in ___ als Taktgeber.",
+        "en": "An unaccelerated reference system is an inertial ___. These observers measure the same vacuum light ___. A light clock uses two ___. Sideways motion lengthens the described light ___. A carried clock measures its ___. Stretching a compared time interval is time ___. Clock comparison must account for signal travel ___. Atomic clocks use processes in ___ as a rhythm."
+      }
+    },
+    {
+      "kind": "compare",
+      "title": {
+        "de": "2. Erklären und vergleichen",
+        "en": "2. Explain and compare"
+      },
+      "intro": {
+        "de": "Begründe in drei bis vier Sätzen. Du brauchst nichts auszurechnen.",
+        "en": "Explain in three or four sentences. No calculation is needed."
+      },
+      "text": {
+        "de": "Vergleiche die Lichtuhr neben dir mit derselben Uhr im seitlichen Vorbeiflug. Erkläre, warum aus gleicher Lichtgeschwindigkeit und unterschiedlichen Wegen verschiedene Zeitabstände folgen. Warum reicht eine verspätete Videoübertragung nicht als Beleg?",
+        "en": "Compare a clock beside you with the same clock passing sideways. Explain why equal light speed and different paths imply different time intervals. Why is a delayed video insufficient evidence?"
+      }
+    },
+    {
+      "kind": "reflect",
+      "title": {
+        "de": "3. Deine Idee",
+        "en": "3. Your idea"
+      },
+      "intro": {
+        "de": "Entwickle eine eigene begründete Idee in drei bis vier Sätzen.",
+        "en": "Develop your own reasoned idea in three or four sentences."
+      },
+      "text": {
+        "de": "Du entwirfst eine Ausstellung für neugierige Freunde. Wähle Lichtuhr, Videoübertragung oder Atomuhrenvergleich als Einstieg. Begründe deine Wahl und benenne ein Missverständnis, das deine Darstellung gezielt verhindern soll.",
+        "en": "Design an exhibit for curious friends. Choose a light clock, video transmission or atomic-clock comparison as your starting point. Justify the choice and name one misconception your display should prevent."
+      }
+    }
+  ]
+}

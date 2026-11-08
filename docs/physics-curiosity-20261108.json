@@ -1,0 +1,1337 @@
+{
+  "reviewedAt": "2026-11-08",
+  "revision": 3,
+  "scope": "Zusätzliche lebensnahe Physik-Vertiefungen, eigener Relativitätsbereich und vollständige Energie-Merktabelle.",
+  "counts": {
+    "before": 66,
+    "after": 90,
+    "newPaths": 24,
+    "sek1": 61,
+    "sek2": 29,
+    "screens": 382,
+    "tables": 35,
+    "reviewedDiagramTypes": 14
+  },
+  "curriculum": "Anschluss an die Hamburger Physikpläne für Gymnasium, Stadtteilschule und gemeinsame Studienstufe, siehe physics-expansion-20261108.json. Neue Anwendungen und insbesondere Relativität/Wurmlöcher sind ergänzende Vertiefungen, keine Behauptung zusätzlicher Pflicht- oder Abiturinhalte.",
+  "memoryAids": {
+    "energyOverview": {
+      "position": "erste Inhaltsseite",
+      "rows": 11,
+      "note": "Neun Grundbezeichnungen plus Dreh- und Schallenergie als gekennzeichnete mechanische Unterformen; Sonnenenergie als Quelle und Wärme als Übertragung abgegrenzt."
+    },
+    "additionalTables": [
+      "Stromstärke/Spannung",
+      "Energie/Leistung/Zeit",
+      "Haftreibung/Gleitreibung/Rollwiderstand",
+      "Schmelzen/Erstarren/Verdampfen/Kondensieren"
+    ],
+    "responsive": "Kurze Tabellen auf Mobilgeräten umbrechend; mehrspaltige Spezialtabellen bleiben horizontal scrollbar.",
+    "newDiagrams": [
+      "huygens",
+      "light-clock"
+    ]
+  },
+  "peerReview": [
+    "Zwillingssignale: Aussende- und Empfangsphase ausdrücklich getrennt; an der Station wird die Umkehr erst nach Ankunft ihres Lichtsignals erkennbar.",
+    "Schwimmendes Eis: eingetauchter Volumenanteil durch Dichteverhältnis bestimmt, nicht durch die Form; Form beeinflusst Schwimmlage und sichtbare Gestalt."
+  ],
+  "evidenceBoundaries": [
+    "Wurmlöcher als hypothetische Modelle ohne Beobachtungsnachweis, schwarze Löcher als durch mehrere Messmethoden gestützte Objekte.",
+    "Längenkontraktion als Messung gleichzeitiger Endpunktpositionen, nicht als bloß verkürztes Foto.",
+    "Huygens-Zeichnung zeigt Wellenfronten und Modellkonstruktion, keine Teilchenbahnen oder Intensitätskarte.",
+    "Handysensorbeispiele ohne Upload persönlicher Messdaten und ohne gefährliche Geräteexperimente."
+  ],
+  "verification": {
+    "unitTests": 17,
+    "protectedPreviousLinks": 66,
+    "diagramLanguages": 28,
+    "tests": [
+      "tests/physicsLearning_test.ts",
+      "tests/physicsCuriosity_test.ts",
+      "tests/physicsMemoryAids_test.ts",
+      "tests/physicsMemoryAidsBrowser_test.py",
+      "tests/physicsSek1Browser_test.py",
+      "tests/physicsLearningBrowser_test.py",
+      "tests/learningDiagrams_test.ts",
+      "tests/learningDiagramsBrowser_test.py"
+    ],
+    "noPaidProviderCalls": true
+  },
+  "modules": [
+    {
+      "key": "akustik",
+      "level": "sek1",
+      "paths": [
+        {
+          "key": "schwingungen-und-wellen",
+          "title": "Wie ein Ton den Raum durchquert",
+          "screens": 5,
+          "tables": 0,
+          "diagramIds": [],
+          "sources": [
+            "https://www.hamburg.de/resource/blob/798534/4cf0047ad61effacd1ff7e6ad819fa41/physik-data.pdf",
+            "https://openstax.org/books/physics/pages/14-1-speed-of-sound-frequency-and-wavelength"
+          ],
+          "new": false
+        },
+        {
+          "key": "musik-und-klangfarben",
+          "title": "Warum klingt dieselbe Note auf jedem Instrument anders?",
+          "screens": 4,
+          "tables": 0,
+          "diagramIds": [],
+          "sources": [
+            "https://www.hamburg.de/resource/blob/798534/4cf0047ad61effacd1ff7e6ad819fa41/physik-data.pdf",
+            "https://openstax.org/books/physics/pages/14-1-speed-of-sound-frequency-and-wavelength",
+            "https://www.phonetik.uni-muenchen.de/studium/skripten/SGL/SGLKap2.html"
+          ],
+          "new": false
+        },
+        {
+          "key": "echo-und-raumakustik",
+          "title": "Warum klingt dein Zimmer anders als eine Turnhalle?",
+          "screens": 4,
+          "tables": 0,
+          "diagramIds": [],
+          "sources": [
+            "https://www.hamburg.de/resource/blob/798534/4cf0047ad61effacd1ff7e6ad819fa41/physik-data.pdf",
+            "https://openstax.org/books/physics/pages/14-1-speed-of-sound-frequency-and-wavelength",
+            "https://lfu.rlp.de/bevoelkerung/laerm/raumakustik",
+            "https://www.dbu.de/projektdatenbank/24483-01/"
+          ],
+          "new": false
+        },
+        {
+          "key": "doppler-echo-und-ultraschall",
+          "title": "Was verrät dir ein vorbeifahrendes Martinshorn?",
+          "screens": 4,
+          "tables": 0,
+          "diagramIds": [],
+          "sources": [
+            "https://www.hamburg.de/resource/blob/798534/4cf0047ad61effacd1ff7e6ad819fa41/physik-data.pdf",
+            "https://openstax.org/books/physics/pages/14-1-speed-of-sound-frequency-and-wavelength",
+            "https://www.grc.nasa.gov/WWW/k-12/airplane/doppler.html"
+          ],
+          "new": false
+        },
+        {
+          "key": "schall-und-hoeren",
+          "title": "Warum Blitz und Donner nicht zusammen ankommen",
+          "screens": 5,
+          "tables": 0,
+          "diagramIds": [],
+          "sources": [
+            "https://www.hamburg.de/resource/blob/798534/4cf0047ad61effacd1ff7e6ad819fa41/physik-data.pdf",
+            "https://openstax.org/books/physics/pages/14-1-speed-of-sound-frequency-and-wavelength",
+            "https://www.weather.gov/safety/lightning-tips"
+          ],
+          "new": false
+        }
+      ]
+    },
+    {
+      "key": "elektrizitaetslehre",
+      "level": "sek1",
+      "paths": [
+        {
+          "key": "atommodell",
+          "title": "Was steckt in einem Stück Holz?",
+          "screens": 4,
+          "tables": 0,
+          "diagramIds": [
+            "atom"
+          ],
+          "sources": [
+            "https://openstax.org/books/physics/pages/22-1-the-structure-of-the-atom",
+            "https://srd.nist.gov/jpcrdreprint/5.0064853.pdf"
+          ],
+          "new": false
+        },
+        {
+          "key": "elektrostatik-und-ladung",
+          "title": "Warum dein Pulli knistert",
+          "screens": 4,
+          "tables": 0,
+          "diagramIds": [],
+          "sources": [
+            "https://openstax.org/books/college-physics-2e/pages/18-2-conductors-and-insulators",
+            "https://openstax.org/books/biology/pages/2-2-water"
+          ],
+          "new": false
+        },
+        {
+          "key": "leiter-und-isolatoren",
+          "title": "Warum ist im Kabel Metall?",
+          "screens": 4,
+          "tables": 0,
+          "diagramIds": [],
+          "sources": [
+            "https://openstax.org/books/college-physics/pages/20-1-current?modal=MH",
+            "https://www.physics.ucsb.edu/~lecturedemonstrations/Composer/Pages/76.18.html",
+            "https://www.demvt.de/publish/viewfull.cfm?objectid=ba9b9aa1_e081_515d_7400bbf0a7fd1cc6",
+            "https://www.sichere-schule.de/physik/praktisches-arbeiten/elektrik",
+            "https://openstax.org/books/college-physics-2e/pages/18-2-conductors-and-insulators"
+          ],
+          "new": false
+        },
+        {
+          "key": "stromkreis",
+          "title": "Warum braucht die Lampe einen Kreis?",
+          "screens": 4,
+          "tables": 0,
+          "diagramIds": [
+            "circuit",
+            "short-circuit"
+          ],
+          "sources": [
+            "https://openstax.org/books/college-physics-ap-courses/pages/20-2-ohms-law-resistance-and-simple-circuits",
+            "https://www.sichere-schule.de/physik/praktisches-arbeiten/elektrik"
+          ],
+          "new": false
+        },
+        {
+          "key": "stromstaerke",
+          "title": "Wie viel Ladung kommt vorbei?",
+          "screens": 4,
+          "tables": 1,
+          "diagramIds": [],
+          "sources": [
+            "https://openstax.org/books/college-physics/pages/20-1-current?modal=MH",
+            "https://www.bipm.org/en/si-base-units/ampere",
+            "https://www.nist.gov/si-redefinition/ampere/ampere-history"
+          ],
+          "new": false
+        },
+        {
+          "key": "spannung",
+          "title": "Was bedeuten die Volt auf der Batterie?",
+          "screens": 4,
+          "tables": 1,
+          "diagramIds": [],
+          "sources": [
+            "https://openstax.org/books/college-physics-2e/pages/19-section-summary",
+            "https://openstax.org/books/college-physics-ap-courses/pages/20-2-ohms-law-resistance-and-simple-circuits",
+            "https://www.sichere-schule.de/physik/praktisches-arbeiten/elektrik"
+          ],
+          "new": false
+        },
+        {
+          "key": "strom-und-spannung-messen",
+          "title": "Wo gehört das Messgerät hin?",
+          "screens": 4,
+          "tables": 0,
+          "diagramIds": [
+            "ammeter-voltmeter"
+          ],
+          "sources": [
+            "https://openstax.org/books/college-physics-2e/pages/21-4-dc-voltmeters-and-ammeters",
+            "https://www.sichere-schule.de/physik/praktisches-arbeiten/elektrik"
+          ],
+          "new": false
+        },
+        {
+          "key": "reihe-und-parallel",
+          "title": "Ein Weg oder mehrere?",
+          "screens": 4,
+          "tables": 0,
+          "diagramIds": [
+            "series-parallel",
+            "two-way-switch"
+          ],
+          "sources": [
+            "https://openstax.org/books/college-physics-2e/pages/21-1-resistors-in-series-and-parallel",
+            "https://www.sichere-schule.de/physik/praktisches-arbeiten/elektrik",
+            "https://tetfolio.fu-berlin.de/web/1395270"
+          ],
+          "new": false
+        },
+        {
+          "key": "ohmsches-gesetz",
+          "title": "Was begrenzt den Strom?",
+          "screens": 4,
+          "tables": 0,
+          "diagramIds": [],
+          "sources": [
+            "https://openstax.org/books/college-physics-ap-courses/pages/20-2-ohms-law-resistance-and-simple-circuits",
+            "https://www.sichere-schule.de/physik/praktisches-arbeiten/elektrik"
+          ],
+          "new": false
+        },
+        {
+          "key": "energie-und-leistung",
+          "title": "Was zählt der Stromzähler?",
+          "screens": 4,
+          "tables": 0,
+          "diagramIds": [],
+          "sources": [
+            "https://openstax.org/books/college-physics/pages/20-4-electric-power-and-energy",
+            "https://www.sichere-schule.de/physik/praktisches-arbeiten/elektrik"
+          ],
+          "new": false
+        },
+        {
+          "key": "sicherheit-und-blitz",
+          "title": "Was schützt Leitungen und Menschen?",
+          "screens": 4,
+          "tables": 0,
+          "diagramIds": [],
+          "sources": [
+            "https://www.sichere-schule.de/physik/praktisches-arbeiten/elektrik",
+            "https://www.jcp.physik.uni-mainz.de/downloads/unterrichtsreihen/leistung_aber_sicher/Unterrichtsreihe_Leistung_aber_sicher_Artikel.pdf",
+            "https://www.dke.de/de/arbeitsfelder/core-safety/normenhinweise/konzept-0100-410",
+            "https://www.weather.gov/safety/lightning-indoors"
+          ],
+          "new": false
+        },
+        {
+          "key": "magnete-und-motoren",
+          "title": "Vom Kühlschrankmagneten zum Elektromotor",
+          "screens": 5,
+          "tables": 0,
+          "diagramIds": [],
+          "sources": [
+            "https://openstax.org/books/college-physics-2e/pages/22-2-ferromagnets-and-electromagnets",
+            "https://openstax.org/books/college-physics-2e/pages/22-8-torque-on-a-current-loop-motors-and-meters",
+            "https://www.sichere-schule.de/physik/praktisches-arbeiten/elektrik",
+            "https://openstax.org/books/college-physics-2e/pages/22-3-magnetic-fields-and-magnetic-field-lines"
+          ],
+          "new": false
+        },
+        {
+          "key": "induktion-und-generator",
+          "title": "Wie Bewegung dein Fahrradlicht versorgt",
+          "screens": 5,
+          "tables": 0,
+          "diagramIds": [
+            "induction"
+          ],
+          "sources": [
+            "https://openstax.org/books/college-physics-2e/pages/23-1-induced-emf-and-magnetic-flux",
+            "https://openstax.org/books/college-physics/pages/20-4-electric-power-and-energy",
+            "https://www.sichere-schule.de/physik/praktisches-arbeiten/elektrik",
+            "https://openstax.org/books/college-physics-2e/pages/23-5-electric-generators",
+            "https://openstax.org/books/college-physics-2e/pages/23-7-transformers"
+          ],
+          "new": false
+        }
+      ]
+    },
+    {
+      "key": "energieversorgung",
+      "level": "sek1",
+      "paths": [
+        {
+          "key": "energieformen-im-alltag",
+          "title": "Wo steckt überall Energie?",
+          "screens": 5,
+          "tables": 1,
+          "diagramIds": [],
+          "sources": [
+            "https://www.eia.gov/energyexplained/what-is-energy/forms-of-energy.php",
+            "https://openstax.org/books/university-physics-volume-2/pages/14-3-energy-in-a-magnetic-field",
+            "https://openstax.org/books/college-physics-2e/pages/7-4-conservative-forces-and-potential-energy",
+            "https://openstax.org/books/chemistry-2e/pages/5-1-energy-basics",
+            "https://openstax.org/books/college-physics-2e/pages/7-6-conservation-of-energy",
+            "https://dokumente.hamburg.de/resource/blob/798534/4cf0047ad61effacd1ff7e6ad819fa41/physik-data.pdf",
+            "https://dokumente.hamburg.de/resource/blob/798426/ba414a0ace36d17b7813a855db625c42/physik-data.pdf"
+          ],
+          "new": false
+        },
+        {
+          "key": "energie-umwandeln-und-erhalten",
+          "title": "Wohin geht Energie, wenn etwas stoppt?",
+          "screens": 5,
+          "tables": 1,
+          "diagramIds": [],
+          "sources": [
+            "https://openstax.org/books/college-physics-2e/pages/7-6-conservation-of-energy",
+            "https://openstax.org/books/college-physics-2e/pages/7-4-conservative-forces-and-potential-energy",
+            "https://openstax.org/books/college-physics-2e/pages/7-7-power",
+            "https://openstax.org/books/chemistry-2e/pages/5-1-energy-basics",
+            "https://dokumente.hamburg.de/resource/blob/798534/4cf0047ad61effacd1ff7e6ad819fa41/physik-data.pdf",
+            "https://dokumente.hamburg.de/resource/blob/798426/ba414a0ace36d17b7813a855db625c42/physik-data.pdf"
+          ],
+          "new": false
+        },
+        {
+          "key": "energie-fuer-dein-quartier",
+          "title": "Wie dein Viertel auch ohne Wind versorgt bleibt",
+          "screens": 5,
+          "tables": 1,
+          "diagramIds": [],
+          "sources": [
+            "https://dokumente.hamburg.de/resource/blob/798534/4cf0047ad61effacd1ff7e6ad819fa41/physik-data.pdf",
+            "https://www.eia.gov/energyexplained/electricity/how-electricity-is-generated.php",
+            "https://www.energy.gov/cmei/water/pumped-storage-hydropower",
+            "https://www.umweltbundesamt.de/umwelttipps-fuer-den-alltag/umweltfreundliches-heizen-dank-effizienter"
+          ],
+          "new": false
+        },
+        {
+          "key": "kraftwerke-und-strommix",
+          "title": "Wie wird aus Wind, Sonne und Brennstoff Strom?",
+          "screens": 5,
+          "tables": 0,
+          "diagramIds": [
+            "energy-chain"
+          ],
+          "sources": [
+            "https://dokumente.hamburg.de/resource/blob/798534/4cf0047ad61effacd1ff7e6ad819fa41/physik-data.pdf",
+            "https://www.eia.gov/energyexplained/electricity/how-electricity-is-generated.php",
+            "https://www.energy.gov/cmei/water/pumped-storage-hydropower",
+            "https://www.umweltbundesamt.de/themen/klima-energie/erneuerbare-energien/bioenergie",
+            "https://www.epa.gov/radtown/nuclear-power-plants",
+            "https://www.umweltbundesamt.de/daten/umweltzustand-trends/energie/erneuerbare-konventionelle-stromerzeugung"
+          ],
+          "new": false
+        },
+        {
+          "key": "phys-rekuperation",
+          "title": "Bremsen und dabei Energie zurückgewinnen?",
+          "screens": 4,
+          "tables": 0,
+          "diagramIds": [],
+          "sources": [
+            "https://fueleconomy.gov/feg/hybridtech.shtml",
+            "https://www.energy.gov/cmei/vehicles/articles/fotw-1360-sept-16-2024-typical-ev-87-91-efficient-compared-30-conventional"
+          ],
+          "new": true
+        }
+      ]
+    },
+    {
+      "key": "kosmos-entdecken",
+      "level": "sek1",
+      "paths": [
+        {
+          "key": "sterne-lichtjahre-und-signale",
+          "title": "Wie weit reicht ein Hallo ins Weltall?",
+          "screens": 5,
+          "tables": 0,
+          "diagramIds": [],
+          "sources": [
+            "https://science.nasa.gov/solar-system/solar-system-facts/",
+            "https://science.nasa.gov/exoplanets/what-is-the-universe/",
+            "https://astro4edu.org/resources/glossary/term/265/",
+            "https://science.nasa.gov/exoplanets/search-for-life/",
+            "https://www.seti.org/about/faq",
+            "https://science.nasa.gov/exoplanets/what-is-a-light-year/",
+            "https://science.nasa.gov/missions/hubble/hubble-reveals-observable-universe-contains-10-times-more-galaxies-than-previously-thought/"
+          ],
+          "new": false
+        },
+        {
+          "key": "sonnensystem-tag-und-jahr",
+          "title": "Warum ist Sommer nicht überall gleichzeitig?",
+          "screens": 4,
+          "tables": 0,
+          "diagramIds": [],
+          "sources": [
+            "https://science.nasa.gov/solar-system/solar-system-facts/",
+            "https://spaceplace.nasa.gov/seasons/en/"
+          ],
+          "new": false
+        },
+        {
+          "key": "sonne-und-sternleben",
+          "title": "Kann ein Stern alt werden?",
+          "screens": 4,
+          "tables": 0,
+          "diagramIds": [],
+          "sources": [
+            "https://science.nasa.gov/universe/stars/",
+            "https://science.nasa.gov/resource/the-life-cycle-of-a-sun-like-star-annotated/",
+            "https://science.nasa.gov/exoplanets/stars/"
+          ],
+          "new": false
+        },
+        {
+          "key": "mondphasen-und-gezeiten",
+          "title": "Warum verändert der Mond sein Gesicht und das Meer?",
+          "screens": 4,
+          "tables": 1,
+          "diagramIds": [],
+          "sources": [
+            "https://science.nasa.gov/moon/moon-phases/",
+            "https://science.nasa.gov/moon/tides/",
+            "https://oceanservice.noaa.gov/facts/moon-tide.html"
+          ],
+          "new": true
+        },
+        {
+          "key": "exoplaneten-finden",
+          "title": "Wie findet man Welten ohne ein Foto?",
+          "screens": 4,
+          "tables": 1,
+          "diagramIds": [],
+          "sources": [
+            "https://science.nasa.gov/exoplanets/whats-a-transit/",
+            "https://science.nasa.gov/exoplanets/how-we-find-and-characterize/",
+            "https://science.nasa.gov/exoplanets/habitable-zone/"
+          ],
+          "new": true
+        }
+      ]
+    },
+    {
+      "key": "materie-und-druck",
+      "level": "sek1",
+      "paths": [
+        {
+          "key": "dichte-druck-auftrieb",
+          "title": "Wie ein Stahlschiff schwimmen kann",
+          "screens": 5,
+          "tables": 0,
+          "diagramIds": [],
+          "sources": [
+            "https://www.hamburg.de/resource/blob/798534/4cf0047ad61effacd1ff7e6ad819fa41/physik-data.pdf",
+            "https://www.uni-ulm.de/fileadmin/website_uni_ulm/nawi.inst.100/krm-2014.pdf"
+          ],
+          "new": false
+        },
+        {
+          "key": "luftdruck-im-alltag",
+          "title": "Wer drückt deinen Saugnapf fest?",
+          "screens": 4,
+          "tables": 0,
+          "diagramIds": [],
+          "sources": [
+            "https://dokumente.hamburg.de/resource/blob/798534/4cf0047ad61effacd1ff7e6ad819fa41/physik-data.pdf",
+            "https://openstax.org/books/college-physics-2e/pages/11-3-pressure"
+          ],
+          "new": false
+        },
+        {
+          "key": "schwimmen-und-schweben",
+          "title": "Warum taucht ein Schiff mit mehr Gepäck tiefer ein?",
+          "screens": 4,
+          "tables": 0,
+          "diagramIds": [],
+          "sources": [
+            "https://dokumente.hamburg.de/resource/blob/798534/4cf0047ad61effacd1ff7e6ad819fa41/physik-data.pdf",
+            "https://openstax.org/books/college-physics-2e/pages/11-7-archimedes-principle"
+          ],
+          "new": false
+        },
+        {
+          "key": "phys-hydraulik-im-alltag",
+          "title": "Wie hebt eine kleine Kraft ein Auto?",
+          "screens": 4,
+          "tables": 1,
+          "diagramIds": [],
+          "sources": [
+            "https://openstax.org/books/university-physics-volume-1/pages/14-3-pascals-principle-and-hydraulics",
+            "https://www.grc.nasa.gov/WWW/K-12/WindTunnel/Activities/Pascals_principle"
+          ],
+          "new": true
+        },
+        {
+          "key": "phys-warum-eis-schwimmt",
+          "title": "Warum schwimmt Eis oben?",
+          "screens": 4,
+          "tables": 1,
+          "diagramIds": [],
+          "sources": [
+            "https://www.usgs.gov/water-science-school/science/water-density",
+            "https://www.bgs.ac.uk/discovering-geology/geological-processes/weathering/",
+            "https://oceanservice.noaa.gov/facts/oceanfreeze.html"
+          ],
+          "new": true
+        }
+      ]
+    },
+    {
+      "key": "materie-und-strahlung",
+      "level": "sek1",
+      "paths": [
+        {
+          "key": "atome-und-strahlungsarten",
+          "title": "Was im Atomkern anders ist als in der Hülle",
+          "screens": 5,
+          "tables": 1,
+          "diagramIds": [],
+          "sources": [
+            "https://www.nrc.gov/facilities-safety/radiation-protection/radiation-and-its-health-effects/radiation-basics",
+            "https://www.epa.gov/radiation/radiation-basics"
+          ],
+          "new": false
+        },
+        {
+          "key": "halbwertszeit-und-verantwortung",
+          "title": "Warum Kernenergie lange Verantwortung bedeutet",
+          "screens": 4,
+          "tables": 1,
+          "diagramIds": [],
+          "sources": [
+            "https://www.nrc.gov/education-regulatory-research/the-student-corner/unit-1-radiation",
+            "https://www.jodblockade.de/jodtabletten/",
+            "https://www.energy.gov/ne/articles/fission-and-fusion-what-difference"
+          ],
+          "new": false
+        },
+        {
+          "key": "halbwertszeit-und-datierung",
+          "title": "Wie verrät ein alter Holzrest sein Alter?",
+          "screens": 4,
+          "tables": 1,
+          "diagramIds": [],
+          "sources": [
+            "https://cologneams.uni-koeln.de/en/1/radiocarbon-dating",
+            "https://humanorigins.si.edu/evidence/dating",
+            "https://www.nrc.gov/education-regulatory-research/glossary/half-life"
+          ],
+          "new": false
+        },
+        {
+          "key": "strahlung-in-der-medizin",
+          "title": "Wie wird das Körperinnere sichtbar?",
+          "screens": 4,
+          "tables": 0,
+          "diagramIds": [],
+          "sources": [
+            "https://medlineplus.gov/diagnosticimaging.html",
+            "https://www.fda.gov/radiation-emitting-products/medical-imaging/medical-x-ray-imaging",
+            "https://www.nibib.nih.gov/science-education/science-topics/nuclear-medicine"
+          ],
+          "new": false
+        },
+        {
+          "key": "strahlung-und-messdetektive",
+          "title": "Warum klickt es auch ohne sichtbare Quelle?",
+          "screens": 4,
+          "tables": 1,
+          "diagramIds": [],
+          "sources": [
+            "https://www.bfs.de/DE/themen/ion/umwelt/radon/schutz/messen.html",
+            "https://odlinfo.bfs.de/",
+            "https://um.baden-wuerttemberg.de/de/umwelt-natur/kernenergie/strahlenschutz/informationen-zum-strahlenschutz/strahlenexposition-in-deutschland",
+            "https://www.odlonlinebs.nlwkn.niedersachsen.de/EZN/Hinweis"
+          ],
+          "new": true
+        }
+      ]
+    },
+    {
+      "key": "mechanik",
+      "level": "sek1",
+      "paths": [
+        {
+          "key": "bewegung-und-tempo",
+          "title": "Wie dein Schulweg zu einer Kurve wird",
+          "screens": 5,
+          "tables": 1,
+          "diagramIds": [
+            "motion-graphs"
+          ],
+          "sources": [
+            "https://www.hamburg.de/resource/blob/798534/4cf0047ad61effacd1ff7e6ad819fa41/physik-data.pdf",
+            "https://www.uni-ulm.de/fileadmin/website_uni_ulm/nawi.inst.100/krm-2014.pdf"
+          ],
+          "new": false
+        },
+        {
+          "key": "kraefte-und-traegheit",
+          "title": "Warum du beim Bremsen nach vorne willst",
+          "screens": 5,
+          "tables": 0,
+          "diagramIds": [],
+          "sources": [
+            "https://www.hamburg.de/resource/blob/798534/4cf0047ad61effacd1ff7e6ad819fa41/physik-data.pdf",
+            "https://www.uni-ulm.de/fileadmin/website_uni_ulm/nawi.inst.100/krm-2014.pdf"
+          ],
+          "new": false
+        },
+        {
+          "key": "arbeit-energie-maschinen",
+          "title": "Die Rampe nimmt dir Arbeit ab – oder doch nicht?",
+          "screens": 5,
+          "tables": 0,
+          "diagramIds": [],
+          "sources": [
+            "https://www.hamburg.de/resource/blob/798534/4cf0047ad61effacd1ff7e6ad819fa41/physik-data.pdf",
+            "https://www.uni-ulm.de/fileadmin/website_uni_ulm/nawi.inst.100/krm-2014.pdf"
+          ],
+          "new": false
+        },
+        {
+          "key": "reibung-und-bremsen",
+          "title": "Warum du Reibung zum Losfahren brauchst",
+          "screens": 4,
+          "tables": 1,
+          "diagramIds": [],
+          "sources": [
+            "https://dokumente.hamburg.de/resource/blob/798534/4cf0047ad61effacd1ff7e6ad819fa41/physik-data.pdf",
+            "https://openstax.org/books/college-physics-ap-courses-2e/pages/5-1-friction"
+          ],
+          "new": false
+        },
+        {
+          "key": "phys-schwerpunkt-und-balance",
+          "title": "Warum kippt ein Rucksack dich nach hinten?",
+          "screens": 4,
+          "tables": 1,
+          "diagramIds": [],
+          "sources": [
+            "https://openstax.org/books/college-physics-ap-courses-2e/pages/9-3-stability",
+            "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/center-of-gravity/"
+          ],
+          "new": true
+        }
+      ]
+    },
+    {
+      "key": "optik",
+      "level": "sek1",
+      "paths": [
+        {
+          "key": "licht-schatten-spiegel",
+          "title": "Warum dein Schatten mitwandert",
+          "screens": 5,
+          "tables": 0,
+          "diagramIds": [
+            "shadow",
+            "reflection"
+          ],
+          "sources": [
+            "https://openstax.org/books/university-physics-volume-3/pages/1-2-the-law-of-reflection"
+          ],
+          "new": false
+        },
+        {
+          "key": "linsen-farben-und-kamera",
+          "title": "Wie entstehen scharfe Fotos und bunte Bilder?",
+          "screens": 4,
+          "tables": 0,
+          "diagramIds": [],
+          "sources": [
+            "https://phet.colorado.edu/de/simulations/geometric-optics",
+            "https://phet.colorado.edu/de/simulations/color-vision"
+          ],
+          "new": false
+        },
+        {
+          "key": "brechung-und-himmelsbilder",
+          "title": "Warum Wasser täuscht und der Mond rot wird",
+          "screens": 4,
+          "tables": 0,
+          "diagramIds": [
+            "refraction"
+          ],
+          "sources": [
+            "https://openstax.org/books/university-physics-volume-3/pages/1-3-refraction",
+            "https://eclipse.gsfc.nasa.gov/LEcat5/appearance.html",
+            "https://cab.unime.it/journals/index.php/AAPP/article/download/AAPP.99S1A21/AAPP99S1A21"
+          ],
+          "new": false
+        },
+        {
+          "key": "auge-brille-und-sehhilfen",
+          "title": "Warum eine Brille nicht einfach alles vergrößert",
+          "screens": 4,
+          "tables": 0,
+          "diagramIds": [],
+          "sources": [
+            "https://www.nei.nih.gov/eye-health-information/eye-conditions-and-diseases/refractive-errors/types-refractive-errors",
+            "https://www.nei.nih.gov/eye-health-information/eye-conditions-and-diseases/low-vision"
+          ],
+          "new": false
+        },
+        {
+          "key": "polarisation-und-blendung",
+          "title": "Warum wird das Display durch die Brille dunkel?",
+          "screens": 4,
+          "tables": 1,
+          "diagramIds": [],
+          "sources": [
+            "https://openstax.org/books/university-physics-volume-3/pages/1-7-polarization",
+            "https://www.fda.gov/consumers/consumer-updates/tips-stay-safe-sun-sunscreen-sunglasses"
+          ],
+          "new": true
+        }
+      ]
+    },
+    {
+      "key": "physikalisch-arbeiten",
+      "level": "sek1",
+      "paths": [
+        {
+          "key": "messen-statt-raten",
+          "title": "Kannst du deinem Messergebnis trauen?",
+          "screens": 5,
+          "tables": 0,
+          "diagramIds": [],
+          "sources": [
+            "https://www.hamburg.de/resource/blob/798534/4cf0047ad61effacd1ff7e6ad819fa41/physik-data.pdf",
+            "https://www.uni-ulm.de/fileadmin/website_uni_ulm/nawi.inst.100/krm-2014.pdf"
+          ],
+          "new": false
+        },
+        {
+          "key": "faire-versuche",
+          "title": "Wie findest du heraus, welcher Becher länger warm hält?",
+          "screens": 4,
+          "tables": 1,
+          "diagramIds": [],
+          "sources": [
+            "https://dokumente.hamburg.de/resource/blob/798534/4cf0047ad61effacd1ff7e6ad819fa41/physik-data.pdf",
+            "https://www.itl.nist.gov/div898/handbook/pri/section1/pri1.htm"
+          ],
+          "new": false
+        },
+        {
+          "key": "diagramme-und-behauptungen",
+          "title": "Kann ein Diagramm dich täuschen?",
+          "screens": 4,
+          "tables": 1,
+          "diagramIds": [],
+          "sources": [
+            "https://dokumente.hamburg.de/resource/blob/798534/4cf0047ad61effacd1ff7e6ad819fa41/physik-data.pdf",
+            "https://www.itl.nist.gov/div898/handbook/eda/section3/eda3.htm"
+          ],
+          "new": false
+        },
+        {
+          "key": "phys-handys-als-messgeraete",
+          "title": "Was kann dein Handy wirklich messen?",
+          "screens": 4,
+          "tables": 1,
+          "diagramIds": [],
+          "sources": [
+            "https://phyphox.org/docs/file-format/input/",
+            "https://phyphox.org/wiki/index.php/Sensor%3A_Acceleration_with_g"
+          ],
+          "new": true
+        }
+      ]
+    },
+    {
+      "key": "s2-felder",
+      "level": "sek2",
+      "paths": [
+        {
+          "key": "phys2-felder-speichern-und-zeit",
+          "title": "Kann ein leerer Zwischenraum Energie speichern?",
+          "screens": 4,
+          "tables": 1,
+          "diagramIds": [],
+          "sources": [
+            "https://phet.colorado.edu/de/simulations/charges-and-fields",
+            "https://phet.colorado.edu/de/simulations/capacitor-lab-basics"
+          ],
+          "new": false
+        },
+        {
+          "key": "phys2-teilchen-auf-kurs",
+          "title": "Wie lenkt man etwas, das kein Lenkrad hat?",
+          "screens": 4,
+          "tables": 0,
+          "diagramIds": [],
+          "sources": [
+            "https://phet.colorado.edu/de/simulations/charges-and-fields",
+            "https://home.cern/science/accelerators"
+          ],
+          "new": false
+        },
+        {
+          "key": "phys2-veraenderung-wird-spannung",
+          "title": "Warum reagiert eine Spule auf Veränderung?",
+          "screens": 4,
+          "tables": 0,
+          "diagramIds": [],
+          "sources": [
+            "https://www.feynmanlectures.caltech.edu/II_17.html",
+            "https://phet.colorado.edu/de/simulations/faradays-law"
+          ],
+          "new": false
+        },
+        {
+          "key": "phys2-warum-elektronik-zeit-braucht",
+          "title": "Warum braucht Elektronik manchmal einen Moment?",
+          "screens": 4,
+          "tables": 0,
+          "diagramIds": [],
+          "sources": [
+            "https://openstax.org/books/university-physics-volume-2/pages/10-5-rc-circuits",
+            "https://openstax.org/books/university-physics-volume-2/pages/14-4-rl-circuits",
+            "https://ocw.mit.edu/courses/ec-s06-practical-electronics-fall-2004/5d70e7c37b7dc19e1e947e7a7b1d4ac6_MITEC_S06F04_lec04.pdf"
+          ],
+          "new": false
+        },
+        {
+          "key": "phys2-hall-sensoren",
+          "title": "Wie misst ein Sensor ein unsichtbares Magnetfeld?",
+          "screens": 4,
+          "tables": 1,
+          "diagramIds": [],
+          "sources": [
+            "https://openstax.org/books/university-physics-volume-2/pages/11-6-the-hall-effect",
+            "https://openstax.org/books/college-physics-2e/pages/22-6-the-hall-effect",
+            "https://www.ti.com/lit/ds/symlink/tmag5170.pdf",
+            "https://www.ti.com/document-viewer/lit/html/SBOA514A/GUID-71FC90DF-09A5-47AC-B328-DBC1142FF703"
+          ],
+          "new": true
+        },
+        {
+          "key": "phys2-wirbelstroeme",
+          "title": "Wie bremst ein Magnet ohne Berührung?",
+          "screens": 4,
+          "tables": 1,
+          "diagramIds": [],
+          "sources": [
+            "https://openstax.org/books/university-physics-volume-2/pages/13-5-eddy-currents",
+            "https://ugdemos.physics.utoronto.ca/db/demos/magnetic-damping",
+            "https://openstax.org/books/college-physics-2e/pages/23-7-transformers",
+            "https://www.energy.gov/articles/making-switch-induction-stoves-or-cooktops"
+          ],
+          "new": true
+        }
+      ]
+    },
+    {
+      "key": "s2-kosmos",
+      "level": "sek2",
+      "paths": [
+        {
+          "key": "phys2-fallen-ohne-anzukommen",
+          "title": "Warum fällt ein Satellit nicht einfach herunter?",
+          "screens": 4,
+          "tables": 0,
+          "diagramIds": [],
+          "sources": [
+            "https://phet.colorado.edu/de/simulations/gravity-and-orbits",
+            "https://science.nasa.gov/learn/basics-of-space-flight/chapter3-1/"
+          ],
+          "new": false
+        },
+        {
+          "key": "phys2-sternlicht-und-ferne-welten",
+          "title": "Wie liest man eine Welt, die niemand besucht hat?",
+          "screens": 4,
+          "tables": 0,
+          "diagramIds": [],
+          "sources": [
+            "https://science.nasa.gov/universe/stars/",
+            "https://science.nasa.gov/exoplanets/habitable-zone/",
+            "https://science.nasa.gov/moon/moon-phases/"
+          ],
+          "new": false
+        },
+        {
+          "key": "phys2-zeit-ist-kein-welttakt",
+          "title": "Warum sind sich gute Uhren nicht immer einig?",
+          "screens": 5,
+          "tables": 0,
+          "diagramIds": [],
+          "sources": [
+            "https://eo.aei.mpg.de/spotlight/LichtuhrZeitdilatation/",
+            "https://www.einstein-online.info/spotlight/SatNav/",
+            "https://www.ligo.caltech.edu/page/what-are-gw"
+          ],
+          "new": false
+        },
+        {
+          "key": "phys2-geschichte-des-universums",
+          "title": "Woher wissen wir, dass das Universum eine Geschichte hat?",
+          "screens": 4,
+          "tables": 0,
+          "diagramIds": [],
+          "sources": [
+            "https://science.nasa.gov/universe/overview/",
+            "https://www.esa.int/Science_Exploration/Space_Science/Planck/Planck_science_highlights",
+            "https://science.nasa.gov/dark-matter/",
+            "https://science.nasa.gov/dark-energy/"
+          ],
+          "new": false
+        },
+        {
+          "key": "phys2-exoplaneten-detektive",
+          "title": "Wie wird aus einem kleinen Lichtsignal eine ferne Welt?",
+          "screens": 4,
+          "tables": 1,
+          "diagramIds": [],
+          "sources": [
+            "https://www.esa.int/Science_Exploration/Space_Science/Cheops/How_to_characterise_an_exoplanet",
+            "https://exoplanetarchive.ipac.caltech.edu/docs/rv.html",
+            "https://www.esa.int/Science_Exploration/Space_Science/Ariel/Studying_exoplanet_atmospheres_with_Ariel",
+            "https://www.esa.int/articles/about-us/directorates/science/exoplanets/life-on-exoplanets"
+          ],
+          "new": true
+        }
+      ]
+    },
+    {
+      "key": "s2-quanten",
+      "level": "sek2",
+      "paths": [
+        {
+          "key": "phys2-licht-in-paketen",
+          "title": "Warum hilft manchmal auch helleres Licht nicht?",
+          "screens": 4,
+          "tables": 0,
+          "diagramIds": [],
+          "sources": [
+            "https://phet.colorado.edu/de/simulations/photoelectric",
+            "https://openstax.org/books/university-physics-volume-3/pages/6-2-photoelectric-effect"
+          ],
+          "new": false
+        },
+        {
+          "key": "phys2-elektronen-und-moeglichkeiten",
+          "title": "Wie entsteht ein Muster aus einzelnen Treffern?",
+          "screens": 5,
+          "tables": 0,
+          "diagramIds": [],
+          "sources": [
+            "https://www.feynmanlectures.caltech.edu/III_01.html",
+            "https://phet.colorado.edu/de/simulations/quantum-wave-interference",
+            "https://www.nist.gov/quantum-information-science",
+            "https://arxiv.org/abs/quant-ph/9903047"
+          ],
+          "new": false
+        },
+        {
+          "key": "phys2-atome-lesen-mit-licht",
+          "title": "Warum verrät Licht, aus welchem Stoff etwas besteht?",
+          "screens": 4,
+          "tables": 0,
+          "diagramIds": [],
+          "sources": [
+            "https://phet.colorado.edu/de/simulations/models-of-the-hydrogen-atom",
+            "https://openstax.org/books/university-physics-volume-3/pages/8-1-the-hydrogen-atom"
+          ],
+          "new": false
+        },
+        {
+          "key": "phys2-quanten-gestalten-material",
+          "title": "Warum kann ein winziges Bauteil seine Farbe ändern?",
+          "screens": 4,
+          "tables": 0,
+          "diagramIds": [],
+          "sources": [
+            "https://phet.colorado.edu/de/simulations/bound-states",
+            "https://openstax.org/books/university-physics-volume-3/pages/9-6-semiconductors-and-doping",
+            "https://openstax.org/books/university-physics-volume-3/pages/8-5-atomic-spectra-and-x-rays"
+          ],
+          "new": false
+        },
+        {
+          "key": "phys2-tunneleffekt-und-rastermikroskop",
+          "title": "Wie misst man Atome ohne sie anzuleuchten?",
+          "screens": 4,
+          "tables": 1,
+          "diagramIds": [],
+          "sources": [
+            "https://openstax.org/books/university-physics-volume-3/pages/7-6-the-quantum-tunneling-of-particles-through-potential-barriers",
+            "https://hoffman.physics.harvard.edu/research/STMintro.php",
+            "https://www.physics.utoronto.ca/apl/stm/"
+          ],
+          "new": true
+        },
+        {
+          "key": "phys2-laser-und-lichtordnung",
+          "title": "Wie wird aus angeregten Atomen geordnetes Licht?",
+          "screens": 4,
+          "tables": 1,
+          "diagramIds": [],
+          "sources": [
+            "https://www.nist.gov/history/nists-role-laser-measurements-and-applications/what-laser",
+            "https://spaceplace.nasa.gov/laser/en/",
+            "https://educationalgames.nobelprize.org/educational/physics/laser/facts/index.html"
+          ],
+          "new": true
+        }
+      ]
+    },
+    {
+      "key": "s2-relativitaet",
+      "level": "sek2",
+      "paths": [
+        {
+          "key": "phys2-lichtuhr-und-zeitdehnung",
+          "title": "Kann Licht zeigen, warum Zeit unterschiedlich vergeht?",
+          "screens": 4,
+          "tables": 0,
+          "diagramIds": [
+            "light-clock"
+          ],
+          "sources": [
+            "https://www.einstein-online.info/en/spotlight/light-clocks-time-dilation/",
+            "https://www.einstein-online.info/en/explandict/time-dilation/",
+            "https://www.nist.gov/atomic-clocks/a-powerful-tool-for-science/putting-einstein-test"
+          ],
+          "new": true
+        },
+        {
+          "key": "phys2-gleichzeitig-und-verkuerzt",
+          "title": "Was heißt gleichzeitig – und wie lang ist ein fahrender Zug?",
+          "screens": 4,
+          "tables": 1,
+          "diagramIds": [],
+          "sources": [
+            "https://www.einstein-online.info/en/spotlight/now/",
+            "https://www.einstein-online.info/en/explandict/length-contraction/",
+            "https://www.einstein-online.info/en/spotlight/light-clocks-time-dilation/"
+          ],
+          "new": true
+        },
+        {
+          "key": "phys2-zwillinge-auf-verschiedenen-wegen",
+          "title": "Können Zwillinge nach einer Reise verschieden alt sein?",
+          "screens": 4,
+          "tables": 1,
+          "diagramIds": [],
+          "sources": [
+            "https://www.einstein-online.info/en/spotlight/twins/",
+            "https://www.einstein-online.info/en/explandict/time-dilation/",
+            "https://www.nist.gov/atomic-clocks/a-powerful-tool-for-science/putting-einstein-test"
+          ],
+          "new": true
+        },
+        {
+          "key": "phys2-gravitation-veraendert-zeit",
+          "title": "Warum tickt eine Uhr oben anders als unten?",
+          "screens": 4,
+          "tables": 1,
+          "diagramIds": [],
+          "sources": [
+            "https://www.einstein-online.info/en/spotlight/equivalence_principle/",
+            "https://www.einstein-online.info/en/spotlight/relativity-satellite-navigation/",
+            "https://www.nist.gov/news-events/news/2022/02/jila-atomic-clocks-measure-einsteins-general-relativity-millimeter-scale"
+          ],
+          "new": true
+        },
+        {
+          "key": "phys2-schwarze-loecher-verstehen",
+          "title": "Was wäre an einem Schwarzen Loch wirklich seltsam?",
+          "screens": 4,
+          "tables": 1,
+          "diagramIds": [],
+          "sources": [
+            "https://science.nasa.gov/universe/black-holes/anatomy/",
+            "https://science.nasa.gov/universe/black-holes/new-nasa-black-hole-visualization-takes-viewers-beyond-the-brink/",
+            "https://science.nasa.gov/universe/stories/quick-reads/black-holes-seeing-the-invisible/",
+            "https://www.ligo.caltech.edu/page/what-are-gw"
+          ],
+          "new": true
+        },
+        {
+          "key": "phys2-wurmloecher-zwischen-modell-und-beleg",
+          "title": "Sind Wurmlöcher Abkürzungen – oder nur gute Geschichten?",
+          "screens": 4,
+          "tables": 1,
+          "diagramIds": [],
+          "sources": [
+            "https://www.einstein-online.info/en/explandict/Wormhole/",
+            "https://science.gsfc.nasa.gov/attic/cosmicopia.gsfc.nasa.gov/qa_sp_sl.html",
+            "https://authors.library.caltech.edu/records/m644f-tbz27",
+            "https://authors.library.caltech.edu/records/103ed-m0n12"
+          ],
+          "new": true
+        }
+      ]
+    },
+    {
+      "key": "s2-wellen",
+      "level": "sek2",
+      "paths": [
+        {
+          "key": "phys2-schwingen-mit-energie",
+          "title": "Was verbindet eine Schaukel mit einem Funkempfänger?",
+          "screens": 4,
+          "tables": 0,
+          "diagramIds": [],
+          "sources": [
+            "https://phet.colorado.edu/de/simulations/masses-and-springs",
+            "https://phet.colorado.edu/de/simulations/resonance"
+          ],
+          "new": false
+        },
+        {
+          "key": "phys2-muster-aus-ueberlagerung",
+          "title": "Wie können zwei helle Wege einen dunklen Ort ergeben?",
+          "screens": 4,
+          "tables": 0,
+          "diagramIds": [],
+          "sources": [
+            "https://phet.colorado.edu/de/simulations/wave-interference",
+            "https://phet.colorado.edu/de/simulations/wave-on-a-string"
+          ],
+          "new": false
+        },
+        {
+          "key": "phys2-licht-als-signal",
+          "title": "Wie reist eine Nachricht ohne Kabel?",
+          "screens": 4,
+          "tables": 0,
+          "diagramIds": [],
+          "sources": [
+            "https://phet.colorado.edu/de/simulations/radio-waves",
+            "https://science.nasa.gov/ems/"
+          ],
+          "new": false
+        },
+        {
+          "key": "phys2-wellen-als-massstab",
+          "title": "Wie messen Wellen, was kein Lineal zeigt?",
+          "screens": 4,
+          "tables": 0,
+          "diagramIds": [],
+          "sources": [
+            "https://www.ligo.caltech.edu/LA/page/what-is-interferometer",
+            "https://openstax.org/books/university-physics-volume-1/pages/17-7-the-doppler-effect",
+            "https://exoplanetarchive.ipac.caltech.edu/docs/rv.html"
+          ],
+          "new": false
+        },
+        {
+          "key": "phys2-huygens-und-beugung",
+          "title": "Warum kommen Wellen um die Ecke?",
+          "screens": 4,
+          "tables": 0,
+          "diagramIds": [
+            "huygens"
+          ],
+          "sources": [
+            "https://openstax.org/books/university-physics-volume-3/pages/1-6-huygenss-principle",
+            "https://openstax.org/books/university-physics-volume-3/pages/4-1-single-slit-diffraction"
+          ],
+          "new": true
+        },
+        {
+          "key": "phys2-aufloesung-und-mikroskope",
+          "title": "Warum macht mehr Zoom nicht mehr sichtbar?",
+          "screens": 4,
+          "tables": 1,
+          "diagramIds": [],
+          "sources": [
+            "https://openstax.org/books/university-physics-volume-3/pages/4-5-circular-apertures-and-resolution",
+            "https://www.nobelprize.org/prizes/chemistry/2014/press-release/"
+          ],
+          "new": true
+        }
+      ]
+    },
+    {
+      "key": "uebergang-zur-oberstufe",
+      "level": "sek1",
+      "paths": [
+        {
+          "key": "impuls-kreis-und-wurf",
+          "title": "Warum ein Ball nicht um die Ecke weiterfliegt",
+          "screens": 5,
+          "tables": 0,
+          "diagramIds": [],
+          "sources": [
+            "https://www.hamburg.de/resource/blob/798534/4cf0047ad61effacd1ff7e6ad819fa41/physik-data.pdf",
+            "https://www.uni-ulm.de/fileadmin/website_uni_ulm/nawi.inst.100/krm-2014.pdf"
+          ],
+          "new": false
+        },
+        {
+          "key": "kreisbewegung-im-alltag",
+          "title": "Warum braucht eine Kurve eine Kraft?",
+          "screens": 4,
+          "tables": 0,
+          "diagramIds": [],
+          "sources": [
+            "https://dokumente.hamburg.de/resource/blob/798534/4cf0047ad61effacd1ff7e6ad819fa41/physik-data.pdf",
+            "https://openstax.org/books/physics/pages/6-2-uniform-circular-motion"
+          ],
+          "new": false
+        },
+        {
+          "key": "impuls-und-schutz",
+          "title": "Warum gibst du beim Fangen mit den Händen nach?",
+          "screens": 4,
+          "tables": 0,
+          "diagramIds": [],
+          "sources": [
+            "https://dokumente.hamburg.de/resource/blob/798534/4cf0047ad61effacd1ff7e6ad819fa41/physik-data.pdf",
+            "https://openstax.org/books/physics/pages/8-1-linear-momentum-force-and-impulse"
+          ],
+          "new": false
+        },
+        {
+          "key": "phys-ballflug-und-wuerfe",
+          "title": "Warum fliegt ein Ball im Bogen?",
+          "screens": 4,
+          "tables": 1,
+          "diagramIds": [],
+          "sources": [
+            "https://openstax.org/books/college-physics-2e/pages/3-4-projectile-motion",
+            "https://openstax.org/books/university-physics-volume-1/pages/4-3-projectile-motion",
+            "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-of-a-baseball/"
+          ],
+          "new": true
+        }
+      ]
+    },
+    {
+      "key": "waerme-und-klima",
+      "level": "sek1",
+      "paths": [
+        {
+          "key": "temperatur-und-teilchen",
+          "title": "Warum ein kleiner Tee nicht mehr Energie hat als die Badewanne",
+          "screens": 5,
+          "tables": 0,
+          "diagramIds": [],
+          "sources": [
+            "https://www.hamburg.de/resource/blob/798534/4cf0047ad61effacd1ff7e6ad819fa41/physik-data.pdf",
+            "https://openstax.org/books/physics/pages/11-1-temperature-and-thermal-energy"
+          ],
+          "new": false
+        },
+        {
+          "key": "waerme-und-daemmung",
+          "title": "Warum deine Jacke keine Wärme erzeugt",
+          "screens": 5,
+          "tables": 0,
+          "diagramIds": [],
+          "sources": [
+            "https://www.hamburg.de/resource/blob/798534/4cf0047ad61effacd1ff7e6ad819fa41/physik-data.pdf",
+            "https://openstax.org/books/physics/pages/11-1-temperature-and-thermal-energy"
+          ],
+          "new": false
+        },
+        {
+          "key": "strahlung-und-klima",
+          "title": "Warum die Erde wärmer wird, obwohl Energie hinausstrahlt",
+          "screens": 5,
+          "tables": 0,
+          "diagramIds": [],
+          "sources": [
+            "https://www.hamburg.de/resource/blob/798534/4cf0047ad61effacd1ff7e6ad819fa41/physik-data.pdf",
+            "https://openstax.org/books/physics/pages/11-1-temperature-and-thermal-energy",
+            "https://www.umweltbundesamt.de/themen/klima-energie/klimawandel/klima-treibhauseffekt"
+          ],
+          "new": false
+        },
+        {
+          "key": "verdunsten-und-kuehlen",
+          "title": "Warum Schwitzen und Kühlschränke kühlen",
+          "screens": 4,
+          "tables": 1,
+          "diagramIds": [],
+          "sources": [
+            "https://www.usgs.gov/water-science-school/science/evaporation-and-water-cycle",
+            "https://natural-resources.canada.ca/energy-efficiency/energy-star/heating-cooling-heat-pump"
+          ],
+          "new": false
+        },
+        {
+          "key": "stadthitze-und-kuehle-wege",
+          "title": "Warum kühlt die Stadt nachts langsamer ab?",
+          "screens": 4,
+          "tables": 1,
+          "diagramIds": [],
+          "sources": [
+            "https://www.epa.gov/heatislands/what-are-heat-islands",
+            "https://www.epa.gov/heatislands/using-trees-and-vegetation-reduce-heat-islands"
+          ],
+          "new": true
+        }
+      ]
+    }
+  ]
+}

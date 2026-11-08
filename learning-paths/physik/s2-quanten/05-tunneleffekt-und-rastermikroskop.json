@@ -1,0 +1,275 @@
+{
+  "key": "phys2-tunneleffekt-und-rastermikroskop",
+  "title": {
+    "de": "Wie misst man Atome ohne sie anzuleuchten?",
+    "en": "How can atoms be measured without illuminating them?"
+  },
+  "summary": {
+    "de": "Folge einer Tunnelwahrscheinlichkeit vom Barrierenmodell zum Rastertunnelmikroskop.",
+    "en": "Follow tunnelling probability from a barrier model to scanning tunnelling microscopy."
+  },
+  "level": "sek2",
+  "icon": "🔎",
+  "accent": "sky",
+  "minutes": 16,
+  "screens": [
+    {
+      "key": "barriere",
+      "title": {
+        "de": "Warum kann ein Elektron trotz Barriere ankommen?",
+        "en": "Why can an electron arrive beyond a barrier?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Wie kann ein Strom zwischen zwei leitenden Flächen fließen, obwohl sie sich nicht berühren? Bei sehr kleinem Abstand kann der quantenmechanische Tunneleffekt wichtig werden. Klassisch würde ein Teilchen an einem Bereich mit höherer potenzieller Energie als seiner Gesamtenergie scheitern. Seine Bewegungsenergie müsste dort negativ werden, was dieses klassische Modell nicht erlaubt. Eine solche Energiehürde nennt man Potenzialbarriere; sie ist kein unsichtbares Loch in einer gewöhnlichen Wand.",
+            "en": "How can current flow between conducting surfaces that do not touch? At a very small separation, quantum tunnelling can become important. Classically, a particle cannot enter a region where potential energy exceeds its total energy. Its kinetic energy would have to become negative, which the classical model does not permit. Such an energy obstacle is a potential barrier; it is not an invisible hole in an ordinary wall."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Die Quantenbeschreibung verwendet eine Wellenfunktion, aus der Nachweiswahrscheinlichkeiten berechnet werden. An einer endlich breiten Barriere endet diese Funktion nicht zwingend abrupt. Sie kann innerhalb der Barriere abklingen und auf der anderen Seite wieder einen fortlaufenden Anteil besitzen. Dann ist ein Nachweis jenseits der Barriere möglich. Ein einzelnes Ereignis ist nicht sicher vorhersagbar, doch viele gleich vorbereitete Versuche liefern eine berechenbare Durchtrittswahrscheinlichkeit. Das Teilchen wird dabei nicht als klassischer Ball mit einer heimlich größeren Anfangsgeschwindigkeit beschrieben.",
+            "en": "The quantum description uses a wavefunction to calculate detection probabilities. At a barrier of finite width, it need not stop abruptly. It can decay inside the barrier and have a propagating component on the other side. Detection beyond the barrier is then possible. An individual outcome is not certain, but many identically prepared trials give a calculable transmission probability. This does not describe the particle as a classical ball secretly starting with greater speed."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Zeichne eine Energiebarriere und eine darunterliegende Gesamtenergie. Was unterscheidet die klassische Vorhersage von der quantenmechanischen?",
+            "en": "Draw an energy barrier and a lower total-energy line. How do classical and quantum predictions differ?"
+          }
+        }
+      ]
+    },
+    {
+      "key": "wahrscheinlichkeit",
+      "title": {
+        "de": "Dünner ist nicht dasselbe wie niedriger",
+        "en": "Thinner is not the same as lower"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Warum reagiert ein Tunnelstrom so empfindlich auf winzige Abstandsänderungen? Bei einer einfachen rechteckigen Barriere hängt die Durchtrittswahrscheinlichkeit stark von Breite und Höhe ab. Eine breitere Barriere lässt die Wellenfunktion über eine längere Strecke abklingen. Eine höhere Barriere verstärkt bei gleicher Teilchenenergie ebenfalls die Unterdrückung. Schon kleine Veränderungen können den messbaren Strom deshalb erheblich ändern.",
+            "en": "Why is a tunnelling current so sensitive to tiny changes in separation? For a simple rectangular barrier, transmission probability depends strongly on width and height. A wider barrier makes the wavefunction decay over a longer distance. A higher barrier also suppresses transmission more strongly at the same particle energy. Even small changes can therefore significantly alter the measured current."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Für eine genügend undurchlässige rechteckige Barriere fällt die Wahrscheinlichkeit näherungsweise exponentiell mit der Breite, nicht bloß gleichmäßig pro zusätzlichem Abstand. Die genauen Bedingungen bestimmen den Zusammenhang. Dabei gilt Energieerhaltung: Bei einer zeitlich unveränderten Barriere hat ein durchgelassenes Teilchen in gleichartigen Bereichen vor und hinter ihr dieselbe Gesamtenergie. Es leiht sich nicht kurz Energie aus, die später zurückgezahlt werden müsste. Diese verbreitete Geschichte verwechselt eine quantenmechanische Zustandsbeschreibung mit einer Ausnahme von der Energiebilanz.",
+            "en": "For a sufficiently opaque rectangular barrier, transmission probability falls approximately exponentially with width rather than by an equal amount for every extra distance. The precise conditions determine the relationship. Energy remains conserved: with a time-independent barrier, a transmitted particle has the same total energy in equivalent regions before and after it. It does not briefly borrow energy and repay it later. That common story confuses a quantum-state description with an exception to energy accounting."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Vergleiche zwei Barrieren gleicher Höhe, aber verschiedener Breite. Welche Größe ändert sich: sichere Einzelbahn, Gesamtenergie oder Durchtrittswahrscheinlichkeit?",
+            "en": "Compare barriers of equal height but different width. What changes: a definite individual path, total energy or transmission probability?"
+          }
+        }
+      ]
+    },
+    {
+      "key": "spitze",
+      "title": {
+        "de": "Eine Spitze liest die Oberfläche ab",
+        "en": "A tip reads a surface"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Wie entstehen Bilder, auf denen einzelne Atome als helle Hügel erscheinen? Ein Rastertunnelmikroskop bewegt eine sehr feine leitende Spitze dicht über einer geeigneten leitenden Probe. Eine Spannung ermöglicht einen Tunnelstrom zwischen beiden. Die Spitze tastet die Fläche in einem Raster ab. Eine Regelung kann ihre Höhe so nachführen, dass der Strom ungefähr gleich bleibt. Aufgezeichnet wird dann die nötige Höhenänderung.",
+            "en": "How are images made in which individual atoms look like bright hills? A scanning tunnelling microscope moves a very fine conducting tip close to a suitable conducting specimen. An applied voltage enables a tunnelling current between them. The tip scans across a grid. A feedback system can adjust its height to keep current approximately constant. The required height changes are then recorded."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Das Bild ist keine gewöhnliche Fotografie von Atomkugeln. Der Strom hängt außer vom Abstand auch von den elektronischen Zuständen der Probe und Spitze sowie von der Spannung ab. Helle Bereiche können deshalb elektronische Unterschiede zeigen, nicht nur größere geometrische Höhe. Eine Bilddeutung braucht Messbedingungen und Vergleichsmodelle. Die starke Abstandsempfindlichkeit ist zugleich Vorteil und Problem: Sie ermöglicht feine Information, macht das Gerät aber empfindlich gegen Erschütterungen. Eine ruhige Umgebung und stabile Spitze sind für diese Messmethode entscheidend.",
+            "en": "The image is not an ordinary photograph of atomic spheres. Besides separation, current depends on electronic states in the specimen and tip and on voltage. Bright areas can therefore indicate electronic differences, not just greater geometrical height. Interpretation needs measurement conditions and comparison models. Strong distance sensitivity is both an advantage and a difficulty: it provides fine information but makes the instrument sensitive to vibration. A quiet environment and stable tip are essential for this method."
+          }
+        },
+        {
+          "kind": "table",
+          "head": [
+            {
+              "de": "Messschritt",
+              "en": "Measurement step"
+            },
+            {
+              "de": "Bedeutung",
+              "en": "Meaning"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "de": "Spannung anlegen",
+                "en": "Apply voltage"
+              },
+              {
+                "de": "Strom ermöglichen",
+                "en": "Enable current"
+              }
+            ],
+            [
+              {
+                "de": "Höhe nachführen",
+                "en": "Adjust height"
+              },
+              {
+                "de": "Strom ungefähr konstant halten",
+                "en": "Keep current approximately constant"
+              }
+            ],
+            [
+              {
+                "de": "Bild deuten",
+                "en": "Interpret image"
+              },
+              {
+                "de": "Geometrie und Elektronenzustände beachten",
+                "en": "Consider geometry and electronic states"
+              }
+            ]
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Warum wäre die Bildunterschrift „Jeder helle Fleck ist einfach ein höherer Hügel“ zu kurz gegriffen?",
+            "en": "Why would the caption Every bright spot is simply a higher hill be inadequate?"
+          }
+        }
+      ]
+    },
+    {
+      "key": "technik",
+      "title": {
+        "de": "Ein nützlicher Durchtritt kann auch stören",
+        "en": "Useful transmission can also be unwanted"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Warum ist derselbe Tunneleffekt manchmal erwünscht und manchmal ein Problem? In bestimmten elektronischen Bauteilen wird er gezielt genutzt, etwa um Ladung durch sehr dünne isolierende Schichten zu übertragen. Werden isolierende Bereiche anderer Bauteile immer dünner, können unerwünschte Tunnelströme entstehen. Kleinere Strukturen bedeuten deshalb nicht automatisch weniger Energieverbrauch oder bessere Trennung elektrischer Bereiche.",
+            "en": "Why can the same tunnelling effect be useful in one device and problematic in another? Some electronic components deliberately use it, for example to transfer charge through very thin insulating layers. If insulating regions in other devices become increasingly thin, unwanted tunnelling currents may appear. Smaller structures therefore do not automatically mean lower energy use or better separation of electrical regions."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Auch der Alphazerfall lässt sich mit einer Barriere erklären: Ein Alphateilchen kann den Kernbereich quantenmechanisch verlassen, obwohl eine klassische Energiebetrachtung eine Hürde zeigt. Das macht den Zeitpunkt eines einzelnen Zerfalls nicht planbar. Die Gemeinsamkeit liegt in der quantenmechanischen Durchtrittswahrscheinlichkeit, nicht in identischen Materialien oder Größenordnungen. Ein gutes Erklärmodell benennt daher zuerst das System und seine Barriere. Für technische Entscheidungen folgt daraus eine spannende Frage: Soll ein Durchtritt ermöglicht, gemessen oder möglichst unterdrückt werden?",
+            "en": "Alpha decay can also be described using a barrier: an alpha particle can leave the nuclear region quantum mechanically despite a barrier in the classical energy picture. This does not make the moment of an individual decay predictable. The shared idea is quantum transmission probability, not identical materials or scales. A good explanatory model therefore identifies the system and its barrier first. An interesting engineering question follows: should transmission be enabled, measured or suppressed?"
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Entwirf zwei Beschriftungen: „Tunnelstrom als Signal“ und „Tunnelstrom als Verlust“. Welche technische Absicht unterscheidet sie?",
+            "en": "Create two captions: Tunnelling current as a signal and Tunnelling current as a loss. What engineering aim distinguishes them?"
+          }
+        },
+        {
+          "kind": "sources",
+          "items": [
+            {
+              "label": {
+                "de": "OpenStax / Rice University: Quantum tunnelling",
+                "en": "OpenStax / Rice University: Quantum tunnelling"
+              },
+              "url": "https://openstax.org/books/university-physics-volume-3/pages/7-6-the-quantum-tunneling-of-particles-through-potential-barriers"
+            },
+            {
+              "label": {
+                "de": "Harvard University: Scanning tunnelling microscopy",
+                "en": "Harvard University: Scanning tunnelling microscopy"
+              },
+              "url": "https://hoffman.physics.harvard.edu/research/STMintro.php"
+            },
+            {
+              "label": {
+                "de": "University of Toronto: STM",
+                "en": "University of Toronto: STM"
+              },
+              "url": "https://www.physics.utoronto.ca/apl/stm/"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "kind": "cloze",
+      "title": {
+        "de": "1. Lückentext",
+        "en": "1. Fill in the blanks"
+      },
+      "intro": {
+        "de": "Ergänze Begriffe aus dem Pfad.",
+        "en": "Complete using terms from the path."
+      },
+      "text": {
+        "de": "Eine Energiehürde heißt ___. Die Quantenbeschreibung nutzt eine ___. Ein Durchtritt trotz klassischer Hürde heißt ___. Für viele Versuche zählt die ___. Eine breitere Barriere verringert gewöhnlich den ___. Auch beim Tunneln gilt die ___. Das Mikroskop führt eine leitende ___ über die Probe. Seine Regelung kann den ___ ungefähr konstant halten.",
+        "en": "An energy obstacle is a potential ___. The quantum description uses a ___. Transmission through a classically forbidden barrier is ___. Many trials reveal a transmission ___. A wider barrier generally reduces the tunnelling ___. Tunnelling still obeys energy ___. The microscope scans a conducting ___ over the specimen. Its feedback can keep the ___ approximately constant."
+      }
+    },
+    {
+      "kind": "compare",
+      "title": {
+        "de": "2. Vergleichen und erklären",
+        "en": "2. Compare and explain"
+      },
+      "intro": {
+        "de": "Begründe in wenigen Sätzen.",
+        "en": "Explain your reasoning in a few sentences."
+      },
+      "text": {
+        "de": "Vergleiche das Überwinden einer klassischen Hürde mit dem Tunneln bei unveränderter Gesamtenergie. Warum ist „kurz Energie ausleihen“ keine passende Erklärung?",
+        "en": "Compare crossing a classical barrier with tunnelling at unchanged total energy. Why is briefly borrowing energy not a suitable explanation?"
+      }
+    },
+    {
+      "kind": "reflect",
+      "title": {
+        "de": "3. Deine Alltagsidee",
+        "en": "3. Your everyday idea"
+      },
+      "intro": {
+        "de": "Entwickle und begründe deine Idee.",
+        "en": "Develop and explain your idea."
+      },
+      "text": {
+        "de": "Entwirf eine ehrliche Museumsbeschriftung für ein Rastertunnelbild. Was zeigt es, und welche falsche Vorstellung würdest du vermeiden?",
+        "en": "Design an honest museum caption for a scanning tunnelling image. What does it show, and which misconception would you avoid?"
+      }
+    }
+  ]
+}

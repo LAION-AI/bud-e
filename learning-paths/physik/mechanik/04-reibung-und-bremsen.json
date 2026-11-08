@@ -69,6 +69,72 @@
           }
         },
         {
+          "kind": "table",
+          "caption": {
+            "de": "Drei Fälle, die du unterscheiden kannst",
+            "en": "Three cases to distinguish"
+          },
+          "highlightFirst": true,
+          "head": [
+            {
+              "de": "Begriff",
+              "en": "Term"
+            },
+            {
+              "de": "Was passiert?",
+              "en": "What happens?"
+            },
+            {
+              "de": "Beispiel",
+              "en": "Example"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "de": "Haftreibung",
+                "en": "Static friction"
+              },
+              {
+                "de": "Kontaktflächen rutschen nicht.",
+                "en": "Contact surfaces do not slide."
+              },
+              {
+                "de": "Schuh mit Halt",
+                "en": "Shoe gripping the ground"
+              }
+            ],
+            [
+              {
+                "de": "Gleitreibung",
+                "en": "Sliding friction"
+              },
+              {
+                "de": "Flächen gleiten gegeneinander.",
+                "en": "Surfaces slide against each other."
+              },
+              {
+                "de": "Rutschender Schlitten",
+                "en": "Sliding sledge"
+              }
+            ],
+            [
+              {
+                "de": "Rollwiderstand",
+                "en": "Rolling resistance"
+              },
+              {
+                "de": "Rad und Boden verformen sich.",
+                "en": "Wheel and ground deform."
+              },
+              {
+                "de": "Fahrradreifen",
+                "en": "Bicycle tyre"
+              }
+            ]
+          ]
+        },
+        {
           "kind": "callout",
           "tone": "try",
           "title": {

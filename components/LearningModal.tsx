@@ -1443,13 +1443,18 @@ function BlockView({
       return (
         <figure class="bg-white rounded-xl border border-slate-200 shadow-sm overflow-hidden">
           <div class="overflow-x-auto">
-            <table class="w-full text-sm border-collapse">
+            <table
+              lang={lang}
+              class={`w-full text-sm border-collapse ${
+                block.head.length <= 3 ? "table-fixed sm:table-auto" : ""
+              }`}
+            >
               <thead>
                 <tr class="bg-slate-800 text-white text-left">
                   {block.head.map((cell, i) => (
                     <th
                       key={i}
-                      class="px-3 py-2 font-semibold whitespace-nowrap"
+                      class="px-3 py-2 font-semibold break-words hyphens-auto"
                     >
                       {L(cell)}
                     </th>
@@ -1465,9 +1470,9 @@ function BlockView({
                     {row.map((cell, c) => (
                       <td
                         key={c}
-                        class={`px-3 py-2 border-t border-slate-100 align-top ${
+                        class={`px-3 py-2 border-t border-slate-100 align-top break-words hyphens-auto ${
                           c === 0 && block.highlightFirst
-                            ? "font-semibold text-slate-800 whitespace-nowrap"
+                            ? "font-semibold text-slate-800"
                             : "text-slate-600"
                         }`}
                       >

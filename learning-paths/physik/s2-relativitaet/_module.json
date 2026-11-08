@@ -1,0 +1,14 @@
+{
+  "key": "s2-relativitaet",
+  "title": {
+    "de": "Raumzeit und Relativität",
+    "en": "Spacetime and relativity"
+  },
+  "description": {
+    "de": "Von tickenden Lichtuhren bis zu Schwarzen Löchern: Entdecke, was Raum und Zeit verändern – und wo Forschung offenbleibt.",
+    "en": "From ticking light clocks to black holes: discover what changes space and time, and where questions remain open."
+  },
+  "icon": "🕰️",
+  "accent": "violet",
+  "level": "sek2"
+}

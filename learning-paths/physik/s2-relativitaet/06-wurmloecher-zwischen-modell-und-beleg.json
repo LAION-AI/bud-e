@@ -1,0 +1,281 @@
+{
+  "key": "phys2-wurmloecher-zwischen-modell-und-beleg",
+  "title": {
+    "de": "Sind Wurmlöcher Abkürzungen – oder nur gute Geschichten?",
+    "en": "Are wormholes shortcuts, or just good stories?"
+  },
+  "summary": {
+    "de": "Erkunde eine faszinierende mathematische Möglichkeit und lerne, warum eine berechnete Raumzeit noch kein entdecktes Portal ist.",
+    "en": "Explore a fascinating mathematical possibility and why a calculated spacetime is not a discovered portal."
+  },
+  "icon": "🌀",
+  "accent": "violet",
+  "minutes": 18,
+  "screens": [
+    {
+      "key": "abkuerzung",
+      "title": {
+        "de": "Eine andere Verbindung, nicht einfach mehr Tempo",
+        "en": "A different connection, not simply more speed"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Was wäre, wenn weit entfernte Orte durch einen kurzen Weg verbunden wären? Ein Wurmloch ist eine mögliche Verbindung in bestimmten mathematischen Raumzeitmodellen. Seine beiden Eingangsbereiche heißen Mündungen; der verbindende Bereich wird oft Hals genannt. Durch ihn könnte der Modellweg zwischen sonst weit entfernten Regionen kurz sein. Das wäre etwas anderes als auf dem gewöhnlichen Weg schneller als Licht zu fliegen. Reisende würden lokal weiterhin den Regeln für ihre Geschwindigkeit folgen.",
+            "en": "What if distant places were connected by a short route? A wormhole is a possible connection in certain mathematical spacetime models. Its two entrance regions are called mouths, and the connecting region is often called the throat. The model route through it could be short even between otherwise distant regions. That differs from travelling faster than light along the ordinary route. Travellers would still obey local rules for their speed."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Ein gefaltetes Blatt mit zwei markierten Punkten kann die Idee einer Abkürzung illustrieren. Es beweist aber weder, dass der echte Raum gefaltet werden kann, noch dass dafür eine zusätzliche äußere Richtung existieren muss. Die Zeichnung stellt nur bestimmte Entfernungsbeziehungen vereinfacht dar. Entscheidend sind die Eigenschaften der vollständigen Raumzeit: Bleibt die Verbindung offen, kann etwas hindurchreisen, und welche Materie müsste sie ermöglichen? Bislang gibt es keinen bestätigten astronomischen Nachweis eines Wurmlochs. Seine mathematische Beschreibung und seine Existenz sind zwei verschiedene Fragen.",
+            "en": "A folded sheet with two marked points can illustrate a shortcut. It proves neither that real space can be folded nor that an additional external direction must exist. The drawing simply represents particular distance relationships in a simplified way. The complete spacetime’s properties matter: does the connection stay open, can anything traverse it, and what matter could support it? There is no confirmed astronomical detection of a wormhole. Mathematical description and physical existence are different questions."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "title": {
+            "de": "Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Beschrifte ein Faltpapiermodell mit „zeigt“ und „zeigt nicht“. Welche falsche Schlussfolgerung über den wirklichen Raum möchtest du verhindern?",
+            "en": "Label a folded-paper model with “shows” and “does not show”. What mistaken conclusion about real space would you prevent?"
+          }
+        }
+      ]
+    },
+    {
+      "key": "offenhalten",
+      "title": {
+        "de": "Eine Gleichung ist noch keine begehbare Brücke",
+        "en": "An equation is not yet a usable bridge"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Warum genügt es nicht, einen Tunnel in einer Raumzeitzeichnung zu entdecken? Manche mathematischen Verbindungen sind nicht durchquerbar: Ihre Geometrie erlaubt keinen vollständigen Weg von außen hinein und anderswo wieder hinaus. Auch ein Schwarzes Loch ist deshalb nicht automatisch ein Wurmlochportal. Ein durchquerbares Wurmloch müsste lange genug offen bleiben und einen möglichen zukünftigen Reiseweg zwischen beiden Mündungen besitzen. Bereits diese Forderungen schränken passende Modelle stark ein.",
+            "en": "Why is finding a tunnel in a spacetime drawing insufficient? Some mathematical connections are not traversable: their geometry permits no complete journey in from outside and out elsewhere. A black hole is therefore not automatically a wormhole portal. A traversable wormhole would need to remain open long enough and allow a future-directed path between its mouths. These requirements already strongly restrict suitable models."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "In vielen bekannten Modellen der allgemeinen Relativität braucht es dafür exotische Materie. „Exotisch“ heißt hier nicht einfach unbekannt oder außerirdisch, sondern mit besonderen Energie- und Druckeigenschaften. Beispielsweise treten Anforderungen an negative Energiedichten auf, die gewöhnliche Materie nicht erfüllt. Antimaterie ist kein fertiger Ersatz dafür: Sie besitzt ebenfalls positive Masse und Energie. Selbst besondere Quanteneffekte liefern noch keinen Nachweis für einen stabilen makroskopischen Tunnel. Makroskopisch bedeutet groß genug, um als ausgedehntes Objekt statt nur als winziger Quanteneffekt betrachtet zu werden.",
+            "en": "Many familiar general-relativistic models require exotic matter. Here “exotic” does not merely mean unknown or extraterrestrial, but having unusual energy and pressure properties. Requirements involving negative energy density can arise, which ordinary matter does not satisfy. Antimatter is not a ready substitute: it also has positive mass and energy. Special quantum effects still do not demonstrate a stable macroscopic tunnel. Macroscopic means large enough to count as an extended object rather than only a tiny quantum effect."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "title": {
+            "de": "Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Warum ist „Wir kennen Antimaterie, also können wir Wurmlöcher offenhalten“ kein gültiger Schluss? Benenne die fehlende physikalische Verbindung.",
+            "en": "Why does “We know antimatter, so we can hold wormholes open” not follow? Identify the missing physical link."
+          }
+        }
+      ]
+    },
+    {
+      "key": "zeitfragen",
+      "title": {
+        "de": "Eine Abkürzung kann schwierige Zeitfragen aufwerfen",
+        "en": "A shortcut can raise difficult questions about time"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Könnte ein Wurmloch auch eine Reise in die Vergangenheit erlauben? Einige hypothetische Modelle führen zu dieser Frage. Werden die Mündungen unterschiedlich bewegt oder verschiedenen Gravitationsverhältnissen ausgesetzt, können ihre Uhren verschiedene Eigenzeiten sammeln. Eigenzeit ist die entlang eines Weges gemessene Zeit. Nimmt man zusätzlich an, dass der durchquerbare Tunnel bestehen bleibt und die passende innere Verbindung erhält, können bestimmte Anordnungen geschlossene zeitartige Kurven erlauben: zukünftige Reisewege, die zum eigenen früheren Ereignis zurückführen.",
+            "en": "Could a wormhole also allow travel into the past? Some hypothetical models raise that question. Differently moving mouths, or mouths exposed to different gravitational conditions, can accumulate different proper times on their clocks. Proper time is time measured along a path. If a traversable tunnel is additionally assumed to persist with a suitable internal connection, certain arrangements can allow closed timelike curves: future-directed journeys returning to one’s own earlier event."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Das ist keine bestätigte Reisemöglichkeit. Die Annahmen betreffen genau die unbekannten Fragen nach Entstehung, Stabilität und Quanteneffekten. Kausalität bezeichnet die Ordnung von Ursache und Wirkung; eine solche Rückkehr würde ihre vertraute Form herausfordern. Physiker untersuchen deshalb, ob vollständigere Naturgesetze solche Anordnungen verhindern. Davon zu unterscheiden ist die gewöhnliche relativistische „Reise in die Zukunft“: Wer weniger Eigenzeit sammelt und später zurückkehrt, trifft weiter gealterte Menschen. Dieser unterschiedliche Uhrenvergleich ist gut begründet und benötigt kein Wurmloch.",
+            "en": "This is not a confirmed travel possibility. The assumptions concern precisely the unresolved issues of formation, stability and quantum effects. Causality means the ordering of cause and effect; such a return would challenge its familiar form. Physicists therefore investigate whether more complete physical laws prevent these arrangements. Ordinary relativistic “travel into the future” is different: someone accumulating less proper time can return to people who have aged more. This unequal clock comparison is well established and needs no wormhole."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "title": {
+            "de": "Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Vergleiche „andere sind beim Wiedersehen älter“ mit „ich erreiche meinen eigenen früheren Start“. Warum sind das grundverschiedene Behauptungen?",
+            "en": "Compare “others are older at reunion” with “I reach my own earlier departure”. Why are these fundamentally different claims?"
+          }
+        }
+      ]
+    },
+    {
+      "key": "beweise",
+      "title": {
+        "de": "Eine gute Simulation macht ihre Annahmen sichtbar",
+        "en": "A good simulation reveals its assumptions"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Warum kann ein Wurmloch im Kino wissenschaftlich berechnet aussehen und trotzdem unentdeckt sein? Für den Film Interstellar wurden Lichtwege durch ausgewählte Wurmlochgeometrien berechnet. Daraus entstehen Bilder, die innerhalb dieser Modelle nachvollziehbar sind. Die Berechnung beantwortet: „Wie sähe diese angenommene Geometrie aus?“ Sie beantwortet nicht: „Gibt es diese Geometrie in unserem Universum?“ Eine Simulation prüft Folgen ihrer Annahmen; Beobachtungen müssen prüfen, ob die Annahmen zur Natur passen.",
+            "en": "Why can a movie wormhole look scientifically calculated while remaining undiscovered? For Interstellar, light paths were calculated through selected wormhole geometries. The resulting images make sense within those models. The calculation answers “What would this assumed geometry look like?”, not “Does this geometry exist in our universe?”. A simulation explores consequences of assumptions; observations must test whether those assumptions match nature."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Für ein konkretes Modell könnte man nach unterscheidbaren Lichtmustern oder anderen Signalen fragen. Dann müsste gezeigt werden, warum bekannte Objekte und Messfehler dieselben Daten nicht besser erklären. Eine ungewöhnliche Beobachtung ist zunächst eine Forschungsfrage, nicht automatisch ein Portal. So bleibt Platz für Fantasie und präzises Denken zugleich: Du darfst eine erstaunliche Möglichkeit erkunden, ohne ihre Beleglage größer zu machen, als sie ist.",
+            "en": "For a specific model, researchers could ask about distinctive light patterns or other signals. They would then need to show why known objects and measurement errors do not explain the same data better. An unusual observation is initially a research question, not automatically a portal. This leaves room for imagination and precision together: you can explore an extraordinary possibility without overstating the evidence."
+          }
+        },
+        {
+          "kind": "table",
+          "head": [
+            {
+              "de": "Aussage",
+              "en": "Claim"
+            },
+            {
+              "de": "Stand",
+              "en": "Status"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "de": "Ungleiche Eigenzeiten",
+                "en": "Unequal proper times"
+              },
+              {
+                "de": "Experimentell gestützt",
+                "en": "Experimentally supported"
+              }
+            ],
+            [
+              {
+                "de": "Astrophysikalische Schwarze Löcher",
+                "en": "Astrophysical black holes"
+              },
+              {
+                "de": "Starke Beobachtungsbelege",
+                "en": "Strong observational evidence"
+              }
+            ],
+            [
+              {
+                "de": "Durchquerbare Wurmlöcher",
+                "en": "Traversable wormholes"
+              },
+              {
+                "de": "Spekulative Modelle, kein Nachweis",
+                "en": "Speculative models, no detection"
+              }
+            ]
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "title": {
+            "de": "Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Entwirf eine ehrliche Überschrift für eine Wurmlochsimulation. Welche Zusatzangabe unterscheidet sie von einer Meldung über eine tatsächliche Entdeckung?",
+            "en": "Write an honest headline for a wormhole simulation. What extra detail distinguishes it from a report of an actual discovery?"
+          }
+        },
+        {
+          "kind": "sources",
+          "items": [
+            {
+              "label": {
+                "de": "Max-Planck-Institut: Wurmlöcher",
+                "en": "Max Planck Institute: wormholes"
+              },
+              "url": "https://www.einstein-online.info/en/explandict/Wormhole/"
+            },
+            {
+              "label": {
+                "de": "NASA: Wurmlöcher und Zeitreisen – offene Fragen",
+                "en": "NASA: wormholes and time travel questions"
+              },
+              "url": "https://science.gsfc.nasa.gov/attic/cosmicopia.gsfc.nasa.gov/qa_sp_sl.html"
+            },
+            {
+              "label": {
+                "de": "Morris, Thorne und Yurtsever: Bedingungen hypothetischer Zeitmaschinen",
+                "en": "Morris, Thorne and Yurtsever: conditions for hypothetical time machines"
+              },
+              "url": "https://authors.library.caltech.edu/records/m644f-tbz27"
+            },
+            {
+              "label": {
+                "de": "James et al.: Visualisierung von Interstellars Wurmloch",
+                "en": "James et al.: visualising Interstellar’s wormhole"
+              },
+              "url": "https://authors.library.caltech.edu/records/103ed-m0n12"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "kind": "cloze",
+      "title": {
+        "de": "1. Lückentext",
+        "en": "1. Fill in the blanks"
+      },
+      "intro": {
+        "de": "Ergänze acht Begriffe aus dem Gelesenen.",
+        "en": "Complete eight terms from the reading."
+      },
+      "text": {
+        "de": "Ein Wurmloch ist eine mögliche Verbindung in einer modellierten ___. Seine Eingänge heißen ___. Den verbindenden Bereich nennt man oft ___. Viele durchquerbare Modelle verlangen exotische ___. Eine mitgeführte Uhr sammelt ___. Die Ordnung von Ursache und Wirkung heißt ___. Berechnete Lichtwege können eine ___ erzeugen. Für einen tatsächlichen Fund braucht es unabhängige ___.",
+        "en": "A wormhole is a possible connection in a modelled ___. Its entrances are called ___. The connecting region is often called the ___. Many traversable models require exotic ___. A carried clock accumulates ___. The ordering of cause and effect is ___. Calculated light paths can generate a ___. An actual discovery needs independent ___."
+      }
+    },
+    {
+      "kind": "compare",
+      "title": {
+        "de": "2. Erklären und vergleichen",
+        "en": "2. Explain and compare"
+      },
+      "intro": {
+        "de": "Begründe in drei bis vier Sätzen. Du brauchst nichts auszurechnen.",
+        "en": "Explain in three or four sentences. No calculation is needed."
+      },
+      "text": {
+        "de": "Vergleiche ein beobachtetes Schwarzes Loch, ein berechnetes Wurmlochbild und einen experimentellen Uhrenvergleich. Was stützt jeweils die Aussage? Erkläre, warum der Erfolg der Relativität nicht automatisch die Existenz jedes ihrer mathematischen Modelle beweist.",
+        "en": "Compare an observed black hole, a calculated wormhole image and an experimental clock comparison. What supports each claim? Explain why relativity’s success does not establish the existence of every mathematical model within it."
+      }
+    },
+    {
+      "kind": "reflect",
+      "title": {
+        "de": "3. Deine Idee",
+        "en": "3. Your idea"
+      },
+      "intro": {
+        "de": "Entwickle eine eigene begründete Idee in drei bis vier Sätzen.",
+        "en": "Develop your own reasoned idea in three or four sentences."
+      },
+      "text": {
+        "de": "Du berätst ein Team für einen Science-Fiction-Film. Wähle eine Wurmlochidee, die du spannend findest. Begründe eine wissenschaftlich sinnvolle Darstellung und formuliere einen kurzen Hinweis, der Fantasie, Modell und Beobachtung ehrlich auseinanderhält.",
+        "en": "Advise a science-fiction film team. Choose an intriguing wormhole idea. Justify a scientifically thoughtful depiction and write a brief note honestly separating imagination, model and observation."
+      }
+    }
+  ]
+}

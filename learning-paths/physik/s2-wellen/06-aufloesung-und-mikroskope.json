@@ -1,0 +1,268 @@
+{
+  "key": "phys2-aufloesung-und-mikroskope",
+  "title": {
+    "de": "Warum macht mehr Zoom nicht mehr sichtbar?",
+    "en": "Why does more zoom not reveal more?"
+  },
+  "summary": {
+    "de": "Trenne Vergrößerung, Beugungsgrenze und zusätzliche Information im Mikroskop.",
+    "en": "Separate magnification, diffraction limits and extra information in microscopy."
+  },
+  "level": "sek2",
+  "icon": "🔎",
+  "accent": "sky",
+  "minutes": 16,
+  "screens": [
+    {
+      "key": "punkte",
+      "title": {
+        "de": "Warum trennt Zoom keine verschwommenen Punkte?",
+        "en": "Why can zoom fail to separate blurred points?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Warum zeigt ein stark vergrößertes Foto manchmal nur größere Flecken statt mehr Einzelheiten? Vergrößerung und Auflösung sind verschieden. Vergrößerung macht eine Darstellung größer. Auflösung beschreibt, ob nahe Strukturen unterscheidbar bleiben. Selbst ein fehlerfreies Objektiv bildet einen idealen Lichtpunkt wegen seiner begrenzten Öffnung nicht auf einen mathematischen Punkt ab. Durch Beugung entsteht ein kleines Intensitätsmuster.",
+            "en": "Why can an enlarged photograph show bigger blobs instead of more detail? Magnification and resolution are different. Magnification enlarges a representation. Resolution describes whether nearby structures remain distinguishable. Even a flawless lens does not image an ideal light point as a mathematical point because its aperture is finite. Diffraction produces a small intensity pattern."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Bei einer kreisförmigen Öffnung besteht dieses Muster aus einem hellen Zentrum mit schwächeren Ringen: dem Airy-Muster. Zwei nahe Punkte ergeben zwei überlappende Muster. Werden sie zu ähnlich wie ein einzelner Fleck, ist die Trennung schwierig. Mehr Bildschirmpixel können fehlende optische Information dann nicht einfach zurückbringen. Software kann mit zusätzlichen Daten und Annahmen verbessern, sollte aber erzeugte Details nicht als direkt gemessene Strukturen ausgeben. Ein scharf gezeichneter Rand nach Bearbeitung ist deshalb noch kein Beweis für eine genauer beobachtete Probe.",
+            "en": "For a circular aperture, the pattern has a bright centre and weaker rings: an Airy pattern. Two nearby points produce overlapping patterns. If these resemble a single blob too closely, separation becomes difficult. More screen pixels cannot simply restore missing optical information. Software can improve results using additional data and assumptions, but generated detail should not be presented as directly measured structure. A crisp edited edge therefore does not itself prove that the specimen was observed more precisely."
+          }
+        },
+        {
+          "kind": "table",
+          "head": [
+            {
+              "de": "Eigenschaft",
+              "en": "Property"
+            },
+            {
+              "de": "Frage",
+              "en": "Question"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "de": "Vergrößerung",
+                "en": "Magnification"
+              },
+              {
+                "de": "Wie groß erscheint es?",
+                "en": "How large does it appear?"
+              }
+            ],
+            [
+              {
+                "de": "Auflösung",
+                "en": "Resolution"
+              },
+              {
+                "de": "Bleiben Nachbarn unterscheidbar?",
+                "en": "Are neighbours distinguishable?"
+              }
+            ],
+            [
+              {
+                "de": "Kontrast",
+                "en": "Contrast"
+              },
+              {
+                "de": "Hebt es sich vom Hintergrund ab?",
+                "en": "Does it stand out from the background?"
+              }
+            ]
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Vergleiche zwei kleine Flecken vor und nach digitalem Vergrößern. Welche neue Information müsste tatsächlich hinzukommen, um zwei Quellen zu belegen?",
+            "en": "Compare two small blobs before and after digital enlargement. What new information would actually be needed to establish two sources?"
+          }
+        }
+      ]
+    },
+    {
+      "key": "oeffnung",
+      "title": {
+        "de": "Größer kann feinere Winkel trennen",
+        "en": "Larger apertures can separate smaller angles"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Warum besitzen Teleskope große Spiegel und nicht nur starke Vergrößerungen? Eine größere wirksame Öffnung sammelt mehr Licht und verkleinert unter passenden Bedingungen den Beugungsfleck. Für zwei gleich helle, voneinander unabhängige Punktquellen hinter einer kreisförmigen Öffnung liefert das Rayleigh-Kriterium eine Orientierung: gerade getrennt, wenn das zentrale Maximum des einen Musters beim ersten Minimum des anderen liegt.",
+            "en": "Why do telescopes have large mirrors rather than just high magnification? A larger effective aperture collects more light and, under suitable conditions, reduces the diffraction spot. For two equally bright, independent point sources viewed through a circular aperture, the Rayleigh criterion offers a guideline: they are just resolved when one pattern's central maximum lies at the other's first minimum."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Für kleine Winkel lautet die Grenze ungefähr θ = 1,22 λ/D. D ist der Öffnungsdurchmesser, λ die Wellenlänge und θ der Winkelabstand im Bogenmaß. Größeres D oder kleinere λ verbessert diese ideale Winkelauflösung. Das ist kein allgemeines Versprechen für jedes Bild: Luftunruhe, Linsenfehler, Kontrast und Rauschen können stärker begrenzen. Auch das Rayleigh-Kriterium ist eine vereinbarte Unterscheidungshilfe, keine harte Naturgrenze für jede moderne Auswertung. Die Bedingungen gehören zur Aussage, wenn du zwei Geräte fair vergleichen willst.",
+            "en": "For small angles, the approximate limit is θ = 1.22 λ/D. D is aperture diameter, λ wavelength and θ angular separation in radians. Larger D or smaller λ improves this ideal angular resolution. It is not a universal promise for every image: atmospheric turbulence, optical defects, contrast and noise may impose stronger limits. The Rayleigh criterion is also a conventional separation guideline, not an absolute limit for every modern analysis method. State these conditions when comparing instruments fairly."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Welchen Unterschied erwartest du zwischen mehr Vergrößerung und größerer Öffnung? Nenne außerdem einen störenden Umwelteinfluss.",
+            "en": "What difference do you expect between greater magnification and a larger aperture? Also name one interfering environmental factor."
+          }
+        }
+      ]
+    },
+    {
+      "key": "mikroskop",
+      "title": {
+        "de": "Warum zählt beim Mikroskop der Lichtkegel?",
+        "en": "Why does a microscope's light cone matter?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Warum verbessert ein anderes Mikroskopobjektiv manchmal Details, obwohl die Bildschirmgröße gleich bleibt? Wichtig ist, aus welchem Winkelbereich Licht von der Probe gesammelt wird. Die numerische Apertur, kurz NA, verbindet diesen Öffnungswinkel mit dem Brechungsindex des Mediums zwischen Probe und Objektiv. Ein größerer erfasster Lichtkegel kann feinere räumliche Information zugänglich machen. Vergrößerung allein beschreibt diese Fähigkeit nicht.",
+            "en": "Why can another microscope objective reveal details even when the display size stays unchanged? The range of angles over which light is collected from the specimen matters. Numerical aperture, NA, combines this acceptance angle with the refractive index of the medium between specimen and objective. Collecting a wider light cone can make finer spatial information available. Magnification alone does not describe that ability."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Für eine übliche beugungsbegrenzte Betrachtung liegt ein charakteristischer kleinster Abstand in der Größenordnung λ/(2 NA); der genaue Vorfaktor hängt vom Kriterium und der Beleuchtung ab. Immersionsöl kann bei dafür ausgelegten Objektiven die numerische Apertur erhöhen. Es ist keine beliebige Flüssigkeit zum Nachfüllen. Geeignete Präparation, Kontrast und Beleuchtung bleiben entscheidend. Ein fast durchsichtiges Detail kann geometrisch trennbar sein und trotzdem im Hintergrund verschwinden. Auflösung, Signalstärke und Kontrast sind darum getrennte Fragen an dieselbe Aufnahme.",
+            "en": "For a usual diffraction-limited description, a characteristic smallest separation is of order λ/(2 NA); the exact factor depends on the criterion and illumination. Immersion oil can increase numerical aperture in objectives designed for it. It is not an arbitrary liquid to add. Suitable specimen preparation, contrast and illumination remain essential. An almost transparent detail may be geometrically resolvable yet disappear into the background. Resolution, signal strength and contrast are therefore distinct questions about the same image."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Welche zwei Angaben würdest du bei Objektiven vergleichen, statt nur die aufgedruckte Vergrößerung zu betrachten?",
+            "en": "Which two properties would you compare between objectives instead of checking only the printed magnification?"
+          }
+        }
+      ]
+    },
+    {
+      "key": "grenzen",
+      "title": {
+        "de": "Kann man die Beugungsgrenze umgehen?",
+        "en": "Can diffraction-limited detail be surpassed?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Warum zeigen manche modernen Mikroskope noch feinere Strukturen? Die gewöhnliche Auflösungsregel setzt eine bestimmte Art der Beleuchtung und Bildentstehung voraus. Superauflösungsverfahren verändern diese Bedingungen gezielt. Manche lassen fluoreszierende Moleküle, die nach Anregung Licht abgeben, zeitlich getrennt aufleuchten. Aus vielen Photonen eines isolierten Leuchtpunkts lässt sich dessen Position genauer bestimmen als die Breite seines Beugungsflecks.",
+            "en": "Why do some modern microscopes reveal still finer structures? The usual resolution rule assumes a particular illumination and imaging process. Super-resolution methods deliberately change these conditions. Some make fluorescent molecules, which emit light after excitation, light up at different times. Many photons from one isolated emitter allow its position to be estimated more precisely than the width of its diffraction spot."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Diese Lokalisierung eines einzelnen Punkts ist nicht dasselbe wie das Trennen zweier gleichzeitig überlagerter Punkte. Viele zeitlich getrennte Positionen können anschließend eine Strukturkarte ergeben. Das braucht geeignete Markierungen, genügend Lichtnachweise und eine verlässliche Auswertung. Bewegungen der Probe können Grenzen setzen. Die Beugung ist nicht verschwunden; das Verfahren nutzt zusätzliche Information. Für eine Bildunterschrift sind daher Methode und Maßstab wichtig, und bei bearbeiteten Bildern auch die Frage, welche Teile gemessen und welche aus einem Modell rekonstruiert wurden.",
+            "en": "Localising one point is not the same as separating two simultaneously overlapping points. Many positions collected at different times can then form a structural map. This requires suitable labels, enough photon detections and reliable analysis. Specimen motion can impose limits. Diffraction has not disappeared; the method uses additional information. A caption should therefore identify method and scale, and for processed images distinguish measured information from model-based reconstruction."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Warum widerspricht eine sehr genaue Position eines einzelnen Leuchtpunkts nicht automatisch dem Rayleigh-Kriterium für zwei Quellen?",
+            "en": "Why does a very precise position for one emitter not automatically contradict the Rayleigh criterion for two sources?"
+          }
+        },
+        {
+          "kind": "sources",
+          "items": [
+            {
+              "label": {
+                "de": "OpenStax / Rice University: Circular apertures and resolution",
+                "en": "OpenStax / Rice University: Circular apertures and resolution"
+              },
+              "url": "https://openstax.org/books/university-physics-volume-3/pages/4-5-circular-apertures-and-resolution"
+            },
+            {
+              "label": {
+                "de": "Nobel Prize 2014: Super-resolved fluorescence microscopy",
+                "en": "Nobel Prize 2014: Super-resolved fluorescence microscopy"
+              },
+              "url": "https://www.nobelprize.org/prizes/chemistry/2014/press-release/"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "kind": "cloze",
+      "title": {
+        "de": "1. Lückentext",
+        "en": "1. Fill in the blanks"
+      },
+      "intro": {
+        "de": "Ergänze Begriffe aus dem Pfad.",
+        "en": "Complete using terms from the path."
+      },
+      "text": {
+        "de": "Eine größere Darstellung bedeutet mehr ___. Die Trennbarkeit naher Strukturen heißt ___. Eine endliche Öffnung verursacht ___. Eine kreisförmige Öffnung liefert ein ___. Die Größe der Öffnung beschreibt ihr ___. Eine wichtige Mikroskopgröße heißt numerische ___. Der Unterschied zum Hintergrund ist der ___. Die Positionsbestimmung eines einzelnen Punktes heißt ___.",
+        "en": "A larger representation means greater ___. Distinguishing nearby structures is ___. A finite aperture causes ___. A circular aperture produces an Airy ___. Aperture size is described by its ___. An important microscope property is numerical ___. Difference from the background is ___. Estimating an individual point's position is ___."
+      }
+    },
+    {
+      "kind": "compare",
+      "title": {
+        "de": "2. Vergleichen und erklären",
+        "en": "2. Compare and explain"
+      },
+      "intro": {
+        "de": "Begründe in wenigen Sätzen.",
+        "en": "Explain your reasoning in a few sentences."
+      },
+      "text": {
+        "de": "Vergleiche digitales Vergrößern mit dem Einsatz eines größeren beugungsbegrenzten Teleskops. Was verändert sich jeweils an der verfügbaren Information?",
+        "en": "Compare digital enlargement with using a larger diffraction-limited telescope. What changes in the available information?"
+      }
+    },
+    {
+      "kind": "reflect",
+      "title": {
+        "de": "3. Deine Alltagsidee",
+        "en": "3. Your everyday idea"
+      },
+      "intro": {
+        "de": "Entwickle und begründe deine Idee.",
+        "en": "Develop and explain your idea."
+      },
+      "text": {
+        "de": "Entwirf eine ehrliche Werbekarte für eine Mikroskopkamera: Welche drei Angaben wären hilfreicher als „tausendfacher Zoom“?",
+        "en": "Design an honest advertisement for a microscope camera: which three details would be more useful than thousand-fold zoom?"
+      }
+    }
+  ]
+}

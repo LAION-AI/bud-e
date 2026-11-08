@@ -1,0 +1,261 @@
+{
+  "key": "phys-hydraulik-im-alltag",
+  "title": {
+    "de": "Wie hebt eine kleine Kraft ein Auto?",
+    "en": "How can a small force lift a car?"
+  },
+  "summary": {
+    "de": "Erkunde Flüssigkeiten als Kraftüberträger und entdecke den Preis des Kraftgewinns.",
+    "en": "Explore liquids transmitting forces and discover the price of gaining force."
+  },
+  "icon": "🏗️",
+  "accent": "sky",
+  "minutes": 15,
+  "screens": [
+    {
+      "key": "druck",
+      "title": {
+        "de": "Eine Flüssigkeit gibt den Druck weiter",
+        "en": "A liquid passes on pressure"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Wie hebt eine Werkstatt ein schweres Auto mit einer Hebebühne? Häufig hilft Hydraulik: Technik, die Kräfte durch eine eingeschlossene Flüssigkeit überträgt. Stell dir zwei verschiebbare Kolben in verbundenen, flüssigkeitsgefüllten Zylindern vor. Ein Kolben ist eine dicht passende bewegliche Fläche. Drückst du darauf, erhöht sich der Druck in der Flüssigkeit.",
+            "en": "How does a garage lift a heavy car? Hydraulics often helps: technology that transfers forces through an enclosed liquid. Imagine two sliding pistons in connected cylinders filled with liquid. A piston is a closely fitting movable surface. Pressing it increases the pressure in the liquid."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Druck ist Kraft pro Fläche: p = F/A. Der zusätzliche Druck wird in einer ruhenden eingeschlossenen Flüssigkeit in alle Richtungen übertragen. Das nennt man das Pascalsche Prinzip. Nicht ein bestimmtes Wasserteilchen muss dafür vom einen Kolben bis zum anderen reisen. Für unseren Vergleich liegen beide Kolben auf gleicher Höhe; dadurch müssen wir unterschiedliche Flüssigkeitshöhen nicht zusätzlich berücksichtigen.",
+            "en": "Pressure is force per area: p = F/A. Added pressure is transmitted in all directions through an enclosed liquid at rest. This is Pascal’s principle. No particular water particle has to travel from one piston to the other for this to happen. In our comparison both pistons are at the same height, so we do not also need to account for different liquid heights."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Warum ist „gleicher zusätzlicher Druck“ etwas anderes als „gleiche Kraft“? Nutze die Bedeutung von Fläche.",
+            "en": "Why is “the same added pressure” different from “the same force”? Use the meaning of area."
+          }
+        }
+      ]
+    },
+    {
+      "key": "flaeche",
+      "title": {
+        "de": "Große Fläche, große Kraft",
+        "en": "Large area, large force"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Warum ist der Kolben unter dem Auto größer als der antreibende Kolben? Bei gleichem Druck gilt F = p · A. Auf einer größeren Fläche ergibt sich deshalb eine größere Gesamtkraft. Im idealen Modell kann eine viermal so große Kolbenfläche eine viermal so große Kraft liefern.",
+            "en": "Why is the piston under the car larger than the driving piston? At the same pressure, F = p · A. A larger area therefore produces a larger total force. In the ideal model, four times the piston area can deliver four times the force."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Es kommt auf die Fläche an, nicht direkt auf den Durchmesser. Bei runden Kolben bedeutet doppelter Durchmesser schon vierfache Fläche. Du musst dafür keine Zahlenreihe ausrechnen: Zeichne einen kleinen und einen großen Kreis und stelle dir gleich viele Druckpfeile pro Flächenstück vor.",
+            "en": "Area matters, not diameter directly. For circular pistons, twice the diameter already means four times the area. You do not need a series of calculations: draw a small circle and a large one, imagining the same number of pressure arrows per patch of area."
+          }
+        },
+        {
+          "kind": "table",
+          "caption": {
+            "de": "Kurz gemerkt",
+            "en": "Quick reminder"
+          },
+          "head": [
+            {
+              "de": "Bei gleichem Druck",
+              "en": "At equal pressure"
+            },
+            {
+              "de": "Folge",
+              "en": "Result"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "de": "Größere Kolbenfläche",
+                "en": "Larger piston area"
+              },
+              {
+                "de": "Größere Kraft",
+                "en": "Larger force"
+              }
+            ],
+            [
+              {
+                "de": "Kleinere Kolbenfläche",
+                "en": "Smaller piston area"
+              },
+              {
+                "de": "Kleinere Kraft",
+                "en": "Smaller force"
+              }
+            ]
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Erkläre am Kreismodell, weshalb mehr Fläche mehr Gesamtkraft ergibt.",
+            "en": "Use the circle model to explain why more area gives a larger total force."
+          }
+        }
+      ]
+    },
+    {
+      "key": "weg",
+      "title": {
+        "de": "Der versteckte Tausch: Kraft gegen Weg",
+        "en": "The hidden trade: force for distance"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Hebt die Flüssigkeit das Auto dann fast ohne Energie? Schau auf die Wege der Kolben. Eine Flüssigkeit lässt sich unter üblichen Bedingungen nur sehr wenig zusammendrücken. Was der kleine Kolben an Volumen verdrängt, muss im idealen geschlossenen Aufbau am anderen Kolben Platz finden.",
+            "en": "Does the liquid lift the car with almost no energy? Look at how far the pistons move. Under ordinary conditions, a liquid is very difficult to compress. In an ideal closed arrangement, the volume displaced by the small piston must make room at the other piston."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Bei vierfacher Ausgangsfläche bewegt sich der große Kolben nur ein Viertel so weit wie der kleine. Mehr Kraft wird mit weniger Weg bezahlt. Die übertragene Arbeit ist bei gleichgerichteter Kraft und Bewegung Kraft mal Weg. Im idealen Modell bleibt sie auf beiden Seiten gleich. In einer echten Hebebühne werden zusätzlich Teile warm, etwa durch Reibung. Eine Maschine spart also Kraft, erzeugt aber keine Energie.",
+            "en": "With four times the output area, the large piston moves only a quarter as far as the small one. More force is paid for with less distance. Work transferred by a force along the motion equals force times distance. In the ideal model it is the same on both sides. In a real lift, parts also warm up, for example through friction. A machine can save effort without creating energy."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Vervollständige einen Pfeilplan: kleiner Kolben → Flüssigkeit → großer Kolben. Notiere jeweils „Kraft“ und „Weg“.",
+            "en": "Complete an arrow diagram: small piston → liquid → large piston. Label the force and distance at each piston."
+          }
+        }
+      ]
+    },
+    {
+      "key": "luft",
+      "title": {
+        "de": "Warum Luftblasen stören können",
+        "en": "Why air bubbles can matter"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Warum ist Luft in einer hydraulischen Bremse unerwünscht? Eine Luftblase lässt sich deutlich stärker zusammendrücken als die Flüssigkeit. Ein Teil der Bewegung am Eingabekolben kann zunächst die Blase verkleinern, statt den Ausgangskolben wie vorgesehen zu bewegen. Die Bedienung kann sich dadurch weich anfühlen.",
+            "en": "Why is air unwanted in a hydraulic brake? An air bubble compresses much more easily than the liquid. Some motion of the input piston may initially shrink the bubble instead of moving the output piston as intended. The control can therefore feel soft."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Der Gegensatz erklärt auch eine zweite Technik: Pneumatik arbeitet bewusst mit Gas, häufig Druckluft. Hydraulik und Pneumatik nutzen beide Druck, aber Gase und Flüssigkeiten verhalten sich nicht gleich. Für das Gedankenmodell genügt eine Skizze mit einer Luftblase. Bremsen, Wagenheber und Druckleitungen bleiben geschlossen und werden nicht selbst untersucht oder verändert. Ihre Wartung gehört in fachkundige Hände. Ein Modell erklärt das Prinzip, ersetzt aber keine Prüfung eines echten Geräts.",
+            "en": "This contrast also explains another technology: pneumatics deliberately uses gas, often compressed air. Hydraulics and pneumatics both use pressure, but gases and liquids behave differently. A sketch containing an air bubble is enough for our thought experiment. Brakes, jacks and pressure lines stay closed and are not investigated or modified here. Maintenance belongs to trained people. A model explains the principle but cannot replace inspection of a real device."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Vergleiche gedanklich einen flüssigkeitsgefüllten Aufbau mit demselben Aufbau mit großer Luftblase. Was ändert sich zuerst beim Drücken?",
+            "en": "Compare a liquid-filled arrangement with the same arrangement containing a large air bubble. What changes first when you press?"
+          }
+        },
+        {
+          "kind": "sources",
+          "items": [
+            {
+              "label": {
+                "de": "OpenStax: Pascal’s Principle and Hydraulics",
+                "en": "OpenStax: Pascal’s Principle and Hydraulics"
+              },
+              "url": "https://openstax.org/books/university-physics-volume-1/pages/14-3-pascals-principle-and-hydraulics"
+            },
+            {
+              "label": {
+                "de": "NASA: Pascal’s Principle",
+                "en": "NASA: Pascal’s Principle"
+              },
+              "url": "https://www.grc.nasa.gov/WWW/K-12/WindTunnel/Activities/Pascals_principle"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "kind": "cloze",
+      "title": {
+        "de": "1. Lückentext",
+        "en": "1. Fill in the blanks"
+      },
+      "intro": {
+        "de": "Ergänze passende Begriffe aus dem Pfad.",
+        "en": "Complete the terms from this path."
+      },
+      "text": {
+        "de": "Kraftübertragung durch Flüssigkeiten heißt ___. Kraft pro Fläche nennt man ___. Eine bewegliche dicht passende Fläche ist ein ___. Der zusätzliche Druck wird nach dem ___ Prinzip übertragen. Bei gleichem Druck liefert mehr Fläche mehr ___. Der größere Kolben bewegt sich dafür einen kleineren ___. Kraft mal Weg beschreibt hier die ___. Technik mit Druckluft heißt ___.",
+        "en": "Force transmission using liquids is called ___. Force per area is ___. A closely fitting movable surface is a ___. Added pressure is transmitted according to ___ principle. At the same pressure, more area gives more ___. The larger piston moves a smaller ___. Force times distance describes the transferred ___. Technology using compressed air is called ___."
+      }
+    },
+    {
+      "kind": "compare",
+      "title": {
+        "de": "2. Vergleichen und erklären",
+        "en": "2. Compare and explain"
+      },
+      "intro": {
+        "de": "Antworte in drei kurzen Sätzen.",
+        "en": "Answer in three short sentences."
+      },
+      "text": {
+        "de": "Vergleiche kleinen und großen Kolben eines idealen hydraulischen Hebers: Druck, Kraft und Weg.",
+        "en": "Compare the small and large pistons of an ideal hydraulic lift: pressure, force and distance."
+      }
+    },
+    {
+      "kind": "reflect",
+      "title": {
+        "de": "3. Deine Idee",
+        "en": "3. Your idea"
+      },
+      "intro": {
+        "de": "Begründe deine Idee in drei kurzen Sätzen.",
+        "en": "Explain your idea in three short sentences."
+      },
+      "text": {
+        "de": "Ein Plakat verspricht: „Mit Hydraulik bekommst du mehr Energie heraus, als du hineinsteckst.“ Formuliere eine verständliche Korrektur.",
+        "en": "A poster promises: “Hydraulics gives you more energy out than you put in.” Write an understandable correction."
+      }
+    }
+  ]
+}

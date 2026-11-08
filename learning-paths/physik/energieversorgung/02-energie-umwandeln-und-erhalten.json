@@ -199,6 +199,72 @@
           }
         },
         {
+          "kind": "table",
+          "caption": {
+            "de": "Menge, Tempo und Dauer nicht verwechseln",
+            "en": "Distinguish amount, rate and duration"
+          },
+          "highlightFirst": true,
+          "head": [
+            {
+              "de": "Größe",
+              "en": "Quantity"
+            },
+            {
+              "de": "Deine Frage",
+              "en": "Your question"
+            },
+            {
+              "de": "Einheit",
+              "en": "Unit"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "de": "Energie E",
+                "en": "Energy E"
+              },
+              {
+                "de": "Wie viel insgesamt?",
+                "en": "How much in total?"
+              },
+              {
+                "de": "Joule (J), Kilowattstunde (kWh)",
+                "en": "Joule (J), kilowatt-hour (kWh)"
+              }
+            ],
+            [
+              {
+                "de": "Leistung P",
+                "en": "Power P"
+              },
+              {
+                "de": "Wie viel Energie pro Zeit?",
+                "en": "How much energy per time?"
+              },
+              {
+                "de": "Watt (W) = Joule pro Sekunde",
+                "en": "Watt (W) = joule per second"
+              }
+            ],
+            [
+              {
+                "de": "Zeit t",
+                "en": "Time t"
+              },
+              {
+                "de": "Wie lange?",
+                "en": "How long?"
+              },
+              {
+                "de": "Sekunde (s), Stunde (h)",
+                "en": "Second (s), hour (h)"
+              }
+            ]
+          ]
+        },
+        {
           "kind": "callout",
           "tone": "try",
           "title": {

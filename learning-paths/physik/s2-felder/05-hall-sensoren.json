@@ -1,0 +1,285 @@
+{
+  "key": "phys2-hall-sensoren",
+  "title": {
+    "de": "Wie misst ein Sensor ein unsichtbares Magnetfeld?",
+    "en": "How does a sensor measure an invisible magnetic field?"
+  },
+  "summary": {
+    "de": "Vom seitlichen Ladungsstau zur Kennlinie: Verstehe Hall-Sensoren und ihre Grenzen.",
+    "en": "From sideways charge separation to a calibration curve: understand Hall sensors and their limits."
+  },
+  "icon": "🧲",
+  "accent": "sky",
+  "minutes": 15,
+  "screens": [
+    {
+      "key": "querfeld",
+      "title": {
+        "de": "Ein Ladungsstau quer zum Strom",
+        "en": "Charge separation across the current"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Wie erkennt eine Maschine einen vorbeilaufenden Magneten ohne Berührung? Ein Hall-Sensor nutzt die magnetische Kraft auf bewegte Ladungsträger. Denke an ein dünnes leitendes Plättchen mit einem Längsstrom. Ein Magnetfeld steht senkrecht zur Plättchenfläche. Die Ladungsträger bewegen sich im Mittel längs durch das Material und erfahren zusätzlich eine seitliche magnetische Kraft.",
+            "en": "How can a machine detect a passing magnet without touching it? A Hall sensor uses the magnetic force on moving charge carriers. Imagine a thin conducting plate carrying a longitudinal current. A magnetic field is perpendicular to the plate. Charge carriers move on average along the material while also experiencing a sideways magnetic force."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Dadurch entsteht zunächst eine kleine Ladungstrennung zwischen den Seiten. Sie erzeugt ein elektrisches Querfeld, dessen Kraft der weiteren seitlichen Trennung entgegenwirkt. Im stationären Zustand gleichen sich elektrische und magnetische Kraft quer zum Strom aus. Stationär bedeutet: Die betrachteten Größen ändern sich nicht mehr mit der Zeit. Der Längsstrom kann trotzdem weiterfließen. Zwischen den seitlichen Kontakten liegt nun eine Hall-Spannung. Sie ist nicht dieselbe Spannung, die den Längsstrom antreibt. Das Plättchen hat damit zwei unterschiedliche Messrichtungen: längs für den Strom und quer für das neue Signal.",
+            "en": "This initially produces a small separation of charge between the sides. It creates a transverse electric field whose force opposes further sideways separation. In the steady state, the electric and magnetic forces across the current balance. Steady means that the quantities being considered no longer change with time. The longitudinal current can still continue. A Hall voltage now exists between the side contacts. It is not the voltage driving the longitudinal current. The plate therefore has two different measurement directions: lengthways for the current and sideways for the new signal."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Zeichne das Plättchen mit Längsstrom und seitlichen Messkontakten. Warum stoppt das Kräftegleichgewicht nicht den ganzen Strom?",
+            "en": "Draw the plate with its longitudinal current and side measurement contacts. Why does the force balance not stop the whole current?"
+          }
+        }
+      ]
+    },
+    {
+      "key": "gleichgewicht",
+      "title": {
+        "de": "Vom Kräftegleichgewicht zur Spannung",
+        "en": "From force balance to voltage"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Wovon hängt das Hall-Signal ab? Für ein einfaches Modell nehmen wir nur eine Sorte Ladungsträger an. Ihre Ladung hat den Betrag |q|, ihre mittlere Driftgeschwindigkeit ist v. Bei senkrechtem Magnetfeld B beträgt die magnetische Kraft |q|vB. Das Querfeld E_H übt die entgegengesetzte Kraft |q|E_H aus. Aus dem Gleichgewicht folgt E_H = vB.",
+            "en": "What controls the Hall signal? In a simple model, we assume just one type of charge carrier. Its charge has magnitude |q| and its average drift speed is v. In a perpendicular magnetic field B, the magnetic force has magnitude |q|vB. The transverse field E_H exerts the opposing force |q|E_H. Force balance therefore gives E_H = vB."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Bei gleichmäßigem Querfeld über die Breite w gilt für den Spannungsbetrag |U_H| = E_H · w. Mit der Stromstärke I, der Trägerzahl pro Volumen n und der Plättchendicke d folgt |U_H| = IB/(n|q|d). Die Dicke liegt dabei in Magnetfeldrichtung, die Breite zwischen den Messkontakten. Bei festem Material, Strom und gleicher Geometrie wächst das Signal proportional zu B. Die Formel beschreibt Beträge. Das Vorzeichen hängt zusätzlich von Ladungsträgerart, Feldrichtung, Stromrichtung und der Reihenfolge der Messkontakte ab. Ohne diese Angaben ist „positive Hall-Spannung“ keine vollständige Richtungsinformation.",
+            "en": "For a uniform transverse field across width w, the voltage magnitude is |U_H| = E_H · w. Using current I, carrier number per volume n and plate thickness d gives |U_H| = IB/(n|q|d). Thickness is measured along the magnetic field, width between the measuring contacts. With fixed material, current and geometry, the signal grows in proportion to B. This formula describes magnitudes. The sign also depends on carrier type, field direction, current direction and the order of the measurement contacts. Without those details, “positive Hall voltage” is not complete directional information."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Sage ohne Zahlenrechnung voraus, wie sich der Betrag bei doppeltem B und sonst gleichen Bedingungen verändert. Welche Angaben brauchst du zusätzlich für das Vorzeichen?",
+            "en": "Without calculation, predict how the magnitude changes if B doubles and everything else stays fixed. What extra information is needed for the sign?"
+          }
+        }
+      ]
+    },
+    {
+      "key": "kennlinie",
+      "title": {
+        "de": "Ein Signal ist noch kein verlässlicher Messwert",
+        "en": "A signal is not yet a reliable measurement"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Warum zeigt ein echter Sensor bei „kein angelegtes Feld“ nicht unbedingt null an? Seine Elektronik kann einen Nullpunktversatz besitzen. Außerdem ist das Erdmagnetfeld weiterhin vorhanden. Eine Kennlinie ordnet bekannte Feldwerte den angezeigten Werten zu. Kalibrieren bedeutet, diesen Zusammenhang mit geeigneten Referenzen zu bestimmen. So lässt sich aus einem Ausgangssignal ein begründeter Feldwert ableiten.",
+            "en": "Why might a real sensor not read zero when there is “no applied field”? Its electronics may have a zero offset. Earth’s magnetic field also remains present. A calibration curve connects known field values to displayed readings. Calibration means establishing this relationship using suitable references. An output signal can then be turned into a justified field measurement."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "In einem annähernd linearen Messbereich beschreibt die Steigung die Empfindlichkeit: wie stark sich das Signal bei einer bestimmten Feldänderung verändert. Temperatur und Ausrichtung können das Ergebnis beeinflussen. Ein einzelnes Hall-Plättchen erfasst vor allem die Feldkomponente senkrecht zu seiner Fläche, nicht automatisch den gesamten Feldbetrag. Eine Drehung des Sensors kann deshalb den Messwert verändern, obwohl das äußere Feld unverändert ist. Außerhalb des vorgesehenen Messbereichs darf die Gerade nicht beliebig weitergedacht werden.",
+            "en": "Within an approximately linear operating range, the slope describes sensitivity: how much the signal changes for a particular field change. Temperature and orientation can affect the result. A single Hall plate mainly detects the field component perpendicular to its surface, not automatically the total field magnitude. Rotating the sensor can therefore change the reading even when the external field is unchanged. Outside the specified measurement range, the straight line must not simply be extended indefinitely."
+          }
+        },
+        {
+          "kind": "table",
+          "caption": {
+            "de": "Kurz gemerkt",
+            "en": "Quick reminder"
+          },
+          "head": [
+            {
+              "de": "Begriff",
+              "en": "Term"
+            },
+            {
+              "de": "Bedeutung",
+              "en": "Meaning"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "de": "Nullpunktversatz",
+                "en": "Offset"
+              },
+              {
+                "de": "Verschobener Ausgangswert",
+                "en": "Shifted baseline"
+              }
+            ],
+            [
+              {
+                "de": "Empfindlichkeit",
+                "en": "Sensitivity"
+              },
+              {
+                "de": "Signaländerung pro Feldänderung",
+                "en": "Signal change per field change"
+              }
+            ],
+            [
+              {
+                "de": "Messbereich",
+                "en": "Measurement range"
+              },
+              {
+                "de": "Bereich verlässlicher Zuordnung",
+                "en": "Range of reliable correspondence"
+              }
+            ]
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Zwei Messungen unterscheiden sich nach dem Drehen des Sensors. Welche zwei Erklärungen solltest du vor „Das Magnetfeld wurde schwächer“ prüfen?",
+            "en": "Two readings differ after the sensor is turned. What two explanations should you check before concluding that the magnetic field weakened?"
+          }
+        }
+      ]
+    },
+    {
+      "key": "zaehlen",
+      "title": {
+        "de": "Von einem Magneten zu einer Drehzahl",
+        "en": "From a magnet to a rotation rate"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Wie kann ein Sensor zählen, wie oft sich ein Rad dreht? Im Gedankenmodell sitzt ein Magnet am Rand. Bei jeder Umdrehung kommt er einmal an einem feststehenden Hall-Sensor vorbei. Eine Auswertung erkennt ein bestimmtes Signalereignis und erzeugt einen Zählimpuls. Aus Impulsen pro Zeit lässt sich die Drehzahl bestimmen. Dabei müssen wir wissen, wie viele erkannte Ereignisse zu einer Umdrehung gehören.",
+            "en": "How can a sensor count how often a wheel turns? In our thought experiment, a magnet sits at the rim. It passes a stationary Hall sensor once per revolution. Processing electronics recognises a particular signal event and produces a counting pulse. Pulses per unit of time reveal the rotation rate. We must know how many detected events correspond to one revolution."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Ein Schaltsensor entscheidet etwa, ob eine Schwelle überschritten wird; ein linearer Sensor liefert dagegen einen veränderlichen Messwert. Beides nutzt denselben Grundeffekt, beantwortet aber unterschiedliche Fragen. Ein zweiter Magnet kann bei gleicher Drehzahl mehr Impulse erzeugen. Kontaktlos bedeutet außerdem nicht energielos: Sensor und Auswertung brauchen Versorgung. Für eine Untersuchung reicht ein gezeichneter Signalverlauf. An echten Fahrzeugen wird nichts montiert. Eine gute technische Erklärung nennt deshalb nicht nur das Feld, sondern auch Geometrie, Versorgung und die Regel, mit der aus dem Signal eine Zahl wird.",
+            "en": "A switching sensor may decide whether a threshold has been crossed; a linear sensor instead provides a varying measurement value. Both use the same basic effect but answer different questions. A second magnet can produce more pulses at the same rotation rate. Contactless does not mean energy-free either: the sensor and processing electronics need power. A drawn signal trace is enough for an investigation. Nothing is installed on a real vehicle. A good technical explanation therefore includes geometry, power supply and the rule converting the signal into a number, not only the magnetic field."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Eine Anzeige meldet nach einem zweiten Magneten doppelte Drehzahl. Entwirf eine Korrektur der Auswertung, ohne das Rad langsamer zu drehen.",
+            "en": "After adding a second magnet, a display reports twice the rotation rate. Propose a correction to the processing without slowing the wheel."
+          }
+        },
+        {
+          "kind": "sources",
+          "items": [
+            {
+              "label": {
+                "de": "OpenStax: The Hall Effect",
+                "en": "OpenStax: The Hall Effect"
+              },
+              "url": "https://openstax.org/books/university-physics-volume-2/pages/11-6-the-hall-effect"
+            },
+            {
+              "label": {
+                "de": "OpenStax College Physics: The Hall Effect",
+                "en": "OpenStax College Physics: The Hall Effect"
+              },
+              "url": "https://openstax.org/books/college-physics-2e/pages/22-6-the-hall-effect"
+            },
+            {
+              "label": {
+                "de": "Texas Instruments: TMAG5170 sensor data sheet",
+                "en": "Texas Instruments: TMAG5170 sensor data sheet"
+              },
+              "url": "https://www.ti.com/lit/ds/symlink/tmag5170.pdf"
+            },
+            {
+              "label": {
+                "de": "Texas Instruments: Hall sensing applications",
+                "en": "Texas Instruments: Hall sensing applications"
+              },
+              "url": "https://www.ti.com/document-viewer/lit/html/SBOA514A/GUID-71FC90DF-09A5-47AC-B328-DBC1142FF703"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "kind": "cloze",
+      "title": {
+        "de": "1. Lückentext",
+        "en": "1. Fill in the blanks"
+      },
+      "intro": {
+        "de": "Ergänze passende Begriffe aus dem Pfad.",
+        "en": "Complete the terms from this path."
+      },
+      "text": {
+        "de": "Die seitliche magnetische Kraft wirkt auf bewegte ___. Ihre Trennung erzeugt ein elektrisches ___. Im stationären Zustand besteht quer zum Strom ein ___. Zwischen den Seiten misst man die ___. Die mittlere Bewegungsgeschwindigkeit der Träger heißt ___. Bekannte Feldwerte und Anzeigen verbindet eine ___. Deren Steigung beschreibt die ___. Ein verschobener Ausgangswert heißt ___. Ein Schaltsensor reagiert auf eine ___.",
+        "en": "The sideways magnetic force acts on moving ___. Their separation creates a transverse electric ___. In the steady state, the transverse forces are in ___. The side contacts measure the ___. The carriers’ average motion is called their ___. Known field values and readings are connected by a ___. Its slope describes the ___. A shifted baseline is an ___. A switching sensor responds to a ___."
+      }
+    },
+    {
+      "kind": "compare",
+      "title": {
+        "de": "2. Vergleichen und erklären",
+        "en": "2. Compare and explain"
+      },
+      "intro": {
+        "de": "Antworte in drei kurzen Sätzen.",
+        "en": "Answer in three short sentences."
+      },
+      "text": {
+        "de": "Vergleiche einen linearen Hall-Sensor mit einem Hall-Schaltsensor: Welche Information liefert jeder, und wofür ist sie hilfreich?",
+        "en": "Compare a linear Hall sensor and a Hall switch: what information does each provide, and when is it useful?"
+      }
+    },
+    {
+      "kind": "reflect",
+      "title": {
+        "de": "3. Deine Idee",
+        "en": "3. Your idea"
+      },
+      "intro": {
+        "de": "Begründe deine Idee in drei kurzen Sätzen.",
+        "en": "Explain your idea in three short sentences."
+      },
+      "text": {
+        "de": "Plane eine papierbasierte Prüfung eines kontaktlosen Drehzahlmessers. Welche Angaben zu Magnetzahl, Ereigniszählung und Sensorlage müssen bekannt sein?",
+        "en": "Plan a paper-based check of a contactless rotation-rate meter. What must be known about magnet count, event counting and sensor position?"
+      }
+    }
+  ]
+}

@@ -14,6 +14,8 @@ export const LEARNING_DIAGRAM_IDS = [
   "refraction",
   "motion-graphs",
   "energy-chain",
+  "huygens",
+  "light-clock",
 ] as const;
 export type LearningDiagramId = typeof LEARNING_DIAGRAM_IDS[number];
 export const isLearningDiagramId = (id: string): id is LearningDiagramId =>
@@ -104,6 +106,11 @@ const titles: Record<LearningDiagramId, [string, string]> = {
   "energy-chain": [
     "Verschiedene Wege zur elektrischen Energie",
     "Different paths to electrical energy",
+  ],
+  huygens: ["Wie eine Wellenfront weiterläuft", "How a wavefront travels"],
+  "light-clock": [
+    "Eine Lichtuhr aus zwei Blickwinkeln",
+    "A light clock from two viewpoints",
   ],
 };
 export function learningDiagramTitle(
@@ -453,6 +460,118 @@ export function learningDiagramSvg(
         L(
           "Rechts: gleichmäßige Beschleunigung aus der Ruhe.",
           "Right: constant acceleration from rest.",
+        ),
+        20,
+      );
+  } else if (id === "huygens") {
+    height = 570;
+    body = text(195, 84, L("Gerade Wellenfront", "Plane wavefront"), 23) +
+      text(565, 84, L("Hinter einem engen Spalt", "Beyond a narrow slit"), 23);
+    body += line(90, 125, 90, 375, "#2563eb") +
+      line(155, 125, 155, 375, "#0f766e");
+    for (const y of [190, 250, 310]) {
+      body +=
+        `<path d="M90 ${y - 65} A65 65 0 0 1 90 ${
+          y + 65
+        }" stroke="#93c5fd" stroke-width="3" fill="none"/>` +
+        `<circle cx="90" cy="${y}" r="5" fill="#2563eb"/>`;
+    }
+    body += arrow(110, 110, 150, 110) +
+      text(70, 405, L("vorher", "before"), 20) +
+      text(180, 405, L("nachher", "after"), 20);
+    for (const x of [410, 445, 480]) body += line(x, 140, x, 340, "#93c5fd");
+    body += line(510, 125, 510, 220, "#334155") +
+      line(510, 260, 510, 355, "#334155");
+    for (const r of [40, 80, 120]) {
+      body += `<path d="M510 ${240 - r} A${r} ${r} 0 0 1 510 ${
+        240 + r
+      }" stroke="#0f766e" stroke-width="3" fill="none"/>`;
+    }
+    body += text(
+      575,
+      430,
+      L("Die Welle breitet sich seitlich aus.", "The wave spreads sideways."),
+      20,
+    ) +
+      text(
+        195,
+        430,
+        L("Neue Front: gemeinsame Hülllinie", "New front: common envelope"),
+        20,
+      ) +
+      text(
+        380,
+        485,
+        L(
+          "Elementarwellen sind eine Konstruktion des Modells.",
+          "Wavelets are a construction used by the model.",
+        ),
+        21,
+      ) +
+      text(
+        380,
+        520,
+        L(
+          "Spalt in der Größenordnung der Wellenlänge; keine Intensitätskarte.",
+          "Slit comparable to the wavelength; not an intensity map.",
+        ),
+        20,
+      );
+  } else if (id === "light-clock") {
+    height = 520;
+    body = text(
+      195,
+      84,
+      L("Im Ruhesystem der Uhr", "In the clock's rest frame"),
+      23,
+    ) +
+      text(
+        560,
+        84,
+        L("Uhr bewegt sich nach rechts", "Clock moving to the right"),
+        22,
+      );
+    body += line(120, 145, 270, 145) + line(120, 345, 270, 345) +
+      arrow(185, 328, 185, 160) + arrow(205, 160, 205, 328) +
+      text(
+        195,
+        390,
+        L("Licht läuft auf und ab.", "Light travels up and down."),
+        21,
+      );
+    body += line(390, 345, 460, 345) + line(475, 145, 545, 145) +
+      line(560, 345, 630, 345) +
+      arrow(425, 335, 510, 155) + arrow(515, 155, 595, 335) +
+      arrow(640, 345, 695, 345, "#0f766e") +
+      text(
+        510,
+        120,
+        L("Spiegel bei der Reflexion", "Mirror at reflection"),
+        19,
+      ) +
+      text(425, 377, "1", 20) + text(510, 188, "2", 20) +
+      text(595, 377, "3", 20) +
+      text(
+        560,
+        412,
+        L("1 → 2 → 3: längerer Lichtweg", "1 → 2 → 3: longer light path"),
+        20,
+      ) +
+      text(
+        380,
+        458,
+        L(
+          "Beide Beschreibungen verwenden dieselbe Lichtgeschwindigkeit c.",
+          "Both descriptions use the same speed of light c.",
+        ),
+        20,
+      ) +
+      text(
+        380,
+        492,
+        L(
+          "Vergleich eines Tickvorgangs; keine zwei verschiedenen Uhrentypen.",
+          "One tick, two frames; not two different kinds of clock.",
         ),
         20,
       );

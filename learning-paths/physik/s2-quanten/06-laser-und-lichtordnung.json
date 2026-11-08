@@ -1,0 +1,275 @@
+{
+  "key": "phys2-laser-und-lichtordnung",
+  "title": {
+    "de": "Wie wird aus angeregten Atomen geordnetes Licht?",
+    "en": "How do excited atoms produce ordered light?"
+  },
+  "summary": {
+    "de": "Verbinde stimulierte Emission, Pumpen und Resonator mit echten Gerätefragen.",
+    "en": "Connect stimulated emission, pumping and a resonator to real instrument questions."
+  },
+  "level": "sek2",
+  "icon": "🔎",
+  "accent": "sky",
+  "minutes": 16,
+  "screens": [
+    {
+      "key": "geordnet",
+      "title": {
+        "de": "Warum liefert ein Laser anderes Licht als eine Lampe?",
+        "en": "Why does a laser produce different light from a lamp?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Warum eignet sich Laserlicht für präzise Messgeräte? Ein Laser kann Licht mit enger Frequenzverteilung und gut geordneter räumlicher Ausbreitung erzeugen. Wichtig ist außerdem Kohärenz: ein über bestimmte Zeiten und Abstände stabiler Phasenbezug. Die Phase beschreibt den Stand einer Schwingung. Diese Ordnung kann Überlagerungsmuster messbar machen. Eine gewöhnliche Lampe enthält dagegen meist viele unabhängig ausgesandte Beiträge mit rasch wechselnden Beziehungen.",
+            "en": "Why is laser light useful in precision instruments? A laser can produce light with a narrow frequency distribution and well-controlled spatial propagation. Coherence also matters: a stable phase relationship over certain times and distances. Phase describes position within an oscillation cycle. This order can make interference patterns measurable. An ordinary lamp usually contains many independently emitted contributions with rapidly changing relationships."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Das Wort Laser bedeutet nicht automatisch „sehr stark“. Leistung, Farbe, Bündelung und Kohärenz sind verschiedene Eigenschaften. Auch ein gebündelter Strahl breitet sich wegen Beugung allmählich aus. Reale Laser sind nicht vollkommen einfarbig und nicht unbegrenzt kohärent. Die passende Quelle hängt daher von der Aufgabe ab: Materialbearbeitung, Datenübertragung und empfindliche Längenmessung benötigen unterschiedliche Eigenschaften. Für diesen Pfad nutzt du Zeichnungen oder Messkurven, keinen eigenen Laseraufbau. Insbesondere schaut man weder in Laserstrahlen noch in deren spiegelnde Reflexionen.",
+            "en": "The word laser does not automatically mean very powerful. Power, colour, beam concentration and coherence are different properties. Even a directed beam gradually spreads because of diffraction. Real lasers are neither perfectly single-frequency nor coherent without limit. The suitable source therefore depends on the task: material processing, communication and sensitive distance measurement need different properties. Use drawings or recorded measurements here, not a laser setup. Never look into laser beams or their mirror-like reflections."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Welche zwei Eigenschaften würdest du für einen Messlaser zuerst erfragen, statt nur nach seiner Helligkeit zu fragen?",
+            "en": "Which two properties would you ask about for a measuring laser rather than asking only about brightness?"
+          }
+        }
+      ]
+    },
+    {
+      "key": "emission",
+      "title": {
+        "de": "Ein passendes Photon regt weitere Abgabe an",
+        "en": "A suitable photon stimulates further emission"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Wie kann Licht durch Materie verstärkt werden, statt nur schwächer zu werden? Ein Atom oder ein anderes geeignetes System kann in einem angeregten Zustand Energie speichern. Bei spontaner Emission gibt es ohne auslösendes Licht ein Photon ab. Bei stimulierter Emission kann ein passendes einfallendes Lichtfeld die Abgabe anregen. Der neue Beitrag verstärkt dabei denselben Lichtmodus: ein festgelegtes Muster der elektromagnetischen Welle.",
+            "en": "How can matter amplify light instead of merely weakening it? An atom or another suitable system can store energy in an excited state. In spontaneous emission it emits a photon without a triggering light field. In stimulated emission, a suitable incident field can trigger emission. The new contribution reinforces the same optical mode: a defined pattern of the electromagnetic wave."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Die zusätzliche Lichtenergie stammt aus dem angeregten Material, nicht aus einer Verdopplung ohne Energiequelle. Für einen Übergang gilt ΔE = hf: Die Energiedifferenz bestimmt die passende Frequenz. Gleichzeitig kann das Material Licht absorbieren. Für Nettoverstärkung muss stimulierte Abgabe die Absorption übertreffen. Im einfachen Modell mit gleichartigen oberen und unteren Zuständen müssen daher mehr geeignete Teilchen im oberen Zustand sein. Das heißt Besetzungsinversion. Sie ist keine gewöhnliche thermische Gleichgewichtsverteilung und muss gezielt hergestellt werden.",
+            "en": "The additional light energy comes from the excited material, not from doubling energy without a source. For a transition, ΔE = hf links the energy difference to the matching frequency. The material can also absorb light. Net amplification requires stimulated emission to exceed absorption. In a simple model with equivalent upper and lower states, more suitable particles must therefore occupy the upper state. This is population inversion. It is not an ordinary thermal-equilibrium distribution and must be deliberately prepared."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Zeichne eine Energiebilanz für stimulierte Emission. Welcher Speicher liefert das zusätzliche Licht?",
+            "en": "Draw an energy account for stimulated emission. Which store supplies the additional light?"
+          }
+        }
+      ]
+    },
+    {
+      "key": "pumpen",
+      "title": {
+        "de": "Ordnung braucht einen Antrieb",
+        "en": "Order needs an energy supply"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Warum benötigt ein Laser Strom oder eine andere Lichtquelle? Pumpen nennt man die Energiezufuhr, die das aktive Material in geeignete angeregte Zustände bringt. Das kann elektrisch oder optisch geschehen. Mehrere Energieniveaus helfen, eine Besetzungsinversion aufzubauen und aufrechtzuerhalten. Ein einfaches Bild mit nur zwei Niveaus erklärt zwar einen Übergang, aber noch nicht automatisch einen funktionsfähigen kontinuierlichen Laser.",
+            "en": "Why does a laser need electricity or another light source? Pumping is the energy supply that places the active material in suitable excited states. It can be electrical or optical. Several energy levels can help establish and maintain population inversion. A simple two-level drawing explains a transition but does not automatically explain a working continuous laser."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "In einem verbreiteten Aufbau läuft Licht zwischen Spiegeln wiederholt durch das aktive Medium. Dieser Resonator liefert Rückkopplung und bevorzugt bestimmte Feldmuster, sogenannte Moden. Ein teilweise durchlässiger Spiegel koppelt einen Anteil als Strahl aus. Erst oberhalb einer Schwelle gleicht die Verstärkung die Verluste eines Umlaufs aus. Pumpenergie, die nicht im gewünschten Strahl erscheint, kann unter anderem das Gerät erwärmen. Mehr Pumpen bedeutet deshalb nicht beliebig perfekte Ordnung oder vollständige Umwandlung in Nutzlicht; Material und Kühlung setzen weitere Bedingungen.",
+            "en": "In a common arrangement, light repeatedly passes through the active medium between mirrors. This resonator provides feedback and favours particular field patterns, called modes. A partly transmitting mirror lets a fraction leave as the output beam. Only above a threshold does amplification compensate for round-trip losses. Pump energy not appearing in the desired beam can, among other things, warm the device. More pumping therefore does not mean arbitrarily perfect order or complete conversion into useful light; material and cooling impose further conditions."
+          }
+        },
+        {
+          "kind": "table",
+          "head": [
+            {
+              "de": "Teil",
+              "en": "Part"
+            },
+            {
+              "de": "Aufgabe",
+              "en": "Role"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "de": "Pumpquelle",
+                "en": "Pump source"
+              },
+              {
+                "de": "Energie zuführen",
+                "en": "Supply energy"
+              }
+            ],
+            [
+              {
+                "de": "Aktives Medium",
+                "en": "Active medium"
+              },
+              {
+                "de": "Licht verstärken",
+                "en": "Amplify light"
+              }
+            ],
+            [
+              {
+                "de": "Resonator",
+                "en": "Resonator"
+              },
+              {
+                "de": "Rückkopplung und Modenauswahl",
+                "en": "Feedback and mode selection"
+              }
+            ]
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Ordne Pumpquelle, aktives Medium und Spiegeln jeweils eine Aufgabe zu. Warum ersetzt kein Teil allein die anderen?",
+            "en": "Assign a role to the pump source, active medium and mirrors. Why can none replace all the others?"
+          }
+        }
+      ]
+    },
+    {
+      "key": "anwendung",
+      "title": {
+        "de": "Warum braucht eine Glasfaser nicht den stärksten Strahl?",
+        "en": "Why does an optical fibre not need the strongest beam?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Warum wird ein Laser zur Datenübertragung nicht einfach so hell wie möglich betrieben? Die Information steckt in gezielten Änderungen des Signals, etwa zeitlich wechselnder Intensität. Ein Empfänger muss diese Änderungen zuverlässig unterscheiden. Zu geringe Leistung verschlechtert den Nachweis; zu viel kann Bauteile belasten und andere Störungen verstärken. Passende Wellenlänge, Signalform und Empfänger gehören deshalb zum selben System.",
+            "en": "Why is a communications laser not simply operated as brightly as possible? Information lies in controlled signal changes, such as intensity varying with time. A receiver must distinguish these changes reliably. Too little power weakens detection; too much can stress components and strengthen other disturbances. Suitable wavelength, signal shape and receiver therefore belong to the same system."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Für eine interferometrische Längenmessung ist dagegen ein ausreichend stabiler Phasenbezug entscheidend. Bei Materialbearbeitung zählen unter anderem Leistung, Pulsdauer und die Aufnahme der Strahlung durch das Material. Ein sehr kurzer Puls kann große Spitzenleistung besitzen, ohne dass die mittlere Leistung entsprechend groß ist. Deshalb sind „hell“, „präzise“ und „leistungsstark“ keine austauschbaren Qualitätsurteile. Eine gute technische Erklärung beginnt mit dem gewünschten Ergebnis und nennt anschließend die dafür wichtigen Eigenschaften des Lichts. Dieselbe Grundidee der stimulierten Emission kann dabei ganz verschiedene Geräte ermöglichen.",
+            "en": "For interferometric length measurement, a sufficiently stable phase relationship is crucial instead. Material processing depends on factors including power, pulse duration and how the material absorbs radiation. A very short pulse can have high peak power without equally high average power. Bright, precise and powerful are therefore not interchangeable quality judgements. A sound technical explanation starts with the desired result and then identifies the light properties required. The same basic idea of stimulated emission can support very different devices."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Vergleiche Datenübertragung und Längenmessung. Welche Eigenschaft der Quelle würdest du jeweils besonders prüfen?",
+            "en": "Compare data transmission and length measurement. Which source property would you particularly check for each?"
+          }
+        },
+        {
+          "kind": "sources",
+          "items": [
+            {
+              "label": {
+                "de": "NIST: What is a laser?",
+                "en": "NIST: What is a laser?"
+              },
+              "url": "https://www.nist.gov/history/nists-role-laser-measurements-and-applications/what-laser"
+            },
+            {
+              "label": {
+                "de": "NASA: What is a laser?",
+                "en": "NASA: What is a laser?"
+              },
+              "url": "https://spaceplace.nasa.gov/laser/en/"
+            },
+            {
+              "label": {
+                "de": "Nobel Prize: Laser facts",
+                "en": "Nobel Prize: Laser facts"
+              },
+              "url": "https://educationalgames.nobelprize.org/educational/physics/laser/facts/index.html"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "kind": "cloze",
+      "title": {
+        "de": "1. Lückentext",
+        "en": "1. Fill in the blanks"
+      },
+      "intro": {
+        "de": "Ergänze Begriffe aus dem Pfad.",
+        "en": "Complete using terms from the path."
+      },
+      "text": {
+        "de": "Ein stabiler Phasenbezug heißt ___. Energie steckt zunächst im angeregten ___. Ausgelöste Lichtabgabe heißt stimulierte ___. Mehr geeignete Teilchen im oberen Zustand erzeugen eine ___. Die Energiezufuhr heißt ___. Rückkopplung liefert ein ___. Ausgewählte Feldmuster heißen ___. Für den Laserbetrieb muss Verstärkung die ___ ausgleichen.",
+        "en": "A stable phase relationship is ___. Energy is initially stored in excited ___. Triggered light release is stimulated ___. More suitable particles in the upper state produce population ___. Supplying energy is called ___. A ___ provides feedback. Selected field patterns are ___. Laser operation requires amplification to compensate for ___."
+      }
+    },
+    {
+      "kind": "compare",
+      "title": {
+        "de": "2. Vergleichen und erklären",
+        "en": "2. Compare and explain"
+      },
+      "intro": {
+        "de": "Begründe in wenigen Sätzen.",
+        "en": "Explain your reasoning in a few sentences."
+      },
+      "text": {
+        "de": "Vergleiche Lampe und Laser bei gleicher mittlerer Leistung. Warum folgen daraus weder gleiche Bündelung noch gleiche Eignung für eine Interferenzmessung?",
+        "en": "Compare a lamp and a laser with the same average power. Why does this imply neither equal beam concentration nor equal suitability for interference measurement?"
+      }
+    },
+    {
+      "kind": "reflect",
+      "title": {
+        "de": "3. Deine Alltagsidee",
+        "en": "3. Your everyday idea"
+      },
+      "intro": {
+        "de": "Entwickle und begründe deine Idee.",
+        "en": "Develop and explain your idea."
+      },
+      "text": {
+        "de": "Entwirf drei Fragen für die Wahl einer Lichtquelle in einem Daten- oder Messgerät. Erkläre, warum „möglichst stark“ allein keine gute Auswahlregel ist.",
+        "en": "Design three questions for choosing a light source in a communication or measuring instrument. Explain why as powerful as possible is not a sufficient rule."
+      }
+    }
+  ]
+}

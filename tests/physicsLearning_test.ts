@@ -130,7 +130,7 @@ Deno.test("physics topics offer distinct journeys and energy has foundations bef
   const paragraphs = new Map<string, string>();
   for (const module of physics.modules) {
     if (module.key !== "elektrizitaetslehre") {
-      assert(module.paths.length >= 3 && module.paths.length <= 5, module.key);
+      assert(module.paths.length >= 3 && module.paths.length <= 8, module.key);
     }
     const keys = module.paths.map((path) => path.key);
     assertEquals(new Set(keys).size, keys.length, module.key);

@@ -1,0 +1,275 @@
+{
+  "key": "mondphasen-und-gezeiten",
+  "title": {
+    "de": "Warum verändert der Mond sein Gesicht und das Meer?",
+    "en": "Why does the Moon change its face and the sea?"
+  },
+  "summary": {
+    "de": "Trenne Beleuchtung, Bahnneigung und die Anziehung an verschiedenen Orten.",
+    "en": "Separate illumination, orbital tilt and gravitational pull at different places."
+  },
+  "level": "sek1",
+  "icon": "🔎",
+  "accent": "sky",
+  "minutes": 12,
+  "screens": [
+    {
+      "key": "phase",
+      "title": {
+        "de": "Warum fehlt manchmal ein Stück Mond?",
+        "en": "Why does part of the Moon seem missing?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Warum sehen wir eine Sichel, obwohl der Mond rund bleibt? Die Sonne beleuchtet normalerweise eine Hälfte der Mondkugel. Während der Mond die Erde umkreist, sehen wir unterschiedlich viel von dieser beleuchteten Hälfte. Diese wechselnden Ansichten heißen Mondphasen. Der dunkle Teil ist nicht verschwunden. Meist liegt er auch nicht im Schatten der Erde.",
+            "en": "Why do we see a crescent although the Moon remains round? The Sun normally illuminates half the lunar globe. As the Moon orbits Earth, we see different amounts of that illuminated half. These changing views are lunar phases. The dark part has not disappeared. Usually, it is not in Earth's shadow either."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Bei Vollmond sehen wir die beleuchtete Seite nahezu vollständig, bei Neumond überwiegend die unbeleuchtete. Dazwischen liegen Sichel- und Halbmondansichten. Ein Halbmond bedeutet also nicht, dass die Sonne nur die halbe sichtbare Kugelhälfte erreicht, weil etwas davorsteht. Es ist eine Frage des Blickwinkels. Vom Neumond bis zum nächsten vergehen ungefähr 29,5 Tage.",
+            "en": "At full Moon we see almost the entire illuminated side; at new Moon we mostly face the unlit side. Crescent and half-Moon views lie between. A half Moon does not mean something blocks sunlight from part of the visible face. It is a matter of viewing angle. About 29.5 days pass from one new Moon to the next."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Zeichne Sonne, Erde und Mond von oben. Markiere zuerst die beleuchtete Mondhälfte und dann unseren Blick.",
+            "en": "Draw Sun, Earth and Moon from above. First mark the Moon's illuminated half, then our viewing direction."
+          }
+        }
+      ]
+    },
+    {
+      "key": "bahn",
+      "title": {
+        "de": "Warum gibt es nicht jeden Monat eine Finsternis?",
+        "en": "Why is there not an eclipse every month?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Bei Vollmond steht die Erde ungefähr zwischen Sonne und Mond. Warum wird der Mond nicht jedes Mal dunkel? Seine Bahn ist gegenüber der Erdbahnebene etwas geneigt. Meist zieht er oberhalb oder unterhalb des Erdschattens vorbei. Nur bei passender Ausrichtung kann eine Mondfinsternis entstehen. Mondphase und Finsternis sind deshalb verschiedene Vorgänge.",
+            "en": "At full Moon, Earth lies roughly between Sun and Moon. Why does the Moon not go dark every time? Its orbit is slightly tilted relative to Earth's orbital plane. Usually it passes above or below Earth's shadow. Only suitable alignment produces a lunar eclipse. A phase and an eclipse are therefore different events."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Ein Modell aus einer beleuchteten Kugel und einer kleinen Betrachtungskamera muss auch diese Neigung zeigen, wenn es Finsternisse erklären soll. Eine flache Zeichnung kann sie verstecken. Ein Modell darf vereinfacht sein, doch du solltest sagen, was fehlt. Verwende Zeichnungen oder eine fertige Simulation; direktes Betrachten der Sonne ist kein geeigneter Modellversuch. Die tägliche Sichtbarkeit des Mondes hängt außerdem von Phase und Uhrzeit ab.",
+            "en": "A model using an illuminated sphere and a small viewing camera must include this tilt to explain eclipses. A flat diagram can hide it. A model may be simplified, but you should identify what it leaves out. Use drawings or a ready-made simulation; looking directly at the Sun is not a suitable experiment. The Moon's daily visibility also depends on phase and time."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Welche zusätzliche Information braucht eine flache Vollmondzeichnung, damit sie nicht jeden Vollmond als Finsternis vorhersagt?",
+            "en": "What extra information does a flat full-Moon diagram need to avoid predicting an eclipse at every full Moon?"
+          }
+        }
+      ]
+    },
+    {
+      "key": "gezeiten",
+      "title": {
+        "de": "Warum bewegt der Mond das Meer?",
+        "en": "Why does the Moon affect the sea?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Warum steigt und fällt Wasser an vielen Küsten regelmäßig? Die Anziehung des Mondes wirkt nicht überall auf der Erde gleich stark. Die mondnahe Seite wird stärker angezogen als der Erdmittelpunkt, die ferne Seite schwächer. Diese Unterschiede verformen das System aus Erde und Wasser. Sie tragen zu den Gezeiten bei: dem regelmäßigen Wechsel von Ebbe und Flut.",
+            "en": "Why does water rise and fall regularly along many coasts? The Moon's gravitational pull is not equally strong everywhere on Earth. It pulls the near side more strongly than Earth's centre, and the far side less strongly. These differences deform the Earth-and-water system. They contribute to tides: the regular rise and fall of sea level."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Ein vereinfachtes Modell zeigt zwei gegenüberliegende Wasserwölbungen. Es erklärt nicht jede Küste genau. Kontinente, Meerestiefe und die Bewegung des Wassers verändern Höhe und Zeitpunkt. Deshalb steht der Mond nicht automatisch genau bei Hochwasser über dir. Gezeiten sind auch nicht einfach eine Wasserwand, die einmal täglich um die Erde läuft. Für einen Strandort braucht man örtliche Vorhersagen.",
+            "en": "A simplified model shows two opposite water bulges. It does not describe every coast exactly. Continents, ocean depth and moving water change heights and timing. The Moon is therefore not automatically directly overhead at high tide. Tides are not simply a wall of water circling Earth once daily. A beach location needs local predictions."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Warum kannst du aus einer Mondzeichnung allein nicht die sichere Uhrzeit für einen Weg durchs Watt ablesen?",
+            "en": "Why can a Moon diagram alone not tell you a safe time to cross tidal flats?"
+          }
+        }
+      ]
+    },
+    {
+      "key": "sonne",
+      "title": {
+        "de": "Was hat Springflut mit Frühling zu tun?",
+        "en": "What do spring tides have to do with spring?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Warum sind die Unterschiede zwischen Hoch- und Niedrigwasser manchmal größer? Auch die Sonne erzeugt Gezeitenkräfte. Bei Neu- und Vollmond verstärken sich ihre Wirkungen mit denen des Mondes besonders. Man spricht von Springtiden. Der Name meint nicht die Jahreszeit Frühling. Bei Halbmond wirken die Beiträge teilweise gegeneinander; dann entstehen Nipptiden mit meist geringerem Unterschied.",
+            "en": "Why is the difference between high and low water sometimes larger? The Sun also produces tidal forces. Around new and full Moon, their effects reinforce those of the Moon particularly strongly. These are spring tides. The name does not refer to the season. Around half Moon, the contributions partly oppose one another, producing neap tides with usually smaller differences."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Der Tidenhub ist der Höhenunterschied zwischen Hoch- und Niedrigwasser. Eine Springtide ist nicht automatisch eine Sturmflut. Wind und Luftdruck können den Wasserstand zusätzlich verändern. Darum verbindet eine gute Vorhersage mehrere Einflüsse. Mondphasen helfen beim Verständnis des Rhythmus, ersetzen aber keine örtlichen Warnungen. Der Blick zum Himmel und eine Gezeitentabelle beantworten unterschiedliche Fragen.",
+            "en": "Tidal range is the height difference between high and low water. A spring tide is not automatically a storm surge. Wind and air pressure can additionally change sea level. A good forecast therefore combines several influences. Moon phases help explain the rhythm but do not replace local warnings. Looking at the sky and consulting a tide table answer different questions."
+          }
+        },
+        {
+          "kind": "table",
+          "head": [
+            {
+              "de": "Begriff",
+              "en": "Term"
+            },
+            {
+              "de": "Bedeutung",
+              "en": "Meaning"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "de": "Mondphase",
+                "en": "Moon phase"
+              },
+              {
+                "de": "Blick auf beleuchteten Anteil",
+                "en": "View of illuminated fraction"
+              }
+            ],
+            [
+              {
+                "de": "Tidenhub",
+                "en": "Tidal range"
+              },
+              {
+                "de": "Höhenunterschied des Wassers",
+                "en": "Difference in water height"
+              }
+            ],
+            [
+              {
+                "de": "Sturmflut",
+                "en": "Storm surge"
+              },
+              {
+                "de": "Zusätzlicher wetterbedingter Anstieg",
+                "en": "Additional weather-driven rise"
+              }
+            ]
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Vergleiche Springtide und Sturmflut. Warum sollte eine Strand-Infotafel beide Begriffe auseinanderhalten?",
+            "en": "Compare a spring tide with a storm surge. Why should a beach information board distinguish them?"
+          }
+        },
+        {
+          "kind": "sources",
+          "items": [
+            {
+              "label": {
+                "de": "NASA: Moon phases",
+                "en": "NASA: Moon phases"
+              },
+              "url": "https://science.nasa.gov/moon/moon-phases/"
+            },
+            {
+              "label": {
+                "de": "NASA: Tides",
+                "en": "NASA: Tides"
+              },
+              "url": "https://science.nasa.gov/moon/tides/"
+            },
+            {
+              "label": {
+                "de": "NOAA: Moon and high tide",
+                "en": "NOAA: Moon and high tide"
+              },
+              "url": "https://oceanservice.noaa.gov/facts/moon-tide.html"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "kind": "cloze",
+      "title": {
+        "de": "1. Lückentext",
+        "en": "1. Fill in the blanks"
+      },
+      "intro": {
+        "de": "Ergänze Begriffe aus dem Pfad.",
+        "en": "Complete using terms from the path."
+      },
+      "text": {
+        "de": "Die wechselnden Mondansichten heißen ___. Beleuchtet wird der Mond von der ___. Für unsere Ansicht zählt der ___. Die Mondbahn besitzt eine ___. Ein Durchgang durch den Erdschatten verursacht eine ___. Unterschiede der Anziehung erzeugen ___. Der Höhenunterschied des Wassers heißt ___. Bei Neu- und Vollmond entstehen besonders ausgeprägte ___.",
+        "en": "The changing views of the Moon are its ___. The Moon is illuminated by the ___. Our view depends on the viewing ___. The lunar orbit has a ___. A passage through Earth's shadow causes a lunar ___. Differences in gravitational pull produce ___. The height difference between high and low water is tidal ___. New and full Moon favour spring ___."
+      }
+    },
+    {
+      "kind": "compare",
+      "title": {
+        "de": "2. Vergleichen und erklären",
+        "en": "2. Compare and explain"
+      },
+      "intro": {
+        "de": "Begründe in wenigen Sätzen.",
+        "en": "Explain your reasoning in a few sentences."
+      },
+      "text": {
+        "de": "Vergleiche Halbmond und Mondfinsternis. Woher kommt jeweils der dunkle Teil im Bild, und welche Rolle spielt der Erdschatten?",
+        "en": "Compare a half Moon with a lunar eclipse. What causes the dark part in each image, and what role does Earth's shadow play?"
+      }
+    },
+    {
+      "kind": "reflect",
+      "title": {
+        "de": "3. Deine Alltagsidee",
+        "en": "3. Your everyday idea"
+      },
+      "intro": {
+        "de": "Entwickle und begründe deine Idee.",
+        "en": "Develop and explain your idea."
+      },
+      "text": {
+        "de": "Plane zwei verständliche Sätze für eine Strandtafel: einer erklärt den Mondrhythmus, einer seine Grenze für sichere Ausflüge.",
+        "en": "Plan two clear sentences for a beach notice: one explains the lunar rhythm, the other its limits for planning safe outings."
+      }
+    }
+  ]
+}

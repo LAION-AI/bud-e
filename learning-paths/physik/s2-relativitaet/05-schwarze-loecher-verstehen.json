@@ -1,0 +1,271 @@
+{
+  "key": "phys2-schwarze-loecher-verstehen",
+  "title": {
+    "de": "Was wäre an einem Schwarzen Loch wirklich seltsam?",
+    "en": "What would really be strange about a black hole?"
+  },
+  "summary": {
+    "de": "Kein kosmischer Staubsauger: Entdecke Horizonte, verschiedene Fallperspektiven und die Beobachtungen hinter den berühmten Bildern.",
+    "en": "Not a cosmic vacuum cleaner: explore horizons, different falling viewpoints and evidence behind the famous images."
+  },
+  "icon": "⚫",
+  "accent": "indigo",
+  "minutes": 18,
+  "screens": [
+    {
+      "key": "kein-staubsauger",
+      "title": {
+        "de": "Gleiche Masse, andere Nähe",
+        "en": "Same mass, different close-up"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Würde ein Schwarzes Loch anstelle der Sonne sofort alle Planeten verschlucken? Ersetze die Sonne nur im Gedankenexperiment durch ein Schwarzes Loch gleicher Masse. In großer Entfernung bliebe seine gravitative Wirkung nahezu dieselbe; die Erde würde nicht plötzlich hineingesaugt. Licht und Wärme fehlten allerdings. Die echte Sonne kann wegen ihrer geringen Masse nicht einfach zum stellaren Schwarzen Loch werden. „Schwarz“ bedeutet also nicht „zieht aus jeder Entfernung stärker als alles andere“.",
+            "en": "Would a black hole replacing the Sun immediately swallow every planet? Replace the Sun only in a thought experiment with a black hole of equal mass. Far away, its gravitational effect would remain nearly the same; Earth would not suddenly be sucked in. Light and warmth would be missing, however. The real Sun cannot simply become a stellar black hole because its mass is too small. “Black” does not mean “attracts more strongly than everything else at any distance”."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Das Besondere ist die extreme Konzentration von Masse und die dadurch mögliche Raumzeitgeometrie. Bei einem einfachen nichtrotierenden Schwarzen Loch markiert der Schwarzschildradius rₛ = 2GM/c² die Horizontgröße. G ist die Gravitationskonstante, M die Masse und c die Lichtgeschwindigkeit. Mehr Masse bedeutet einen größeren Horizont. Der Horizont ist keine feste Kugelschale, gegen die man stößt. Außerhalb sind geeignete Umlaufbahnen möglich. Ob etwas hineinfällt, hängt auch von seiner Bewegung ab; bloße Nähe ist keine vollständige Bahnbeschreibung.",
+            "en": "What matters is the extreme concentration of mass and the resulting spacetime geometry. For a simple nonrotating black hole, the Schwarzschild radius rₛ = 2GM/c² gives horizon size. G is the gravitational constant, M mass and c light speed. More mass means a larger horizon. The horizon is not a solid shell to hit. Suitable orbits exist outside it. Whether something falls in also depends on motion; proximity alone does not fully describe a trajectory."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "title": {
+            "de": "Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Korrigiere die Schlagzeile „Schwarzes Loch saugt alles auf“. Welche zwei Informationen außer dem Namen brauchst du für eine Bahnvorhersage?",
+            "en": "Correct the headline “Black hole sucks everything in”. What two details besides the object’s name are needed to predict an orbit?"
+          }
+        }
+      ]
+    },
+    {
+      "key": "grenze",
+      "title": {
+        "de": "Eine Grenze für zukünftige Nachrichten",
+        "en": "A boundary for future messages"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Was würde eine Lampe zeigen, die in ein Schwarzes Loch fällt? Ein Ereignishorizont trennt Bereiche danach, ob zukünftige Lichtsignale noch weit entfernte Beobachter erreichen können. Innerhalb des Horizonts ist das nicht mehr möglich. Das Licht wird dabei nicht örtlich langsamer als c. Die möglichen zukünftigen Wege durch die Raumzeit führen nicht zurück in die ferne Außenwelt. Ein stärkerer Raketenmotor hebt diese Grenze nicht auf.",
+            "en": "What would a lamp show as it fell into a black hole? An event horizon separates regions according to whether future light signals can still reach distant observers. Inside, they cannot. Light does not locally slow below c. The possible future paths through spacetime do not lead back to the distant outside. A more powerful rocket engine does not remove that boundary."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Die fallende Uhr kann den Horizont nach endlicher Eigenzeit überqueren. Bei einem ausreichend großen Schwarzen Loch müssen dort nicht sofort gewaltige Gezeiten auftreten. Ein ferner Beobachter erhält jedoch zunehmend verzögerte und zu längeren Wellenlängen verschobene Signale aus der Annäherung. Das Bild wird schwächer und verschwindet praktisch, statt als gut sichtbare Person ewig eingefroren zu bleiben. Vom Übertritt selbst kommt kein späteres Bestätigungssignal nach außen. Die beiden Beschreibungen widersprechen sich nicht: Sie beantworten unterschiedliche Fragen nach örtlichem Erleben und nach ankommender Information.",
+            "en": "The falling clock can cross the horizon after finite proper time. At a sufficiently large black hole, enormous tidal effects need not occur right at that boundary. A distant observer instead receives increasingly delayed, redshifted signals from the approach. The image fades from practical detection rather than remaining a clearly visible person frozen forever. No later confirmation of crossing reaches outside. The descriptions do not conflict: one concerns local experience and the other arriving information."
+          }
+        },
+        {
+          "kind": "table",
+          "head": [
+            {
+              "de": "Perspektive",
+              "en": "Viewpoint"
+            },
+            {
+              "de": "Aussage",
+              "en": "Statement"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "de": "Fallende Uhr",
+                "en": "Falling clock"
+              },
+              {
+                "de": "Übertritt in endlicher Eigenzeit",
+                "en": "Crossing in finite proper time"
+              }
+            ],
+            [
+              {
+                "de": "Ferner Empfang",
+                "en": "Distant reception"
+              },
+              {
+                "de": "Signale verzögern sich und verblassen",
+                "en": "Signals grow delayed and fade"
+              }
+            ]
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "title": {
+            "de": "Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Formuliere zwei Bildunterschriften zum selben Fall: eine für die mitfallende Uhr, eine für den fernen Empfang. Was darf keine davon behaupten?",
+            "en": "Write two captions for the same fall: one for the falling clock, one for distant reception. What should neither claim?"
+          }
+        }
+      ]
+    },
+    {
+      "key": "umgebung",
+      "title": {
+        "de": "Warum leuchtet die Umgebung eines dunklen Objekts?",
+        "en": "Why can the surroundings of a dark object shine?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Wie kann ein Schwarzes Loch auf Bildern von einem hellen Ring umgeben sein? Gas außerhalb des Horizonts kann eine Akkretionsscheibe bilden: eine kreisende Ansammlung von Material, das nach innen wandert. Reibungsähnliche Vorgänge und andere Wechselwirkungen erhitzen es stark. Die Strahlung kommt aus dieser Umgebung, nicht als entkommendes Licht aus dem Inneren. Lichtablenkung verändert zusätzlich das Erscheinungsbild. Der dunkle Bereich im Bild ist daher nicht einfach eine gewöhnliche Fotografie einer schwarzen festen Oberfläche.",
+            "en": "How can a black hole appear surrounded by a bright ring? Gas outside the horizon can form an accretion disc: orbiting material gradually moving inward. Friction-like processes and other interactions heat it strongly. Radiation comes from these surroundings, not from light escaping the interior. Light bending further changes its appearance. The dark region is therefore not simply an ordinary photograph of a solid black surface."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Gezeiten entstehen, weil verschiedene Teile eines Körpers unterschiedliche Fallbeschleunigungen erfahren. Sie können einen Körper längs strecken und quer zusammendrücken; dafür gibt es den anschaulichen Namen Spaghettifizierung. Ihre Stärke am Horizont hängt stark von der Masse ab: Bei größeren Schwarzen Löchern können sie dort kleiner sein als bei kleineren. Eine unbelegte Vorstellung solltest du davon trennen: Die klassische Theorie sagt im Inneren eine Singularität voraus, einen Bereich, in dem ihre Beschreibung an Grenzen gerät. Das ist kein beobachtetes Foto eines tatsächlich unendlich dichten Punktes.",
+            "en": "Tides arise because different parts of a body experience different falling accelerations. They can stretch it lengthwise and squeeze it sideways, giving the vivid name spaghettification. Their strength at the horizon strongly depends on mass: larger black holes can have weaker horizon tides than smaller ones. Keep another idea separate: classical theory predicts an interior singularity, where its description reaches its limits. This is not an observed picture of an actually infinitely dense point."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "title": {
+            "de": "Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Warum muss „größeres Schwarzes Loch“ nicht „stärkere Gezeiten am Horizont“ bedeuten? Welche Grenze hat das beliebte Nudelbild?",
+            "en": "Why need “larger black hole” not mean “stronger tides at the horizon”? What limit does the noodle illustration have?"
+          }
+        }
+      ]
+    },
+    {
+      "key": "belege",
+      "title": {
+        "de": "Mehrere Spuren ergeben ein starkes Bild",
+        "en": "Several clues build strong evidence"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Warum nehmen Forschende Schwarze Löcher ernst, obwohl kein Licht aus ihrem Inneren kommt? Entscheidend sind mehrere Beobachtungen. Sterne umkreisen unsichtbare, sehr kompakte Massen. Heißes Gas sendet charakteristische Strahlung aus. Das Event Horizon Telescope verbindet Radioteleskope zu einem gemeinsam auswertenden Netz und bildet die nahe Umgebung einiger sehr massereicher Schwarzer Löcher ab. Die veröffentlichten Ringbilder entstehen aus Messdaten und Rekonstruktion, nicht aus einem gewöhnlichen Handyfoto.",
+            "en": "Why do researchers take black holes seriously when no light emerges from inside? Several observations matter. Stars orbit unseen, very compact masses. Hot gas emits characteristic radiation. The Event Horizon Telescope combines radio telescopes into a jointly analysed network, imaging the close surroundings of some very massive black holes. Published ring images are reconstructed from measurements, not ordinary phone photographs."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Zusätzlich messen LIGO und andere Detektoren Gravitationswellen: wandernde Veränderungen der Raumzeit, deren Signalformen zu verschmelzenden kompakten Objekten passen. Zusammen sind diese Befunde starke Evidenz für Schwarze Löcher. Sie bestätigen nicht automatisch jede Behauptung über deren Inneres. Hawking-Strahlung ist etwa eine theoretische Vorhersage aus Quantenphysik und Gravitation; bei astrophysikalischen Schwarzen Löchern wurde sie bislang nicht direkt nachgewiesen. Gute Neugier fragt deshalb beides: Was tragen die Daten, und was bleibt eine weiterführende Theorie?",
+            "en": "LIGO and other detectors also measure gravitational waves: travelling spacetime changes with signal shapes matching merging compact objects. Together these findings provide strong evidence for black holes. They do not automatically confirm every claim about the interior. Hawking radiation, for example, is a theoretical prediction combining quantum physics and gravity; it has not been directly detected from astrophysical black holes. Good curiosity therefore asks both what the data support and what remains a further theoretical claim."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "title": {
+            "de": "Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Wähle zwei verschiedene Beobachtungsspuren. Warum ist ihre Übereinstimmung überzeugender als ein einzelnes spektakuläres Bild?",
+            "en": "Choose two different observational clues. Why is their agreement more convincing than one spectacular image?"
+          }
+        },
+        {
+          "kind": "sources",
+          "items": [
+            {
+              "label": {
+                "de": "NASA: Aufbau Schwarzer Löcher",
+                "en": "NASA: anatomy of black holes"
+              },
+              "url": "https://science.nasa.gov/universe/black-holes/anatomy/"
+            },
+            {
+              "label": {
+                "de": "NASA: Simulation einer Horizontüberquerung",
+                "en": "NASA: simulating horizon crossing"
+              },
+              "url": "https://science.nasa.gov/universe/black-holes/new-nasa-black-hole-visualization-takes-viewers-beyond-the-brink/"
+            },
+            {
+              "label": {
+                "de": "NASA: Das Unsichtbare beobachten",
+                "en": "NASA: seeing the invisible"
+              },
+              "url": "https://science.nasa.gov/universe/stories/quick-reads/black-holes-seeing-the-invisible/"
+            },
+            {
+              "label": {
+                "de": "LIGO/Caltech: Gravitationswellen",
+                "en": "LIGO/Caltech: gravitational waves"
+              },
+              "url": "https://www.ligo.caltech.edu/page/what-are-gw"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "kind": "cloze",
+      "title": {
+        "de": "1. Lückentext",
+        "en": "1. Fill in the blanks"
+      },
+      "intro": {
+        "de": "Ergänze acht Begriffe aus dem Gelesenen.",
+        "en": "Complete eight terms from the reading."
+      },
+      "text": {
+        "de": "Die Fernwirkung hängt wesentlich von der ___ ab. Die Grenze ohne spätere Außenkommunikation heißt ___. Ihre Größe beschreibt im einfachen Modell der ___. Die fallende Uhr misst endliche ___. Leuchtendes Gas kann eine ___ bilden. Unterschiedliche Fallbeschleunigungen erzeugen ___. Die Theorie erreicht bei einer ___ ihre Grenze. Verschmelzungen können ___ aussenden.",
+        "en": "The distant influence depends strongly on ___. The boundary preventing later outside communication is the event ___. In a simple model its size is the Schwarzschild ___. A falling clock measures finite ___. Glowing gas can form an accretion ___. Differences in falling acceleration produce ___. Classical theory reaches its limit at a ___. Mergers can emit gravitational ___."
+      }
+    },
+    {
+      "kind": "compare",
+      "title": {
+        "de": "2. Erklären und vergleichen",
+        "en": "2. Explain and compare"
+      },
+      "intro": {
+        "de": "Begründe in drei bis vier Sätzen. Du brauchst nichts auszurechnen.",
+        "en": "Explain in three or four sentences. No calculation is needed."
+      },
+      "text": {
+        "de": "Vergleiche den Horizontübertritt aus Sicht einer mitfallenden Uhr mit den Signalen, die weit entfernt ankommen. Warum ist „für immer sichtbar eingefroren“ irreführend? Erkläre außerdem, warum ein heller Ring nicht aus dem Inneren leuchten muss.",
+        "en": "Compare horizon crossing on a falling clock with signals received far away. Why is “visibly frozen forever” misleading? Also explain why a bright ring need not shine from inside."
+      }
+    },
+    {
+      "kind": "reflect",
+      "title": {
+        "de": "3. Deine Idee",
+        "en": "3. Your idea"
+      },
+      "intro": {
+        "de": "Entwickle eine eigene begründete Idee in drei bis vier Sätzen.",
+        "en": "Develop your own reasoned idea in three or four sentences."
+      },
+      "text": {
+        "de": "Du entwirfst das Titelbild eines seriösen Videos über Schwarze Löcher. Wähle eine Beobachtung und eine spannende offene Frage. Begründe, wie du beides deutlich unterscheidest, ohne einen kosmischen Staubsauger oder ein bewiesenes Portal zu zeigen.",
+        "en": "Design the cover of a reliable video about black holes. Choose one observation and one exciting open question. Explain how you distinguish them without depicting a cosmic vacuum cleaner or a proven portal."
+      }
+    }
+  ]
+}

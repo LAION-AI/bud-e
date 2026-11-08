@@ -1,0 +1,264 @@
+{
+  "key": "phys2-gravitation-veraendert-zeit",
+  "title": {
+    "de": "Warum tickt eine Uhr oben anders als unten?",
+    "en": "Why does a clock tick differently higher up?"
+  },
+  "summary": {
+    "de": "Vom gedachten Aufzug zur Satellitennavigation: Gravitation verändert nicht nur Flugbahnen, sondern auch Uhrenvergleiche.",
+    "en": "From an imagined elevator to satellite navigation: gravity changes clock comparisons as well as trajectories."
+  },
+  "icon": "🛰️",
+  "accent": "teal",
+  "minutes": 18,
+  "screens": [
+    {
+      "key": "aufzug",
+      "title": {
+        "de": "Schwerelos ist nicht ohne Gravitation",
+        "en": "Weightless does not mean without gravity"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Warum schweben Dinge in einer Raumstation, obwohl die Erde sie anzieht? Station und Inhalt fallen nahezu gemeinsam. Im kleinen mitfallenden Raum fehlt der gewohnte Druck des Bodens. Ein losgelassener Stift bleibt zunächst neben dir. Einstein nahm solche Gedanken ernst: In einem ausreichend kleinen frei fallenden Labor lassen sich die unmittelbaren Wirkungen eines Gravitationsfeldes näherungsweise beseitigen. Das heißt lokales Äquivalenzprinzip. „Lokal“ bedeutet hier: nur für einen kleinen Raumbereich und eine kurze Beobachtungsdauer.",
+            "en": "Why do objects float in a space station although Earth attracts them? The station and its contents fall almost together. In the small falling room, the floor’s familiar pressure is absent. A released pen initially remains beside you. Einstein took such ideas seriously: within a sufficiently small freely falling laboratory, immediate gravitational effects can approximately disappear. This is the local equivalence principle. “Local” means a small region of space and a short observation interval."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Umgekehrt kann eine beschleunigte Rakete im leeren Raum einen ähnlichen Bodendruck erzeugen wie Stehen auf der Erde. Das heißt nicht, Gravitation sei überall bloß ein Trick der Bewegung. Über größere Entfernungen unterscheiden sich Fallrichtungen und Fallbeschleunigungen. Zwei Körper können dadurch aufeinander zu oder voneinander weg fallen. Solche Unterschiede heißen Gezeitenwirkungen. Sie sind ein Hinweis darauf, warum ein einziges frei fallendes Bezugssystem nicht die gesamte Umgebung von Gravitation befreien kann. Das Aufzugsbild ist ein Gedankenexperiment, keine Aussage über einen absoluten Stillstand.",
+            "en": "Conversely, an accelerating rocket in empty space can produce floor pressure similar to standing on Earth. This does not make gravity everywhere merely a trick of motion. Across larger distances, falling directions and accelerations differ. Two objects can therefore fall towards or away from each other. These differences are tidal effects. They help explain why one freely falling frame cannot remove gravity throughout an entire region. The elevator picture is a thought experiment, not a claim about absolute rest."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "title": {
+            "de": "Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Vergleiche Bodendruck und Gezeitenwirkung. Was kann ein kleines frei fallendes Labor nahezu loswerden, was zeigt sich bei größerem Abstand?",
+            "en": "Compare floor pressure and tidal effects. What can a small falling laboratory nearly remove, and what appears across greater distances?"
+          }
+        }
+      ]
+    },
+    {
+      "key": "geometrie",
+      "title": {
+        "de": "Geradeaus kann gekrümmt aussehen",
+        "en": "Straight ahead can look curved"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Warum folgt Licht in der Nähe einer großen Masse nicht der vertrauten geraden Linie einer Zeichnung? Die allgemeine Relativitätstheorie beschreibt Gravitation durch die Geometrie der Raumzeit. Raumzeit verbindet Orts- und Zeitangaben zu einer gemeinsamen Beschreibung von Ereignissen. Materie und Energie beeinflussen diese Geometrie. Frei fallende Körper und Licht folgen darin geeigneten natürlichen Bahnen, sogenannten Geodäten. Eine Geodäte ist die Verallgemeinerung eines geraden Weges; sie muss auf einer gewöhnlichen Karte nicht gerade aussehen.",
+            "en": "Why does light near a large mass not follow the familiar straight line in a drawing? General relativity describes gravity through spacetime geometry. Spacetime combines position and time into one description of events. Matter and energy influence this geometry. Freely falling objects and light follow suitable natural paths called geodesics. A geodesic generalises a straight path; it need not appear straight on an ordinary map."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Eine schwere Kugel auf einem Gummituch ist dafür nur ein begrenztes Bild. Sie benötigt selbst Schwerkraft nach unten und zeigt die Zeit nicht. Raumzeitkrümmung ist keine Delle in einer unsichtbaren materiellen Folie. Überprüfbar wird die Idee an Messungen: Lichtablenkung kann entfernte Objekte mehrfach oder verzerrt erscheinen lassen. Diesen Effekt nennt man Gravitationslinsenwirkung. Gezeiten zwischen benachbarten Fallwegen gehören ebenfalls zur Krümmung. In schwachen Feldern und bei kleinen Geschwindigkeiten liefert Newtons Kraftbeschreibung weiterhin eine sehr gute Näherung.",
+            "en": "A heavy ball on a rubber sheet is only a limited illustration. It requires downward gravity itself and leaves time out. Spacetime curvature is not a dent in an invisible material fabric. Measurements test the idea: bent light can make distant objects appear distorted or multiple. This is gravitational lensing. Tidal effects between neighbouring falling paths also reflect curvature. In weak fields at low speeds, Newton’s force description remains a very good approximation."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "title": {
+            "de": "Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Welche zwei Grenzen würdest du neben ein Gummituchmodell schreiben? Nenne außerdem eine wirkliche Messung, die über das Modellbild hinausgeht.",
+            "en": "What two limitations would you label beside a rubber-sheet model? Also name a real measurement that goes beyond the illustration."
+          }
+        }
+      ]
+    },
+    {
+      "key": "hoehenvergleich",
+      "title": {
+        "de": "Ein winziger Höhenunterschied kann zählen",
+        "en": "A tiny height difference can matter"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Würden zwei perfekte Uhren auf verschiedenen Stockwerken dauerhaft gleich gehen? Beim Vergleich ruhender Uhren nahe der Erde tickt die höher gelegene etwas schneller. Die tiefer gelegene befindet sich an einem niedrigeren Gravitationspotenzial. Dieses Potenzial beschreibt vereinfacht eine gravitative Energielage pro Masse, ähnlich einer Höhenkarte. Der Effekt heißt gravitative Zeitdilatation. Es geht nicht darum, dass Zahnräder stärker belastet werden: Auch Atomuhren ohne solche Uhrwerke zeigen ihn.",
+            "en": "Would two perfect clocks on different floors keep agreeing indefinitely? Comparing clocks at rest near Earth, the higher one ticks slightly faster. The lower clock is at lower gravitational potential. This potential roughly describes gravitational energy per mass, like a height map. The effect is gravitational time dilation. It is not about extra strain on gears: atomic clocks without such mechanisms show it too."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Für kleine Höhenunterschiede Δh gilt nahe der Erdoberfläche ungefähr: relative Gangänderung = gΔh/c². g ist die örtliche Fallbeschleunigung, c die Lichtgeschwindigkeit. Die Formel erklärt, warum der Alltagseffekt winzig ist und warum empfindliche Uhren sogar Höhenunterschiede messen können. 2022 berichtete JILA über einen Uhrenvergleich innerhalb einer Atomwolke mit ungefähr einem Millimeter Höhenunterschied. Die Uhren reagieren nicht einfach auf die Größe einer Kraft am Ort: Entscheidend ist beim ruhenden Vergleich der Unterschied des Gravitationspotenzials. Bewegung muss, wenn vorhanden, zusätzlich berücksichtigt werden.",
+            "en": "For small height differences Δh near Earth’s surface, approximately: fractional rate change = gΔh/c². Here g is local free-fall acceleration and c is light speed. This explains why everyday differences are tiny and why sensitive clocks can measure height differences. In 2022 JILA reported comparison within an atomic cloud across roughly a millimetre of height. Clocks do not simply respond to the size of a local force: for stationary comparison, the gravitational-potential difference matters. Motion, where present, must also be included."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "title": {
+            "de": "Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Wie könnte eine präzise Uhr eine Höhenmessung unterstützen? Erkläre, warum „oben schneller“ nur mit passenden Vergleichsbedingungen eine brauchbare Aussage ist.",
+            "en": "How could a precise clock help measure height? Explain why “faster higher up” needs appropriate comparison conditions."
+          }
+        }
+      ]
+    },
+    {
+      "key": "navigation",
+      "title": {
+        "de": "Dein Standort hängt an genauen Zeiten",
+        "en": "Your position depends on precise time"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Wie wird aus Zeitmessung ein Punkt auf deiner Navigationskarte? Satelliten senden Signale mit Zeit- und Bahninformationsdaten. Aus der Laufzeit lässt sich eine Entfernung erschließen. Mehrere Satelliten erlauben es, den Standort und den Fehler der Empfängeruhr gemeinsam zu bestimmen. Schon kleine Zeitfehler verändern die berechneten Entfernungen. Deshalb reicht es nicht, sehr gute Atomuhren einzubauen und sie dann ohne gemeinsames Zeitmodell laufen zu lassen.",
+            "en": "How does timing turn into a point on your navigation map? Satellites transmit signals containing time and orbital information. Travel time allows distance to be inferred. Several satellites let the receiver determine both position and its own clock error. Even small timing errors alter inferred distances. Installing excellent atomic clocks is therefore insufficient without a shared model for comparing their time."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Bei GPS wirken zwei relativistische Beiträge gegeneinander. Gegenüber einer passenden erdbezogenen Zeitbeschreibung verlangsamt die Bewegung den Satellitenuhrgang; das höhere Gravitationspotenzial beschleunigt ihn. Für typische GPS-Bahnen überwiegt der zweite Beitrag. Beide werden in Konstruktion und Auswertung berücksichtigt. Zusätzlich gibt es Signalstörungen, etwa durch die Atmosphäre oder Reflexionen an Gebäuden. Nicht jeder falsche Standort ist daher ein „Einstein-Fehler“. Die hilfreiche Idee ist konkreter: Präzise Navigation muss Bewegung, Gravitation und reale Signalwege zusammen behandeln.",
+            "en": "Two relativistic contributions oppose each other in GPS. Relative to an appropriate Earth-centred time description, motion slows the satellite clock while higher gravitational potential speeds it up. For typical GPS orbits the latter dominates. Design and processing account for both. Signal disturbances, including atmospheric effects and building reflections, also matter. Not every wrong position is therefore an “Einstein error”. The useful idea is more specific: precise navigation combines motion, gravity and real signal paths."
+          }
+        },
+        {
+          "kind": "table",
+          "head": [
+            {
+              "de": "GPS-Uhrenbeitrag",
+              "en": "GPS clock contribution"
+            },
+            {
+              "de": "Richtung im Vergleich",
+              "en": "Direction of effect"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "de": "Bewegung",
+                "en": "Motion"
+              },
+              {
+                "de": "langsamer",
+                "en": "slower"
+              }
+            ],
+            [
+              {
+                "de": "Höheres Gravitationspotenzial",
+                "en": "Higher gravitational potential"
+              },
+              {
+                "de": "schneller",
+                "en": "faster"
+              }
+            ]
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "title": {
+            "de": "Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Du erklärst ein Navi-Problem. Welche Ursache betrifft den Uhrenvergleich, welche den Signalweg? Warum darfst du sie nicht verwechseln?",
+            "en": "Explain a navigation problem using one clock-comparison cause and one signal-path cause. Why should they not be confused?"
+          }
+        },
+        {
+          "kind": "sources",
+          "items": [
+            {
+              "label": {
+                "de": "Max-Planck-Institut: Aufzug und Äquivalenzprinzip",
+                "en": "Max Planck Institute: elevators and equivalence"
+              },
+              "url": "https://www.einstein-online.info/en/spotlight/equivalence_principle/"
+            },
+            {
+              "label": {
+                "de": "Max-Planck-Institut: Relativität und Satellitennavigation",
+                "en": "Max Planck Institute: relativity and satellite navigation"
+              },
+              "url": "https://www.einstein-online.info/en/spotlight/relativity-satellite-navigation/"
+            },
+            {
+              "label": {
+                "de": "NIST/JILA: Uhrenvergleich im Millimeterbereich",
+                "en": "NIST/JILA: clock comparison at millimetre scale"
+              },
+              "url": "https://www.nist.gov/news-events/news/2022/02/jila-atomic-clocks-measure-einsteins-general-relativity-millimeter-scale"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "kind": "cloze",
+      "title": {
+        "de": "1. Lückentext",
+        "en": "1. Fill in the blanks"
+      },
+      "intro": {
+        "de": "Ergänze acht Begriffe aus dem Gelesenen.",
+        "en": "Complete eight terms from the reading."
+      },
+      "text": {
+        "de": "Gemeinsames Fallen kann zu ___ führen. Die lokale Ähnlichkeit beschreibt das ___. Unterschiede benachbarter Fallbewegungen heißen ___. Orts- und Zeitangaben verbindet die ___. Natürliche freie Bahnen heißen ___. Die gravitative Energielage pro Masse beschreibt das ___. Höhenabhängige Uhrengänge zeigen gravitative ___. Ein Navigationssignal liefert über seine Laufzeit eine ___.",
+        "en": "Shared falling can produce ___. The local similarity is described by the equivalence ___. Differences between neighbouring falls are tidal ___. Position and time are combined in ___. Natural free paths are called ___. Gravitational energy per mass is described by ___. Height-dependent clock rates show gravitational time ___. A navigation signal’s travel time provides a ___."
+      }
+    },
+    {
+      "kind": "compare",
+      "title": {
+        "de": "2. Erklären und vergleichen",
+        "en": "2. Explain and compare"
+      },
+      "intro": {
+        "de": "Begründe in drei bis vier Sätzen. Du brauchst nichts auszurechnen.",
+        "en": "Explain in three or four sentences. No calculation is needed."
+      },
+      "text": {
+        "de": "Vergleiche bewegungsbedingte und gravitative Zeitdilatation bei einer GPS-Uhr. Warum können sie entgegengesetzt wirken? Erkläre außerdem, warum ein schwereloser Raum nicht automatisch frei von Gravitation ist.",
+        "en": "Compare motion-related and gravitational time dilation for a GPS clock. Why can their effects oppose each other? Also explain why a weightless room is not automatically free of gravity."
+      }
+    },
+    {
+      "kind": "reflect",
+      "title": {
+        "de": "3. Deine Idee",
+        "en": "3. Your idea"
+      },
+      "intro": {
+        "de": "Entwickle eine eigene begründete Idee in drei bis vier Sätzen.",
+        "en": "Develop your own reasoned idea in three or four sentences."
+      },
+      "text": {
+        "de": "Du gestaltest eine Alltagsausstellung „Einstein steckt im Navi“. Wähle eine anschauliche Station zu Bewegung oder Höhe. Begründe, was sie zeigen soll, und ergänze eine gewöhnliche technische Fehlerquelle, die nicht durch Relativität erklärt wird.",
+        "en": "Design an everyday exhibit, “Einstein inside your navigation”. Choose an accessible activity about motion or height. Explain what it should demonstrate and add an ordinary technical error not explained by relativity."
+      }
+    }
+  ]
+}
