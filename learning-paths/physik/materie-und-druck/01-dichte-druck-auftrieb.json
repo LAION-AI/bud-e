@@ -22,8 +22,8 @@
         {
           "kind": "lead",
           "text": {
-            "de": "Warum schwimmt ein großes Schiff, wenn ein kleiner Metallklotz sinkt? „Schwer sinkt“ kann deshalb keine brauchbare Regel sein. Entscheidend ist, wie viel Masse in welchem Volumen steckt. Die Dichte ist ρ = m / V. Ihre Einheit kann kg/m³ oder g/cm³ sein. Wasser hat unter üblichen Alltagsbedingungen ungefähr 1 g/cm³, also 1000 kg/m³.",
-            "en": "Why does a large ship float while a small metal block sinks? “Heavy things sink” cannot therefore be a useful rule. What matters is how much mass occupies a given volume. Density is ρ = m / V. It can be measured in kg/m³ or g/cm³. Under ordinary everyday conditions, water has a density of approximately 1 g/cm³, equivalent to 1000 kg/m³."
+            "de": "Warum schwimmt ein großes Schiff, während ein kleiner Metallklotz sinkt? Es kommt nicht nur auf die Masse an. Die Dichte sagt, wie viel Masse in einem bestimmten Volumen steckt. Volumen bedeutet Platzbedarf. Wir schreiben ρ = m / V: Masse geteilt durch Volumen. Der griechische Buchstabe ρ wird „Rho“ gesprochen. Bei Wasser sind es im Alltag ungefähr 1 Gramm pro Kubikzentimeter.",
+            "en": "Why does a large ship float while a small metal block sinks? Mass alone is not enough. Density tells us how much mass occupies a certain volume. Volume means the space something takes up. We write ρ = m / V: mass divided by volume. The Greek letter ρ is pronounced “rho”. For water under everyday conditions, density is about 1 gram per cubic centimetre."
           }
         },
         {

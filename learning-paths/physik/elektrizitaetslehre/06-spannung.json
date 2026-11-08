@@ -10,7 +10,7 @@
   },
   "icon": "⚡",
   "accent": "amber",
-  "minutes": 14,
+  "minutes": 12,
   "screens": [
     {
       "key": "antrieb",
@@ -29,8 +29,8 @@
         {
           "kind": "paragraph",
           "text": {
-            "de": "Spannung beschreibt, wie viel Energie beim Durchlaufen dieses Unterschieds pro Ladungsmenge übertragen werden kann. Sie ist nicht die Menge an vorhandenen Elektronen. Als Bild hilft ein Höhenunterschied: Ein Ball kann zwischen zwei verschiedenen Höhen Energie abgeben. Die Höhe allein ist dabei noch keine Bewegung. Ebenso kann zwischen offenen Batteriepolen Spannung bestehen, obwohl kein anhaltender Strom durch einen äußeren Kreis fließt. Die Batterie ist kein Behälter voller Strom. Sie stellt chemische Energie bereit; die beweglichen Ladungsträger sind im angeschlossenen Leiter bereits vorhanden.",
-            "en": "Voltage describes how much energy can be transferred per amount of charge when that difference is traversed. It is not the number of electrons present. A height difference provides an analogy: a ball can transfer energy while moving between two heights. Height alone is not motion. Similarly, voltage can exist between open battery terminals without sustained current through an external circuit. A battery is not a container full of current. It supplies chemical energy; mobile charge carriers are already present in the connected conductor."
+            "de": "Spannung sagt, wie viel Energie pro Ladungsmenge zwischen zwei Punkten übertragen werden kann. Denk an einen Ball auf einem Regal: Er kann beim Herunterfallen Energie abgeben, obwohl er gerade stillliegt. Ähnlich kann eine offene Batterie Spannung haben, ohne einen dauernden Strom zu liefern. Sie ist kein Behälter voller Strom. Sie stellt chemische Energie bereit. Die beweglichen Elektronen sind im angeschlossenen Draht bereits vorhanden.",
+            "en": "Voltage tells us how much energy per amount of charge can be transferred between two points. Think of a ball on a shelf: it can release energy by falling, although it is currently still. Similarly, an open battery can have voltage without supplying a sustained current. It is not a container full of current. It provides chemical energy. Mobile electrons already exist in the connected wire."
           }
         },
         {
@@ -64,8 +64,8 @@
         {
           "kind": "paragraph",
           "text": {
-            "de": "Im einfachen Modell eines Geräts an 3 V werden beim Transport von 1 C durch diesen Spannungsunterschied 3 J Energie übertragen. Das ist eine Aussage über Energie pro Ladung, nicht über die Geschwindigkeit von Elektronen. Beim Leuchten landet Energie im Licht und in der Erwärmung. Die Ladung selbst verschwindet nicht. Du kannst dir gleich große Lieferpakete vorstellen: Die Spannung entspricht dem Energieinhalt je Ladungspaket, die Stromstärke der Ladungsmenge pro Sekunde. Die Pakete sind nur ein vereinfachter Vergleich; Elektronen tragen keine sichtbaren Päckchen durch das Kabel.",
-            "en": "In a simple device model operating at 3 V, transporting 1 C across that voltage transfers 3 J of energy. This describes energy per charge, not the speed of electrons. In a lamp, energy becomes light and heating. The charge itself does not disappear. Imagine equal delivery packages: voltage corresponds to energy per package of charge, while current describes charge per second. These packages are only a simplified comparison; electrons do not carry visible parcels through a cable."
+            "de": "Bei 3 V können beim Transport von 1 C durch diesen Spannungsunterschied 3 J übertragen werden. Die Ladung verschwindet dabei nicht. In einer Lampe wird Energie zu Licht und Erwärmung. Stell dir gleich große Ladungspakete vor: Spannung beschreibt die Energie je Paket, Stromstärke die Pakete pro Sekunde. Das ist nur ein Vergleich. Elektronen tragen keine sichtbaren Päckchen, und Spannung ist nicht ihre Geschwindigkeit.",
+            "en": "At 3 V, transporting 1 C across that voltage can transfer 3 J. The charge does not disappear. In a lamp, energy becomes light and heating. Imagine equal packages of charge: voltage describes energy per package, while current describes packages per second. This is only a comparison. Electrons do not carry visible parcels, and voltage is not their speed."
           }
         },
         {
@@ -99,8 +99,8 @@
         {
           "kind": "paragraph",
           "text": {
-            "de": "Stromstärke und Spannung sind verschiedene Größen, aber nicht beliebig unabhängig. Bei einem festen ohmschen Widerstand und gleichbleibender Temperatur führt höhere Spannung zu größerer Stromstärke. Einen ohmschen Widerstand erkennst du später an diesem proportionalen Zusammenhang. Die Spannung macht Elektronen nicht einfach „hippeliger“ und ist nicht ihre Bewegungsenergie im Draht. Energie wird durch das elektromagnetische Feld übertragen und in Bauteilen umgewandelt. Ein Verkehrsbild kann Ladungsdurchsatz erklären, aber eine schnellere Autofahrt ist keine passende Definition von Spannung. Prüfe bei jedem Modell, welche Größe es wirklich darstellt.",
-            "en": "Current and voltage are different quantities, but they are not arbitrarily independent. For a fixed ohmic resistance at constant temperature, a higher voltage produces a higher current. You will later identify an ohmic resistor through this proportional relationship. Voltage does not simply make electrons more restless and is not their kinetic energy in a wire. Energy is transferred through the electromagnetic field and converted in components. Traffic can illustrate charge flow, but faster cars are not a suitable definition of voltage. Check what each model actually represents."
+            "de": "Spannung und Stromstärke sind verschieden, hängen aber zusammen. Bei festem ohmschem Widerstand und gleicher Temperatur führt mehr Spannung zu mehr Stromstärke. Ohmsch bedeutet hier: Beide ändern sich im selben Verhältnis. Spannung ist weder das „Hippeligsein“ noch die Bewegungsenergie der Elektronen. Energie wird durch das elektromagnetische Feld übertragen und im Gerät umgewandelt. Schnellere Autos sind deshalb kein gutes Bild für höhere Spannung.",
+            "en": "Voltage and current differ, but they are linked. At fixed ohmic resistance and unchanged temperature, greater voltage gives greater current. Ohmic here means both change in the same proportion. Voltage is neither electron restlessness nor their kinetic energy. Energy is transferred through the electromagnetic field and converted in the device. Faster cars are therefore not a good picture of higher voltage."
           }
         },
         {
@@ -134,8 +134,8 @@
         {
           "kind": "paragraph",
           "text": {
-            "de": "Für dein Verständnis hilft ein gezeichneter Plan mit zwei markierten Messpunkten. Zwischen ihnen würdest du Spannung in Volt angeben. Stromstärke in Ampere gehört dagegen zum Ladungstransport durch eine Stelle. Das Spannungsmessgerät wird später parallel angeschlossen, also zwischen den beiden Vergleichspunkten. Hier bleibt es bei einer Zeichnung: Steckdosen sind keine Lernmessstellen, Geräte werden nicht geöffnet. Aus einer einzelnen Voltzahl erkennst du aber nicht, wie lange ein Gerät läuft. Bei einem Modell kannst du dagegen sicher begründen, warum Energie pro Ladung und Ladung pro Zeit zwei getrennte Angaben brauchen.",
-            "en": "For understanding, draw a circuit with two marked measurement points. You would state the voltage between them in volts. Current in amperes instead describes charge passing through a location. A voltmeter will later be connected in parallel, between the two points being compared. Here you only draw: sockets are not learning measurement points and devices must not be opened. A voltage rating alone does not tell you how long a device will run. A model, however, lets you safely explain why energy per charge and charge per time need separate quantities."
+            "de": "Markiere im Plan zwei Punkte. Zwischen ihnen gibst du Spannung in Volt an. Stromstärke in Ampere gehört dagegen zu einer Stelle, durch die Ladung fließt. Ein Voltmeter verbindet später die beiden Vergleichspunkte parallel zum Bauteil. Hier zeichnest du nur. Echte Messungen brauchen die Lehrkraft und eine passende Kleinspannungsquelle. Eine Voltzahl allein verrät auch nicht, wie lange ein Gerät läuft: Dazu fehlt die gesamte verfügbare Energie.",
+            "en": "Mark two points on the diagram. State the voltage between them in volts. Current in amperes instead belongs to a location through which charge flows. A voltmeter later connects the two comparison points in parallel with the component. Here you only draw. Real measurements need the teacher and a suitable low-voltage source. Voltage alone also cannot tell you how long a device runs: the total available energy is missing."
           }
         },
         {
@@ -198,12 +198,12 @@
     {
       "kind": "compare",
       "title": {
-        "de": "2. Vergleichen und erklären (AB II)",
-        "en": "2. Compare and explain (level II)"
+        "de": "2. Vergleichen und erklären",
+        "en": "2. Compare and explain"
       },
       "intro": {
-        "de": "Antworte in drei kurzen Sätzen und begründe.",
-        "en": "Answer in three short sentences and give reasons."
+        "de": "Erkläre deinen Vergleich in drei kurzen Sätzen.",
+        "en": "Explain your comparison in three short sentences."
       },
       "text": {
         "de": "Vergleiche eine offene und eine geschlossene Taschenlampenschaltung. Unterscheide dabei Spannung, Stromstärke und Energieübertragung.",
@@ -213,12 +213,12 @@
     {
       "kind": "reflect",
       "title": {
-        "de": "3. Deine Entscheidung (AB III)",
-        "en": "3. Your decision (level III)"
+        "de": "3. Deine Idee",
+        "en": "3. Your idea"
       },
       "intro": {
-        "de": "Entwickle und begründe eine eigene Idee in drei kurzen Sätzen.",
-        "en": "Develop and justify your own idea in three short sentences."
+        "de": "Beschreibe und begründe deine Idee in drei kurzen Sätzen.",
+        "en": "Describe and explain your idea in three short sentences."
       },
       "text": {
         "de": "Entwirf ein Paket- oder Höhenmodell für Spannung. Entscheide, welchen Warnhinweis du gegen eine falsche Deutung ergänzt.",

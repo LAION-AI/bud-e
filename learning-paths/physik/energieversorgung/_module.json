@@ -1,12 +1,12 @@
 {
   "key": "energieversorgung",
   "title": {
-    "de": "Energie für morgen",
-    "en": "Energy for tomorrow"
+    "de": "Energieformen und Versorgung",
+    "en": "Energy forms and supply"
   },
   "description": {
-    "de": "Wie Energie in dein Zuhause kommt – und welche Ideen Versorgung und Umwelt zusammenbringen.",
-    "en": "How energy reaches your home, and which ideas connect reliable supply with the environment."
+    "de": "Vom Ball und Akku bis zum ganzen Viertel: Energie erkennen, verfolgen und sinnvoll nutzen.",
+    "en": "From balls and batteries to a whole neighbourhood: recognise, follow and use energy wisely."
   },
   "icon": "🏘️",
   "accent": "emerald",

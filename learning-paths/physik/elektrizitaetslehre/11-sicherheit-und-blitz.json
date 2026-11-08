@@ -10,7 +10,7 @@
   },
   "icon": "⚡",
   "accent": "amber",
-  "minutes": 14,
+  "minutes": 12,
   "screens": [
     {
       "key": "gefahr",
@@ -29,8 +29,8 @@
         {
           "kind": "paragraph",
           "text": {
-            "de": "Halte Abstand und informiere eine zuständige erwachsene Person; Reparaturen gehören in fachkundige Hände. Trockene Haut ist keine verlässliche elektrische Isolation. Batterien werden weder an Zunge oder Haut getestet noch geöffnet oder kurzgeschlossen. Im Unterricht arbeiten wir ausschließlich mit geprüften, strombegrenzten Kleinspannungsquellen. Geplant und geändert wird spannungsfrei. Die Lehrkraft kontrolliert mögliche Kurzschlusswege und gibt den Aufbau vor dem Einschalten frei. Trockene Hände und ein Arbeitsplatz ohne Getränke gehören dazu. Eine Simulation kann Gefahrenprinzipien verständlich machen, ohne jemanden einer echten elektrischen Wirkung auszusetzen.",
-            "en": "Keep your distance and inform a responsible adult; repairs belong in qualified hands. Dry skin is not dependable electrical insulation. Never test batteries on your tongue or skin, open them or short-circuit them. Lessons use only checked, current-limited low-voltage sources. Planning and changes happen with power disconnected. The teacher checks for possible short-circuit paths and approves the setup before switching on. Keep hands dry and drinks away from the workspace. A simulation can make hazard principles understandable without exposing anyone to an actual electrical effect."
+            "de": "Halte Abstand zu beschädigten Geräten und informiere eine zuständige erwachsene Person. Reparaturen gehören in fachkundige Hände. Trockene Haut schützt nicht zuverlässig; Batterien werden nicht am Körper getestet. Für Schulversuche nutzen wir geprüfte, strombegrenzte Kleinspannung. Planen und Ändern geschieht ohne angeschlossene Quelle. Die Lehrkraft prüft Kurzschlusswege und gibt den Aufbau vor dem Einschalten frei. Trockene Hände und ein Tisch ohne Getränke gehören dazu.",
+            "en": "Keep away from damaged devices and tell a responsible adult. Repairs belong in qualified hands. Dry skin is not dependable protection; never test batteries on the body. School experiments use checked, current-limited low voltage. Plan and make changes with the source disconnected. The teacher checks short-circuit paths and approves the setup before switching on. Keep hands dry and drinks off the table."
           }
         },
         {
@@ -64,8 +64,8 @@
         {
           "kind": "paragraph",
           "text": {
-            "de": "Eine Schmelzsicherung enthält ein dafür vorgesehenes Element, das bei entsprechender Überlastung schmilzt und den Weg unterbricht. Ein Leitungsschutzschalter öffnet mechanische Kontakte; thermische und magnetische Auslöser reagieren auf verschiedene Überstromsituationen. Solche Einrichtungen sind auf Leitungen und Betriebsbedingungen abgestimmt. Sie schalten nicht bei jeder kleinsten Überschreitung sofort ab und schützen nicht zuverlässig vor jedem Körperstrom. Auslösen ist ein Hinweis auf ein Problem, keine Aufforderung zum Überbrücken oder zum Einsetzen einer stärkeren Sicherung. Auswahl, Fehlersuche, Austausch und Reparatur sind Aufgaben zuständiger Fachkräfte. Du untersuchst nur das Prinzip im Modell.",
-            "en": "A fuse contains a designed element that melts under sufficient overcurrent and breaks the path. A circuit breaker opens mechanical contacts; thermal and magnetic release mechanisms respond to different overcurrent situations. These protective devices are matched to the wiring and operating conditions. They do not necessarily trip instantly at every slight excess and do not reliably protect against every current through a person. Tripping indicates a problem, not permission to bypass protection or install a larger fuse. Selection, diagnosis, replacement and repairs belong to qualified professionals. You investigate only the model principle."
+            "de": "In einer Schmelzsicherung schmilzt ein vorgesehenes Element bei ausreichendem Überstrom. Ein Leitungsschutzschalter öffnet stattdessen Kontakte. Seine Auslöser reagieren auf Erwärmung oder starke magnetische Wirkung des Stroms. Beide müssen zur Leitung passen. Sie schützen nicht zuverlässig gegen jeden Körperstrom. Löst etwas aus, muss die Ursache geklärt werden. Niemals überbrücken oder einfach eine stärkere Sicherung einsetzen. Auswahl, Prüfung und Reparatur übernimmt zuständiges Fachpersonal.",
+            "en": "A fuse contains an element that melts with sufficient overcurrent. A circuit breaker instead opens contacts. Its releases respond to heating or a strong magnetic effect of current. Both must suit the wiring. Neither reliably protects against every current through a person. If one trips, the cause needs checking. Never bypass it or simply fit a larger fuse. Selection, testing and repairs belong to qualified professionals."
           }
         },
         {
@@ -99,8 +99,8 @@
         {
           "kind": "paragraph",
           "text": {
-            "de": "Ein reiner FI/RCD ersetzt nicht die Sicherung gegen Überlast und Kurzschluss. Kombinationsgeräte können beide Funktionen enthalten, die Aufgaben bleiben aber verschieden. Der FI erkennt keinen Menschen und verhindert nicht jeden gefährlichen Kontakt. Unter bestimmten Fehlerbedingungen kann ein Körperstrom fließen, ohne dass die verglichenen Ströme eine entsprechende Differenz zeigen. Deshalb ist ein vorhandener FI keine Erlaubnis zum Berühren aktiver Leiter. Auch eine aufgedruckte Auslösestromstärke ist keine harmlose Körperstromgrenze. Gute Sicherheit kombiniert mehrere Schutzmaßnahmen. Du öffnest oder prüfst keine Verteiler; zuständige Fachpersonen übernehmen Installation und Instandhaltung.",
-            "en": "A plain RCD does not replace protection against overload and short circuits. Combined devices can provide both functions, but the jobs remain different. An RCD does not detect a person and cannot prevent every dangerous contact. Under some fault conditions, current can pass through a body without causing a corresponding imbalance in the conductors being compared. An installed RCD is therefore no permission to touch live conductors. A printed trip-current rating is not a harmless body-current threshold either. Good safety combines multiple measures. Do not open or test distribution boards; responsible qualified personnel handle installation and maintenance."
+            "de": "Ein reiner FI ersetzt keine Sicherung gegen Überlast. Manche Geräte verbinden beide Aufgaben. Der FI erkennt aber keinen Menschen. Fließt gefährlicher Strom zwischen zwei überwachten Leitern, kann die gemessene Differenz fehlen. Er schützt daher nicht bei jedem Kontakt. Auch sein aufgedruckter Auslösewert ist keine harmlose Körperstromgrenze. Mehrere Schutzmaßnahmen arbeiten zusammen. Du verstehst hier das Prinzip; echte Verteiler werden nur von zuständigen Fachleuten geprüft.",
+            "en": "A plain RCD does not replace overcurrent protection. Some devices combine both jobs. But an RCD does not detect a person. Dangerous current between two monitored conductors may cause no measured difference. It therefore cannot protect against every contact. Its printed trip value is not a harmless body-current threshold. Several protective measures work together. Here you learn the principle; qualified professionals check real distribution boards."
           }
         },
         {
@@ -134,8 +134,8 @@
         {
           "kind": "paragraph",
           "text": {
-            "de": "Beim Gewitter werden große Ladungsmengen getrennt. Ein Blitz ist eine starke elektrische Entladung; die schnelle Erwärmung des Luftkanals erzeugt den Donner. In einem geeigneten Fahrzeug kann die Metallhülle den Blitzstrom überwiegend außen führen. Dieses Prinzip heißt Faradayscher Käfig; die Gummireifen sind nicht der entscheidende Schutz. Andere Unwettergefahren bleiben bestehen. Auch drinnen hältst du Abstand zu Fenstern und vermeidest Berührung elektrischer Geräte, Leitungen und Wasserinstallationen während des Gewitters. Ein guter Ausflugsplan klärt vorher, welcher Schutzraum erreichbar ist. Physikalisches Wissen hilft besonders dann, wenn daraus frühzeitig eine sichere Entscheidung wird.",
-            "en": "Thunderstorms separate large amounts of charge. Lightning is a powerful electrical discharge; rapid heating of the air channel produces thunder. In a suitable vehicle, the metal body can conduct most lightning current around the outside. This principle is called a Faraday cage; rubber tyres are not the main protection. Other severe-weather hazards remain. Indoors, also stay away from windows and avoid touching electrical equipment, wires and plumbing during a storm. A good outing plan identifies accessible shelter beforehand. Physics is especially useful when it leads to an early safe decision."
+            "de": "Ein Blitz gleicht getrennte Ladungen aus. Der heiße Luftkanal dehnt sich rasch aus: Das erzeugt Donner. Die Metallhülle eines geeigneten Autos führt den Blitzstrom überwiegend außen herum. Das heißt Faradayscher Käfig. Nicht die Gummireifen sind der entscheidende Schutz. Sturmgefahren bleiben trotzdem. Im Gebäude hältst du Abstand zu Fenstern, elektrischen Geräten und Wasserinstallationen. Ein guter Ausflugsplan nennt schon vorher einen erreichbaren Schutzraum.",
+            "en": "Lightning redistributes separated charge. The hot air channel expands rapidly, producing thunder. A suitable car's metal shell conducts most lightning current around the outside. This is the Faraday-cage principle. Rubber tyres are not the main protection. Storm hazards still remain. Indoors, stay away from windows, electrical equipment and plumbing. A good outing plan identifies accessible shelter beforehand."
           }
         },
         {
@@ -205,12 +205,12 @@
     {
       "kind": "compare",
       "title": {
-        "de": "2. Vergleichen und erklären (AB II)",
-        "en": "2. Compare and explain (level II)"
+        "de": "2. Vergleichen und erklären",
+        "en": "2. Compare and explain"
       },
       "intro": {
-        "de": "Antworte in drei kurzen Sätzen und begründe.",
-        "en": "Answer in three short sentences and give reasons."
+        "de": "Erkläre deinen Vergleich in drei kurzen Sätzen.",
+        "en": "Explain your comparison in three short sentences."
       },
       "text": {
         "de": "Vergleiche Leitungsschutz und FI/RCD. Erkläre, warum beide unterschiedliche Fehler erkennen und keiner eine Berührungserlaubnis gibt.",
@@ -220,12 +220,12 @@
     {
       "kind": "reflect",
       "title": {
-        "de": "3. Deine Entscheidung (AB III)",
-        "en": "3. Your decision (level III)"
+        "de": "3. Deine Idee",
+        "en": "3. Your idea"
       },
       "intro": {
-        "de": "Entwickle und begründe eine eigene Idee in drei kurzen Sätzen.",
-        "en": "Develop and justify your own idea in three short sentences."
+        "de": "Beschreibe und begründe deine Idee in drei kurzen Sätzen.",
+        "en": "Describe and explain your idea in three short sentences."
       },
       "text": {
         "de": "Entwirf eine kurze Sicherheitskarte für einen Ausflug oder Schulversuch. Begründe eine konkrete Handlung und nenne, wer bei Unsicherheit entscheidet.",

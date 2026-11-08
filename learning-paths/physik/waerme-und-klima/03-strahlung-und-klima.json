@@ -134,8 +134,8 @@
         {
           "kind": "paragraph",
           "text": {
-            "de": "Nicht jede Rückkopplung führt unbegrenzt weiter und nicht jede Veränderung ist sofort ein Kipppunkt. Ein Kippelement kann nach Überschreiten einer Schwelle in einen deutlich anderen Zustand übergehen, der sich nicht durch eine ebenso kleine Rückänderung einfach wiederherstellen lässt. Als Beispiel werden große Eissysteme untersucht. Der genaue Schwellenwert ist wissenschaftlich anspruchsvoll und kann unsicher sein. Unsicherheit bedeutet aber nicht, dass gar nichts bekannt ist. Ein kleines nichtlineares Modell kann die Grundidee zeigen, ohne das gesamte Klima nachzubilden. Für deinen Alltag ist der Unterschied wichtig: Eine Vorhersage mit Bandbreite kann belastbarer sein als eine einzelne angeblich exakte Zahl ohne nachvollziehbare Daten.",
-            "en": "Not every feedback grows without limit, and not every change is immediately a tipping point. After a threshold is crossed, a tipping element can enter a substantially different state that cannot simply be restored by an equally small reversal. Large ice systems are among the examples studied. Exact thresholds are scientifically demanding and can be uncertain. Uncertainty does not mean that nothing is known. A small nonlinear model can illustrate the basic idea without reproducing the whole climate. In everyday reasoning, this distinction matters: a prediction with a range can be more reliable than one supposedly exact number without transparent supporting data."
+            "de": "Nicht jede Rückkopplung führt unbegrenzt weiter und nicht jede Veränderung ist sofort ein Kipppunkt. Ein Kippelement kann nach Überschreiten einer Schwelle in einen deutlich anderen Zustand übergehen, der sich nicht durch eine ebenso kleine Rückänderung einfach wiederherstellen lässt. Als Beispiel werden große Eissysteme untersucht. Der genaue Schwellenwert ist wissenschaftlich anspruchsvoll und kann unsicher sein. Unsicherheit bedeutet aber nicht, dass gar nichts bekannt ist. Ein einfaches Modell kann einen solchen Übergang zeigen, bildet aber nicht das ganze Klima ab. Für deinen Alltag ist der Unterschied wichtig: Eine Vorhersage mit Bandbreite kann belastbarer sein als eine einzelne angeblich exakte Zahl ohne nachvollziehbare Daten.",
+            "en": "Not every feedback grows without limit, and not every change is immediately a tipping point. After a threshold is crossed, a tipping element can enter a substantially different state that cannot simply be restored by an equally small reversal. Large ice systems are among the examples studied. Exact thresholds are scientifically demanding and can be uncertain. Uncertainty does not mean that nothing is known. A simple model can illustrate such a transition without representing the whole climate. In everyday reasoning, this distinction matters: a prediction with a range can be more reliable than one supposedly exact number without transparent supporting data."
           }
         },
         {
@@ -233,8 +233,8 @@
     {
       "kind": "compare",
       "title": {
-        "de": "2. Erklären und vergleichen (AB II)",
-        "en": "2. Explain and compare (level II)"
+        "de": "2. Vergleichen und erklären",
+        "en": "2. Compare and explain"
       },
       "intro": {
         "de": "Antworte mit drei bis vier kurzen Sätzen. Nutze das Gelesene und begründe deinen Vergleich.",
@@ -248,8 +248,8 @@
     {
       "kind": "reflect",
       "title": {
-        "de": "3. Deine Idee im Alltag (AB III)",
-        "en": "3. Your idea for everyday life (level III)"
+        "de": "3. Deine Alltagsidee",
+        "en": "3. Your everyday idea"
       },
       "intro": {
         "de": "Entwickle eine eigene Idee in drei bis vier kurzen Sätzen. Begründe sie mit Physik; mehrere Lösungen sind möglich.",

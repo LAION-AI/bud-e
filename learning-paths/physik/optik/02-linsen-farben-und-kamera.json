@@ -1,12 +1,12 @@
 {
   "key": "linsen-farben-und-kamera",
   "title": {
-    "de": "Warum der Strohhalm einen Knick bekommt",
-    "en": "Why a straw appears to bend"
+    "de": "Wie entstehen scharfe Fotos und bunte Bilder?",
+    "en": "How do sharp photos and colourful images form?"
   },
   "summary": {
-    "de": "Warum wirkt ein Strohhalm geknickt und wie entsteht ein scharfes Foto? Folge dem Weg des Lichts.",
-    "en": "Why does a straw look bent, and how does a sharp photo form? Follow the light."
+    "de": "Von der Linse zum Kamerabild: Entdecke Schärfe, Vergrößerung und Lichtfarben.",
+    "en": "From a lens to a camera image: explore focus, magnification and light colours."
   },
   "icon": "📷",
   "accent": "sky",
@@ -118,41 +118,6 @@
       ]
     },
     {
-      "key": "auge",
-      "title": {
-        "de": "Das Auge stellt anders scharf als viele Kameras",
-        "en": "The eye focuses differently from many cameras"
-      },
-      "blocks": [
-        {
-          "kind": "lead",
-          "text": {
-            "de": "Wie erkennst du abwechselnd Buch und Tafel? Auch im Auge muss Licht ein Bild an einer bestimmten Stelle erzeugen: auf der Netzhaut. Hornhaut und Augenlinse wirken gemeinsam brechend. Die Linse kann ihre Form ändern und damit die Brechwirkung anpassen. Dieses Scharfstellen heißt Akkommodation. Ein physikalisches Augenmodell erklärt den Lichtweg, aber nicht allein, wie dein Gehirn Wahrnehmung entstehen lässt.",
-            "en": "How can you focus on a book and then a distant board? In the eye, light must also form an image at a particular place: the retina. The cornea and lens jointly refract light. The lens can change shape and adjust its focusing effect, a process called accommodation. A physical eye model explains the light path, but cannot by itself explain how the brain produces perception."
-          }
-        },
-        {
-          "kind": "paragraph",
-          "text": {
-            "de": "Bei Kurzsichtigkeit liegt der Brennpunkt für weit entfernte Gegenstände ohne Korrektur vor der Netzhaut. Eine passende Zerstreuungslinse kann helfen, die Abbildung auf die Netzhaut zu verlagern. Bei Weitsichtigkeit kann eine Sammellinse die fehlende Brechwirkung ergänzen. Das sind vereinfachte Modelle, keine Anleitung zur Selbstdiagnose oder Auswahl einer Brillenstärke. Dafür sind fachliche Untersuchungen nötig. Die interessante Verbindung zur Kamera bleibt: In beiden Fällen müssen Lichtbündel zum Aufnahmeort passen, doch der Mechanismus des Fokussierens unterscheidet sich. Du kannst ihn in einer Skizze vergleichen, ohne Menschen nach ihren persönlichen Gesundheitsdaten zu fragen oder Augen mit hellem Licht zu untersuchen.",
-            "en": "In short-sightedness, light from distant objects comes to focus in front of the retina without correction. A suitable diverging lens can move the image onto the retina. In long-sightedness, a converging lens can add the missing focusing effect. These are simplified models, not instructions for self-diagnosis or choosing a prescription; professional examinations are needed for that. The camera connection remains useful: both systems need light bundles to match a recording location, but their focusing mechanisms differ. Compare them in a drawing without asking anyone for private health information or shining bright light into eyes."
-          }
-        },
-        {
-          "kind": "callout",
-          "tone": "try",
-          "title": {
-            "de": "Dein Denkstopp",
-            "en": "Pause and think"
-          },
-          "text": {
-            "de": "Wo müssen die Lichtstrahlen von einem Buchstaben im Auge zusammentreffen, damit du ihn scharf siehst? Erkläre mit einer Skizze.",
-            "en": "Where must light rays from one letter meet inside the eye for you to see it sharply? Explain with a sketch."
-          }
-        }
-      ]
-    },
-    {
       "key": "farben",
       "title": {
         "de": "Farben hängen auch von der Beleuchtung ab",
@@ -219,30 +184,30 @@
         "en": "Complete the missing technical words. Every term appears in this path."
       },
       "text": {
-        "de": "Eine Richtungsänderung an einer Stoffgrenze heißt ___. Winkel werden zum ___ angegeben. Eine Sammellinse bündelt achsenparallele Strahlen im ___. Dessen Abstand zur Linse ist die ___. Tatsächlich zusammentreffende Strahlen erzeugen ein reelles ___. Die Kamera nimmt das Bild auf einem ___ auf. Das Auge verändert zum Scharfstellen die Form seiner ___. Weißes Licht kann ein ___ ergeben. Ein Bildschirm nutzt additive ___.",
-        "en": "A direction change at a material boundary is ___. Angles are measured from the ___. A converging lens brings parallel rays together at the ___. Its distance from the lens is the ___. Rays actually meeting produce a real ___. A camera records the image on a ___. To focus, the eye changes the shape of its ___. White light can produce a ___. A screen uses additive ___."
+        "de": "Eine Richtungsänderung an einer Stoffgrenze heißt ___. Winkel werden zum ___ angegeben. Eine Sammellinse bündelt achsenparallele Strahlen im ___. Dessen Abstand zur Linse ist die ___. Tatsächlich zusammentreffende Strahlen erzeugen ein reelles ___. Die Kamera nimmt das Bild auf einem ___ auf. Eine Lupe kann ein vergrößertes virtuelles ___ liefern. Weißes Licht kann ein ___ ergeben. Ein Bildschirm nutzt additive ___.",
+        "en": "A direction change at a material boundary is ___. Angles are measured from the ___. A converging lens brings parallel rays together at the ___. Its distance from the lens is the ___. Rays actually meeting produce a real ___. A camera records the image on a ___. A magnifier can produce an enlarged virtual ___. White light can produce a ___. A screen uses additive ___."
       }
     },
     {
       "kind": "compare",
       "title": {
-        "de": "2. Erklären und vergleichen (AB II)",
-        "en": "2. Explain and compare (level II)"
+        "de": "2. Vergleichen und erklären",
+        "en": "2. Compare and explain"
       },
       "intro": {
         "de": "Antworte mit drei bis vier kurzen Sätzen. Nutze das Gelesene und begründe deinen Vergleich.",
         "en": "Answer in three or four short sentences. Use what you have read and explain your comparison."
       },
       "text": {
-        "de": "Vergleiche eine Kamera mit dem Augenmodell: Wo muss ein scharfes Bild entstehen und wie wird es passend eingestellt? Erkläre außerdem, warum dieselbe Sammellinse ein reelles Bild oder ein virtuelles Lupenbild liefern kann.",
-        "en": "Compare a camera with the eye model: where must a sharp image form, and how is focusing adjusted? Also explain why the same converging lens can produce either a real image or a virtual magnified image."
+        "de": "Vergleiche eine Kamera mit einer Lupe dicht vor einem Gegenstand. Wo treffen sich die Strahlen tatsächlich, und welches Bild lässt sich auf einem Schirm auffangen? Erkläre, warum Vergrößerung und Schärfe unterschiedliche Fragen sind.",
+        "en": "Compare a camera with a magnifier held close to an object. Where do rays actually meet, and which image can be caught on a screen? Explain why magnification and sharpness are different questions."
       }
     },
     {
       "kind": "reflect",
       "title": {
-        "de": "3. Deine Idee im Alltag (AB III)",
-        "en": "3. Your idea for everyday life (level III)"
+        "de": "3. Deine Alltagsidee",
+        "en": "3. Your everyday idea"
       },
       "intro": {
         "de": "Entwickle eine eigene Idee in drei bis vier kurzen Sätzen. Begründe sie mit Physik; mehrere Lösungen sind möglich.",

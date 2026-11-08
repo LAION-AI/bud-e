@@ -1,0 +1,230 @@
+{
+  "key": "strahlung-in-der-medizin",
+  "title": {
+    "de": "Wie wird das Körperinnere sichtbar?",
+    "en": "How can we see inside the body?"
+  },
+  "summary": {
+    "de": "Vergleiche Röntgen, Ultraschall und radioaktive Spuren – und frage nach Nutzen und Dosis.",
+    "en": "Compare X-rays, ultrasound and radioactive tracers, and ask about benefit and dose."
+  },
+  "level": "sek1",
+  "icon": "🏥",
+  "accent": "violet",
+  "minutes": 14,
+  "screens": [
+    {
+      "key": "roentgen",
+      "title": {
+        "de": "Ein Bild aus unterschiedlich viel Durchlass",
+        "en": "An image made by differences in transmission"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Warum erscheinen Knochen auf einem Röntgenbild anders als die Umgebung? Ein Gerät erzeugt Röntgenstrahlung und schickt sie durch den untersuchten Bereich. Verschiedene Gewebe schwächen sie unterschiedlich stark ab. Ein Detektor auf der anderen Seite registriert die ankommende Strahlung. Daraus entsteht ein Bild der Unterschiede. Es ist keine gewöhnliche Fotografie der Körperoberfläche.",
+            "en": "Why do bones look different from surrounding tissue in an X-ray image? A machine produces X-rays and sends them through the area being examined. Different tissues weaken them by different amounts. A detector on the other side records the arriving radiation, producing an image of those differences. It is not an ordinary photograph of the body's surface."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Ein einzelnes Röntgenbild überlagert Strukturen entlang der Strahlrichtung. Bei der Computertomografie, kurz CT, werden viele Aufnahmen aus verschiedenen Richtungen kombiniert. Ein Computer rekonstruiert daraus Schnittbilder. Röntgenstrahlung ist ionisierend: Sie kann Elektronen aus Atomen entfernen. Das Gerät erzeugt sie durch Elektronenprozesse und lässt sich abschalten. Die untersuchte Person wird durch eine gewöhnliche Röntgenaufnahme nicht selbst zu einer radioaktiven Quelle. Hier untersuchst du Bilder und Modelle statt echter Strahlungsquellen.",
+            "en": "One X-ray image superimposes structures along the beam direction. Computed tomography, or CT, combines many views from different directions. A computer reconstructs cross-sectional images. X-rays are ionising: they can remove electrons from atoms. The machine generates them through electron processes and can be switched off. An ordinary X-ray examination does not make the examined person a radioactive source. Here you explore images and models rather than real radiation sources."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Warum können zwei Strukturen auf einem einzelnen Röntgenbild übereinanderliegen, obwohl sie im Körper hintereinander liegen?",
+            "en": "Why can two structures overlap in one X-ray image even though they lie at different depths inside the body?"
+          }
+        }
+      ]
+    },
+    {
+      "key": "verfahren",
+      "title": {
+        "de": "Nicht jedes Bild entsteht mit Röntgenstrahlung",
+        "en": "Not every image uses X-rays"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Sind Ultraschall und MRT einfach andere Röntgenkameras? Nein. Ultraschall sendet Schallimpulse aus und misst zurückkehrende Echos. Laufzeit und Richtung liefern Hinweise auf Grenzen im Gewebe. Schall braucht ein Medium und ist keine elektromagnetische Strahlung. Die Magnetresonanztomografie, kurz MRT, nutzt dagegen starke Magnetfelder und Radiowellen. Beide Verfahren arbeiten ohne ionisierende Röntgenstrahlung.",
+            "en": "Are ultrasound and MRI simply other kinds of X-ray camera? No. Ultrasound sends sound pulses and measures returning echoes. Their travel time and direction give information about tissue boundaries. Sound needs a medium and is not electromagnetic radiation. Magnetic resonance imaging, MRI, instead uses strong magnetic fields and radio waves. Neither method uses ionising X-rays."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Diese Unterschiede bestimmen, was sich gut untersuchen lässt. Ein Verfahren ersetzt nicht automatisch jedes andere. Bei Ultraschall können beispielsweise Luft und Knochen bestimmte Einblicke erschweren. Bei einer MRT gelten besondere Regeln für metallische Gegenstände und bestimmte Implantate, weil starke Magnetfelder wirken. „Ohne Röntgenstrahlung“ bedeutet deshalb nicht „ohne jede Besonderheit“. Die hilfreiche Frage lautet: Welche Information wird für die Untersuchung gebraucht, und welches Verfahren liefert sie unter den jeweiligen Bedingungen?",
+            "en": "These differences affect what each method can examine well. One method cannot automatically replace all the others. Air and bone, for example, can limit some ultrasound views. MRI has special rules for metal objects and certain implants because of its strong magnetic fields. “No X-rays” therefore does not mean “nothing else to consider”. The useful question is what information is needed and which method can provide it under the circumstances."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Ordne Röntgen, Ultraschall und MRT jeweils ein Signal zu. Warum verrät ein ähnlicher Bildschirm noch nicht, wie das Bild entstanden ist?",
+            "en": "Match X-rays, ultrasound and MRI to their signals. Why does a similar-looking display not reveal how the image was made?"
+          }
+        }
+      ]
+    },
+    {
+      "key": "tracer",
+      "title": {
+        "de": "Eine Spur zeigt, was im Körper geschieht",
+        "en": "A tracer reveals activity inside the body"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Wie lässt sich zeigen, wo ein Stoff im Körper ankommt? In der Nuklearmedizin können kleine Mengen eines geeigneten radioaktiv markierten Stoffes eingesetzt werden. Er heißt Tracer, also Spurenstoff. Sein Weg hängt von seinen chemischen Eigenschaften ab. Von außen registrierte Strahlung gibt Hinweise darauf, wo sich der Stoff verteilt. So lassen sich Funktionen untersuchen, nicht nur die Form eines Organs. Solche Untersuchungen dienen der Diagnose, also dem Erkennen und Einordnen einer Krankheit.",
+            "en": "How can we see where a substance goes inside the body? Nuclear medicine can use small amounts of a suitable radioactively labelled substance. This is called a tracer. Its path depends on its chemical properties. Radiation detected from outside gives clues about where it is distributed. This allows investigation of function, not just an organ's shape. These examinations support diagnosis: identifying and understanding a disease."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Anders als ein ausgeschaltetes Röntgengerät zerfällt ein radioaktiver Tracer weiter. Seine Aktivität sinkt durch Zerfall; zusätzlich kann der Körper Stoff ausscheiden. Die physikalische Halbwertszeit und die biologische Ausscheidung beschreiben verschiedene Vorgänge. Bei einer Strahlentherapie ist das Ziel wiederum anders: Eine gezielte Dosis soll krankes Gewebe schädigen. Dafür können äußere Geräte oder geeignete radioaktive Stoffe genutzt werden. Diagnose und Therapie müssen deshalb getrennt betrachtet werden, obwohl beide Strahlung einsetzen können.",
+            "en": "Unlike a switched-off X-ray machine, a radioactive tracer continues to decay. Its activity decreases through decay, and the body may also excrete material. Physical half-life and biological elimination describe different processes. Radiotherapy has a different goal again: a targeted dose is intended to damage diseased tissue. It can use external equipment or suitable radioactive substances. Diagnosis and treatment must therefore be considered separately even though both can use radiation."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Vergleiche eine Aufnahme von außen mit einem Tracer im Körper: Wo befindet sich die Quelle, und wodurch endet ihre Wirkung?",
+            "en": "Compare external imaging with a tracer inside the body: where is the source, and what brings its effect to an end?"
+          }
+        }
+      ]
+    },
+    {
+      "key": "abwägen",
+      "title": {
+        "de": "Eine gute Frage statt pauschaler Angst",
+        "en": "A useful question rather than blanket fear"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Ist mehr Strahlung immer das bessere Bild? Nein. Ziel ist die für die medizinische Frage ausreichende Information bei angemessener Dosis. Dosis beschreibt die im Gewebe aufgenommene Energie; bewertete Dosisgrößen berücksichtigen zusätzlich die Strahlungsart und gegebenenfalls Gewebearten. Sie ist nicht dasselbe wie die Aktivität einer Quelle. Der Nutzen einer Untersuchung wird gegen mögliche Nachteile und passende Alternativen abgewogen.",
+            "en": "Does more radiation always mean a better image? No. The aim is enough information for the medical question at an appropriate dose. Dose describes energy absorbed in tissue; weighted dose quantities also account for radiation type and, where appropriate, tissue types. It is not the same as a source's activity. The benefit of an examination is weighed against possible disadvantages and suitable alternatives."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Große Dosen in kurzer Zeit können Gewebe direkt schädigen. Kleinere Dosen können die Wahrscheinlichkeit späterer Erkrankungen erhöhen, ohne eine Erkrankung für eine einzelne Person sicher vorherzusagen. Risiko bedeutet hier Wahrscheinlichkeit, nicht Gewissheit. Ein hilfreiches Gespräch fragt deshalb nach Zweck und Alternativen statt nur nach dem Wort „Strahlung“. Auch frühere Aufnahmen können wichtig sein, damit vorhandene Informationen berücksichtigt werden. Entscheidungen hängen von der konkreten medizinischen Frage ab, nicht davon, welches Gerät am modernsten aussieht.",
+            "en": "Large doses received quickly can directly damage tissue. Smaller doses can increase the probability of later illness without predicting illness with certainty for an individual. Risk here means probability, not certainty. A useful conversation therefore asks about purpose and alternatives rather than just the word “radiation”. Previous images can also matter so that existing information is taken into account. Decisions depend on the specific medical question, not on which machine looks most modern."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Formuliere zwei verständliche Fragen für ein Aufklärungsgespräch, die Nutzen und mögliche Alternativen ansprechen.",
+            "en": "Write two clear questions for a discussion that address benefit and possible alternatives."
+          }
+        },
+        {
+          "kind": "sources",
+          "items": [
+            {
+              "label": {
+                "de": "NIH MedlinePlus: Diagnostic imaging",
+                "en": "NIH MedlinePlus: Diagnostic imaging"
+              },
+              "url": "https://medlineplus.gov/diagnosticimaging.html"
+            },
+            {
+              "label": {
+                "de": "FDA: Medical X-ray imaging",
+                "en": "FDA: Medical X-ray imaging"
+              },
+              "url": "https://www.fda.gov/radiation-emitting-products/medical-imaging/medical-x-ray-imaging"
+            },
+            {
+              "label": {
+                "de": "NIH/NIBIB: Nuklearmedizin",
+                "en": "NIH/NIBIB: Nuclear medicine"
+              },
+              "url": "https://www.nibib.nih.gov/science-education/science-topics/nuclear-medicine"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "kind": "cloze",
+      "title": {
+        "de": "1. Lückentext",
+        "en": "1. Fill in the blanks"
+      },
+      "intro": {
+        "de": "Ergänze Begriffe aus dem Pfad.",
+        "en": "Complete the gaps using terms from this path."
+      },
+      "text": {
+        "de": "Ein Röntgengerät erzeugt ___. Ankommende Strahlung registriert ein ___. Aus vielen Blickrichtungen entstehen bei der CT ___. Ultraschall wertet zurückkehrende ___ aus. Eine MRT verwendet unter anderem starke ___. Ein radioaktiv markierter Spurenstoff heißt ___. Die Suche nach Informationen für die Erkennung einer Krankheit heißt ___. Gezielte Behandlung heißt ___. Die Energieaufnahme im Gewebe beschreibt die ___. Risiko bezeichnet eine ___.",
+        "en": "An X-ray machine produces ___. Arriving radiation is recorded by a ___. CT reconstructs ___ from many views. Ultrasound analyses returning ___. MRI uses strong ___ among other things. A radioactively labelled substance is a ___. Investigating information to identify a disease is ___. Targeted treatment is ___. Energy absorption in tissue is described by ___. Risk describes a ___."
+      }
+    },
+    {
+      "kind": "compare",
+      "title": {
+        "de": "2. Vergleichen und erklären",
+        "en": "2. Compare and explain"
+      },
+      "intro": {
+        "de": "Begründe deine Idee in drei bis vier Sätzen.",
+        "en": "Explain your idea in three or four sentences."
+      },
+      "text": {
+        "de": "Vergleiche Röntgenaufnahme und Untersuchung mit einem radioaktiven Tracer. Erkläre Quelle, gemessene Information und was nach dem Ausschalten eines Geräts geschieht.",
+        "en": "Compare an X-ray examination with one using a radioactive tracer. Explain the source, the measured information and what happens when equipment is switched off."
+      }
+    },
+    {
+      "kind": "reflect",
+      "title": {
+        "de": "3. Deine Alltagsidee",
+        "en": "3. Your everyday idea"
+      },
+      "intro": {
+        "de": "Begründe deine Idee in drei bis vier Sätzen.",
+        "en": "Explain your idea in three or four sentences."
+      },
+      "text": {
+        "de": "Gestalte eine kurze Infokarte für einen Wartebereich. Welche drei Fragen helfen, Nutzen, Dosis und Alternativen ruhig zu besprechen? Vermeide sowohl Angstmache als auch pauschale Entwarnung.",
+        "en": "Design a short information card for a waiting area. Which three questions help discuss benefit, dose and alternatives calmly? Avoid both alarmism and blanket reassurance."
+      }
+    }
+  ]
+}

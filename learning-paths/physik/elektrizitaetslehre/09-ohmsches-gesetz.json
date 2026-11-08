@@ -10,7 +10,7 @@
   },
   "icon": "⚡",
   "accent": "amber",
-  "minutes": 14,
+  "minutes": 12,
   "screens": [
     {
       "key": "widerstand",
@@ -29,8 +29,8 @@
         {
           "kind": "paragraph",
           "text": {
-            "de": "Der Widerstand hängt vom Material, der Länge, dem Querschnitt und der Temperatur ab. Bei sonst gleichen Bedingungen besitzt ein längerer Draht mehr Widerstand, ein größerer Querschnitt weniger. Die Ladungsträger verschwinden dabei nicht. Elektrische Energie kann an das Material übertragen werden und seine innere Energie erhöhen. Im Heizgerät ist diese Erwärmung erwünscht, in einer Zuleitung meist nicht. Ein Widerstand ist deshalb weder ein Ladungsverbraucher noch nur ein Hindernis ohne Wirkung. Wir vergleichen vorbereitete Daten oder Simulationen; echte Drähte werden nicht absichtlich erhitzt und unbekannte Geräte nicht untersucht.",
-            "en": "Resistance depends on material, length, cross-sectional area and temperature. With other conditions unchanged, a longer wire has greater resistance and a larger cross-section has less. Charge carriers do not disappear. Electrical energy can be transferred to the material, increasing its internal energy. Such heating is useful in a heater but usually unwanted in a supply lead. A resistor therefore neither consumes charge nor merely obstructs it without any effect. We compare supplied data or simulations; do not deliberately heat real wires or investigate unknown appliances."
+            "de": "Material, Länge, Drahtdicke und Temperatur beeinflussen den Widerstand. Ein längerer Draht hat bei sonst gleichen Bedingungen mehr Widerstand, ein dickerer weniger. Ladung geht dabei nicht verloren. Energie wird an das Material übertragen; der Draht kann wärmer werden. Im Heizgerät ist das erwünscht, im Anschlusskabel meist nicht. Wir vergleichen fertige Messwerte oder Simulationen und erhitzen keine Drähte absichtlich.",
+            "en": "Material, length, thickness and temperature affect resistance. With other conditions unchanged, a longer wire has more resistance and a thicker wire less. Charge is not lost. Energy is transferred to the material, so the wire may get warmer. That is useful in a heater but usually unwanted in a connecting lead. We compare supplied readings or simulations and do not deliberately heat wires."
           }
         },
         {
@@ -64,8 +64,8 @@
         {
           "kind": "paragraph",
           "text": {
-            "de": "Das Wort konstant ist entscheidend. Ein Glühdraht wird im Betrieb heiß; sein Widerstand steigt dabei deutlich. Eine LED, eine lichtemittierende Diode, hat ebenfalls keinen allgemein proportionalen Zusammenhang zwischen Strom und Spannung. Für einen einzelnen Betriebspunkt kannst du bei von null verschiedener Stromstärke den Quotienten U/I bilden. Das macht das Bauteil noch nicht ohmsch über alle Spannungen hinweg. Eine Kennlinie, also ein Diagramm zusammengehöriger Spannungs- und Stromwerte, zeigt den Unterschied. Für einen fairen Vergleich müssen Temperatur und weitere Bedingungen genannt werden. Eine Formel ist nur so hilfreich wie die Prüfung ihrer Voraussetzungen.",
-            "en": "The word constant matters. A lamp filament gets hot in operation and its resistance rises significantly. An LED, a light-emitting diode, also does not generally have a proportional current-voltage relationship. You can form U/I at an individual operating point with nonzero current. That does not make the component ohmic over every voltage. A characteristic curve, a graph of matching current and voltage values, reveals the difference. A fair comparison must specify temperature and other conditions. A formula is only as useful as the checks on its assumptions."
+            "de": "Konstant heißt unverändert. Genau das ist wichtig: Ein Glühdraht wird heiß und sein Widerstand steigt. Auch eine LED folgt nicht einfach derselben festen Verhältniszahl. Aus einem einzelnen Wertepaar kannst du U/I bilden, wenn I nicht null ist. Ob der Wert gleich bleibt, zeigt erst eine ganze Messreihe. Zeichnest du zusammengehörige Spannungs- und Stromwerte, erhältst du eine Kennlinie. Achte dabei auch auf die Temperatur.",
+            "en": "Constant means unchanged, and that matters here. A filament gets hot and its resistance rises. An LED does not simply follow one fixed ratio either. You can calculate U/I from one pair of values if I is nonzero. Only several readings reveal whether the ratio stays unchanged. Plotting matching voltage and current values gives a characteristic curve. Pay attention to temperature too."
           }
         },
         {
@@ -99,8 +99,8 @@
         {
           "kind": "paragraph",
           "text": {
-            "de": "R = U/I kann auch für einen einzelnen Betriebspunkt eines nichtohmschen Bauteils berechnet werden. Daraus folgt aber nicht, dass derselbe Widerstand bei jeder Spannung gelten muss. Bei einem Glühdraht ändert Erwärmung den Widerstand; eine Diode besitzt ebenfalls eine andere Kennlinie. Die genaue Messrichtung der Achsen ist wichtig, bevor du aus einer Steigung einen Widerstand abliest. Für den fairen Vergleich müssen Temperatur und andere Bedingungen genannt werden. Eine Simulation zeigt diese Unterschiede ohne heiße Drähte oder riskante Stromquellen. Das Gesetz ist ein starkes Werkzeug, gerade weil du seine Gültigkeitsbedingungen ausdrücklich prüfen kannst. Eine gerade Linie allein ersetzt diese Prüfung nicht.",
-            "en": "R = U/I can also be calculated at a single operating point of a non-ohmic component. That does not mean the same resistance applies at every voltage. Heating changes a filament's resistance, while a diode has another characteristic curve. Check which quantity is on each axis before interpreting a gradient as resistance. A fair comparison must state temperature and other relevant conditions. A simulation shows these differences without hot wires or risky power supplies. The law is especially powerful when its validity conditions are checked explicitly. A straight line alone does not replace that check."
+            "de": "Auch für ein nichtohmsches Bauteil kannst du U/I an einer einzelnen Stelle bestimmen. Der Wert muss aber nicht bei jeder Spannung gleich bleiben. Bei einer Glühlampe verändert die Erwärmung den Widerstand. Eine steigende Kurve allein beweist deshalb noch kein ohmsches Verhalten. Lies die Achsen und vergleiche die Wertepaare. Gleiche Temperatur macht den Vergleich fair. Eine Simulation zeigt den Unterschied ohne heiße Drähte.",
+            "en": "You can also find U/I at one point for a non-ohmic component. But the value need not stay equal at every voltage. In a filament lamp, heating changes resistance. A rising curve alone therefore does not prove ohmic behaviour. Read the axes and compare pairs of values. Keeping temperature unchanged makes the comparison fair. A simulation shows the difference without hot wires."
           }
         },
         {
@@ -134,8 +134,8 @@
         {
           "kind": "paragraph",
           "text": {
-            "de": "Eine gute Diagnose verändert nicht alles gleichzeitig. Du nennst eine Vermutung und wählst eine gezielte, sichere Prüfung. Ein größerer Widerstand würde bei gleicher Spannung die Stromstärke verkleinern. Eine größere Spannung würde bei gleichbleibendem Widerstand die Stromstärke vergrößern. Eine heiße Glühlampe folgt dem einfachen konstanten Widerstandsmodell dagegen nicht zuverlässig. Im Alltag bedeutet Fehlersuche deshalb nicht, ein Netzgerät zu öffnen oder eine Sicherung zu überbrücken. Auch ein dickes Kabel macht einen unzulässigen Anschluss nicht sicher. Für den Lernpfad reichen vorhandene Daten und die Simulation. Du entwirfst eine nachvollziehbare Reihenfolge von Fragen, keine Reparaturanleitung für Haushaltsstrom.",
-            "en": "Good diagnosis does not change everything at once. State a hypothesis and choose one targeted, safe check. Greater resistance at the same voltage would reduce current. Greater voltage at unchanged resistance would increase current. A hot filament, however, does not reliably follow a constant-resistance model. In everyday life, troubleshooting does not mean opening a mains appliance or bypassing a fuse. A thicker cable does not make an unsuitable connection safe either. Your task is to design an understandable sequence of questions, not instructions for repairing household wiring."
+            "de": "Ändere bei der Fehlersuche nur eine Sache auf einmal. Vermutest du einen größeren Widerstand, erwartest du bei gleicher Spannung weniger Strom. Vermutest du einen offenen Schalter, prüfst du den vollständigen Weg. Eine warme Glühlampe braucht eine andere Erklärung als ein fester Widerstand. Notiere vor dem virtuellen Test deine Erwartung. Bei echten Geräten ist Fehlersuche Sache von Fachleuten; Sicherungen werden niemals überbrückt.",
+            "en": "Change only one thing at a time when investigating a fault. If you suspect higher resistance, expect less current at the same voltage. If you suspect an open switch, trace the complete path. A warm filament needs a different explanation from a fixed resistor. Write down your expectation before the virtual test. Real appliance faults belong to qualified professionals; never bypass protective devices."
           }
         },
         {
@@ -191,12 +191,12 @@
     {
       "kind": "compare",
       "title": {
-        "de": "2. Vergleichen und erklären (AB II)",
-        "en": "2. Compare and explain (level II)"
+        "de": "2. Vergleichen und erklären",
+        "en": "2. Compare and explain"
       },
       "intro": {
-        "de": "Antworte in drei kurzen Sätzen und begründe.",
-        "en": "Answer in three short sentences and give reasons."
+        "de": "Erkläre deinen Vergleich in drei kurzen Sätzen.",
+        "en": "Explain your comparison in three short sentences."
       },
       "text": {
         "de": "Vergleiche einen konstanten Widerstand und einen wärmer werdenden Glühdraht bei steigender Spannung. Warum reicht „mehr Spannung, mehr Strom“ nicht als Nachweis für Ohm?",
@@ -206,12 +206,12 @@
     {
       "kind": "reflect",
       "title": {
-        "de": "3. Deine Entscheidung (AB III)",
-        "en": "3. Your decision (level III)"
+        "de": "3. Deine Idee",
+        "en": "3. Your idea"
       },
       "intro": {
-        "de": "Entwickle und begründe eine eigene Idee in drei kurzen Sätzen.",
-        "en": "Develop and justify your own idea in three short sentences."
+        "de": "Beschreibe und begründe deine Idee in drei kurzen Sätzen.",
+        "en": "Describe and explain your idea in three short sentences."
       },
       "text": {
         "de": "Entwirf eine sichere virtuelle Untersuchung für eine unbekannte Kennlinie. Entscheide, welche Bedingung du kontrollierst, und begründe.",

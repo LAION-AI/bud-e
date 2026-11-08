@@ -22,27 +22,27 @@
         {
           "kind": "lead",
           "text": {
-            "de": "Zwei Wellen können denselben Ort erreichen und dort gemeinsam eine größere, kleinere oder verschwindende Auslenkung erzeugen. Im linearen Modell werden ihre momentanen Auslenkungen addiert. Dabei zählt nicht nur ihre Stärke, sondern auch ihre Phase: Treffen entsprechende Bewegungszustände zusammen oder gegensätzliche? Ein Umweg kann die Phase beim Eintreffen verändern. Deshalb kann ein räumlicher Wegunterschied entscheiden, ob Verstärkung oder Abschwächung entsteht. Die Wellen brauchen dafür keine Absicht und müssen einander nicht dauerhaft zerstören. Nach der Überlagerung kann sich jede im Modell weiter ausbreiten. Das beobachtete Muster hängt vom gesamten Ablauf ab.",
-            "en": "Two waves reaching one location can produce a larger, smaller or vanishing combined displacement. The linear model adds their instantaneous displacements. Strength matters, but so does phase: do matching or opposite stages meet? A longer route can change arrival phase. A path difference can therefore determine reinforcement or reduction. The waves need no intention and do not permanently destroy one another. Each can continue after overlapping in the model. The observed pattern depends on the complete process, not merely on saying two sources are present."
+            "de": "Warum kann es zwischen zwei Lautsprechern leiser statt lauter werden? Zwei Wellen können denselben Ort erreichen und dort gemeinsam eine größere, kleinere oder verschwindende Auslenkung erzeugen. Im linearen Modell werden ihre momentanen Auslenkungen addiert. Dabei zählt nicht nur ihre Stärke, sondern auch ihre Phase: Treffen entsprechende Bewegungszustände zusammen oder gegensätzliche? Ein Umweg kann die Phase beim Eintreffen verändern. Deshalb kann ein räumlicher Wegunterschied entscheiden, ob Verstärkung oder Abschwächung entsteht. Die Wellen brauchen dafür keine Absicht und müssen einander nicht dauerhaft zerstören. Nach der Überlagerung kann sich jede im Modell weiter ausbreiten. Das beobachtete Muster hängt vom gesamten Ablauf ab.",
+            "en": "Why can a position between two loudspeakers be quieter rather than louder? Two waves reaching one location can produce a larger, smaller or vanishing combined displacement. The linear model adds their instantaneous displacements. Strength matters, but so does phase: do matching or opposite stages meet? A longer route can change arrival phase. A path difference can therefore determine reinforcement or reduction. The waves need no intention and do not permanently destroy one another. Each can continue after overlapping in the model. The observed pattern depends on the complete process, not merely on saying two sources are present."
           }
         },
         {
           "kind": "paragraph",
           "text": {
-            "de": "Damit ein Interferenzmuster stabil bleibt, muss der Phasenbezug ausreichend geordnet sein. Solche Wellen nennt man kohärent. Zwei beliebige Zimmerlampen erzeugen deshalb nicht automatisch ein gut sichtbares Streifenbild. Für eine anschauliche Konstruktion helfen Wellenfronten: Sie verbinden Orte gleichen Schwingungszustands. Das Huygenssche Modell betrachtet jeden Punkt einer Front als Ausgang kleiner weiterlaufender Wellen. So lassen sich Ausbreitung und Ablenkung an Öffnungen verstehen. Es ist keine Behauptung, dass an jeder Stelle ein winziger zusätzlicher Lautsprecher sitzt. Wie jedes Modell hebt es einen Zusammenhang hervor. Es ermöglicht, Schattenränder und neue Wellenrichtungen zu erklären, die das einfache Strahlenbild allein nicht erfasst. Animationen liefern dafür sichere Bilder, ohne starke Lichtquellen aufzubauen.",
-            "en": "A stable interference pattern requires a sufficiently orderly phase relationship: coherence. Two ordinary room lamps do not automatically create clear stripes. Wavefronts connect places at the same oscillation stage. Huygens' model treats each front point as a source of small advancing waves, helping explain propagation and spreading through openings. It does not claim tiny extra loudspeakers physically occupy every point. Like any model, it highlights a relationship. It explains shadow-edge effects and new propagation directions that simple rays alone miss. Animations provide safe representations without constructing intense light sources. Knowing which representation answers the question is part of understanding interference."
+            "de": "Die Phase beschreibt den momentanen Stand einer Schwingung. Treffen gleiche Phasen zusammen, verstärken sich die Auslenkungen; bei Gegenphase schwächen sie sich. Ein dauerndes Muster verlangt eine stabile Phasenbeziehung, also Kohärenz. Die Energie verschwindet nicht an dunklen oder leisen Stellen: Sie ist räumlich anders verteilt. Nach dem Huygens-Prinzip kann jeder Punkt einer Wellenfront als Ausgangspunkt kleiner weiterer Wellen gedacht werden. Dieses Modell erklärt, warum Wellen auch hinter Kanten und Öffnungen gelangen: Beugung.",
+            "en": "Phase describes the current stage of an oscillation. Matching phases reinforce displacement; opposite phases reduce it. A stable pattern requires a stable phase relationship, called coherence. Energy does not disappear at dark or quiet positions: it is distributed differently in space. Huygens’ principle treats each point on a wavefront as a source of smaller waves. This model explains how waves reach behind edges and openings: diffraction."
           }
         },
         {
           "kind": "callout",
           "tone": "try",
           "title": {
-            "de": "Weiterdenken",
-            "en": "Think it through"
+            "de": "Denkstopp",
+            "en": "Pause and think"
           },
           "text": {
-            "de": "Zwei Quellen sind vorhanden, aber das Streifenbild wandert ständig und mittelt sich weg. Welche Information über den Phasenbezug fehlt der Behauptung „zwei Quellen genügen“?",
-            "en": "Two sources are present, but stripes continually shift and average out. What missing information about phase challenges the claim that two sources alone are enough?"
+            "de": "Warum verschwindet eine leise Stelle, wenn du dich seitlich bewegst? Erkläre mit dem Unterschied der beiden Laufwege.",
+            "en": "Why does a quiet spot disappear as you move sideways? Explain using the difference between the two travel paths."
           }
         }
       ]
@@ -57,27 +57,33 @@
         {
           "kind": "lead",
           "text": {
-            "de": "Hinter einem Doppelspalt überlagern sich Wellen aus zwei schmalen Öffnungen. Auf einem Schirm entstehen helle und dunkle Bereiche, weil der Wegunterschied vom Ort auf dem Schirm abhängt. Eine dunkle Stelle bedeutet nicht, dass eine undurchsichtige Linie dort Licht blockiert. Das Muster entsteht aus Überlagerung. Verändert sich die Wellenlänge oder die Geometrie, ändern sich die Streifen. Einfarbiges Licht liefert ein anderes Bild als weißes Licht mit vielen Wellenlängen. Deren verschiedene Muster können sich teilweise überdecken und farbige Bereiche bilden. Die Quellenbeschreibung gehört deshalb unbedingt zur Deutung des Schirmbilds.",
-            "en": "Behind a double slit, waves from two narrow openings overlap. Bright and dark regions appear because path difference varies across the screen. A dark location is not an opaque line blocking light; it results from superposition. Changing wavelength or geometry changes the stripes. Single-colour light differs from white light containing many wavelengths, whose patterns can overlap partly and form coloured regions. Understanding the source is therefore essential to interpreting the screen image rather than treating stripes as a fixed property of the apparatus."
+            "de": "Wie können zwei schmale Öffnungen ein ganzes Streifenmuster erzeugen? Hinter einem Doppelspalt überlagern sich Wellen aus zwei schmalen Öffnungen. Auf einem Schirm entstehen helle und dunkle Bereiche, weil der Wegunterschied vom Ort auf dem Schirm abhängt. Eine dunkle Stelle bedeutet nicht, dass eine undurchsichtige Linie dort Licht blockiert. Das Muster entsteht aus Überlagerung. Verändert sich die Wellenlänge oder die Geometrie, ändern sich die Streifen. Einfarbiges Licht liefert ein anderes Bild als weißes Licht mit vielen Wellenlängen. Deren verschiedene Muster können sich teilweise überdecken und farbige Bereiche bilden. Die Quellenbeschreibung gehört deshalb unbedingt zur Deutung des Schirmbilds.",
+            "en": "How can two narrow openings produce a whole pattern of stripes? Behind a double slit, waves from two narrow openings overlap. Bright and dark regions appear because path difference varies across the screen. A dark location is not an opaque line blocking light; it results from superposition. Changing wavelength or geometry changes the stripes. Single-colour light differs from white light containing many wavelengths, whose patterns can overlap partly and form coloured regions. Understanding the source is therefore essential to interpreting the screen image rather than treating stripes as a fixed property of the apparatus."
           }
         },
         {
-          "kind": "paragraph",
-          "text": {
-            "de": "Auch ein Einzelspalt erzeugt ein Beugungsbild. Dazu können Beiträge aus verschiedenen Bereichen derselben Öffnung miteinander interferieren. Das widerlegt die Vorstellung, Interferenz brauche immer zwei getrennte Löcher. In einem wirklichen Doppelspaltbild wirken die Aufteilung zwischen den Öffnungen und die endliche Breite jeder Öffnung zusammen. Ein sehr vereinfachtes Modell kann deshalb nicht jedes Detail vorhersagen. Wichtig ist die Unterscheidung: Beugung beschreibt das Ausbreiten hinter Begrenzungen, Interferenz die Überlagerung der Beiträge. Beide gehören bei vielen Beobachtungen zusammen. Du musst hier keine Streifenabstände berechnen. Vergleiche gedanklich, welche Anordnung verändert wurde und welches Merkmal des Musters davon betroffen sein könnte. Eigene Laser-, Sonnenlicht- oder Hochleistungslichtversuche sind ausdrücklich nicht Teil der Aufgabe; eine virtuelle Öffnung ist ausreichend.",
-            "en": "A single slit also produces diffraction. Contributions from different parts of the same opening interfere, disproving the idea that interference always needs two separate holes. A real double-slit pattern combines separation between openings with each opening's finite width, so an oversimplified model misses details. Distinguish diffraction, spreading around boundaries, from interference, superposition of contributions. They work together in many observations. No stripe spacing needs calculating here. Compare which part of the arrangement changed and which pattern feature it might affect. Laser, sunlight and high-power light experiments are explicitly excluded; a virtual opening is sufficient. The goal is interpreting structure, not building a bright beam."
-          }
+          "kind": "list",
+          "items": [
+            {
+              "de": "Für kohärentes, gleichphasiges Licht liegen helle Doppelspaltstreifen bei einem Gangunterschied Δs = nλ. λ ist die Wellenlänge, n eine ganze Zahl. Dunkle Stellen liegen bei halbzahligem Vielfachen, wenn beide Beiträge gleich stark sind. Mit Spaltabstand d gilt für helle Richtungen d sin θ = nλ.",
+              "en": "For coherent, in-phase light, bright double-slit fringes occur at path difference Δs = nλ. λ is wavelength and n an integer. Dark positions occur at half-integer multiples when both contributions have equal strength. With slit separation d, bright directions satisfy d sin θ = nλ."
+            },
+            {
+              "de": "Größere Wellenlänge bedeutet größere Streifenabstände. Die endliche Breite jedes einzelnen Spalts erzeugt zusätzlich eine Beugungshülle: Nicht alle hellen Streifen sind gleich intensiv. Weißes Licht enthält viele Wellenlängen und zeigt deshalb auseinanderlaufende Farben.",
+              "en": "Longer wavelengths produce wider fringe spacing. Each slit’s finite width adds a diffraction envelope: bright fringes are not all equally intense. White light contains many wavelengths, producing colours that separate away from the centre."
+            }
+          ]
         },
         {
           "kind": "callout",
           "tone": "try",
           "title": {
-            "de": "Weiterdenken",
-            "en": "Think it through"
+            "de": "Denkstopp",
+            "en": "Pause and think"
           },
           "text": {
-            "de": "Eine Animation zeigt beim Schließen eines Spalts weiterhin ein Muster. Wie würdest du erklären, warum das keine Widerlegung der Wellenbeschreibung ist? Unterscheide Öffnungszahl und Beiträge innerhalb einer Öffnung.",
-            "en": "A simulation still shows a pattern after one slit closes. Why does this not disprove the wave description? Distinguish the number of openings from contributions within one opening."
+            "de": "Vergleiche rotes und blaues Licht am gleichen Doppelspalt. Welche Streifen liegen weiter auseinander? Begründe mit der Wellenlänge.",
+            "en": "Compare red and blue light at the same double slit. Which fringes are farther apart? Explain using wavelength."
           }
         }
       ]
@@ -92,27 +98,27 @@
         {
           "kind": "lead",
           "text": {
-            "de": "Eine hinlaufende Welle und eine passende zurücklaufende reflektierte Welle können eine stehende Welle bilden. Ihr Muster wandert nicht als Ganzes durch den Raum. Bestimmte Orte bleiben stets ohne Auslenkung: Knoten. Dazwischen liegen Schwingungsbäuche mit großer Bewegungsamplitude. Das heißt nicht, dass überall derselbe Bewegungszustand herrscht. Einige Punkte bewegen sich stark, andere bleiben ruhig. Zwei entgegengesetzte Ausbreitungen erzeugen gemeinsam diese räumliche Ordnung. Die sichtbare Ruhe des Musters darf daher nicht mit vollständigem Stillstand des Systems verwechselt werden. Energie kann weiterhin zwischen verschiedenen Formen wechseln.",
-            "en": "An outgoing wave and a suitable reflected wave can form a standing wave. Its overall pattern does not travel through space. Some locations remain undisplaced, called nodes; between them are antinodes with large motion amplitude. This does not mean every location shares the same state. Some move strongly while others remain still. Opposite propagations jointly create this spatial order. A stationary pattern must therefore not be confused with a motionless system. Energy can continue exchanging between forms even though the pattern itself stays in place."
+            "de": "Warum kann eine Gitarrensaite mehrere Töne mit bestimmter Ordnung erzeugen? Eine hinlaufende Welle und eine passende zurücklaufende reflektierte Welle können eine stehende Welle bilden. Ihr Muster wandert nicht als Ganzes durch den Raum. Bestimmte Orte bleiben stets ohne Auslenkung: Knoten. Dazwischen liegen Schwingungsbäuche mit großer Bewegungsamplitude. Das heißt nicht, dass überall derselbe Bewegungszustand herrscht. Einige Punkte bewegen sich stark, andere bleiben ruhig. Zwei entgegengesetzte Ausbreitungen erzeugen gemeinsam diese räumliche Ordnung. Die sichtbare Ruhe des Musters darf daher nicht mit vollständigem Stillstand des Systems verwechselt werden. Energie kann weiterhin zwischen verschiedenen Formen wechseln.",
+            "en": "Why can a guitar string produce several tones in an ordered pattern? An outgoing wave and a suitable reflected wave can form a standing wave. Its overall pattern does not travel through space. Some locations remain undisplaced, called nodes; between them are antinodes with large motion amplitude. This does not mean every location shares the same state. Some move strongly while others remain still. Opposite propagations jointly create this spatial order. A stationary pattern must therefore not be confused with a motionless system. Energy can continue exchanging between forms even though the pattern itself stays in place."
           }
         },
         {
           "kind": "paragraph",
           "text": {
-            "de": "Randbedingungen entscheiden, welche Muster möglich sind. Ein festes Ende kann nicht beliebig mitschwingen, ein freies Ende verhält sich anders. Zwischen zwei festen Enden passen nur bestimmte räumliche Schwingungsformen. Das erklärt, warum eine Saite bevorzugte Eigenfrequenzen besitzt. Die Begrenzungen wählen erlaubte Muster aus; sie müssen nicht jede Frequenz gleich gut unterstützen. Diese Vorstellung wird später auch für Quantenmodelle wichtig, obwohl eine Elektronen-Wellenfunktion keine gewöhnliche Seilauslenkung ist. Die Ähnlichkeit betrifft die Rolle von Randbedingungen, nicht die vollständige Bedeutung der Welle. Für ein Musikinstrument ist die Auswahl erwünscht; bei einer technischen Leitung kann sie stören. Eine Simulation mit sichtbaren Knoten hilft, diese beiden Anwendungen auseinanderzuhalten, ohne gespannte Seile oder laute Dauertöne zu benötigen.",
-            "en": "Boundary conditions determine the possible patterns. A fixed end cannot move freely; a free end behaves differently. Between fixed ends, only particular spatial modes fit. This explains a string's preferred natural frequencies: boundaries select allowed patterns rather than support every frequency equally. The idea later helps with quantum models, although an electron wavefunction is not an ordinary string displacement. The resemblance concerns boundaries, not the wave's complete meaning. In an instrument such selection is useful; in a technical line it may be unwanted. A simulation showing nodes helps distinguish applications without tensioned strings or loud continuous tones. The same visible pattern can therefore serve different engineering purposes."
+            "de": "Eine stehende Welle entsteht durch passende gegenläufige Wellen. Knoten bleiben in Ruhe, Bäuche haben maximale Schwingungsweite. Benachbarte Knoten sind λ/2 voneinander entfernt. Bei zwei festen Enden passen ganze Anzahlen halber Wellenlängen auf die Saite: L = nλ/2. Zusammen mit v = fλ ergeben sich die Eigenfrequenzen. Dabei bezeichnet v die Wellengeschwindigkeit und f die Frequenz. Ein festes Ende reflektiert die Auslenkung mit Vorzeichenwechsel, ein freies ohne. Die Randbedingungen entscheiden deshalb, welche Schwingungsformen möglich sind.",
+            "en": "A standing wave results from suitable oppositely travelling waves. Nodes remain stationary; antinodes have maximum oscillation amplitude. Adjacent nodes are λ/2 apart. With two fixed ends, a whole number of half wavelengths fits along the string: L = nλ/2. Combined with v = fλ this determines natural frequencies. Here v is wave speed and f frequency. A fixed end reflects displacement with reversal; a free end reflects without reversal. Boundary conditions therefore determine which vibration patterns are possible."
           }
         },
         {
           "kind": "callout",
           "tone": "try",
           "title": {
-            "de": "Weiterdenken",
-            "en": "Think it through"
+            "de": "Denkstopp",
+            "en": "Pause and think"
           },
           "text": {
-            "de": "Gestalte zwei beschriftete Bilder: laufende Welle und stehendes Muster. Woran würde jemand trotz ähnlicher Wellenform erkennen, ob der gesamte Verlauf weiterwandert? Zeige zusätzlich einen Knoten.",
-            "en": "Create labelled pictures of a travelling wave and standing pattern. Despite similar shapes, how could someone tell whether the whole pattern moves? Also mark a node."
+            "de": "Skizziere Grundschwingung und nächste Eigenschwingung einer beidseitig festen Saite. Wo liegen zusätzliche Knoten, und was ändert sich am Ton?",
+            "en": "Sketch the fundamental and next mode of a string fixed at both ends. Where are extra nodes, and how does pitch change?"
           }
         }
       ]
@@ -120,34 +126,34 @@
     {
       "key": "interferometer",
       "title": {
-        "de": "Ein Wegunterschied wird zur Nachricht",
-        "en": "A path difference becomes information"
+        "de": "Farben werden messbare Abstände",
+        "en": "Colours become measurable distances"
       },
       "blocks": [
         {
           "kind": "lead",
           "text": {
-            "de": "Ein Interferometer teilt eine Welle auf verschiedene Wege auf und führt die Beiträge wieder zusammen. Ihre relative Phase beeinflusst die beobachtete Helligkeit. Eine kleine Veränderung eines Wegs kann dadurch ein deutliches Signal erzeugen. Das Gerät macht etwas sichtbar, das mit einem gewöhnlichen Lineal schwer zugänglich wäre. Dabei wird nicht einfach eine winzige Strecke fotografiert. Ein gemessenes Muster wird mithilfe eines Modells mit der Wegänderung verbunden. Quelle, Spiegel, Stabilität und Auswertung gehören gemeinsam zur Messidee. Eine einzelne helle oder dunkle Anzeige erzählt ohne diese Angaben noch nicht, was sich verändert hat.",
-            "en": "An interferometer splits a wave into different paths and recombines them. Relative phase affects measured brightness, so a small path change can produce a clear signal. This reveals changes difficult to access with an ordinary ruler. The device does not simply photograph a tiny distance. A model links a measured pattern to a path change. Source, mirrors, stability and analysis all belong to the measurement idea. One bright or dark reading does not by itself establish what changed."
+            "de": "Wie kannst du die Wellenlänge einer Farbe bestimmen, ohne eine einzelne Welle zu sehen? Ein Beugungsgitter enthält viele regelmäßig angeordnete schmale Öffnungen oder Linien. Ihre Beiträge verstärken sich in ausgewählten Richtungen. Im Vergleich zum Doppelspalt entstehen schärfere Hauptmaxima. Für senkrechten Einfall gilt d sin θ = nλ. Der Gitterabstand d ist bekannt; die Richtung θ eines Maximums macht die Wellenlänge λ zugänglich. n zählt die Ordnung, ausgehend vom mittleren Maximum.",
+            "en": "How can you determine a colour’s wavelength without seeing an individual wave? A diffraction grating contains many regularly spaced narrow openings or lines. Their contributions reinforce in selected directions. Compared with a double slit, the principal maxima become sharper. For normal incidence, d sin θ = nλ. Grating spacing d is known; the direction θ of a maximum reveals wavelength λ. The integer n counts the order outward from the central maximum."
           }
         },
         {
           "kind": "paragraph",
           "text": {
-            "de": "Auch Störungen können den Phasenbezug verändern, etwa mechanische Erschütterungen oder wechselnde optische Eigenschaften eines Materials. Präzision verlangt deshalb Kontrolle, nicht nur empfindliche Sensoren. In der Forschung nutzen große Interferometer dieses Prinzip unter aufwendigen Bedingungen, beispielsweise bei der Untersuchung von Gravitationswellen. Die Grundidee bleibt verständlich: Wege werden verglichen, und Überlagerung übersetzt Unterschiede in ein Signal. Für eine eigene Ausstellungsidee könntest du zwei animierte Wege zeigen und eine einzige Stellgröße virtuell verändern. Ergänze ausdrücklich, welche andere Ursache dasselbe Signal vortäuschen könnte. Damit erklärst du gleichzeitig Messprinzip und Quellenkritik. Ein beeindruckendes Streifenbild ist weder eine unmittelbare Abbildung des ganzen Raums noch eine unfehlbare Diagnose. Es wird erst durch kontrollierte Bedingungen zu belastbarer Evidenz.",
-            "en": "Disturbances can also change phase relationships, including mechanical vibration or altered optical properties. Precision therefore requires control, not merely sensitive detectors. Large research interferometers use this principle under demanding conditions, for example in gravitational-wave observations. The basic idea remains accessible: compare paths and let superposition translate differences into a signal. For an exhibition, show two animated routes and vary one virtual control. State another cause that could imitate the signal. This explains both measurement and critical interpretation. An impressive pattern is neither a direct picture of all space nor an infallible diagnosis. Controlled conditions turn it into reliable evidence about a particular change."
+            "de": "Auf einem Schirm misst du zunächst seitliche Abstände, nicht direkt Winkel. Dazu gehört auch der Abstand zwischen Gitter und Schirm. Bei kleinen Winkeln vereinfacht sich der Zusammenhang; bei großen musst du die Geometrie genauer berücksichtigen. Mehrfarbiges Licht erzeugt überlagerte Muster. Ein Spektrometer trennt diese Informationen und ordnet Intensitäten den Wellenlängen zu. Geräteauflösung, unklare Maxima und Messunsicherheit begrenzen, wie genau zwei nahe Farben unterschieden werden können.",
+            "en": "On a screen you first measure sideways distances, not angles directly. You also need the grating-to-screen distance. Small angles simplify the relationship; large angles require more careful geometry. Multicoloured light produces overlapping patterns. A spectrometer separates this information and assigns intensity to wavelength. Instrument resolution, unclear maxima and measurement uncertainty limit how accurately neighbouring colours can be distinguished."
           }
         },
         {
           "kind": "callout",
           "tone": "try",
           "title": {
-            "de": "Weiterdenken",
-            "en": "Think it through"
+            "de": "Denkstopp",
+            "en": "Pause and think"
           },
           "text": {
-            "de": "Entwirf einen virtuellen Messplatz, an dem ein einziges verändertes Element das Muster verschiebt. Welche zweite Ursache müsstest du ausschließen, bevor du den Effekt eindeutig deutest?",
-            "en": "Design a virtual measurement station where one changed element shifts the pattern. Which second cause must be excluded before interpreting the effect unambiguously?"
+            "de": "Welche Angaben braucht ein Foto eines Gittermusters, damit du Farben quantitativ vergleichen kannst? Nenne mehr als die Bildschirmhelligkeit.",
+            "en": "What information must accompany a photograph of a grating pattern to compare colours quantitatively? Name more than screen brightness."
           }
         },
         {
@@ -166,13 +172,6 @@
                 "en": "PhET: interactive model"
               },
               "url": "https://phet.colorado.edu/de/simulations/wave-on-a-string"
-            },
-            {
-              "label": {
-                "de": "LIGO: Interferometrie",
-                "en": "LIGO: interferometry"
-              },
-              "url": "https://www.ligo.caltech.edu/page/what-is-interferometer"
             }
           ]
         }
@@ -191,8 +190,8 @@
         "en": "Complete eight technical terms from the reading."
       },
       "text": {
-        "de": "Der zeitliche Schwingungszustand wird durch die ___ beschrieben. Ein geordneter Phasenbezug heißt ___. Der Unterschied zweier Wege ist der ___. Überlagerung erzeugt ___. Ausbreitung hinter Begrenzungen heißt ___. Ruhige Orte einer stehenden Welle sind ___. Besonders stark schwingende Orte heißen ___. Ein Messgerät mit geteilten und wieder vereinigten Wegen heißt ___.",
-        "en": "The stage of an oscillation is described by ___. An orderly phase relationship is ___. The difference between routes is ___. Superposition produces ___. Spreading beyond boundaries is ___. Unmoving locations in a standing wave are ___. Locations with strongest oscillation are ___. A device splitting and recombining paths is an ___."
+        "de": "Bei der Überlagerung addieren sich die momentanen ___. Der momentane Schwingungsstand heißt ___. Eine stabile Phasenbeziehung bezeichnet man als ___. Wellen gelangen durch ___ auch hinter Kanten. Helle Doppelspaltstreifen hängen vom Unterschied der ___ ab. Eine stehende Welle besitzt ruhende ___. Zwischen zwei benachbarten Knoten liegt eine halbe ___. Ein Gitter hilft bei der Untersuchung eines ___.",
+        "en": "During superposition, instantaneous ___ add. The current stage of oscillation is called ___. A stable phase relationship is called ___. Waves reach behind edges through ___. Bright double-slit fringes depend on the difference between travel ___. A standing wave contains stationary ___. Adjacent nodes are separated by half a ___. A grating helps investigate a ___."
       }
     },
     {
@@ -206,8 +205,8 @@
         "en": "Answer in three or four short sentences. Use the reading to explain your reasoning; no calculation is needed."
       },
       "text": {
-        "de": "Vergleiche Doppelspalt, Einzelspalt und stehende Welle: Welche Beiträge überlagern sich jeweils? Erkläre, warum eine dunkle Stelle oder ein Knoten keine allgemeine Vernichtung aller Energie bedeutet.",
-        "en": "Compare a double slit, single slit and standing wave: which contributions overlap in each? Explain why a dark location or node does not mean all energy is destroyed."
+        "de": "Vergleiche einen Doppelspalt mit einer beidseitig festen Saite. Erkläre, wie Überlagerung in beiden Fällen Muster erzeugt und was helle Streifen von Schwingungsknoten unterscheidet.",
+        "en": "Compare a double slit with a string fixed at both ends. Explain how superposition creates patterns in both and how bright fringes differ from vibration nodes."
       }
     },
     {
@@ -221,8 +220,8 @@
         "en": "Develop your own reasoned idea in three or four short sentences. Several answers are possible."
       },
       "text": {
-        "de": "Entwirf eine virtuelle Ausstellung, die einen Wegunterschied in ein sichtbares Muster übersetzt. Benenne eine gezielte Veränderung und eine Störung, die zu einer falschen Deutung führen könnte.",
-        "en": "Design a virtual exhibit translating a path difference into a visible pattern. Identify a deliberate change and a disturbance that could cause misinterpretation."
+        "de": "Du entwirfst eine kleine Ausstellung zur Frage „Wie misst man eine Farbe?“. Wähle Doppelspalt oder Gitter, begründe deine Wahl und erkläre eine Grenze der Messgenauigkeit.",
+        "en": "Design a small exhibit asking “How do you measure a colour?”. Choose a double slit or grating, justify your choice and explain one limit on accuracy."
       }
     }
   ]

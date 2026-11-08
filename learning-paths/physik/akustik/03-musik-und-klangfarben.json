@@ -230,8 +230,8 @@
     {
       "kind": "compare",
       "title": {
-        "de": "Erklären statt nur aufzählen",
-        "en": "Explain rather than just list"
+        "de": "2. Vergleichen und erklären",
+        "en": "2. Compare and explain"
       },
       "intro": {
         "de": "Verbinde die Ideen in drei bis vier Sätzen. Eine Rechnung brauchst du nicht.",
@@ -245,8 +245,8 @@
     {
       "kind": "reflect",
       "title": {
-        "de": "Deine Idee für den Alltag",
-        "en": "Your everyday idea"
+        "de": "3. Deine Alltagsidee",
+        "en": "3. Your everyday idea"
       },
       "intro": {
         "de": "Entwickle eine eigene Idee und begründe sie mit Physik.",

@@ -22,27 +22,27 @@
         {
           "kind": "lead",
           "text": {
-            "de": "Ein geladenes Teilchen braucht keinen mechanischen Schubs, wenn ein elektrisches Feld auf es wirkt. Bei positiver Ladung zeigt die Kraft in Feldrichtung, bei negativer dagegen. Zeigt die Kraft entlang der Bewegung, kann sie das Tempo erhöhen; zeigt sie entgegen, bremst sie. Wirkt sie seitlich, verändert sich die Richtung. Ob daraus eine gerade oder gekrümmte Bahn entsteht, hängt also nicht nur von den Feldpfeilen ab. Auch die anfängliche Geschwindigkeit und die Ladung müssen bekannt sein. Dasselbe Feld kann verschiedene Teilchen deshalb sehr unterschiedlich beeinflussen.",
-            "en": "A charged particle needs no mechanical push when an electric field acts on it. For positive charge the force follows the field; for negative charge it points oppositely. Along the motion it can increase speed, opposite the motion it can slow it, and sideways it changes direction. A straight or curved path therefore depends on more than field arrows. Initial velocity and charge also matter. The same field can consequently affect different particles in very different ways."
+            "de": "Wie lässt sich ein Elektronenstrahl lenken, ohne ihn anzufassen? Auf eine Ladung q wirkt im elektrischen Feld E die Kraft F = qE. Positive Ladungen werden in Feldrichtung beschleunigt, negative entgegen der Feldrichtung. Beschleunigung bedeutet eine Änderung der Geschwindigkeit: des Tempos, der Richtung oder beider. Welche Bahn entsteht, hängt deshalb zusätzlich davon ab, wie das Teilchen ins Feld eintritt.",
+            "en": "How can an electron beam be steered without touching it? A charge q in electric field E experiences force F = qE. Positive charges accelerate along the field; negative charges accelerate against it. Acceleration means a change in velocity: speed, direction or both. The resulting path therefore also depends on how the particle enters the field."
           }
         },
         {
           "kind": "paragraph",
           "text": {
-            "de": "Eine Beschleunigungsspannung beschreibt einen Energieunterschied pro Ladung. Die Feldanordnung kann elektrische potenzielle Energie in Bewegungsenergie überführen. Für die Teilchenphysik ist das wichtiger als das Alltagsbild vom „stärkeren Strom“. Stromstärke zählt transportierte Ladung pro Zeit; die Energie eines einzelnen beschleunigten Teilchens ist eine andere Frage. In einem Querfeld beginnt ein Teilchen womöglich geradlinig, erhält aber fortlaufend eine seitliche Geschwindigkeitsänderung. Das erinnert an einen waagerechten Wurf, nur dass hier die elektrische Kraft statt der Gewichtskraft die Querwirkung liefert. Die Analogie hat Grenzen: Andere Ladungen erfahren andere Kräfte, und reale Felder sind nicht überall homogen. Beschleunigerröhren und Hochspannung bleiben ausschließlich Modelle auf dem Bildschirm, keine Bau- oder Reparaturaufgabe.",
-            "en": "An accelerating voltage describes an energy difference per charge. The arrangement can convert electric potential energy into kinetic energy. That matters more for particle physics than an everyday picture of “stronger current”. Current measures charge transported per time; an individual particle's energy is another question. In a transverse field, a particle may start straight but continually acquire sideways velocity. This resembles a horizontal projectile, except electrical force supplies the sideways effect instead of gravity. The analogy has limits: different charges feel different forces, and real fields are not uniform everywhere. Accelerator tubes and high voltages remain screen models only, never construction or repair projects."
+            "de": "Fliegt ein Teilchen entlang eines homogenen Feldes, wird es schneller oder langsamer. Beim seitlichen Eintritt wird seine Bahn gekrümmt; ohne weitere Kräfte ähnelt sie einem waagerechten Wurf. Durchläuft es eine beschleunigende Spannung U, nimmt seine Bewegungsenergie um |q|U zu. Die Betragsstriche bedeuten, dass hier die Größe der Ladung zählt. Ein Elektronenvolt, kurz eV, ist die Energieänderung einer Elementarladung bei einem Volt. Es ist eine Energieeinheit, keine Spannung. Ein größerer Strahlstrom bedeutet dagegen mehr transportierte Ladung pro Zeit, nicht automatisch schnellere einzelne Teilchen.",
+            "en": "A particle travelling along a uniform field speeds up or slows down. Entering sideways, its path curves; without other forces it resembles a horizontal projectile. Passing through an accelerating voltage U increases kinetic energy by |q|U. The bars indicate charge magnitude. An electronvolt, or eV, is the energy change of one elementary charge passing through one volt. It is an energy unit, not a voltage. A larger beam current instead means more charge transported per time, not automatically faster individual particles."
           }
         },
         {
           "kind": "callout",
           "tone": "try",
           "title": {
-            "de": "Weiterdenken",
-            "en": "Think it through"
+            "de": "Denkstopp",
+            "en": "Pause and think"
           },
           "text": {
-            "de": "Zeichne zwei Teilchen mit gleicher Anfangsrichtung, aber entgegengesetzter Ladung im selben Querfeld. Warum genügt ein gemeinsamer Bahnpfeil nicht?",
-            "en": "Draw particles with equal initial direction but opposite charges in one transverse field. Why is one shared trajectory arrow insufficient?"
+            "de": "Vergleiche eine höhere Beschleunigungsspannung mit einem größeren Strahlstrom. Welche Änderung betrifft die Energie eines einzelnen Elektrons?",
+            "en": "Compare a higher accelerating voltage with a larger beam current. Which change affects the energy of an individual electron?"
           }
         }
       ]
@@ -57,27 +57,33 @@
         {
           "kind": "lead",
           "text": {
-            "de": "Ein bewegtes geladenes Teilchen kann in einem Magnetfeld eine Lorentzkraft erfahren. Sie steht senkrecht zur Bewegungsrichtung und zum Magnetfeld. Bei entgegengesetztem Ladungsvorzeichen kehrt sich die Kraftrichtung um. Eine Bewegung parallel zum Feld erzeugt dagegen keine solche seitliche Kraft. Darum ist „Magnet zieht Elektronen an“ eine irreführende Kurzbeschreibung. Das Verhalten unterscheidet sich grundlegend von der Anziehung eines Eisenstücks durch einen Permanentmagneten. Ein Teilchen muss für die hier betrachtete magnetische Kraft bewegt sein, und seine Richtung ist für die Wirkung entscheidend.",
-            "en": "A moving charged particle can experience a magnetic Lorentz force. It is perpendicular to both motion and magnetic field. Reversing charge reverses the force direction. Motion parallel to the field produces no such sideways force. “A magnet attracts electrons” is therefore misleading. This differs fundamentally from a permanent magnet attracting iron. For the magnetic force considered here, the particle must be moving, and its direction determines the effect."
+            "de": "Warum braucht ein Teilchenbeschleuniger Magnete und trotzdem elektrische Felder? Die magnetische Lorentzkraft wirkt auf bewegte Ladungen seitlich: senkrecht zur Bewegungsrichtung und zum Magnetfeld. Bei senkrechtem Eintritt gilt für ihren Betrag F = |q|vB. Dabei ist v das Tempo und B die magnetische Flussdichte, ein Maß für die Stärke des Magnetfeldes. Bewegt sich die Ladung parallel zum Feld, verschwindet diese magnetische Kraft.",
+            "en": "Why does a particle accelerator need magnets and still need electric fields? The magnetic Lorentz force acts sideways on moving charges: perpendicular to motion and magnetic field. For perpendicular entry its magnitude is F = |q|vB. Here v is speed and B is magnetic flux density, a measure of magnetic field strength. If the charge moves parallel to the field, this magnetic force vanishes."
           }
         },
         {
-          "kind": "paragraph",
-          "text": {
-            "de": "Steht die Geschwindigkeit quer zu einem gleichmäßigen Magnetfeld, kann eine Kreisbahn entstehen. Die Kraft lenkt fortwährend nach innen, während der Betrag der Geschwindigkeit im idealen Fall gleich bleibt. Eine rein magnetische Kraft verrichtet dabei keine Arbeit am Teilchen: Sie ändert die Richtung, nicht seine Bewegungsenergie. Eine zusätzliche Bewegung entlang der Feldrichtung kann aus dem Kreis eine Schraubenbahn machen. In einem wirklichen Teilchenbeschleuniger übernehmen deshalb elektrische und magnetische Anordnungen verschiedene Aufgaben. Elektrische Felder liefern gezielt Energie, Magnete lenken oder bündeln den Strahl. Dieses Zusammenspiel erklärt, warum ein großes Magnetfeld nicht automatisch ein besonders energiereiches Teilchen erzeugt. Es braucht eine vollständige Energiekette. Eine Bahnzeichnung sollte daher Feldrichtung, Geschwindigkeit, Kraft und Energieänderung nicht als austauschbare Pfeile behandeln. Eine gekrümmte Bahn beweist daher für sich genommen noch keinen Energiegewinn.",
-            "en": "With velocity perpendicular to a uniform magnetic field, circular motion is possible. The force continually points inward while speed remains unchanged in the ideal model. A purely magnetic force does no work on the particle: it changes direction rather than kinetic energy. Additional motion along the field can create a helical path. Real accelerators therefore give electric and magnetic arrangements different roles. Electric fields supply energy; magnets steer or focus the beam. Their cooperation explains why a large magnetic field does not automatically produce a high-energy particle. A complete energy chain is needed. A trajectory diagram must distinguish field direction, velocity, force and energy change rather than treat their arrows as interchangeable. Curvature alone therefore cannot establish an energy gain; the direction of force relative to motion matters."
-          }
+          "kind": "list",
+          "items": [
+            {
+              "de": "In einem zeitlich konstanten Magnetfeld ändert die Kraft allein die Richtung, nicht die Bewegungsenergie. Bei senkrechtem Eintritt entsteht eine Kreisbahn. Für nichtrelativistische Teilchen ist ihr Radius r = mv/(|q|B): Größerer Impuls mv macht die Bahn weiter, stärkeres B enger. Mit einem zusätzlichen Geschwindigkeitsanteil entlang des Feldes entsteht eine Schraubenbahn.",
+              "en": "In a constant magnetic field the force changes direction, not kinetic energy. Perpendicular entry produces a circular orbit. For nonrelativistic particles its radius is r = mv/(|q|B): greater momentum mv makes a wider orbit, stronger B a tighter one. An additional velocity component along the field produces a helix."
+            },
+            {
+              "de": "Elektrische Felder können Energie zuführen, Magnete den Strahl führen. Ein Magnet ist also keine zusätzliche Energiequelle für die umlaufenden Teilchen. Bei sehr hohen Geschwindigkeiten muss die Impulsbeschreibung relativistisch erweitert werden.",
+              "en": "Electric fields can supply energy while magnets guide the beam. A magnet is therefore not an extra energy source for circulating particles. At very high speeds, momentum needs a relativistic description."
+            }
+          ]
         },
         {
           "kind": "callout",
           "tone": "try",
           "title": {
-            "de": "Weiterdenken",
-            "en": "Think it through"
+            "de": "Denkstopp",
+            "en": "Pause and think"
           },
           "text": {
-            "de": "Ein Magnet lenkt einen Strahl sichtbar ab. Welche zusätzliche Information bräuchtest du, bevor du behauptest, die Teilchen seien dadurch schneller geworden?",
-            "en": "A magnet visibly deflects a beam. What additional information is needed before claiming the particles became faster?"
+            "de": "Ein Strahl wird im stärkeren Magnetfeld enger gekrümmt. Warum folgt daraus nicht, dass die Teilchen langsamer geworden sind?",
+            "en": "A beam bends more sharply in a stronger magnetic field. Why does that not mean its particles have slowed down?"
           }
         }
       ]
@@ -92,27 +98,27 @@
         {
           "kind": "lead",
           "text": {
-            "de": "In einem stromdurchflossenen leitenden Material bewegen sich Ladungsträger gerichtet. Ein passend ausgerichtetes Magnetfeld lenkt sie seitlich ab. Dadurch sammelt sich an einer Seite etwas mehr Ladung, an der anderen fehlt entsprechend Ladung. Zwischen den Seiten entsteht ein elektrisches Feld mit einer messbaren Hall-Spannung. Die Ladungstrennung wächst nicht beliebig weiter. Ihre elektrische Wirkung kann die magnetische seitliche Kraft schließlich ausgleichen. Das Material erreicht einen Zustand, in dem die Ladungsträger nicht immer weiter an den Rand gedrückt werden. Die Wirkung ist damit ein Beispiel für ein selbst aufgebautes Gleichgewicht.",
-            "en": "Charge carriers move in an organised way through a current-carrying conductor. A suitably oriented magnetic field deflects them sideways. Charge accumulates slightly on one side, with a corresponding deficit on the other. This creates an electric field and a measurable Hall voltage across the material. Separation does not increase indefinitely: its electrical effect can eventually balance the sideways magnetic force. Carriers then stop being pushed continually towards the edge. The effect is an example of a self-established balance."
+            "de": "Wie erkennt ein Sensor die Drehung eines Rads, ohne es zu berühren? Ein Hall-Sensor kann Änderungen eines Magnetfeldes messen. Fließt Strom durch ein dünnes Plättchen und steht ein Magnetfeld passend dazu, werden bewegte Ladungsträger seitlich abgelenkt. An gegenüberliegenden Seiten sammeln sich unterschiedliche Ladungen. Dadurch entsteht ein elektrisches Querfeld und eine messbare Hall-Spannung. Der Effekt übersetzt eine magnetische Einwirkung in ein elektrisches Signal.",
+            "en": "How does a sensor detect a wheel turning without touching it? A Hall sensor can measure changes in a magnetic field. When current flows through a thin plate in a suitably oriented field, moving charge carriers are deflected sideways. Different charges accumulate on opposite sides, creating a transverse electric field and a measurable Hall voltage. The effect translates a magnetic influence into an electrical signal."
           }
         },
         {
           "kind": "paragraph",
           "text": {
-            "de": "Hall-Sensoren können eine magnetische Wirkung in ein elektrisches Signal übersetzen. So lassen sich beispielsweise Positionen oder Drehbewegungen erfassen, ohne dass ein mechanischer Kontakt jedes Mal geschlossen werden muss. Die Spannung ist aber keine direkte Fotografie des Magneten. Ihre Deutung hängt von Stromrichtung, Material, Geometrie und Feldorientierung ab. Auch das Vorzeichen kann Informationen über die vorherrschenden Ladungsträger liefern. Ein bloßes „mehr Spannung bedeutet mehr Bewegung“ wäre zu ungenau. Für einen gedachten Fahrradsensor müsstest du sagen, welcher Magnet an welcher Stelle vorbeikommt und welche Signaländerung erwartet wird. Das ist eine Gestaltungsaufgabe auf Papier oder in einer Simulation. An realen Bremsen, Motorsteuerungen oder Sicherheitssensoren wird dafür nichts verändert. Eine Erklärung kann technisch interessant sein, ohne einen Eingriff zu verlangen.",
-            "en": "Hall sensors translate a magnetic effect into an electrical signal. They can detect position or rotation without repeatedly closing a mechanical contact. The voltage is not a direct photograph of the magnet, however. Interpretation depends on current direction, material, geometry and field orientation. Its sign can also reveal information about the dominant charge carriers. “More voltage means more motion” is too vague. For an imagined bicycle sensor, specify which magnet passes which point and what signal change should follow. This is a paper or simulation design task. Do not modify real brakes, motor controls or safety sensors. A technically interesting explanation does not require interfering with an actual device."
+            "de": "Die Ladungstrennung wächst nicht unbegrenzt. Schließlich gleicht die elektrische Querkraft die magnetische aus. Die Hall-Spannung hängt unter anderem von Feldstärke, Strom, Material und Dicke des Plättchens ab. Ihr Vorzeichen kann bei bekannter Anordnung Hinweise auf die Ladungsträger liefern. In Metallen sind das Elektronen; in Halbleitern können auch positiv beschriebene Fehlstellen, sogenannte Löcher, beitragen. Ein vorbeilaufender Magnet erzeugt ein wechselndes Sensorsignal. Erst die Auswertung der Pulse macht daraus eine Drehzahl. Eine Kalibrierung ordnet dem Signal verlässliche Messwerte zu.",
+            "en": "Charge separation does not grow without limit. Eventually the electric sideways force balances the magnetic one. Hall voltage depends on field strength, current, material and plate thickness. Its sign can indicate the charge carriers when the arrangement is known. Metals conduct through electrons; semiconductors can also involve positively described missing-electron states called holes. A passing magnet produces a changing sensor signal. Processing its pulses turns it into a rotation rate. Calibration establishes a reliable relationship between the signal and measured values."
           }
         },
         {
           "kind": "callout",
           "tone": "try",
           "title": {
-            "de": "Weiterdenken",
-            "en": "Think it through"
+            "de": "Denkstopp",
+            "en": "Pause and think"
           },
           "text": {
-            "de": "Wie könnte ein Hall-Sensor erkennen, dass ein Rad vorbeidreht, ohne seine Drehung selbst anzutreiben? Trenne Messsignal und Energiequelle.",
-            "en": "How could a Hall sensor detect a turning wheel without driving it? Distinguish the measurement signal from the energy source."
+            "de": "Trenne bei einem Radsensor drei Schritte: magnetische Änderung, elektrisches Signal, angezeigte Drehzahl. Was leistet jeweils die Auswertung?",
+            "en": "Separate three steps in a wheel sensor: magnetic change, electrical signal and displayed rotation rate. What does processing contribute?"
           }
         }
       ]
@@ -127,27 +133,27 @@
         {
           "kind": "lead",
           "text": {
-            "de": "Elektrische und magnetische Kräfte können sich in einer geeigneten Anordnung entgegenwirken. Für eine bestimmte Geschwindigkeit sind sie gleich groß, und ein geladenes Teilchen fliegt gerade weiter. Andere Geschwindigkeiten führen zur Ablenkung. Ein solcher Geschwindigkeitsfilter sortiert nicht nach einer sichtbaren Farbe, sondern nach dem Verhalten der Teilchen in Feldern. Damit wird aus einer Bahn eine Information über Eigenschaften. Die Auswahl gilt nur für die vorgegebenen Feldrichtungen und Anfangsbedingungen. Ein schematisches gerades Teilchen bedeutet nicht, dass auf es überhaupt keine Kräfte wirken; die Kräfte können sich gerade ausgleichen.",
-            "en": "Electric and magnetic forces can oppose each other in a suitable arrangement. For a particular velocity they balance and a charged particle continues straight, while other velocities produce deflection. A velocity selector sorts particles by their response to fields rather than a visible colour. A path thus becomes information about properties. Selection depends on specified field directions and starting conditions. A straight path in the diagram does not necessarily mean no forces act; opposing forces may balance."
+            "de": "Wie findet ein Labor heraus, welche Atome eine Probe enthält? Ein Massenspektrometer untersucht geladene Teilchen, sogenannte Ionen, nach ihrem Verhältnis von Masse zu Ladung. Dafür wird die Probe zunächst ionisiert: Atome oder Moleküle verlieren oder erhalten Elektronen. Elektrische Felder beschleunigen die Ionen. Geeignete Felder trennen ihre Bahnen, und ein Detektor registriert die ankommenden Teilchen.",
+            "en": "How can a laboratory find out which atoms a sample contains? A mass spectrometer investigates charged particles, called ions, by their mass-to-charge ratio. The sample is first ionised: atoms or molecules lose or gain electrons. Electric fields accelerate the ions, suitable fields separate their paths, and a detector records arriving particles."
           }
         },
         {
           "kind": "paragraph",
           "text": {
-            "de": "Ein Massenspektrometer verbindet mehrere Schritte: Stoffteilchen werden ionisiert, beschleunigt, getrennt und nachgewiesen. Bei geeigneter Vorbereitung führen unterschiedliche Verhältnisse von Masse zu Ladung zu unterscheidbaren Bahnen oder Ankunftssignalen. So können Isotope oder Bestandteile einer Probe untersucht werden. Der Name verführt dazu, es wie eine winzige Küchenwaage zu sehen. Tatsächlich braucht die Auswertung bekannte Ladungszustände, eine Kalibrierung und ein Modell des gesamten Messwegs. Verschiedene Gerätekonzepte trennen auf unterschiedliche Weise; nicht jedes verwendet dieselbe Kreisbahnskizze. Die spannende Idee bleibt: Unsichtbare Teilchen hinterlassen geordnete Spuren, die Materialfragen beantworten können. Wer solche Daten deutet, prüft auch alternative Ursachen für einen Peak. Ein Messbild ist starke Evidenz, aber erst mit Aufbau und Auswertungsannahmen verständlich.",
-            "en": "A mass spectrometer links several stages: particles are ionised, accelerated, separated and detected. With suitable preparation, different mass-to-charge ratios produce distinct paths or arrival signals, revealing isotopes or sample components. Despite its name, it is not simply a miniature kitchen scale. Interpretation requires known charge states, calibration and a model of the complete measurement route. Different instrument designs separate particles differently; not every device uses the same circular-path diagram. The central idea remains exciting: invisible particles leave ordered traces that answer questions about materials. Interpreting those data also means checking alternative causes of a peak. A measurement image is strong evidence, but understandable only alongside its setup and assumptions."
+            "de": "Ein Geschwindigkeitsfilter nutzt gekreuzte elektrische und magnetische Felder. Die Kräfte zeigen für die ausgewählte Flugrichtung entgegengesetzt. Geradeaus fliegen Teilchen mit |q|E = |q|vB, also v = E/B. Schnellere und langsamere werden abgelenkt. Ein anschließendes Magnetfeld kann Teilchen dieses Tempos nach Masse-zu-Ladung trennen. Gleicher Bahnradius bedeutet deshalb nicht zwingend gleiche Masse: Auch der Ladungszustand zählt. Isotope sind Varianten eines Elements mit unterschiedlicher Neutronenzahl; sie können verschiedene Signale liefern. Bekannte Vergleichsproben helfen, gemessene Peaks, also Signalspitzen, richtig zuzuordnen.",
+            "en": "A velocity selector uses crossed electric and magnetic fields. For the chosen travel direction, the forces oppose each other. Particles travel straight when |q|E = |q|vB, so v = E/B. Faster and slower particles are deflected. A subsequent magnetic field can separate particles of this speed by mass-to-charge ratio. Equal orbital radius therefore does not necessarily mean equal mass: charge state also matters. Isotopes are variants of an element with different neutron numbers and can produce different signals. Known reference samples help identify measured peaks, or signal maxima."
           }
         },
         {
           "kind": "callout",
           "tone": "try",
           "title": {
-            "de": "Weiterdenken",
-            "en": "Think it through"
+            "de": "Denkstopp",
+            "en": "Pause and think"
           },
           "text": {
-            "de": "Entwirf eine Museumsbeschriftung: Warum verrät eine gekrümmte Teilchenbahn mehr als nur „da ist ein Magnet“? Nenne eine notwendige Annahme.",
-            "en": "Design a museum label explaining why a curved particle path reveals more than “there is a magnet”. Name one necessary assumption."
+            "de": "Warum reicht „stärker abgelenkt heißt leichter“ ohne weitere Angaben nicht? Nenne zwei Größen, die beim Vergleich feststehen müssen.",
+            "en": "Why is “more deflection means lighter” insufficient on its own? Name two quantities that must be controlled in the comparison."
           }
         },
         {

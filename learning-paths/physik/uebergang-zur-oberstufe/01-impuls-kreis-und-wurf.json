@@ -22,8 +22,8 @@
         {
           "kind": "lead",
           "text": {
-            "de": "Warum fällt ein waagerecht geworfener Ball trotzdem nach unten? In einem idealen waagerechten Wurf bewegt sich ein Ball horizontal gleichförmig, während er vertikal frei fällt. Ohne Luftwiderstand beeinflussen diese Komponenten einander nicht. Horizontal gilt x = v_x · t. Vertikal wächst der Fallweg aus der Ruhe mit h = ½ · g · t². Zusammen entsteht eine gekrümmte Flugbahn, obwohl die horizontale Geschwindigkeit unverändert bleibt.",
-            "en": "Why does a horizontally thrown ball still fall down? In an ideal horizontal projectile motion, a ball moves uniformly sideways while falling freely in the vertical direction. Without air resistance, these components do not interfere with one another. Horizontally, x = v_x · t. Vertically, the distance fallen from rest grows as h = ½ · g · t². Together they create a curved path although horizontal velocity remains unchanged."
+            "de": "Warum fällt ein waagerecht geworfener Ball nach unten, obwohl er auch vorwärtsfliegt? Stell dir zwei Bewegungen gleichzeitig vor: vorwärts mit gleichbleibendem Tempo und nach unten immer schneller. Diese Teilbewegungen nennt man Komponenten. Ohne Luftwiderstand lassen sie sich getrennt beschreiben. Zusammen ergeben sie die gekrümmte Flugbahn. Für die Vorwärtsbewegung gilt x = v_x · t. Beim Fallen aus der Ruhe gilt für den Fallweg h = ½ · g · t².",
+            "en": "Why does a horizontally thrown ball fall while also travelling forwards? Imagine two motions happening together: forwards at a steady speed and downwards increasingly fast. These parts are called components. Without air resistance, we can describe them separately. Together they produce the curved path. Forward motion follows x = v_x · t. For falling from rest, the drop is h = ½ · g · t²."
           }
         },
         {
@@ -127,8 +127,8 @@
         {
           "kind": "lead",
           "text": {
-            "de": "Warum fühlt sich eine Kurve wie ein Drücken nach außen an? Von außen gesehen zwingt eine nach innen gerichtete Kraft den Körper auf die Kreisbahn. In einem mitdrehenden Bezugssystem kannst du zusätzlich mit einer nach außen gerichteten Trägheitskraft rechnen, der Zentrifugalkraft. Diese Scheinkraft gehört zum mitrotierenden Modell. Sie ist keine neue Wechselwirkung mit einem äußeren Gegenstand. Sie gehört zur Beschreibung im beschleunigten Bezugssystem. Beide Sichtweisen können sinnvoll sein, solange du sie nicht unbemerkt vermischst.",
-            "en": "Why does a turn feel like a push outwards? Viewed from outside, an inward force keeps an object on its circular path. In a rotating reference frame, calculations may additionally use an outward inertial force called centrifugal force. This fictitious force belongs to the rotating-frame model. It is not a new interaction with some external object; it belongs to the description in an accelerating frame. Both viewpoints can be useful as long as they are not mixed without noticing."
+            "de": "Warum fühlt sich eine Kurve wie ein Drücken nach außen an? Das hängt vom gewählten Beobachtungsstandpunkt ab. In der Physik heißt er Bezugssystem. Von außen gesehen hält eine nach innen wirkende Kraft deinen Körper auf der Kreisbahn. Aus Sicht einer mitfahrenden Person lässt sich das Erleben zusätzlich mit einer nach außen gerichteten Trägheitskraft beschreiben: der Zentrifugalkraft. Sie ist keine neue Wechselwirkung mit einem Gegenstand, sondern gehört zum mitdrehenden Bezugssystem.",
+            "en": "Why does turning feel like being pushed outwards? It depends on the viewpoint chosen to describe motion, called a frame of reference. From outside, an inward force keeps your body on the circular path. From a rider's viewpoint, an outward inertial force can also describe the experience: centrifugal force. It is not a new interaction with another object; it belongs to the rotating frame."
           }
         },
         {

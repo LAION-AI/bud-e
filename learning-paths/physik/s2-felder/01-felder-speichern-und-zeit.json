@@ -22,27 +22,62 @@
         {
           "kind": "lead",
           "text": {
-            "de": "Ein kleiner geladener Körper kann sich bewegen, obwohl ihn niemand berührt. Die elektrische Wechselwirkung lässt sich mit einem Feld beschreiben: Jedem Ort wird eine Richtung und Stärke zugeordnet. Diese Angabe sagt, welche Kraft eine kleine positive Probeladung dort erfahren würde. Für eine negative Ladung zeigt die Kraft entgegengesetzt. Das Feld ist also nicht einfach ein Pfeil für die Flugrichtung. Ein Teilchen kann anfangs seitwärts fliegen und trotzdem eine Kraft in eine andere Richtung erfahren. Seine weitere Bahn ergibt sich erst aus beidem zusammen. Eine große Ladung würde dagegen die Quellenverteilung womöglich selbst verändern.",
-            "en": "A small charged object can move without anyone touching it. An electric field describes the interaction by assigning a direction and strength to each location. This tells us what force a small positive test charge would experience there. A negative charge experiences the opposite direction. A field arrow is therefore not simply an arrow showing a flight path. A particle can initially travel sideways while a force acts in another direction. Its later path depends on both motion and force. A large test charge could otherwise change the source arrangement and distort the intended comparison."
+            "de": "Warum reagiert ein Papierschnipsel schon, bevor er einen geladenen Gegenstand berührt? Ein elektrisches Feld beschreibt, welche Kraft eine Ladung an einem Ort erfahren würde. Die Feldstärke E ist Kraft F pro positiver Probeladung q: E = F/q. Ihre Pfeile zeigen die Kraftrichtung für positive Ladungen; negative werden entgegengesetzt beschleunigt. Ein zunächst neutraler Schnipsel kann angezogen werden, weil sich Ladungen in ihm etwas verschieben. Diese Ladungstrennung nennt man Polarisation.",
+            "en": "Why can a scrap of paper respond before touching a charged object? An electric field describes the force a charge would experience at a location. Field strength E is force F per positive test charge q: E = F/q. Its arrows show the force direction for positive charges; negative charges accelerate the opposite way. An initially neutral scrap can be attracted because its charges shift slightly. This separation of charge is called polarisation."
           }
         },
         {
           "kind": "paragraph",
           "text": {
-            "de": "Eine Feldlinienzeichnung ordnet diese Information räumlich. Linien sind keine Drähte; sie zeigen die Richtung der Kraft auf positive Probeladung. Verschiedene Quellen können gemeinsam ein Feld erzeugen. Ihre Beiträge werden als gerichtete Größen überlagert und können sich an einem Ort verstärken oder aufheben. Zwischen großen parallelen geladenen Platten ist das Feld im Inneren näherungsweise gleichmäßig, an den Rändern jedoch nicht. Dieses Modell hilft, ohne die gesamte Umgebung nachzuzeichnen. Es ist besonders nützlich, weil es verschiedene geladene Körper mit derselben Ortskarte verbindet. Die Wahl der Probeladung darf die untersuchte Anordnung dabei möglichst wenig verändern.",
-            "en": "Field lines organise that information spatially. They are not wires; they indicate force direction for positive test charge. Several sources can contribute to one field. Their directional contributions combine, reinforcing or cancelling locally. Between large parallel charged plates the field is approximately uniform away from the edges, but not near the edges. This model is useful without drawing every surrounding object. It links different charged particles to the same spatial map. The chosen test charge must disturb the arrangement as little as possible, otherwise it would change the very field being investigated."
+            "de": "Um eine einzelne kugelsymmetrische Ladung verlaufen Feldlinien radial, also nach außen oder innen. Zwei entgegengesetzte Ladungen bilden einen Dipol. Zwischen großen parallelen Platten ist das Feld fern der Ränder ungefähr homogen: Stärke und Richtung sind dort gleich. Bei mehreren Quellen werden die Feldpfeile vektoriell addiert, also mit ihren Richtungen. Feldlinien sind keine Teilchenbahnen: Auch die Anfangsgeschwindigkeit entscheidet, wohin ein Teilchen fliegt.",
+            "en": "Around a single spherically symmetric charge, field lines run radially, outward or inward. Two opposite charges form a dipole. Between large parallel plates, far from the edges, the field is approximately uniform: strength and direction remain the same. With several sources, field arrows add as vectors, taking direction into account. Field lines are not particle tracks: initial velocity also determines where a particle travels."
           }
+        },
+        {
+          "kind": "table",
+          "head": [
+            {
+              "de": "Anordnung",
+              "en": "Arrangement"
+            },
+            {
+              "de": "Feldstärke im Modell",
+              "en": "Model field strength"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "de": "Punktladung Q im Vakuum",
+                "en": "Point charge Q in vacuum"
+              },
+              {
+                "de": "E = k|Q|/r²; r ist der Abstand, k die Coulomb-Konstante.",
+                "en": "E = k|Q|/r²; r is distance, k the Coulomb constant."
+              }
+            ],
+            [
+              {
+                "de": "Zwei Platten, fern der Ränder",
+                "en": "Two plates, away from edges"
+              },
+              {
+                "de": "Gleich große Feldpfeile: ungefähr homogen.",
+                "en": "Equal field arrows: approximately uniform."
+              }
+            ]
+          ]
         },
         {
           "kind": "callout",
           "tone": "try",
           "title": {
-            "de": "Weiterdenken",
-            "en": "Think it through"
+            "de": "Denkstopp",
+            "en": "Pause and think"
           },
           "text": {
-            "de": "Zeichne am selben Ort einen Feldpfeil und zwei Kraftpfeile für entgegengesetzte Ladungen. Welcher Pfeil darf nicht einfach als Bahn gelesen werden?",
-            "en": "At one location, draw a field arrow and force arrows for opposite charges. Which arrow must not simply be read as a trajectory?"
+            "de": "Zeichne zwischen zwei Platten einen Feldpfeil. Ergänze die Kraftrichtungen für eine positive und eine negative Ladung.",
+            "en": "Draw a field arrow between two plates. Add the force directions for a positive and a negative charge."
           }
         }
       ]
@@ -57,27 +92,33 @@
         {
           "kind": "lead",
           "text": {
-            "de": "Eine Landkarte kann Höhenlinien zeigen, statt jeden Hang als Pfeil zu zeichnen. Für elektrische Energie hilft eine verwandte Vorstellung: Das elektrische Potenzial beschreibt die potenzielle Energie pro Ladung an einem Ort. Es ist keine echte räumliche Höhe. Die Spannung zwischen zwei Orten ist ihre Potenzialdifferenz. Entscheidend ist der Unterschied, nicht ein absolut vorgeschriebener Nullpunkt. Du kannst einen Bezug wählen, solange du ihn konsequent verwendest. Ein Höhenvergleich bleibt ebenfalls gleich, wenn eine Karte von Meereshöhe oder einem anderen gemeinsamen Bezug ausgeht.",
-            "en": "A map can show contour lines instead of drawing an arrow on every slope. A related idea helps describe electrical energy: electric potential is potential energy per unit charge at a location. It is not actual spatial height. Voltage between two locations is their potential difference. The difference matters, not an absolutely prescribed zero. You may choose a reference as long as you use it consistently. Height differences likewise remain unchanged whether a map uses sea level or another shared reference."
+            "de": "Was verrät die Voltzahl einer Batterie über ihre Wirkung? Die elektrische Spannung U beschreibt, wie viel Energie pro Ladungsmenge zwischen zwei Punkten übertragen werden kann. Ein Volt entspricht einem Joule pro Coulomb. Das elektrische Potenzial ordnet jedem Ort eine potenzielle Energie pro positiver Ladung zu; Spannung ist ein Unterschied dieser Potenziale. Wie bei Höhenkarten darfst du den Nullpunkt wählen. Die Unterschiede bleiben dieselben.",
+            "en": "What does a battery’s voltage tell you? Voltage U describes how much energy per amount of charge can be transferred between two points. One volt equals one joule per coulomb. Electric potential assigns a potential energy per positive charge to each location; voltage is a difference between these potentials. As with a height map, you may choose the zero level. The differences remain unchanged."
           }
         },
         {
-          "kind": "paragraph",
-          "text": {
-            "de": "Orte mit gleichem Potenzial bilden Äquipotenzialflächen. Eine kleine Bewegung entlang einer solchen Fläche verändert die elektrische potenzielle Energie einer unveränderten Probeladung nicht. In einem elektrostatischen Feld stehen Feldlinien senkrecht auf diesen Flächen. Ein dicht gedrängter Potenzialverlauf kann auf eine starke örtliche Änderung hinweisen. Trotzdem ersetzt eine bunte Potenzialkarte keine Legende: Farben sind eine Darstellung, keine selbst leuchtenden Schichten im Raum. Außerdem ist das Bild für positive Ladungen leichter als „bergab“ zu erzählen. Bei negativen Ladungen musst du das Ladungsvorzeichen berücksichtigen. Potenzial und Feld beantworten somit verschiedene Fragen: Die eine Darstellung ordnet Energieunterschiede, die andere beschreibt örtliche Kräfte. Ein gemeinsamer Bezug verhindert, dass verschiedene Farblegenden scheinbare Widersprüche erzeugen.",
-            "en": "Equal-potential locations form equipotential surfaces. Moving an unchanged test charge a short distance along one does not change its electrical potential energy. In an electrostatic field, field lines are perpendicular to these surfaces. Closely spaced potential contours can indicate a strong local change. A coloured map still needs a legend: colours represent values, not glowing layers in space. Also, the “downhill” analogy is easiest for positive charges. Negative charges require accounting for their sign. Potential and field therefore answer different questions: one organises energy differences; the other describes local forces. Neither should be mistaken for an actual terrain hidden inside the device. A shared reference also prevents different colour legends from creating an apparent contradiction."
-          }
+          "kind": "list",
+          "items": [
+            {
+              "de": "Im homogenen Plattenfeld gilt für die Beträge E = U/d: Dieselbe Spannung über den kleineren Plattenabstand d ergibt ein stärkeres Feld. Flächen gleichen Potenzials heißen Äquipotenzialflächen. Im elektrostatischen Feld stehen sie senkrecht zu den Feldlinien.",
+              "en": "For magnitudes in a uniform plate field, E = U/d: the same voltage across a smaller plate separation d produces a stronger field. Surfaces of equal potential are called equipotential surfaces. In an electrostatic field they are perpendicular to field lines."
+            },
+            {
+              "de": "Entlang einer solchen Fläche ändert sich die elektrische potenzielle Energie nicht. Eine positive Ladung wird ohne weitere Kräfte zu niedrigerem Potenzial beschleunigt, eine negative zu höherem. Deshalb ist „bergab“ nur mit Angabe des Ladungsvorzeichens hilfreich.",
+              "en": "Electric potential energy does not change along one of these surfaces. Without other forces, a positive charge accelerates towards lower potential and a negative charge towards higher potential. “Downhill” therefore requires you to specify the charge’s sign."
+            }
+          ]
         },
         {
           "kind": "callout",
           "tone": "try",
           "title": {
-            "de": "Weiterdenken",
-            "en": "Think it through"
+            "de": "Denkstopp",
+            "en": "Pause and think"
           },
           "text": {
-            "de": "Erkläre einer jüngeren Person, warum zwei Orte dieselbe Spannung zueinander behalten, wenn du nur den gemeinsamen Potenzialnullpunkt verschiebst.",
-            "en": "Explain why the voltage between two locations stays unchanged when only the common zero of potential is shifted."
+            "de": "Vergleiche zwei Plattenpaare mit gleicher Spannung, aber verschiedenem Abstand. Wo erfährt dieselbe Probeladung die größere Kraft? Begründe.",
+            "en": "Compare two pairs of plates with equal voltage but different separation. Where does the same test charge experience greater force? Explain."
           }
         }
       ]
@@ -92,27 +133,27 @@
         {
           "kind": "lead",
           "text": {
-            "de": "Ein Kondensator besitzt getrennte leitende Bereiche, zwischen denen sich ein elektrisches Feld aufbauen kann. Beim Laden werden Ladungen getrennt; der gesamte Bauteilkörper muss dadurch nicht insgesamt zusätzliche Nettoladung erhalten. Die Kapazität beschreibt, wie viel Ladungstrennung zu einer bestimmten Spannung gehört. Größere gegenüberliegende Flächen und ein kleinerer Abstand können sie erhöhen. Ein geeignetes isolierendes Material dazwischen verändert sie ebenfalls. Dieses Dielektrikum kann im Feld polarisiert werden. Es lässt Ladungsanteile geringfügig ausrichten oder verschieben, ohne einfach einen leitenden Kurzschluss zwischen den Platten zu bilden.",
-            "en": "A capacitor has separated conducting regions with an electric field between them. Charging separates charge; the entire component need not acquire additional net charge overall. Capacitance describes how much separated charge corresponds to a given voltage. Larger facing surfaces and a smaller gap can increase it. A suitable insulating material between them also changes capacitance. This dielectric can become polarised: its charge distribution shifts or aligns slightly without simply providing a conducting short circuit between the plates."
+            "de": "Wie kann ein Kamerablitz Energie sammeln und dann schnell abgeben? Ein Kondensator besteht aus zwei leitenden Flächen, die durch einen isolierenden Zwischenraum getrennt sind. Beim Laden werden Ladungen getrennt: Eine Fläche besitzt einen Elektronenüberschuss, die andere einen Elektronenmangel. Die Gesamtladung beider Flächen kann dabei null bleiben. Zwischen ihnen entsteht ein elektrisches Feld, in dem Energie gespeichert ist.",
+            "en": "How can a camera flash collect energy and release it rapidly? A capacitor consists of two conducting surfaces separated by an insulating gap. Charging separates charges: one surface has excess electrons and the other lacks electrons. Their combined charge can remain zero. An electric field forms between them and stores energy."
           }
         },
         {
           "kind": "paragraph",
           "text": {
-            "de": "Die Energie eines geladenen Kondensators gehört zur Anordnung und ihrem Feld, nicht zu einem kleinen Vorrat an „Strom“ im Zwischenraum. Zum Trennen weiterer Ladung gegen die bereits aufgebaute elektrische Wirkung muss die Quelle Energie aufbringen. Beim Entladen kann ein anderer Empfänger diese Energie aufnehmen. Berührungssensoren nutzen oft veränderte Kapazität: Eine Hand beeinflusst die elektrische Anordnung, und die Elektronik erkennt die Änderung. Das bedeutet nicht, dass der Finger jedes Mal die beiden Kondensatorflächen verbinden müsste. Ein hilfreiches Modell zeigt deshalb Quelle, getrennte Ladungen, Feldraum und Empfänger. Reale Kondensatoren können nach dem Ausschalten geladen bleiben. Öffne daher keine Geräte und versuche nicht, unbekannte Bauteile selbst zu entladen. Eine Simulation reicht für diese Fragen vollständig aus.",
-            "en": "Stored energy belongs to the arrangement and its field, not a little supply of “current” in the gap. Separating more charge against the electrical effect already established requires energy from the source. Discharging transfers energy to another recipient. Touch sensors often detect a capacitance change: a hand alters the electrical arrangement and the electronics recognises it. The finger need not connect the two capacitor surfaces. A useful model therefore shows the source, separated charges, field region and recipient. Real capacitors can remain charged after power is switched off. Do not open devices or try to discharge unknown components yourself. A simulation is entirely sufficient for understanding these relationships."
+            "de": "Die Kapazität C beschreibt, welche Ladungsmenge Q bei einer Spannung U getrennt wird: C = Q/U. Für einen idealen Plattenkondensator gilt C = εA/d. Größere Fläche A und kleinerer Abstand d erhöhen die Kapazität. ε beschreibt den Einfluss des isolierenden Materials, des Dielektrikums. Dessen Polarisation verändert das Feld. Die gespeicherte Energie beträgt E = ½CU². Ein Touchsensor nutzt eine andere Wirkung: Ein Finger verändert die Kapazität; Elektronik erkennt diese Änderung. Dazu muss kein leitender Kontakt durch das Glas entstehen.",
+            "en": "Capacitance C describes the charge magnitude Q separated at voltage U: C = Q/U. For an ideal parallel-plate capacitor, C = εA/d. Larger area A and smaller separation d increase capacitance. ε describes the effect of the insulating material, or dielectric. Its polarisation changes the field. Stored energy is E = ½CU². A touch sensor uses another effect: a finger changes capacitance, and electronics detect the change. No conducting contact through the glass is required."
           }
         },
         {
           "kind": "callout",
           "tone": "try",
           "title": {
-            "de": "Weiterdenken",
-            "en": "Think it through"
+            "de": "Denkstopp",
+            "en": "Pause and think"
           },
           "text": {
-            "de": "Entwirf ein Bild für eine berührungsempfindliche Taste. Zeige, was sich an der Anordnung ändert, ohne den Finger als einfachen Kabelersatz zu zeichnen.",
-            "en": "Sketch a touch-sensitive button. Show how the arrangement changes without drawing the finger merely as a replacement wire."
+            "de": "Erkläre den Unterschied zwischen „Ladungen trennen“ und „Ladungen erzeugen“. Wie kann ein insgesamt neutraler Kondensator trotzdem Energie speichern?",
+            "en": "Explain the difference between separating charges and creating charges. How can an overall neutral capacitor still store energy?"
           }
         }
       ]
@@ -127,27 +168,27 @@
         {
           "kind": "lead",
           "text": {
-            "de": "Ein Kondensator lädt sich über einen Widerstand nicht auf einen Schlag bis zur Quellenspannung. Anfangs ist der elektrische Unterschied zur Quelle groß, entsprechend kann ein größerer Ladestrom fließen. Mit zunehmender Aufladung wächst die Gegenspannung des Kondensators. Der antreibende Unterschied am Widerstand wird kleiner, der Ladestrom nimmt ab. Die Kondensatorspannung nähert sich ihrem Endwert deshalb erst schnell und dann immer langsamer. Das ist keine gleichmäßige Zunahme in identischen Schritten. Beim Entladen zeigt sich ein verwandter Verlauf: Mit sinkender Spannung wird auch der Strom kleiner.",
-            "en": "A capacitor charging through a resistor does not jump instantly to the source voltage. Initially the electrical difference is large, allowing a greater charging current. As charge separation grows, the capacitor's opposing voltage rises. The difference driving current through the resistor shrinks, so charging current decreases. Capacitor voltage approaches its final value quickly at first and increasingly slowly afterwards. It does not rise in equal steps. Discharging has a related pattern: as voltage decreases, the current also becomes smaller."
+            "de": "Warum reagiert eine elektronische Anzeige manchmal verzögert auf einen Schalter? Ein Kondensator lässt sich über einen Widerstand laden. Anfangs ist seine Spannung klein und der Strom relativ groß. Mit wachsender Kondensatorspannung bleibt weniger Spannung am Widerstand übrig; der Strom nimmt ab. Die Kondensatorspannung nähert sich der Quellenspannung deshalb immer langsamer. Das ist kein gleichmäßiger Anstieg wie auf einer geraden Rampe.",
+            "en": "Why might an electronic indicator respond to a switch with a delay? A capacitor can charge through a resistor. Initially its voltage is small and current relatively large. As capacitor voltage rises, less voltage remains across the resistor, so current decreases. Capacitor voltage therefore approaches source voltage more and more slowly. It does not rise steadily like a straight ramp."
           }
         },
         {
           "kind": "paragraph",
           "text": {
-            "de": "Ein größerer Widerstand bremst die Ladungsbewegung bei vergleichbarer Anordnung stärker. Eine größere Kapazität benötigt für denselben Spannungsanstieg mehr getrennte Ladung. Beides kann den zeitlichen Verlauf langsamer machen. Solche RC-Anordnungen helfen, kurze Schwankungen zu glätten oder verzögerte Reaktionen zu gestalten. Sie sind aber keine perfekten Zeitschalter für jede Umgebung; Bauteiltoleranzen, Temperatur und angeschlossene Empfänger spielen mit. Eine sinnvolle Anzeige könnte deshalb nicht nur „an“ und „aus“ zeigen, sondern den noch vorhandenen Energiezustand sichtbar machen. Das verbindet Gestaltung mit Sicherheit. Für einen Vergleich brauchst du keine Uhrwerte auszurechnen: Beschreibe, welcher Verlauf steiler beginnt, welcher sich langsamer ändert und welche Ursache du jeweils gezielt verändert hast.",
-            "en": "Greater resistance restricts charge movement more strongly in a comparable arrangement. Greater capacitance needs more separated charge for the same voltage rise. Both can slow the response. RC arrangements can smooth brief fluctuations or create delayed responses, but they are not perfect timers for every environment. Component tolerances, temperature and connected recipients matter. A useful indicator might show remaining stored energy rather than only “on” and “off”, linking design with safety. No numerical timing is needed for comparison: describe which curve begins more steeply, which changes more slowly and which cause you deliberately altered. That keeps the reasoning focused on the mechanism rather than a number without context."
+            "de": "Beim Entladen treibt die gespeicherte Energie einen Strom durch den Widerstand. Ladungstrennung und Spannung werden kleiner; Energie wird in thermische Energie umgewandelt. Ein größerer Widerstand bremst die Änderung, eine größere Kapazität erfordert mehr Ladung für dieselbe Spannungsänderung. In beiden Fällen dauert der Vorgang länger. Solche Schaltungen können kurze Spannungsschwankungen glätten oder einen zeitabhängigen Schaltpunkt erzeugen. Spannungskurve und Stromkurve zeigen dabei verschiedene Größen: Ein voller Kondensator kann Spannung halten, obwohl im idealen Gleichstromkreis kein Ladestrom mehr fließt.",
+            "en": "During discharge, stored energy drives current through the resistor. Charge separation and voltage decrease; energy becomes thermal energy. Greater resistance slows the change, while greater capacitance requires more charge for the same voltage change. Either makes the process longer. Such circuits can smooth brief voltage fluctuations or create a delayed switching point. Voltage and current curves represent different quantities: a charged capacitor can maintain voltage even when charging current in the ideal DC circuit has stopped."
           }
         },
         {
           "kind": "callout",
           "tone": "try",
           "title": {
-            "de": "Weiterdenken",
-            "en": "Think it through"
+            "de": "Denkstopp",
+            "en": "Pause and think"
           },
           "text": {
-            "de": "Eine Anzeige erlischt langsam statt sofort. Entwickle zwei mögliche Erklärungen und benenne, welche Beobachtung den Kondensatorgedanken besonders stützen würde.",
-            "en": "An indicator fades rather than switching off immediately. Suggest two explanations and identify an observation that would particularly support the capacitor explanation."
+            "de": "Skizziere beim Laden eine steigende Spannungskurve und eine fallende Stromkurve. Erkläre, warum ihre Verläufe zusammenpassen.",
+            "en": "Sketch rising voltage and falling current during charging. Explain why these two curves belong together."
           }
         },
         {

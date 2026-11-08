@@ -1,0 +1,223 @@
+{
+  "key": "sonnensystem-tag-und-jahr",
+  "title": {
+    "de": "Warum ist Sommer nicht überall gleichzeitig?",
+    "en": "Why is summer not everywhere at once?"
+  },
+  "summary": {
+    "de": "Verbinde die Bewegungen der Erde mit Tag, Jahr und Jahreszeiten.",
+    "en": "Connect Earth's movements with days, years and seasons."
+  },
+  "level": "sek1",
+  "icon": "🌍",
+  "accent": "violet",
+  "minutes": 14,
+  "screens": [
+    {
+      "key": "familie",
+      "title": {
+        "de": "Unsere Nachbarschaft um die Sonne",
+        "en": "Our neighbourhood around the Sun"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Was gehört alles zu unserem Sonnensystem? Die Sonne und ihre Begleiter bilden keine gleichmäßig gefüllte Kugel. Die vier inneren Planeten Merkur, Venus, Erde und Mars sind Gesteinsplaneten. Weiter außen folgen Jupiter und Saturn als Gasriesen sowie Uranus und Neptun als Eisriesen. Dazwischen und darüber hinaus bewegen sich viele kleinere Körper. Zeichnungen zeigen Planeten häufig viel größer, als sie im Verhältnis zu ihren Abständen wären.",
+            "en": "What belongs to our Solar System? The Sun and its companions do not form an evenly filled ball. The four inner planets, Mercury, Venus, Earth and Mars, are rocky planets. Farther out come the gas giants Jupiter and Saturn and the ice giants Uranus and Neptune. Many smaller bodies move between and beyond them. Drawings often show planets much larger relative to their distances than they really are."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Ein Planet leuchtet im sichtbaren Licht hauptsächlich durch reflektiertes Sonnenlicht. Monde begleiten Planeten; Asteroiden sind meist felsige kleinere Körper. Kometen enthalten auch Eis und können in Sonnennähe einen Schweif entwickeln. Dieser zeigt nicht einfach immer entgegen der Flugrichtung. Die Sonne beeinflusst ihn durch Strahlung und den Sonnenwind, einen Strom geladener Teilchen. Das Sonnensystem ist also mehr als eine Reihe hübscher Kugeln: Die Körper bewegen sich und beeinflussen einander.",
+            "en": "In visible light, a planet mainly shines by reflected sunlight. Moons accompany planets; asteroids are usually smaller rocky bodies. Comets also contain ice and can develop tails near the Sun. A tail does not simply always point backwards along the orbit. Sunlight and the solar wind, a flow of charged particles, affect it. The Solar System is therefore more than a row of colourful balls: its bodies move and interact."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Was müsste eine Zeichnung deutlich kennzeichnen, wenn Planetengrößen und Abstände nicht denselben Maßstab verwenden?",
+            "en": "What should a drawing clearly indicate if planet sizes and distances use different scales?"
+          }
+        }
+      ]
+    },
+    {
+      "key": "umlauf",
+      "title": {
+        "de": "Warum fällt die Erde nicht in die Sonne?",
+        "en": "Why does Earth not fall into the Sun?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Warum bleibt ein Planet auf seiner Bahn? Schwerkraft, auch Gravitation genannt, zieht Massen gegenseitig an. Die Sonne zieht die Erde an, und die Erde zieht die Sonne an. Ohne diese Anziehung würde die Erde nicht weiter auf ihrer gekrümmten Bahn laufen. Sie besitzt aber zugleich eine seitliche Bewegung. So fällt sie ständig zur Sonne hin, ohne einfach gerade auf sie zuzustürzen.",
+            "en": "Why does a planet stay in orbit? Gravity is the mutual attraction between masses. The Sun attracts Earth, and Earth attracts the Sun. Without this attraction, Earth would not continue along its curved orbit. But Earth also has sideways motion. It therefore continually falls towards the Sun without simply dropping straight into it."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Eine Umlaufbahn braucht keine feste Schiene. Die Anziehung verändert fortlaufend die Bewegungsrichtung. Planetenbahnen sind Ellipsen, also geschlossene, meist etwas gestreckte Kurven; die Erdbahn ist fast kreisförmig. Ein Jahr entspricht ungefähr einem Umlauf der Erde um die Sonne. Weiter entfernte Planeten brauchen in unserem Sonnensystem länger für einen Umlauf. Das ist keine Folge davon, dass dort eine Uhr grundsätzlich langsamer läuft, sondern hängt mit Bahn und Bewegung zusammen.",
+            "en": "An orbit needs no solid track. Gravity continually changes the direction of motion. Planetary orbits are ellipses: closed curves that are usually somewhat stretched; Earth's orbit is nearly circular. A year corresponds approximately to one orbit of Earth around the Sun. More distant planets in our Solar System take longer to complete an orbit. That is not because clocks there fundamentally run slower, but because their paths and motion differ."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Zeichne an einer Stelle der Erdbahn einen Pfeil zur Sonne und einen für die momentane Bewegungsrichtung. Warum sind beide wichtig?",
+            "en": "At one point on Earth's orbit, draw an arrow towards the Sun and one for its current direction of motion. Why are both important?"
+          }
+        }
+      ]
+    },
+    {
+      "key": "tag",
+      "title": {
+        "de": "Warum wandert die Sonne scheinbar über den Himmel?",
+        "en": "Why does the Sun appear to cross the sky?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Warum wird es jeden Abend dunkel? Die Erde dreht sich um ihre eigene Achse. Diese Rotation dauert bezogen auf die Sonne ungefähr 24 Stunden. Die der Sonne zugewandte Seite erhält direktes Sonnenlicht, die andere liegt im Schatten. Dein Standort dreht sich in die beleuchtete Hälfte hinein und wieder heraus. Dafür muss die Sonne nicht täglich einmal um die Erde laufen.",
+            "en": "Why does it get dark each evening? Earth rotates around its own axis. Relative to the Sun, this takes approximately 24 hours. The side facing the Sun receives direct sunlight; the other side is in shadow. Your location rotates into the illuminated half and back out again. The Sun does not need to travel around Earth once every day."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Die Erdachse ist eine gedachte Linie durch Nord- und Südpol. Ihre Neigung wird auf der nächsten Seite wichtig. Für Tag und Nacht genügt zunächst eine Kugel mit einer seitlich stehenden gewöhnlichen Lampe als Modell. Markiere einen Ort und drehe die Kugel. Umlauf und Rotation sind unterschiedliche Bewegungen: Ein Jahr erklärt den Weg um die Sonne, ein Tag die Drehung der Erde. Der Mond verursacht die gewöhnliche Nacht nicht; er verdeckt die Sonne nur bei seltenen Sonnenfinsternissen.",
+            "en": "Earth's axis is an imaginary line through the North and South Poles. Its tilt matters on the next page. To model day and night, start with a ball and an ordinary lamp to one side. Mark a location and rotate the ball. Orbiting and rotation are different movements: a year describes the journey around the Sun, a day Earth's rotation. The Moon does not cause ordinary night; it blocks the Sun only during occasional solar eclipses."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Zeichne dieselbe Erde einmal von der Tagseite und einmal von der Nachtseite. Wo muss die Sonne in beiden Bildern stehen?",
+            "en": "Draw the same Earth once from its day side and once from its night side. Where must the Sun be in both drawings?"
+          }
+        }
+      ]
+    },
+    {
+      "key": "jahreszeiten",
+      "title": {
+        "de": "Eine geneigte Achse verändert das Sonnenlicht",
+        "en": "A tilted axis changes the sunlight"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Warum ist in Australien Sommer, wenn in Hamburg Winter ist? Die Erdachse ist um ungefähr 23,5 Grad gegen die Senkrechte auf der Bahnebene geneigt. Während eines Jahres zeigt sie annähernd in dieselbe Raumrichtung. Ist die Nordhalbkugel der Sonne zugeneigt, steht die Sonne dort höher am Himmel und die Tage dauern länger. Die Südhalbkugel erlebt gleichzeitig die entgegengesetzte Situation.",
+            "en": "Why is it summer in Australia when Hamburg has winter? Earth's axis is tilted by about 23.5 degrees from the perpendicular to its orbital plane. Throughout a year, it points in approximately the same direction in space. When the Northern Hemisphere tilts towards the Sun, the Sun appears higher in its sky and days are longer. The Southern Hemisphere experiences the opposite conditions at the same time."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Höher stehende Sonne verteilt dieselbe Strahlungsmenge auf eine kleinere Bodenfläche. Längere Tage bedeuten zusätzlich mehr Zeit für Energieaufnahme. Beides begünstigt den Sommer. Der wechselnde Abstand zur Sonne ist nicht die Hauptursache der Jahreszeiten. Sonst müssten beide Halbkugeln zugleich Sommer haben. Der Boden und besonders die Ozeane speichern Energie, deshalb folgt der Temperaturverlauf dem Sonnenstand verzögert. In Äquatornähe sind Tageslängen ähnlicher; Jahreszeiten können sich dort stärker durch Regen und Trockenheit unterscheiden.",
+            "en": "A higher Sun spreads the same incoming radiation over a smaller ground area. Longer days add more time for energy absorption. Both favour summer. Changing distance from the Sun is not the main cause of the seasons; otherwise both hemispheres would have summer together. Land and especially oceans store energy, so temperature follows the Sun's changing height with a delay. Near the equator, day lengths are more similar, and seasons may differ more in rainfall and dryness."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Widerlege „Im Sommer ist die Erde einfach näher an der Sonne“ mit einer Beobachtung von den beiden Halbkugeln.",
+            "en": "Use an observation from the two hemispheres to challenge the claim that summer simply happens when Earth is nearer the Sun."
+          }
+        },
+        {
+          "kind": "sources",
+          "items": [
+            {
+              "label": {
+                "de": "NASA: Solar system facts",
+                "en": "NASA: Solar system facts"
+              },
+              "url": "https://science.nasa.gov/solar-system/solar-system-facts/"
+            },
+            {
+              "label": {
+                "de": "NASA: What causes the seasons?",
+                "en": "NASA: What causes the seasons?"
+              },
+              "url": "https://spaceplace.nasa.gov/seasons/en/"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "kind": "cloze",
+      "title": {
+        "de": "1. Lückentext",
+        "en": "1. Fill in the blanks"
+      },
+      "intro": {
+        "de": "Ergänze Begriffe aus dem Pfad.",
+        "en": "Complete the gaps using terms from this path."
+      },
+      "text": {
+        "de": "Unsere Erde ist ein ___. Sie wird von einem ___ begleitet. Die gegenseitige Anziehung von Massen heißt ___. Eine geschlossene Planetenbahn ist eine ___. Ein Umlauf der Erde dauert ungefähr ein ___. Ihre Drehung um die eigene Achse heißt ___. Die unbeleuchtete Seite erlebt ___. Für die Jahreszeiten ist vor allem die Neigung der ___ wichtig. Im Sommer verteilt sich Sonnenenergie auf eine kleinere ___.",
+        "en": "Earth is a ___. It is accompanied by a ___. Mutual attraction between masses is ___. A closed planetary orbit is an ___. One Earth orbit takes approximately one ___. Turning about its own axis is ___. The unlit side experiences ___. Seasons mainly depend on the tilt of Earth's ___. In summer, sunlight spreads over a smaller ground ___."
+      }
+    },
+    {
+      "kind": "compare",
+      "title": {
+        "de": "2. Vergleichen und erklären",
+        "en": "2. Compare and explain"
+      },
+      "intro": {
+        "de": "Begründe deine Idee in drei bis vier Sätzen.",
+        "en": "Explain your idea in three or four sentences."
+      },
+      "text": {
+        "de": "Vergleiche Tag und Nacht mit Sommer und Winter. Welche Bewegung und welche Ausrichtung brauchst du jeweils zur Erklärung? Warum reicht der Abstand zur Sonne für beides nicht aus?",
+        "en": "Compare day and night with summer and winter. Which motion and orientation explain each? Why is distance from the Sun insufficient for both?"
+      }
+    },
+    {
+      "kind": "reflect",
+      "title": {
+        "de": "3. Deine Alltagsidee",
+        "en": "3. Your everyday idea"
+      },
+      "intro": {
+        "de": "Begründe deine Idee in drei bis vier Sätzen.",
+        "en": "Explain your idea in three or four sentences."
+      },
+      "text": {
+        "de": "Entwirf ein einfaches Ausstellungsmodell für Jahreszeiten. Was müssen Besucher bewegen können, und welche typische falsche Vorstellung sollte eine Beschriftung verhindern?",
+        "en": "Design a simple seasons exhibit. What should visitors be able to move, and which common misconception should a label prevent?"
+      }
+    }
+  ]
+}

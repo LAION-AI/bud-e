@@ -64,8 +64,8 @@
         {
           "kind": "paragraph",
           "text": {
-            "de": "Der absolute Nullpunkt liegt bei 0 K, also −273,15 °C. Im einfachen klassischen Modell ist das die untere Temperaturgrenze. Die wirkliche Quantenphysik ist differenzierter; aus „0 K“ folgt nicht, dass jede denkbare mikroskopische Energie verschwinden müsste. Für deine Rechnungen ist wichtig: Bei absoluten Temperaturverhältnissen und Strahlungsgesetzen werden Kelvin verwendet. 40 °C sind nicht „doppelt so warm“ wie 20 °C im physikalischen Sinn. Der scheinbare Faktor hängt vom willkürlichen Celsius-Nullpunkt ab. Zwei Skalen sind also kein bloßer Schreibstil, sondern müssen zur jeweiligen Frage passen.",
-            "en": "Absolute zero is 0 K, or −273.15 °C. In the simple classical model, it is the lower temperature limit. Quantum physics is more subtle; “0 K” does not mean that every possible microscopic energy must disappear. For calculations, the important point is to use kelvin for absolute temperature ratios and radiation laws. In a physical sense, 40 °C is not “twice as hot” as 20 °C. That apparent factor depends on the chosen Celsius zero point. The two scales are not merely writing preferences; each must be used appropriately for the question."
+            "de": "Der absolute Nullpunkt liegt bei 0 K, also −273,15 °C. Die Kelvin-Skala beginnt an dieser unteren Temperaturgrenze. Für den Alltag genügt meist Celsius; in vielen physikalischen Zusammenhängen wird Kelvin gebraucht. Auf einer Skala mit beiden Beschriftungen liegen die Striche gleich weit auseinander. Nur ihre Zahlen beginnen an verschiedenen Stellen. Deshalb sind 40 °C nicht einfach „doppelt so warm“ wie 20 °C. Eine Temperaturänderung lässt sich dagegen auf beiden Skalen direkt vergleichen.",
+            "en": "Absolute zero is 0 K, or −273.15 °C. The kelvin scale starts at this lower temperature limit. Celsius usually suffices in everyday life, while many physical relationships use kelvin. On a scale labelled both ways, the marks are equally spaced; only the starting numbers differ. Thus 40 °C is not simply twice as hot as 20 °C. A temperature change, however, can be compared directly on the two scales."
           }
         },
         {
@@ -92,15 +92,15 @@
         {
           "kind": "lead",
           "text": {
-            "de": "Warum dauert das Erwärmen eines vollen Topfs länger? Für eine Erwärmung ohne Zustandsänderung hilft das Modell E = m · c · ΔT. Die spezifische Wärmekapazität c beschreibt, wie viel Energie ein Kilogramm eines Stoffes für eine Temperaturänderung um ein Kelvin benötigt. Für Wasser verwenden wir näherungsweise 4,2 kJ/(kg · K). Dieser quantitative Zusammenhang vertieft das Grundmodell; die benötigten Angaben stehen hier im Text.",
-            "en": "Why does a full pot take longer to warm? For heating without a change of state, the model E = m · c · ΔT is useful. The specific heat capacity c describes the energy needed to raise one kilogram of a material by one kelvin. For water we use approximately 4.2 kJ/(kg · K). This quantitative relationship extends the basic model; all required information is provided here."
+            "de": "Warum dauert das Erwärmen eines vollen Topfs länger? Bei gleicher Anfangstemperatur braucht mehr Wasser mehr Energie für denselben Temperaturanstieg. Auch der Stoff ist wichtig: Ein Kilogramm Wasser braucht für dieselbe Erwärmung mehr Energie als ein Kilogramm vieler Metalle. Diese Stoffeigenschaft beschreibt die spezifische Wärmekapazität. Sie sagt, wie viel Energie ein Kilogramm für einen Temperaturanstieg um ein Kelvin benötigt.",
+            "en": "Why does a full pot take longer to warm? Starting at the same temperature, more water needs more energy for the same temperature rise. The material matters too: a kilogram of water needs more energy for the same warming than a kilogram of many metals. Specific heat capacity describes this material property. It states the energy needed to warm one kilogram by one kelvin."
           }
         },
         {
           "kind": "paragraph",
           "text": {
-            "de": "Für 0,5 kg Wasser und 10 K Erwärmung ergeben sich 0,5 · 4,2 · 10 = 21 kJ. Eine doppelte Wassermasse braucht bei derselben Temperaturänderung im Modell doppelt so viel Energie. Reale Erwärmung benötigt zusätzlich Energie für Gefäß und Umgebung. Das erklärt, warum ein Gerät mehr elektrische Energie aufnehmen kann als im Wasser allein ankommt. Die Formel gilt nicht unverändert während Schmelzen oder Sieden. Auch c kann von der Temperatur abhängen; für unseren kleinen Bereich behandeln wir sie als konstant.",
-            "en": "For 0.5 kg of water warmed by 10 K, the result is 0.5 · 4.2 · 10 = 21 kJ. Twice the water mass requires twice the energy for the same temperature rise in this model. Real heating also transfers energy to the container and surroundings. This explains why an appliance can receive more electrical energy than the water alone gains. The equation does not apply unchanged during melting or boiling. Heat capacity can also depend on temperature; we treat it as constant over this small range. Calculations or supplied data are sufficient, without heating water yourself."
+            "de": "Wasser kann deshalb viel Energie aufnehmen, ohne dass seine Temperatur sehr schnell steigt. Das trägt dazu bei, dass sich Küsten oft anders erwärmen als trockenes Land. Beim Wasserkocher geht nicht die gesamte elektrische Energie nur ins Wasser: Auch Gefäß und Umgebung werden erwärmt. Für einen fairen Vergleich zweier Geräte brauchst du deshalb gleiche Wassermenge und gleiche Anfangs- und Endtemperatur. Ein schnellerer Vorgang verbraucht nicht automatisch weniger Energie; die Leistung des Geräts spielt ebenfalls eine Rolle.",
+            "en": "Water can therefore absorb considerable energy without a rapid temperature rise. This helps explain why coasts often warm differently from dry land. A kettle does not transfer all its electrical energy to the water alone: the container and surroundings warm too. Comparing two appliances fairly requires equal water quantities and equal starting and final temperatures. A faster process does not automatically use less energy; appliance power matters as well."
           }
         },
         {
@@ -111,31 +111,31 @@
             "en": "Pause and think"
           },
           "text": {
-            "de": "Vergleiche 0,5 kg und 1 kg Wasser bei derselben Erwärmung um 10 K. Welche zusätzliche Energie fehlt im einfachen Modell?",
-            "en": "Compare 0.5 kg and 1 kg of water for the same 10 K rise. Which additional energy is missing from the simple model?"
+            "de": "Du erwärmst für eine Tasse einen ganzen vollen Wasserkocher. Welche Energie könnte eingespart werden, ohne das Getränk kühler zu machen?",
+            "en": "You heat a full kettle for just one cup. Which energy could be saved without making the drink cooler?"
           }
         }
       ]
     },
     {
-      "key": "zustaende",
+      "key": "ausdehnung",
       "title": {
-        "de": "Energie kann Bindungen verändern statt das Thermometer",
-        "en": "Energy can change arrangement instead of temperature"
+        "de": "Warum braucht eine Brücke Bewegungsraum?",
+        "en": "Why does a bridge need room to move?"
       },
       "blocks": [
         {
           "kind": "lead",
           "text": {
-            "de": "Warum kann Eis Energie aufnehmen, ohne sofort wärmer zu werden? Beim Erwärmen eines reinen Stoffes kann die Temperatur während eines Zustandswechsels ungefähr gleich bleiben. Schmelzendes Eis nimmt Energie auf, obwohl sich die Temperatur bei passenden Bedingungen zunächst kaum ändert. Die Energie verändert die Anordnung und Wechselwirkungen der Teilchen. Sie ist nicht verschwunden und muss beim Erstarren wieder abgegeben werden.",
-            "en": "Why can ice absorb energy without immediately getting warmer? When a pure substance is heated, its temperature may remain approximately constant during a change of state. Melting ice absorbs energy even though, under suitable conditions, its temperature initially changes very little. Energy changes particle arrangements and interactions. It has not disappeared and must be released again during freezing."
+            "de": "Warum haben lange Brücken kleine Fugen? Viele Materialien dehnen sich beim Erwärmen aus und ziehen sich beim Abkühlen wieder zusammen. Zwischenräume geben ihnen Platz für diese Veränderung. Im Teilchenmodell bedeutet Erwärmung stärkere Bewegung und oft größere mittlere Teilchenabstände. Die Atome selbst werden dabei nicht einfach größer. Auch ein Metallband kann seine Länge ändern, obwohl es fest bleibt.",
+            "en": "Why do long bridges have small gaps? Many materials expand when heated and contract when cooled. Gaps provide room for this change. In a particle model, heating means stronger motion and often larger average particle separations. The atoms themselves do not simply become larger. A metal strip can change length while remaining solid."
           }
         },
         {
           "kind": "paragraph",
           "text": {
-            "de": "Im festen Zustand bleiben Teilchen im einfachen Modell an geordneten Plätzen gebunden und schwingen dort. In Flüssigkeiten können sie sich gegeneinander bewegen, in Gasen sind ihre Abstände meist viel größer. Schmelzen führt von fest zu flüssig, Verdampfen von flüssig zu gasförmig, Kondensieren zurück zu flüssig. Verdunstung kann auch unterhalb der Siedetemperatur an der Oberfläche stattfinden. Sie entzieht der verbleibenden Flüssigkeit Energie; das erklärt Kühlung durch Schwitzen. Die Teilchen selbst werden dabei nicht größer, nur weil sich ein Stoff ausdehnt.",
-            "en": "In a solid, the simple model keeps particles bound around ordered positions where they vibrate. In a liquid they can move past one another; in a gas their separations are usually much larger. Melting changes solid to liquid, vaporisation changes liquid to gas and condensation reverses it. Evaporation can occur at the surface below the boiling temperature. It removes energy from the remaining liquid, helping explain cooling through sweating. Particles do not themselves become larger merely because a substance expands."
+            "de": "Nicht jeder Stoff dehnt sich gleich stark aus. Ein Bimetallstreifen verbindet zwei Metalle mit unterschiedlicher Ausdehnung. Beim Erwärmen krümmt er sich und kann einen Schalter bewegen. Temperaturänderung wird so technisch nutzbar. Ausdehnung ist außerdem nicht bei jedem Stoff unter allen Bedingungen gleich: Wasser besitzt beim Abkühlen nahe dem Gefrieren besondere Eigenschaften. Für ein Modell musst du daher Material und Temperaturbereich angeben. „Alles wird bei Wärme größer“ wäre eine zu grobe Regel.",
+            "en": "Not every material expands equally. A bimetallic strip joins two metals with different expansion. Heating makes it bend, allowing it to move a switch. Temperature change thus becomes useful in a device. Expansion also does not behave identically under all conditions: water has unusual properties when cooling close to freezing. A model must therefore specify material and temperature range. Saying everything gets bigger when heated would be too broad."
           }
         },
         {
@@ -146,8 +146,8 @@
             "en": "Pause and think"
           },
           "text": {
-            "de": "Warum widerlegt eine gleichbleibende Temperatur beim Schmelzen nicht, dass Energie aufgenommen wird?",
-            "en": "Why does constant temperature during melting not disprove that energy is being absorbed?"
+            "de": "Erkläre, warum eine fest verspannte lange Metallschiene beim Erwärmen Probleme machen könnte. Welche Änderung müsste möglich sein?",
+            "en": "Explain why a long metal rail rigidly fixed at both ends could cause problems when heated. What change should be allowed?"
           }
         }
       ]
@@ -219,30 +219,30 @@
         "en": "Complete the missing technical words. Every term appears in this path."
       },
       "text": {
-        "de": "Eine vergleichbare Temperatur misst ein ___. Die Gesamtenergie auf mikroskopischer Ebene heißt ___. Die absolute Temperaturskala verwendet ___. Ihr unterer Grenzwert heißt absoluter ___. Die Energie für gleiche Erwärmung hängt auch von der ___ ab. Eine Stoffgröße dafür ist die spezifische ___. Beim Übergang von fest zu flüssig erfolgt ___. Der umgekehrte Übergang heißt ___. Ohne gerichteten Netto-Wärmetransport herrscht thermisches ___.",
-        "en": "A comparable temperature reading requires a ___. Total microscopic energy is called ___. The absolute temperature scale uses ___. Its lower limit is absolute ___. Energy for the same temperature rise also depends on ___. The relevant material property is specific ___. The change from solid to liquid is ___. The reverse change is ___. No directed net heat transfer indicates thermal ___."
+        "de": "Eine vergleichbare Temperatur misst ein ___. Die Gesamtenergie auf mikroskopischer Ebene heißt ___. Die absolute Temperaturskala verwendet ___. Ihr unterer Grenzwert heißt absoluter ___. Die Energie für gleiche Erwärmung hängt auch von der ___ ab. Eine Stoffgröße dafür ist die spezifische ___. Viele Stoffe verändern beim Erwärmen ihre ___. Zwei verbundene Metalle bilden einen ___. Ohne gerichteten Netto-Wärmetransport herrscht thermisches ___.",
+        "en": "A comparable temperature reading requires a ___. Total microscopic energy is called ___. The absolute temperature scale uses ___. Its lower limit is absolute ___. Energy for the same temperature rise also depends on ___. The relevant material property is specific ___. Many materials change their ___ when heated. Two joined metals form a ___. No directed net heat transfer indicates thermal ___."
       }
     },
     {
       "kind": "compare",
       "title": {
-        "de": "2. Erklären und vergleichen (AB II)",
-        "en": "2. Explain and compare (level II)"
+        "de": "2. Vergleichen und erklären",
+        "en": "2. Compare and explain"
       },
       "intro": {
         "de": "Antworte mit drei bis vier kurzen Sätzen. Nutze das Gelesene und begründe deinen Vergleich.",
         "en": "Answer in three or four short sentences. Use what you have read and explain your comparison."
       },
       "text": {
-        "de": "Vergleiche eine kleine heiße und eine große lauwarme Wassermenge. Erkläre, warum Temperatur allein die übertragbare Energie nicht bestimmt. Erkläre außerdem, warum beim Schmelzen trotz Energiezufuhr eine Temperaturpause auftreten kann.",
-        "en": "Compare a small hot amount of water with a large lukewarm amount. Explain why temperature alone does not determine transferable energy. Also explain why melting can involve a temperature plateau despite energy input."
+        "de": "Vergleiche eine kleine heiße und eine große lauwarme Wassermenge. Warum entscheidet die Temperatur allein nicht über die übertragbare Energie? Welche Angaben brauchst du zusätzlich?",
+        "en": "Compare a small hot amount of water with a large lukewarm amount. Why does temperature alone not determine the energy it can transfer? What else must you know?"
       }
     },
     {
       "kind": "reflect",
       "title": {
-        "de": "3. Deine Idee im Alltag (AB III)",
-        "en": "3. Your idea for everyday life (level III)"
+        "de": "3. Deine Alltagsidee",
+        "en": "3. Your everyday idea"
       },
       "intro": {
         "de": "Entwickle eine eigene Idee in drei bis vier kurzen Sätzen. Begründe sie mit Physik; mehrere Lösungen sind möglich.",

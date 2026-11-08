@@ -289,6 +289,15 @@ in beiden Sprachen ist Pflicht. Physik-Sek-I-Pfade verwenden vier bis fünf
 kompakte Leseseiten mit Alltagsfrage und Denkauftrag, meist etwa 110–180 Wörter
 pro Sprache und Seite. Das historische 200-Wörter-Minimum gilt hier nicht.
 
+Auch Physik-Oberstufenpfade bleiben kompakte Überblickswege: vier bis fünf
+Leseseiten mit meist 140–200 Wörtern je Sprache. Fachlich nötige Beziehungen
+dürfen vorkommen; Rechenserien gehören in zusätzliche Übungen. Keine Seite
+wird für ein Wortminimum aufgefüllt. Neue Fachbegriffe werden beim ersten
+Auftauchen am Beispiel erklärt. Themenbereiche bieten möglichst drei bis fünf
+inhaltlich unterscheidbare Pfade, statt denselben Text mehrfach zu zeigen.
+Abgleich mit Mittel- und Studienstufenplänen sowie ergänzende Themen:
+`docs/physics-expansion-20261108.json`.
+
 ### `heading` — Zwischenüberschrift
 
 ```json

@@ -10,7 +10,7 @@
   },
   "icon": "⚡",
   "accent": "amber",
-  "minutes": 14,
+  "minutes": 12,
   "screens": [
     {
       "key": "frage",
@@ -29,8 +29,8 @@
         {
           "kind": "paragraph",
           "text": {
-            "de": "Stromstärke bedeutet Ladung pro Zeit und wird in Ampere, A, angegeben. Spannung bedeutet übertragbare Energie pro Ladung und wird in Volt, V, angegeben. Ein Zahlenwert ohne Einheit beantwortet deine Frage nicht. Auch ein funktionierendes Display beweist keinen sicheren Anschluss. Im echten Unterricht werden Messfunktion, Buchsen, Messbereich und Leitungen vor dem Einschalten geprüft. Die Lehrkraft gibt den Aufbau frei. Verwendet werden nur geprüfte, strombegrenzte Kleinspannungsquellen. Alle Änderungen erfolgen spannungsfrei. Steckdosen, Geräteinneres und Körperkontakte gehören niemals zu diesen Messaufgaben.",
-            "en": "Current means charge per time and is measured in amperes, A. Voltage means transferable energy per charge and is measured in volts, V. A number without a unit does not answer your question. A working display does not prove a connection is safe either. In real lessons, the function, sockets, range and leads are checked before power is applied. The teacher approves the setup. Only checked, current-limited low-voltage sources are used. All changes are made with power disconnected. Sockets, device interiors and body contact never belong to these measurements."
+            "de": "Stromstärke bedeutet Ladung pro Zeit; die Einheit ist Ampere, A. Spannung beschreibt übertragbare Energie pro Ladung; die Einheit ist Volt, V. Eine Zahl ohne Einheit hilft wenig. Vor einer echten Messung werden Einstellung, Buchsen, Messbereich und Kabel geprüft. Der Aufbau bleibt dabei spannungsfrei. Die Lehrkraft gibt ihn frei. Wir nutzen nur geprüfte, strombegrenzte Kleinspannung, niemals Steckdosen oder Körperkontakte.",
+            "en": "Current means charge per time; its unit is the ampere, A. Voltage describes transferable energy per charge; its unit is the volt, V. A number without a unit helps little. Before real measurements, check settings, sockets, range and leads. Keep the setup unpowered during these checks. The teacher approves it. We use only checked, current-limited low voltage, never sockets or body contact."
           }
         },
         {
@@ -64,8 +64,8 @@
         {
           "kind": "paragraph",
           "text": {
-            "de": "Ein Amperemeter hat einen kleinen Innenwiderstand, damit es den Strom möglichst wenig verändert. Genau deshalb darf es niemals direkt zwischen die beiden Quellenpole geschaltet werden: Das könnte einen Kurzschluss verursachen, also einen nahezu widerstandslosen Weg an den vorgesehenen Bauteilen vorbei. Auch kleine Quellen können dabei heiß werden. Ein Messgerät ist keine Schutzmaßnahme gegen falsche Verbindungen. Im Modell verfolgst du deshalb zuerst den einzigen vollständigen Weg durch Quelle, Messgerät und Lampe. Im Unterricht erfolgt zusätzlich die Kurzschlusskontrolle und Freigabe durch die Lehrkraft vor dem Einschalten.",
-            "en": "An ammeter has a small internal resistance so it changes current as little as possible. That is exactly why it must never be connected directly across the source terminals: this could create a short circuit, an almost resistance-free path bypassing the intended components. Even small sources can become hot. A meter does not protect against wrong connections. In the model, first trace the complete path through source, meter and lamp. In class, the teacher must additionally check for short circuits and approve the setup before switching on."
+            "de": "Das Amperemeter hat einen kleinen Innenwiderstand. Es soll den Strom kaum bremsen. Direkt zwischen die Quellenpole angeschlossen könnte es deshalb einen Kurzschluss verursachen. Auch eine kleine Quelle kann dabei heiß werden. Verfolge zuerst den richtigen Weg: Quelle, Messgerät, Lampe und zurück. Die Lehrkraft prüft den Aufbau auf Kurzschlüsse und gibt ihn frei, bevor eingeschaltet wird. Ein eingeschaltetes Messgerät ersetzt diese Prüfung nicht.",
+            "en": "An ammeter has a small internal resistance. It should hardly restrict current. Connected directly between source terminals, it could therefore cause a short circuit. Even a small source can become hot. First trace the correct path: source, meter, lamp and back. The teacher checks for short circuits and approves the setup before switching on. A working meter does not replace this check."
           }
         },
         {
@@ -107,8 +107,8 @@
         {
           "kind": "paragraph",
           "text": {
-            "de": "Ein Voltmeter hat einen großen Innenwiderstand. Dadurch fließt durch das Messgerät nur ein kleiner zusätzlicher Strom, und der untersuchte Kreis wird möglichst wenig verändert. Idealisiert nimmt man an, dass es gar keinen Strom entnimmt; echte Geräte weichen etwas davon ab. Diese Eigenschaft ist das Gegenteil des Amperemeters mit seinem kleinen Innenwiderstand. Bei Gleichspannung zeigen vertauschte Messleitungen häufig ein negatives Vorzeichen: Es kennzeichnet die umgekehrte Vergleichsrichtung. Du korrigierst einen echten Aufbau trotzdem nur spannungsfrei und nach Anleitung, nicht durch hektisches Umstecken bei eingeschalteter Quelle.",
-            "en": "A voltmeter has a large internal resistance. Consequently, only a small extra current passes through it and the circuit is disturbed as little as possible. An ideal voltmeter is assumed to draw no current; real meters differ slightly. This is opposite to the ammeter with its small internal resistance. With direct voltage, swapping measurement leads often gives a negative reading: this indicates the reversed comparison direction. Still, any real setup is corrected only with power disconnected and following instructions, not by hurriedly moving leads with the source on."
+            "de": "Das Voltmeter hat einen großen Innenwiderstand. Daher fließt nur wenig zusätzlicher Strom durch das Messgerät. So verändert es den Lampenkreis kaum. Ein ideales Voltmeter würde gar keinen Strom aufnehmen. Bei Gleichspannung ergibt das Vertauschen der Messleitungen oft ein Minuszeichen: Du vergleichst dieselben Punkte in umgekehrter Richtung. Ein echter Aufbau wird dafür erst abgeschaltet und getrennt. Dann werden Leitungen nach Anleitung umgesteckt.",
+            "en": "A voltmeter has a large internal resistance. Only a small extra current therefore passes through it, barely changing the lamp circuit. An ideal voltmeter would draw no current. With direct voltage, swapping the leads often gives a minus sign: you are comparing the same points in the opposite direction. First switch off and disconnect a real setup. Then move leads following instructions."
           }
         },
         {
@@ -142,8 +142,8 @@
         {
           "kind": "paragraph",
           "text": {
-            "de": "Für eine sichere Reihenfolge planst du zunächst spannungsfrei. Dann kontrollierst du den vollständigen Ladungsweg, den Messanschluss und mögliche Kurzschlusswege. Erst nach Freigabe durch die Lehrkraft wird eingeschaltet. Bei ungewöhnlicher Erwärmung, Geruch oder beschädigten Leitungen wird gestoppt und die Lehrkraft informiert; nichts wird angefasst oder selbst repariert. Vor jeder Änderung wird wieder abgeschaltet und die Quelle getrennt. In einer Simulation kannst du stattdessen gefahrlos vorhersagen, wie zwei korrekt angeschlossene Messgeräte reagieren. Begründe die erwartete Einheit, bevor du auf die Zahl schaust.",
-            "en": "For a safe sequence, first plan with the source disconnected. Then check the complete charge path, meter connections and possible short-circuit paths. Power is applied only after the teacher approves. Unusual heating, smells or damaged leads mean stopping and informing the teacher; do not touch or repair anything yourself. Before any change, switch off and disconnect the source again. In a simulation, you can instead safely predict what two correctly connected meters will show. Explain the expected unit before looking at the number."
+            "de": "Die Reihenfolge ist wichtig: spannungsfrei planen, Anschlüsse und Kurzschlusswege prüfen lassen, Freigabe abwarten, einschalten. Vor jeder Änderung wird wieder abgeschaltet und getrennt. Bei ungewöhnlicher Wärme, Geruch oder beschädigten Kabeln stoppst du und informierst die Lehrkraft. Du reparierst nichts selbst. In der Simulation kannst du dagegen gefahrlos Messwerte vorhersagen. Notiere Messstelle, Einheit und Bedingungen. So kann jemand anderes deinen Vergleich verstehen.",
+            "en": "The order matters: plan without power, have connections and short-circuit paths checked, wait for approval, then switch on. Switch off and disconnect again before any change. Unusual heat, smells or damaged leads mean stop and tell the teacher. Do not repair anything yourself. In a simulation you can safely predict readings. Record the measurement point, unit and conditions so someone else can understand your comparison."
           }
         },
         {
@@ -199,12 +199,12 @@
     {
       "kind": "compare",
       "title": {
-        "de": "2. Vergleichen und erklären (AB II)",
-        "en": "2. Compare and explain (level II)"
+        "de": "2. Vergleichen und erklären",
+        "en": "2. Compare and explain"
       },
       "intro": {
-        "de": "Antworte in drei kurzen Sätzen und begründe.",
-        "en": "Answer in three short sentences and give reasons."
+        "de": "Erkläre deinen Vergleich in drei kurzen Sätzen.",
+        "en": "Explain your comparison in three short sentences."
       },
       "text": {
         "de": "Vergleiche Innenwiderstand und Anschlussart von Ampere- und Voltmeter. Begründe, weshalb Vertauschen der Geräte nicht bloß einen anderen Zahlenwert liefert.",
@@ -214,12 +214,12 @@
     {
       "kind": "reflect",
       "title": {
-        "de": "3. Deine Entscheidung (AB III)",
-        "en": "3. Your decision (level III)"
+        "de": "3. Deine Idee",
+        "en": "3. Your idea"
       },
       "intro": {
-        "de": "Entwickle und begründe eine eigene Idee in drei kurzen Sätzen.",
-        "en": "Develop and justify your own idea in three short sentences."
+        "de": "Beschreibe und begründe deine Idee in drei kurzen Sätzen.",
+        "en": "Describe and explain your idea in three short sentences."
       },
       "text": {
         "de": "Gestalte eine Warnkarte für den Messplatz. Wähle die zwei wichtigsten Prüfungen vor dem Einschalten und begründe deine Auswahl.",

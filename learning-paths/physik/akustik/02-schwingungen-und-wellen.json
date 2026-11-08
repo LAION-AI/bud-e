@@ -57,15 +57,15 @@
         {
           "kind": "lead",
           "text": {
-            "de": "Was unterscheidet schnelle von großen Schwingungen? Die Amplitude beschreibt die größte Auslenkung gegenüber der Gleichgewichtslage. Die Periodendauer T ist die Zeit für eine vollständige Schwingung. Die Frequenz f gibt die Zahl vollständiger Schwingungen pro Sekunde an; ihre Einheit ist Hertz. Es gilt f = 1 / T. Bei 50 Schwingungen pro Sekunde ist T = 0,02 s.",
-            "en": "What distinguishes fast oscillations from large ones? Amplitude is the greatest displacement from equilibrium. The period T is the time for a complete oscillation. Frequency f gives the number of complete oscillations per second and is measured in hertz. The relationship is f = 1 / T. At 50 oscillations per second, T is 0.02 s."
+            "de": "Was unterscheidet schnelle von großen Schwingungen? Die Amplitude beschreibt die größte Auslenkung gegenüber der Gleichgewichtslage. Die Periodendauer T ist die Zeit für eine vollständige Schwingung. Die Frequenz f gibt die Zahl vollständiger Schwingungen pro Sekunde an; ihre Einheit ist Hertz. Viele Schwingungen in derselben Zeit bedeuten eine kurze Periodendauer und hohe Frequenz.",
+            "en": "What distinguishes fast oscillations from large ones? Amplitude is the greatest displacement from equilibrium. The period T is the time for a complete oscillation. Frequency f gives the number of complete oscillations per second and is measured in hertz. Many oscillations in the same time mean a short period and high frequency."
           }
         },
         {
           "kind": "paragraph",
           "text": {
-            "de": "Die Wellenlänge λ beschreibt den Abstand zwischen zwei gleichartigen benachbarten Stellen, etwa zwei Verdichtungen einer Schallwelle. In einer gleichmäßigen Ausbreitung gilt c = λ · f. Bei einer Schallgeschwindigkeit von näherungsweise 340 m/s und einer Frequenz von 170 Hz ist die Wellenlänge 2 m. Ein höherer Ton bedeutet bei gleichem Medium kleinere Wellenlänge, nicht automatisch höhere Ausbreitungsgeschwindigkeit. Lautstärke hängt unter anderem von Amplitude und Wahrnehmung ab, Tonhöhe vor allem von Frequenz. Das Modell trennt diese Größen bewusst. Ein Bild mit größeren Ausschlägen allein beweist daher keinen höheren Ton. Lies immer, was Achsen und Abstände darstellen.",
-            "en": "Wavelength λ is the distance between neighbouring equivalent points, such as two compressions in a sound wave. For uniform propagation, c = λ · f. Using an approximate sound speed of 340 m/s and frequency 170 Hz gives a wavelength of 2 m. In the same medium, a higher pitch means a shorter wavelength, not automatically a greater wave speed. Loudness depends partly on amplitude and perception; pitch depends mainly on frequency. The model deliberately separates these quantities. A picture with larger peaks alone therefore does not prove a higher pitch. Always check what its axes and spatial separations represent before drawing conclusions."
+            "de": "Die Wellenlänge λ beschreibt den Abstand zwischen zwei gleichartigen benachbarten Stellen, etwa zwei Verdichtungen einer Schallwelle. Ein höherer Ton bedeutet bei gleichem Medium kleinere Wellenlänge, nicht automatisch höhere Ausbreitungsgeschwindigkeit. Lautstärke hängt unter anderem von Amplitude und Wahrnehmung ab, Tonhöhe vor allem von Frequenz. Das Modell trennt diese Größen bewusst. Ein Bild mit größeren Ausschlägen allein beweist daher keinen höheren Ton. Lies immer, was Achsen und Abstände darstellen.",
+            "en": "Wavelength λ is the distance between neighbouring equivalent points, such as two compressions in a sound wave. In the same medium, a higher pitch means a shorter wavelength, not automatically a greater wave speed. Loudness depends partly on amplitude and perception; pitch depends mainly on frequency. The model deliberately separates these quantities. A picture with larger peaks alone therefore does not prove a higher pitch. Always check what its axes and spatial separations represent before drawing conclusions."
           }
         },
         {
@@ -99,8 +99,8 @@
         {
           "kind": "paragraph",
           "text": {
-            "de": "Bei Schall lässt sich so erklären, warum an verschiedenen Orten unterschiedliche Lautstärken auftreten können. Eine Verringerung an einem Punkt bedeutet nicht, dass die gesamte Energie überall vernichtet wurde. Sie wird räumlich und zeitlich anders verteilt. Für das Rechenbild reichen etwa zwei Auslenkungen von +2 und −1 Einheiten: Gemeinsam sind es +1. Das Modell gilt gut für kleine Störungen unter geeigneten Bedingungen, nicht für beliebig heftige Wellen. Geräuschunterdrückende Kopfhörer nutzen gezielt erzeugte Schallanteile, arbeiten aber nur begrenzt und frequenzabhängig. Sie ersetzen keinen geprüften Schutz in gefährlicher Lärmumgebung.",
-            "en": "For sound, this helps explain why loudness can differ from place to place. A reduction at one point does not mean all energy everywhere has been destroyed; it is distributed differently in space and time. For a numerical example, displacements of +2 and −1 units combine to +1. The model works well for small disturbances under suitable conditions, not for arbitrarily violent waves. Noise-cancelling headphones use deliberately generated sound components, but their performance is limited and frequency-dependent. They are not a replacement for approved protection in hazardous noise."
+            "de": "Bei Schall lässt sich so erklären, warum an verschiedenen Orten unterschiedliche Lautstärken auftreten können. Eine Verringerung an einem Punkt bedeutet nicht, dass die gesamte Energie überall vernichtet wurde. Sie wird räumlich und zeitlich anders verteilt. Zeichne dazu zwei gleich große, entgegengesetzte Ausschläge: Am gemeinsamen Ort können sie sich gerade ausgleichen. Das Modell gilt gut für kleine Störungen unter geeigneten Bedingungen, nicht für beliebig heftige Wellen. Geräuschunterdrückende Kopfhörer nutzen gezielt erzeugte Schallanteile, arbeiten aber nur begrenzt und frequenzabhängig. Sie ersetzen keinen geprüften Schutz in gefährlicher Lärmumgebung.",
+            "en": "For sound, this helps explain why loudness can differ from place to place. A reduction at one point does not mean all energy everywhere has been destroyed; it is distributed differently in space and time. Draw two equal, opposite displacements: at their shared location they can exactly cancel. The model works well for small disturbances under suitable conditions, not for arbitrarily violent waves. Noise-cancelling headphones use deliberately generated sound components, but their performance is limited and frequency-dependent. They are not a replacement for approved protection in hazardous noise."
           }
         },
         {
@@ -111,8 +111,8 @@
             "en": "Pause and think"
           },
           "text": {
-            "de": "Zwei Auslenkungen betragen +2 und −1 Einheiten. Was zeigt ihr gemeinsamer Wert, und was sagt er nicht über den ganzen Raum?",
-            "en": "Two displacements are +2 and −1 units. What does their sum show, and what does it not tell us about the entire space?"
+            "de": "Warum beweist ein leiser Ort zwischen zwei Lautsprechern nicht, dass die ganze Schallenergie verschwunden ist?",
+            "en": "Why does a quiet spot between two speakers not prove that all the sound energy has disappeared?"
           }
         }
       ]
@@ -153,24 +153,24 @@
       ]
     },
     {
-      "key": "gestaltung",
+      "key": "signal",
       "title": {
-        "de": "Einen Raum hörbar besser machen",
-        "en": "Making a room sound better"
+        "de": "Wie wird eine Welle zur Nachricht?",
+        "en": "How does a wave become a message?"
       },
       "blocks": [
         {
           "kind": "lead",
           "text": {
-            "de": "Wie könnte dein Lieblingsraum verständlicher klingen? Ein Raum kann Sprache verschlucken oder lange nachhallen lassen. Harte Flächen reflektieren Schall stark, während geeignete weiche oder poröse Materialien einen Teil der Schallenergie aufnehmen und in innere Energie umwandeln. Absorption ist nicht dasselbe wie vollständige Schalldämmung nach außen. Auch Materialdicke, Frequenz und Anordnung spielen eine Rolle.",
-            "en": "How could your favourite room make speech clearer? A room can make speech unclear or let sound reverberate for a long time. Hard surfaces strongly reflect sound, while suitable soft or porous materials absorb part of its energy and convert it to internal energy. Absorption is not the same as completely insulating sound from the outside. Material thickness, frequency and arrangement matter too."
+            "de": "Warum verstehst du Wörter aus einem Lautsprecher? Die Membran bewegt sich nicht immer im selben Takt, sondern folgt einem veränderlichen Signal. Dadurch entstehen wechselnde Druckmuster in der Luft. Dein Ohr empfängt sie, und dein Gehirn erkennt darin Laute und Wörter. Eine Welle kann also nicht nur Energie, sondern auch Information übertragen. Ein gleichbleibender Ton enthält weniger wechselnde Einzelheiten als ein gesprochenes Wort.",
+            "en": "Why can you understand words from a loudspeaker? Its membrane does not always move at the same rhythm; it follows a changing signal. This produces changing pressure patterns in the air. Your ear receives them, and your brain recognises sounds and words. A wave can therefore carry information as well as energy. A steady tone contains fewer changing details than a spoken word."
           }
         },
         {
           "kind": "paragraph",
           "text": {
-            "de": "Für einen Klassenraum könntest du auf Papier Maßnahmen gegen störenden Nachhall planen: große freie Reflexionsflächen verringern, Arbeitsbereiche passend anordnen und schallabsorbierende Elemente nutzen. Ein Sprachsignal sollte außerdem nicht nur akustisch erreichbar sein. Sichtbare Informationen können Menschen helfen, die unterschiedlich hören oder gerade Kopfhörer tragen. Markiere in deiner Skizze, wo Schall zurückgeworfen wird und wo ein Material ihn aufnimmt.",
-            "en": "On paper, plan ways to reduce unwanted reverberation in a classroom: reduce large bare reflecting areas, arrange work zones thoughtfully and use sound-absorbing elements. Information should also not depend entirely on hearing. Visible signals can help people with different hearing abilities or those currently wearing headphones. Mark where sound is reflected and where a material absorbs it in your drawing."
+            "de": "Ein Mikrofon wandelt Druckschwankungen in ein elektrisches Signal um. Eine Aufnahme speichert eine Beschreibung dieses Signals. Beim Abspielen erzeugt ein Lautsprecher neue Schallwellen; die ursprünglichen Luftteilchen wurden nicht in der Datei aufbewahrt. Störungen können Einzelheiten überdecken. Verständlicher wird eine Aufnahme deshalb nicht immer durch mehr Lautstärke: Ein ruhiger Aufnahmeort und ein passender Abstand zum Mikrofon können wichtiger sein. Ein Blick auf die Kurve zeigt Pausen und kräftige Ausschläge, erklärt aber ohne weiteres Wissen noch nicht jedes Wort.",
+            "en": "A microphone converts pressure fluctuations into an electrical signal. A recording stores a description of that signal. Playback creates new sound waves through a speaker; the original air particles were not stored in the file. Noise can hide details. Increasing volume is therefore not always the best way to improve a recording: a quiet location and suitable microphone distance may matter more. A waveform reveals pauses and strong fluctuations but does not by itself explain every word."
           }
         },
         {
@@ -181,8 +181,8 @@
             "en": "Pause and think"
           },
           "text": {
-            "de": "Entwirf eine Raumidee, die Sprachverständlichkeit verbessert und wichtige Informationen zusätzlich sichtbar macht.",
-            "en": "Design a room improvement that makes speech clearer and also presents important information visually."
+            "de": "Beschreibe den Weg einer Sprachnachricht von der Stimme bis zum abspielenden Lautsprecher. Wo wechseln die Formen der Information?",
+            "en": "Describe a voice message's path from the voice to the playback speaker. Where does the form carrying the information change?"
           }
         },
         {
@@ -219,15 +219,15 @@
         "en": "Complete the missing technical words. Every term appears in this path."
       },
       "text": {
-        "de": "Eine Welle überträgt Energie, ohne das ganze ___ mitzunehmen. Die größte Auslenkung heißt ___. Schwingungen pro Sekunde beschreibt die ___. Die Zeit für eine vollständige Schwingung heißt ___. Der Abstand gleicher benachbarter Wellenstellen ist die ___. Die gemeinsame Wirkung mehrerer Wellen heißt ___. Eine besonders starke Antwort bei passender Anregung heißt ___. Energieübertragung an die Umgebung führt zur ___. Die Aufnahme von Schallenergie in Material heißt ___.",
-        "en": "A wave transfers energy without transporting the entire ___. Maximum displacement is ___. Oscillations per second are described by ___. The time for one complete oscillation is the ___. The separation of equivalent neighbouring points is the ___. The combined effect of waves is ___. A strong response to suitable forcing is ___. Energy transfer to the surroundings causes ___. The uptake of sound energy by a material is called ___."
+        "de": "Eine Welle überträgt Energie, ohne das ganze ___ mitzunehmen. Die größte Auslenkung heißt ___. Schwingungen pro Sekunde beschreibt die ___. Die Zeit für eine vollständige Schwingung heißt ___. Der Abstand gleicher benachbarter Wellenstellen ist die ___. Die gemeinsame Wirkung mehrerer Wellen heißt ___. Eine besonders starke Antwort bei passender Anregung heißt ___. Energieübertragung an die Umgebung führt zur ___. Eine Schallwelle kann neben Energie auch ___ übertragen.",
+        "en": "A wave transfers energy without transporting the entire ___. Maximum displacement is ___. Oscillations per second are described by ___. The time for one complete oscillation is the ___. The separation of equivalent neighbouring points is the ___. The combined effect of waves is ___. A strong response to suitable forcing is ___. Energy transfer to the surroundings causes ___. Besides energy, a sound wave can also carry ___."
       }
     },
     {
       "kind": "compare",
       "title": {
-        "de": "2. Erklären und vergleichen (AB II)",
-        "en": "2. Explain and compare (level II)"
+        "de": "2. Vergleichen und erklären",
+        "en": "2. Compare and explain"
       },
       "intro": {
         "de": "Antworte mit drei bis vier kurzen Sätzen. Nutze das Gelesene und begründe deinen Vergleich.",
@@ -241,16 +241,16 @@
     {
       "kind": "reflect",
       "title": {
-        "de": "3. Deine Idee im Alltag (AB III)",
-        "en": "3. Your idea for everyday life (level III)"
+        "de": "3. Deine Alltagsidee",
+        "en": "3. Your everyday idea"
       },
       "intro": {
         "de": "Entwickle eine eigene Idee in drei bis vier kurzen Sätzen. Begründe sie mit Physik; mehrere Lösungen sind möglich.",
         "en": "Develop your own idea in three or four short sentences. Support it with physics; several answers are possible."
       },
       "text": {
-        "de": "Entwirf eine verständlichere, zugänglichere Klangumgebung in der Schule. Begründe eine Maßnahme mit Reflexion oder Dämpfung und ergänze einen nichtakustischen Informationsweg.",
-        "en": "Design a clearer, more accessible sound environment at school. Justify one measure using reflection or damping and add a non-acoustic way of providing information."
+        "de": "Plane eine gut verständliche Sprachnachricht für eine Hörgeschichte. Welche zwei Änderungen an Aufnahmeort oder Signal würdest du ausprobieren, ohne einfach lauter zu werden?",
+        "en": "Plan a clear voice recording for an audio story. Which two changes to the recording location or signal would you try without simply making it louder?"
       }
     }
   ]

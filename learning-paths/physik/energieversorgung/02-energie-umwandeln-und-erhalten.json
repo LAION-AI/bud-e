@@ -1,0 +1,310 @@
+{
+  "key": "energie-umwandeln-und-erhalten",
+  "title": {
+    "de": "Wohin geht Energie, wenn etwas stoppt?",
+    "en": "Where does energy go when something stops?"
+  },
+  "summary": {
+    "de": "Verfolge Ball, Fahrrad und Akku: Energie bleibt erhalten, aber nicht immer gleich gut nutzbar.",
+    "en": "Follow a ball, bicycle and battery: energy is conserved, but not always equally useful."
+  },
+  "icon": "🔄",
+  "accent": "emerald",
+  "minutes": 12,
+  "screens": [
+    {
+      "key": "ball",
+      "title": {
+        "de": "Der Ball springt nicht ewig",
+        "en": "The ball does not bounce forever"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Ein Ball fällt herunter, springt wieder hoch und kommt schließlich zur Ruhe. Ist seine Energie verschwunden? Beim Fallen wird Lageenergie zu Bewegungsenergie. Beim Aufprall verformen sich Ball und Boden kurz. Dabei entsteht Spannenergie. Ein Teil kann den Ball zurück nach oben treiben. Doch er erreicht meist nicht mehr seine erste Höhe.",
+            "en": "A ball falls, bounces and eventually comes to rest. Has its energy vanished? During the fall, gravitational potential energy becomes kinetic energy. At impact, ball and floor briefly deform, storing elastic potential energy. Some can push the ball upwards again. But it usually does not reach its original height."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Ball, Boden und Luft werden ein wenig wärmer. Auch Schall trägt Energie fort. Betrachte deshalb nicht nur den Ball, sondern seine Umgebung mit. Alles, was du gemeinsam untersuchst, heißt System. Die Energiebilanz ist eine vollständige Aufstellung: Was war vorher da, was kommt dazu, was geht hinaus und was bleibt? Ohne Energieaustausch nach außen bleibt die Gesamtenergie dieses Systems gleich. Diese Regel heißt Energieerhaltung.",
+            "en": "The ball, floor and air become a little warmer. Sound also carries energy away. Include the surroundings instead of watching only the ball. Everything you examine together is called a system. An energy account lists what was there before, what enters, what leaves and what remains. If no energy crosses its boundary, the system's total energy stays unchanged. This rule is called conservation of energy."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Zeichne neben den Ball zwei weitere Energieempfänger. Warum wäre eine Erklärung nur mit Ballhöhe unvollständig?",
+            "en": "Draw two other energy recipients beside the ball. Why would an explanation using only its height be incomplete?"
+          }
+        }
+      ]
+    },
+    {
+      "key": "fahrrad",
+      "title": {
+        "de": "Beim Bremsen wird nichts weggezaubert",
+        "en": "Braking does not make energy vanish"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Du trittst in die Pedale und wirst schneller. Dein Körper wandelt chemische Energie aus Nahrung um. Ein Teil gelangt über Beine und Pedale zum Fahrrad. Fahrrad und Körper bekommen mehr Bewegungsenergie. Beim Bergauffahren nimmt zusätzlich die Lageenergie zu. Schon dabei werden Körper, Kette und Reifen wärmer.",
+            "en": "You pedal and speed up. Your body converts chemical energy from food. Some reaches the bicycle through your legs and pedals. Bicycle and rider gain kinetic energy. Riding uphill also increases gravitational potential energy. Your body, chain and tyres become warmer along the way."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Beim Bremsen wirkt Reibung: Flächen behindern ihre Bewegung gegeneinander. Die Bewegungsenergie nimmt ab, während die innere Energie von Bremsen, Reifen und Umgebung zunimmt. Die Fahrradenergie ist nicht vernichtet, sondern verteilt sich anders. In einer Energiekette markieren Pfeile solche Übertragungen oder Umwandlungen. Ein Pfeil zur Umgebung gehört dazu. Würdest du nur „Nahrung → Bewegung“ zeichnen, fehlten wichtige Energieanteile.",
+            "en": "Braking involves friction: surfaces resist moving against each other. Kinetic energy decreases while the internal energy of brakes, tyres and surroundings increases. The bicycle's energy is not destroyed; it is distributed differently. Arrows in an energy chain show these transfers or conversions. Include an arrow to the surroundings. Drawing only food → motion would leave out important energy transfers."
+          }
+        },
+        {
+          "kind": "steps",
+          "items": [
+            {
+              "title": {
+                "de": "Antreiben",
+                "en": "Driving"
+              },
+              "text": {
+                "de": "Chemische Energie → Bewegung und Erwärmung.",
+                "en": "Chemical energy → motion and heating."
+              }
+            },
+            {
+              "title": {
+                "de": "Bremsen",
+                "en": "Braking"
+              },
+              "text": {
+                "de": "Bewegungsenergie → innere Energie von Teilen und Umgebung.",
+                "en": "Kinetic energy → internal energy of parts and surroundings."
+              }
+            }
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Beschreibe die Kette vom Essen bis zum Bremsen. Wo würdest du einen zusätzlichen Pfeil zur Umgebung zeichnen?",
+            "en": "Describe the chain from eating to braking. Where would you draw an extra arrow to the surroundings?"
+          }
+        }
+      ]
+    },
+    {
+      "key": "akku",
+      "title": {
+        "de": "Ein Akku gibt nicht alles elektrisch zurück",
+        "en": "A battery does not return everything as electricity"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Dein Handy lädt und wird dabei etwas warm. Woher kommt diese Energie? Beim Laden wird elektrische Energie übertragen. Ein Teil wird im Akku chemisch gespeichert. Ein weiterer Teil erwärmt Akku und Elektronik. Beim Benutzen läuft die Umwandlung zurück: Chemische Energie ermöglicht elektrische Energieübertragung zu Bildschirm, Lautsprecher und anderen Teilen.",
+            "en": "Your phone charges and becomes a little warmer. Where does that energy come from? Charging transfers electrical energy. Some is stored chemically in the battery. Another part warms the battery and electronics. During use, the conversion runs back: chemical energy enables electrical energy transfer to the screen, speaker and other parts."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Ein vollständiger Lade- und Entladevorgang gibt weniger elektrische Energie zurück, als hineingesteckt wurde. Die restliche Energie ist nicht weg. Sie wurde vor allem zur Umgebung übertragen. Der Wirkungsgrad vergleicht die gewünschte Energieabgabe mit der Energiezufuhr. Welche Abgabe erwünscht ist, hängt von der Aufgabe ab. Beim Heizkissen ist Erwärmung das Ziel; beim Akku wollen wir später möglichst viel elektrische Energie erhalten.",
+            "en": "A complete charging and discharging cycle returns less electrical energy than went in. The rest has not vanished; it was mainly transferred to the surroundings. Efficiency compares useful energy output with energy input. What counts as useful depends on the task. Heating is the goal of a heated cushion; for a battery we want as much later electrical output as possible."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Vergleiche die Erwärmung eines Heizkissens und eines Akkus. Warum ist dieselbe Energieform einmal erwünscht und einmal meist ein Verlust?",
+            "en": "Compare heating in a heated cushion and a battery. Why is the same energy form useful in one case but usually a loss in the other?"
+          }
+        }
+      ]
+    },
+    {
+      "key": "nutzbar",
+      "title": {
+        "de": "Erhalten heißt nicht jederzeit nutzbar",
+        "en": "Conserved does not mean always useful"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Warum müssen wir Energie sparen, wenn sie erhalten bleibt? Nach einer Bremsung steckt viel Energie verteilt in leicht erwärmten Teilen und Luft. Damit lässt sich das Fahrrad nicht einfach wieder gleich schnell machen. Die Energiemenge ist noch vorhanden, aber für diese Aufgabe schlechter nutzbar. Das nennt man Energieentwertung.",
+            "en": "Why save energy if it is conserved? After braking, much of it is spread through slightly warmer parts and air. You cannot simply use it to make the bicycle equally fast again. The energy amount still exists, but it is less useful for this task. This is called energy degradation."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Ein heißer Gegenstand kann einen kühleren erwärmen. Sind beide gleich warm, findet zwischen ihnen kein solcher Netto-Wärmetransport mehr statt. Unterschiede sind wichtig, wenn Energie etwas antreiben soll. Verteilte Umgebungswärme lässt sich nicht vollständig und ohne weitere Folgen wieder in Bewegung verwandeln. Energiesparen bedeutet deshalb: wertvolle Möglichkeiten länger nutzen und unnötige Umwandlungen vermeiden. Gute Dämmung und wenig Reibung können dabei helfen. Sie schaffen keine neue Energie.",
+            "en": "A hot object can warm a cooler one. Once both reach the same temperature, there is no longer a net heat transfer between them. Differences matter when energy is meant to drive something. Dispersed environmental heat cannot be fully converted back into motion without other changes. Saving energy therefore means preserving useful opportunities and avoiding unnecessary conversions. Insulation and low friction can help. They do not create new energy."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Erkläre in Alltagssprache, warum „Die Energie ist noch da“ und „Wir brauchen neue Energiezufuhr“ zusammenpassen.",
+            "en": "Explain in everyday language why the energy is still there and we need a new energy input can both be true."
+          }
+        }
+      ]
+    },
+    {
+      "key": "leistung",
+      "title": {
+        "de": "Gleiche Menge, anderes Tempo",
+        "en": "The same amount at a different rate"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Zwei gleiche Akkus werden um dieselbe Energiemenge aufgeladen. Einer braucht dafür weniger Zeit. Was unterscheidet sich? Die mittlere Leistung: Sie sagt, wie viel Energie pro Zeit übertragen wird. Ihr Zeichen ist P, ihre Einheit Watt, W. Ein Watt bedeutet ein Joule pro Sekunde. Leistung ist deshalb nicht dasselbe wie Energie.",
+            "en": "Two matching batteries gain the same amount of energy. One takes less time. What differs? Average power: it describes energy transferred per time. Its symbol is P and its unit is the watt, W. One watt means one joule per second. Power is therefore not the same as energy."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Für konstante Leistung gilt E = P · t. Eine große Leistung über kurze Zeit kann dieselbe Energie liefern wie eine kleinere über längere Zeit. Auf einer Stromrechnung steht deshalb eine Energieeinheit: Kilowattstunde, kWh. Der Name bedeutet Kilowatt mal Stunde, nicht Kilowatt pro Stunde. Für einen fairen Gerätevergleich brauchst du außerdem den gewünschten Nutzen. Schnell laden ist eine andere Frage als wenig Energie benötigen.",
+            "en": "For constant power, E = P · t. High power for a short time can supply the same energy as lower power for longer. An electricity bill therefore uses an energy unit: kilowatt-hour, kWh. The name means kilowatt times hour, not kilowatt per hour. A fair device comparison also needs the desired benefit. Charging quickly is a different question from using little energy."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Formuliere zwei verschiedene Fragen zu einem Ladegerät: eine zur Leistung und eine zur gesamten Energie. Woran erkennt man den Unterschied?",
+            "en": "Write two different questions about a charger: one about power and one about total energy. How can you tell them apart?"
+          }
+        },
+        {
+          "kind": "sources",
+          "items": [
+            {
+              "label": {
+                "de": "OpenStax / Rice University: Energieerhaltung",
+                "en": "OpenStax / Rice University: conservation of energy"
+              },
+              "url": "https://openstax.org/books/college-physics-2e/pages/7-6-conservation-of-energy"
+            },
+            {
+              "label": {
+                "de": "OpenStax / Rice University: Potenzielle Energie",
+                "en": "OpenStax / Rice University: potential energy"
+              },
+              "url": "https://openstax.org/books/college-physics-2e/pages/7-4-conservative-forces-and-potential-energy"
+            },
+            {
+              "label": {
+                "de": "OpenStax / Rice University: Leistung",
+                "en": "OpenStax / Rice University: power"
+              },
+              "url": "https://openstax.org/books/college-physics-2e/pages/7-7-power"
+            },
+            {
+              "label": {
+                "de": "OpenStax / Rice University: Wärme, Temperatur und Energie",
+                "en": "OpenStax / Rice University: heat, temperature and energy"
+              },
+              "url": "https://openstax.org/books/chemistry-2e/pages/5-1-energy-basics"
+            },
+            {
+              "label": {
+                "de": "Hamburg: Bildungsplan Physik, Energie und Versorgung",
+                "en": "Hamburg: physics curriculum, energy and energy supply"
+              },
+              "url": "https://dokumente.hamburg.de/resource/blob/798534/4cf0047ad61effacd1ff7e6ad819fa41/physik-data.pdf"
+            },
+            {
+              "label": {
+                "de": "Hamburg: Bildungsplan Physik, Energieformen und Energieerhaltung",
+                "en": "Hamburg: physics curriculum, energy and energy supply"
+              },
+              "url": "https://dokumente.hamburg.de/resource/blob/798426/ba414a0ace36d17b7813a855db625c42/physik-data.pdf"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "kind": "cloze",
+      "title": {
+        "de": "1. Lückentext",
+        "en": "1. Fill in the blanks"
+      },
+      "intro": {
+        "de": "Ergänze die Fachwörter aus dem Pfad.",
+        "en": "Complete the terms from this path."
+      },
+      "text": {
+        "de": "Die Aufstellung aller Energieanteile heißt ___. Gemeinsam untersuchte Dinge bilden ein ___. Ohne Austausch nach außen gilt die ___. Beim Fallen nimmt die ___ zu. Beim Bremsen wirkt ___. Dabei steigt häufig die innere ___. Ein Akku speichert chemische ___. Gewünschte Abgabe geteilt durch Zufuhr ergibt den ___. Schlechtere Nutzbarkeit heißt ___. Energie pro Zeit heißt ___.",
+        "en": "A complete list of energy transfers and stores is an energy ___. Things studied together form a ___. With no exchange across its boundary, total energy obeys ___. During a fall, kinetic ___ increases. Braking involves ___. It often increases internal ___. A battery stores chemical ___. Useful output divided by input gives ___. Reduced usefulness is called energy ___. Energy per time is ___."
+      }
+    },
+    {
+      "kind": "compare",
+      "title": {
+        "de": "2. Vergleichen und erklären",
+        "en": "2. Compare and explain"
+      },
+      "intro": {
+        "de": "Erkläre deinen Vergleich in drei kurzen Sätzen.",
+        "en": "Explain your comparison in three short sentences."
+      },
+      "text": {
+        "de": "Vergleiche einen Ball, der herunterfällt, aufspringt und zur Ruhe kommt, mit einem bremsenden Fahrrad. Erkläre, wohin die Energie jeweils gelangt, wenn du die Umgebung mitzählst.",
+        "en": "Compare a ball that falls, bounces and comes to rest with a braking bicycle. Explain where energy goes in each case when the surroundings are included."
+      }
+    },
+    {
+      "kind": "reflect",
+      "title": {
+        "de": "3. Deine Idee",
+        "en": "3. Your idea"
+      },
+      "intro": {
+        "de": "Beschreibe und begründe deine Idee in drei kurzen Sätzen.",
+        "en": "Describe and explain your idea in three short sentences."
+      },
+      "text": {
+        "de": "Entwirf einen Hinweis gegen unnötige Energieverschwendung im Alltag. Begründe ihn mit Erhaltung und Nutzbarkeit statt mit „Energie verschwindet“.",
+        "en": "Design a reminder against unnecessary energy waste in daily life. Explain it using conservation and usefulness, not energy disappearing."
+      }
+    }
+  ]
+}

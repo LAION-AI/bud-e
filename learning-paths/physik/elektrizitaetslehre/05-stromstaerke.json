@@ -10,7 +10,7 @@
   },
   "icon": "⚡",
   "accent": "amber",
-  "minutes": 14,
+  "minutes": 12,
   "screens": [
     {
       "key": "tuer",
@@ -29,8 +29,8 @@
         {
           "kind": "paragraph",
           "text": {
-            "de": "Das Formelzeichen der Stromstärke ist I. Die Ladungsmenge heißt Q, die Zeitspanne t. Bei gleichbleibendem Strom gilt I = Q/t. Bei veränderlichem Strom liefert dieser Quotient den Mittelwert über die betrachtete Zeitspanne. Du brauchst nicht jede Teilchenbahn zu verfolgen; entscheidend ist die Ladungsbilanz durch einen gedachten Querschnitt. Menschen sind dabei nur ein Zählbild. Elektrische Ladung ist eine Teilcheneigenschaft und wird in der Lampe nicht aufgebraucht. Das Bild sagt noch nichts über die übertragene Energie aus.",
-            "en": "The symbol for current is I. Charge is denoted Q and the time interval t. For steady current, I = Q/t. If current changes, this ratio gives its average over the time interval considered. You need not track every particle's path; what matters is the charge passing through an imaginary cross-section. People are only a counting analogy here. Electric charge is a particle property and is not used up in a lamp. The analogy does not yet describe the energy transferred."
+            "de": "Stromstärke hat das Zeichen I, Ladungsmenge Q und Zeitspanne t. Bei gleichbleibendem Strom gilt I = Q/t. Ändert sich der Strom, erhältst du damit einen Durchschnitt. Du kannst dir einen Querschnitt des Drahts als Zählstelle vorstellen. Wie viel Ladung kommt dort pro Sekunde vorbei? Menschen helfen nur beim Zählen. Ladung wird in der Lampe nicht verbraucht, und das Türbild erklärt noch keine Energieübertragung.",
+            "en": "Current has the symbol I, charge Q and time interval t. For steady current, I = Q/t. If current changes, this gives an average. Imagine a cross-section of the wire as a counting point. How much charge passes it each second? People only help with the counting idea. Charge is not consumed in the lamp, and the doorway picture does not yet explain energy transfer."
           }
         },
         {
@@ -64,9 +64,44 @@
         {
           "kind": "paragraph",
           "text": {
-            "de": "Ein Coulomb ist nicht ein einzelnes Elektron, sondern eine große Ladungsmenge. Der Betrag entspricht ungefähr 6,24 mal 10 hoch 18 Elementarladungen. Eine Elementarladung ist der Betrag der Ladung eines Protons oder Elektrons. Bei 1 A entspricht der Nettotransport deshalb dieser riesigen Zahl pro Sekunde. André-Marie Ampère erforschte im 19. Jahrhundert Zusammenhänge zwischen Strom und Magnetismus; nach ihm wurde die Einheit benannt. Kleine Stromstärken werden oft in Milliampere angegeben: 1000 mA sind 1 A. Die Einheit gehört immer zur Zahl.",
-            "en": "A coulomb is not one electron, but a large amount of charge. Its magnitude corresponds to about 6.24 times 10 to the power of 18 elementary charges. An elementary charge is the magnitude of the charge of a proton or electron. At 1 A, net transport corresponds to this huge number per second. André-Marie Ampère studied connections between electricity and magnetism in the nineteenth century; the unit was named after him. Small currents are often stated in milliamperes: 1000 mA equal 1 A. Always include the unit."
+            "de": "Ein Coulomb ist viel mehr als die Ladung eines Elektrons. Sein Betrag entspricht etwa 6,24 mal 10 hoch 18 Elementarladungen. Eine Elementarladung ist der Ladungsbetrag eines Protons oder Elektrons. Bei 1 A wird diese riesige Ladungsmenge jede Sekunde transportiert. Die Einheit erinnert an André-Marie Ampère. Er untersuchte Strom und Magnetismus im 19. Jahrhundert. ",
+            "en": "A coulomb is much more than one electron's charge. Its magnitude equals about 6.24 times 10 to the power of 18 elementary charges. An elementary charge is the charge magnitude of one proton or electron. At 1 A, this huge charge amount passes each second. The unit honours André-Marie Ampère, who studied current and magnetism in the nineteenth century. "
           }
+        },
+        {
+          "kind": "table",
+          "head": [
+            {
+              "de": "Angabe",
+              "en": "Value"
+            },
+            {
+              "de": "Bedeutung",
+              "en": "Meaning"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "de": "1 A",
+                "en": "1 A"
+              },
+              {
+                "de": "1 Coulomb pro Sekunde",
+                "en": "1 coulomb per second"
+              }
+            ],
+            [
+              {
+                "de": "1000 mA",
+                "en": "1000 mA"
+              },
+              {
+                "de": "1 Ampere; mA bedeutet Milliampere",
+                "en": "1 ampere; mA means milliampere"
+              }
+            ]
+          ]
         },
         {
           "kind": "callout",
@@ -99,8 +134,8 @@
         {
           "kind": "paragraph",
           "text": {
-            "de": "Die Stromstärke ist nicht einfach die Geschwindigkeit eines einzelnen Teilchens. Auch die Anzahl beweglicher Ladungsträger und der Drahtquerschnitt beeinflussen den Ladungstransport. Auf einer mehrspurigen Straße können mehr Autos pro Sekunde vorbeikommen, obwohl sie gleich schnell fahren. Dieses Verkehrsbild hilft beim Durchsatz, aber Autos erklären weder elektrische Ladung noch Spannung. Ein Strommessgerät erfasst die Stromstärke an einer Stelle; die richtige Anschlussweise lernst du in einem eigenen Pfad. Ein Körperkontakt ist niemals eine Messmethode. Alle echten Aufbauten brauchen vorher die Freigabe der Lehrkraft.",
-            "en": "Current is not simply the speed of one particle. The number of mobile carriers and the wire's cross-sectional area also affect charge transport. A road with more lanes can carry more cars per second even when they travel at the same speed. This traffic analogy helps with flow rate, but cars explain neither electric charge nor voltage. An ammeter measures current at a location; a separate path explains its correct connection. Body contact is never a measuring method. Every real setup needs the teacher's approval first."
+            "de": "Stromstärke ist nicht einfach Elektronentempo. Auch die Zahl der beweglichen Ladungsträger und die Drahtdicke zählen. Auf einer mehrspurigen Straße können mehr Autos pro Sekunde vorbeifahren, ohne schneller zu sein. Das erklärt den Durchsatz. Autos erklären aber weder Spannung noch elektrische Ladung. Ein Strommessgerät misst an einer Stelle des Kreises. Wie man es sicher anschließt, lernst du im Messpfad. Körperkontakte sind keine Messmethode.",
+            "en": "Current is not simply electron speed. The number of mobile charge carriers and wire thickness matter too. A road with more lanes can carry more cars per second without higher speeds. This explains flow rate. But cars explain neither voltage nor electric charge. An ammeter measures at one point in a circuit. The measurement path explains its safe connection. Body contact is not a measuring method."
           }
         },
         {
@@ -134,8 +169,8 @@
         {
           "kind": "paragraph",
           "text": {
-            "de": "Stell dir in der Simulation zwei Zählstellen im selben Drahtkreis vor. Durch beide muss im gleichen Zeitraum dieselbe Ladungsmenge transportiert werden. Eine Verzweigung verändert die Bilanz: Der zufließende Strom verteilt sich auf mehrere Wege, deren Teilströme zusammen wieder den Gesamtstrom ergeben. Die Teilströme müssen nicht gleich groß sein. Diese Regel beschreibt Erhaltung von Ladung, nicht die Helligkeit jeder Lampe. Wenn eine Batterie leer wird, sind nicht alle Elektronen verschwunden. Vielmehr kann die Batterie die nötige Energie nicht mehr ausreichend bereitstellen.",
-            "en": "Imagine two counting points in the same simulated wire loop. The same amount of charge must pass both in the same time. A junction changes the accounting: incoming current splits among several paths, whose currents add up to the total again. The branch currents need not be equal. This rule describes conservation of charge, not the brightness of each lamp. When a battery becomes depleted, its electrons have not all disappeared. Instead, the battery can no longer adequately supply the required energy."
+            "de": "Stell dir zwei Zählstellen im selben Drahtkreis vor. In derselben Zeit muss an beiden gleich viel Ladung vorbeikommen. Sonst würde sich ständig Ladung ansammeln. An einer Verzweigung verteilt sich der Strom. Die Teilströme ergeben zusammen wieder den Gesamtstrom; sie müssen nicht gleich groß sein. Eine leere Batterie hat nicht alle Elektronen verloren. Ihr fehlt die Möglichkeit, weiterhin genug Energie für die Lampe zu liefern.",
+            "en": "Imagine two counting points in the same wire loop. Equal charge must pass both in the same time. Otherwise charge would keep piling up. At a junction, current splits. The branch currents add up to the total again; they need not be equal. A depleted battery has not lost all its electrons. It can no longer keep supplying enough energy for the lamp."
           }
         },
         {
@@ -198,12 +233,12 @@
     {
       "kind": "compare",
       "title": {
-        "de": "2. Vergleichen und erklären (AB II)",
-        "en": "2. Compare and explain (level II)"
+        "de": "2. Vergleichen und erklären",
+        "en": "2. Compare and explain"
       },
       "intro": {
-        "de": "Antworte in drei kurzen Sätzen und begründe.",
-        "en": "Answer in three short sentences and give reasons."
+        "de": "Erkläre deinen Vergleich in drei kurzen Sätzen.",
+        "en": "Explain your comparison in three short sentences."
       },
       "text": {
         "de": "Vergleiche den Strom direkt vor und hinter einer Lampe im unverzweigten Kreis. Erkläre mit der Ladungsbilanz, warum die Lampe trotzdem Energie abgeben kann.",
@@ -213,12 +248,12 @@
     {
       "kind": "reflect",
       "title": {
-        "de": "3. Deine Entscheidung (AB III)",
-        "en": "3. Your decision (level III)"
+        "de": "3. Deine Idee",
+        "en": "3. Your idea"
       },
       "intro": {
-        "de": "Entwickle und begründe eine eigene Idee in drei kurzen Sätzen.",
-        "en": "Develop and justify your own idea in three short sentences."
+        "de": "Beschreibe und begründe deine Idee in drei kurzen Sätzen.",
+        "en": "Describe and explain your idea in three short sentences."
       },
       "text": {
         "de": "Entwickle ein Tür- oder Verkehrsbild für Stromstärke. Nenne einen Nutzen und eine Grenze deines Bildes.",

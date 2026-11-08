@@ -13,24 +13,24 @@
   "minutes": 20,
   "screens": [
     {
-      "key": "schritt-1",
+      "key": "quelle-und-ohr",
       "title": {
-        "de": "Das Muster reist, nicht das ganze Material",
-        "en": "The pattern travels, not the whole material"
+        "de": "Quelle und Ohr müssen nicht dasselbe hören",
+        "en": "The source and your ear need not agree"
       },
       "blocks": [
         {
           "kind": "lead",
           "text": {
-            "de": "Warum reist bei einer Stadionwelle nicht das ganze Publikum mit? Bei einer Stadionwelle stehen Menschen nacheinander auf und setzen sich wieder. Das Muster läuft durch die Reihen, die Menschen reisen nicht um das Stadion. Eine mechanische Welle funktioniert ähnlich: Eine Störung wird über Wechselwirkungen weitergegeben, während Teilchen oder kleine Bereiche um ihre Gleichgewichtslage schwingen. Mit der Welle können Energie und Informationen übertragen werden.",
-            "en": "Why does a stadium wave not carry the whole audience along? During a stadium wave, people stand up and sit down in sequence. The pattern travels around the stands, but the people do not. A mechanical wave works similarly: interactions pass on a disturbance while particles or small regions oscillate around an equilibrium position. The wave can transfer energy and information."
+            "de": "Warum verändert eine vorbeifahrende Sirene ihren Klang? Zuerst musst du zwei Dinge auseinanderhalten: den Ton, den die Quelle erzeugt, und den Ton, der bei dir ankommt. Die Quelle schwingt und erzeugt Druckänderungen in der Luft. Diese breiten sich als Wellen aus. Bewegt sich die Quelle währenddessen, starten aufeinanderfolgende Wellen von verschiedenen Orten.",
+            "en": "Why does a passing siren change its sound? First separate two things: the tone produced at the source and the tone reaching you. The source vibrates and creates pressure changes in the air, which spread as waves. If the source moves meanwhile, successive waves start from different locations."
           }
         },
         {
           "kind": "paragraph",
           "text": {
-            "de": "Bei Schall in Luft folgen Verdichtungen und Verdünnungen aufeinander. Kleine Luftbereiche schwingen entlang der Ausbreitungsrichtung; das heißt longitudinal. Einzelne Gasteilchen bewegen sich zusätzlich ungeordnet. Bei einer idealen Seilwelle liegt die Schwingung quer zur Ausbreitung; das heißt transversal. Das Stadionbild erklärt, dass ein Muster wandert, ohne alle Beteiligten mitzunehmen. Es bildet aber nicht jede Einzelheit von Luft ab. Vergleiche eine gezeichnete Verdichtung mit einem markierten Luftbereich. Verfolge die Ausbreitung in einer Animation oder Skizze.",
-            "en": "In sound waves in air, compressions and rarefactions follow each other. Small regions of air oscillate along the propagation direction; this is longitudinal. Individual gas particles also have random motion. An ideal string wave oscillates across the propagation direction; this is transverse. The stadium analogy shows a pattern travelling without carrying everyone along, but does not represent every detail of air. Compare a drawn compression with a marked region of air. Follow the propagation in an animation or drawing."
+            "de": "Die Frequenz gibt an, wie viele Schwingungen pro Sekunde erzeugt oder empfangen werden. Sie hängt mit der Tonhöhe zusammen. Eine Veränderung der Lautstärke ist dagegen noch keine Veränderung der Frequenz. Wenn ein Fahrzeug näherkommt, können beide Eigenschaften wechseln, aber aus unterschiedlichen Gründen. In einer Zeichnung kannst du jede neu ausgesandte Wellenfront als Kreis markieren. Zeige dabei auch, wo die Quelle beim Aussenden stand. Für diese Beobachtung reicht eine Animation oder eine gewöhnlich leise Aufnahme.",
+            "en": "Frequency states how many oscillations are produced or received each second and relates to pitch. A change in loudness is not by itself a change in frequency. As a vehicle approaches, both properties may change, but for different reasons. In a drawing, mark each new wavefront as a circle and also show where the source was when it emitted that wave. An animation or an ordinary quiet recording is enough for this observation."
           }
         },
         {
@@ -41,8 +41,8 @@
             "en": "Pause and think"
           },
           "text": {
-            "de": "Welche Beobachtung an einer Stadionwelle hilft dir zu erklären, warum Welle und Materialbewegung nicht dasselbe sind?",
-            "en": "Which observation of a stadium wave helps explain why wave movement and material movement are different?"
+            "de": "Eine Sirene wird leiser, aber nicht tiefer. Welche Eigenschaft hat sich sicher verändert, und welche nicht unbedingt?",
+            "en": "A siren becomes quieter but not lower-pitched. Which property definitely changed, and which did not necessarily change?"
           }
         }
       ]
@@ -222,8 +222,8 @@
     {
       "kind": "compare",
       "title": {
-        "de": "Erklären statt nur aufzählen",
-        "en": "Explain rather than just list"
+        "de": "2. Vergleichen und erklären",
+        "en": "2. Compare and explain"
       },
       "intro": {
         "de": "Verbinde die Ideen in drei bis vier Sätzen. Eine Rechnung brauchst du nicht.",
@@ -237,8 +237,8 @@
     {
       "kind": "reflect",
       "title": {
-        "de": "Deine Idee für den Alltag",
-        "en": "Your everyday idea"
+        "de": "3. Deine Alltagsidee",
+        "en": "3. Your everyday idea"
       },
       "intro": {
         "de": "Entwickle eine eigene Idee und begründe sie mit Physik.",

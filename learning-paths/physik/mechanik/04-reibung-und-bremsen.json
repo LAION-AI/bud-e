@@ -1,0 +1,222 @@
+{
+  "key": "reibung-und-bremsen",
+  "title": {
+    "de": "Warum du Reibung zum Losfahren brauchst",
+    "en": "Why starting needs friction"
+  },
+  "summary": {
+    "de": "Reibung bremst nicht nur: Sie hilft beim Gehen, Greifen und Bremsen.",
+    "en": "Friction does more than slow things down: it helps you walk, grip and brake."
+  },
+  "icon": "🚲",
+  "accent": "teal",
+  "minutes": 15,
+  "screens": [
+    {
+      "key": "haftung",
+      "title": {
+        "de": "Ohne Halt kein Schritt",
+        "en": "No grip, no step"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Warum kommst du auf glattem Eis schwer voran? Beim Gehen drückt dein Schuh den Boden nach hinten. Durch die Reibung wirkt der Boden nach vorne auf deinen Schuh. Ohne genügend Halt rutscht der Fuß weg.",
+            "en": "Why is moving forward on slippery ice difficult? When walking, your shoe pushes backwards on the ground. Friction allows the ground to push forwards on your shoe. Without enough grip, your foot slips."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Haftreibung wirkt zwischen Flächen, die an der Kontaktstelle nicht gegeneinander gleiten. Sie passt sich bis zu einer Grenze an. Deshalb bleibt ein Buch zunächst liegen, obwohl du leicht seitlich schiebst. Diese Grenze hängt von den Oberflächen und davon ab, wie stark sie aufeinander drücken. Reibung wirkt gegen das drohende relative Rutschen, nicht grundsätzlich gegen jede Bewegung.",
+            "en": "Static friction acts between surfaces that are not sliding past each other at their contact. It adjusts up to a limit. That is why a book can stay still while you push it gently sideways. The limit depends on the surfaces and how strongly they press together. Friction opposes impending relative slipping, not necessarily all motion."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Warum kann Reibung deinen Körper beim Gehen nach vorne beschleunigen, obwohl sie oft als Bremse beschrieben wird?",
+            "en": "Why can friction accelerate your body forwards when walking although it is often described as a brake?"
+          }
+        }
+      ]
+    },
+    {
+      "key": "gleiten",
+      "title": {
+        "de": "Rutschen ist etwas anderes als Rollen",
+        "en": "Sliding is different from rolling"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Warum lässt sich ein Koffer auf Rollen leichter ziehen? Beim Gleiten verschieben sich die berührenden Flächen gegeneinander. Beim Rollen passiert das am idealen Kontaktpunkt gerade nicht.",
+            "en": "Why is a wheeled suitcase easier to pull? In sliding, touching surfaces move past each other. In rolling, this does not happen at an ideal contact point."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Gleitreibung überträgt Bewegungsenergie vor allem in die innere Energie der beteiligten Körper. Sie werden wärmer. Auch Rollen ist nicht verlustfrei: Reifen und Untergrund verformen sich, Lager haben Widerstand. Das nennt man unter anderem Rollwiderstand. Wasser, Staub und Material verändern den Halt; „glatt“ oder „rau“ allein erklärt nicht jede Oberfläche. Die Bedingungen gehören zum Vergleich.",
+            "en": "Sliding friction transfers kinetic energy mainly into the internal energy of the objects, warming them. Rolling is not loss-free either: tyres and surfaces deform, and bearings resist motion. These effects include rolling resistance. Water, dust and materials change grip; “smooth” or “rough” alone does not describe every surface. Comparisons need the conditions too."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Vergleiche einen Koffer auf Rollen mit demselben Koffer ohne Rollen. Wo können jeweils Energieübertragungen auftreten?",
+            "en": "Compare a wheeled suitcase with the same suitcase without wheels. Where can energy transfers happen in each case?"
+          }
+        }
+      ]
+    },
+    {
+      "key": "bremsen",
+      "title": {
+        "de": "Zum Anhalten gehören zwei Strecken",
+        "en": "Stopping involves two distances"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Warum steht ein Fahrrad nicht sofort, wenn du eine Gefahr bemerkst? Zuerst musst du reagieren. Währenddessen fährt es weiter. Danach beginnt das eigentliche Bremsen.",
+            "en": "Why does a bicycle not stop the instant you notice danger? First you have to react. During that time, it keeps moving. Only then does the braking itself begin."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Der Anhalteweg besteht aus Reaktionsweg und Bremsweg. Mehr Tempo verlängert beide. Bei gleicher Verzögerung wächst der Bremsweg besonders stark: Doppeltes Tempo bedeutet vierfache Bewegungsenergie. Nässe, Reifen und Gefälle beeinflussen den echten Bremsvorgang zusätzlich. Bremsen übertragen Energie, beispielsweise auf Felge oder Bremsscheibe. Zwischen Reifen und Straße braucht es dabei genügend Haftung. Die Zusammenhänge erklären Abstand, keine garantierten Meterwerte.",
+            "en": "Stopping distance includes reaction distance and braking distance. Greater speed lengthens both. At the same deceleration, braking distance grows particularly strongly: twice the speed means four times the kinetic energy. Wet surfaces, tyres and slopes also affect real braking. Brakes transfer energy, for example to a rim or disc. Sufficient grip is also needed between tyre and road. These ideas explain why space matters, not a guaranteed stopping distance."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Warum helfen gute Bremsen allein nicht, wenn der Reifen kaum Halt auf der Straße findet?",
+            "en": "Why are good brakes alone not enough if a tyre has almost no grip on the road?"
+          }
+        }
+      ]
+    },
+    {
+      "key": "gestalten",
+      "title": {
+        "de": "Manchmal sparen, manchmal verstärken",
+        "en": "Sometimes reduce it, sometimes increase it"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Würdest du überall möglichst wenig Reibung wollen? Beim Radlager ja, an der Schuhsohle eher nicht. Entscheidend ist, welche Aufgabe ein Bauteil hat.",
+            "en": "Would you want the least possible friction everywhere? In a wheel bearing, yes; on your shoe sole, probably not. It depends on the component's job."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Schmierstoffe können Reibung in geeigneten Lagern vermindern. Auf einer Bremsfläche wären sie gefährlich. Sohlen und Griffe sollen dagegen kontrollierten Halt bieten. Reibung verbindet deshalb Energiefragen mit Gestaltung: Wo soll Bewegung leicht gehen, wo zuverlässig gestoppt werden? Untersuche das an einer Zeichnung deines Fahrrads oder eines Rollkoffers. Verändere für diese Aufgabe keine Bremsen und fahre keine Bremsversuche im Verkehr.",
+            "en": "Lubricants can reduce friction in suitable bearings. On a braking surface they would be dangerous. Soles and grips, by contrast, should provide reliable hold. Friction therefore connects energy with design: where should motion be easy, and where should it stop reliably? Explore a drawing of your bicycle or suitcase. Do not alter brakes or conduct braking tests in traffic for this task."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Markiere an einem Fahrrad je eine Stelle, an der viel und an der wenig Reibung erwünscht ist.",
+            "en": "Mark one place on a bicycle where high friction is useful and one where low friction is useful."
+          }
+        },
+        {
+          "kind": "sources",
+          "items": [
+            {
+              "label": {
+                "de": "Hamburg: Physik – Bildungsplan",
+                "en": "Hamburg: physics curriculum"
+              },
+              "url": "https://dokumente.hamburg.de/resource/blob/798534/4cf0047ad61effacd1ff7e6ad819fa41/physik-data.pdf"
+            },
+            {
+              "label": {
+                "de": "OpenStax / Rice University: Reibung",
+                "en": "OpenStax / Rice University: friction"
+              },
+              "url": "https://openstax.org/books/college-physics-ap-courses-2e/pages/5-1-friction"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "kind": "cloze",
+      "title": {
+        "de": "1. Die wichtigsten Begriffe",
+        "en": "1. The key ideas"
+      },
+      "intro": {
+        "de": "Ergänze die fehlenden Wörter. Schau bei Bedarf im Pfad nach.",
+        "en": "Fill in the missing words. Look back through the path if needed."
+      },
+      "text": {
+        "de": "Halt ohne Gleiten ermöglicht ___. Beim Rutschen wirkt ___. Beim Rollen entsteht unter anderem ___. Durch Reibung steigt oft die ___. Ein bewegter Körper besitzt ___. Vor dem Bremsen liegt der ___. Zusammen bilden Reaktionsweg und Bremsweg den ___. Für wirksames Bremsen braucht der Reifen ausreichend ___.",
+        "en": "Grip without sliding involves ___. Sliding involves ___. Rolling can produce ___. Friction often raises the ___. A moving object has ___. Before braking, it covers the ___. Reaction and braking distances together form the ___. Effective braking needs sufficient tyre ___."
+      }
+    },
+    {
+      "kind": "compare",
+      "title": {
+        "de": "2. Vergleichen und erklären",
+        "en": "2. Compare and explain"
+      },
+      "intro": {
+        "de": "Erkläre deine Antwort in drei bis vier Sätzen.",
+        "en": "Explain your answer in three or four sentences."
+      },
+      "text": {
+        "de": "Vergleiche Reibung an einem Radlager und zwischen Schuh und Boden. Warum ist weniger Reibung nicht in beiden Fällen besser?",
+        "en": "Compare friction in a wheel bearing and between a shoe and the ground. Why is less friction not better in both cases?"
+      }
+    },
+    {
+      "kind": "reflect",
+      "title": {
+        "de": "3. Deine Idee für den Alltag",
+        "en": "3. Your everyday idea"
+      },
+      "intro": {
+        "de": "Entwickle eine Idee und begründe sie in drei bis vier Sätzen.",
+        "en": "Develop an idea and explain it in three or four sentences."
+      },
+      "text": {
+        "de": "Entwirf eine Verbesserung für einen Sportgriff, eine Schuhsohle oder einen Rollkoffer. Begründe, wo du Reibung verstärken oder verringern möchtest.",
+        "en": "Suggest an improvement to a sports grip, shoe sole or suitcase. Explain where you would increase or reduce friction."
+      }
+    }
+  ]
+}

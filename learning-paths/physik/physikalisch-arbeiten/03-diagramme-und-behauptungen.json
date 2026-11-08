@@ -1,0 +1,273 @@
+{
+  "key": "diagramme-und-behauptungen",
+  "title": {
+    "de": "Kann ein Diagramm dich täuschen?",
+    "en": "Can a graph mislead you?"
+  },
+  "summary": {
+    "de": "Prüfe Achsen, Einheiten und Vergleiche, bevor du einer eindrucksvollen Kurve glaubst.",
+    "en": "Check axes, units and comparisons before trusting an impressive-looking graph."
+  },
+  "icon": "🔎",
+  "accent": "teal",
+  "minutes": 15,
+  "screens": [
+    {
+      "key": "achsen",
+      "title": {
+        "de": "Erst die Achsen, dann die Geschichte",
+        "en": "Read the axes before the story"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Ein Video zeigt eine steil ansteigende Kurve: „Unglaublicher Anstieg!“ Würdest du sofort zustimmen? Schau zuerst, was überhaupt gemessen wurde. Ohne Größen und Einheiten sagt die Form wenig.",
+            "en": "A video shows a sharply rising curve: “An incredible increase!” Would you immediately agree? First check what was measured. Without quantities and units, the shape tells you little."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Eine Achse ist die beschriftete Richtung im Diagramm. Sie kann beispielsweise Zeit in Sekunden oder Temperatur in Grad Celsius zeigen. Die Skala legt fest, welche Zahlenabstände dargestellt werden. Dieselben Werte können je nach Skala dramatisch oder unspektakulär wirken. Das macht die Werte nicht falsch, verändert aber den Eindruck. Lies deshalb auch Titel, Zeitraum und Herkunft der Daten.",
+            "en": "An axis is a labelled direction in a graph. It might show time in seconds or temperature in degrees Celsius. Its scale sets the numerical intervals. The same values can look dramatic or modest on different scales. That does not make the values false, but changes their visual impact. Also read the title, time span and data source."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Welche Angaben suchst du, bevor du eine Kurve beschreibst?",
+            "en": "What information do you look for before describing a curve?"
+          }
+        }
+      ]
+    },
+    {
+      "key": "ausschnitt",
+      "title": {
+        "de": "Ein kleiner Ausschnitt kann riesig wirken",
+        "en": "A small section can look huge"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Zwei Akkuanzeigen zeigen dieselbe Veränderung von 80 auf 82 Prozent. Eine Skala reicht von 0 bis 100, die andere von 79 bis 83. Auf welcher wirkt der Unterschied größer?",
+            "en": "Two battery charts show the same change from 80 to 82 percent. One scale runs from 0 to 100, the other from 79 to 83. Which makes the change look larger?"
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Ein vergrößerter Ausschnitt ist nicht automatisch Täuschung: Kleine Veränderungen werden dadurch sichtbar. Er muss aber klar beschriftet sein. Besonders bei Balken können abgeschnittene Achsen Größenverhältnisse irreführend erscheinen lassen. Prüfe außerdem, ob gleiche Zeitabstände gleich weit auseinanderliegen. Das Bild soll die Zahlen verständlich machen, nicht die genaue Beschriftung ersetzen.",
+            "en": "Zooming in is not automatically dishonest: it can reveal small changes. The scale must be clearly labelled. In bar charts especially, cutting off the axis can make proportions look misleading. Also check whether equal time intervals are equally spaced. A graph should clarify the numbers, not replace reading the labels."
+          }
+        },
+        {
+          "kind": "table",
+          "caption": {
+            "de": "Gleiche Messwerte, anderer Ausschnitt",
+            "en": "Same readings, different zoom"
+          },
+          "head": [
+            {
+              "de": "Darstellung",
+              "en": "Display"
+            },
+            {
+              "de": "Skala",
+              "en": "Scale"
+            },
+            {
+              "de": "Akku vorher → nachher",
+              "en": "Battery before → after"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "de": "Gesamtansicht",
+                "en": "Full view"
+              },
+              {
+                "de": "0–100 %",
+                "en": "0–100%"
+              },
+              {
+                "de": "80 % → 82 %",
+                "en": "80% → 82%"
+              }
+            ],
+            [
+              {
+                "de": "Vergrößert",
+                "en": "Zoomed in"
+              },
+              {
+                "de": "79–83 %",
+                "en": "79–83%"
+              },
+              {
+                "de": "80 % → 82 %",
+                "en": "80% → 82%"
+              }
+            ]
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Wie könntest du beide Akku-Diagramme beschriften, damit niemand den Ausschnitt übersieht?",
+            "en": "How could you label both battery charts so nobody misses the zoomed-in scale?"
+          }
+        }
+      ]
+    },
+    {
+      "key": "gemeinsam",
+      "title": {
+        "de": "Gleichzeitig heißt nicht automatisch Ursache",
+        "en": "Together does not always mean cause"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "An warmen Tagen werden mehr Eisportionen verkauft, und Freibäder sind voller. Machen Eisportionen Menschen nass? Nein. Die Temperatur beeinflusst beide Beobachtungen.",
+            "en": "On warm days, more ice cream is sold and outdoor pools are busier. Does ice cream make people wet? No. Temperature influences both observations."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Wenn zwei Größen gemeinsam schwanken, nennt man das einen Zusammenhang oder eine Korrelation. Daraus allein folgt keine Ursache. Vielleicht wirkt eine dritte Größe auf beide. Vielleicht wurde nur ein passender Ausschnitt gewählt. Eine physikalische Erklärung braucht mehr: etwa einen nachvollziehbaren Mechanismus und geeignete Vergleiche. Auch viele Messpunkte ersetzen diese Prüfung nicht.",
+            "en": "When two quantities vary together, we call it a correlation. This alone does not establish a cause. A third quantity may influence both, or a convenient section may have been selected. A physical explanation needs more, such as a plausible mechanism and suitable comparisons. Even many data points do not replace that check."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Warum wäre ein Eisverkaufs-Diagramm allein kein Beleg dafür, dass Eis Schwimmbäder füllt?",
+            "en": "Why would an ice-sales graph alone not prove that ice cream fills swimming pools?"
+          }
+        }
+      ]
+    },
+    {
+      "key": "check",
+      "title": {
+        "de": "Dein kurzer Faktencheck",
+        "en": "Your quick graph check"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Wie kannst du im Gruppenchat reagieren, ohne einfach „Fake!“ zu schreiben? Stelle eine konkrete Frage zur Grafik. So wird aus Streit eine überprüfbare Sache.",
+            "en": "How can you respond in a group chat without just writing “fake”? Ask a specific question about the chart. That turns an argument into something people can check."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Prüfe die ursprüngliche Quelle und den vollständigen Zeitraum. Frage, wie gemessen wurde und welche Daten fehlen könnten. Unterscheide Messwerte von einer Modellvorhersage: Ein Modell berechnet einen möglichen Verlauf unter bestimmten Annahmen. Eine Linie durch Punkte ist nicht automatisch ein Naturgesetz. Wenn Informationen fehlen, benenne genau welche. Du musst weder alles glauben noch alles sofort verwerfen.",
+            "en": "Check the original source and complete time span. Ask how measurements were made and what data may be missing. Distinguish measurements from a model prediction: a model calculates a possible pattern under specified assumptions. A line through points is not automatically a law of nature. If information is missing, say exactly what. You need neither believe everything nor dismiss it immediately."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Formuliere zwei freundliche Rückfragen zu einem unbeschrifteten Diagramm.",
+            "en": "Write two friendly questions about an unlabelled graph."
+          }
+        },
+        {
+          "kind": "sources",
+          "items": [
+            {
+              "label": {
+                "de": "Hamburg: Physik – Bildungsplan",
+                "en": "Hamburg: physics curriculum"
+              },
+              "url": "https://dokumente.hamburg.de/resource/blob/798534/4cf0047ad61effacd1ff7e6ad819fa41/physik-data.pdf"
+            },
+            {
+              "label": {
+                "de": "NIST: Grafische Datenauswertung",
+                "en": "NIST: graphical data analysis"
+              },
+              "url": "https://www.itl.nist.gov/div898/handbook/eda/section3/eda3.htm"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "kind": "cloze",
+      "title": {
+        "de": "1. Die wichtigsten Begriffe",
+        "en": "1. The key ideas"
+      },
+      "intro": {
+        "de": "Ergänze die fehlenden Wörter. Schau bei Bedarf im Pfad nach.",
+        "en": "Fill in the missing words. Look back through the path if needed."
+      },
+      "text": {
+        "de": "Die Richtung mit Beschriftung heißt ___. Zahlenabstände legt die ___ fest. Zu einer Messgröße gehört eine ___. Die Herkunft der Daten ist die ___. Ein gewählter Zeitraum ist ein ___. Gemeinsames Schwanken nennt man ___. Ein Zusammenhang beweist noch keine ___. Eine berechnete Vorhersage verwendet ein ___.",
+        "en": "A labelled direction on a graph is an ___. Numerical intervals are set by the ___. A measured quantity needs a ___. The origin of data is the ___. A selected time span is an ___. Quantities varying together show ___. A correlation alone does not establish a ___. A calculated prediction uses a ___."
+      }
+    },
+    {
+      "kind": "compare",
+      "title": {
+        "de": "2. Vergleichen und erklären",
+        "en": "2. Compare and explain"
+      },
+      "intro": {
+        "de": "Erkläre deine Antwort in drei bis vier Sätzen.",
+        "en": "Explain your answer in three or four sentences."
+      },
+      "text": {
+        "de": "Vergleiche die beiden Akku-Skalen aus dem Pfad. Was bleibt an den Zahlen gleich? Was ändert sich am Eindruck, und wann ist ein vergrößerter Ausschnitt hilfreich?",
+        "en": "Compare the two battery-chart scales. What stays the same about the numbers? What changes about the impression, and when is zooming in useful?"
+      }
+    },
+    {
+      "kind": "reflect",
+      "title": {
+        "de": "3. Deine Idee für den Alltag",
+        "en": "3. Your everyday idea"
+      },
+      "intro": {
+        "de": "Entwickle eine Idee und begründe sie in drei bis vier Sätzen.",
+        "en": "Develop an idea and explain it in three or four sentences."
+      },
+      "text": {
+        "de": "Gestalte die Idee für eine ehrliche Infografik zu deinem Schulweg, einem Sport oder der Raumtemperatur. Welche Beschriftungen und welche Zusatzinformation würdest du aufnehmen?",
+        "en": "Plan an honest infographic about your journey to school, a sport or room temperature. What labels and extra information would you include?"
+      }
+    }
+  ]
+}

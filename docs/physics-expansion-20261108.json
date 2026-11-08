@@ -1,0 +1,1280 @@
+{
+  "reviewedAt": "2026-11-08",
+  "revision": 2,
+  "scope": "Ausbau und sprachliche Überarbeitung der Physik-Überblickspfade für Mittel- und Oberstufe. Begriffsverständnis und Transfer; keine vollständige Unterrichtsplanung oder Abiturvorbereitung mit Rechentraining.",
+  "counts": {
+    "before": 48,
+    "after": 66,
+    "newPaths": 18,
+    "sek1": 50,
+    "sek2": 16,
+    "screens": 286
+  },
+  "curriculum": {
+    "sources": [
+      {
+        "scope": "Gymnasium Sekundarstufe I",
+        "url": "https://dokumente.hamburg.de/resource/blob/798534/4cf0047ad61effacd1ff7e6ad819fa41/physik-data.pdf",
+        "edition": "Hamburg 2024"
+      },
+      {
+        "scope": "Stadtteilschule Jahrgänge 5–11",
+        "url": "https://dokumente.hamburg.de/resource/blob/798426/ba414a0ace36d17b7813a855db625c42/physik-data.pdf",
+        "edition": "Hamburg 2024"
+      },
+      {
+        "scope": "Gemeinsame Studienstufe",
+        "url": "https://dokumente.hamburg.de/resource/blob/123094/2691efabaaf2679cd7dd970a95a3c748/physik-gyo-2022-data.pdf"
+      }
+    ],
+    "mapping": [
+      {
+        "modules": [
+          "elektrizitaetslehre"
+        ],
+        "role": "Elektrizitätslehre I–III: Elektrostatik, Stromkreis, Widerstand, Energie/Leistung, Induktion und Felder."
+      },
+      {
+        "modules": [
+          "mechanik",
+          "uebergang-zur-oberstufe"
+        ],
+        "role": "Mechanik I–III: Tempo/Richtung, Kräfte, Arbeit/Energie, Beschleunigung, Wurf, Kreisbewegung und Impuls. Inhalte der Vorstufe sind an Stadtteilschulen teilweise Jahrgang 11 zugeordnet; keine starre Klassenreihenfolge in den Schülertexten."
+      },
+      {
+        "modules": [
+          "energieversorgung"
+        ],
+        "role": "Querschnitt Energieformen, Umwandlung, Erhaltung, Entwertung, Leistung und Versorgung; mechanische Grundlagen vor technischen Anwendungen."
+      },
+      {
+        "modules": [
+          "materie-und-strahlung"
+        ],
+        "role": "Struktur der Materie und ionisierende Strahlung; Datierung und medizinische Anwendungen vertiefen das Verständnis."
+      },
+      {
+        "modules": [
+          "waerme-und-klima"
+        ],
+        "role": "Temperatur/thermische Energie, Übertragungswege, Zustandswechsel, Strahlungshaushalt und Klimaphysik."
+      },
+      {
+        "modules": [
+          "physikalisch-arbeiten"
+        ],
+        "role": "Querschnitt Erkenntnisgewinnung, Messunsicherheit, Versuchsplanung, Diagramme, Quellen und begründete Aussagen."
+      },
+      {
+        "modules": [
+          "materie-und-druck",
+          "optik",
+          "akustik"
+        ],
+        "role": "Grundlagen und Vertiefungen mit Anschluss an Naturwissenschaften/Technik. Optik ist in den aktuellen Hamburger Mittelstufenplänen überwiegend NWT zugeordnet, nicht zusätzlicher verbindlicher Physikblock. Schwingungen/Wellen werden weitergeführt."
+      },
+      {
+        "modules": [
+          "kosmos-entdecken"
+        ],
+        "role": "Ergänzende astronomische Orientierung; keine Behauptung eines verbindlichen eigenständigen Mittelstufenmoduls."
+      },
+      {
+        "modules": [
+          "s2-felder",
+          "s2-wellen",
+          "s2-quanten"
+        ],
+        "role": "Studienstufe: elektrische/magnetische Felder, Schwingungen/Wellen, Quantenphysik/Materie. Überblick, Grundbeziehungen und Modellverständnis; formales Rechentraining muss ergänzt werden."
+      },
+      {
+        "modules": [
+          "s2-kosmos"
+        ],
+        "role": "Gravitation/Astrophysik ist im Studienstufenplan ein Wahlthema. Spezielle Relativität und vertiefte Kosmologie sind hier ergänzende Zugänge; keine pauschale Pflicht- oder Abiturrelevanzbehauptung."
+      }
+    ]
+  },
+  "editorial": [
+    "Alle bisherigen 48 Physik-Pfad-URLs bleiben erhalten.",
+    "Drei bis fünf eigenständige Pfade je Bereich; die Elektrizitätsreihe behält ihre 13 aufeinander aufbauenden Pfade.",
+    "Vier bis fünf Inhaltsseiten; Lebensweltfrage oder konkrete Situation, erklärte Fachwörter und kurzer Denkauftrag.",
+    "Keine künstliche Mindestlänge von 200 Wörtern; keine kopierten Klassenarbeitsaufgaben oder personenbezogenen Daten.",
+    "DE/EN, drei Abschlussaufgaben, mindestens acht gleichzählige Lücken; keine gespeicherten Lösungen.",
+    "Lange identische Absätze werden per Regressionstest verhindert."
+  ],
+  "peerReviewFixes": [
+    "Haftreibung beim Gehen: Denkfrage auf den Körper statt den am Kontakt ruhenden Schuh bezogen.",
+    "Auftrieb: zu viel Wassereintritt kann die Tragfähigkeit überschreiten, nicht jeder Wassereintritt führt zwangsläufig zum Sinken.",
+    "Energieerhaltung ausdrücklich vor dem Lückentext eingeführt; Ballvergleich umfasst Fallen, Aufspringen und Zur-Ruhe-Kommen."
+  ],
+  "verification": {
+    "tests": [
+      "tests/physicsLearning_test.ts",
+      "tests/physicsSek1Browser_test.py",
+      "tests/physicsLearningBrowser_test.py",
+      "tests/learningDiagrams_test.ts",
+      "tests/learningStages_test.ts",
+      "tests/learningPathLinks_test.ts"
+    ],
+    "preservedLinksFixture": "tests/fixtures/physics-shared-paths-20261108.json",
+    "noModelCallsRequired": true,
+    "unitTests": 13,
+    "browser": "Beide Previews: alle 50 Sek-I-Pfade mit 220 Seiten, 12 Diagrammtypen, Teilen, Aufgaben, Handyansicht und PDF. Oberstufe: 16 Pfade und 3 Akustik-Regressionen; finalen Quellenstand erneut geprüft."
+  },
+  "modules": [
+    {
+      "key": "akustik",
+      "level": "sek1",
+      "paths": [
+        {
+          "key": "schwingungen-und-wellen",
+          "title": "Wie ein Ton den Raum durchquert",
+          "screens": [
+            "Das Muster reist, nicht das ganze Material",
+            "Drei Größen beschreiben das Muster",
+            "Zwei Wellen können sich überlagern",
+            "Passendes Anschubsen wirkt stärker",
+            "Wie wird eine Welle zur Nachricht?"
+          ],
+          "sources": [
+            "https://www.hamburg.de/resource/blob/798534/4cf0047ad61effacd1ff7e6ad819fa41/physik-data.pdf",
+            "https://openstax.org/books/physics/pages/14-1-speed-of-sound-frequency-and-wavelength"
+          ],
+          "change": "revised"
+        },
+        {
+          "key": "musik-und-klangfarben",
+          "title": "Warum klingt dieselbe Note auf jedem Instrument anders?",
+          "screens": [
+            "Was ein Ton über seine Schwingung verrät",
+            "Eine Note ist noch keine Klangfarbe",
+            "Die Saite spielt nicht allein",
+            "Deine Stimme ist ein veränderliches Instrument"
+          ],
+          "sources": [
+            "https://www.hamburg.de/resource/blob/798534/4cf0047ad61effacd1ff7e6ad819fa41/physik-data.pdf",
+            "https://openstax.org/books/physics/pages/14-1-speed-of-sound-frequency-and-wavelength",
+            "https://www.phonetik.uni-muenchen.de/studium/skripten/SGL/SGLKap2.html"
+          ],
+          "change": "revised"
+        },
+        {
+          "key": "echo-und-raumakustik",
+          "title": "Warum klingt dein Zimmer anders als eine Turnhalle?",
+          "screens": [
+            "Der Schall nimmt mehr als einen Weg",
+            "Viele Rückwürfe werden zu Nachhall",
+            "Warum Kopfhörer Gegenschall erzeugen",
+            "Einen Raum hörbar besser machen"
+          ],
+          "sources": [
+            "https://www.hamburg.de/resource/blob/798534/4cf0047ad61effacd1ff7e6ad819fa41/physik-data.pdf",
+            "https://openstax.org/books/physics/pages/14-1-speed-of-sound-frequency-and-wavelength",
+            "https://lfu.rlp.de/bevoelkerung/laerm/raumakustik",
+            "https://www.dbu.de/projektdatenbank/24483-01/"
+          ],
+          "change": "revised"
+        },
+        {
+          "key": "doppler-echo-und-ultraschall",
+          "title": "Was verrät dir ein vorbeifahrendes Martinshorn?",
+          "screens": [
+            "Quelle und Ohr müssen nicht dasselbe hören",
+            "Die Abstände zwischen den Wellen ändern sich",
+            "Ein Echo liefert Zeit, nicht sofort ein fertiges Bild",
+            "Unsichtbares hören – ohne Zauberei"
+          ],
+          "sources": [
+            "https://www.hamburg.de/resource/blob/798534/4cf0047ad61effacd1ff7e6ad819fa41/physik-data.pdf",
+            "https://openstax.org/books/physics/pages/14-1-speed-of-sound-frequency-and-wavelength",
+            "https://www.grc.nasa.gov/WWW/k-12/airplane/doppler.html"
+          ],
+          "change": "revised"
+        },
+        {
+          "key": "schall-und-hoeren",
+          "title": "Warum Blitz und Donner nicht zusammen ankommen",
+          "screens": [
+            "Die Lücke zwischen Sehen und Hören",
+            "Was da eigentlich durch die Luft läuft",
+            "Wozu man Schall benutzt, der zurückkommt",
+            "Ein hoher Ton ist nicht automatisch lauter",
+            "Weniger Lärm, mehr Zugang"
+          ],
+          "sources": [
+            "https://www.hamburg.de/resource/blob/798534/4cf0047ad61effacd1ff7e6ad819fa41/physik-data.pdf",
+            "https://openstax.org/books/physics/pages/14-1-speed-of-sound-frequency-and-wavelength",
+            "https://www.weather.gov/safety/lightning-tips"
+          ],
+          "change": "revised"
+        }
+      ]
+    },
+    {
+      "key": "elektrizitaetslehre",
+      "level": "sek1",
+      "paths": [
+        {
+          "key": "atommodell",
+          "title": "Was steckt in einem Stück Holz?",
+          "screens": [
+            "Immer weiter teilen?",
+            "Drei Bausteine, zwei Ladungen",
+            "Ein überraschender Umweg",
+            "Ein Stadion mit winziger Mitte"
+          ],
+          "sources": [
+            "https://openstax.org/books/physics/pages/22-1-the-structure-of-the-atom",
+            "https://srd.nist.gov/jpcrdreprint/5.0064853.pdf"
+          ],
+          "change": "revised"
+        },
+        {
+          "key": "elektrostatik-und-ladung",
+          "title": "Warum dein Pulli knistert",
+          "screens": [
+            "Reiben verteilt Ladung neu",
+            "Warum zwei Ballons auseinanderwollen",
+            "Eine neutrale Wand kann anziehen",
+            "Ein Wasserstrahl macht einen Bogen"
+          ],
+          "sources": [
+            "https://openstax.org/books/college-physics-2e/pages/18-2-conductors-and-insulators",
+            "https://openstax.org/books/biology/pages/2-2-water"
+          ],
+          "change": "revised"
+        },
+        {
+          "key": "leiter-und-isolatoren",
+          "title": "Warum ist im Kabel Metall?",
+          "screens": [
+            "Innen und außen haben andere Aufgaben",
+            "Leiten ohne Metall?",
+            "Langsame Bewegung, viele Beteiligte",
+            "Die Nachricht kommt viel früher an"
+          ],
+          "sources": [
+            "https://openstax.org/books/college-physics/pages/20-1-current?modal=MH",
+            "https://www.physics.ucsb.edu/~lecturedemonstrations/Composer/Pages/76.18.html",
+            "https://www.demvt.de/publish/viewfull.cfm?objectid=ba9b9aa1_e081_515d_7400bbf0a7fd1cc6",
+            "https://www.sichere-schule.de/physik/praktisches-arbeiten/elektrik",
+            "https://openstax.org/books/college-physics-2e/pages/18-2-conductors-and-insulators"
+          ],
+          "change": "revised"
+        },
+        {
+          "key": "stromkreis",
+          "title": "Warum braucht die Lampe einen Kreis?",
+          "screens": [
+            "Bevor etwas eingeschaltet wird",
+            "Ein vollständiger Weg",
+            "Eine Abkürzung ist hier kein Vorteil",
+            "Ein Plan zeigt Verbindungen"
+          ],
+          "sources": [
+            "https://openstax.org/books/college-physics-ap-courses/pages/20-2-ohms-law-resistance-and-simple-circuits",
+            "https://www.sichere-schule.de/physik/praktisches-arbeiten/elektrik"
+          ],
+          "change": "revised"
+        },
+        {
+          "key": "stromstaerke",
+          "title": "Wie viel Ladung kommt vorbei?",
+          "screens": [
+            "Zählen reicht noch nicht",
+            "Ampere heißt Coulomb pro Sekunde",
+            "Zwei Pfeile, kein Widerspruch",
+            "Die Lampe verbraucht keinen Strom"
+          ],
+          "sources": [
+            "https://openstax.org/books/college-physics/pages/20-1-current?modal=MH",
+            "https://www.bipm.org/en/si-base-units/ampere",
+            "https://www.nist.gov/si-redefinition/ampere/ampere-history"
+          ],
+          "change": "revised"
+        },
+        {
+          "key": "spannung",
+          "title": "Was bedeuten die Volt auf der Batterie?",
+          "screens": [
+            "Ein Unterschied zwischen zwei Punkten",
+            "Ein Joule pro Coulomb",
+            "Spannung ohne Dauerstrom",
+            "Ein Typenschild richtig lesen"
+          ],
+          "sources": [
+            "https://openstax.org/books/college-physics-2e/pages/19-section-summary",
+            "https://openstax.org/books/college-physics-ap-courses/pages/20-2-ohms-law-resistance-and-simple-circuits",
+            "https://www.sichere-schule.de/physik/praktisches-arbeiten/elektrik"
+          ],
+          "change": "revised"
+        },
+        {
+          "key": "strom-und-spannung-messen",
+          "title": "Wo gehört das Messgerät hin?",
+          "screens": [
+            "Erst die Frage, dann der Anschluss",
+            "Strommessgerät in den Weg einfügen",
+            "Spannungsmessgerät daneben anschließen",
+            "Ein Messwert braucht eine Geschichte"
+          ],
+          "sources": [
+            "https://openstax.org/books/college-physics-2e/pages/21-4-dc-voltmeters-and-ammeters",
+            "https://www.sichere-schule.de/physik/praktisches-arbeiten/elektrik"
+          ],
+          "change": "revised"
+        },
+        {
+          "key": "reihe-und-parallel",
+          "title": "Ein Weg oder mehrere?",
+          "screens": [
+            "Alle hintereinander",
+            "Jede Lampe hat einen eigenen Zweig",
+            "Ein Modellzimmer darf anders aussehen als ein Haus",
+            "Unten an, oben aus"
+          ],
+          "sources": [
+            "https://openstax.org/books/college-physics-2e/pages/21-1-resistors-in-series-and-parallel",
+            "https://www.sichere-schule.de/physik/praktisches-arbeiten/elektrik",
+            "https://tetfolio.fu-berlin.de/web/1395270"
+          ],
+          "change": "revised"
+        },
+        {
+          "key": "ohmsches-gesetz",
+          "title": "Was begrenzt den Strom?",
+          "screens": [
+            "Warum bremst ein dünner Draht stärker?",
+            "Wann gilt doppelte Spannung, doppelter Strom?",
+            "Nicht jeder Quotient bleibt konstant",
+            "Eine Diagnose braucht mehr als einen Zahlenwert"
+          ],
+          "sources": [
+            "https://openstax.org/books/college-physics-ap-courses/pages/20-2-ohms-law-resistance-and-simple-circuits",
+            "https://www.sichere-schule.de/physik/praktisches-arbeiten/elektrik"
+          ],
+          "change": "revised"
+        },
+        {
+          "key": "energie-und-leistung",
+          "title": "Was zählt der Stromzähler?",
+          "screens": [
+            "Leistung: Energie pro Zeit",
+            "Energie: Leistung braucht eine Dauer",
+            "Der Tagesverlauf kann wichtiger sein als die Höchstzahl",
+            "Sparen heißt nicht jede Nutzung verbieten"
+          ],
+          "sources": [
+            "https://openstax.org/books/college-physics/pages/20-4-electric-power-and-energy",
+            "https://www.sichere-schule.de/physik/praktisches-arbeiten/elektrik"
+          ],
+          "change": "revised"
+        },
+        {
+          "key": "sicherheit-und-blitz",
+          "title": "Was schützt Leitungen und Menschen?",
+          "screens": [
+            "Eine Voltzahl ist keine Entwarnung",
+            "Zu viel Strom: den Weg unterbrechen",
+            "Fehlerstrom: eine andere Bilanz",
+            "Beim Donner zählt rechtzeitiger Schutz"
+          ],
+          "sources": [
+            "https://www.sichere-schule.de/physik/praktisches-arbeiten/elektrik",
+            "https://www.jcp.physik.uni-mainz.de/downloads/unterrichtsreihen/leistung_aber_sicher/Unterrichtsreihe_Leistung_aber_sicher_Artikel.pdf",
+            "https://www.dke.de/de/arbeitsfelder/core-safety/normenhinweise/konzept-0100-410",
+            "https://www.weather.gov/safety/lightning-indoors"
+          ],
+          "change": "revised"
+        },
+        {
+          "key": "magnete-und-motoren",
+          "title": "Vom Kühlschrankmagneten zum Elektromotor",
+          "screens": [
+            "Ein Magnet zieht nicht jedes Metall an",
+            "Feldlinien sind eine Landkarte der Wirkung",
+            "Strom kann ein Magnetfeld erzeugen",
+            "Vom Magnetfeld zur Drehung",
+            "Welcher Magnet passt zu welcher Aufgabe?"
+          ],
+          "sources": [
+            "https://openstax.org/books/college-physics-2e/pages/22-2-ferromagnets-and-electromagnets",
+            "https://openstax.org/books/college-physics-2e/pages/22-8-torque-on-a-current-loop-motors-and-meters",
+            "https://www.sichere-schule.de/physik/praktisches-arbeiten/elektrik",
+            "https://openstax.org/books/college-physics-2e/pages/22-3-magnetic-fields-and-magnetic-field-lines"
+          ],
+          "change": "revised"
+        },
+        {
+          "key": "induktion-und-generator",
+          "title": "Wie Bewegung dein Fahrradlicht versorgt",
+          "screens": [
+            "Ein Magnet allein macht noch keinen Dauerstrom",
+            "Es kommt auf die Änderung an",
+            "Woher kommt die elektrische Energie?",
+            "Zwei Spulen können Energie übertragen",
+            "Warum das Stromnetz hohe Spannungen verwendet"
+          ],
+          "sources": [
+            "https://openstax.org/books/college-physics-2e/pages/23-1-induced-emf-and-magnetic-flux",
+            "https://openstax.org/books/college-physics/pages/20-4-electric-power-and-energy",
+            "https://www.sichere-schule.de/physik/praktisches-arbeiten/elektrik",
+            "https://openstax.org/books/college-physics-2e/pages/23-5-electric-generators",
+            "https://openstax.org/books/college-physics-2e/pages/23-7-transformers"
+          ],
+          "change": "revised"
+        }
+      ]
+    },
+    {
+      "key": "energieversorgung",
+      "level": "sek1",
+      "paths": [
+        {
+          "key": "energieformen-im-alltag",
+          "title": "Wo steckt überall Energie?",
+          "screens": [
+            "Rollen oder oben liegen",
+            "Aufziehen und auftanken",
+            "Elektrisch hinein, warm heraus",
+            "Energie kommt auch als Licht",
+            "Woher und in welcher Form?"
+          ],
+          "sources": [
+            "https://www.eia.gov/energyexplained/what-is-energy/forms-of-energy.php",
+            "https://openstax.org/books/college-physics-2e/pages/7-4-conservative-forces-and-potential-energy",
+            "https://openstax.org/books/chemistry-2e/pages/5-1-energy-basics",
+            "https://openstax.org/books/college-physics-2e/pages/7-6-conservation-of-energy",
+            "https://dokumente.hamburg.de/resource/blob/798534/4cf0047ad61effacd1ff7e6ad819fa41/physik-data.pdf",
+            "https://dokumente.hamburg.de/resource/blob/798426/ba414a0ace36d17b7813a855db625c42/physik-data.pdf"
+          ],
+          "change": "new"
+        },
+        {
+          "key": "energie-umwandeln-und-erhalten",
+          "title": "Wohin geht Energie, wenn etwas stoppt?",
+          "screens": [
+            "Der Ball springt nicht ewig",
+            "Beim Bremsen wird nichts weggezaubert",
+            "Ein Akku gibt nicht alles elektrisch zurück",
+            "Erhalten heißt nicht jederzeit nutzbar",
+            "Gleiche Menge, anderes Tempo"
+          ],
+          "sources": [
+            "https://openstax.org/books/college-physics-2e/pages/7-6-conservation-of-energy",
+            "https://openstax.org/books/college-physics-2e/pages/7-4-conservative-forces-and-potential-energy",
+            "https://openstax.org/books/college-physics-2e/pages/7-7-power",
+            "https://openstax.org/books/chemistry-2e/pages/5-1-energy-basics",
+            "https://dokumente.hamburg.de/resource/blob/798534/4cf0047ad61effacd1ff7e6ad819fa41/physik-data.pdf",
+            "https://dokumente.hamburg.de/resource/blob/798426/ba414a0ace36d17b7813a855db625c42/physik-data.pdf"
+          ],
+          "change": "new"
+        },
+        {
+          "key": "energie-fuer-dein-quartier",
+          "title": "Wie dein Viertel auch ohne Wind versorgt bleibt",
+          "screens": [
+            "Was braucht ein Viertel?",
+            "Energie muss auch zur richtigen Zeit da sein",
+            "Speichern heißt meistens Energieformen wechseln",
+            "Mehr Heizenergie als elektrische Zufuhr?",
+            "Ein guter Plan fragt nach mehreren Zielen"
+          ],
+          "sources": [
+            "https://dokumente.hamburg.de/resource/blob/798534/4cf0047ad61effacd1ff7e6ad819fa41/physik-data.pdf",
+            "https://www.eia.gov/energyexplained/electricity/how-electricity-is-generated.php",
+            "https://www.energy.gov/cmei/water/pumped-storage-hydropower",
+            "https://www.umweltbundesamt.de/umwelttipps-fuer-den-alltag/umweltfreundliches-heizen-dank-effizienter"
+          ],
+          "change": "revised"
+        },
+        {
+          "key": "kraftwerke-und-strommix",
+          "title": "Wie wird aus Wind, Sonne und Brennstoff Strom?",
+          "screens": [
+            "Vom Feuer zur Drehbewegung",
+            "Gleicher Dampf, andere Quelle",
+            "Bewegung ohne Feuer",
+            "Zwei verschiedene Solardächer",
+            "Warum Wasser bergauf gepumpt wird"
+          ],
+          "sources": [
+            "https://dokumente.hamburg.de/resource/blob/798534/4cf0047ad61effacd1ff7e6ad819fa41/physik-data.pdf",
+            "https://www.eia.gov/energyexplained/electricity/how-electricity-is-generated.php",
+            "https://www.energy.gov/cmei/water/pumped-storage-hydropower",
+            "https://www.umweltbundesamt.de/themen/klima-energie/erneuerbare-energien/bioenergie",
+            "https://www.epa.gov/radtown/nuclear-power-plants",
+            "https://www.umweltbundesamt.de/daten/umweltzustand-trends/energie/erneuerbare-konventionelle-stromerzeugung"
+          ],
+          "change": "revised"
+        }
+      ]
+    },
+    {
+      "key": "kosmos-entdecken",
+      "level": "sek1",
+      "paths": [
+        {
+          "key": "sterne-lichtjahre-und-signale",
+          "title": "Wie weit reicht ein Hallo ins Weltall?",
+          "screens": [
+            "Unsere Adresse zwischen den Sternen",
+            "Eine Galaxie lässt sich nicht einfach abzählen",
+            "Wie weit reist Licht in einem Jahr?",
+            "Ein Gespräch braucht Hinweg und Rückweg",
+            "Viele Welten sind noch kein Lebensnachweis"
+          ],
+          "sources": [
+            "https://science.nasa.gov/solar-system/solar-system-facts/",
+            "https://science.nasa.gov/exoplanets/what-is-the-universe/",
+            "https://astro4edu.org/resources/glossary/term/265/",
+            "https://science.nasa.gov/exoplanets/search-for-life/",
+            "https://www.seti.org/about/faq",
+            "https://science.nasa.gov/exoplanets/what-is-a-light-year/",
+            "https://science.nasa.gov/missions/hubble/hubble-reveals-observable-universe-contains-10-times-more-galaxies-than-previously-thought/"
+          ],
+          "change": "revised"
+        },
+        {
+          "key": "sonnensystem-tag-und-jahr",
+          "title": "Warum ist Sommer nicht überall gleichzeitig?",
+          "screens": [
+            "Unsere Nachbarschaft um die Sonne",
+            "Warum fällt die Erde nicht in die Sonne?",
+            "Warum wandert die Sonne scheinbar über den Himmel?",
+            "Eine geneigte Achse verändert das Sonnenlicht"
+          ],
+          "sources": [
+            "https://science.nasa.gov/solar-system/solar-system-facts/",
+            "https://spaceplace.nasa.gov/seasons/en/"
+          ],
+          "change": "new"
+        },
+        {
+          "key": "sonne-und-sternleben",
+          "title": "Kann ein Stern alt werden?",
+          "screens": [
+            "Die Sonne ist kein brennendes Holzfeuer",
+            "Woher kommt ein neuer Stern?",
+            "Rot heißt bei Sternen nicht heißer",
+            "Nicht jeder Stern endet gleich"
+          ],
+          "sources": [
+            "https://science.nasa.gov/universe/stars/",
+            "https://science.nasa.gov/resource/the-life-cycle-of-a-sun-like-star-annotated/",
+            "https://science.nasa.gov/exoplanets/stars/"
+          ],
+          "change": "new"
+        }
+      ]
+    },
+    {
+      "key": "materie-und-druck",
+      "level": "sek1",
+      "paths": [
+        {
+          "key": "dichte-druck-auftrieb",
+          "title": "Wie ein Stahlschiff schwimmen kann",
+          "screens": [
+            "Nicht nur die Masse zählt",
+            "Verdrängtes Wasser macht Volumen sichtbar",
+            "Die gleiche Kraft kann unterschiedlich drücken",
+            "Wasser drückt unten stärker",
+            "Gestalten mit Dichte und Fläche"
+          ],
+          "sources": [
+            "https://www.hamburg.de/resource/blob/798534/4cf0047ad61effacd1ff7e6ad819fa41/physik-data.pdf",
+            "https://www.uni-ulm.de/fileadmin/website_uni_ulm/nawi.inst.100/krm-2014.pdf"
+          ],
+          "change": "revised"
+        },
+        {
+          "key": "luftdruck-im-alltag",
+          "title": "Wer drückt deinen Saugnapf fest?",
+          "screens": [
+            "Unsichtbar, aber nicht leer",
+            "Außen drückt stärker",
+            "Beim Strohhalm hilft die Außenluft",
+            "Warum sich Druck mit der Höhe ändert"
+          ],
+          "sources": [
+            "https://dokumente.hamburg.de/resource/blob/798534/4cf0047ad61effacd1ff7e6ad819fa41/physik-data.pdf",
+            "https://openstax.org/books/college-physics-2e/pages/11-3-pressure"
+          ],
+          "change": "new"
+        },
+        {
+          "key": "schwimmen-und-schweben",
+          "title": "Warum taucht ein Schiff mit mehr Gepäck tiefer ein?",
+          "screens": [
+            "Wasser macht Platz",
+            "Mehr Ladung, mehr verdrängtes Wasser",
+            "Schweben ohne ständiges Aufsteigen",
+            "Auch Luft trägt etwas"
+          ],
+          "sources": [
+            "https://dokumente.hamburg.de/resource/blob/798534/4cf0047ad61effacd1ff7e6ad819fa41/physik-data.pdf",
+            "https://openstax.org/books/college-physics-2e/pages/11-7-archimedes-principle"
+          ],
+          "change": "new"
+        }
+      ]
+    },
+    {
+      "key": "materie-und-strahlung",
+      "level": "sek1",
+      "paths": [
+        {
+          "key": "atome-und-strahlungsarten",
+          "title": "Was im Atomkern anders ist als in der Hülle",
+          "screens": [
+            "Ein kleiner Kern, viel Raum für ein Modell",
+            "Gleiche Protonenzahl, andere Neutronenzahl",
+            "Alpha, Beta und Gamma sind nicht dasselbe",
+            "Ionisieren ist mehr als erwärmen",
+            "Ein Zähler misst nicht automatisch Gefahr"
+          ],
+          "sources": [
+            "https://www.nrc.gov/facilities-safety/radiation-protection/radiation-and-its-health-effects/radiation-basics",
+            "https://www.epa.gov/radiation/radiation-basics"
+          ],
+          "change": "revised"
+        },
+        {
+          "key": "halbwertszeit-und-verantwortung",
+          "title": "Warum Kernenergie lange Verantwortung bedeutet",
+          "screens": [
+            "Abstand, Zeit und Abschirmung sind verschiedene Hebel",
+            "Spalten und Verschmelzen sind unterschiedliche Kernvorgänge",
+            "Warum verschwinden Abfälle nicht mit dem Strombedarf?",
+            "Welche Schutzmaßnahme passt wirklich?"
+          ],
+          "sources": [
+            "https://www.nrc.gov/education-regulatory-research/the-student-corner/unit-1-radiation",
+            "https://www.jodblockade.de/jodtabletten/",
+            "https://www.energy.gov/ne/articles/fission-and-fusion-what-difference"
+          ],
+          "change": "revised"
+        },
+        {
+          "key": "halbwertszeit-und-datierung",
+          "title": "Wie verrät ein alter Holzrest sein Alter?",
+          "screens": [
+            "Einzelne Kerne haben keinen sichtbaren Countdown",
+            "Es halbiert sich der Rest, nicht die Anfangsmenge",
+            "Eine Uhr im ehemaligen Lebewesen",
+            "Ein Ergebnis braucht einen Unsicherheitsbereich"
+          ],
+          "sources": [
+            "https://cologneams.uni-koeln.de/en/1/radiocarbon-dating",
+            "https://humanorigins.si.edu/evidence/dating",
+            "https://www.nrc.gov/education-regulatory-research/glossary/half-life"
+          ],
+          "change": "new"
+        },
+        {
+          "key": "strahlung-in-der-medizin",
+          "title": "Wie wird das Körperinnere sichtbar?",
+          "screens": [
+            "Ein Bild aus unterschiedlich viel Durchlass",
+            "Nicht jedes Bild entsteht mit Röntgenstrahlung",
+            "Eine Spur zeigt, was im Körper geschieht",
+            "Eine gute Frage statt pauschaler Angst"
+          ],
+          "sources": [
+            "https://medlineplus.gov/diagnosticimaging.html",
+            "https://www.fda.gov/radiation-emitting-products/medical-imaging/medical-x-ray-imaging",
+            "https://www.nibib.nih.gov/science-education/science-topics/nuclear-medicine"
+          ],
+          "change": "new"
+        }
+      ]
+    },
+    {
+      "key": "mechanik",
+      "level": "sek1",
+      "paths": [
+        {
+          "key": "bewegung-und-tempo",
+          "title": "Wie dein Schulweg zu einer Kurve wird",
+          "screens": [
+            "Was bedeutet fünf Meter pro Sekunde?",
+            "Eine Linie erzählt von Bewegung",
+            "Beschleunigen heißt Geschwindigkeit verändern",
+            "Warum fällt ein Blatt anders als eine Münze?",
+            "Warten, reagieren, bremsen"
+          ],
+          "sources": [
+            "https://www.hamburg.de/resource/blob/798534/4cf0047ad61effacd1ff7e6ad819fa41/physik-data.pdf",
+            "https://www.uni-ulm.de/fileadmin/website_uni_ulm/nawi.inst.100/krm-2014.pdf"
+          ],
+          "change": "reviewed-retained"
+        },
+        {
+          "key": "kraefte-und-traegheit",
+          "title": "Warum du beim Bremsen nach vorne willst",
+          "screens": [
+            "Eine Kraft ist kein Vorrat im Gegenstand",
+            "Bewegung braucht keine dauernde Anschubskraft",
+            "Masse bleibt, Gewichtskraft hängt vom Ort ab",
+            "Gleich groß, aber auf verschiedene Körper",
+            "Länger abbremsen kann die Kraft verkleinern"
+          ],
+          "sources": [
+            "https://www.hamburg.de/resource/blob/798534/4cf0047ad61effacd1ff7e6ad819fa41/physik-data.pdf",
+            "https://www.uni-ulm.de/fileadmin/website_uni_ulm/nawi.inst.100/krm-2014.pdf"
+          ],
+          "change": "reviewed-retained"
+        },
+        {
+          "key": "arbeit-energie-maschinen",
+          "title": "Die Rampe nimmt dir Arbeit ab – oder doch nicht?",
+          "screens": [
+            "Energie ist eine Bilanz, kein Zauberstoff",
+            "Kraft mal Weg – mit einer Bedingung",
+            "Weniger Kraft bedeutet oft mehr Weg",
+            "Doppeltes Tempo ist mehr als doppelte Energie",
+            "Gleiche Energie, andere Zeit"
+          ],
+          "sources": [
+            "https://www.hamburg.de/resource/blob/798534/4cf0047ad61effacd1ff7e6ad819fa41/physik-data.pdf",
+            "https://www.uni-ulm.de/fileadmin/website_uni_ulm/nawi.inst.100/krm-2014.pdf"
+          ],
+          "change": "revised"
+        },
+        {
+          "key": "reibung-und-bremsen",
+          "title": "Warum du Reibung zum Losfahren brauchst",
+          "screens": [
+            "Ohne Halt kein Schritt",
+            "Rutschen ist etwas anderes als Rollen",
+            "Zum Anhalten gehören zwei Strecken",
+            "Manchmal sparen, manchmal verstärken"
+          ],
+          "sources": [
+            "https://dokumente.hamburg.de/resource/blob/798534/4cf0047ad61effacd1ff7e6ad819fa41/physik-data.pdf",
+            "https://openstax.org/books/college-physics-ap-courses-2e/pages/5-1-friction"
+          ],
+          "change": "new"
+        }
+      ]
+    },
+    {
+      "key": "optik",
+      "level": "sek1",
+      "paths": [
+        {
+          "key": "licht-schatten-spiegel",
+          "title": "Warum dein Schatten mitwandert",
+          "screens": [
+            "Sehen beginnt mit Licht in deinem Auge",
+            "Ein Schatten ist fehlendes Licht einer Quelle",
+            "Ein Winkel braucht eine Bezugsrichtung",
+            "Das Spiegelbild steht nicht hinter Glas herum",
+            "Sichtbar sein ist eine technische Aufgabe"
+          ],
+          "sources": [
+            "https://openstax.org/books/university-physics-volume-3/pages/1-2-the-law-of-reflection"
+          ],
+          "change": "revised"
+        },
+        {
+          "key": "linsen-farben-und-kamera",
+          "title": "Wie entstehen scharfe Fotos und bunte Bilder?",
+          "screens": [
+            "Der Knick steckt im Lichtweg",
+            "Eine Linse verändert viele Strahlen zugleich",
+            "Wann ein Bild auf einen Schirm passt",
+            "Farben hängen auch von der Beleuchtung ab"
+          ],
+          "sources": [
+            "https://phet.colorado.edu/de/simulations/geometric-optics",
+            "https://phet.colorado.edu/de/simulations/color-vision"
+          ],
+          "change": "revised"
+        },
+        {
+          "key": "brechung-und-himmelsbilder",
+          "title": "Warum Wasser täuscht und der Mond rot wird",
+          "screens": [
+            "Was passiert an einer durchsichtigen Grenze?",
+            "Eine Münze taucht auf, ohne aufzusteigen",
+            "Warum sieht trockener Asphalt nass aus?",
+            "Warum bleibt der verfinsterte Mond oft sichtbar?"
+          ],
+          "sources": [
+            "https://openstax.org/books/university-physics-volume-3/pages/1-3-refraction",
+            "https://eclipse.gsfc.nasa.gov/LEcat5/appearance.html",
+            "https://cab.unime.it/journals/index.php/AAPP/article/download/AAPP.99S1A21/AAPP99S1A21"
+          ],
+          "change": "revised"
+        },
+        {
+          "key": "auge-brille-und-sehhilfen",
+          "title": "Warum eine Brille nicht einfach alles vergrößert",
+          "screens": [
+            "Wo muss der Buchstabe scharf werden?",
+            "Die Pupille ist kein Schärferegler",
+            "Welche Linse verändert welchen Lichtweg?",
+            "Größer, kontrastreicher oder vorgelesen?"
+          ],
+          "sources": [
+            "https://www.nei.nih.gov/eye-health-information/eye-conditions-and-diseases/refractive-errors/types-refractive-errors",
+            "https://www.nei.nih.gov/eye-health-information/eye-conditions-and-diseases/low-vision"
+          ],
+          "change": "new"
+        }
+      ]
+    },
+    {
+      "key": "physikalisch-arbeiten",
+      "level": "sek1",
+      "paths": [
+        {
+          "key": "messen-statt-raten",
+          "title": "Kannst du deinem Messergebnis trauen?",
+          "screens": [
+            "Aus Neugier wird eine Frage",
+            "Eine Zahl braucht eine Einheit",
+            "Dreimal messen ist nicht dreimal recht haben",
+            "Was darfst du verändern?",
+            "Ein Modell ist eine Denkmaschine"
+          ],
+          "sources": [
+            "https://www.hamburg.de/resource/blob/798534/4cf0047ad61effacd1ff7e6ad819fa41/physik-data.pdf",
+            "https://www.uni-ulm.de/fileadmin/website_uni_ulm/nawi.inst.100/krm-2014.pdf"
+          ],
+          "change": "revised"
+        },
+        {
+          "key": "faire-versuche",
+          "title": "Wie findest du heraus, welcher Becher länger warm hält?",
+          "screens": [
+            "Was möchtest du wirklich wissen?",
+            "Ändere möglichst nur eine Sache",
+            "Ein Plan macht Ergebnisse vergleichbar",
+            "Was darfst du aus dem Versuch schließen?"
+          ],
+          "sources": [
+            "https://dokumente.hamburg.de/resource/blob/798534/4cf0047ad61effacd1ff7e6ad819fa41/physik-data.pdf",
+            "https://www.itl.nist.gov/div898/handbook/pri/section1/pri1.htm"
+          ],
+          "change": "new"
+        },
+        {
+          "key": "diagramme-und-behauptungen",
+          "title": "Kann ein Diagramm dich täuschen?",
+          "screens": [
+            "Erst die Achsen, dann die Geschichte",
+            "Ein kleiner Ausschnitt kann riesig wirken",
+            "Gleichzeitig heißt nicht automatisch Ursache",
+            "Dein kurzer Faktencheck"
+          ],
+          "sources": [
+            "https://dokumente.hamburg.de/resource/blob/798534/4cf0047ad61effacd1ff7e6ad819fa41/physik-data.pdf",
+            "https://www.itl.nist.gov/div898/handbook/eda/section3/eda3.htm"
+          ],
+          "change": "new"
+        }
+      ]
+    },
+    {
+      "key": "s2-felder",
+      "level": "sek2",
+      "paths": [
+        {
+          "key": "phys2-felder-speichern-und-zeit",
+          "title": "Kann ein leerer Zwischenraum Energie speichern?",
+          "screens": [
+            "Eine Karte für unsichtbare Kräfte",
+            "Höhenlinien ohne wirkliche Höhe",
+            "Zwei Platten und ein veränderter Raum",
+            "Warum elektrisches Reagieren Zeit braucht"
+          ],
+          "sources": [
+            "https://phet.colorado.edu/de/simulations/charges-and-fields",
+            "https://phet.colorado.edu/de/simulations/capacitor-lab-basics"
+          ],
+          "change": "revised"
+        },
+        {
+          "key": "phys2-teilchen-auf-kurs",
+          "title": "Wie lenkt man etwas, das kein Lenkrad hat?",
+          "screens": [
+            "Ein Feld kann Tempo oder Richtung verändern",
+            "Eine Kraft, die im idealen Fall nicht schneller macht",
+            "Ein seitlicher Ladungsstau wird zum Signal",
+            "Teilchen sortieren, ohne sie anzufassen"
+          ],
+          "sources": [
+            "https://phet.colorado.edu/de/simulations/charges-and-fields",
+            "https://home.cern/science/accelerators"
+          ],
+          "change": "revised"
+        },
+        {
+          "key": "phys2-veraenderung-wird-spannung",
+          "title": "Warum reagiert eine Spule auf Veränderung?",
+          "screens": [
+            "Nicht nur das Feld, auch die Fläche zählt",
+            "Ein elektrisches Feld kann im Kreis wirken",
+            "Die Gegenwirkung bewahrt die Energiebilanz",
+            "Eine Spule reagiert auf ihren eigenen Strom"
+          ],
+          "sources": [
+            "https://www.feynmanlectures.caltech.edu/II_17.html",
+            "https://phet.colorado.edu/de/simulations/faradays-law"
+          ],
+          "change": "revised"
+        },
+        {
+          "key": "phys2-warum-elektronik-zeit-braucht",
+          "title": "Warum braucht Elektronik manchmal einen Moment?",
+          "screens": [
+            "Ein Sprung wird zur Kurve",
+            "Zwei Anzeigen, ein Vorgang",
+            "Eine Spule hält den Strom nicht fest",
+            "Nicht jede Änderung soll durchkommen"
+          ],
+          "sources": [
+            "https://openstax.org/books/university-physics-volume-2/pages/10-5-rc-circuits",
+            "https://openstax.org/books/university-physics-volume-2/pages/14-4-rl-circuits",
+            "https://ocw.mit.edu/courses/ec-s06-practical-electronics-fall-2004/5d70e7c37b7dc19e1e947e7a7b1d4ac6_MITEC_S06F04_lec04.pdf"
+          ],
+          "change": "new"
+        }
+      ]
+    },
+    {
+      "key": "s2-kosmos",
+      "level": "sek2",
+      "paths": [
+        {
+          "key": "phys2-fallen-ohne-anzukommen",
+          "title": "Warum fällt ein Satellit nicht einfach herunter?",
+          "screens": [
+            "Anziehung ist mehr als eine Kraft nach unten",
+            "Der Boden krümmt sich unter dem Fall weg",
+            "Eine Bahn erzählt von Energie und Bewegung",
+            "Ein Umweg kann Teil eines guten Plans sein"
+          ],
+          "sources": [
+            "https://phet.colorado.edu/de/simulations/gravity-and-orbits",
+            "https://science.nasa.gov/learn/basics-of-space-flight/chapter3-1/"
+          ],
+          "change": "revised"
+        },
+        {
+          "key": "phys2-sternlicht-und-ferne-welten",
+          "title": "Wie liest man eine Welt, die niemand besucht hat?",
+          "screens": [
+            "Ein Teleskop sammelt Hinweise, nicht nur größere Bilder",
+            "Ein Stern lebt nicht von einem kosmischen Lagerfeuer",
+            "Ein Planetensignal ist noch kein Lebensnachweis",
+            "Dein Himmel verändert sich"
+          ],
+          "sources": [
+            "https://science.nasa.gov/universe/stars/",
+            "https://science.nasa.gov/exoplanets/habitable-zone/",
+            "https://science.nasa.gov/moon/moon-phases/"
+          ],
+          "change": "revised"
+        },
+        {
+          "key": "phys2-zeit-ist-kein-welttakt",
+          "title": "Warum sind sich gute Uhren nicht immer einig?",
+          "screens": [
+            "Kein Experiment verrät eine absolute Ruhe",
+            "Längere Lichtwege, anderer Uhrenvergleich",
+            "Gleichzeitig ist mehr als gleichzeitig gesehen",
+            "Mehr Energie ist nicht einfach mehr Tempo ohne Grenze",
+            "Deine Navigation braucht mehr als eine Theorie"
+          ],
+          "sources": [
+            "https://eo.aei.mpg.de/spotlight/LichtuhrZeitdilatation/",
+            "https://www.einstein-online.info/spotlight/SatNav/",
+            "https://www.ligo.caltech.edu/page/what-are-gw"
+          ],
+          "change": "revised"
+        },
+        {
+          "key": "phys2-geschichte-des-universums",
+          "title": "Woher wissen wir, dass das Universum eine Geschichte hat?",
+          "screens": [
+            "Ein Blick in verschiedene Vergangenheiten",
+            "Keine Explosion von einem Mittelpunkt",
+            "Ein altes Licht bleibt überall messbar",
+            "Dunkel heißt nicht dasselbe"
+          ],
+          "sources": [
+            "https://science.nasa.gov/universe/overview/",
+            "https://www.esa.int/Science_Exploration/Space_Science/Planck/Planck_science_highlights",
+            "https://science.nasa.gov/dark-matter/",
+            "https://science.nasa.gov/dark-energy/"
+          ],
+          "change": "new"
+        }
+      ]
+    },
+    {
+      "key": "s2-quanten",
+      "level": "sek2",
+      "paths": [
+        {
+          "key": "phys2-licht-in-paketen",
+          "title": "Warum hilft manchmal auch helleres Licht nicht?",
+          "screens": [
+            "Ein Experiment widerspricht der einfachen Helligkeitsidee",
+            "Mehr Pakete oder andere Pakete?",
+            "Ein Elektron muss erst aus dem Material heraus",
+            "Wie werden aus Licht Bilder oder elektrische Energie?"
+          ],
+          "sources": [
+            "https://phet.colorado.edu/de/simulations/photoelectric",
+            "https://openstax.org/books/university-physics-volume-3/pages/6-2-photoelectric-effect"
+          ],
+          "change": "revised"
+        },
+        {
+          "key": "phys2-elektronen-und-moeglichkeiten",
+          "title": "Wie entsteht ein Muster aus einzelnen Treffern?",
+          "screens": [
+            "Jeder Treffer ist lokal, die Verteilung ist geordnet",
+            "Zwei Möglichkeiten sind nicht immer ein Gemisch",
+            "Eine Messung ist eine Wechselwirkung, kein Blickzauber",
+            "Neue Möglichkeiten, aber keine Gedankenpost",
+            "Später sortieren heißt nicht früher verändern"
+          ],
+          "sources": [
+            "https://www.feynmanlectures.caltech.edu/III_01.html",
+            "https://phet.colorado.edu/de/simulations/quantum-wave-interference",
+            "https://www.nist.gov/quantum-information-science",
+            "https://arxiv.org/abs/quant-ph/9903047"
+          ],
+          "change": "revised"
+        },
+        {
+          "key": "phys2-atome-lesen-mit-licht",
+          "title": "Warum verrät Licht, aus welchem Stoff etwas besteht?",
+          "screens": [
+            "Ein Atom kann nicht jede Energie beliebig annehmen",
+            "Atome antworten auf gezielte Energieübertragung",
+            "Ein Orbital ist keine versteckte Kreisbahn",
+            "Ein Fingerabdruck, der Bedingungen braucht"
+          ],
+          "sources": [
+            "https://phet.colorado.edu/de/simulations/models-of-the-hydrogen-atom",
+            "https://openstax.org/books/university-physics-volume-3/pages/8-1-the-hydrogen-atom"
+          ],
+          "change": "revised"
+        },
+        {
+          "key": "phys2-quanten-gestalten-material",
+          "title": "Warum kann ein winziges Bauteil seine Farbe ändern?",
+          "screens": [
+            "Eine Begrenzung wählt Zustände aus",
+            "Viele Elektronen können nicht alle denselben Platz im Modell wählen",
+            "Ein Röntgenspektrum erzählt zwei Energiegeschichten",
+            "Erlaubte Bänder machen Technik steuerbar"
+          ],
+          "sources": [
+            "https://phet.colorado.edu/de/simulations/bound-states",
+            "https://openstax.org/books/university-physics-volume-3/pages/9-6-semiconductors-and-doping",
+            "https://openstax.org/books/university-physics-volume-3/pages/8-5-atomic-spectra-and-x-rays"
+          ],
+          "change": "revised"
+        }
+      ]
+    },
+    {
+      "key": "s2-wellen",
+      "level": "sek2",
+      "paths": [
+        {
+          "key": "phys2-schwingen-mit-energie",
+          "title": "Was verbindet eine Schaukel mit einem Funkempfänger?",
+          "screens": [
+            "Zurück zur Mitte – und darüber hinaus",
+            "Wann kleine Impulse große Wirkung haben",
+            "Energie pendelt zwischen zwei Feldern",
+            "Ein Empfänger muss nicht auf alles gleich reagieren"
+          ],
+          "sources": [
+            "https://phet.colorado.edu/de/simulations/masses-and-springs",
+            "https://phet.colorado.edu/de/simulations/resonance"
+          ],
+          "change": "revised"
+        },
+        {
+          "key": "phys2-muster-aus-ueberlagerung",
+          "title": "Wie können zwei helle Wege einen dunklen Ort ergeben?",
+          "screens": [
+            "Wellen treffen sich mit einer Vorgeschichte",
+            "Auch eine einzige Öffnung kann Muster erzeugen",
+            "Ein Muster kann stehen, obwohl Bewegung darin steckt",
+            "Farben werden messbare Abstände"
+          ],
+          "sources": [
+            "https://phet.colorado.edu/de/simulations/wave-interference",
+            "https://phet.colorado.edu/de/simulations/wave-on-a-string"
+          ],
+          "change": "revised"
+        },
+        {
+          "key": "phys2-licht-als-signal",
+          "title": "Wie reist eine Nachricht ohne Kabel?",
+          "screens": [
+            "Eine Welle ohne schwingende Luft",
+            "Licht hat eine zusätzliche Orientierung",
+            "Verwandte Wellen, verschiedene Wechselwirkungen",
+            "Die Nachricht steckt in einer geordneten Veränderung"
+          ],
+          "sources": [
+            "https://phet.colorado.edu/de/simulations/radio-waves",
+            "https://science.nasa.gov/ems/"
+          ],
+          "change": "revised"
+        },
+        {
+          "key": "phys2-wellen-als-massstab",
+          "title": "Wie messen Wellen, was kein Lineal zeigt?",
+          "screens": [
+            "Ein Lichtstrahl wird zu zwei Wegen",
+            "Ein Signal braucht Gegenproben",
+            "Bewegung verändert den ankommenden Takt",
+            "Ein Stern verrät sein Wackeln"
+          ],
+          "sources": [
+            "https://www.ligo.caltech.edu/LA/page/what-is-interferometer",
+            "https://openstax.org/books/university-physics-volume-1/pages/17-7-the-doppler-effect",
+            "https://exoplanetarchive.ipac.caltech.edu/docs/rv.html"
+          ],
+          "change": "new"
+        }
+      ]
+    },
+    {
+      "key": "uebergang-zur-oberstufe",
+      "level": "sek1",
+      "paths": [
+        {
+          "key": "impuls-kreis-und-wurf",
+          "title": "Warum ein Ball nicht um die Ecke weiterfliegt",
+          "screens": [
+            "Zwei Bewegungen gleichzeitig",
+            "Eine zweite Bilanz neben der Energie",
+            "Gleiches Tempo, ständig neue Richtung",
+            "Warum sich die Kurve innen anders anfühlt",
+            "Ein Modell macht Sicherheitsargumente verständlich"
+          ],
+          "sources": [
+            "https://www.hamburg.de/resource/blob/798534/4cf0047ad61effacd1ff7e6ad819fa41/physik-data.pdf",
+            "https://www.uni-ulm.de/fileadmin/website_uni_ulm/nawi.inst.100/krm-2014.pdf"
+          ],
+          "change": "revised"
+        },
+        {
+          "key": "kreisbewegung-im-alltag",
+          "title": "Warum braucht eine Kurve eine Kraft?",
+          "screens": [
+            "Auch gleich schnell kann beschleunigt sein",
+            "Die Kraft hält die Richtung im Wandel",
+            "Enge Kurven verlangen mehr",
+            "Warum es sich nach außen anfühlt"
+          ],
+          "sources": [
+            "https://dokumente.hamburg.de/resource/blob/798534/4cf0047ad61effacd1ff7e6ad819fa41/physik-data.pdf",
+            "https://openstax.org/books/physics/pages/6-2-uniform-circular-motion"
+          ],
+          "change": "new"
+        },
+        {
+          "key": "impuls-und-schutz",
+          "title": "Warum gibst du beim Fangen mit den Händen nach?",
+          "screens": [
+            "Masse und Bewegung zusammen betrachten",
+            "Dieselbe Änderung über längere Zeit",
+            "Beim Zusammenstoß wird Bewegung übertragen",
+            "Schutz braucht Platz zum Nachgeben"
+          ],
+          "sources": [
+            "https://dokumente.hamburg.de/resource/blob/798534/4cf0047ad61effacd1ff7e6ad819fa41/physik-data.pdf",
+            "https://openstax.org/books/physics/pages/8-1-linear-momentum-force-and-impulse"
+          ],
+          "change": "new"
+        }
+      ]
+    },
+    {
+      "key": "waerme-und-klima",
+      "level": "sek1",
+      "paths": [
+        {
+          "key": "temperatur-und-teilchen",
+          "title": "Warum ein kleiner Tee nicht mehr Energie hat als die Badewanne",
+          "screens": [
+            "Dein Wärmegefühl ist kein Thermometer",
+            "Celsius und Kelvin beschreiben dieselbe Temperatur",
+            "Gleiche Erwärmung braucht nicht immer gleich viel Energie",
+            "Warum braucht eine Brücke Bewegungsraum?",
+            "Eine Abkühlkurve erzählt vom Austausch"
+          ],
+          "sources": [
+            "https://www.hamburg.de/resource/blob/798534/4cf0047ad61effacd1ff7e6ad819fa41/physik-data.pdf",
+            "https://openstax.org/books/physics/pages/11-1-temperature-and-thermal-energy"
+          ],
+          "change": "revised"
+        },
+        {
+          "key": "waerme-und-daemmung",
+          "title": "Warum deine Jacke keine Wärme erzeugt",
+          "screens": [
+            "Ein kalter Griff kann nur gut leiten",
+            "Wenn das Material selbst unterwegs ist",
+            "Energie braucht nicht immer einen Stoff dazwischen",
+            "Eine Jacke verlangsamt Austausch",
+            "Ein Wärmebild ist keine Zauberröntgenkamera"
+          ],
+          "sources": [
+            "https://www.hamburg.de/resource/blob/798534/4cf0047ad61effacd1ff7e6ad819fa41/physik-data.pdf",
+            "https://openstax.org/books/physics/pages/11-1-temperature-and-thermal-energy"
+          ],
+          "change": "revised"
+        },
+        {
+          "key": "strahlung-und-klima",
+          "title": "Warum die Erde wärmer wird, obwohl Energie hinausstrahlt",
+          "screens": [
+            "Nicht jede Strahlung ist sichtbares Licht",
+            "Entscheidend ist die Differenz zwischen hinein und hinaus",
+            "Die Atmosphäre ist keine völlig geschlossene Decke",
+            "Eine Änderung kann ihre eigene Wirkung verstärken",
+            "Vom kalten Tag zur guten Klimafrage"
+          ],
+          "sources": [
+            "https://www.hamburg.de/resource/blob/798534/4cf0047ad61effacd1ff7e6ad819fa41/physik-data.pdf",
+            "https://openstax.org/books/physics/pages/11-1-temperature-and-thermal-energy",
+            "https://www.umweltbundesamt.de/themen/klima-energie/klimawandel/klima-treibhauseffekt"
+          ],
+          "change": "revised"
+        },
+        {
+          "key": "verdunsten-und-kuehlen",
+          "title": "Warum Schwitzen und Kühlschränke kühlen",
+          "screens": [
+            "Warum hält ein Eiswürfel dein Getränk kühl?",
+            "Kühlung beginnt beim Verdunsten",
+            "Woher kommen Tropfen außen am Glas?",
+            "Warum wird der Kühlschrank außen warm?"
+          ],
+          "sources": [
+            "https://www.usgs.gov/water-science-school/science/evaporation-and-water-cycle",
+            "https://natural-resources.canada.ca/energy-efficiency/energy-star/heating-cooling-heat-pump"
+          ],
+          "change": "new"
+        }
+      ]
+    }
+  ]
+}

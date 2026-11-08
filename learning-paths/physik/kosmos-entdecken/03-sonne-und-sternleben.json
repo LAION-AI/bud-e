@@ -1,0 +1,230 @@
+{
+  "key": "sonne-und-sternleben",
+  "title": {
+    "de": "Kann ein Stern alt werden?",
+    "en": "Can a star grow old?"
+  },
+  "summary": {
+    "de": "Entdecke, warum Sterne leuchten, sich verändern und unterschiedliche Spuren hinterlassen.",
+    "en": "Discover why stars shine, change and leave different remnants."
+  },
+  "level": "sek1",
+  "icon": "⭐",
+  "accent": "violet",
+  "minutes": 14,
+  "screens": [
+    {
+      "key": "energie",
+      "title": {
+        "de": "Die Sonne ist kein brennendes Holzfeuer",
+        "en": "The Sun is not a wood fire"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Warum scheint die Sonne seit so langer Zeit? Sie ist eine riesige Kugel aus heißem Gas und Plasma. Plasma ist ein Zustand, in dem viele Elektronen von Atomkernen getrennt sind. Im sehr heißen, dichten Zentrum verschmelzen leichte Atomkerne in mehreren Schritten zu schwereren: Kernfusion. In der Sonne wird dabei vor allem Wasserstoff zu Helium umgewandelt. Energie wird frei und gelangt schließlich nach außen.",
+            "en": "Why has the Sun shone for so long? It is an enormous ball of hot gas and plasma. Plasma is a state in which many electrons are separated from atomic nuclei. In its very hot, dense centre, light nuclei combine into heavier ones through several steps: nuclear fusion. In the Sun, this mainly turns hydrogen into helium. Energy is released and eventually reaches the outside."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Die Sonne braucht dafür keinen Sauerstoff wie eine Kerze. Schwerkraft zieht ihre Materie nach innen, während der Druck im heißen Inneren nach außen wirkt. In einer langen stabilen Lebensphase halten sich diese Wirkungen ungefähr die Waage. Ständig gelangt Energie als Strahlung in den Weltraum. Ein Teil erreicht die Erde und treibt Wetter, Pflanzenwachstum und viele Energiequellen an. Unsere Sonne ist damit zugleich ein Stern und ein wichtiger Teil deines Alltags.",
+            "en": "The Sun does not need oxygen as a candle does. Gravity pulls its matter inward, while pressure in its hot interior pushes outward. During a long stable phase, these effects roughly balance. Energy continually escapes into space as radiation. Some reaches Earth and powers weather, plant growth and many energy sources. Our Sun is therefore both a star and an important part of everyday life."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Erkläre zwei Unterschiede zwischen einer Kerze und der Sonne, ohne nur ihre Größe zu vergleichen.",
+            "en": "Explain two differences between a candle and the Sun without just comparing their sizes."
+          }
+        }
+      ]
+    },
+    {
+      "key": "geburt",
+      "title": {
+        "de": "Woher kommt ein neuer Stern?",
+        "en": "Where does a new star come from?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Werden Sterne einfach plötzlich eingeschaltet? Sterne entstehen in großen kalten Wolken aus Gas und Staub. Wird ein Bereich dicht genug, kann seine eigene Schwerkraft ihn weiter zusammenziehen. Beim Zusammenziehen steigt die Temperatur im Inneren. Ein solcher werdender Stern heißt Protostern. Erst wenn das Zentrum geeignete Bedingungen erreicht, setzt eine lang anhaltende Wasserstofffusion ein.",
+            "en": "Do stars simply switch on suddenly? Stars form within large cold clouds of gas and dust. If a region becomes dense enough, its own gravity can make it contract further. The interior heats as it contracts. A forming star is called a protostar. Sustained hydrogen fusion begins only when the centre reaches suitable conditions."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Nicht jeder kleine Wolkenklumpen wird ein leuchtender Stern. Die verfügbare Masse, also die Menge an Materie, ist entscheidend. Um junge Sterne kann eine rotierende Scheibe aus übrig gebliebenem Material liegen. Daraus können Planeten entstehen. Ein Planet und sein Stern sind trotzdem nicht dasselbe: Im Planeten läuft keine dauerhafte Wasserstofffusion wie in einem gewöhnlichen Stern. Bilder von Sternentstehungsgebieten zeigen verschiedene Stadien nebeneinander. Sie sind keine Filmaufnahme, in der ein einzelner Stern in wenigen Minuten entsteht.",
+            "en": "Not every small cloud fragment becomes a shining star. The available mass, the amount of matter, is crucial. Young stars can have rotating discs of leftover material around them, from which planets may form. A planet is still different from its star: it does not sustain hydrogen fusion like an ordinary star. Images of star-forming regions show different stages side by side. They are not films in which one star forms within a few minutes."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Entwirf drei Bildunterschriften für Gaswolke, Protostern und stabil leuchtenden Stern. Welche Veränderung verbindet die Bilder?",
+            "en": "Write three captions for a gas cloud, a protostar and a steadily shining star. What change connects them?"
+          }
+        }
+      ]
+    },
+    {
+      "key": "farben",
+      "title": {
+        "de": "Rot heißt bei Sternen nicht heißer",
+        "en": "For stars, red does not mean hotter"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Warum erscheinen manche Sterne rötlich und andere bläulich? Ihre Farbe liefert einen Hinweis auf die Oberflächentemperatur. Rötliche Sterne sind an der Oberfläche kühler als bläuliche. Das ist anders als manche Farbcodes am Wasserhahn. Alle senden Licht über viele Wellenlängen aus. Die wahrgenommene Farbe entsteht durch deren Mischung und wird zusätzlich durch Beobachtungsbedingungen beeinflusst.",
+            "en": "Why do some stars appear reddish and others bluish? Colour gives a clue to surface temperature. Reddish stars have cooler surfaces than bluish ones, unlike the colour coding on some taps. All stars emit light across many wavelengths. Their apparent colour comes from the mixture and is also affected by observing conditions."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Helligkeit und Temperatur sind nicht dasselbe. Ein großer kühlerer Stern kann insgesamt mehr Energie aussenden als ein kleiner heißerer. Und ein naher Stern kann uns heller erscheinen als ein entfernter, obwohl er weniger Energie abgibt. Forschende unterscheiden daher die scheinbare Helligkeit am Himmel von der Leuchtkraft, der insgesamt abgegebenen Strahlungsleistung. Für Sternvergleiche braucht man mehrere Hinweise zusammen: Farbe, Entfernung und Helligkeit. Schaue dafür Sternbilder oder Messdaten an, niemals direkt in die Sonne.",
+            "en": "Brightness and temperature are not the same. A large cooler star can emit more energy overall than a small hotter one. A nearby star can also look brighter than a distant one despite emitting less energy. Researchers therefore distinguish apparent brightness in the sky from luminosity, the total power radiated. Comparing stars requires several clues together: colour, distance and brightness. Use star images or data, never look directly at the Sun."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Zwei Sterne erscheinen gleich hell, einer ist viel weiter entfernt. Was vermutest du über ihre Leuchtkraft, wenn Staub keine Rolle spielt?",
+            "en": "Two stars look equally bright, but one is much farther away. What would you predict about their luminosities if dust is not affecting the view?"
+          }
+        }
+      ]
+    },
+    {
+      "key": "alter",
+      "title": {
+        "de": "Nicht jeder Stern endet gleich",
+        "en": "Not every star ends the same way"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Wird die Sonne irgendwann zu einem Schwarzen Loch? Nein. Ihr weiterer Lebensweg unterscheidet sich von dem besonders massereicher Sterne. Wenn im Zentrum der Wasserstoffvorrat für die bisherige Fusion zur Neige geht, verändern sich Aufbau und Energieproduktion. Ein sonnenähnlicher Stern dehnt seine äußeren Schichten stark aus und wird zum Roten Riesen. Das bedeutet nicht, dass sein gesamtes Inneres kalt wird.",
+            "en": "Will the Sun eventually become a black hole? No. Its future differs from that of especially massive stars. When the central hydrogen supply for the current fusion stage runs low, the structure and energy production change. A Sun-like star greatly expands its outer layers and becomes a red giant. This does not mean that its entire interior becomes cold."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Später gibt ein sonnenähnlicher Stern seine äußeren Schichten ab. Zurück bleibt ein heißer dichter Weißer Zwerg, der über sehr lange Zeit abkühlt. Viel massereichere Sterne können dagegen als Supernova explodieren und einen Neutronenstern oder ein Schwarzes Loch hinterlassen. Ihre größere Masse bedeutet nicht automatisch ein längeres Leben: Sie verbrauchen ihren Fusionsvorrat wesentlich schneller. Sterne bilden außerdem viele schwerere Elemente und geben Material ins All zurück. Aus solchem Material können spätere Sterne und Planeten entstehen.",
+            "en": "Later, a Sun-like star sheds its outer layers. A hot, dense white dwarf remains and cools over a very long time. Much more massive stars can instead explode as supernovae and leave neutron stars or black holes. Greater mass does not automatically mean a longer life: they use their fusion fuel much faster. Stars also produce many heavier elements and return material to space. Later generations of stars and planets can form from that material."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Zeichne zwei unterschiedliche Enden eines Sternlebens. Welche Anfangseigenschaft musst du angeben, damit die Geschichte passt?",
+            "en": "Draw two different endings to a star's life. Which initial property must you specify for the story to make sense?"
+          }
+        },
+        {
+          "kind": "sources",
+          "items": [
+            {
+              "label": {
+                "de": "NASA: Stars",
+                "en": "NASA: Stars"
+              },
+              "url": "https://science.nasa.gov/universe/stars/"
+            },
+            {
+              "label": {
+                "de": "NASA: Life cycle of a Sun-like star",
+                "en": "NASA: Life cycle of a Sun-like star"
+              },
+              "url": "https://science.nasa.gov/resource/the-life-cycle-of-a-sun-like-star-annotated/"
+            },
+            {
+              "label": {
+                "de": "NASA: Star colours",
+                "en": "NASA: Star colours"
+              },
+              "url": "https://science.nasa.gov/exoplanets/stars/"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "kind": "cloze",
+      "title": {
+        "de": "1. Lückentext",
+        "en": "1. Fill in the blanks"
+      },
+      "intro": {
+        "de": "Ergänze Begriffe aus dem Pfad.",
+        "en": "Complete the gaps using terms from this path."
+      },
+      "text": {
+        "de": "Die Sonne gewinnt Energie durch ___. Dabei wird vor allem Wasserstoff zu ___ umgewandelt. Nach innen wirkt die ___. Ein werdender Stern heißt ___. Aus Material in einer Scheibe können ___ entstehen. Die Sternfarbe verrät etwas über die Oberflächen___. Die gesamte Strahlungsleistung heißt ___. Ein sonnenähnlicher Stern wird zum Roten ___. Am Ende bleibt ein Weißer ___.",
+        "en": "The Sun gains energy through ___. This mainly converts hydrogen into ___. The inward pull is ___. A forming star is a ___. Material in a disc can form ___. Star colour gives a clue to surface ___. Total radiated power is ___. A Sun-like star becomes a red ___. It eventually leaves a white ___."
+      }
+    },
+    {
+      "kind": "compare",
+      "title": {
+        "de": "2. Vergleichen und erklären",
+        "en": "2. Compare and explain"
+      },
+      "intro": {
+        "de": "Begründe deine Idee in drei bis vier Sätzen.",
+        "en": "Explain your idea in three or four sentences."
+      },
+      "text": {
+        "de": "Vergleiche einen sonnenähnlichen mit einem viel massereicheren Stern. Warum bedeutet mehr Masse nicht unbedingt längeres Leuchten? Welche unterschiedlichen Endstadien passen dazu?",
+        "en": "Compare a Sun-like star with a much more massive star. Why does greater mass not necessarily mean shining longer? Which different final stages fit?"
+      }
+    },
+    {
+      "kind": "reflect",
+      "title": {
+        "de": "3. Deine Alltagsidee",
+        "en": "3. Your everyday idea"
+      },
+      "intro": {
+        "de": "Begründe deine Idee in drei bis vier Sätzen.",
+        "en": "Explain your idea in three or four sentences."
+      },
+      "text": {
+        "de": "Du gestaltest eine Ausstellung mit dem Titel „Sternenmaterial in unserem Alltag“. Welche Verbindung zwischen Sternleben und Planeten würdest du zeigen? Wähle eine verständliche Darstellung und nenne ihre Vereinfachung.",
+        "en": "You are designing an exhibit called “Star material in everyday life”. Which connection between stellar lives and planets would you show? Choose a clear representation and identify its simplification."
+      }
+    }
+  ]
+}

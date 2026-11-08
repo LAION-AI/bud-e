@@ -22,8 +22,8 @@
         {
           "kind": "lead",
           "text": {
-            "de": "Zwei Personen messen dieselbe Tischlänge und erhalten 119,8 und 120,2 Zentimeter. Wer hat recht? Vielleicht beide innerhalb ihrer Messunsicherheit. Physik beginnt nicht mit einer perfekten Zahl, sondern mit einer Frage, einem geeigneten Verfahren und einer ehrlichen Angabe, wie genau das Ergebnis sein kann. Eine Beobachtung lautet: Der Messwert verändert sich. Die Erklärung, jemand habe falsch gemessen, ist bereits eine Schlussfolgerung.",
-            "en": "Two people measure the same table and obtain 119.8 and 120.2 centimetres. Who is right? Possibly both, within their measurement uncertainty. Physics starts not with a perfect number but with a question, a suitable method and an honest statement about how precise a result can be. “The reading changes” is an observation. “Someone measured incorrectly” is already an inference about its cause."
+            "de": "Zwei Personen messen denselben Tisch: 119,8 und 120,2 Zentimeter. Wer hat recht? Vielleicht liegen beide nahe am tatsächlichen Wert. Jede Messung hat eine Unsicherheit: Wir können nicht beliebig genau messen. Deshalb fragen wir nicht nur „Welche Zahl?“, sondern auch „Wie wurde gemessen?“ und „Wie genau kann das Ergebnis sein?“.",
+            "en": "Two people measure the same table: 119.8 and 120.2 centimetres. Who is right? Both may be close to the actual value. Every measurement has uncertainty: we cannot measure with unlimited precision. So we ask not only “what number?” but also “how was it measured?” and “how precise can the result be?”"
           }
         },
         {

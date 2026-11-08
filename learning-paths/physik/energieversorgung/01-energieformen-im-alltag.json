@@ -1,0 +1,320 @@
+{
+  "key": "energieformen-im-alltag",
+  "title": {
+    "de": "Wo steckt überall Energie?",
+    "en": "Where can you find energy?"
+  },
+  "summary": {
+    "de": "Vom rollenden Ball bis zum Sonnenlicht: Entdecke acht Energieformen.",
+    "en": "From rolling balls to sunlight: discover eight forms of energy."
+  },
+  "icon": "🔋",
+  "accent": "emerald",
+  "minutes": 12,
+  "screens": [
+    {
+      "key": "ball",
+      "title": {
+        "de": "Rollen oder oben liegen",
+        "en": "Rolling or resting up high"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Ein Ball rollt über den Boden und stößt einen zweiten an. Dabei überträgt er Energie. Energie hilft uns zu beschreiben, was sich bewegen, erwärmen oder verändern kann. Sie ist kein Stoff, den man sehen oder anfassen könnte. Wir geben ihre Menge in Joule an, abgekürzt J.",
+            "en": "A ball rolls across the floor and pushes another ball. It transfers energy. Energy helps us describe what can move, warm up or change. It is not a substance you can see or touch. We measure its amount in joules, abbreviated J."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Ein bewegter Ball besitzt Bewegungsenergie. Der Fachname ist kinetische Energie. Beim gleichen Ball bedeutet höheres Tempo mehr Bewegungsenergie. Auf einem Regal kann er auch ohne Bewegung Energie abgeben, indem er herunterfällt. Diese Lageenergie gehört zum Ball und zur Erde gemeinsam. Sie hängt von Masse und Höhe über einem gewählten Bezug ab, etwa dem Boden. Lageenergie ist eine Form potenzieller Energie: Energie durch eine bestimmte Anordnung.",
+            "en": "A moving ball has kinetic energy, also called energy of motion. The same ball has more of it at higher speed. On a shelf it can release energy by falling, even though it is initially still. This gravitational potential energy belongs to the ball and Earth together. It depends on mass and height above a chosen reference, such as the floor. Potential energy comes from a particular arrangement."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Vergleiche denselben Ball oben auf dem Regal und beim Rollen. Welche Energieform steht jeweils im Vordergrund?",
+            "en": "Compare the same ball resting on a shelf and rolling. Which energy form matters most in each case?"
+          }
+        }
+      ]
+    },
+    {
+      "key": "feder",
+      "title": {
+        "de": "Aufziehen und auftanken",
+        "en": "Winding up and fuelling up"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Warum fährt ein aufgezogenes Spielzeug los, obwohl es keine Batterie hat? Beim Aufziehen wird eine Feder verformt. Du überträgst Energie auf sie. Die verformte Feder speichert Spannenergie. Beim Entspannen kann sie die Räder antreiben. Spannenergie ist ebenfalls potenzielle Energie, diesmal aufgrund der Form statt der Höhe.",
+            "en": "Why can a wound-up toy move without a battery? Winding it deforms a spring. You transfer energy to it. The deformed spring stores elastic potential energy. As it relaxes, it can drive the wheels. This is potential energy because of shape rather than height."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Auch ein Akku kann später etwas antreiben. Er speichert Energie aber nicht wie eine gespannte Feder. Seine Stoffe können chemisch reagieren. Dabei wird chemische Energie in andere Formen umgewandelt. Nahrung, Holz und Kraftstoffe enthalten ebenfalls chemische Energie. Beim Essen erhält dein Körper Stoffe, aus deren Reaktionen er Energie für Bewegung und Körperwärme gewinnt. Eine Batterie ist deshalb kein Behälter voller fertigem Strom. Sie nutzt chemische Vorgänge, um elektrische Energie bereitzustellen.",
+            "en": "A rechargeable battery can also drive something later, but it does not store energy like a stretched spring. Its substances can react chemically. Chemical energy then changes into other forms. Food, wood and fuels contain chemical energy too. Food supplies your body with substances whose reactions provide energy for movement and body warmth. A battery is therefore not a container of ready-made current. It uses chemical processes to provide electrical energy."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Ein Spielzeug hat eine Feder, ein anderes einen Akku. Welche Energie speichern sie, bevor sie losfahren?",
+            "en": "One toy uses a spring and another a battery. What energy does each store before moving?"
+          }
+        }
+      ]
+    },
+    {
+      "key": "wasserkocher",
+      "title": {
+        "de": "Elektrisch hinein, warm heraus",
+        "en": "Electricity in, warmth out"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Ein Wasserkocher macht kaltes Wasser warm. Durch den Stromkreis wird elektrische Energie zum Heizelement übertragen. Elektrische Energie hängt mit Ladungen und elektrischen Feldern zusammen. Sie ist nicht einfach die Bewegungsenergie schnell fliegender Elektronen. Das Heizelement gibt Energie an das Wasser weiter. Seine Temperatur steigt.",
+            "en": "A kettle warms cold water. The circuit transfers electrical energy to the heating element. Electrical energy is associated with charges and electric fields. It is not simply the kinetic energy of fast-moving electrons. The element transfers energy to the water, raising its temperature."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Im Wasser bewegen sich winzige Teilchen ungeordnet. Ihre Bewegung und ihre Wechselwirkungen tragen zur inneren Energie bei. Beim Erwärmen nimmt vor allem der thermische Anteil zu. Temperatur und Energiemenge sind trotzdem verschieden: Ein großer Topf kann bei gleicher Temperatur mehr innere Energie enthalten als eine kleine Tasse desselben Wassers. Wärme nennt man die Energieübertragung aufgrund eines Temperaturunterschieds. Wärme ist also nicht ein unsichtbarer Stoff im Wasser. Wir betrachten den Alltag, ohne Geräte zu öffnen.",
+            "en": "Tiny particles move randomly inside water. Their motion and interactions contribute to its internal energy. Heating mainly increases its thermal part. Temperature and energy amount are nevertheless different: at the same temperature, a large pot can contain more internal energy than a small cup of the same water. Heat means energy transferred because of a temperature difference. It is not an invisible substance inside water. We consider everyday use without opening appliances."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Vergleiche eine Tasse und einen großen Topf gleich warmen Wassers. Warum verrät die Temperatur allein nicht die Energiemenge?",
+            "en": "Compare a cup and a large pot of equally warm water. Why does temperature alone not tell you the energy amount?"
+          }
+        }
+      ]
+    },
+    {
+      "key": "sonne",
+      "title": {
+        "de": "Energie kommt auch als Licht",
+        "en": "Energy can arrive as light"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Du stehst in der Sonne und merkst Wärme auf der Haut. Die Sonne überträgt Strahlungsenergie durch den Weltraum bis zur Erde. Sichtbares Licht ist ein Teil dieser Strahlung. Auch unsichtbare Infrarotstrahlung kann Energie übertragen. Ein dunkler Stein kann Strahlung aufnehmen und dadurch wärmer werden.",
+            "en": "You stand in sunshine and feel warmth on your skin. The Sun transfers radiant energy through space to Earth. Visible light is part of this radiation. Invisible infrared radiation also carries energy. A dark stone can absorb radiation and become warmer."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Woher kommt die Energie der Sonne? In ihrem Inneren verschmelzen leichte Atomkerne zu schwereren. Das heißt Kernfusion. Dabei wird Kernenergie frei. In Kernkraftwerken nutzt man dagegen meist Kernspaltung: Schwere Kerne werden gespalten. Kernenergie ist nicht dasselbe wie chemische Energie. Bei chemischen Reaktionen werden Atome neu verbunden; bei Kernreaktionen ändern sich die Kerne selbst. Bis die Sonnenenergie bei dir ankommt, hat sie also schon verschiedene Stationen durchlaufen.",
+            "en": "Where does the Sun's energy come from? Inside it, light atomic nuclei combine into heavier ones. This is nuclear fusion, which releases nuclear energy. Nuclear power stations instead mainly use fission: heavy nuclei split. Nuclear energy differs from chemical energy. Chemical reactions rearrange how atoms are joined; nuclear reactions change the nuclei themselves. The Sun's energy has therefore passed through different stages before reaching you."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Beschreibe die Energieformen vom Inneren der Sonne bis zum warmen Stein. Warum ist „Sonne“ selbst keine Energieform?",
+            "en": "Describe the energy forms from inside the Sun to the warm stone. Why is Sun not itself an energy form?"
+          }
+        }
+      ]
+    },
+    {
+      "key": "quelle-form",
+      "title": {
+        "de": "Woher und in welcher Form?",
+        "en": "Where from and in what form?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Jemand sagt: „Unsere Energie kommt aus Wind.“ Was erfährst du damit? Wind nennt die Quelle. Die Energieform ist die Bewegungsenergie der Luft. Quelle und Form beantworten also verschiedene Fragen: Woher kommt die Energie, und wie liegt sie gerade vor? Das hilft beim Vergleichen von Geräten und Kraftwerken.",
+            "en": "Someone says our energy comes from wind. What does that tell you? Wind names the source. The form is the kinetic energy of the air. Source and form answer different questions: where does energy come from, and what form does it currently have? This helps compare devices and power stations."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Ein und dieselbe Quelle kann mehrere Nutzungen ermöglichen. Sonnenstrahlung kann Wasser erwärmen oder eine Solarzelle versorgen. Umgekehrt kann dieselbe Energieform aus verschiedenen Quellen stammen: Bewegungsenergie steckt in Wind, Wasser und einem fahrenden Fahrrad. Ein Speicher ist noch etwas anderes. Er bewahrt vorher zugeführte Energie für später auf. Bei deiner Beschreibung sollten deshalb Quelle, Speicher und Energieform nicht durcheinandergeraten.",
+            "en": "The same source can serve different uses. Sunlight can warm water or supply a solar cell. Conversely, the same energy form can come from different sources: moving air, water and a bicycle all have kinetic energy. Storage is a different idea again. It keeps previously supplied energy available for later. Your description should therefore distinguish source, storage and energy form."
+          }
+        },
+        {
+          "kind": "table",
+          "head": [
+            {
+              "de": "Quelle oder Speicher",
+              "en": "Source or store"
+            },
+            {
+              "de": "Energieform",
+              "en": "Energy form"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "de": "Wind",
+                "en": "Wind"
+              },
+              {
+                "de": "Bewegungsenergie",
+                "en": "Kinetic energy"
+              }
+            ],
+            [
+              {
+                "de": "Geladener Akku",
+                "en": "Charged battery"
+              },
+              {
+                "de": "Chemische Energie",
+                "en": "Chemical energy"
+              }
+            ]
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Wähle einen Gegenstand aus deinem Alltag. Nenne seine Energiequelle und eine passende Energieform. Ist auch ein Speicher beteiligt?",
+            "en": "Choose an everyday object. Name its energy source and one suitable energy form. Is storage involved too?"
+          }
+        },
+        {
+          "kind": "sources",
+          "items": [
+            {
+              "label": {
+                "de": "EIA: Energieformen",
+                "en": "EIA: forms of energy"
+              },
+              "url": "https://www.eia.gov/energyexplained/what-is-energy/forms-of-energy.php"
+            },
+            {
+              "label": {
+                "de": "OpenStax / Rice University: Potenzielle Energie",
+                "en": "OpenStax / Rice University: potential energy"
+              },
+              "url": "https://openstax.org/books/college-physics-2e/pages/7-4-conservative-forces-and-potential-energy"
+            },
+            {
+              "label": {
+                "de": "OpenStax / Rice University: Wärme, Temperatur und Energie",
+                "en": "OpenStax / Rice University: heat, temperature and energy"
+              },
+              "url": "https://openstax.org/books/chemistry-2e/pages/5-1-energy-basics"
+            },
+            {
+              "label": {
+                "de": "OpenStax / Rice University: Energieerhaltung",
+                "en": "OpenStax / Rice University: conservation of energy"
+              },
+              "url": "https://openstax.org/books/college-physics-2e/pages/7-6-conservation-of-energy"
+            },
+            {
+              "label": {
+                "de": "Hamburg: Bildungsplan Physik, Energie und Versorgung",
+                "en": "Hamburg: physics curriculum, energy and energy supply"
+              },
+              "url": "https://dokumente.hamburg.de/resource/blob/798534/4cf0047ad61effacd1ff7e6ad819fa41/physik-data.pdf"
+            },
+            {
+              "label": {
+                "de": "Hamburg: Bildungsplan Physik, Energieformen und Energieerhaltung",
+                "en": "Hamburg: physics curriculum, energy and energy supply"
+              },
+              "url": "https://dokumente.hamburg.de/resource/blob/798426/ba414a0ace36d17b7813a855db625c42/physik-data.pdf"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "kind": "cloze",
+      "title": {
+        "de": "1. Lückentext",
+        "en": "1. Fill in the blanks"
+      },
+      "intro": {
+        "de": "Ergänze die Fachwörter aus dem Pfad.",
+        "en": "Complete the terms from this path."
+      },
+      "text": {
+        "de": "Ein rollender Ball besitzt ___. Ein Ball über dem Boden besitzt ___. Eine verformte Feder speichert ___. Nahrung und Akkus enthalten chemische ___. Wasser wird durch Zufuhr elektrischer Energie im ___ erwärmt. Die Teilchen im Wasser tragen zur inneren ___ bei. Sonnenlicht überträgt ___. Bei Veränderungen von Atomkernen kann ___ frei werden. Die Herkunft der Energie nennt man ___. Die Energieeinheit heißt ___.",
+        "en": "A rolling ball has ___. A ball above the floor has gravitational ___. A deformed spring stores elastic ___. Food and batteries contain ___. Electrical energy heats water in a ___. Water particles contribute to its ___. Sunlight transfers ___. Changes in atomic nuclei can release ___. The origin of energy is its ___. The unit of energy is the ___."
+      }
+    },
+    {
+      "kind": "compare",
+      "title": {
+        "de": "2. Vergleichen und erklären",
+        "en": "2. Compare and explain"
+      },
+      "intro": {
+        "de": "Erkläre deinen Vergleich in drei kurzen Sätzen.",
+        "en": "Explain your comparison in three short sentences."
+      },
+      "text": {
+        "de": "Vergleiche eine gespannte Feder mit einem geladenen Akku. Was haben sie als Speicher gemeinsam, und welche Energieformen unterscheiden sich?",
+        "en": "Compare a stretched spring with a charged battery. What do they share as stores, and how do their energy forms differ?"
+      }
+    },
+    {
+      "kind": "reflect",
+      "title": {
+        "de": "3. Deine Idee",
+        "en": "3. Your idea"
+      },
+      "intro": {
+        "de": "Beschreibe und begründe deine Idee in drei kurzen Sätzen.",
+        "en": "Describe and explain your idea in three short sentences."
+      },
+      "text": {
+        "de": "Entwirf eine Bildkarte für drei Energieformen in deinem Alltag. Wähle Beispiele und begründe, woran man die jeweilige Form erkennt.",
+        "en": "Design a picture card for three energy forms in your daily life. Choose examples and explain how you recognise each form."
+      }
+    }
+  ]
+}

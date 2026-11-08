@@ -1,0 +1,316 @@
+{
+  "key": "energie-fuer-dein-quartier",
+  "title": {
+    "de": "Wie dein Viertel auch ohne Wind versorgt bleibt",
+    "en": "How your neighbourhood stays supplied when the wind drops"
+  },
+  "summary": {
+    "de": "Wie könnte dein Viertel zuverlässig und umweltbewusst mit Energie versorgt werden? Verbinde Quellen, Speicher und gute Entscheidungen.",
+    "en": "How could your neighbourhood get reliable energy while caring for the environment? Connect sources, storage and thoughtful choices."
+  },
+  "icon": "🏘️",
+  "accent": "emerald",
+  "minutes": 12,
+  "screens": [
+    {
+      "key": "ketten",
+      "title": {
+        "de": "Was braucht ein Viertel?",
+        "en": "What does a neighbourhood need?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Stell dir ein Jugendzentrum in deinem Viertel vor. Abends sollen Lampen leuchten, Räume warm sein und Geräte funktionieren. Dafür braucht es unterschiedliche Energieübertragungen. Ein Viertel mit mehreren Gebäuden nennt man auch Quartier. Ein guter Energieplan beginnt nicht mit der größten Solaranlage, sondern mit der Frage: Was wird wann gebraucht?",
+            "en": "Imagine a youth centre in your neighbourhood. In the evening, lights should work, rooms should be warm and devices should run. These need different energy transfers. A neighbourhood contains several buildings whose needs can be considered together. A good energy plan starts not with the biggest solar installation, but with the question: what is needed when?"
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Für Beleuchtung brauchst du elektrische Energie, für warme Räume eine passende Heizung. Gute Dämmung verringert die Energieabgabe nach draußen. Eine sparsame Lampe liefert das gewünschte Licht mit weniger Zufuhr. So sinkt der Bedarf, bevor du über neue Quellen nachdenkst. Sonne, Wind und andere Quellen können sich ergänzen. Dazu kommen Leitungen und Speicher. Die nächsten Seiten helfen dir, diese Teile sinnvoll zu verbinden.",
+            "en": "Lighting needs electrical energy, while warm rooms need suitable heating. Good insulation reduces energy escaping outdoors. An efficient lamp provides the required light with less input. This reduces demand before you consider new sources. Sunlight, wind and other sources can complement each other. Wires and storage also matter. The next pages help you connect these parts sensibly."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Wähle zwei Nutzungen im Jugendzentrum. Welche Energie wird gebraucht, und wann muss sie verfügbar sein?",
+            "en": "Choose two uses in the youth centre. What energy is needed, and when must it be available?"
+          }
+        }
+      ]
+    },
+    {
+      "key": "zeit",
+      "title": {
+        "de": "Energie muss auch zur richtigen Zeit da sein",
+        "en": "Energy must be available at the right time"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Warum reicht viel Sonnenstrom am Mittag nicht automatisch für den Abend? Entscheidend sind Menge und Zeitpunkt. Energie gibt an, wie viel übertragen wird. Leistung sagt, wie schnell das geschieht. Eine Anlage kann über den ganzen Tag genug Energie liefern und trotzdem gerade dann wenig Leistung haben, wenn viele Menschen Licht einschalten.",
+            "en": "Why does plenty of solar electricity at noon not automatically cover the evening? Both amount and timing matter. Energy tells us how much is transferred. Power tells us how quickly. A plant can supply enough energy over a whole day yet offer little power just when many people switch on their lights."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Eine Lampe wird gebraucht, wenn es dunkel ist. Manche anderen Aufgaben lassen sich verschieben, etwa das Laden eines Speichers. Zeichne daher einen Tag mit Morgen, Mittag und Abend. Trage jeweils Bedarf und Angebot ein. Was mittags übrig ist, kann gespeichert oder über das Netz andernorts genutzt werden. Für eine Lücke am Abend brauchst du einen vorher geladenen Speicher oder andere verfügbare Quellen. Ein großer Jahreswert allein beantwortet diese Frage nicht.",
+            "en": "Lighting is needed when it is dark. Other tasks can move in time, such as charging a store. Draw a day with morning, noon and evening. Mark demand and supply in each period. A midday surplus can be stored or sent through the grid elsewhere. An evening gap needs previously stored energy or other available sources. A large yearly total alone does not answer that question."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Wie würdest du einen Tagesplan skizzieren, der Energiemenge und Zeitpunkt der Bereitstellung getrennt sichtbar macht?",
+            "en": "How would you sketch a daily plan showing energy amount and timing of supply separately?"
+          }
+        }
+      ]
+    },
+    {
+      "key": "speicher",
+      "title": {
+        "de": "Speichern heißt meistens Energieformen wechseln",
+        "en": "Storage usually means changing energy form"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Was kann Energie bis zum Abend aufbewahren? Ein Akku speichert Energie überwiegend chemisch, ein hochgepumptes Wasserbecken als Lageenergie, ein gedämmter Wärmespeicher als innere Energie. Speicher unterscheiden sich deshalb nicht nur in ihrer Größe. Wichtig sind auch Lade- und Entladeleistung, Dauer, Verluste, Materialbedarf und die benötigte Energieform am Ende.",
+            "en": "What can keep energy available until the evening? A battery stores energy mainly chemically, pumped water stores gravitational potential energy and an insulated thermal store holds internal energy. Storage systems therefore differ in more than size. Charging and discharge power, duration, losses, materials and the required final energy form matter too."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Wie viel passt hinein? Das beschreibt die Speicherkapazität. Wie schnell kommt die Energie heraus? Das beschreibt die Entladeleistung. Ein großer Speicher kann also trotzdem zu wenig Leistung für mehrere Geräte gleichzeitig liefern. Beim Laden und Entladen wird außerdem Energie an die Umgebung abgegeben. Der Wirkungsgrad zeigt den nutzbaren Anteil der Zufuhr. Wähle den Speicher passend zur Aufgabe: Wärme für später muss nicht erst wieder zu Strom werden.",
+            "en": "How much fits inside? That is storage capacity. How quickly can energy come out? That is discharge power. A large store may still be unable to run several devices at once. Charging and discharging also transfer energy to the surroundings. Efficiency shows the useful share of input. Choose storage to suit the task: heat kept for later need not be converted back into electricity."
+          }
+        },
+        {
+          "kind": "table",
+          "head": [
+            {
+              "de": "Speicheridee",
+              "en": "Storage idea"
+            },
+            {
+              "de": "Gespeicherte Energieform",
+              "en": "Stored energy form"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "de": "Akku",
+                "en": "Battery"
+              },
+              {
+                "de": "chemisch",
+                "en": "chemical"
+              }
+            ],
+            [
+              {
+                "de": "Wasser in größerer Höhe",
+                "en": "Water at greater height"
+              },
+              {
+                "de": "Lageenergie",
+                "en": "gravitational potential"
+              }
+            ],
+            [
+              {
+                "de": "Gedämmter Wassertank",
+                "en": "Insulated water tank"
+              },
+              {
+                "de": "innere Energie",
+                "en": "internal energy"
+              }
+            ]
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Ein Speicher soll eine Lampe lange versorgen, ein anderer viele Lampen kurz. Warum brauchst du Angaben zu Kapazität und Leistung?",
+            "en": "One store should power a lamp for a long time, another many lamps briefly. Why do you need both capacity and power ratings?"
+          }
+        }
+      ]
+    },
+    {
+      "key": "waermepumpe",
+      "title": {
+        "de": "Mehr Heizenergie als elektrische Zufuhr?",
+        "en": "More heating energy than electrical input?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Wie kann eine Heizung mehr Wärme liefern als sie elektrisch aufnimmt? Eine Wärmepumpe überträgt Energie aus einer kühleren Umgebung in einen wärmeren Heizbereich und benötigt dafür Antriebsenergie. Im Modell kommen zu 1 kWh elektrischer Energie weitere 2 kWh aus der Umgebung. Die Heizung erhält 3 kWh. Das verletzt Energieerhaltung nicht: Die zweite Energiequelle wurde lediglich mitgezählt.",
+            "en": "How can heating deliver more heat than its electrical energy input? A heat pump transfers energy from cooler surroundings into a warmer heated space, using driving energy. In our model, 1 kWh of electrical input is joined by 2 kWh from the surroundings, providing 3 kWh of heating. This does not violate conservation of energy; the second energy source has simply been included."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Die zusätzliche Energie kommt aus Luft, Boden oder Wasser. Die Wärmepumpe muss sie in den wärmeren Raum übertragen und braucht dafür Antriebsenergie. Die Leistungszahl vergleicht Heizleistung mit elektrischer Antriebsleistung. Sie ist kein Wirkungsgrad über 100 Prozent. Ein größerer Temperaturunterschied macht die Aufgabe schwieriger. Gute Dämmung und geeignete Heizflächen helfen. Ein einzelner guter Messwert sagt aber noch nicht, wie viel elektrische Energie im ganzen Winter gebraucht wird.",
+            "en": "The extra energy comes from air, ground or water. The heat pump needs driving energy to transfer it into the warmer room. Its coefficient of performance compares heating power with electrical driving power. It is not an efficiency above 100 percent. A greater temperature difference makes the task harder. Good insulation and suitable heating surfaces help. One good measurement does not tell you the electrical energy needed over an entire winter."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Welche zusätzliche Energiequelle erklärt, dass die Wärmepumpe 3 kWh abgibt, obwohl sie nur 1 kWh elektrische Energie aufnimmt?",
+            "en": "Which additional energy source explains why the heat pump delivers 3 kWh while taking in only 1 kWh of electrical energy?"
+          }
+        }
+      ]
+    },
+    {
+      "key": "quartier",
+      "title": {
+        "de": "Ein guter Plan fragt nach mehreren Zielen",
+        "en": "A good plan asks about several goals"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Wie würdest du ein Jugendzentrum mit Energie versorgen? Für ein erfundenes Jugendzentrum könntest du Beleuchtung, Raumwärme und Gerätebedarf getrennt betrachten. Zuerst prüfst du, welche Nutzung notwendig ist und wo sich unnötige Energieübertragung vermeiden lässt. Danach vergleichst du passende Quellen und Speicher. Effizienz heißt, dieselbe gewünschte Leistung mit weniger Zufuhr zu erreichen; weniger oder andere Nutzung ist eine andere Strategie.",
+            "en": "How would you supply energy to a youth centre? For an imagined youth centre, consider lighting, space heating and device demand separately. First examine which uses are necessary and where unwanted energy transfers can be avoided. Then compare suitable sources and stores. Efficiency means providing the same desired service with less input; reducing or changing use is a different strategy."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Vielleicht kombinierst du Dämmung, Licht nur bei Bedarf und Sonnenstrom mit einem Speicher. Es gibt nicht die eine perfekte Lösung. Kosten, Platz, Geräusche und Materialbedarf können dagegen sprechen. Solche gegensätzlichen Ziele heißen Zielkonflikte. Begründe zwei Entscheidungen und nenne eine fehlende Information. Zum Beispiel: Wann sind Räume besetzt? Wie viel Dachfläche ist sonnig? Eine gute Papieridee zeigt ihren Nutzen und ihre Grenzen, ohne gleich einen Kauf zu verlangen.",
+            "en": "You might combine insulation, lighting when needed and solar electricity with storage. There is no single perfect answer. Cost, space, noise and material demand can count against an idea. Competing aims like these are trade-offs. Justify two choices and name one missing piece of information. For example, when are rooms occupied? How much roof area is sunny? A good paper design explains its benefits and limits without requiring a purchase."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Schlage zwei Energiesparideen für ein Jugendzentrum vor. Was verbessert jede Idee, und was könnte dagegen sprechen? Welche Information fehlt dir noch?",
+            "en": "Suggest two energy-saving ideas for a youth centre. What does each improve, and what might count against it? What information do you still need?"
+          }
+        },
+        {
+          "kind": "sources",
+          "items": [
+            {
+              "label": {
+                "de": "Hamburg: Bildungsplan Physik (2024)",
+                "en": "Hamburg: physics curriculum, energy and energy supply"
+              },
+              "url": "https://dokumente.hamburg.de/resource/blob/798534/4cf0047ad61effacd1ff7e6ad819fa41/physik-data.pdf"
+            },
+            {
+              "label": {
+                "de": "EIA: Wie elektrische Energie bereitgestellt wird",
+                "en": "EIA: how electricity is generated"
+              },
+              "url": "https://www.eia.gov/energyexplained/electricity/how-electricity-is-generated.php"
+            },
+            {
+              "label": {
+                "de": "US-Energieministerium: Pumpspeicher",
+                "en": "US Department of Energy: pumped storage"
+              },
+              "url": "https://www.energy.gov/cmei/water/pumped-storage-hydropower"
+            },
+            {
+              "label": {
+                "de": "Umweltbundesamt: Funktionsprinzip Wärmepumpe",
+                "en": "German Environment Agency: heat-pump principle"
+              },
+              "url": "https://www.umweltbundesamt.de/umwelttipps-fuer-den-alltag/umweltfreundliches-heizen-dank-effizienter"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "kind": "cloze",
+      "title": {
+        "de": "1. Lückentext",
+        "en": "1. Fill in the blanks"
+      },
+      "intro": {
+        "de": "Ergänze die fehlenden Fachwörter. Alle Begriffe findest du im Pfad.",
+        "en": "Complete the missing technical words. Every term appears in this path."
+      },
+      "text": {
+        "de": "Ein Viertel mit mehreren Gebäuden nennt man ___. Gegen unerwünschte Energieabgabe hilft gute ___. Energie pro Zeit heißt ___. Die maximal speicherbare Energiemenge beschreibt die ___. Wie schnell Energie herauskommt, beschreibt die ___. Den nutzbaren Anteil der Zufuhr zeigt der ___. Eine Wärmepumpe nutzt Energie aus der ___. Gegensätzliche Planungsziele heißen ___.",
+        "en": "Several buildings considered together form a ___. Good ___ reduces unwanted energy escape. Energy per time is ___. The maximum stored energy amount is the storage ___. How quickly energy can come out is discharge ___. The useful share of input is shown by ___. A heat pump uses energy from the ___. Competing planning aims are ___."
+      }
+    },
+    {
+      "kind": "compare",
+      "title": {
+        "de": "2. Vergleichen und erklären",
+        "en": "2. Compare and explain"
+      },
+      "intro": {
+        "de": "Erkläre deinen Vergleich in drei kurzen Sätzen.",
+        "en": "Explain your comparison in three short sentences."
+      },
+      "text": {
+        "de": "Vergleiche einen sonnigen Mittag mit einem dunklen Abend im Jugendzentrum. Warum reicht eine große Tagesenergiemenge nicht als Versorgungsplan? Erkläre eine mögliche Ergänzung.",
+        "en": "Compare a sunny midday and a dark evening at the youth centre. Why is a large daily energy total not a complete supply plan? Explain one possible addition."
+      }
+    },
+    {
+      "kind": "reflect",
+      "title": {
+        "de": "3. Deine Idee",
+        "en": "3. Your idea"
+      },
+      "intro": {
+        "de": "Beschreibe und begründe deine Idee in drei kurzen Sätzen.",
+        "en": "Describe and explain your idea in three short sentences."
+      },
+      "text": {
+        "de": "Entwirf eine Energieidee für ein erfundenes Jugendzentrum. Verbinde zwei Maßnahmen, berücksichtige den Zeitpunkt des Bedarfs und nenne einen Zielkonflikt. Keine reale Installation oder Kaufentscheidung nötig.",
+        "en": "Design an energy idea for an imagined youth centre. Connect two measures, consider the timing of demand and identify a trade-off. No real installation or purchasing decision is needed."
+      }
+    }
+  ]
+}

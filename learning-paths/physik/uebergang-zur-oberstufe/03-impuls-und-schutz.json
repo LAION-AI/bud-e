@@ -1,0 +1,222 @@
+{
+  "key": "impuls-und-schutz",
+  "title": {
+    "de": "Warum gibst du beim Fangen mit den Händen nach?",
+    "en": "Why do you move your hands back when catching?"
+  },
+  "summary": {
+    "de": "Verstehe Impuls, Zusammenstöße und die Idee hinter Polsterung, ohne Kraft mit Energie zu verwechseln.",
+    "en": "Understand momentum, collisions and cushioning without confusing force with energy."
+  },
+  "icon": "🎡",
+  "accent": "sky",
+  "minutes": 15,
+  "screens": [
+    {
+      "key": "impuls",
+      "title": {
+        "de": "Masse und Bewegung zusammen betrachten",
+        "en": "Consider mass and motion together"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Was ist schwerer anzuhalten: ein leerer oder ein voller Einkaufswagen bei gleichem Tempo? Die größere Masse macht einen Unterschied. Um Bewegung zu beschreiben, verwenden wir den Impuls.",
+            "en": "Which is harder to stop at the same speed: an empty or a full shopping trolley? The extra mass matters. Momentum helps us describe motion."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Der Impuls lautet p = m · v: Masse mal Geschwindigkeit. Er hat eine Richtung. Zwei gleich schwere Wagen mit gleichem Tempo können entgegengesetzte Impulse haben, wenn sie aufeinander zufahren. Impuls ist nicht dasselbe wie Kraft. Eine Kraft verändert den Impuls während ihrer Einwirkung. Je größer die Änderung, desto mehr müssen wir Kraft, Einwirkungszeit oder beides berücksichtigen.",
+            "en": "Momentum is p = m · v: mass multiplied by velocity. It has a direction. Two equally heavy trolleys travelling equally fast can have opposite momenta when moving towards each other. Momentum is not force. A force changes momentum while it acts. A larger change requires considering the force, its duration, or both."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Warum genügt das Tempo allein nicht, um die Schwierigkeit des Anhaltens zu vergleichen?",
+            "en": "Why is speed alone not enough to compare how hard things are to stop?"
+          }
+        }
+      ]
+    },
+    {
+      "key": "zeit",
+      "title": {
+        "de": "Dieselbe Änderung über längere Zeit",
+        "en": "The same change over a longer time"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Warum bewegt eine Torhüterin die Hände beim Fangen etwas mit? Der Ball wird nicht schlagartig gestoppt. Die Bewegung verteilt das Abbremsen auf eine längere Zeit.",
+            "en": "Why does a goalkeeper move their hands back while catching? The ball is not stopped instantaneously. Moving the hands spreads the slowdown over more time."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Bei gleicher Impulsänderung kann eine längere Abbremszeit die mittlere Kraft verkleinern. Der Zusammenhang heißt Kraftstoß: mittlere Kraft mal Einwirkungsdauer. Auch Verpackungsschaum und Verformungszonen nutzen diese Idee. Die tatsächliche Spitzenkraft und die Verteilung auf eine Fläche spielen ebenfalls eine Rolle. „Weich“ allein ist deshalb noch kein Beweis für guten Schutz.",
+            "en": "For the same momentum change, a longer stopping time can reduce average force. The relationship is called impulse: average force multiplied by duration. Packaging foam and crumple zones use this idea too. Peak forces and how force is spread over an area also matter. “Soft” alone therefore does not prove that something protects well."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Was soll eine Polsterung verändern: die nötige gesamte Impulsänderung oder die Zeit dafür?",
+            "en": "Should cushioning change the total required momentum change or the time available for it?"
+          }
+        }
+      ]
+    },
+    {
+      "key": "stoss",
+      "title": {
+        "de": "Beim Zusammenstoß wird Bewegung übertragen",
+        "en": "Collisions transfer momentum"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Wohin geht der Impuls, wenn ein Modellwagen einen anderen anstößt? Beide üben Kräfte aufeinander aus. Der eine kann langsamer, der andere schneller werden.",
+            "en": "Where does momentum go when one model trolley bumps another? They exert forces on one another. One can slow down as the other speeds up."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Betrachtest du beide Wagen zusammen und wirken von außen keine nennenswerten Kräfte während des kurzen Stoßes, bleibt ihr Gesamtimpuls erhalten. Die Richtungen müssen mitgezählt werden. Bewegungsenergie kann dabei in Verformung, Schall und innere Energie übergehen. Impulserhaltung bedeutet also nicht, dass auch die Bewegungsenergie immer gleich bleibt. Die gesamte Energie bleibt erhalten, wenn alle Formen und beteiligten Körper berücksichtigt sind.",
+            "en": "Considering both trolleys together, their total momentum is conserved if external forces are negligible during the short collision. Directions must be included. Kinetic energy can become deformation, sound and internal energy. Momentum conservation therefore does not mean kinetic energy always stays the same. Total energy is conserved when all forms and relevant objects are included."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Warum kann ein Stoß Impuls erhalten und trotzdem zwei Wagen sichtbar abbremsen?",
+            "en": "Why can a collision conserve momentum while visibly slowing both trolleys?"
+          }
+        }
+      ]
+    },
+    {
+      "key": "entwurf",
+      "title": {
+        "de": "Schutz braucht Platz zum Nachgeben",
+        "en": "Protection needs room to yield"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Wie würdest du ein empfindliches Messgerät verschicken? Eine harte Schachtel allein reicht nicht. Innen braucht das Gerät kontrolliert Platz zum Abbremsen, ohne gegen die Außenwand zu schlagen.",
+            "en": "How would you send a delicate measuring device? A hard box alone is not enough. Inside, it needs controlled room to slow down without striking the outer wall."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Dein Entwurf könnte Halt, nachgiebiges Material und ausreichend Abstand kombinieren. Zu dünnes Polster kann sofort vollständig zusammengedrückt sein. Zu viel lockerer Platz lässt den Gegenstand unkontrolliert beschleunigen. Begründe deshalb, wie die Gestaltung die Abbremszeit verlängert. Ein Helm hat ähnliche physikalische Ziele, muss aber zusätzlich passende technische Prüfungen erfüllen. Eine Verpackungsidee ersetzt keine geprüfte Schutzausrüstung.",
+            "en": "Your design could combine support, yielding material and sufficient clearance. Thin cushioning may compress completely at once. Too much loose space lets an object speed up uncontrollably. Explain how the design extends stopping time. A helmet has related physical goals but must also pass suitable technical tests. A packaging idea does not replace certified protective equipment."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Welche zwei gegensätzlichen Probleme entstehen bei zu wenig Polster und bei zu viel losem Spielraum?",
+            "en": "What opposite problems arise with too little cushioning and too much loose space?"
+          }
+        },
+        {
+          "kind": "sources",
+          "items": [
+            {
+              "label": {
+                "de": "Hamburg: Physik – Bildungsplan",
+                "en": "Hamburg: physics curriculum"
+              },
+              "url": "https://dokumente.hamburg.de/resource/blob/798534/4cf0047ad61effacd1ff7e6ad819fa41/physik-data.pdf"
+            },
+            {
+              "label": {
+                "de": "OpenStax / Rice University: Impuls und Kraftstoß",
+                "en": "OpenStax / Rice University: momentum and impulse"
+              },
+              "url": "https://openstax.org/books/physics/pages/8-1-linear-momentum-force-and-impulse"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "kind": "cloze",
+      "title": {
+        "de": "1. Die wichtigsten Begriffe",
+        "en": "1. The key ideas"
+      },
+      "intro": {
+        "de": "Ergänze die Wörter mithilfe des Pfads.",
+        "en": "Use the path to fill in the missing words."
+      },
+      "text": {
+        "de": "Masse mal Geschwindigkeit ergibt den ___. Er besitzt auch eine ___. Eine Kraft verändert den Impuls während ihrer ___. Kraft mal Zeit beschreibt den ___. Längeres Abbremsen kann die mittlere ___ verkleinern. Ohne nennenswerte äußere Kräfte gilt die ___. Beim Stoß entsteht oft eine ___. Energie kann dabei als innere ___ verteilt werden.",
+        "en": "Mass multiplied by velocity gives ___. It also has a ___. A force changes momentum during its ___. Force multiplied by time describes ___. Longer stopping can reduce the average ___. With negligible external forces, ___ applies. Collisions often cause ___. Energy can be distributed as internal ___."
+      }
+    },
+    {
+      "kind": "compare",
+      "title": {
+        "de": "2. Vergleichen und erklären",
+        "en": "2. Compare and explain"
+      },
+      "intro": {
+        "de": "Begründe deine Antwort in drei bis vier Sätzen.",
+        "en": "Explain your answer in three or four sentences."
+      },
+      "text": {
+        "de": "Vergleiche das Fangen mit steifen und mit nachgebenden Händen im vereinfachten Modell. Der Ball startet gleich schnell und wird jeweils gestoppt. Was bleibt gleich, was kann sich ändern?",
+        "en": "Compare catching with rigid and yielding hands in a simplified model. The same ball starts equally fast and stops in each case. What stays the same and what can change?"
+      }
+    },
+    {
+      "kind": "reflect",
+      "title": {
+        "de": "3. Deine Idee für den Alltag",
+        "en": "3. Your everyday idea"
+      },
+      "intro": {
+        "de": "Entwickle und begründe eine eigene Idee.",
+        "en": "Develop an idea and explain your reasoning."
+      },
+      "text": {
+        "de": "Entwirf auf Papier eine möglichst materialsparende Verpackung für ein empfindliches Gerät. Erkläre mithilfe von Impuls und Abbremszeit, warum deine Idee helfen könnte.",
+        "en": "Design a material-saving package for a delicate device on paper. Explain how momentum and stopping time support your idea."
+      }
+    }
+  ]
+}

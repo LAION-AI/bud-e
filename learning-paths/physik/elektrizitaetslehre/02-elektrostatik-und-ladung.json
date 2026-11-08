@@ -10,7 +10,7 @@
   },
   "icon": "⚡",
   "accent": "amber",
-  "minutes": 14,
+  "minutes": 12,
   "screens": [
     {
       "key": "haare",
@@ -29,8 +29,8 @@
         {
           "kind": "paragraph",
           "text": {
-            "de": "Die Gesamtladung bleibt erhalten; sie verteilt sich nur anders. Die Protonen wandern bei diesem Alltagsvorgang nicht von einem Material ins andere. Neutral bedeutet, dass positive und negative Ladungen sich insgesamt ausgleichen, nicht dass gar keine Ladungen vorhanden wären. Ein Atom oder Molekül mit Elektronenüberschuss oder Elektronenmangel heißt Ion. Ein ganzer Gegenstand kann ebenfalls geladen sein, ohne dass jedes seiner Atome zum Ion wird. Eine kurze Entladung kann Ladung ausgleichen und ein Knistern verursachen. Wir erklären das mit Bildern und Simulationen; starke Funken und Versuche nahe Elektronik oder brennbaren Stoffen gehören nicht dazu.",
-            "en": "Total charge is conserved; only its distribution changes. Protons do not travel from one material to the other in this everyday process. Neutral means positive and negative charges balance overall, not that charges are absent. An atom or molecule with excess or missing electrons is called an ion. A whole object can also be charged without every atom becoming an ion. A brief discharge can redistribute charge and cause crackling. We use pictures and simulations to explain this; strong sparks and experiments near electronics or flammable materials are excluded."
+            "de": "Die Gesamtladung bleibt gleich, sie verteilt sich nur neu. Protonen wandern beim Reiben nicht zwischen den Materialien. Neutral heißt: Positive und negative Ladungen gleichen sich aus. Ein geladenes Atom oder Molekül heißt Ion. Bei einem geladenen Gegenstand muss aber nicht jedes Atom ein Ion sein. Eine kurze Entladung kann das Knistern erklären. Wir nutzen Bilder und Simulationen, keine absichtlich erzeugten starken Funken.",
+            "en": "Total charge stays the same; it is redistributed. Protons do not move between the materials during rubbing. Neutral means positive and negative charges balance. A charged atom or molecule is called an ion. But not every atom in a charged object must be an ion. A brief discharge can explain the crackling. We use pictures and simulations, not deliberately created strong sparks."
           }
         },
         {
@@ -64,8 +64,8 @@
         {
           "kind": "paragraph",
           "text": {
-            "de": "Für einen fairen Kraftvergleich musst du den Abstand gleich halten. Bei gleichem Abstand und ansonsten gleichen Bedingungen können größere Ladungsbeträge stärkere elektrische Kräfte bewirken. Ein kleinerer Abstand kann die Wirkung ebenfalls verstärken. Aus stärkerem Ausschlag allein folgt deshalb nicht automatisch mehr Ladung. Auch Fadenlänge und Luftbewegung beeinflussen ein Ballonbild. Ein Elektron und ein Proton tragen gleich große, entgegengesetzte Elementarladungen; ihre sehr unterschiedlichen Massen ändern daran nichts. Bei gleichem Abstand ist die rein elektrische Abstoßung zweier Protonen genauso stark wie die zweier Elektronen. Masse und Ladung sind verschiedene Eigenschaften. In einer Simulation kannst du Ladungszeichen, Ladungsbetrag und Abstand getrennt betrachten, ohne Ballons immer stärker aufzuladen.",
-            "en": "A fair comparison of forces must keep distance unchanged. At the same distance and otherwise matching conditions, greater charge magnitudes can produce stronger electric forces. A smaller distance can also strengthen the interaction. Greater movement alone therefore does not automatically mean more charge. Thread length and air movement also affect a balloon demonstration. An electron and a proton carry equal elementary charge magnitudes with opposite signs; their very different masses do not change this. At the same separation, the purely electric repulsion between two protons is as strong as between two electrons. Mass and charge are different properties. A simulation lets you consider sign, magnitude and distance separately without continually increasing balloon charge."
+            "de": "Vergleiche die Kräfte bei gleichem Abstand. Größere Ladungsbeträge können dann stärkere Kräfte erzeugen. Auch ein kleinerer Abstand verstärkt die Wirkung. Ein größerer Ausschlag beweist deshalb nicht allein mehr Ladung. Luftbewegung und Fadenlänge können ebenfalls eine Rolle spielen. Proton und Elektron tragen gleich große Ladungsbeträge, obwohl ihre Massen sehr verschieden sind. Ladung und Masse sind unterschiedliche Eigenschaften.",
+            "en": "Compare forces at the same distance. Larger charge amounts can then produce stronger forces. A smaller distance also strengthens the effect. Greater movement alone therefore does not prove there is more charge. Air movement and thread length may also matter. A proton and an electron carry equal charge magnitudes despite their very different masses. Charge and mass are different properties."
           }
         },
         {
@@ -99,8 +99,8 @@
         {
           "kind": "paragraph",
           "text": {
-            "de": "Beim negativen Ballon liegt der positive Ladungsanteil im Modell etwas näher am Ballon als der negative. Die nähere Anziehung ist stärker als die fernere Abstoßung. Dadurch kann insgesamt eine anziehende Kraft entstehen. Die ganze Wand wird also nicht pauschal positiv geladen. In einem Leiter können sich bewegliche Elektronen weiter umverteilen; dafür verwendet man den Begriff Influenz. Die mikroskopischen Vorgänge unterscheiden sich von denen im Isolator. Für beide ist wichtig: Gesamtladung und räumliche Verteilung sind nicht dasselbe. Anziehung allein beweist deshalb nicht, dass zwei Körper insgesamt entgegengesetzte Ladungen tragen.",
-            "en": "Beside a negative balloon, the positive contribution in this model is slightly closer than the negative contribution. The nearer attraction is stronger than the more distant repulsion, producing a net attractive force. The whole wall has not simply become positive. In a conductor, mobile electrons can redistribute farther; this is called electrostatic induction. The microscopic process differs from that in an insulator. In both cases, total charge and spatial distribution must be distinguished. Attraction alone therefore does not prove that two objects have opposite total charges."
+            "de": "Beim negativen Ballon liegt der positive Ladungsanteil etwas näher als der negative. Die nähere Anziehung überwiegt die fernere Abstoßung. Die ganze Wand wird dabei nicht positiv. In einem Leiter können sich Elektronen weiter umverteilen; das heißt Influenz. Im Isolator ist ihre Verschiebung kleiner. Merke dir: Ein Körper kann insgesamt neutral bleiben und trotzdem auf einer Seite anders auf Ladung reagieren als auf der anderen.",
+            "en": "Beside a negative balloon, the positive charge contribution is slightly closer than the negative one. The nearer attraction outweighs the farther repulsion. The whole wall does not become positive. In a conductor, electrons can redistribute farther; this is called electrostatic induction. In an insulator, their shift is smaller. An object can remain neutral overall while its two sides respond differently to a nearby charge."
           }
         },
         {
@@ -134,8 +134,8 @@
         {
           "kind": "paragraph",
           "text": {
-            "de": "Im elektrischen Feld können sich viele dieser Moleküle bevorzugt ausrichten. Der zum Stab passende entgegengesetzte Ladungsanteil liegt dann näher und wird stärker angezogen. So kann der Strahl zum Stab abgelenkt werden, ohne dass jedes Molekül insgesamt geladen wird. Auch hier unterscheidest du Gesamtladung, Verteilung und Abstand. Das erklärt, warum sowohl ein positiv als auch ein negativ geladener Stab eine Anziehung bewirken kann. Für diesen Pfad genügt ein Modellbild: Wasser gehört nicht an Stromquellen oder Messgeräte. Die Erklärung ist keine Einladung, elektrische Geräte am Wasserhahn zu verwenden.",
-            "en": "In an electric field, many of these molecules can become preferentially aligned. The contribution opposite in sign to the rod is then closer and more strongly attracted. The stream can bend towards the rod without every molecule gaining an overall charge. Again distinguish total charge, distribution and distance. This explains why either a positively or negatively charged rod can cause attraction. A model drawing is sufficient here: water does not belong near electrical sources or meters. This explanation is not an invitation to use electrical devices at a tap."
+            "de": "Nahe am geladenen Stab können sich viele Wassermoleküle ausrichten. Die entgegengesetzt geladene Seite liegt dann näher am Stab. Ihre Anziehung überwiegt. Deshalb kann sich der Wasserstrahl zum Stab neigen. Das Molekül bleibt insgesamt neutral. Auch ein Stab mit anderem Ladungszeichen kann anziehen: Die Moleküle richten sich andersherum aus. Wir erklären nur das Bild. Wasser gehört nicht neben Stromquellen oder Messgeräte.",
+            "en": "Near a charged rod, many water molecules can align. The oppositely charged side is then closer to the rod, so its attraction wins. The water stream can therefore bend towards the rod. Each molecule remains neutral overall. A rod with the other charge sign can attract too: the molecules align the other way round. We only explain the picture. Keep water away from electrical sources and meters."
           }
         },
         {
@@ -191,12 +191,12 @@
     {
       "kind": "compare",
       "title": {
-        "de": "2. Vergleichen und erklären (AB II)",
-        "en": "2. Compare and explain (level II)"
+        "de": "2. Vergleichen und erklären",
+        "en": "2. Compare and explain"
       },
       "intro": {
-        "de": "Antworte in drei kurzen Sätzen und begründe.",
-        "en": "Answer in three short sentences and give reasons."
+        "de": "Erkläre deinen Vergleich in drei kurzen Sätzen.",
+        "en": "Explain your comparison in three short sentences."
       },
       "text": {
         "de": "Vergleiche zwei negativ geladene Ballons mit einem negativen Ballon an einer neutralen Wand. Warum sind Abstoßung und Anziehung hier kein Widerspruch?",
@@ -206,12 +206,12 @@
     {
       "kind": "reflect",
       "title": {
-        "de": "3. Deine Entscheidung (AB III)",
-        "en": "3. Your decision (level III)"
+        "de": "3. Deine Idee",
+        "en": "3. Your idea"
       },
       "intro": {
-        "de": "Entwickle und begründe eine eigene Idee in drei kurzen Sätzen.",
-        "en": "Develop and justify your own idea in three short sentences."
+        "de": "Beschreibe und begründe deine Idee in drei kurzen Sätzen.",
+        "en": "Describe and explain your idea in three short sentences."
       },
       "text": {
         "de": "Entwirf zwei Bilder für eine Erklärung der Wasserstrahlablenkung. Entscheide, welche Ladungszeichen du einzeichnest, ohne das Wasser fälschlich insgesamt aufzuladen.",

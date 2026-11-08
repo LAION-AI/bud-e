@@ -22,27 +22,27 @@
         {
           "kind": "lead",
           "text": {
-            "de": "Ein ferner Lichtpunkt kann viele Fragen beantworten, obwohl kein Raumschiff dort war. Seine scheinbare Helligkeit hängt nicht nur von der eigenen Strahlungsleistung ab, sondern auch von Entfernung und dazwischenliegendem Material. Ein schwächerer Punkt muss deshalb kein kleinerer oder kühlerer Stern sein. Ein Spektrum liefert zusätzliche Hinweise: Die Verteilung der Strahlung hängt mit Temperatur zusammen, ausgewählte Linien können auf Stoffe und Zustände hinweisen. Erst verschiedene Beobachtungen gemeinsam machen eine überzeugende Deutung möglich. Ein schönes Farbbild allein ist noch keine vollständige physikalische Beschreibung. Besonders bei Falschfarben muss die Zuordnung zwischen Farbe und Messsignal erklärt werden.",
-            "en": "A distant point of light can answer questions without a spacecraft visiting. Apparent brightness depends on intrinsic radiation, distance and intervening material, so a fainter point need not be a smaller or cooler star. A spectrum adds clues: radiation distribution relates to temperature, while lines can indicate materials and states. Combining observations supports a convincing interpretation. An attractive colour image alone is not a full physical description. False-colour images especially need an explanation linking displayed colour with measured signals rather than implying a human observer would see exactly those colours."
+            "de": "Warum verrät ein scharfer Lichtpunkt manchmal mehr als ein riesig vergrößertes Bild? Ein ferner Lichtpunkt kann viele Fragen beantworten, obwohl kein Raumschiff dort war. Seine scheinbare Helligkeit hängt nicht nur von der eigenen Strahlungsleistung ab, sondern auch von Entfernung und dazwischenliegendem Material. Ein schwächerer Punkt muss deshalb kein kleinerer oder kühlerer Stern sein. Ein Spektrum liefert zusätzliche Hinweise: Die Verteilung der Strahlung hängt mit Temperatur zusammen, ausgewählte Linien können auf Stoffe und Zustände hinweisen. Erst verschiedene Beobachtungen gemeinsam machen eine überzeugende Deutung möglich.",
+            "en": "Why can a sharp point of light reveal more than a hugely enlarged image? A distant point of light can answer questions without a spacecraft visiting. Apparent brightness depends on intrinsic radiation, distance and intervening material, so a fainter point need not be a smaller or cooler star. A spectrum adds clues: radiation distribution relates to temperature, while lines can indicate materials and states. Combining observations supports a convincing interpretation. An attractive colour image alone is not a full physical description."
           }
         },
         {
           "kind": "paragraph",
           "text": {
-            "de": "Teleskope sammeln Licht und trennen möglichst feine Richtungsunterschiede. Vergrößerung und Auflösung sind verschieden: Ein unscharfes Bild größer zu zeigen erzeugt keine neuen Einzelheiten. Beugung begrenzt, was eine gegebene Öffnung bei einer bestimmten Wellenlänge unterscheiden kann. Deshalb helfen geeignete größere Öffnungen oder abgestimmte Verbünde, nicht bloß längere digitale Vergrößerung. Verschiedene Instrumente untersuchen sichtbares Licht, Radio-, Infrarot- oder Röntgenbereiche. Manche Beobachtungen brauchen den Weltraum, weil die Erdatmosphäre bestimmte Bereiche stark beeinflusst. Die Wahl des Instruments folgt somit der Frage. Für deine eigene Deutung reicht es, ein Bild mit Spektrum und Messbereich zu verbinden. Sonnenbeobachtung und der Blick durch unbekannte optische Geräte sind ausdrücklich keine Aufgabe; bereitgestellte Himmelsdaten liefern sichere Zugänge zu derselben Neugier.",
-            "en": "Telescopes collect light and separate small directional differences. Magnification differs from resolution: enlarging blur creates no new detail. Diffraction limits what a given aperture can distinguish at a particular wavelength. Suitable larger apertures or coordinated arrays help, not merely more digital zoom. Instruments investigate visible, radio, infrared or X-ray ranges. Some observations require space because Earth's atmosphere strongly affects particular ranges. Instrument choice follows the question. For interpretation, link an image with its spectrum and measurement range. Solar viewing and looking through unfamiliar optical devices are expressly excluded; supplied sky data provide a safe route to the same curiosity."
+            "de": "Ein Teleskop sammelt Strahlung und unterscheidet nahe Richtungen. Auflösung bedeutet, benachbarte Einzelheiten noch getrennt erkennen zu können; bloßes Vergrößern schafft keine neuen Details. Beugung setzt eine Grenze, die von Öffnung und Wellenlänge abhängt. Größere Öffnungen können feinere Strukturen trennen. Radio-, Infrarot- und Röntgeninstrumente zeigen unterschiedliche Vorgänge. Manche brauchen den Weltraum, weil die Atmosphäre ihren Messbereich stark abschirmt. Falschfarben ordnen unsichtbaren Messwerten sichtbare Farben zu. Eine Legende macht klar, was das Bild tatsächlich zeigt.",
+            "en": "A telescope collects radiation and distinguishes nearby directions. Resolution means separating neighbouring details; enlargement alone creates no new detail. Diffraction sets a limit depending on aperture and wavelength. Larger apertures can distinguish finer structures. Radio, infrared and X-ray instruments reveal different processes. Some require space because the atmosphere blocks their measurement range. False-colour images assign visible colours to invisible measurements. A legend explains what the image actually represents."
           }
         },
         {
           "kind": "callout",
           "tone": "try",
           "title": {
-            "de": "Weiterdenken",
-            "en": "Think it through"
+            "de": "Denkstopp",
+            "en": "Pause and think"
           },
           "text": {
-            "de": "Du erhältst zwei gleich große Sternbilder: eines wurde nur digital vergrößert, eines mit besserer Auflösung aufgenommen. Welche Beobachtung würde echte zusätzliche Information zeigen, und welche Quellenangabe fehlt einem bloßen Farbbild?",
-            "en": "You receive equally large star images: one digitally enlarged, one recorded with better resolution. What would reveal genuinely added information, and what source detail is missing from colour alone?"
+            "de": "Welche zwei Angaben brauchst du zusätzlich zu einem bunten Weltraumbild, um seine Farben und Details richtig zu deuten?",
+            "en": "Which two details do you need alongside a colourful space image to interpret its colours and structures correctly?"
           }
         }
       ]
@@ -57,27 +57,33 @@
         {
           "kind": "lead",
           "text": {
-            "de": "Sterne entstehen in geeigneten Gas- und Staubregionen, wenn sich Materie unter Gravitation verdichtet. Beim Zusammenziehen wird Energie umgesetzt und das entstehende Objekt erwärmt sich. Unter passenden Bedingungen beginnen im Inneren Fusionsprozesse, bei denen leichte Kerne in stärker gebundene Zusammensetzungen übergehen und Energie freisetzen. Das ist kein chemisches Verbrennen mit Sauerstoff wie bei Holz. Die Energieübertragung im Stern und der Druck seiner Materie helfen, dem gravitativen Zusammenziehen entgegenzuwirken. Ein länger bestehender Stern kann so ein annäherndes Gleichgewicht besitzen, obwohl mikroskopisch und im Energietransport ständig etwas geschieht. Gleichgewicht bedeutet hier weder völlige Ruhe noch einen unveränderlichen Stoffvorrat.",
-            "en": "Stars form in suitable gas and dust regions when gravity concentrates matter. Contraction converts energy and heats the developing object. Suitable inner conditions allow fusion, combining light nuclei into more tightly bound arrangements and releasing energy. This is not chemical combustion using oxygen like burning wood. Energy transfer and pressure help oppose gravitational contraction. A long-lived star can maintain approximate balance while microscopic processes and energy transport continue. Equilibrium means neither complete inactivity nor an unchanged supply of material. Understanding the energy source matters more than interpreting the star as a gigantic flame."
+            "de": "Warum lebt ein Stern mit mehr Brennstoff nicht unbedingt länger? Sterne entstehen in geeigneten Gas- und Staubregionen, wenn sich Materie unter Gravitation verdichtet. Beim Zusammenziehen wird Energie umgesetzt und das entstehende Objekt erwärmt sich. Unter passenden Bedingungen beginnen im Inneren Fusionsprozesse, bei denen leichte Kerne in stärker gebundene Zusammensetzungen übergehen und Energie freisetzen. Das ist kein chemisches Verbrennen mit Sauerstoff wie bei Holz. Die Energieübertragung im Stern und der Druck seiner Materie helfen, dem gravitativen Zusammenziehen entgegenzuwirken.",
+            "en": "Why does a star with more fuel not necessarily live longer? Stars form in suitable gas and dust regions when gravity concentrates matter. Contraction converts energy and heats the developing object. Suitable inner conditions allow fusion, combining light nuclei into more tightly bound arrangements and releasing energy. This is not chemical combustion using oxygen like burning wood. Energy transfer and pressure help oppose gravitational contraction. A long-lived star can maintain approximate balance while microscopic processes and energy transport continue."
           }
         },
         {
-          "kind": "paragraph",
-          "text": {
-            "de": "Die Anfangsmasse prägt Entwicklung und Lebensdauer. Ein massereicher Stern kann seinen nutzbaren Vorrat besonders rasch umsetzen und trotz größerer Stoffmenge kürzer leben. Die Sonne und wesentlich massereichere Sterne enden daher nicht einfach gleich. Ein sonnenähnlicher Stern kann nach ausgedehnten späteren Phasen äußere Schichten abgeben und einen weißen Zwerg zurücklassen. Bei bestimmten massereichen Entwicklungen können Supernovae und kompakte Reste wie Neutronensterne oder Schwarze Löcher entstehen. Nicht jeder Stern wird zum Schwarzen Loch. Ausgestoßenes Material bereichert spätere Gaswolken; unsere Stoffwelt hat dadurch eine kosmische Vorgeschichte. Eine Darstellung sollte verschiedene mögliche Wege zeigen statt einer einzigen universellen Lebenslinie. Beobachtete Sterne verschiedener Zustände ergänzen dabei Entwicklungsmodelle, weil wir nicht den ganzen Lebenslauf eines einzelnen Sterns in menschlicher Zeit filmen können.",
-            "en": "Initial mass shapes evolution and lifetime. A massive star can process usable fuel especially rapidly and live less long despite containing more material. The Sun and far more massive stars do not simply share one ending. A Sun-like star can shed outer layers and leave a white dwarf; some massive developments produce supernovae and compact remnants such as neutron stars or black holes. Not every star becomes a black hole. Ejected material enriches later clouds, giving our materials a cosmic history. A diagram should show possible branches rather than one universal life line. Observations of stars in different states complement models because one entire stellar lifetime cannot be filmed on human timescales."
-          }
+          "kind": "list",
+          "items": [
+            {
+              "de": "Die Anfangsmasse bestimmt wesentlich, wie rasch ein Stern seinen Brennstoff umsetzt. Massereiche Sterne sind oft besonders leuchtkräftig und kurzlebig. Ein sonnenähnlicher Stern wird später zum Roten Riesen, gibt äußere Schichten ab und hinterlässt einen Weißen Zwerg: einen heißen, dichten Rest ohne dauernde Kernfusion.",
+              "en": "Initial mass strongly affects how rapidly a star processes fuel. Massive stars are often especially luminous and short-lived. A Sun-like star later becomes a red giant, sheds outer layers and leaves a white dwarf: a hot dense remnant without sustained nuclear fusion."
+            },
+            {
+              "de": "Massereichere Sterne können als Supernova enden und Neutronensterne oder Schwarze Löcher hinterlassen. Nicht jeder Stern folgt demselben Weg. Diagramme von Leuchtkraft und Oberflächentemperatur helfen, beobachtete Sterne verschiedenen Entwicklungszuständen zuzuordnen.",
+              "en": "More massive stars can end in supernovae, leaving neutron stars or black holes. Not every star follows the same route. Diagrams of luminosity against surface temperature help assign observed stars to different evolutionary stages."
+            }
+          ]
         },
         {
           "kind": "callout",
           "tone": "try",
           "title": {
-            "de": "Weiterdenken",
-            "en": "Think it through"
+            "de": "Denkstopp",
+            "en": "Pause and think"
           },
           "text": {
-            "de": "Gestalte einen verzweigten Sternlebensweg. Welche Rolle spielt die Anfangsmasse, und warum wäre „mehr Brennstoff bedeutet immer längeres Leben“ eine irreführende Schlussfolgerung? Unterscheide Beobachtung und Entwicklungsmodell.",
-            "en": "Design a branching stellar life story. How does initial mass matter, and why is “more fuel always means longer life” misleading? Distinguish observations from evolutionary modelling."
+            "de": "Zeichne zwei verzweigte Sternlebenswege. Warum wäre eine einzige Linie „Stern → Schwarzes Loch“ irreführend?",
+            "en": "Draw two branching stellar life stories. Why would one line reading “star → black hole” mislead?"
           }
         }
       ]
@@ -92,27 +98,27 @@
         {
           "kind": "lead",
           "text": {
-            "de": "Ein Planet um einen fremden Stern ist oft nicht als klar getrennte kleine Scheibe sichtbar. Ein Transit kann sich als wiederkehrende Abschwächung des Sternlichts zeigen, wenn der Planet aus unserer Blickrichtung vorbeizieht. Auch die gemeinsame Bewegung von Stern und Planet um ihren Schwerpunkt kann sich in Spektren bemerkbar machen. Beim Radialgeschwindigkeitsverfahren werden solche regelmäßigen Verschiebungen untersucht. Jede Methode besitzt Auswahlwirkungen: Nicht jede Bahn zeigt einen Transit, und andere Ursachen können Messsignale beeinflussen. Ein starker Hinweis wird deshalb durch weitere Beobachtungen geprüft. Der scheinbar einfache Lichtpunkt kann Hinweise auf einen Begleiter enthalten, ohne eine direkte Fotografie seiner Oberfläche zu liefern.",
-            "en": "A planet around another star often cannot be seen as a separate little disc. A transit can appear as repeated dimming when it passes in front from our viewpoint. Shared motion of star and planet around their centre of mass can also shift spectral features, studied through radial-velocity measurements. Each method has selection effects: not every orbit transits, and other causes can affect signals. Strong clues are checked through further observations. A simple-looking light point may reveal a companion without directly photographing its surface."
+            "de": "Wie entdeckt man einen Planeten, den man gar nicht direkt sehen kann? Ein Planet um einen fremden Stern ist oft nicht als klar getrennte kleine Scheibe sichtbar. Ein Transit kann sich als wiederkehrende Abschwächung des Sternlichts zeigen, wenn der Planet aus unserer Blickrichtung vorbeizieht. Auch die gemeinsame Bewegung von Stern und Planet um ihren Schwerpunkt kann sich in Spektren bemerkbar machen. Beim Radialgeschwindigkeitsverfahren werden solche regelmäßigen Verschiebungen untersucht. Jede Methode besitzt Auswahlwirkungen: Nicht jede Bahn zeigt einen Transit, und andere Ursachen können Messsignale beeinflussen.",
+            "en": "How can you discover a planet you cannot see directly? A planet around another star often cannot be seen as a separate little disc. A transit can appear as repeated dimming when it passes in front from our viewpoint. Shared motion of star and planet around their centre of mass can also shift spectral features, studied through radial-velocity measurements. Each method has selection effects: not every orbit transits, and other causes can affect signals. Strong clues are checked through further observations."
           }
         },
         {
           "kind": "paragraph",
           "text": {
-            "de": "Die klassische habitable Zone beschreibt einen Bereich, in dem unter geeigneten Bedingungen flüssiges Wasser an einer Planetenoberfläche möglich sein könnte. Das ist weder ein Wasserfund noch ein Lebensnachweis. Atmosphäre, Albedo, Treibhauseffekt, Rotation und Entwicklung des Sterns beeinflussen das Klima zusätzlich. Ein passender Abstand allein legt keine angenehme Oberfläche fest. Auch eine mögliche atmosphärische Spektralsignatur braucht sorgfältige Auswertung und alternative Erklärungen. Die interessante Frage ist daher nicht nur „wie erdähnlich sieht das Bild aus?“, sondern „welche Eigenschaft wurde tatsächlich gemessen?“. Du könntest eine Entdeckungskarte mit drei getrennten Feldern gestalten: beobachtet, aus einem Modell erschlossen und noch unbekannt. Diese Trennung macht eine ferne Welt nicht weniger spannend. Sie zeigt, an welcher Stelle neue Beobachtungen wirklich etwas verändern würden und welche Hoffnungen noch keine Messdaten sind.",
-            "en": "The classical habitable zone marks where surface liquid water might be possible under suitable conditions. It is neither a water detection nor proof of life. Atmosphere, albedo, greenhouse effects, rotation and stellar evolution also influence climate. Distance alone does not determine a pleasant surface. Possible atmospheric signatures likewise need careful interpretation and alternative explanations. Ask not simply how Earth-like an illustration looks but what was actually measured. A discovery card could separate observed, model-inferred and unknown properties. This makes a distant world no less exciting; it shows which new observations would change understanding and which hopes remain unsupported by measurements."
+            "de": "Die habitable Zone bezeichnet Abstände, bei denen unter passenden Bedingungen flüssiges Oberflächenwasser möglich wäre. Sie ist kein Lebensnachweis. Atmosphäre und Albedo, der zurückgeworfene Strahlungsanteil, beeinflussen die Temperatur. Strahlungsleistung verteilt sich mit wachsendem Abstand auf größere Flächen: Die Einstrahlung fällt wie 1/r². Ein Planet strahlt selbst Energie ab; im idealisierten Temperaturmodell wächst diese Abstrahlung pro Fläche wie T⁴. Gleichgewicht bedeutet ausgeglichene Energieflüsse, nicht automatisch angenehmes Klima. Gasplaneten und Gesteinsplaneten können daher im gleichen Abstandsbereich völlig verschiedene Umgebungen bieten.",
+            "en": "The habitable zone describes distances where surface liquid water might exist under suitable conditions. It is not evidence of life. Atmosphere and albedo, the reflected fraction of radiation, affect temperature. Radiation spreads over larger areas with distance: incoming flux falls as 1/r². A planet also emits energy; in an ideal temperature model, emission per area grows as T⁴. Equilibrium means balanced energy flows, not automatically comfortable climate. Gas and rocky planets can therefore have very different environments within the same distance range."
           }
         },
         {
           "kind": "callout",
           "tone": "try",
           "title": {
-            "de": "Weiterdenken",
-            "en": "Think it through"
+            "de": "Denkstopp",
+            "en": "Pause and think"
           },
           "text": {
-            "de": "Entwirf eine sachliche Entdeckungsschlagzeile zu einem Planeten in einer habitablen Zone. Welche Formulierung bewahrt die spannende Möglichkeit, ohne Wasser oder Leben als bereits gefunden auszugeben?",
-            "en": "Write a factual discovery headline about a planet in a habitable zone. How would you preserve the exciting possibility without presenting water or life as already detected?"
+            "de": "Formuliere eine Entdeckungsschlagzeile über einen Planeten in der habitablen Zone. Welche wichtige Unbekannte sollte sie offenlassen?",
+            "en": "Write a discovery headline about a habitable-zone planet. What important unknown should it leave open?"
           }
         }
       ]
@@ -120,34 +126,34 @@
     {
       "key": "kosmos",
       "title": {
-        "de": "Altes Licht zeigt eine Geschichte, keinen Mittelpunkt",
-        "en": "Old light reveals a history, not a centre"
+        "de": "Dein Himmel verändert sich",
+        "en": "Your sky changes"
       },
       "blocks": [
         {
           "kind": "lead",
           "text": {
-            "de": "Je länger Licht unterwegs war, desto weiter zurück liegende Zustände können wir beobachten. Ein Blick ins All ist daher zugleich ein Blick in unterschiedliche Vergangenheiten. Für sehr große Skalen beschreibt das kosmologische Modell einen sich entwickelnden Raum. Die kosmologische Rotverschiebung wird dabei mit der Ausdehnung des Raums während der Lichtausbreitung verbunden. Sie ist nicht einfach derselbe Vorgang wie der Schall-Dopplereffekt eines vorbeifahrenden Fahrzeugs. Auch Bewegungs- und Gravitationseinflüsse können Lichtfrequenzen verändern; deshalb muss der Zusammenhang einer Beobachtung berücksichtigt werden. Ein roter Lichtfleck allein beweist weder eine bestimmte Entfernung noch eine bestimmte kosmische Geschichte.",
-            "en": "Longer-travelling light lets us observe earlier states, so looking into space means looking into different pasts. On very large scales, cosmological models describe evolving space. Cosmological redshift is related to expansion during light propagation, not simply the sound Doppler effect of a passing vehicle. Motion and gravity can also change light frequency, making context essential. A red-looking patch alone proves neither a particular distance nor a particular cosmic history. Spectral patterns and independent observations are needed to establish what the shift means."
+            "de": "Warum siehst du im Winter andere Sternbilder als im Sommer? Die Erde dreht sich und umrundet die Sonne. Durch ihre tägliche Drehung scheinen Sterne über den Himmel zu wandern. Durch den jährlichen Umlauf zeigt die Nachtseite in verschiedene Richtungen: Andere Sterne stehen abends hoch, während manche nahe der Sonne am hellen Tageshimmel verborgen bleiben. Für eine Sternkarte brauchst du deshalb Ort, Datum und Uhrzeit. Ein Sternbild ist ein Muster aus unserer Blickrichtung; seine Sterne müssen räumlich nicht zusammengehören.",
+            "en": "Why do you see different constellations in winter and summer? Earth rotates and orbits the Sun. Daily rotation makes stars appear to move across the sky. The yearly orbit points the night side in different directions: different stars are high in the evening, while some remain hidden near the Sun in the bright daytime sky. A star chart therefore needs location, date and time. A constellation is a pattern from our viewpoint; its stars need not be neighbours in space."
           }
         },
         {
           "kind": "paragraph",
           "text": {
-            "de": "Die Expansion ist nicht die Explosion aus einem ausgezeichneten Mittelpunkt in einen schon vorhandenen leeren Außenraum. Das Modell beschreibt großräumige Beziehungen; gebundene Systeme wie Atome oder ein Planetensystem müssen nicht im selben Sinn mitwachsen. Verschiedene Belege, darunter Hintergrundstrahlung und die Entwicklung großer Strukturen, stützen eine gemeinsame kosmische Geschichte. Dunkle Materie bezeichnet im Standardmodell einen zusätzlich angenommenen Materieanteil zur Erklärung gravitativer Beobachtungen. Dunkle Energie benennt einen Modellbeitrag zur beschleunigten kosmischen Expansion. Das sind unterschiedliche offene Fragen, keine Synonyme für unbekannte Magie. Eine gute Zeitleiste trennt Beobachtungen, gut gestützte Zusammenhänge und aktuelle Fragen. Sie muss nicht so tun, als sei jede Einzelheit abgeschlossen, um wissenschaftlich stark zu sein. Für deine eigene Kosmosgeschichte könntest du eine einzige Lichtmessung mit einer zweiten unabhängigen Beobachtung verbinden und markieren, welcher Schluss erst aus ihrem Zusammenspiel entsteht. Neugier und Zurückhaltung gehören hier zusammen.",
-            "en": "Expansion is not an explosion from a privileged centre into pre-existing empty surroundings. The model concerns large-scale relationships; bound systems such as atoms or planetary systems need not expand in the same way. Evidence including background radiation and large-structure evolution supports a shared cosmic history. In the standard model, dark matter is additional matter inferred to explain gravitational observations. Dark energy names a model contribution associated with accelerated cosmic expansion. These are different open questions, not interchangeable words for magic. A good timeline separates observations, supported relationships and open questions. Science need not have every detail completed to be strong. Link one light measurement with a second independent observation and identify which conclusion requires both. Curiosity and restraint reinforce one another here."
+            "de": "Auch Mond und Planeten verändern ihre Position vor dem Sternhintergrund. Eine scheinbare Rückwärtsbewegung eines Planeten entsteht durch die wechselnde Perspektive unserer eigenen Bahn, nicht durch plötzliches Umkehren seines Umlaufs. Die Mondphasen entstehen durch den wechselnden Blick auf seine sonnenbeleuchtete Hälfte; der Erdschatten ist nur bei einer Mondfinsternis beteiligt. Mit einer Himmelsimulation kannst du diese Bewegungen gezielt vergleichen und zwischen täglicher Drehung, jährlichem Umlauf und eigener Bewegung der Himmelskörper unterscheiden.",
+            "en": "The Moon and planets also change position against the stars. A planet’s apparent backward motion results from changing perspective as Earth orbits, not a sudden reversal of its own orbit. Moon phases come from our changing view of its sunlit half; Earth’s shadow matters only during a lunar eclipse. A sky simulation lets you compare these motions and distinguish daily rotation, yearly orbit and the objects’ own movements."
           }
         },
         {
           "kind": "callout",
           "tone": "try",
           "title": {
-            "de": "Weiterdenken",
-            "en": "Think it through"
+            "de": "Denkstopp",
+            "en": "Pause and think"
           },
           "text": {
-            "de": "Gestalte eine Kosmosgrafik ohne explodierenden Mittelpunkt. Zeige, was eine Rotverschiebung im Modell aussagt, und nenne eine zusätzliche Beobachtung. Warum wäre eine bloße Farbdarstellung kein ausreichender Beleg?",
-            "en": "Design a cosmic graphic without an exploding centre. Show what redshift means in the model and add another observation. Why is a colour display alone insufficient evidence?"
+            "de": "Vergleiche in einer Himmelsimulation denselben Ort am selben Abendzeitpunkt in verschiedenen Monaten. Welche Änderung erklärt der Erdumlauf?",
+            "en": "Compare the same location and evening time in a sky simulation across several months. Which change does Earth’s orbit explain?"
           }
         },
         {
@@ -169,10 +175,10 @@
             },
             {
               "label": {
-                "de": "NASA: Geschichte des Kosmos",
-                "en": "NASA: cosmic history"
+                "de": "NASA: Mondphasen",
+                "en": "NASA: Moon phases"
               },
-              "url": "https://science.nasa.gov/universe/overview/"
+              "url": "https://science.nasa.gov/moon/moon-phases/"
             }
           ]
         }
@@ -191,8 +197,8 @@
         "en": "Complete eight technical terms from the reading."
       },
       "text": {
-        "de": "Ein Teleskop sammelt Licht und verbessert die ___. Die Strahlungsverteilung kann auf die ___ hinweisen. Ein Stern wird durch geeignete ___ mit Energie versorgt. Sein Entwicklungsweg hängt stark von der ___ beim Entstehen ab. Das Vorbeiziehen eines Planeten kann einen ___ erzeugen. Mögliches Oberflächenwasser beschreibt die klassische habitable ___. Großräumige Ausdehnung wird mit kosmologischer ___ verbunden. Verschiedene Belege zusammen stützen eine kosmische ___.",
-        "en": "A telescope gathers light and improves ___. Radiation distribution can indicate ___. Suitable ___ supplies a star with energy. Its development depends strongly on initial ___. A planet passing in front can produce a ___. Possible surface water is described by the classical habitable ___. Large-scale expansion is linked to cosmological ___. Combined evidence supports a cosmic ___."
+        "de": "Ein Teleskop unterscheidet Einzelheiten durch seine ___. Die Strahlungsverteilung verrät etwas über die ___. Sterne gewinnen dauerhaft Energie durch ___. Ihre Entwicklung hängt stark von ihrer anfänglichen ___ ab. Das Vorbeiziehen eines Planeten kann einen ___ erzeugen. Mögliches Oberflächenwasser gehört zur Frage nach der habitablen ___. Das täglich wandernde Sternbild erklärt die ___ der Erde. Die Mondphasen zeigen unterschiedliche Ansichten seiner beleuchteten ___.",
+        "en": "A telescope separates details through its ___. The radiation distribution provides clues about ___. Stars obtain lasting energy through ___. Their evolution strongly depends on initial ___. A planet passing in front can produce a ___. Possible surface water concerns the habitable ___. Daily movement of constellations follows Earth’s ___. Moon phases show different views of its illuminated ___."
       }
     },
     {

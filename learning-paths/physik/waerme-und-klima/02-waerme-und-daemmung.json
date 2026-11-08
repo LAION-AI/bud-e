@@ -99,8 +99,8 @@
         {
           "kind": "paragraph",
           "text": {
-            "de": "Eine warme und eine kalte Oberfläche können beide strahlen; entscheidend für Erwärmung oder Abkühlung ist die Bilanz aus Aufnahme und Abgabe. Dunkel im sichtbaren Licht bedeutet nicht automatisch gleiche Eigenschaften im Infraroten. Oberflächen müssen für den betrachteten Wellenlängenbereich verglichen werden. Eine gedachte Bilanz mit 80 J Aufnahme und 100 J Abgabe ergibt 20 J Energieverlust. Der Körper kann abkühlen, obwohl er weiterhin Strahlung empfängt. Auch „Strahlung“ allein sagt noch nichts über Gefährlichkeit aus.",
-            "en": "Both warm and cold surfaces can radiate; warming or cooling depends on the balance between absorption and emission. Being dark in visible light does not automatically imply identical infrared properties. Surfaces must be compared for the wavelength range concerned. An imagined account with 80 J absorbed and 100 J emitted gives a 20 J energy loss. The object can cool while still receiving radiation. The word “radiation” alone also does not specify danger."
+            "de": "Eine warme und eine kalte Oberfläche können beide strahlen; entscheidend für Erwärmung oder Abkühlung ist die Bilanz aus Aufnahme und Abgabe. Dunkel im sichtbaren Licht bedeutet nicht automatisch gleiche Eigenschaften im Infraroten. Oberflächen müssen für den betrachteten Wellenlängenbereich verglichen werden. Gibt eine Oberfläche mehr Energie ab, als sie aufnimmt, verliert sie insgesamt Energie. Der Körper kann abkühlen, obwohl er weiterhin Strahlung empfängt. Auch „Strahlung“ allein sagt noch nichts über Gefährlichkeit aus.",
+            "en": "Both warm and cold surfaces can radiate; warming or cooling depends on the balance between absorption and emission. Being dark in visible light does not automatically imply identical infrared properties. Surfaces must be compared for the wavelength range concerned. If a surface emits more energy than it absorbs, it loses energy overall. The object can cool while still receiving radiation. The word “radiation” alone also does not specify danger."
           }
         },
         {
@@ -111,8 +111,8 @@
             "en": "Pause and think"
           },
           "text": {
-            "de": "Ein Körper nimmt 80 J auf und gibt 100 J ab. Warum bedeutet vorhandene Einstrahlung nicht automatisch Erwärmung?",
-            "en": "An object absorbs 80 J and emits 100 J. Why does receiving radiation not automatically mean warming?"
+            "de": "Eine Oberfläche gibt mehr Strahlungsenergie ab, als sie aufnimmt. Warum kann sie abkühlen, obwohl weiterhin Strahlung bei ihr ankommt?",
+            "en": "A surface emits more radiant energy than it absorbs. Why can it cool while radiation is still arriving?"
           }
         }
       ]
@@ -226,8 +226,8 @@
     {
       "kind": "compare",
       "title": {
-        "de": "2. Erklären und vergleichen (AB II)",
-        "en": "2. Explain and compare (level II)"
+        "de": "2. Vergleichen und erklären",
+        "en": "2. Compare and explain"
       },
       "intro": {
         "de": "Antworte mit drei bis vier kurzen Sätzen. Nutze das Gelesene und begründe deinen Vergleich.",
@@ -241,8 +241,8 @@
     {
       "kind": "reflect",
       "title": {
-        "de": "3. Deine Idee im Alltag (AB III)",
-        "en": "3. Your idea for everyday life (level III)"
+        "de": "3. Deine Alltagsidee",
+        "en": "3. Your everyday idea"
       },
       "intro": {
         "de": "Entwickle eine eigene Idee in drei bis vier kurzen Sätzen. Begründe sie mit Physik; mehrere Lösungen sind möglich.",

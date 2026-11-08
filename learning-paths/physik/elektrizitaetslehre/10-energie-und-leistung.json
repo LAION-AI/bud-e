@@ -10,7 +10,7 @@
   },
   "icon": "⚡",
   "accent": "amber",
-  "minutes": 14,
+  "minutes": 12,
   "screens": [
     {
       "key": "watt",
@@ -29,8 +29,8 @@
         {
           "kind": "paragraph",
           "text": {
-            "de": "Im einfachen Gleichstromkreis gilt außerdem P = U · I: Spannung mal Stromstärke. Die Spannung nennt Energie pro Ladung, die Stromstärke Ladung pro Zeit. Zusammen ergibt sich Energie pro Zeit. Die größere Wattzahl bedeutet nicht automatisch ein besseres Gerät. Eine Lampe soll brauchbares Licht liefern, eine Heizung soll erwärmen. Auch LEDs werden warm; nicht die ganze elektrische Energie wird zu Licht. Vergleiche deshalb immer den gewünschten Nutzen. Haushaltsleitungen lassen sich aus solchen Schulformeln nicht eigenständig freigeben. Dieser Pfad nutzt nur vorgegebene Gerätedaten und sichere Modelle.",
-            "en": "In a simple direct-current circuit, P = U · I: voltage times current. Voltage describes energy per charge and current describes charge per time. Together they give energy per time. A higher wattage does not automatically mean a better device. A lamp should provide useful light, while a heater should warm things. LEDs also get warm; not all their electrical energy becomes light. Always compare the intended benefit. These school formulas do not authorise independent decisions about household wiring. This path uses supplied device data and safe models only."
+            "de": "Im einfachen Gleichstromkreis gilt auch P = U · I: Spannung mal Stromstärke. Energie pro Ladung mal Ladung pro Sekunde ergibt Energie pro Sekunde. Mehr Watt heißt aber nicht automatisch „besser“. Bei einer Lampe zählt brauchbares Licht, bei einer Heizung die Erwärmung. Auch LEDs werden warm. Vergleiche deshalb den Nutzen, nicht nur die Zahl. Wir nutzen fertige Gerätedaten, keine Versuche an Haushaltsleitungen.",
+            "en": "In a simple direct-current circuit, P = U · I: voltage times current. Energy per charge times charge per second gives energy per second. More watts do not automatically mean better. A lamp should provide useful light; a heater should warm things. LEDs get warm too. Compare the benefit, not just the number. We use supplied device data, not experiments on household wiring."
           }
         },
         {
@@ -64,8 +64,8 @@
         {
           "kind": "paragraph",
           "text": {
-            "de": "Ein Kilowatt sind tausend Watt. Daher entspricht eine Kilowattstunde 3,6 Millionen Joule. Ein Gerät mit großer Leistung kann in kurzer Zeit weniger Energie benötigen als ein schwaches Gerät über viele Stunden. Die Betriebsdauer gehört also immer zum Vergleich. Bei schwankender Leistung betrachtest du einzelne Zeitabschnitte oder einen passenden Mittelwert. Der Stromzähler summiert elektrische Energie, nicht verbrauchte Elektronen. Für Kosten kommt ein Preis pro Kilowattstunde hinzu; ein Rechenpreis wäre nur eine Annahme und keine aktuelle Tarifauskunft. Hier vergleichen wir Energiemengen, ohne persönliche Rechnungen oder echte Geräteversuche zu benötigen.",
-            "en": "One kilowatt is one thousand watts. A kilowatt-hour therefore equals 3.6 million joules. A high-power device operating briefly can use less energy than a low-power device running for many hours. Operating time must always be part of the comparison. If power changes, consider separate time intervals or a suitable average. The electricity meter adds up electrical energy, not consumed electrons. Costs additionally require a price per kilowatt-hour; an example price would be an assumption, not current tariff information. Here we compare energy amounts without personal bills or experiments on real appliances."
+            "de": "Ein Kilowatt sind tausend Watt. Eine Kilowattstunde entspricht 3,6 Millionen Joule. Ein starkes Gerät kann bei kurzer Nutzung weniger Energie brauchen als ein schwaches, das lange läuft. Ändert sich die Leistung, betrachtest du mehrere Zeitabschnitte oder einen passenden Durchschnitt. Der Stromzähler zählt Energie, nicht verbrauchte Elektronen. Für Kosten brauchst du zusätzlich den Preis je Kilowattstunde. Ein Beispielpreis wäre keine aktuelle Tarifauskunft.",
+            "en": "One kilowatt is one thousand watts. One kilowatt-hour equals 3.6 million joules. A powerful device used briefly may need less energy than a weak one used for a long time. If power changes, consider separate time intervals or a suitable average. The meter counts energy, not consumed electrons. Costs also need a price per kilowatt-hour. An example price would not be current tariff information."
           }
         },
         {
@@ -99,8 +99,8 @@
         {
           "kind": "paragraph",
           "text": {
-            "de": "Ein Lastprofil zeigt Leistung über der Zeit. Die Energiemenge ergibt sich aus den einzelnen Abschnitten, nicht blind aus der höchsten Wattzahl mal dem ganzen Tag. Für eine Kostenrechnung kannst du einen ausdrücklich angenommenen Rechenpreis verwenden. Die früher oft genannten 40 Cent pro kWh sind hier nur ein fiktiver Beispielpreis, keine aktuelle Tarifauskunft. Grundpreise und andere Vertragsbestandteile bleiben im einfachen Modell weg. Für einen Vergleich reichen bereitgestellte Geräteangaben und Zeitpläne. Eine klare Modellrechnung macht Unterschiede sichtbar, ohne solche Eingriffe.",
-            "en": "A load profile shows power over time. Energy comes from adding the separate intervals, not blindly multiplying peak power by an entire day. For cost calculations, use an explicitly assumed example price. The often-used 40 cents per kWh here is only a fictional calculation price, not current tariff information. Standing charges and other contract details are left out of the simple model. Supplied device ratings and schedules are sufficient for comparison. A clear model calculation makes differences visible without those interventions."
+            "de": "Ein Lastprofil ist ein Bild der Leistung im Laufe der Zeit. Ein Computer braucht beim Spielen vielleicht mehr als in einer Pause. Beim Kühlschrank schaltet sich der Kompressor ein und aus. Deshalb darfst du nicht einfach die höchste Wattzahl mit dem ganzen Tag multiplizieren. Vergleiche die einzelnen Abschnitte. Dafür reichen vorgegebene Daten; Geräte müssen nicht extra laufen, und private Stromrechnungen brauchst du auch nicht.",
+            "en": "A load profile shows power over time. A computer may need more while gaming than during a break. A fridge switches its compressor on and off. So you cannot simply multiply its highest wattage by a whole day. Compare the separate intervals. Supplied data are enough; there is no need to run devices unnecessarily or use private electricity bills."
           }
         },
         {
@@ -134,8 +134,8 @@
         {
           "kind": "paragraph",
           "text": {
-            "de": "Für eine Schulidee könntest du ein gut lesbares Energieschild entwerfen. Es zeigt eine Beispiel-Leistung, eine angenommene tägliche Dauer und die daraus berechnete Energiemenge. Statt einzelne Personen bloßzustellen, erklärt es einen Zusammenhang. Auch Lebensdauer, Reparatur und Herstellung eines neuen Geräts gehören zu einer vollständigen Umweltbewertung. Ein kleiner Betriebsunterschied rechtfertigt nicht automatisch einen Neukauf. Die Physik liefert eine transparente Rechnung; welche Nutzung wichtig und welcher Aufwand vertretbar ist, braucht zusätzliche Kriterien. Du entscheidest deshalb nicht nur nach einer Wattzahl. Das lässt Raum für Bedürfnisse unterschiedlicher Menschen statt pauschaler Verbote.",
-            "en": "For a school idea, design an easy-to-read energy label. Show an example power, an assumed daily duration and the resulting energy amount. Explain the relationship without singling out or shaming individuals. A complete environmental assessment also considers service life, repair and production of a new appliance. A small operational difference does not automatically justify replacing equipment. Physics provides a transparent calculation; deciding which uses matter and which effort is reasonable requires additional criteria. Do not decide from wattage alone. That leaves room for different people's needs rather than blanket prohibitions."
+            "de": "Entwirf ein Energieschild mit Leistung, Nutzungsdauer und Energiebedarf. Es soll einen Zusammenhang erklären, niemanden bloßstellen. Weniger Watt ist nur dann effizienter, wenn der gewünschte Nutzen erhalten bleibt. Eine dunklere Treppe wäre kein guter Tausch. Bei neuen Geräten zählen auch Herstellung, Lebensdauer und Reparatur. Ein kleiner Unterschied im Betrieb rechtfertigt nicht automatisch einen Neukauf. Begründe deshalb deinen Vorschlag mit mehr als einer Zahl.",
+            "en": "Design an energy label showing power, running time and energy use. It should explain a relationship, not shame anyone. Fewer watts means greater efficiency only if the desired benefit remains. Darker stairs would not be a good trade. New devices also involve manufacturing, lifetime and repair. A small operating difference does not automatically justify replacement. Support your proposal with more than one number."
           }
         },
         {
@@ -191,12 +191,12 @@
     {
       "kind": "compare",
       "title": {
-        "de": "2. Vergleichen und erklären (AB II)",
-        "en": "2. Compare and explain (level II)"
+        "de": "2. Vergleichen und erklären",
+        "en": "2. Compare and explain"
       },
       "intro": {
-        "de": "Antworte in drei kurzen Sätzen und begründe.",
-        "en": "Answer in three short sentences and give reasons."
+        "de": "Erkläre deinen Vergleich in drei kurzen Sätzen.",
+        "en": "Explain your comparison in three short sentences."
       },
       "text": {
         "de": "Vergleiche ein leistungsstarkes Gerät mit kurzer Laufzeit und ein schwaches mit langer Laufzeit. Warum ist ihre Wattzahl allein keine Rangliste des Energiebedarfs?",
@@ -206,12 +206,12 @@
     {
       "kind": "reflect",
       "title": {
-        "de": "3. Deine Entscheidung (AB III)",
-        "en": "3. Your decision (level III)"
+        "de": "3. Deine Idee",
+        "en": "3. Your idea"
       },
       "intro": {
-        "de": "Entwickle und begründe eine eigene Idee in drei kurzen Sätzen.",
-        "en": "Develop and justify your own idea in three short sentences."
+        "de": "Beschreibe und begründe deine Idee in drei kurzen Sätzen.",
+        "en": "Describe and explain your idea in three short sentences."
       },
       "text": {
         "de": "Entwirf eine Energiesparidee für eine beleuchtete Treppe. Begründe, welchen Nutzen du erhältst und welche Daten du vor einer Entscheidung benötigst.",

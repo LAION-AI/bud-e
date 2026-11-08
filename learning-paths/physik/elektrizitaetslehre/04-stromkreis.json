@@ -10,7 +10,7 @@
   },
   "icon": "⚡",
   "accent": "amber",
-  "minutes": 14,
+  "minutes": 12,
   "screens": [
     {
       "key": "vorbereiten",
@@ -29,8 +29,8 @@
         {
           "kind": "paragraph",
           "text": {
-            "de": "Zuerst bleibt die Quelle getrennt und der Aufbau spannungsfrei. Du planst den Weg durch Quelle, Lampe und Schalter. Trockene Hände, ein trockener Tisch und keine Getränke gehören dazu. Beschädigte Kabel werden nicht verwendet. Vor dem Einschalten prüft die Lehrkraft die Anschlüsse und insbesondere, ob ein Kurzschlussweg vorhanden ist. Erst nach dieser Prüfung wird freigegeben. Bei einer Änderung wird wieder abgeschaltet und getrennt. Netzgeräte werden niemals geöffnet, Steckdosen niemals untersucht. Du brauchst weder große Spannung noch einen gefährlichen Selbstversuch, um den entscheidenden Zusammenhang zu verstehen.",
-            "en": "First disconnect the source and keep the setup unpowered. Plan the path through source, lamp and switch. Keep hands and the table dry and drinks away. Damaged leads must not be used. Before switching on, the teacher checks the connections, particularly for any short-circuit path. Approval comes only after this check. Switch off and disconnect again before changing anything. Never open power supplies or investigate sockets. Understanding the key relationship requires neither high voltage nor a dangerous personal experiment."
+            "de": "Die Quelle bleibt zunächst getrennt. Plane den Weg durch Quelle, Lampe und Schalter. Hände und Tisch sind trocken; Getränke bleiben weg. Beschädigte Kabel werden nicht benutzt. Die Lehrkraft prüft Anschlüsse und Kurzschlusswege. Erst nach der Freigabe wird eingeschaltet. Vor jeder Änderung wird wieder abgeschaltet und getrennt. Netzgeräte bleiben geschlossen, Steckdosen sind keine Versuchsstationen. So lässt sich der Kreis sicher verstehen.",
+            "en": "Keep the source disconnected first. Plan the path through source, lamp and switch. Hands and the table stay dry; drinks stay away. Do not use damaged leads. The teacher checks connections and short-circuit paths. Switch on only after approval. Before any change, switch off and disconnect again. Power supplies stay closed and sockets are not experiment stations. This lets you understand the circuit safely."
           }
         },
         {
@@ -64,8 +64,8 @@
         {
           "kind": "paragraph",
           "text": {
-            "de": "Leitend bedeutet, dass Ladungsträger sich durch den betreffenden Stoff bewegen können. Im Metalldraht sind bewegliche Elektronen schon überall vorhanden. Die Quelle liefert Energie und hält den elektrischen Antrieb aufrecht; sie muss nicht erst alle Elektronen zur Lampe schicken. Der Schalter öffnet den ganzen unverzweigten Weg, egal ob er im Bild vor oder hinter der Lampe liegt. Bei offenem Schalter kann weiterhin Spannung zwischen den Quellenpolen bestehen. Die Lampe bleibt trotzdem dunkel, weil durch ihren Weg kein anhaltender Strom fließt. Ein Stromkreis ist deshalb mehr als eine Verbindung in nur eine Richtung.",
-            "en": "Conducting means charge carriers can move through the material. Mobile electrons are already present throughout a metal wire. The source provides energy and maintains the electrical driving condition; it does not first have to send every electron to the lamp. The switch opens the whole unbranched path whether drawn before or after the lamp. With the switch open, voltage can still exist between source terminals. Nevertheless, the lamp stays dark because no sustained current passes through its path. A circuit is therefore more than a connection in one direction."
+            "de": "Im Metalldraht sind bewegliche Elektronen schon überall vorhanden. Die Quelle liefert Energie; sie muss nicht erst neue Elektronen bis zur Lampe schicken. Der Schalter unterbricht den gemeinsamen Weg. Dabei ist egal, ob er im Plan vor oder hinter der Lampe liegt. Die Batterie kann auch bei offenem Schalter Spannung haben. Die Lampe bleibt trotzdem dunkel: Ihr fehlt der geschlossene Weg für einen dauernden Strom.",
+            "en": "Mobile electrons are already present throughout a metal wire. The source supplies energy; it does not first send new electrons all the way to the lamp. The switch breaks the shared path, whether drawn before or after the lamp. The battery can still have voltage with the switch open. Yet the lamp stays dark: it lacks a complete path for a sustained current."
           }
         },
         {
@@ -107,8 +107,8 @@
         {
           "kind": "paragraph",
           "text": {
-            "de": "Dann kann eine große Stromstärke fließen, begrenzt durch Quelle, Leitungen und vorhandene Schutzmaßnahmen. Leitungen und Quelle können sich stark erwärmen. Ein Kurzschluss ist also nicht einfach ein anderer Name für einen offenen Schalter: Beim offenen Schalter fehlt der Weg; beim Kurzschluss ist ein unerwünscht leicht leitender Weg vorhanden. Die Lampe begrenzt ihn nicht mehr wie vorgesehen. Deshalb werden Kurzschlüsse niemals absichtlich hergestellt, auch nicht mit einer kleinen Batterie. Das Bild dient ausschließlich zum Erkennen des Fehlers. Eine passende Strombegrenzung ergänzt die Kontrolle, ersetzt sie aber nicht.",
-            "en": "A large current may then flow, limited by the source, leads and any protective equipment. The leads and source can heat strongly. A short circuit is therefore not another name for an open switch: an open switch removes a path, whereas a short circuit creates an unwanted easy conducting path. The lamp no longer limits that path as intended. Never deliberately create a short circuit, even with a small battery. The picture is only for recognising the fault. Appropriate current limiting supplements the check but does not replace it."
+            "de": "Durch den kurzen Weg kann sehr viel Strom fließen. Quelle und Leitungen können heiß werden. Beim offenen Schalter fehlt dagegen ein Weg vollständig. Kurzschluss und Unterbrechung sind also verschiedene Fehler, auch wenn die Lampe in beiden Fällen dunkel bleibt. Stelle nie absichtlich einen Kurzschluss her, auch nicht mit einer kleinen Batterie. Die Zeichnung hilft, den Fehler vor dem Einschalten zu erkennen. Strombegrenzung ersetzt diese Prüfung nicht.",
+            "en": "A very large current can flow through the bypass. The source and leads may become hot. An open switch, by contrast, removes the path entirely. Short circuits and breaks are different faults, even if both leave the lamp dark. Never deliberately create a short circuit, even with a small battery. The drawing helps identify the fault before switching on. Current limiting does not replace this check."
           }
         },
         {
@@ -150,8 +150,8 @@
         {
           "kind": "paragraph",
           "text": {
-            "de": "Im unverzweigten, gleichmäßig arbeitenden Stromkreis ist die Stromstärke vor und hinter der Lampe gleich. Die Lampe verbraucht keine Ladung. Sie wandelt elektrische Energie in Licht und innere Energie um, die ihre Temperatur und die Umgebung beeinflusst. In deinem Plan kannst du zwei Pfeilarten unterscheiden: Der Ladungsweg bildet einen Kreis; Energiepfeile zeigen von der Quelle zur Lampe und weiter zu Licht und Umgebung. Eine Batterie nutzt dabei chemische Energie. Wenn sie erschöpft ist, fehlen nicht sämtliche Elektronen. Sie kann die benötigte Energie nur nicht mehr ausreichend liefern.",
-            "en": "In an unbranched circuit operating steadily, current before and after the lamp is equal. The lamp does not consume charge. It converts electrical energy into light and internal energy, affecting its temperature and surroundings. Your diagram can distinguish two arrow types: the charge path forms a loop; energy arrows lead from the source to the lamp and onward into light and surroundings. A battery supplies chemical energy. When depleted, it has not lost all its electrons. It can simply no longer provide the required energy adequately."
+            "de": "Vor und hinter der Lampe fließt im unverzweigten, gleichmäßig arbeitenden Kreis gleich viel Strom. Die Lampe verbraucht keine Ladung. Sie wandelt Energie in Licht und Erwärmung um. Zeichne deshalb zwei Pfeilarten: einen Kreis für den Ladungsweg und Energiepfeile zur Lampe, zum Licht und zur Umgebung. Die Batterie liefert chemische Energie. Ist sie leer, fehlen nicht alle Elektronen. Sie kann nur nicht mehr genug Energie bereitstellen.",
+            "en": "In an unbranched circuit working steadily, current is equal before and after the lamp. The lamp does not consume charge. It converts energy into light and heating. Draw two arrow types: a loop for charge and energy arrows to the lamp, light and surroundings. The battery supplies chemical energy. When it is depleted, its electrons have not all disappeared. It can no longer supply enough energy."
           }
         },
         {
@@ -207,12 +207,12 @@
     {
       "kind": "compare",
       "title": {
-        "de": "2. Vergleichen und erklären (AB II)",
-        "en": "2. Compare and explain (level II)"
+        "de": "2. Vergleichen und erklären",
+        "en": "2. Compare and explain"
       },
       "intro": {
-        "de": "Antworte in drei kurzen Sätzen und begründe.",
-        "en": "Answer in three short sentences and give reasons."
+        "de": "Erkläre deinen Vergleich in drei kurzen Sätzen.",
+        "en": "Explain your comparison in three short sentences."
       },
       "text": {
         "de": "Vergleiche Unterbrechung und Kurzschluss im Lampenmodell. Begründe, warum „Lampe dunkel“ allein den Fehler nicht verrät.",
@@ -222,12 +222,12 @@
     {
       "kind": "reflect",
       "title": {
-        "de": "3. Deine Entscheidung (AB III)",
-        "en": "3. Your decision (level III)"
+        "de": "3. Deine Idee",
+        "en": "3. Your idea"
       },
       "intro": {
-        "de": "Entwickle und begründe eine eigene Idee in drei kurzen Sätzen.",
-        "en": "Develop and justify your own idea in three short sentences."
+        "de": "Beschreibe und begründe deine Idee in drei kurzen Sätzen.",
+        "en": "Describe and explain your idea in three short sentences."
       },
       "text": {
         "de": "Gestalte einen sicheren Papierplan für eine Modell-Taschenlampe. Begründe, an welcher Stelle du die Prüfung vor dem Einschalten ausdrücklich vermerkst.",

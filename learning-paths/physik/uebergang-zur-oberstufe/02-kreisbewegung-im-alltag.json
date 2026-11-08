@@ -1,0 +1,222 @@
+{
+  "key": "kreisbewegung-im-alltag",
+  "title": {
+    "de": "Warum braucht eine Kurve eine Kraft?",
+    "en": "Why does turning need a force?"
+  },
+  "summary": {
+    "de": "Vom Fahrrad bis zum Kettenkarussell: Gleiches Tempo bedeutet noch lange nicht unveränderte Bewegung.",
+    "en": "From bicycles to fairground rides: constant speed does not mean unchanged motion."
+  },
+  "icon": "🎡",
+  "accent": "sky",
+  "minutes": 15,
+  "screens": [
+    {
+      "key": "richtung",
+      "title": {
+        "de": "Auch gleich schnell kann beschleunigt sein",
+        "en": "Turning is acceleration too"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Du fährst im Kreis, der Tacho bleibt gleich. Beschleunigst du trotzdem? Ja: Zur Geschwindigkeit gehören Tempo und Richtung. Bei jeder Kurve verändert sich die Richtung.",
+            "en": "You travel in a circle while the speedometer stays steady. Are you still accelerating? Yes: velocity includes speed and direction. Every turn changes the direction."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Beschleunigung beschreibt eine Änderung der Geschwindigkeit pro Zeit. Sie bedeutet also nicht nur schneller werden. Auf einer gleichförmigen Kreisbahn zeigt sie zum Kreismittelpunkt. „Gleichförmig“ meint hier gleichbleibendes Tempo. Die Richtung deiner augenblicklichen Bewegung zeigt dagegen entlang der Kreisbahn, nicht zur Mitte. Zwei verschiedene Pfeile helfen, diese Aussagen auseinanderzuhalten.",
+            "en": "Acceleration means a change of velocity over time, not just speeding up. In uniform circular motion it points towards the centre. “Uniform” here means constant speed. Your instantaneous direction of motion, however, lies along the circular path, not towards the centre. Two different arrows help keep these statements separate."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Welche Größe ändert sich bei einer Kurvenfahrt mit gleichbleibender Tachoanzeige?",
+            "en": "What changes during a turn with a steady speedometer reading?"
+          }
+        }
+      ]
+    },
+    {
+      "key": "kraft",
+      "title": {
+        "de": "Die Kraft hält die Richtung im Wandel",
+        "en": "Force keeps changing the direction"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Warum folgt ein Auto der Kurve statt geradeaus weiterzufahren? Eine resultierende Kraft muss seine Bewegungsrichtung verändern. Resultierend heißt: die gemeinsame Wirkung aller Kräfte auf das Auto.",
+            "en": "Why does a car follow a bend rather than continue straight? A net force must change its direction of motion. Net means the combined effect of all forces acting on the car."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Die nach innen gerichtete gemeinsame Kraft heißt Zentripetalkraft. Das ist keine zusätzliche Kraftart neben Reibung und Seilzug. Der Name beschreibt ihre Aufgabe. Auf einer ebenen Straße kann Reibung zwischen Reifen und Straße sie bereitstellen. Bei einer gedachten Kugel am Faden übernimmt die Zugkraft diese Rolle. Fehlt die passende Kraft, bleibt die Kreisbahn nicht erhalten.",
+            "en": "The inward net force is called centripetal force. This is not an extra type of force alongside friction and tension: the name describes its role. On a level road, tyre-road friction can supply it. For an imagined ball on a string, tension can do so. Without the required force, the circular path cannot continue."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Was stellt bei einer ebenen Autokurve die nach innen gerichtete Kraft bereit?",
+            "en": "What supplies the inward force when a car turns on a level road?"
+          }
+        }
+      ]
+    },
+    {
+      "key": "tempo",
+      "title": {
+        "de": "Enge Kurven verlangen mehr",
+        "en": "Tighter turns demand more"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Warum wird dieselbe Kurve bei höherem Tempo schwieriger? Bei gleicher Masse und gleichem Radius braucht doppeltes Tempo die vierfache nach innen gerichtete Kraft.",
+            "en": "Why does the same bend become harder at greater speed? With the same mass and radius, doubling speed requires four times as much inward force."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Für die gleichförmige Kreisbewegung gilt F = m · v² / r. Der Radius r ist der Abstand zur Kreismitte. Ein größerer Radius bedeutet bei gleichem Tempo weniger nötige Kraft. Die Beziehung erklärt, warum enge Kurven und hohes Tempo zusammen ungünstig sind. Sie liefert keine sichere Kurvengeschwindigkeit: Reifen, Nässe und Straßenform verändern die verfügbaren Kräfte.",
+            "en": "For uniform circular motion, F = m · v² / r. The radius r is the distance to the centre. At the same speed, a larger radius requires less force. This explains why tight turns and high speed are a difficult combination. It does not give a safe cornering speed: tyres, wet conditions and road shape affect the available forces."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Vergleiche eine weite und eine enge Kurve bei gleichem Tempo. Wo ist mehr Kraft nötig?",
+            "en": "Compare a wide and tight bend at the same speed. Which needs more force?"
+          }
+        }
+      ]
+    },
+    {
+      "key": "bezug",
+      "title": {
+        "de": "Warum es sich nach außen anfühlt",
+        "en": "Why it feels like an outward push"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Warum fühlst du dich im Karussell nach außen gedrückt? Von außen betrachtet würde dein Körper ohne die nach innen wirkende Kraft geradeaus weiterlaufen. Der Sitz zwingt ihn auf die Kreisbahn.",
+            "en": "Why do you feel pushed outwards on a roundabout? Viewed from outside, without an inward force your body would continue straight. The seat forces it to follow the circular path."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Im mitdrehenden Bezugssystem beschreibt man das Erleben mit einer nach außen gerichteten Trägheitskraft, der Zentrifugalkraft. Ein Bezugssystem ist der gewählte Standpunkt für die Bewegungsbeschreibung. Beide Beschreibungen können passen, dürfen aber nicht durcheinandergeraten. Wird eine Kreisführung plötzlich gelöst, führt die anfängliche Bewegung entlang der Tangente weiter: Das ist die Gerade, die den Kreis dort berührt. Weitere Kräfte können die Bahn anschließend verändern.",
+            "en": "In a rotating frame, this experience is described using an outward inertial force, the centrifugal force. A frame of reference is the viewpoint chosen for describing motion. Both descriptions can work but must not be mixed. If circular guidance suddenly disappears, the initial motion continues along a tangent, the straight line touching the circle there. Other forces can change the path afterwards."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Skizziere, wie eine gedachte Kugel beim Loslassen zunächst weiterfliegt: nach außen durch die Mitte oder entlang der Tangente?",
+            "en": "Sketch the initial path of an imagined released ball: radially outwards or along a tangent?"
+          }
+        },
+        {
+          "kind": "sources",
+          "items": [
+            {
+              "label": {
+                "de": "Hamburg: Physik – Bildungsplan",
+                "en": "Hamburg: physics curriculum"
+              },
+              "url": "https://dokumente.hamburg.de/resource/blob/798534/4cf0047ad61effacd1ff7e6ad819fa41/physik-data.pdf"
+            },
+            {
+              "label": {
+                "de": "OpenStax / Rice University: Kreisbewegung",
+                "en": "OpenStax / Rice University: circular motion"
+              },
+              "url": "https://openstax.org/books/physics/pages/6-2-uniform-circular-motion"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "kind": "cloze",
+      "title": {
+        "de": "1. Die wichtigsten Begriffe",
+        "en": "1. The key ideas"
+      },
+      "intro": {
+        "de": "Ergänze die Wörter mithilfe des Pfads.",
+        "en": "Use the path to fill in the missing words."
+      },
+      "text": {
+        "de": "Zur Geschwindigkeit gehören Tempo und ___. Eine Richtungsänderung ist eine ___. Die gemeinsame Wirkung aller Kräfte heißt ___. Die nach innen gerichtete Kraft heißt ___. Der Abstand zur Mitte heißt ___. Der gewählte Beobachtungsstandpunkt heißt ___. Im mitdrehenden System verwendet man die ___. Die Berührungsgerade am Kreis heißt ___.",
+        "en": "Velocity includes speed and ___. A change of direction is an ___. The combined effect of forces is the ___. The inward force is called ___. The distance to the centre is the ___. The chosen observational viewpoint is a ___. A rotating frame uses the ___. The line touching the circle is a ___."
+      }
+    },
+    {
+      "kind": "compare",
+      "title": {
+        "de": "2. Vergleichen und erklären",
+        "en": "2. Compare and explain"
+      },
+      "intro": {
+        "de": "Begründe deine Antwort in drei bis vier Sätzen.",
+        "en": "Explain your answer in three or four sentences."
+      },
+      "text": {
+        "de": "Vergleiche die gerade Fahrt und die Kreisfahrt bei gleichem Tempo. Was unterscheidet ihre Geschwindigkeit, Beschleunigung und nötige resultierende Kraft?",
+        "en": "Compare straight and circular motion at the same speed. How do velocity, acceleration and the required net force differ?"
+      }
+    },
+    {
+      "kind": "reflect",
+      "title": {
+        "de": "3. Deine Idee für den Alltag",
+        "en": "3. Your everyday idea"
+      },
+      "intro": {
+        "de": "Entwickle und begründe eine eigene Idee.",
+        "en": "Develop an idea and explain your reasoning."
+      },
+      "text": {
+        "de": "Wähle eine Kurve beim Sport oder im Verkehr. Entwirf eine verständliche Erklärung für jüngere Lernende und benenne, was die nach innen wirkende Kraft liefert.",
+        "en": "Choose a turn in sport or traffic. Create an explanation for younger learners and identify what supplies the inward force."
+      }
+    }
+  ]
+}

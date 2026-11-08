@@ -1,0 +1,223 @@
+{
+  "key": "verdunsten-und-kuehlen",
+  "title": {
+    "de": "Warum Schwitzen und Kühlschränke kühlen",
+    "en": "Why sweating and refrigerators cool"
+  },
+  "summary": {
+    "de": "Folge der Energie beim Schmelzen, Verdunsten und Kondensieren.",
+    "en": "Follow energy through melting, evaporation and condensation."
+  },
+  "level": "sek1",
+  "icon": "🧊",
+  "accent": "rose",
+  "minutes": 14,
+  "screens": [
+    {
+      "key": "eis",
+      "title": {
+        "de": "Warum hält ein Eiswürfel dein Getränk kühl?",
+        "en": "Why does an ice cube keep a drink cool?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Warum schmilzt Eis, obwohl das Getränk dabei kälter wird? Energie fließt vom wärmeren Getränk zum kälteren Eis. Zunächst kann sich das Eis erwärmen. An seinem Schmelzpunkt braucht es weitere Energie, um flüssig zu werden. Bei reinem Wasser und gleichbleibendem Druck bleibt die Temperatur während des Schmelzens ungefähr gleich, solange Eis und Wasser nebeneinander vorliegen.",
+            "en": "Why does ice melt while the drink gets colder? Energy flows from the warmer drink to the colder ice. At first the ice can warm up. At its melting point, it needs more energy to become liquid. For pure water at constant pressure, temperature stays approximately constant during melting while ice and water coexist."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Die Energie verändert die Anordnung und den Zusammenhalt der Wasserteilchen. Die Teilchen selbst schmelzen nicht. Ein Temperaturanstieg und eine Zustandsänderung sind deshalb zwei verschiedene Möglichkeiten, Energie aufzunehmen. Beim Erstarren läuft der Wechsel umgekehrt: Wasser wird fest und gibt Energie an die Umgebung ab. Eine Kühlbox mit Eis nutzt gerade diese zusätzliche Energieaufnahme beim Schmelzen. Ihre Dämmung verlangsamt zugleich den Energiefluss von außen.",
+            "en": "Energy changes the arrangement and interactions of water particles. The particles themselves do not melt. Rising temperature and a change of state are therefore two different ways of absorbing energy. Freezing reverses the change: water becomes solid and transfers energy to its surroundings. An ice-filled cooler makes use of the extra energy absorbed during melting. Its insulation also slows energy transfer from outside."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Erkläre, warum ein Thermometer allein nicht zeigt, wie viel Energie schmelzendes Eis gerade aufnimmt.",
+            "en": "Explain why a thermometer alone cannot show how much energy melting ice is absorbing."
+          }
+        }
+      ]
+    },
+    {
+      "key": "schweiss",
+      "title": {
+        "de": "Kühlung beginnt beim Verdunsten",
+        "en": "Cooling begins with evaporation"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Warum fühlt sich nasse Haut im Wind kühl an? Wasser kann auch weit unter seiner Siedetemperatur gasförmig werden. Beim Verdunsten verlassen Teilchen die Flüssigkeitsoberfläche. Dafür wird Energie benötigt. Ein Teil kommt von deiner Haut und dem verbleibenden Wasser. Dadurch kannst du abkühlen. Schweiß, der nur auf der Haut bleibt oder abtropft, kühlt durch Verdunstung deutlich weniger.",
+            "en": "Why does wet skin feel cool in the wind? Water can become a gas well below its boiling temperature. During evaporation, particles leave the liquid surface. This needs energy, some of which comes from your skin and the remaining water. You can therefore cool down. Sweat that stays on your skin or drips off provides much less evaporative cooling."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Luftbewegung trägt feuchte Luft ab. Trockene Luft ermöglicht meist mehr Verdunstung als sehr feuchte Luft unter sonst gleichen Bedingungen. Deshalb trocknet ein ausgebreitetes Handtuch oft schneller als ein zusammengeknülltes: Es bietet eine größere Oberfläche. Sieden ist anders. Dabei entstehen Dampfblasen im Inneren der Flüssigkeit; bei Verdunstung genügt die Oberfläche. Wasser muss also nicht kochen, um Wäsche zu trocknen. Ein Ventilator kann die Verdunstung fördern, ohne die Raumluft selbst abzukühlen.",
+            "en": "Moving air carries moist air away. Under otherwise equal conditions, dry air usually allows more evaporation than very humid air. A spread-out towel often dries faster than a crumpled one because it offers more surface area. Boiling is different: vapour bubbles form within the liquid, while evaporation occurs at its surface. Water need not boil to dry laundry. A fan can encourage evaporation without lowering the room's air temperature."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Vergleiche ein ausgebreitetes und ein gefaltetes nasses Handtuch. Welche Bedingungen müssten gleich bleiben, damit du die Wirkung der Oberfläche prüfst?",
+            "en": "Compare a spread-out wet towel with a folded one. What must stay the same to test the effect of surface area?"
+          }
+        }
+      ]
+    },
+    {
+      "key": "tropfen",
+      "title": {
+        "de": "Woher kommen Tropfen außen am Glas?",
+        "en": "Where do droplets outside a glass come from?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Ist ein kaltes Glas undicht, wenn außen Tropfen entstehen? Oft nicht. Unsichtbarer Wasserdampf aus der Luft trifft auf die kalte Oberfläche. Wird die Luft dort ausreichend abgekühlt, kondensiert ein Teil des Wasserdampfs: Aus Gas wird Flüssigkeit. Die Tropfen stammen dann aus der Umgebungsluft, nicht aus dem Getränk. Auch ein beschlagener Spiegel nach dem Duschen zeigt diesen Vorgang.",
+            "en": "Is a cold glass leaking when droplets appear outside? Often it is not. Invisible water vapour in the air meets its cold surface. If the air there cools sufficiently, some vapour condenses: gas becomes liquid. The droplets then come from the surrounding air, not the drink. A mirror misting after a shower shows the same process."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Beim Kondensieren wird Energie an die Umgebung abgegeben, die beim Verdampfen aufgenommen wurde. Verdampfen und Kondensieren transportieren deshalb Energie mit dem Wasser. Die sichtbare weiße Wolke über heißem Wasser besteht überwiegend aus winzigen flüssigen Tröpfchen; Wasserdampf selbst ist unsichtbar. Vorsicht: Heißer Dampf kann beim Kondensieren viel Energie an Haut übertragen. Für eine Beobachtung reicht ein kühles Trinkglas auf einer trockenen Unterlage; heißes Wasser ist nicht nötig.",
+            "en": "Condensation releases energy that was taken up during vaporisation. Evaporation and condensation therefore carry energy with the water. The visible white cloud above hot water consists mainly of tiny liquid droplets; water vapour itself is invisible. Hot steam can transfer considerable energy to skin when it condenses. A cool drinking glass on a dry surface is enough to observe condensation; hot water is unnecessary."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Erkläre, warum Tropfen an einem kalten Glas auch dann entstehen können, wenn es gut verschlossen ist.",
+            "en": "Explain why droplets can form outside a cold glass even when it is sealed."
+          }
+        }
+      ]
+    },
+    {
+      "key": "kuehlschrank",
+      "title": {
+        "de": "Warum wird der Kühlschrank außen warm?",
+        "en": "Why does a refrigerator get warm outside?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Warum ist es im Kühlschrank kalt und an seiner Rückseite warm? Ein Kältemittel zirkuliert in einem geschlossenen Kreislauf. Im Inneren verdampft es bei niedrigem Druck und nimmt Energie auf. Ein elektrisch betriebener Verdichter erhöht danach seinen Druck und seine Temperatur. Außen kann das Kältemittel Energie an die wärmere Küche abgeben und wieder kondensieren.",
+            "en": "Why is a refrigerator cold inside and warm at the back? A refrigerant circulates in a closed circuit. Inside, it evaporates at low pressure and absorbs energy. An electrically powered compressor then increases its pressure and temperature. Outside, the refrigerant can transfer energy to the kitchen and condense again."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Nach einer Druckabsenkung beginnt der Kreislauf erneut. Das Gerät erzeugt keine Kälte als Stoff, sondern transportiert Energie vom kühlen Innenraum nach draußen. Dazu braucht es elektrische Energie. Außen wird deshalb mehr Energie abgegeben, als dem Innenraum allein entzogen wurde. Mit offener Tür lässt sich die ganze Küche nicht dauerhaft kühlen: Beide Seiten stehen dann im selben Raum, und die zusätzliche elektrische Energie erwärmt ihn insgesamt. Eine Wärmepumpe nutzt dasselbe Grundprinzip, wobei die warme Seite das gewünschte Ergebnis liefert.",
+            "en": "After the pressure drops, the cycle starts again. The appliance does not produce cold as a substance; it transports energy from its cool interior to the outside. This requires electrical energy. More energy is therefore released outside than was removed from the interior alone. Leaving the door open cannot keep cooling the whole kitchen: both sides are now in the same room, and the extra electrical energy warms it overall. A heat pump uses the same principle, with the warm side providing the desired effect."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Zeichne Energiepfeile vom Innenraum und von der Steckdose zum Gerät und weiter in die Küche. Warum reicht ein einzelner Pfeil nicht?",
+            "en": "Draw energy arrows from the interior and power supply into the appliance and then into the kitchen. Why is one arrow insufficient?"
+          }
+        },
+        {
+          "kind": "sources",
+          "items": [
+            {
+              "label": {
+                "de": "USGS: Evaporation and the water cycle",
+                "en": "USGS: Evaporation and the water cycle"
+              },
+              "url": "https://www.usgs.gov/water-science-school/science/evaporation-and-water-cycle"
+            },
+            {
+              "label": {
+                "de": "Natural Resources Canada: Wärmepumpenkreislauf",
+                "en": "Natural Resources Canada: Heat pump cycle"
+              },
+              "url": "https://natural-resources.canada.ca/energy-efficiency/energy-star/heating-cooling-heat-pump"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "kind": "cloze",
+      "title": {
+        "de": "1. Lückentext",
+        "en": "1. Fill in the blanks"
+      },
+      "intro": {
+        "de": "Ergänze Begriffe aus dem Pfad.",
+        "en": "Complete the gaps using terms from this path."
+      },
+      "text": {
+        "de": "Beim Übergang von Eis zu Wasser geschieht ___. Der umgekehrte Vorgang heißt ___. Energie kann die Anordnung der ___ verändern. An einer Flüssigkeitsoberfläche geschieht ___. Dampfblasen im Inneren entstehen beim ___. Aus Wasserdampf werden bei der ___ Tropfen. Im Kühlschrank zirkuliert ein ___. Seinen Druck erhöht der ___. Für den Kreislauf wird elektrische ___ benötigt.",
+        "en": "Changing ice into water is ___. The reverse process is ___. Energy can change the arrangement of ___. Liquid changes to gas at its surface through ___. Vapour bubbles form inside a liquid during ___. Water vapour forms droplets through ___. A refrigerator circulates a ___. Its pressure is increased by the ___. The cycle needs electrical ___."
+      }
+    },
+    {
+      "kind": "compare",
+      "title": {
+        "de": "2. Vergleichen und erklären",
+        "en": "2. Compare and explain"
+      },
+      "intro": {
+        "de": "Begründe deine Idee in drei bis vier Sätzen.",
+        "en": "Explain your idea in three or four sentences."
+      },
+      "text": {
+        "de": "Vergleiche Verdunstung an nasser Haut mit Kondensation am kalten Glas. In welche Richtung wird jeweils Energie übertragen? Warum ist „Wasser wechselt seinen Zustand“ allein noch keine vollständige Erklärung?",
+        "en": "Compare evaporation from wet skin with condensation on a cold glass. Which way is energy transferred in each case? Why is saying that water changes state not a complete explanation?"
+      }
+    },
+    {
+      "kind": "reflect",
+      "title": {
+        "de": "3. Deine Alltagsidee",
+        "en": "3. Your everyday idea"
+      },
+      "intro": {
+        "de": "Begründe deine Idee in drei bis vier Sätzen.",
+        "en": "Explain your idea in three or four sentences."
+      },
+      "text": {
+        "de": "Plane eine Kühlidee für ein Picknick ohne Steckdose. Verbinde Dämmung mit Schmelzen oder Verdunstung. Welche Wetterbedingung oder Begrenzung würdest du berücksichtigen?",
+        "en": "Plan a cooling idea for a picnic without electricity. Combine insulation with melting or evaporation. Which weather condition or limitation would you consider?"
+      }
+    }
+  ]
+}

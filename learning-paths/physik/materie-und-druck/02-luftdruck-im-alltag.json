@@ -1,0 +1,222 @@
+{
+  "key": "luftdruck-im-alltag",
+  "title": {
+    "de": "Wer drückt deinen Saugnapf fest?",
+    "en": "What holds your suction cup in place?"
+  },
+  "summary": {
+    "de": "Entdecke, wie unsichtbare Luft drückt und warum zum Trinken kein geheimnisvoller Sog nötig ist.",
+    "en": "Discover how invisible air pushes and why drinking through a straw needs no mysterious pulling force."
+  },
+  "icon": "🎈",
+  "accent": "sky",
+  "minutes": 15,
+  "screens": [
+    {
+      "key": "luft",
+      "title": {
+        "de": "Unsichtbar, aber nicht leer",
+        "en": "Invisible does not mean empty"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Warum fühlt sich ein aufgepumpter Ball fest an? Luft besteht aus winzigen, ständig bewegten Teilchen. Sie stoßen gegen die Innenwand. Viele solcher Stöße zusammen üben eine Kraft auf die Wand aus.",
+            "en": "Why does an inflated ball feel firm? Air contains tiny particles that are constantly moving. They collide with its inner wall. Together, many collisions exert a force on that wall."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Druck beschreibt Kraft pro Fläche. Seine Einheit ist Pascal, kurz Pa. Luft drückt nicht nur nach unten, sondern auf Flächen in jeder Richtung. Auch die Luft um dich herum übt Druck aus. Du wirst nicht einfach zusammengedrückt, weil im Körper ebenfalls Druck herrscht. Entscheidend sind oft Unterschiede zwischen innen und außen, nicht nur ein einzelner Wert.",
+            "en": "Pressure means force per area. Its unit is the pascal, Pa. Air pushes on surfaces in every direction, not just downwards. The air around you exerts pressure too. You are not simply crushed because pressure also exists inside your body. Differences between inside and outside often matter more than one value alone."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Warum reicht „Da ist Luft drin“ noch nicht, um die Festigkeit eines Balls zu erklären?",
+            "en": "Why is “there is air inside” not enough to explain how firm a ball feels?"
+          }
+        }
+      ]
+    },
+    {
+      "key": "saugnapf",
+      "title": {
+        "de": "Außen drückt stärker",
+        "en": "Outside pushes harder"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Hält ein Saugnapf durch Klebstoff? Beim Andrücken entweicht ein Teil der Luft. Unter dem gut abgedichteten Napf kann anschließend ein geringerer Druck als außen entstehen.",
+            "en": "Does a suction cup use glue? Pressing it against a surface expels some air. Once it seals properly, pressure beneath it can become lower than outside."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Die Außenluft drückt den Napf gegen die Fläche. Wird Luft durch eine Lücke hineingelassen, gleichen sich die Drücke an und der Halt lässt nach. Eine raue oder poröse Fläche dichtet oft schlecht ab. Es muss kein völlig luftleerer Raum entstehen. „Vakuum“ bezeichnet im Alltag einen Bereich mit stark verringertem Gasdruck; nicht jeder Saugnapf erzeugt ein nahezu perfektes Vakuum.",
+            "en": "Outside air presses the cup against the surface. Letting air through a gap equalises the pressures and reduces its hold. Rough or porous surfaces often seal poorly. The space need not become completely empty. In everyday language, a vacuum is a region with greatly reduced gas pressure; a suction cup need not produce an almost perfect vacuum."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Warum lässt sich ein Saugnapf oft leicht lösen, wenn du seinen Rand anhebst?",
+            "en": "Why can lifting the rim make a suction cup easy to remove?"
+          }
+        }
+      ]
+    },
+    {
+      "key": "trinken",
+      "title": {
+        "de": "Beim Strohhalm hilft die Außenluft",
+        "en": "Outside air helps a straw work"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Was bewegt das Getränk im Strohhalm nach oben? Wenn du den Druck im Mund und Halm verringerst, bleibt auf der offenen Getränkefläche der äußere Luftdruck wirksam.",
+            "en": "What moves a drink up a straw? When you lower the pressure in your mouth and the straw, outside air still presses on the exposed surface of the drink."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Der Druckunterschied kann Flüssigkeit im Halm nach oben drücken. Dabei wirkt ihr Gewicht entgegen. Ein immer längerer Halm funktioniert deshalb nicht beliebig gut. Auch „Saugen“ lässt sich also mit Druckkräften erklären. Im Modell ist der Becher offen und die Flüssigkeit ruht anfangs. Bei einer vollständig geschlossenen Flasche müsste zusätzlich betrachtet werden, ob Luft nachströmen kann.",
+            "en": "The pressure difference can push liquid up the straw against its weight. An endlessly longer straw therefore does not work equally well. Suction can be explained by pressure forces. This model assumes an open cup and initially still liquid. For a completely sealed bottle, you would also need to consider whether replacement air can enter."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Zeichne beim Strohhalm zwei Bereiche mit verschiedenem Druck. Wo wirkt die Außenluft?",
+            "en": "Draw two regions with different pressure around a straw. Where does outside air act?"
+          }
+        }
+      ]
+    },
+    {
+      "key": "hoehe",
+      "title": {
+        "de": "Warum sich Druck mit der Höhe ändert",
+        "en": "Why pressure changes with altitude"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Warum knistert eine verschlossene Chipstüte manchmal auf einer Bergfahrt? Mit zunehmender Höhe liegt weniger Luft über dir. Der äußere Luftdruck nimmt gewöhnlich ab.",
+            "en": "Why can a sealed crisp packet expand during a journey up a mountain? At greater altitude, less air lies above you. Outside atmospheric pressure usually decreases."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "In der verschlossenen Tüte kann zunächst ein höherer Druck als außen bestehen, sodass sie sich ausdehnt. Temperaturänderungen spielen ebenfalls eine Rolle. Ein Barometer misst Luftdruck. Wetterdienste vergleichen Messwerte häufig umgerechnet auf eine gemeinsame Bezugshöhe. So lassen sich Wetterunterschiede besser von reinen Höhenunterschieden unterscheiden. Ein Druckwert braucht deshalb einen Zusammenhang: Wo und unter welchen Bedingungen wurde er gemessen?",
+            "en": "Inside the sealed packet, pressure can initially be greater than outside, making it expand. Temperature changes can matter too. A barometer measures atmospheric pressure. Weather services often adjust readings to a common reference altitude, helping distinguish weather differences from altitude differences. Pressure readings need context: where and under what conditions were they measured?"
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Welche zusätzliche Angabe brauchst du, um Luftdruckwerte von einem Berg und vom Meer fair zu vergleichen?",
+            "en": "What extra information do you need to compare pressure readings from a mountain and sea level fairly?"
+          }
+        },
+        {
+          "kind": "sources",
+          "items": [
+            {
+              "label": {
+                "de": "Hamburg: Physik – Bildungsplan",
+                "en": "Hamburg: physics curriculum"
+              },
+              "url": "https://dokumente.hamburg.de/resource/blob/798534/4cf0047ad61effacd1ff7e6ad819fa41/physik-data.pdf"
+            },
+            {
+              "label": {
+                "de": "OpenStax / Rice University: Druck",
+                "en": "OpenStax / Rice University: pressure"
+              },
+              "url": "https://openstax.org/books/college-physics-2e/pages/11-3-pressure"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "kind": "cloze",
+      "title": {
+        "de": "1. Die wichtigsten Begriffe",
+        "en": "1. The key ideas"
+      },
+      "intro": {
+        "de": "Ergänze die Wörter mithilfe des Pfads.",
+        "en": "Use the path to fill in the missing words."
+      },
+      "text": {
+        "de": "Luft besteht aus beweglichen ___. Ihre Stöße erzeugen ___. Druck ist Kraft pro ___. Seine Einheit heißt ___. Ein Saugnapf braucht eine gute ___. Beim Lösen gleichen sich die ___ an. Ein Gerät für Luftdruck heißt ___. Mit zunehmender Höhe sinkt meist der äußere ___.",
+        "en": "Air contains moving ___. Their collisions produce ___. Pressure is force per ___. Its unit is the ___. A suction cup needs a good ___. Releasing it equalises the ___. Atmospheric pressure is measured by a ___. At greater altitude, outside ___ usually decreases."
+      }
+    },
+    {
+      "kind": "compare",
+      "title": {
+        "de": "2. Vergleichen und erklären",
+        "en": "2. Compare and explain"
+      },
+      "intro": {
+        "de": "Begründe deine Antwort in drei bis vier Sätzen.",
+        "en": "Explain your answer in three or four sentences."
+      },
+      "text": {
+        "de": "Vergleiche einen Saugnapf mit einem Strohhalm im offenen Glas. Was bewirkt jeweils der Druckunterschied, und warum ist „Ziehen durch ein Loch“ keine vollständige Erklärung?",
+        "en": "Compare a suction cup with a straw in an open glass. What does the pressure difference do in each, and why is “pulling through a hole” not a complete explanation?"
+      }
+    },
+    {
+      "kind": "reflect",
+      "title": {
+        "de": "3. Deine Idee für den Alltag",
+        "en": "3. Your everyday idea"
+      },
+      "intro": {
+        "de": "Entwickle und begründe eine eigene Idee.",
+        "en": "Develop an idea and explain your reasoning."
+      },
+      "text": {
+        "de": "Überlege dir eine Alltagssituation mit eingeschlossener Luft. Skizziere innen und außen und erkläre, welche Information du für eine gute Druckerklärung noch brauchst.",
+        "en": "Choose an everyday situation involving trapped air. Sketch inside and outside, and explain what information a good pressure explanation needs."
+      }
+    }
+  ]
+}

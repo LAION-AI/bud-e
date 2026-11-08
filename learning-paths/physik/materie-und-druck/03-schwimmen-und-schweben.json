@@ -1,0 +1,222 @@
+{
+  "key": "schwimmen-und-schweben",
+  "title": {
+    "de": "Warum taucht ein Schiff mit mehr Gepäck tiefer ein?",
+    "en": "Why does a loaded ship sit lower in the water?"
+  },
+  "summary": {
+    "de": "Nutze Auftrieb und Dichte, um Schiffe, U-Boote und Heißluftballons zu verstehen.",
+    "en": "Use buoyancy and density to understand ships, submarines and hot-air balloons."
+  },
+  "icon": "🎈",
+  "accent": "sky",
+  "minutes": 15,
+  "screens": [
+    {
+      "key": "verdraengen",
+      "title": {
+        "de": "Wasser macht Platz",
+        "en": "Water makes room"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Warum steigt der Wasserstand, wenn ein Spielzeugboot ins Becken kommt? Das Boot nimmt Raum ein und verdrängt Wasser. Gleichzeitig drückt das Wasser auf seinen Rumpf.",
+            "en": "Why does the water level rise when a toy boat enters a basin? The boat takes up space and displaces water. At the same time, water presses against its hull."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Weil der Wasserdruck mit der Tiefe zunimmt, wirkt insgesamt eine nach oben gerichtete Kraft. Sie heißt Auftriebskraft. Ihre Größe entspricht der Gewichtskraft des verdrängten Wassers. Das ist das archimedische Prinzip. Entscheidend ist das tatsächlich verdrängte Volumen, nicht das gesamte Volumen eines nur teilweise eingetauchten Boots. Die Erdanziehung zieht das Boot gleichzeitig nach unten.",
+            "en": "As water pressure increases with depth, the overall pressure force acts upwards. This is buoyancy. Its magnitude equals the weight of the displaced water: Archimedes' principle. What matters is the volume actually displaced, not the entire volume of a partly submerged boat. Gravity simultaneously pulls the boat downwards."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Welche zwei Kräfte würdest du an ein ruhig schwimmendes Boot zeichnen?",
+            "en": "Which two forces would you draw on a boat floating at rest?"
+          }
+        }
+      ]
+    },
+    {
+      "key": "gleichgewicht",
+      "title": {
+        "de": "Mehr Ladung, mehr verdrängtes Wasser",
+        "en": "More cargo, more displaced water"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Warum taucht ein beladenes Schiff tiefer ein? Zusätzliche Ladung erhöht seine Gewichtskraft. Das Schiff sinkt zunächst etwas tiefer und verdrängt dadurch mehr Wasser.",
+            "en": "Why does cargo make a ship sit lower? Extra cargo increases its weight. It initially sinks slightly lower, displacing more water."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "So kann die Auftriebskraft zunehmen, bis wieder Gleichgewicht herrscht. Gleichgewicht bedeutet hier: Die Kräfte nach oben und unten sind gleich groß. Der Rumpf hat aber Grenzen. Dringt zu viel Wasser ein oder wird das Schiff überladen, kann der mögliche Auftrieb nicht mehr ausreichen. Im dichteren Salzwasser braucht dasselbe Schiff etwas weniger verdrängtes Volumen als im Süßwasser. Es schwimmt deshalb etwas höher.",
+            "en": "Buoyancy can then increase until balance is restored. Here, balance means the upward and downward forces are equal. But the hull has limits. Flooding or overloading can exceed the available buoyancy. In denser salt water, the same ship needs to displace slightly less volume than in fresh water, so it floats slightly higher."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Warum ist „Ein Schiff schwimmt immer, weil es hohl ist“ keine verlässliche Regel?",
+            "en": "Why is “a ship always floats because it is hollow” not a reliable rule?"
+          }
+        }
+      ]
+    },
+    {
+      "key": "u-boot",
+      "title": {
+        "de": "Schweben ohne ständiges Aufsteigen",
+        "en": "Staying submerged without rising"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Wie bleibt ein U-Boot unter Wasser, ohne immer weiter zu sinken? Es kann seine mittlere Dichte verändern. Dabei zählt die gesamte Masse im Verhältnis zum äußeren Volumen.",
+            "en": "How can a submarine remain underwater without continuing to sink? It can change its average density: total mass compared with outer volume."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Nimmt ein geeignetes Tanksystem Wasser auf, steigt die Masse bei nahezu gleichem äußeren Volumen. Wird Wasser durch Druckluft verdrängt, sinkt die Masse wieder. Für Schweben müssen Auftriebskraft und Gewichtskraft zusammenpassen. Bewegungen und Steuerflächen beeinflussen die echte Fahrt zusätzlich. Die Grundidee ist keine Größenregel: Auch ein kleiner Gegenstand kann sinken und ein sehr großer schwimmen.",
+            "en": "Taking water into suitable tanks increases mass while the outer volume stays almost unchanged. Expelling water with compressed air reduces mass again. To remain suspended, buoyancy and weight must balance. Motion and control surfaces also influence a real submarine's journey. Size alone does not decide the result: a small object can sink and a very large one float."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Was verändert das Aufnehmen von Wasser: Masse, äußeres Volumen oder beides? Beschreibe das vereinfachte Modell.",
+            "en": "In this simplified model, does taking in water change mass, outer volume or both?"
+          }
+        }
+      ]
+    },
+    {
+      "key": "luft",
+      "title": {
+        "de": "Auch Luft trägt etwas",
+        "en": "Air provides buoyancy too"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Wieso kann ein Heißluftballon aufsteigen? Auftrieb gibt es auch in Gasen. Der Ballon verdrängt Außenluft und erfährt dadurch eine nach oben gerichtete Kraft.",
+            "en": "Why can a hot-air balloon rise? Gases provide buoyancy too. The balloon displaces outside air and therefore experiences an upward force."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Erwärmte Luft hat bei ähnlichem Druck eine geringere Dichte als kühlere Luft. Reicht der Auftrieb aus, um das Gewicht von warmer Innenluft, Hülle, Korb und Mitfahrenden zu übertreffen, steigt der Ballon. Er wird also nicht einfach von „aufsteigender Wärme“ getragen. Wie beim Schiff vergleichst du zwei Kräfte und beziehst alle Teile ein. Wärme und Auftrieb erklären hier gemeinsam eine Bewegung.",
+            "en": "At a similar pressure, warmer air is less dense than cooler air. If buoyancy exceeds the weight of the warm air, envelope, basket and passengers together, the balloon rises. It is not simply carried by “rising heat”. As with a ship, compare two forces and include every component. Thermal physics and buoyancy work together to explain the motion."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Warum musst du bei einem Ballon auch Korb und Mitfahrende berücksichtigen?",
+            "en": "Why must you include the basket and passengers when discussing a balloon?"
+          }
+        },
+        {
+          "kind": "sources",
+          "items": [
+            {
+              "label": {
+                "de": "Hamburg: Physik – Bildungsplan",
+                "en": "Hamburg: physics curriculum"
+              },
+              "url": "https://dokumente.hamburg.de/resource/blob/798534/4cf0047ad61effacd1ff7e6ad819fa41/physik-data.pdf"
+            },
+            {
+              "label": {
+                "de": "OpenStax / Rice University: Archimedisches Prinzip",
+                "en": "OpenStax / Rice University: Archimedes' principle"
+              },
+              "url": "https://openstax.org/books/college-physics-2e/pages/11-7-archimedes-principle"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "kind": "cloze",
+      "title": {
+        "de": "1. Die wichtigsten Begriffe",
+        "en": "1. The key ideas"
+      },
+      "intro": {
+        "de": "Ergänze die Wörter mithilfe des Pfads.",
+        "en": "Use the path to fill in the missing words."
+      },
+      "text": {
+        "de": "Ein eingetauchter Körper verdrängt ___. Die Kraft nach oben heißt ___. Nach unten wirkt seine ___. Gleich große entgegengesetzte Kräfte ergeben ein ___. Masse pro Volumen heißt ___. Mit mehr Ladung vergrößert ein schwimmendes Schiff sein verdrängtes ___. Ein U-Boot verändert über Tanks seine ___. Auch Gase erzeugen ___.",
+        "en": "An immersed object displaces ___. The upward force is ___. Downwards acts its ___. Equal opposing forces produce ___. Mass per volume is ___. More cargo makes a floating ship increase its displaced ___. A submarine uses tanks to change its ___. Gases also provide ___."
+      }
+    },
+    {
+      "kind": "compare",
+      "title": {
+        "de": "2. Vergleichen und erklären",
+        "en": "2. Compare and explain"
+      },
+      "intro": {
+        "de": "Begründe deine Antwort in drei bis vier Sätzen.",
+        "en": "Explain your answer in three or four sentences."
+      },
+      "text": {
+        "de": "Vergleiche das Beladen eines Schiffs mit dem Aufnehmen von Wasser in U-Boot-Tanks. Was ändert sich jeweils, und wie kann wieder Kräftegleichgewicht entstehen?",
+        "en": "Compare loading a ship with taking water into submarine tanks. What changes in each, and how can force balance be restored?"
+      }
+    },
+    {
+      "kind": "reflect",
+      "title": {
+        "de": "3. Deine Idee für den Alltag",
+        "en": "3. Your everyday idea"
+      },
+      "intro": {
+        "de": "Entwickle und begründe eine eigene Idee.",
+        "en": "Develop an idea and explain your reasoning."
+      },
+      "text": {
+        "de": "Entwirf auf Papier ein schwimmendes Messgerät für einen Teich. Erkläre, wie es zusätzliche Ladung tragen könnte und welche Grenze du berücksichtigen musst.",
+        "en": "Design a floating pond sensor on paper. Explain how it could carry extra load and which limitation matters."
+      }
+    }
+  ]
+}

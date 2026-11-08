@@ -10,7 +10,7 @@
   },
   "icon": "⚡",
   "accent": "amber",
-  "minutes": 14,
+  "minutes": 12,
   "screens": [
     {
       "key": "teilen",
@@ -29,8 +29,8 @@
         {
           "kind": "paragraph",
           "text": {
-            "de": "Das war eine philosophische Vermutung, kein Beweis. Aus „sehr klein“ folgt nicht „nichts“. Heute wissen wir durch viele verschiedene Experimente, dass Stoffe aus Atomen bestehen. Holz enthält mehrere Arten davon, die in großen Molekülen verbunden sind; ein Molekül ist eine Verbindung aus Atomen. Ein Atom ist also kein winziges fertiges Holzstück. Außerdem ist es selbst zusammengesetzt. Ein Modell ist eine vereinfachte Vorstellung, mit der wir Beobachtungen erklären und neue Vorhersagen prüfen.",
-            "en": "This was a philosophical proposal, not a proof. Very small does not mean nothing. Many different experiments now show that materials consist of atoms. Wood contains several kinds, joined into large molecules; a molecule is a group of bonded atoms. An atom is therefore not a tiny ready-made piece of wood. It also has internal parts. A model is a simplified representation that helps us explain observations and test new predictions."
+            "de": "Damals war das eine Vermutung, kein Beweis. „Sehr klein“ bedeutet nicht „nichts“. Heute zeigen viele Experimente: Stoffe bestehen aus Atomen. Im Holz sind verschiedene Atome zu Molekülen verbunden. Ein Molekül ist eine Gruppe verbundener Atome. Ein Atom ist also kein winziges Holzstück. Es hat eigene Bauteile. Ein Modell hilft uns, diese unsichtbare Welt zu beschreiben und Vorhersagen zu prüfen.",
+            "en": "That was a proposal, not a proof. Very small does not mean nothing. Many experiments now show that materials consist of atoms. In wood, different atoms join to form molecules. A molecule is a group of bonded atoms. An atom is not a tiny piece of wood. It has its own parts. A model helps us describe this invisible world and test predictions."
           }
         },
         {
@@ -64,8 +64,8 @@
         {
           "kind": "paragraph",
           "text": {
-            "de": "Ladung ist eine Eigenschaft, durch die Teilchen elektrische Kräfte ausüben. Proton und Elektron tragen gleich große, aber entgegengesetzte Ladungen. Gleichnamige Ladungen stoßen sich ab, ungleichnamige ziehen sich an. Ein neutrales Atom enthält gleich viele Protonen und Elektronen: Seine Ladungen gleichen sich insgesamt aus. Neutral bedeutet nicht ladungsfrei. Verliert ein Atom Elektronen, wird es positiv geladen; nimmt es welche auf, negativ. Ein solches geladenes Atom heißt Ion. Auch ein ganzes Molekül kann ein Ion sein.",
-            "en": "Charge is a property that makes particles exert electric forces. A proton and an electron have equal amounts of charge with opposite signs. Like charges repel; unlike charges attract. A neutral atom has equal numbers of protons and electrons, so its charges balance overall. Neutral does not mean containing no charges. Losing electrons makes an atom positive; gaining electrons makes it negative. Such a charged atom is called an ion. A whole molecule can also be an ion."
+            "de": "Ladung sorgt für elektrische Kräfte. Proton und Elektron tragen gleich große Ladungen mit entgegengesetztem Vorzeichen. Gleiche Ladungen stoßen sich ab, verschiedene ziehen sich an. In einem neutralen Atom gleichen sich gleich viele Protonen und Elektronen aus. Verliert es Elektronen, wird es positiv; bekommt es welche dazu, negativ. Ein solches geladenes Atom heißt Ion. Auch ein Molekül kann ein Ion sein.",
+            "en": "Charge causes electric forces. A proton and an electron carry equal amounts of charge with opposite signs. Like charges repel; unlike charges attract. In a neutral atom, equal numbers of protons and electrons balance. Losing electrons makes it positive; gaining them makes it negative. A charged atom is called an ion. A molecule can also be an ion."
           }
         },
         {
@@ -107,8 +107,8 @@
         {
           "kind": "paragraph",
           "text": {
-            "de": "Die meisten Teilchen flogen nahezu gerade durch. Einige wurden abgelenkt; sehr wenige kamen sogar stark zurück. Eine gleichmäßig verteilte positive Ladung konnte diese seltenen starken Ablenkungen nicht gut erklären. Rutherford schloss auf einen sehr kleinen, dichten, positiv geladenen Kern, in dem fast die gesamte Atommasse sitzt. Nahe Vorbeiflüge führen zu starker elektrischer Abstoßung. Die Beobachtung zeigte nicht kleine Planetenbahnen der Elektronen. Sie lieferte vor allem Hinweise darauf, wie Ladung und Masse im Atom verteilt sind.",
-            "en": "Most particles passed almost straight through. Some were deflected; very few even turned sharply backwards. A spread-out positive charge could not explain those rare large deflections well. Rutherford inferred a very small, dense, positively charged nucleus holding almost all the atomic mass. Close approaches produce strong electric repulsion. The observation did not reveal little planetary orbits of electrons. It mainly provided evidence about how charge and mass are distributed inside an atom."
+            "de": "Die meisten Teilchen flogen fast gerade durch. Wenige wurden stark abgelenkt, manche sogar zurück. Daraus schloss Rutherford: Fast die ganze Masse und die positive Ladung sitzen in einem winzigen Kern. Nahe am positiven Kern wird ein positives Alphateilchen stark abgestoßen. Die Ergebnisse zeigen also, wie Masse und Ladung verteilt sind. Sie zeigen keine Bahnen der Elektronen.",
+            "en": "Most particles passed almost straight through. A few were strongly deflected, some even backwards. Rutherford concluded that almost all the mass and positive charge sit in a tiny nucleus. A positive alpha particle passing close to the positive nucleus is strongly repelled. The results reveal how mass and charge are distributed. They do not show electron paths."
           }
         },
         {
@@ -142,8 +142,8 @@
         {
           "kind": "paragraph",
           "text": {
-            "de": "Ein Proton hat ungefähr die Masse von 1836 Elektronen. Deshalb stecken näherungsweise mehr als 99,9 Prozent der Atommasse im Kern. Größe und Masse sind also sehr unterschiedlich verteilt. Das historische Bohr-Modell ordnete Elektronen bestimmten Schalen zu. Solche Schalenbilder helfen beim Sortieren, sind aber keine Fotografien. Elektronen kreisen nicht wie kleine Planeten auf festgelegten Bahnen. Moderne Modelle beschreiben Aufenthaltswahrscheinlichkeiten: Sie sagen, in welchen Bereichen ein Elektron bei einer Messung eher gefunden wird. Für elektrische Vorgänge genügt zunächst die Unterscheidung zwischen Kern und Elektronen.",
-            "en": "A proton has approximately the mass of 1836 electrons. Consequently, more than 99.9 percent of an atom's mass is approximately concentrated in its nucleus. Size and mass are distributed very differently. The historical Bohr model assigned electrons to particular shells. Shell diagrams help organise ideas, but they are not photographs. Electrons do not circle like tiny planets on fixed paths. Modern models describe probabilities of finding an electron: they indicate where a measurement is more likely to detect it. For electrical processes, distinguishing the nucleus from electrons is enough initially."
+            "de": "Ein Proton wiegt ungefähr so viel wie 1836 Elektronen. Daher liegen näherungsweise über 99,9 Prozent der Atommasse im Kern. Bohrs historisches Modell ordnet Elektronen bestimmten Schalen zu. Das hilft beim Erklären, ist aber kein Foto: Elektronen fliegen nicht auf festen Planetenbahnen. Heutige Modelle geben Aufenthaltswahrscheinlichkeiten an. Sie beschreiben, wo man ein Elektron bei einer Messung eher finden würde.",
+            "en": "A proton has about the mass of 1836 electrons. So approximately more than 99.9 percent of an atom's mass lies in its nucleus. Bohr's historical model assigns electrons to shells. This helps explain ideas, but it is not a photograph: electrons do not follow fixed planetary orbits. Modern models describe probabilities. They tell us where a measurement is more likely to find an electron."
           }
         },
         {
@@ -199,12 +199,12 @@
     {
       "kind": "compare",
       "title": {
-        "de": "2. Vergleichen und erklären (AB II)",
-        "en": "2. Compare and explain (level II)"
+        "de": "2. Vergleichen und erklären",
+        "en": "2. Compare and explain"
       },
       "intro": {
-        "de": "Antworte in drei kurzen Sätzen und begründe.",
-        "en": "Answer in three short sentences and give reasons."
+        "de": "Erkläre deinen Vergleich in drei kurzen Sätzen.",
+        "en": "Explain your comparison in three short sentences."
       },
       "text": {
         "de": "Vergleiche Demokrits Teil-Gedanken mit Rutherfords Goldfolienversuch. Was macht die zweite Begründung überprüfbarer?",
@@ -214,12 +214,12 @@
     {
       "kind": "reflect",
       "title": {
-        "de": "3. Deine Entscheidung (AB III)",
-        "en": "3. Your decision (level III)"
+        "de": "3. Deine Idee",
+        "en": "3. Your idea"
       },
       "intro": {
-        "de": "Entwickle und begründe eine eigene Idee in drei kurzen Sätzen.",
-        "en": "Develop and justify your own idea in three short sentences."
+        "de": "Beschreibe und begründe deine Idee in drei kurzen Sätzen.",
+        "en": "Describe and explain your idea in three short sentences."
       },
       "text": {
         "de": "Entwirf eine Beschriftung für ein Atommodell im Museum. Entscheide, welche Vereinfachung unbedingt genannt werden muss, und begründe.",

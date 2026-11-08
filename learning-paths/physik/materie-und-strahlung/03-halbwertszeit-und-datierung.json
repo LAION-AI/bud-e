@@ -1,0 +1,285 @@
+{
+  "key": "halbwertszeit-und-datierung",
+  "title": {
+    "de": "Wie verrät ein alter Holzrest sein Alter?",
+    "en": "How can old wood reveal its age?"
+  },
+  "summary": {
+    "de": "Vom zufälligen Zerfall zur begründeten Altersschätzung.",
+    "en": "From random decay to a reasoned age estimate."
+  },
+  "level": "sek1",
+  "icon": "⏳",
+  "accent": "violet",
+  "minutes": 14,
+  "screens": [
+    {
+      "key": "zufall",
+      "title": {
+        "de": "Einzelne Kerne haben keinen sichtbaren Countdown",
+        "en": "Individual nuclei have no visible countdown"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Warum schwankt eine Strahlungsmessung? Bei einem instabilen Kern lässt sich der genaue Zeitpunkt seiner spontanen Umwandlung nicht vorhersagen. Für sehr viele gleichartige Kerne kann man den Verlauf trotzdem statistisch beschreiben. Das ist kein Widerspruch: Auch bei vielen Münzwürfen sind Anteile vorhersehbarer als das nächste einzelne Ergebnis. Die Kerne besitzen dabei kein Alter, nach dem jeder zuverlässig an der Reihe wäre.",
+            "en": "Why does a radiation reading fluctuate? The precise moment when an unstable nucleus spontaneously changes cannot be predicted. A very large collection of identical nuclei can nevertheless be described statistically. There is no contradiction: with many coin tosses, overall proportions are more predictable than the next individual outcome. Nuclei do not carry an age after which each reliably takes its turn."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Die Aktivität A gibt die Zahl der Kernumwandlungen pro Sekunde an. Ihre Einheit ist Becquerel, kurz Bq. Eine Probe mit 1000 Bq erlebt im Mittel 1000 Umwandlungen pro Sekunde. Ein Messgerät registriert davon je nach Geometrie und Empfindlichkeit nur einen Teil. Eine hohe oder niedrige Zahl ohne Stoff, Strahlungsart und Einwirkungsbedingungen sagt noch nicht, welche Dosis ein Mensch erhält. Radioaktivität bezeichnet die Eigenschaft instabiler Kerne, Strahlung ist die ausgesandte Wirkung. Hier arbeitest du mit Modellen und Daten. Reale Strahlungsquellen gehören nur in zugelassene Schulversuche unter Aufsicht der Lehrkraft.",
+            "en": "Activity A gives the number of nuclear transformations per second. Its unit is the becquerel, Bq. A sample with 1000 Bq undergoes an average of 1000 transformations per second. Depending on geometry and sensitivity, a detector records only some of them. A large or small number alone does not tell us a person's dose without information about material, radiation type and exposure conditions. Radioactivity is the property of unstable nuclei; radiation is what they emit. Here you work with models and data. Real radiation sources belong only in approved school experiments supervised by your teacher."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Bei vielen Münzwürfen erwartest du ungefähr gleich oft Kopf und Zahl. Warum weißt du trotzdem nicht, was beim nächsten Wurf kommt? Verbinde das mit dem Zerfallsmodell.",
+            "en": "With many coin tosses, you expect roughly equal numbers of heads and tails. Why can you still not predict the next toss? Connect this with the decay model."
+          }
+        }
+      ]
+    },
+    {
+      "key": "halbwertszeit",
+      "title": {
+        "de": "Es halbiert sich der Rest, nicht die Anfangsmenge",
+        "en": "The remainder halves, not the original amount"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Warum verschwindet Radioaktivität nicht auf einmal? Die Halbwertszeit ist die Zeitspanne, nach der im statistischen Mittel die Hälfte der noch vorhandenen Kerne eines bestimmten radioaktiven Isotops umgewandelt ist. In einer Modellprobe mit 8000 instabilen Kernen bleiben nach einer Halbwertszeit etwa 4000, nach zwei etwa 2000 und nach drei etwa 1000. Jede Halbierung bezieht sich auf den aktuellen Rest.",
+            "en": "Why does radioactivity not disappear all at once? Half-life is the time after which, on statistical average, half the remaining nuclei of a particular radioactive isotope have transformed. In a model starting with 8000 unstable nuclei, about 4000 remain after one half-life, 2000 after two and 1000 after three. Each halving applies to the current remainder."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Nach zwei Halbwertszeiten ist also nicht alles verschwunden, sondern ungefähr ein Viertel des ursprünglichen Bestands vorhanden. Für ein einzelnes Isotop ohne Nachproduktion sinkt auch die Aktivität entsprechend. Eine kleine echte Stichprobe streut stärker als eine große, weshalb die Zahlen nicht bei jedem Lauf exakt gleich ausfallen. Die umgewandelten Kerne müssen zudem nicht zu dauerhaft stabilen Produkten werden; Zerfallsketten können weitere radioaktive Stoffe enthalten. Halbwertszeit allein ist deshalb kein vollständiger Gefahrenwert. Eine lange Halbwertszeit bedeutet langsame Umwandlung pro Kern, aber langfristige Beständigkeit. Die Bewertung braucht zusätzlich Menge, Strahlungsart, Energie und mögliche Aufnahme in den Körper.",
+            "en": "After two half-lives, therefore, about a quarter of the original inventory remains rather than none. For a single isotope without new production, activity decreases accordingly. Small samples fluctuate more than large ones, so repeated runs need not produce exactly identical numbers. Transformed nuclei also need not become permanently stable products; decay chains can include further radioactive materials. Half-life alone is therefore not a complete hazard measure. A long half-life means a slow transformation rate per nucleus but long persistence. Assessment also requires amount, radiation type, energy and possible uptake into the body."
+          }
+        },
+        {
+          "kind": "table",
+          "head": [
+            {
+              "de": "Vergangene Halbwertszeiten",
+              "en": "Elapsed half-lives"
+            },
+            {
+              "de": "Erwarteter Restbestand im Modell",
+              "en": "Expected model remainder"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "de": "0",
+                "en": "0"
+              },
+              {
+                "de": "8000 Kerne",
+                "en": "8000 nuclei"
+              }
+            ],
+            [
+              {
+                "de": "1",
+                "en": "1"
+              },
+              {
+                "de": "4000 Kerne",
+                "en": "4000 nuclei"
+              }
+            ],
+            [
+              {
+                "de": "2",
+                "en": "2"
+              },
+              {
+                "de": "2000 Kerne",
+                "en": "2000 nuclei"
+              }
+            ],
+            [
+              {
+                "de": "3",
+                "en": "3"
+              },
+              {
+                "de": "1000 Kerne",
+                "en": "1000 nuclei"
+              }
+            ]
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Falte einen Papierstreifen gedanklich immer wieder zur Hälfte. Erkläre damit, warum nach zwei Halbwertszeiten noch Kerne übrig sind.",
+            "en": "Imagine repeatedly folding a paper strip in half. Use this to explain why some nuclei remain after two half-lives."
+          }
+        }
+      ]
+    },
+    {
+      "key": "kohlenstoff",
+      "title": {
+        "de": "Eine Uhr im ehemaligen Lebewesen",
+        "en": "A clock in once-living material"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Wie lässt sich Holz datieren, wenn niemand sein Alter aufgeschrieben hat? Lebewesen nehmen Kohlenstoff aus ihrer Umgebung auf. Dazu gehört eine kleine Menge des radioaktiven Isotops Kohlenstoff-14. Isotope sind Varianten eines Elements mit unterschiedlicher Neutronenzahl. Solange ein Organismus lebt, wird Kohlenstoff ausgetauscht. Nach seinem Tod endet dieser regelmäßige Austausch; vorhandenes Kohlenstoff-14 zerfällt weiter.",
+            "en": "How can wood be dated when nobody recorded its age? Living things take in carbon from their environment, including a small amount of the radioactive isotope carbon-14. Isotopes are versions of an element with different neutron numbers. A living organism exchanges carbon. After it dies, this regular exchange ends while the carbon-14 already present continues to decay."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Die Halbwertszeit von Kohlenstoff-14 beträgt ungefähr 5730 Jahre. Ein Labor bestimmt, wie viel davon im Verhältnis zu anderem Kohlenstoff übrig ist. Mit einem passenden Anfangsverhältnis lässt sich die vergangene Zeit schätzen. Das Verfahren heißt Radiokarbondatierung. Es datiert das Ende des Kohlenstoffaustauschs, nicht automatisch den Bau eines Hauses aus diesem Holz. Ein altes Holzstück könnte später wiederverwendet worden sein. Eine gute Altersaussage braucht deshalb auch Wissen über den Fundzusammenhang.",
+            "en": "Carbon-14 has a half-life of about 5730 years. A laboratory measures how much remains relative to other carbon. Using a suitable initial ratio, the elapsed time can be estimated. This is radiocarbon dating. It dates the end of carbon exchange, not automatically the construction of a house made from that wood. An old timber might have been reused later. A useful age statement therefore also needs information about the find's context."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Ein Balken war schon vor dem Hausbau alt. Was verrät sein Kohlenstoff-14-Alter über das Haus – und was nicht?",
+            "en": "A timber was old before the house was built. What does its carbon-14 age tell you about the house, and what does it not?"
+          }
+        }
+      ]
+    },
+    {
+      "key": "grenzen",
+      "title": {
+        "de": "Ein Ergebnis braucht einen Unsicherheitsbereich",
+        "en": "A result needs an uncertainty range"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Kann jedes Fundstück mit Kohlenstoff-14 datiert werden? Nein. Ein Metallnagel liefert nicht dieselbe Uhr wie Holz. Das Verfahren eignet sich für kohlenstoffhaltiges Material mit passender Geschichte, etwa Holzkohle oder Knochenbestandteile. Nach vielen Halbwertszeiten ist so wenig Kohlenstoff-14 vorhanden, dass Hintergrundsignale und Verunreinigungen besonders wichtig werden. Für Millionen Jahre alte Dinosaurierreste ist diese Methode nicht die passende Uhr.",
+            "en": "Can every find be dated with carbon-14? No. A metal nail does not provide the same clock as wood. The method suits carbon-containing material with an appropriate history, such as charcoal or components of bone. After many half-lives, so little carbon-14 remains that background signals and contamination become especially important. This is not the appropriate clock for dinosaur remains millions of years old."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Auch der ursprüngliche Kohlenstoff-14-Anteil war nicht immer genau gleich. Labore gleichen Messungen deshalb mit bekannten Zeitreihen ab, etwa aus Baumringen. Dieser Abgleich heißt Kalibrierung. Ein Ergebnis wird als Bereich mit Unsicherheit angegeben, nicht als scheinbar perfekter Geburtstag. Andere radioaktive Isotope mit anderen Halbwertszeiten können für andere Zeiträume geeignet sein. Welche Methode passt, hängt vom Material, seiner Vorgeschichte und der gesuchten Zeitspanne ab.",
+            "en": "The initial carbon-14 proportion was not exactly the same at every time either. Laboratories compare measurements with independently dated records, such as tree rings. This adjustment is calibration. A result is given as a range with uncertainty, not an apparently perfect birthday. Other radioactive isotopes with different half-lives may suit other timescales. Choosing a method depends on the material, its history and the period being investigated."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Formuliere eine Museumsbeschriftung zu einem geschätzten Alter. Welche Zusatzangabe sollte neben der Zahl stehen?",
+            "en": "Write a museum label for an estimated age. What additional information should appear beside the number?"
+          }
+        },
+        {
+          "kind": "sources",
+          "items": [
+            {
+              "label": {
+                "de": "Universität Köln: Radiocarbon dating",
+                "en": "Universität Köln: Radiocarbon dating"
+              },
+              "url": "https://cologneams.uni-koeln.de/en/1/radiocarbon-dating"
+            },
+            {
+              "label": {
+                "de": "Smithsonian: Dating",
+                "en": "Smithsonian: Dating"
+              },
+              "url": "https://humanorigins.si.edu/evidence/dating"
+            },
+            {
+              "label": {
+                "de": "NRC: Half-life",
+                "en": "NRC: Half-life"
+              },
+              "url": "https://www.nrc.gov/education-regulatory-research/glossary/half-life"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "kind": "cloze",
+      "title": {
+        "de": "1. Lückentext",
+        "en": "1. Fill in the blanks"
+      },
+      "intro": {
+        "de": "Ergänze Begriffe aus dem Pfad.",
+        "en": "Complete the gaps using terms from this path."
+      },
+      "text": {
+        "de": "Der genaue Zeitpunkt eines einzelnen Zerfalls unterliegt dem ___. Umwandlungen pro Sekunde beschreibt die ___. Ihre Einheit ist ___. Nach einer ___ bleibt im Mittel die Hälfte. Nach der nächsten Halbierung zählt der aktuelle ___. Kohlenstoff-14 ist ein radioaktives ___. Altersbestimmung damit heißt ___. Der Abgleich mit bekannten Zeitreihen heißt ___. Ein Altersergebnis braucht eine Angabe zur ___.",
+        "en": "The timing of an individual decay involves ___. Transformations per second are described by ___. Their unit is the ___. After one ___, half remains on average. The next halving applies to the current ___. Carbon-14 is a radioactive ___. Dating with it is called ___. Comparison with independently dated records is ___. An age result needs a statement of ___."
+      }
+    },
+    {
+      "kind": "compare",
+      "title": {
+        "de": "2. Vergleichen und erklären",
+        "en": "2. Compare and explain"
+      },
+      "intro": {
+        "de": "Begründe deine Idee in drei bis vier Sätzen.",
+        "en": "Explain your idea in three or four sentences."
+      },
+      "text": {
+        "de": "Vergleiche die Datierung von frisch verbranntem Holz mit der Datierung eines wiederverwendeten alten Balkens. Was misst die Methode jeweils, und warum ist der Fundzusammenhang wichtig?",
+        "en": "Compare dating freshly burnt wood with dating a reused old timber. What does the method measure in each case, and why does archaeological context matter?"
+      }
+    },
+    {
+      "kind": "reflect",
+      "title": {
+        "de": "3. Deine Alltagsidee",
+        "en": "3. Your everyday idea"
+      },
+      "intro": {
+        "de": "Begründe deine Idee in drei bis vier Sätzen.",
+        "en": "Explain your idea in three or four sentences."
+      },
+      "text": {
+        "de": "Du prüfst einen Beitrag über einen alten Fund. Welche drei Fragen helfen dir, die Altersangabe einzuschätzen, ohne selbst eine Laboranalyse durchzuführen?",
+        "en": "You are assessing a report about an ancient find. Which three questions would help you judge its age claim without doing laboratory analysis yourself?"
+      }
+    }
+  ]
+}

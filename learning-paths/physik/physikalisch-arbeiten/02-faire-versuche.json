@@ -1,0 +1,261 @@
+{
+  "key": "faire-versuche",
+  "title": {
+    "de": "Wie findest du heraus, welcher Becher länger warm hält?",
+    "en": "How can you find out which cup keeps a drink warm longer?"
+  },
+  "summary": {
+    "de": "Mach aus einer Vermutung einen fairen Vergleich – mit einem Plan, den andere nachvollziehen können.",
+    "en": "Turn a prediction into a fair comparison, with a plan other people can follow."
+  },
+  "icon": "🔎",
+  "accent": "teal",
+  "minutes": 15,
+  "screens": [
+    {
+      "key": "frage",
+      "title": {
+        "de": "Was möchtest du wirklich wissen?",
+        "en": "What do you really want to know?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Ein Becher wirbt mit „hält besonders lange warm“. Wie könntest du das überprüfen? „Besser“ ist noch keine messbare Eigenschaft. Du musst zuerst sagen, was du vergleichen willst: etwa die Temperatur nach derselben Wartezeit.",
+            "en": "A cup promises to keep drinks warm for longer. How could you check? “Better” is not yet a measurable property. First decide what to compare: for example, the temperature after the same waiting time."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Eine Vermutung heißt in der Wissenschaft Hypothese. Deine könnte lauten: Im Becher mit Deckel kühlt Wasser langsamer ab. Das ist eine Vorhersage, keine fertige Erklärung. Auch ein anderes Ergebnis wäre interessant. Für den Versuch in der Schule genügt angenehm warmes, nicht heißes Wasser; die Lehrkraft legt Material und Ablauf fest.",
+            "en": "In science, a testable prediction is called a hypothesis. Yours could be: water cools more slowly in a cup with a lid. This is a prediction, not an explanation already proved. A different result would be interesting too. At school, comfortably warm rather than hot water is enough; your teacher chooses the equipment and procedure."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Formuliere aus „Dieser Becher ist besser“ eine Frage, die eine Messung beantworten kann.",
+            "en": "Turn “this cup is better” into a question a measurement could answer."
+          }
+        }
+      ]
+    },
+    {
+      "key": "fair",
+      "title": {
+        "de": "Ändere möglichst nur eine Sache",
+        "en": "Change one thing at a time"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Was wäre unfair, wenn ein Becher mehr Wasser enthält? Dann weißt du später nicht, ob der Deckel oder die Wassermenge den Unterschied verursacht hat. Ändere für diesen Vergleich nur den Deckel.",
+            "en": "What would be unfair about putting more water in one cup? Afterwards you would not know whether the lid or the amount of water caused the difference. For this comparison, change only the lid."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Die absichtlich veränderte Größe heißt Einflussgröße. Die gemessene Temperatur ist deine Ergebnisgröße. Wassermenge, Bechertyp, Starttemperatur und Standort sollen möglichst gleich bleiben. Ganz perfekte Bedingungen gibt es selten. Schreibe Unterschiede auf, statt sie zu verstecken. So können andere einschätzen, was dein Versuch wirklich zeigt.",
+            "en": "The quantity you deliberately change is the input variable. The measured temperature is your outcome. Keep the amount of water, cup type, starting temperature and location as similar as possible. Conditions are rarely perfect. Record differences rather than hiding them, so others can judge what your experiment actually shows."
+          }
+        },
+        {
+          "kind": "table",
+          "caption": {
+            "de": "Dein Plan für den Vergleich",
+            "en": "Your comparison plan"
+          },
+          "head": [
+            {
+              "de": "Du änderst",
+              "en": "You change"
+            },
+            {
+              "de": "Du hältst gleich",
+              "en": "You keep the same"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "de": "Deckel: mit oder ohne",
+                "en": "Lid: with or without"
+              },
+              {
+                "de": "Bechertyp und Wassermenge",
+                "en": "Cup type and amount of water"
+              }
+            ],
+            [
+              {
+                "de": "Nur diese Bedingung",
+                "en": "Only this condition"
+              },
+              {
+                "de": "Starttemperatur, Standort und Wartezeit",
+                "en": "Starting temperature, location and waiting time"
+              }
+            ]
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Welche drei Dinge würdest du bei einem Deckelvergleich gleich halten?",
+            "en": "Which three things would you keep the same when comparing lids?"
+          }
+        }
+      ]
+    },
+    {
+      "key": "ablauf",
+      "title": {
+        "de": "Ein Plan macht Ergebnisse vergleichbar",
+        "en": "A plan makes results comparable"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Könnte eine andere Gruppe deinen Versuch genauso durchführen? Dafür braucht sie mehr als ein Foto. Notiere Material, Mengen, Messzeiten und die Stelle, an der du die Temperatur misst.",
+            "en": "Could another group repeat your experiment? They need more than a photograph. Record the equipment, amounts, measurement times and where you measure the temperature."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Miss nicht jedes Mal anders: Der Fühler darf beispielsweise nicht einmal die Becherwand berühren und beim nächsten Mal frei im Wasser hängen. Wiederholungen zeigen, wie stark die Ergebnisse schwanken. Sie machen aber einen ständig falsch anzeigenden Fühler nicht richtig. Prüfe deshalb auch das Messverfahren. Ein ehrliches Protokoll enthält unerwartete Beobachtungen und nicht nur die passenden Werte.",
+            "en": "Use the same method each time. For example, the probe should not touch the cup wall in one reading and hang freely in the water in another. Repeated trials reveal variation, but they cannot fix a probe that always reads too high. Check the method as well. An honest record includes unexpected observations, not just convenient values."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Was müsste in deinem Versuchsplan stehen, damit eine andere Gruppe ihn wiederholen kann?",
+            "en": "What must your plan contain so another group can repeat it?"
+          }
+        }
+      ]
+    },
+    {
+      "key": "schluss",
+      "title": {
+        "de": "Was darfst du aus dem Versuch schließen?",
+        "en": "What can you conclude?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Reicht ein kleiner Unterschied für die Behauptung „Der Deckel gewinnt immer“? Nicht unbedingt. Vergleiche den Unterschied mit der Streuung deiner Wiederholungen und der Genauigkeit des Messgeräts.",
+            "en": "Does a small difference justify saying “the lid always wins”? Not necessarily. Compare the difference with variation between trials and the precision of the measuring device."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Schreibe zuerst, was du beobachtet hast. Danach kommt deine Erklärung. „Mit Deckel war das Wasser nach zehn Minuten wärmer“ gilt für die geprüften Bedingungen. Es beweist noch nicht, dass jeder Deckel an jedem Becher gleich wirkt. Ein Ergebnis, das deiner Vermutung widerspricht, ist kein gescheiterter Versuch. Es hilft dir, eine bessere Erklärung oder einen besseren nächsten Test zu finden.",
+            "en": "First describe what you observed, then offer an explanation. “With the lid, the water was warmer after ten minutes” applies to the conditions you tested. It does not prove that every lid works equally well on every cup. A result that challenges your prediction is not a failed experiment. It helps you find a better explanation or next test."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Wie würdest du ein Ergebnis vorstellen, das deiner ersten Vermutung widerspricht?",
+            "en": "How would you present a result that challenges your initial prediction?"
+          }
+        },
+        {
+          "kind": "sources",
+          "items": [
+            {
+              "label": {
+                "de": "Hamburg: Physik – Bildungsplan",
+                "en": "Hamburg: physics curriculum"
+              },
+              "url": "https://dokumente.hamburg.de/resource/blob/798534/4cf0047ad61effacd1ff7e6ad819fa41/physik-data.pdf"
+            },
+            {
+              "label": {
+                "de": "NIST: Versuchsplanung",
+                "en": "NIST: experimental design"
+              },
+              "url": "https://www.itl.nist.gov/div898/handbook/pri/section1/pri1.htm"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "kind": "cloze",
+      "title": {
+        "de": "1. Die wichtigsten Begriffe",
+        "en": "1. The key ideas"
+      },
+      "intro": {
+        "de": "Ergänze die fehlenden Wörter. Schau bei Bedarf im Pfad nach.",
+        "en": "Fill in the missing words. Look back through the path if needed."
+      },
+      "text": {
+        "de": "Eine prüfbare Vermutung heißt ___. Im Versuch ändern wir gezielt eine ___. Das Ergebnis liefert eine ___. Gleiche Bedingungen ermöglichen einen fairen ___. Der Ablauf steht im ___. Mehrere Durchgänge heißen ___. Unterschiedliche Messwerte zeigen eine ___. Aus den Beobachtungen entwickeln wir eine ___.",
+        "en": "A testable prediction is a ___. We deliberately change one ___. An outcome is recorded by a ___. Similar conditions allow a fair ___. The procedure is written in a ___. Multiple trials are ___. Differences between readings show ___. We use observations to develop an ___."
+      }
+    },
+    {
+      "kind": "compare",
+      "title": {
+        "de": "2. Vergleichen und erklären",
+        "en": "2. Compare and explain"
+      },
+      "intro": {
+        "de": "Erkläre deine Antwort in drei bis vier Sätzen.",
+        "en": "Explain your answer in three or four sentences."
+      },
+      "text": {
+        "de": "Vergleiche zwei Pläne: Eine Gruppe verändert nur den Deckel. Eine andere verändert Deckel, Wassermenge und Bechertyp zugleich. Welche Frage kann jede Gruppe beantworten – und welche nicht?",
+        "en": "Compare two plans: one group changes only the lid; another changes the lid, water amount and cup type together. What can each group find out, and what remains uncertain?"
+      }
+    },
+    {
+      "kind": "reflect",
+      "title": {
+        "de": "3. Deine Idee für den Alltag",
+        "en": "3. Your everyday idea"
+      },
+      "intro": {
+        "de": "Entwickle eine Idee und begründe sie in drei bis vier Sätzen.",
+        "en": "Develop an idea and explain it in three or four sentences."
+      },
+      "text": {
+        "de": "Wähle eine Alltagsbehauptung zu Kleidung, Sport oder Verpackungen. Entwirf einen ungefährlichen Vergleich auf Papier: Was änderst du, was misst du, was bleibt gleich?",
+        "en": "Choose an everyday claim about clothing, sport or packaging. Plan a safe comparison on paper: what would you change, measure and keep the same?"
+      }
+    }
+  ]
+}

@@ -8,6 +8,7 @@ from playwright.sync_api import sync_playwright, expect
 
 origin = sys.argv[1].rstrip('/')
 partial = '--partial' in sys.argv
+smoke = '--smoke' in sys.argv
 with sync_playwright() as p:
     browser = p.chromium.launch(headless=True, args=['--no-sandbox'])
     context = browser.new_context(viewport={'width': 1400, 'height': 1000})
@@ -22,7 +23,7 @@ with sync_playwright() as p:
     upper = [m for m in physics['modules'] if m.get('level') == 'sek2']
     acoustics = next(m for m in physics['modules'] if m['key'] == 'akustik')
     assert len(upper) >= 3 if partial else len(upper) == 4
-    assert sum(len(m['paths']) for m in upper) >= 10 if partial else sum(len(m['paths']) for m in upper) == 13
+    assert sum(len(m['paths']) for m in upper) >= (10 if partial else 16)
     assert len(acoustics['paths']) == 5
     page.goto(origin, wait_until='domcontentloaded')
     page.get_by_role('button', name=re.compile('Lernpfade')).first.click()
@@ -33,6 +34,11 @@ with sync_playwright() as p:
         expect(page.get_by_role('heading', name=module['title']['de'], exact=True)).to_be_visible()
     print('PASS physics accessible through secondary-2 tab,', len(upper), 'modules and no API key', flush=True)
     targets = [(m, path) for m in upper for path in m['paths']] + [(acoustics, path) for path in acoustics['paths'] if path['key'] in ['musik-und-klangfarben', 'echo-und-raumakustik', 'doppler-echo-und-ultraschall']]
+    if smoke:
+        targets = [(module, path) for module, path in targets if path['key'] in [
+            'phys2-warum-elektronik-zeit-braucht', 'phys2-wellen-als-massstab',
+            'phys2-geschichte-des-universums', 'phys2-elektronen-und-moeglichkeiten',
+        ]]
     for module, path in targets:
         page.goto(origin + '/?lernpfad=physik/' + module['key'] + '/' + path['key'], wait_until='domcontentloaded')
         pages = len(path['screens']) + 1

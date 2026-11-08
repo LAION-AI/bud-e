@@ -29,8 +29,8 @@
         {
           "kind": "paragraph",
           "text": {
-            "de": "Im Kohlekraftwerk setzt Verbrennung chemische Energie frei. Wasser wird erhitzt, Dampf treibt eine Turbine, diese den Generator. Bei einer Gasturbine treiben heiße Verbrennungsgase die Turbine direkt. Ein Gas-und-Dampf-Kraftwerk nutzt ihre Abwärme zusätzlich für eine Dampfturbine. Nicht die gesamte eingesetzte Energie wird elektrisch nutzbar: Wärme gelangt auch an die Umgebung. Kohle und Erdgas sind endliche fossile Energieträger. Ihre Verbrennung setzt CO₂ frei; weitere Luftschadstoffe hängen vom Verfahren ab. Regelbare Leistung ist ein Vorteil, bedeutet aber nicht Folgenlosigkeit.",
-            "en": "Burning coal releases chemical energy. Water is heated, steam drives a turbine, and the turbine drives the generator. In a gas turbine, hot combustion gases turn the turbine directly. A combined-cycle plant additionally uses their waste heat for a steam turbine. Not all input energy becomes useful electrical energy: heat also passes into the surroundings. Coal and natural gas are finite fossil fuels. Their combustion releases CO₂; other air pollutants depend on the process. Controllable output is an advantage, but does not mean there are no environmental consequences."
+            "de": "Im Kohlekraftwerk erhitzt Verbrennung Wasser. Dampf dreht eine Turbine, die den Generator antreibt. Eine Gasturbine nutzt heiße Verbrennungsgase direkt. Ein Gas-und-Dampf-Kraftwerk verwendet deren Abwärme zusätzlich für eine Dampfturbine. Nicht alles wird elektrisch nutzbar: Wärme geht auch zur Umgebung. Kohle und Erdgas sind endliche fossile Energieträger. Verbrennung setzt CO₂ frei. Ihre Leistung lässt sich steuern, aber ihre Umweltfolgen verschwinden dadurch nicht.",
+            "en": "In a coal plant, combustion heats water. Steam turns a turbine that drives the generator. A gas turbine uses hot combustion gases directly. A combined-cycle plant also uses their waste heat for a steam turbine. Not all energy becomes useful electricity: heat also reaches the surroundings. Coal and natural gas are finite fossil fuels. Burning releases CO₂. Their output can be controlled, but that does not remove environmental impacts."
           }
         },
         {
@@ -72,8 +72,8 @@
         {
           "kind": "paragraph",
           "text": {
-            "de": "Im Kernkraftwerk liefert Kernspaltung Energie: Schwere Atomkerne werden gespalten. Die frei werdende Energie erhitzt Wasser; Dampf treibt Turbine und Generator. Kernspaltung ist keine Verbrennung. Im Betrieb entsteht wenig CO₂, doch Brennstoffgewinnung, Bau, Kühlung, Unfallvorsorge und radioaktive Abfälle bleiben wichtige Fragen. Biomasse ist ebenfalls nicht automatisch klimaneutral: Verbrennung setzt CO₂ frei; Nachwachsen, Landnutzung und Transport beeinflussen die Bilanz. Reststoffe können andere Folgen haben als eigens angebaute Energiepflanzen. Brennstoffe sind lagerbar und damit zeitlich gezielt nutzbar.",
-            "en": "In a nuclear plant, fission supplies energy: heavy atomic nuclei split. Released energy heats water; steam drives a turbine and generator. Fission is not combustion. Operation releases little CO₂, but fuel extraction, construction, cooling, accident precautions and radioactive waste remain important issues. Biomass is not automatically climate-neutral either: burning releases CO₂, while regrowth, land use and transport affect the balance. Residues can have different impacts from crops grown specifically for energy. Fuels can be stored, allowing their use to be timed."
+            "de": "Im Kernkraftwerk werden schwere Atomkerne gespalten. Die frei werdende Energie erhitzt Wasser. Das ist keine Verbrennung. Dampf, Turbine und Generator können trotzdem ähnlich aussehen. Im Betrieb entsteht wenig CO₂; Bau, Brennstoff, Kühlung, Unfallvorsorge und radioaktive Abfälle bleiben wichtige Fragen. Auch Biomasse ist nicht automatisch klimaneutral. Beim Brennen entsteht CO₂. Nachwachsen, Flächenbedarf und Transport zählen mit. Lagerbare Brennstoffe lassen sich zeitlich gezielt einsetzen.",
+            "en": "In a nuclear plant, heavy nuclei split. The released energy heats water. This is not combustion, although steam, turbine and generator can look similar. Operation releases little CO₂, but construction, fuel, cooling, accident precautions and radioactive waste remain important. Biomass is not automatically climate-neutral either. Burning releases CO₂. Regrowth, land use and transport count too. Stored fuels can be used at selected times."
           }
         },
         {
@@ -107,8 +107,8 @@
         {
           "kind": "paragraph",
           "text": {
-            "de": "Windleistung schwankt mit dem Wetter; auch Wasserzufluss kann schwanken. Ein Stausee ermöglicht, vorhandenes Wasser gezielt zu nutzen, hat aber begrenzten Inhalt. Wasserkraft verändert Flüsse, Lebensräume und Wanderwege von Fischen. Windanlagen brauchen geeignete Standorte; Landschaft, Geräusche und Artenschutz gehören zur Planung. Beide benötigen Material und Bauarbeiten. „Erneuerbar“ beschreibt eine sich erneuernde Quelle, nicht eine folgenlose Anlage. Vergleiche deshalb Herkunft der Energie, zeitliche Verfügbarkeit und Umweltwirkungen getrennt. Eine einzige Kennzahl beschreibt nicht alles.",
-            "en": "Wind output varies with weather; river flow can vary too. A reservoir lets available water be used at selected times, but has limited contents. Hydropower changes rivers, habitats and fish migration routes. Wind installations need suitable locations; landscape, noise and wildlife protection matter in planning. Both require materials and construction. “Renewable” describes a replenished source, not an installation without consequences. Compare energy origin, availability over time and environmental effects separately. One figure cannot describe everything."
+            "de": "Wind und Wasserzufluss schwanken. Ein Stausee kann Wasser für später zurückhalten, ist aber nicht unendlich groß. Wasserkraft verändert Flüsse und Lebensräume, etwa Wanderwege von Fischen. Bei Windanlagen zählen Standort, Geräusche, Landschaft und Artenschutz. Beide brauchen Material und Bauarbeiten. Erneuerbar heißt: Die Quelle erneuert sich. Es heißt nicht: Die Anlage hat keine Folgen. Vergleiche daher getrennt, woher die Energie kommt, wann sie verfügbar ist und was die Anlage verändert.",
+            "en": "Wind and river flow vary. A reservoir can hold water for later but is not unlimited. Hydropower changes rivers and habitats, including fish migration routes. Wind installations require attention to location, noise, landscape and wildlife. Both need materials and construction. Renewable means the source is replenished. It does not mean the plant has no effects. Compare energy origin, timing and environmental changes separately."
           }
         },
         {
@@ -142,8 +142,8 @@
         {
           "kind": "paragraph",
           "text": {
-            "de": "Solarthermie nutzt Sonnenstrahlung zum Erwärmen eines Stoffes, beispielsweise Wasser. Große solarthermische Kraftwerke können Sonnenlicht mit Spiegeln bündeln und darüber Dampf, Turbine und Generator antreiben. Das ist ein anderer Weg als PV auf dem Dach. Beide sind von Sonnenangebot und Standort abhängig; nachts fehlt direkte Sonnenstrahlung. Speicher und Netz können zeitliche Unterschiede ausgleichen. Auch Solaranlagen brauchen Fläche, Material und Herstellung. Vergleiche daher zuerst den gewünschten Ausgang: elektrische Energie oder Wärme? Gleiche Fläche allein beantwortet diese Frage nicht.",
-            "en": "Solar thermal systems use sunlight to heat a material, such as water. Large solar thermal power plants can concentrate sunlight with mirrors and then drive steam, a turbine and a generator. This differs from rooftop PV. Both depend on sunlight and location; direct sunlight is absent at night. Storage and the grid can balance differences over time. Solar installations also require area, materials and manufacturing. First compare the desired output: electricity or heat? Equal area alone does not answer this question."
+            "de": "Solarthermie erwärmt mit Sonnenstrahlung einen Stoff, oft Wasser. In großen Anlagen bündeln Spiegel Sonnenlicht. Die Wärme kann dann über Dampf und Turbine einen Generator antreiben. Das ist nicht derselbe Weg wie bei Solarzellen. Beide brauchen Sonnenlicht; nachts fehlt die direkte Einstrahlung. Speicher und Netz helfen, diese Zeitlücke zu überbrücken. Frage zuerst nach dem Ziel: Soll das Dach elektrische Energie liefern oder Wasser erwärmen? Erst dann ist ein Vergleich sinnvoll.",
+            "en": "Solar thermal systems use sunlight to warm a material, often water. Large installations concentrate sunlight with mirrors. The heat can then drive a generator through steam and a turbine. This differs from solar cells. Both need sunlight; direct sunshine is absent at night. Storage and the grid help bridge that gap. First ask the goal: should the roof supply electricity or warm water? Then a comparison becomes useful."
           }
         },
         {
@@ -177,8 +177,8 @@
         {
           "kind": "paragraph",
           "text": {
-            "de": "Ein Pumpspeicher verschiebt Bereitstellung zeitlich; er ist keine neue Energiequelle. Das Stromnetz verbindet viele Anlagen und Nutzungen. Der Strommix beschreibt ihre gemeinsamen Beiträge für ein Gebiet und einen Zeitraum. Jahresanteile zeigen nicht, welche Leistung an einem bestimmten Abend verfügbar ist. Versorgung braucht deshalb regelbare Anlagen, wetterabhängige Quellen, Leitungen, Speicher und anpassbaren Bedarf zusammen. Vergleiche neben CO₂ im Betrieb auch Bau, Rohstoffe und Umweltfolgen. Aktuelle Anteile ändern sich; belastbare Angaben nennen Quelle, Jahr und Bezugsgröße.",
-            "en": "Pumped storage shifts availability in time; it is not a new energy source. The grid connects many plants and users. An electricity mix describes their combined contributions for a region and period. Annual shares do not show which power is available on a particular evening. Supply therefore involves controllable plants, weather-dependent sources, transmission lines, storage and flexible demand together. Compare construction, resources and environmental effects as well as operational CO₂. Current shares change; reliable figures state source, year and reference quantity."
+            "de": "Ein Pumpspeicher verschiebt Energie auf später. Er ersetzt keine Quelle, die ihn vorher lädt. Das Netz verbindet Anlagen und Nutzungen. Strommix heißt: Welche Anlagen tragen in einem Gebiet und Zeitraum zur elektrischen Energie bei? Jahresanteile verraten nicht, was an einem bestimmten Abend verfügbar ist. Dafür müssen Quellen, Speicher, Leitungen und Bedarf zusammenspielen. Zahlen zum Strommix ändern sich. Achte deshalb auf Jahr, Quelle und darauf, welche Menge verglichen wird.",
+            "en": "Pumped storage shifts energy to a later time. It cannot replace the source that charges it first. The grid connects plants and users. An electricity mix describes which plants contribute energy in a region and period. Annual shares do not reveal what is available on a particular evening. Sources, storage, lines and demand must work together. Electricity-mix figures change. Check the year, source and quantity being compared."
           }
         },
         {
@@ -199,9 +199,9 @@
             {
               "label": {
                 "de": "Hamburg: Bildungsplan Physik (2024)",
-                "en": "Hamburg: physics curriculum (2024)"
+                "en": "Hamburg: physics curriculum, energy and energy supply"
               },
-              "url": "https://www.hamburg.de/resource/blob/798534/4cf0047ad61effacd1ff7e6ad819fa41/physik-data.pdf"
+              "url": "https://dokumente.hamburg.de/resource/blob/798534/4cf0047ad61effacd1ff7e6ad819fa41/physik-data.pdf"
             },
             {
               "label": {
@@ -262,27 +262,27 @@
     {
       "kind": "compare",
       "title": {
-        "de": "2. Erklären und vergleichen (AB II)",
-        "en": "2. Explain and compare (level II)"
+        "de": "2. Vergleichen und erklären",
+        "en": "2. Compare and explain"
       },
       "intro": {
-        "de": "Antworte mit drei bis vier kurzen Sätzen. Nutze das Gelesene und begründe deinen Vergleich.",
-        "en": "Answer in three or four short sentences. Use what you have read and explain your comparison."
+        "de": "Erkläre deinen Vergleich in drei kurzen Sätzen.",
+        "en": "Explain your comparison in three short sentences."
       },
       "text": {
-        "de": "Vergleiche Kohlekraftwerk, Windrad und Photovoltaik: Woher kommt die Energie? Welche Umwandlungen führen zur elektrischen Energie? Wovon hängt die Verfügbarkeit ab? Erkläre anschließend, warum ein Pumpspeicher eine andere Rolle hat.",
-        "en": "Compare a coal plant, wind turbine and photovoltaics: Where does energy come from? Which conversions lead to electrical energy? What determines availability? Then explain why pumped storage has a different role."
+        "de": "Vergleiche ein Windrad mit Photovoltaik. Welche Umwandlungsschritte unterscheiden sich? Begründe, warum beide durch Speicher oder andere Quellen ergänzt werden können.",
+        "en": "Compare a wind turbine with photovoltaics. Which conversion steps differ? Explain why both can benefit from storage or other sources."
       }
     },
     {
       "kind": "reflect",
       "title": {
-        "de": "3. Deine Idee im Alltag (AB III)",
-        "en": "3. Your idea for everyday life (level III)"
+        "de": "3. Deine Idee",
+        "en": "3. Your idea"
       },
       "intro": {
-        "de": "Entwickle eine eigene Idee in drei bis vier kurzen Sätzen. Begründe sie mit Physik; mehrere Lösungen sind möglich.",
-        "en": "Develop your own idea in three or four short sentences. Support it with physics; several answers are possible."
+        "de": "Beschreibe und begründe deine Idee in drei kurzen Sätzen.",
+        "en": "Describe and explain your idea in three short sentences."
       },
       "text": {
         "de": "Gestalte ein Infoplakat für deinen Wohnort. Wähle zwei verschiedene Quellen und einen Speicher. Erkläre, wie sie sich ergänzen könnten. Nenne eine Umweltfrage und eine fehlende Information. Mehrere Kombinationen sind möglich.",

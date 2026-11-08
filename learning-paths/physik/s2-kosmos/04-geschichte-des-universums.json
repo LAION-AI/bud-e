@@ -1,0 +1,242 @@
+{
+  "key": "phys2-geschichte-des-universums",
+  "title": {
+    "de": "Woher wissen wir, dass das Universum eine Geschichte hat?",
+    "en": "How do we know the universe has a history?"
+  },
+  "summary": {
+    "de": "Altes Licht, Expansion und Hintergrundstrahlung verbinden Beobachtungen mit einer kosmischen Geschichte – und offenen Fragen.",
+    "en": "Old light, expansion and background radiation connect observations to cosmic history and open questions."
+  },
+  "icon": "🌌",
+  "accent": "violet",
+  "minutes": 18,
+  "screens": [
+    {
+      "key": "altes-licht",
+      "title": {
+        "de": "Ein Blick in verschiedene Vergangenheiten",
+        "en": "Looking into different pasts"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Warum zeigt ein Weltraumfoto nicht alles so, wie es gerade jetzt ist? Licht braucht Zeit. Mondlicht erreicht uns nach gut einer Sekunde, Sonnenlicht nach ungefähr acht Minuten. Von fernen Galaxien sehen wir viel ältere Zustände. Ein Lichtjahr ist deshalb eine Entfernung: die Strecke, die Licht im Vakuum in einem Jahr zurücklegt. Eine Aufnahme verbindet Strahlung, die zu ganz unterschiedlichen Zeiten ausgesendet wurde.",
+            "en": "Why does a space photograph not show everything as it is right now? Light takes time to travel. Moonlight reaches us after a little over a second and sunlight after roughly eight minutes. Distant galaxies appear in much earlier states. A light-year is therefore a distance: the distance light travels through vacuum in one year. One image combines radiation emitted at very different times."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Um daraus eine Entwicklungsgeschichte zu gewinnen, vergleichen Forschende viele Objekte und Messarten. Entfernung lässt sich nicht allein aus scheinbarer Helligkeit ablesen: Ein schwacher Punkt kann weit entfernt oder von sich aus wenig leuchtkräftig sein. Geeignete Vergleichsobjekte und weitere Messungen helfen. Bei sehr großen Entfernungen verändert sich außerdem das Universum während der Lichtreise. Lichtlaufzeit und heutige Entfernung sind dann nicht einfach dieselbe Zahl in anderen Einheiten. Ein gutes kosmisches Zeitbild zeigt deshalb sowohl Beobachtungszeit als auch die Annahmen, die Entfernungen erschließen.",
+            "en": "Researchers compare many objects and kinds of measurement to reconstruct history. Apparent brightness alone does not reveal distance: a faint point may be far away or intrinsically dim. Suitable reference objects and additional measurements help. At very large distances the universe also changes during the light’s journey. Travel time and present distance are then not simply the same number in different units. A useful cosmic timeline therefore shows observation times and the assumptions used to infer distances."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "title": {
+            "de": "Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Beschrifte ein erfundenes Galaxienfoto mit „Aufnahmezeit“ und „Zeit der Lichtaussendung“. Warum sind beide Angaben wichtig?",
+            "en": "Label an imaginary galaxy image with recording time and light-emission time. Why do both matter?"
+          }
+        }
+      ]
+    },
+    {
+      "key": "expansion",
+      "title": {
+        "de": "Keine Explosion von einem Mittelpunkt",
+        "en": "Not an explosion from a centre"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Warum zeigen viele weit entfernte Galaxien zu längeren Wellenlängen verschobene Spektrallinien? Das kosmologische Modell beschreibt großräumig wachsende Abstände. Während Licht unterwegs ist, wächst seine Wellenlänge mit dem Maßstab des Raums. Die Rotverschiebung z = (λₑ−λₛ)/λₛ vergleicht empfangene Wellenlänge λₑ mit ausgesendeter λₛ. Zum Identifizieren brauchst du mehrere bekannte Linien: Die Farbe eines Bildpunkts allein genügt nicht.",
+            "en": "Why do many distant galaxies show spectral lines shifted to longer wavelengths? The cosmological model describes large-scale growing separations. As light travels, its wavelength grows with the scale of space. Redshift z = (λᵣ−λₑ)/λₑ compares received wavelength λᵣ with emitted wavelength λₑ. Identification needs several known lines: a pixel’s colour alone is not enough."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Für nicht zu große kosmische Entfernungen beschreibt v ≈ H₀d den beobachteten Zusammenhang zwischen Entfernung d und Expansionsgeschwindigkeit v. H₀ ist die heutige Expansionsrate, nicht eine Geschwindigkeit mit derselben Bedeutung überall. Auf großen Skalen braucht man die zeitliche Entwicklung des Modells. Expansion bedeutet keinen ausgezeichneten Mittelpunkt und keinen nötigen leeren Außenraum. Ein sich dehnendes Punkteraster kann helfen: Von jedem Punkt entfernen sich andere. Gebundene Systeme wie Atome, Menschen und Planetensysteme wachsen jedoch nicht einfach mit. Ihre inneren Bindungen bestimmen ihr Verhalten.",
+            "en": "For moderate cosmic distances, v ≈ H₀d describes the relationship between distance d and recession speed v. H₀ is the present expansion rate, not a speed with one meaning everywhere. At large scales the model’s evolution over time matters. Expansion requires neither a privileged centre nor empty surroundings outside. A stretching dot grid can help: other dots recede from every dot. Bound systems such as atoms, people and planetary systems do not simply expand with it. Their internal binding governs their behaviour."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "title": {
+            "de": "Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Zeichne ein wachsendes Punkteraster aus Sicht zweier Punkte. Welche verbreitete Vorstellung vom Urknall korrigiert dieser Vergleich?",
+            "en": "Draw a growing dot grid from two points’ viewpoints. Which common picture of the Big Bang does this comparison correct?"
+          }
+        }
+      ]
+    },
+    {
+      "key": "hintergrund",
+      "title": {
+        "de": "Ein altes Licht bleibt überall messbar",
+        "en": "Ancient light remains measurable everywhere"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Wie kann Licht aus einer Zeit stammen, bevor es Sterne gab? Das frühe Universum war heiß und dicht. Freie Elektronen streuten Licht häufig, ähnlich wie dichter Nebel Sicht verhindert. Nach ungefähr 380 000 Jahren konnten sich viele Elektronen dauerhaft an Kerne binden. Das Universum wurde für dieses Licht weitgehend durchsichtig. Die damals frei reisende Strahlung erreicht uns heute aus allen Richtungen als kosmische Mikrowellen-Hintergrundstrahlung.",
+            "en": "How can light come from a time before stars existed? The early universe was hot and dense. Free electrons scattered light frequently, somewhat as thick fog prevents clear vision. After about 380,000 years, many electrons could remain bound to nuclei. The universe became largely transparent to this light. Radiation that then travelled freely reaches us today from all directions as the cosmic microwave background."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Durch die Expansion wurden ihre Wellenlängen stark gedehnt. Ihr Spektrum entspricht heute ungefähr einem thermischen Strahler bei 2,7 Kelvin. Das ist kein normales Foto des Anfangsmoments. Satelliten wie Planck untersuchten auch winzige Temperaturunterschiede. Sie enthalten Hinweise auf frühe Dichteunterschiede, aus denen sich später Strukturen entwickeln konnten. Zusätzlich passen die beobachteten Häufigkeiten leichter Elemente zu Berechnungen einer heißen frühen Phase. Erst mehrere unabhängige Befunde machen das Modell stark. Die Farben einer Hintergrundkarte zeigen künstlich verstärkte Messunterschiede, nicht sichtbare bunte Flecken am Himmel.",
+            "en": "Expansion greatly stretched its wavelengths. Its spectrum now resembles thermal radiation at about 2.7 kelvin. It is not an ordinary photograph of the first instant. Satellites such as Planck also studied tiny temperature differences. These provide clues to early density differences from which later structure could develop. Observed abundances of light elements also fit calculations of an early hot phase. Several independent findings strengthen the model. Colours on a background map artificially emphasise measured differences; they are not visible coloured patches in the sky."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "title": {
+            "de": "Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Welche Legende würdest du einer bunten Hintergrundkarte geben? Erkläre, was gemessen wurde und warum dies kein Foto des Urknalls ist.",
+            "en": "What legend would you give a colourful background map? Explain what was measured and why it is not a photograph of the Big Bang."
+          }
+        }
+      ]
+    },
+    {
+      "key": "offene-fragen",
+      "title": {
+        "de": "Dunkel heißt nicht dasselbe",
+        "en": "Dark does not mean the same thing"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Warum sprechen Forschende von Materie, die sie nicht leuchten sehen? Sterne in Galaxien, Galaxienhaufen und die Ablenkung von Licht zeigen gravitative Wirkungen, die sichtbare Materie allein im Standardmodell nicht erklärt. Dunkle Materie bezeichnet einen zusätzlichen Materieanteil, dessen genaue Natur noch ungeklärt ist. „Dunkel“ bedeutet hier nicht einfach kalter Staub. Verschiedene unabhängige Beobachtungen müssen gemeinsam erklärt werden, nicht nur eine einzelne auffällige Kurve.",
+            "en": "Why do researchers discuss matter they cannot see shining? Stars in galaxies, galaxy clusters and light deflection show gravitational effects that visible matter alone does not explain within the standard model. Dark matter denotes an additional matter component whose precise nature remains unresolved. “Dark” does not simply mean cold dust. Several independent observations must be explained together, not just one unusual curve."
+          }
+        },
+        {
+          "kind": "list",
+          "items": [
+            {
+              "de": "Dunkle Energie ist ein anderer Begriff: Er bezeichnet im Modell einen Beitrag zur beschleunigten großräumigen Expansion. Dazu passen unter anderem Beobachtungen bestimmter ferner Sternexplosionen zusammen mit weiteren kosmologischen Daten. Dunkle Materie ist also nicht der Treibstoff dunkler Energie. Beide Begriffe markieren unterschiedliche Rollen und offene Fragen.",
+              "en": "Dark energy is a different term: within the model it describes a contribution to accelerated large-scale expansion. Observations of certain distant stellar explosions, together with other cosmological data, support this picture. Dark matter is therefore not fuel for dark energy. The terms describe different roles and open questions."
+            },
+            {
+              "de": "Wissenschaftliche Modelle dürfen solche Fragen enthalten; entscheidend ist, welche überprüfbaren Vorhersagen sie liefern. Neue Messungen können Parameter genauer bestimmen oder Widersprüche zeigen. Eine interessante Kosmosgeschichte trennt deshalb drei Ebenen: gemessener Befund, modellgestützter Schluss und noch unbekannte Ursache.",
+              "en": "Scientific models can contain unresolved questions; what matters is their testable predictions. New measurements can refine parameters or reveal disagreements. An engaging cosmic story therefore separates measured evidence, model-supported inference and an as-yet unknown cause."
+            }
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "title": {
+            "de": "Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Entwirf eine ehrliche Forschungs-Schlagzeile über eine offene Frage. Welche zusätzliche Beobachtung würde deine bevorzugte Erklärung wirklich prüfen?",
+            "en": "Write an honest research headline about an open question. What further observation would genuinely test your preferred explanation?"
+          }
+        },
+        {
+          "kind": "sources",
+          "items": [
+            {
+              "label": {
+                "de": "NASA: Entwicklung des Universums",
+                "en": "NASA: evolution of the universe"
+              },
+              "url": "https://science.nasa.gov/universe/overview/"
+            },
+            {
+              "label": {
+                "de": "ESA: Planck und die Hintergrundstrahlung",
+                "en": "ESA: Planck and the cosmic microwave background"
+              },
+              "url": "https://www.esa.int/Science_Exploration/Space_Science/Planck/Planck_science_highlights"
+            },
+            {
+              "label": {
+                "de": "NASA: Dunkle Materie",
+                "en": "NASA: dark matter"
+              },
+              "url": "https://science.nasa.gov/dark-matter/"
+            },
+            {
+              "label": {
+                "de": "NASA: Dunkle Energie",
+                "en": "NASA: dark energy"
+              },
+              "url": "https://science.nasa.gov/dark-energy/"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "kind": "cloze",
+      "title": {
+        "de": "1. Lückentext",
+        "en": "1. Fill in the blanks"
+      },
+      "intro": {
+        "de": "Ergänze acht Fachwörter aus dem Gelesenen.",
+        "en": "Complete eight technical terms from the reading."
+      },
+      "text": {
+        "de": "Ein Lichtjahr ist eine Einheit der ___. Fernes Licht zeigt frühere ___ seiner Quelle. Die großräumige Ausdehnung heißt ___. Dabei wächst die ___ des reisenden Lichts. Die Bindung freier Elektronen ermöglichte die weitgehende ___ des Universums. Seine alte Strahlung messen wir als Mikrowellen-___. Zusätzliche gravitative Wirkungen werden im Standardmodell dunkler ___ zugeordnet. Beschleunigte Expansion wird mit dunkler ___ beschrieben.",
+        "en": "A light-year is a unit of ___. Distant light shows earlier ___ of its source. Large-scale growth is called ___. It increases the travelling light’s ___. Binding free electrons helped create cosmic ___. We detect ancient radiation as the microwave ___. Additional gravitational effects are attributed to dark ___ in the standard model. Accelerated expansion is described using dark ___."
+      }
+    },
+    {
+      "kind": "compare",
+      "title": {
+        "de": "2. Erklären und vergleichen",
+        "en": "2. Explain and compare"
+      },
+      "intro": {
+        "de": "Antworte mit drei bis vier kurzen Sätzen. Begründe mit dem Gelesenen; du brauchst nichts auszurechnen.",
+        "en": "Answer in three or four short sentences. Use the reading to explain your reasoning; no calculation is needed."
+      },
+      "text": {
+        "de": "Vergleiche Rotverschiebung und Mikrowellen-Hintergrundstrahlung: Was wird jeweils gemessen, und welchen Teil der kosmischen Geschichte stützt es? Erkläre anschließend, warum dunkle Materie und dunkle Energie keine austauschbaren Namen sind.",
+        "en": "Compare redshift and the microwave background: what is measured in each, and which part of cosmic history does it support? Then explain why dark matter and dark energy are not interchangeable names."
+      }
+    },
+    {
+      "kind": "reflect",
+      "title": {
+        "de": "3. Deine Idee",
+        "en": "3. Your idea"
+      },
+      "intro": {
+        "de": "Entwickle in drei bis vier kurzen Sätzen eine eigene begründete Idee. Mehrere Antworten sind möglich.",
+        "en": "Develop your own reasoned idea in three or four short sentences. Several answers are possible."
+      },
+      "text": {
+        "de": "Du gestaltest eine Kosmos-Ausstellung für Menschen aus deinem Umfeld. Wähle zwei Beobachtungen und eine offene Frage. Begründe, wie du Neugier weckst, ohne einen Mittelpunkt der Expansion oder bereits gelöste Rätsel vorzutäuschen.",
+        "en": "Design a cosmic-history exhibit for people around you. Choose two observations and one open question. Explain how to inspire curiosity without inventing an expansion centre or presenting unresolved puzzles as solved."
+      }
+    }
+  ]
+}

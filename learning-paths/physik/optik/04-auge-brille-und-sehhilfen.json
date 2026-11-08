@@ -1,0 +1,223 @@
+{
+  "key": "auge-brille-und-sehhilfen",
+  "title": {
+    "de": "Warum eine Brille nicht einfach alles vergrößert",
+    "en": "Why glasses do more than magnify"
+  },
+  "summary": {
+    "de": "Entdecke, wie Licht zum Auge passt und warum verschiedene Sehhilfen verschiedene Aufgaben haben.",
+    "en": "Explore how light fits the eye and why different visual aids solve different problems."
+  },
+  "level": "sek1",
+  "icon": "👓",
+  "accent": "sky",
+  "minutes": 14,
+  "screens": [
+    {
+      "key": "netzhaut",
+      "title": {
+        "de": "Wo muss der Buchstabe scharf werden?",
+        "en": "Where must the letter come into focus?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Warum kannst du ein Buch erst nah und dann die Tafel weit weg ansehen? Licht wird an der Hornhaut und der Augenlinse gebrochen. Die Netzhaut liegt hinten im Auge und enthält lichtempfindliche Zellen. Für ein scharfes Bild müssen Strahlen von einem Gegenstandspunkt dort möglichst eng zusammentreffen. Wenn sie sich über eine größere Fläche verteilen, wirkt dieser Punkt unscharf.",
+            "en": "How can you look at a nearby book and then a distant board? Light is refracted by the cornea and lens. The retina at the back of the eye contains light-sensitive cells. For a sharp image, rays from one point on an object must meet there as closely as possible. If they spread over a larger area, that point looks blurred."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Die Augenlinse kann ihre Form ändern. Dadurch verändert sich ihre Brechwirkung; dieses Scharfstellen heißt Akkommodation. Für nahes Sehen wird mehr Brechwirkung gebraucht als für weit entfernte Dinge. Die Netzhaut wird dabei nicht wie ein Bildschirm nach hinten verschoben. Die Lichtsignale werden anschließend im Nervensystem verarbeitet. Das optische Bild allein erklärt deshalb noch nicht alles, was du erkennst. Sehen verbindet die Abbildung mit der Verarbeitung von Informationen.",
+            "en": "The lens can change shape, changing its focusing power. This focusing process is called accommodation. Nearby objects require more focusing power than distant ones. The retina is not moved backwards like a screen. Light signals are then processed by the nervous system. The optical image alone therefore does not explain everything you recognise. Vision combines image formation with information processing."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Erkläre den Unterschied zwischen „das Auge stellt scharf“ und „der Buchstabe wird heller“.",
+            "en": "Explain the difference between the eye focusing and a letter becoming brighter."
+          }
+        }
+      ]
+    },
+    {
+      "key": "pupille",
+      "title": {
+        "de": "Die Pupille ist kein Schärferegler",
+        "en": "The pupil is not the focusing control"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Warum wird die dunkle Öffnung im Auge bei hellem Licht kleiner? Diese Öffnung heißt Pupille. Die Iris, der farbige Ring darum, verändert ihre Größe. So gelangt weniger oder mehr Licht ins Auge. Das ist etwas anderes als die Formänderung der Linse. Eine kleinere Pupille kann zwar auch die Schärfentiefe vergrößern, ersetzt aber nicht grundsätzlich eine passende Brille.",
+            "en": "Why does the dark opening in your eye become smaller in bright light? This opening is the pupil. The iris, the coloured ring around it, changes its size. That lets less or more light enter the eye. It is different from changing the lens's shape. Although a smaller pupil can increase depth of field, it cannot generally replace suitable glasses."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Schärfentiefe bedeutet: Dinge in einem größeren Entfernungsbereich wirken gleichzeitig einigermaßen scharf. Bei sehr wenig Licht fehlen dagegen wichtige Informationen. Ein helleres Bild ist trotzdem nicht automatisch besser: Blendung kann Einzelheiten verdecken. Gute Lesebeleuchtung verteilt Licht möglichst gleichmäßig und vermeidet helle Spiegelungen auf Papier oder Bildschirm. Schaue zum Beobachten von Pupillen niemals in starke Lampen oder die Sonne. Eine Zeichnung mit Iris, Pupille und Linse genügt zum Vergleichen ihrer Aufgaben.",
+            "en": "Depth of field means that objects across a larger range of distances look reasonably sharp at the same time. Very little light, however, can leave important information missing. A brighter image is not automatically better: glare can hide details. Good reading light spreads illumination evenly and avoids bright reflections on paper or a screen. Never look into strong lamps or the Sun to observe pupils. A drawing showing iris, pupil and lens is enough to compare their jobs."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Eine Leselampe blendet auf dem Tablet. Was würdest du zuerst verändern: ihre Helligkeit, ihren Ort oder die Bildschirmneigung? Begründe.",
+            "en": "A reading lamp reflects brightly on a tablet. What would you change first: brightness, lamp position or screen angle? Explain."
+          }
+        }
+      ]
+    },
+    {
+      "key": "brille",
+      "title": {
+        "de": "Welche Linse verändert welchen Lichtweg?",
+        "en": "Which lens changes which light path?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Warum hilft nicht jede Brille jeder Person? Bei Kurzsichtigkeit wird das Bild weit entfernter Dinge im entspannten Augenmodell vor der Netzhaut scharf. Eine passende Zerstreuungslinse lenkt die einfallenden Strahlen so um, dass sie auf der Netzhaut zusammentreffen können. Sie ist also nicht einfach eine Lupe. Entscheidend sind Lichtwege und die Lage des Bildes, nicht nur seine Größe.",
+            "en": "Why do the same glasses not help everyone? In a relaxed short-sighted eye model, distant objects focus in front of the retina. A suitable diverging lens redirects incoming rays so they can meet on the retina. It is not simply a magnifying glass. What matters is the light path and image position, not just image size."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Bei Weitsichtigkeit kann im entspannten Auge Brechwirkung fehlen; eine Sammellinse ergänzt sie. Jüngere Augen können manches durch Akkommodation ausgleichen, was anstrengend sein kann. Mit zunehmendem Alter wird die Linse weniger verformbar: Nahes Scharfstellen fällt schwerer. Das heißt Alterssichtigkeit und ist nicht dasselbe wie Weitsichtigkeit. Brillen und Kontaktlinsen verändern beide die Lichtwege. Welche Korrektur passt, wird durch eine Augenuntersuchung bestimmt, nicht durch das Ausprobieren fremder Brillen.",
+            "en": "A relaxed long-sighted eye may lack focusing power; a converging lens adds it. Younger eyes can compensate for some of this by accommodation, which can be tiring. As people age, the lens becomes less flexible and near focusing becomes harder. This is presbyopia, not the same as long-sightedness. Glasses and contact lenses both alter light paths. An eye examination determines the appropriate correction, rather than trying someone else's glasses."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Jemand sagt: „Meine Brille macht die Tafel heller.“ Wie würdest du erklären, was eine korrigierende Linse eigentlich verändert?",
+            "en": "Someone says their glasses make the board brighter. How would you explain what a corrective lens actually changes?"
+          }
+        }
+      ]
+    },
+    {
+      "key": "zugang",
+      "title": {
+        "de": "Größer, kontrastreicher oder vorgelesen?",
+        "en": "Larger, higher contrast or read aloud?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Warum hilft große Schrift manchmal mehr als eine hellere Lampe? Sehen ist nicht nur Scharfstellen. Die Größe eines Zeichens, sein Kontrast zum Hintergrund und störende Spiegelungen beeinflussen, ob du es erkennst. Kontrast bedeutet hier den Unterschied zwischen hellen und dunklen Bereichen. Eine Lupe vergrößert den Sehwinkel: Der Gegenstand nimmt für dein Auge einen größeren Winkel ein.",
+            "en": "Why can larger print help more than a brighter lamp? Vision involves more than focusing. A letter's size, its contrast against the background and distracting reflections affect whether you recognise it. Contrast here means the difference between light and dark areas. A magnifier increases visual angle: the object takes up a larger angle as seen by your eye."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Digitale Vergrößerung macht Schrift und Bilder größer, korrigiert aber nicht automatisch die Brechwirkung des Auges. Eine Vorlesefunktion nutzt dagegen einen anderen Informationsweg. Diese Hilfen können sich ergänzen. Bei einer Lernseite sind klare Formen, ausreichende Helligkeitsunterschiede und anpassbare Schriftgrößen oft hilfreicher als eine besonders bunte Gestaltung. Nicht alle Menschen sehen Farben gleich. Deshalb sollte ein wichtiger Hinweis nicht allein durch Rot oder Grün erkennbar sein. Eine zugängliche Gestaltung bietet mehr als eine Möglichkeit, die Information zu erfassen.",
+            "en": "Digital zoom enlarges text and images but does not automatically correct the eye's focusing power. Text-to-speech uses a different information channel. These aids can complement one another. Clear shapes, sufficient brightness contrast and adjustable font sizes often help more than a very colourful design. Not everybody sees colours in the same way. An important message should therefore not depend on red or green alone. Accessible design offers more than one way to receive the information."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Verbessere gedanklich eine Fahrplananzeige: Welche zwei Änderungen helfen beim Sehen, und welche ergänzt einen anderen Sinn?",
+            "en": "Imagine improving a timetable display. Which two changes would help vision, and which would add another sense?"
+          }
+        },
+        {
+          "kind": "sources",
+          "items": [
+            {
+              "label": {
+                "de": "National Eye Institute: Refractive errors",
+                "en": "National Eye Institute: Refractive errors"
+              },
+              "url": "https://www.nei.nih.gov/eye-health-information/eye-conditions-and-diseases/refractive-errors/types-refractive-errors"
+            },
+            {
+              "label": {
+                "de": "National Eye Institute: Low vision",
+                "en": "National Eye Institute: Low vision"
+              },
+              "url": "https://www.nei.nih.gov/eye-health-information/eye-conditions-and-diseases/low-vision"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "kind": "cloze",
+      "title": {
+        "de": "1. Lückentext",
+        "en": "1. Fill in the blanks"
+      },
+      "intro": {
+        "de": "Ergänze Begriffe aus dem Pfad.",
+        "en": "Complete the gaps using terms from this path."
+      },
+      "text": {
+        "de": "Das Bild im Auge entsteht auf der ___. Beim Scharfstellen verändert sich die Form der ___. Dieses Anpassen heißt ___. Die Öffnung im Auge heißt ___. Ihre Größe verändert die ___. Bei Kurzsichtigkeit hilft eine passende ___. Bei Weitsichtigkeit kann eine ___ Brechwirkung ergänzen. Der Unterschied zwischen hellen und dunklen Flächen heißt ___. Eine Lupe vergrößert den ___.",
+        "en": "The eye's image forms on the ___. Focusing changes the shape of the ___. This adjustment is called ___. The eye's opening is the ___. Its size is changed by the ___. Short-sightedness can be corrected using a suitable ___. A ___ can add focusing power for long-sightedness. The difference between light and dark areas is ___. A magnifier increases the ___."
+      }
+    },
+    {
+      "kind": "compare",
+      "title": {
+        "de": "2. Vergleichen und erklären",
+        "en": "2. Compare and explain"
+      },
+      "intro": {
+        "de": "Begründe deine Idee in drei bis vier Sätzen.",
+        "en": "Explain your idea in three or four sentences."
+      },
+      "text": {
+        "de": "Vergleiche Brille, größere Bildschirmschrift und hellere Beleuchtung. Welches Problem kann jede Maßnahme lösen, und warum ersetzen sie einander nicht vollständig?",
+        "en": "Compare glasses, larger screen text and brighter lighting. What problem can each address, and why can they not completely replace one another?"
+      }
+    },
+    {
+      "kind": "reflect",
+      "title": {
+        "de": "3. Deine Alltagsidee",
+        "en": "3. Your everyday idea"
+      },
+      "intro": {
+        "de": "Begründe deine Idee in drei bis vier Sätzen.",
+        "en": "Explain your idea in three or four sentences."
+      },
+      "text": {
+        "de": "Entwirf eine gut lesbare Lernkarte für Menschen mit unterschiedlichen Sehbedürfnissen. Begründe zwei Gestaltungsentscheidungen mit Licht, Bildgröße oder Kontrast und ergänze einen anderen Informationsweg.",
+        "en": "Design a learning card for people with different visual needs. Explain two choices using light, image size or contrast, and add another way to access the information."
+      }
+    }
+  ]
+}

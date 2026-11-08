@@ -22,27 +22,27 @@
         {
           "kind": "lead",
           "text": {
-            "de": "Eine ausgelenkte Feder drängt eine Masse zur Gleichgewichtslage zurück. An der Mitte verschwindet die resultierende rücktreibende Kraft im einfachen Modell, aber die Masse ist dort gerade in Bewegung. Wegen ihrer Trägheit läuft sie weiter und spannt die Feder zur anderen Seite. Aus Rückwirkung und Trägheit entsteht ein wiederkehrender Energieaustausch. Am Rand steckt mehr Energie in der Verformung, nahe der Mitte mehr in der Bewegung. Ohne Dämpfung kann dieser Austausch fortbestehen. Die Masse braucht nicht an jeder Stelle eine Kraft in Bewegungsrichtung, um weiterzulaufen. Gerade diese Vorstellung würde die Dynamik missverstehen.",
-            "en": "A displaced spring pulls a mass towards equilibrium. At the centre the net restoring force vanishes in the simple model, but the mass is moving. Inertia carries it beyond the centre, stretching the spring the other way. Restoring action and inertia create a repeating energy exchange. Near the extremes, more energy is stored in deformation; near the centre, more is kinetic. Without damping, this exchange can continue. The mass does not need a force along its motion everywhere to keep travelling; that idea would misunderstand the dynamics."
+            "de": "Warum bleibt eine Schaukel nicht einfach in der Mitte stehen? Eine ausgelenkte Feder drängt eine Masse zur Gleichgewichtslage zurück. An der Mitte verschwindet die resultierende rücktreibende Kraft im einfachen Modell, aber die Masse ist dort gerade in Bewegung. Wegen ihrer Trägheit läuft sie weiter und spannt die Feder zur anderen Seite. Aus Rückwirkung und Trägheit entsteht ein wiederkehrender Energieaustausch. Am Rand steckt mehr Energie in der Verformung, nahe der Mitte mehr in der Bewegung. Ohne Dämpfung kann dieser Austausch fortbestehen. Die Masse braucht nicht an jeder Stelle eine Kraft in Bewegungsrichtung, um weiterzulaufen. Gerade diese Vorstellung würde die Dynamik missverstehen.",
+            "en": "Why does a swing not simply stop in the middle? A displaced spring pulls a mass towards equilibrium. At the centre the net restoring force vanishes in the simple model, but the mass is moving. Inertia carries it beyond the centre, stretching the spring the other way. Restoring action and inertia create a repeating energy exchange. Near the extremes, more energy is stored in deformation; near the centre, more is kinetic. Without damping, this exchange can continue. The mass does not need a force along its motion everywhere to keep travelling; that idea would misunderstand the dynamics."
           }
         },
         {
           "kind": "paragraph",
           "text": {
-            "de": "Eine harmonische Schwingung besitzt eine besonders einfache Rückwirkung: Die rücktreibende Kraft wächst proportional zur Auslenkung. Ihr Verlauf lässt sich als Sinus- oder Kosinuskurve darstellen. Das bedeutet nicht, dass jedes Pendel unter allen Bedingungen genau so schwingt. Bei einem Fadenpendel ist die harmonische Beschreibung für kleine Auslenkungen eine Näherung. Neben Amplitude und Frequenz ist die Phase wichtig. Sie beschreibt, an welcher Stelle des wiederkehrenden Ablaufs ein System gerade ist. Zwei Schwingungen können gleiche Amplitude und Frequenz haben, aber gegeneinander zeitlich versetzt sein. Das erkennst du beispielsweise daran, dass eine Masse die Mitte passiert, während die andere nahe einem Umkehrpunkt ist. Eine Momentaufnahme allein genügt daher nicht, um den ganzen Bewegungszustand gleichzusetzen.",
-            "en": "A harmonic oscillator has a particularly simple restoring action: force grows in proportion to displacement. Its motion can be represented by a sine or cosine curve. This does not mean every pendulum behaves exactly that way under every condition; a swinging pendulum is approximately harmonic for small displacements. Besides amplitude and frequency, phase matters. It identifies the current stage of the repeating cycle. Two oscillations may have equal amplitude and frequency but be shifted in time. One mass might pass through the centre while another approaches a turning point. A single picture therefore does not automatically establish that two systems have the same motion state."
+            "de": "Eine harmonische Schwingung entsteht, wenn die rücktreibende Kraft proportional zur Auslenkung x ist: F = −Dx. D beschreibt die Federhärte; das Minuszeichen zeigt zurück zur Ruhelage. Ohne Dämpfung gilt für die Schwingungsdauer T = 2π√(m/D). Größere Masse m schwingt langsamer, eine härtere Feder schneller. Beim Fadenpendel gilt diese einfache harmonische Beschreibung nur näherungsweise für kleine Auslenkungen. Die Amplitude ist die größte Auslenkung; die Phase beschreibt, an welcher Stelle ihres Ablaufs die Schwingung gerade steht.",
+            "en": "Harmonic motion occurs when restoring force is proportional to displacement x: F = −Dx. D describes spring stiffness; the minus sign points towards equilibrium. Without damping, period T = 2π√(m/D). Greater mass m oscillates more slowly, a stiffer spring more quickly. For a pendulum this simple harmonic description is only approximate at small displacements. Amplitude is maximum displacement; phase describes where the oscillation currently is within its cycle."
           }
         },
         {
           "kind": "callout",
           "tone": "try",
           "title": {
-            "de": "Weiterdenken",
-            "en": "Think it through"
+            "de": "Denkstopp",
+            "en": "Pause and think"
           },
           "text": {
-            "de": "Zeichne zwei gleich schnelle Schwingungsabläufe, die zeitlich versetzt sind. Warum beschreibt „beide schwingen gleich oft“ noch nicht, ob ihre Bewegungen zusammenpassen?",
-            "en": "Draw two equally frequent oscillations shifted in time. Why does “both oscillate equally often” not establish whether their motions match?"
+            "de": "Markiere bei einer schwingenden Feder zwei Orte: größte Geschwindigkeit und größte rücktreibende Kraft. Warum fallen sie nicht zusammen?",
+            "en": "Mark maximum speed and maximum restoring force on a spring’s motion. Why are they not at the same position?"
           }
         }
       ]
@@ -57,27 +57,33 @@
         {
           "kind": "lead",
           "text": {
-            "de": "Eine echte Schwingung verliert Energie an ihre Umgebung, etwa durch Reibung und Luftbewegung. Die Amplitude nimmt ab; das heißt Dämpfung. Die Energie ist nicht vernichtet, sondern weniger geordnet verteilt. Möchtest du eine Schwingung erhalten, musst du passend Energie nachliefern. Eine periodische Anregung kann besonders wirksam sein, wenn ihre Frequenz nahe einer Eigenfrequenz des Systems liegt. Dann kann Resonanz auftreten. Der richtige zeitliche Zusammenhang ist entscheidend: Ein unpassender Schubs kann Bewegung auch bremsen. Viele Wiederholungen allein garantieren keine große Amplitude.",
-            "en": "A real oscillation transfers energy to its surroundings through friction or air movement. Amplitude decreases: this is damping. Energy is not destroyed but becomes less organised. Maintaining oscillation requires appropriately supplied energy. Periodic driving can be especially effective near a system's natural frequency, producing resonance. Timing matters: an unsuitable push can slow motion. Repetition alone does not guarantee a large amplitude, and a large response does not reveal an energy source without input."
+            "de": "Warum hilft beim Anschubsen einer Schaukel der richtige Rhythmus? Eine echte Schwingung verliert Energie an ihre Umgebung, etwa durch Reibung und Luftbewegung. Die Amplitude nimmt ab; das heißt Dämpfung. Die Energie ist nicht vernichtet, sondern weniger geordnet verteilt. Möchtest du eine Schwingung erhalten, musst du passend Energie nachliefern. Eine periodische Anregung kann besonders wirksam sein, wenn ihre Frequenz nahe einer Eigenfrequenz des Systems liegt. Dann kann Resonanz auftreten. Der richtige zeitliche Zusammenhang ist entscheidend: Ein unpassender Schubs kann Bewegung auch bremsen. Viele Wiederholungen allein garantieren keine große Amplitude.",
+            "en": "Why does the right rhythm help when pushing a swing? A real oscillation transfers energy to its surroundings through friction or air movement. Amplitude decreases: this is damping. Energy is not destroyed but becomes less organised. Maintaining oscillation requires appropriately supplied energy. Periodic driving can be especially effective near a system's natural frequency, producing resonance. Timing matters: an unsuitable push can slow motion. Repetition alone does not guarantee a large amplitude, and a large response does not reveal an energy source without input."
           }
         },
         {
-          "kind": "paragraph",
-          "text": {
-            "de": "Dämpfung beeinflusst, wie scharf die Resonanz ausgeprägt ist und wie stark die Antwort werden kann. Ein technisches Bauteil soll manchmal gezielt mitschwingen, manchmal gerade nicht. Ein Musikinstrument nutzt verstärkte Schwingungsantwort; ein ruhiger Maschinenträger soll störende Schwingungen möglichst wenig weitergeben. Dieselbe Physik kann also erwünschte Verstärkung oder unerwünschte Belastung bedeuten. Eine gute Simulation zeigt Eingangsbewegung und Antwort getrennt. Sonst verwechselst du die Frequenz des Antriebs mit der freien Eigenbewegung. Auch ein Resonanzdiagramm ist kein vollständiger Sicherheitsnachweis für ein Bauwerk. Wir untersuchen keine Brücken, Gläser oder Geräte durch absichtlich starke Anregung. Der gedankliche Vergleich genügt: Was liefert Energie, wohin geht sie, und welche Änderung verschiebt die Antwort?",
-            "en": "Damping affects how sharply resonance is expressed and how large the response can become. Some devices should respond strongly; others should avoid transmitting vibration. Musical instruments use enhanced response, while quiet machine supports should limit unwanted motion. The same physics can mean useful amplification or undesirable loading. A good simulation separates the input motion from the system's response, preventing confusion between driving frequency and natural motion. A resonance curve is not a complete structural safety certificate. Do not deliberately excite bridges, glass or devices strongly. A thought comparison is sufficient: what supplies energy, where does it go and which change alters the response? The useful conclusion depends on the purpose, not on maximising amplitude."
-          }
+          "kind": "list",
+          "items": [
+            {
+              "de": "Eine periodische Anregung führt regelmäßig Energie zu. In der Nähe der Eigenfrequenz kann die Amplitude besonders groß werden: Resonanz. Die Eigenfrequenz gehört zum schwingenden System, die Anregungsfrequenz zum äußeren Takt.",
+              "en": "Periodic driving supplies energy repeatedly. Near the natural frequency, amplitude can become particularly large: resonance. Natural frequency belongs to the oscillating system; driving frequency belongs to the external rhythm."
+            },
+            {
+              "de": "Dämpfung begrenzt die Resonanz und verbreitert den Frequenzbereich merklicher Reaktion. Beim gedämpften freien Schwingen nimmt die Amplitude ab; bei schwacher linearer Dämpfung folgt ihre Hüllkurve einer Exponentialfunktion. Die verlorene Schwingungsenergie ist nicht verschwunden, sondern beispielsweise in thermische Energie übergegangen.",
+              "en": "Damping limits resonance and broadens the range of frequencies producing substantial response. During damped free motion, amplitude decreases; with weak linear damping its envelope follows an exponential function. Lost oscillation energy has not vanished: it has become thermal energy, for example."
+            }
+          ]
         },
         {
           "kind": "callout",
           "tone": "try",
           "title": {
-            "de": "Weiterdenken",
-            "en": "Think it through"
+            "de": "Denkstopp",
+            "en": "Pause and think"
           },
           "text": {
-            "de": "Wähle Instrument oder Maschinenhalterung. Erkläre, ob eine starke Antwort erwünscht ist, und warum dieselbe Dämpfungsänderung bei der anderen Aufgabe anders bewertet werden könnte.",
-            "en": "Choose an instrument or machine support. Explain whether a strong response is desirable and why the same damping change could be judged differently for the other task."
+            "de": "Vergleiche ein gut gedämpftes Fahrzeug mit einem lange nachklingenden Instrument. Warum ist dieselbe Dämpfung nicht für beide ideal?",
+            "en": "Compare a well-damped vehicle with a long-ringing instrument. Why is the same damping not ideal for both?"
           }
         }
       ]
@@ -92,27 +98,27 @@
         {
           "kind": "lead",
           "text": {
-            "de": "Ein geladener Kondensator kann sich über eine Spule entladen. Dabei nimmt seine elektrische Feldenergie ab, während der zunehmende Strom ein Magnetfeld der Spule aufbaut. Ist der Kondensator vorübergehend entladen, muss der Strom nicht sofort enden. Die Spule wirkt einer abrupten Stromänderung entgegen und kann Energie weiter übertragen. Dadurch lädt sich der Kondensator mit umgekehrter Polung wieder auf. Anschließend kehrt sich die Entwicklung um. So entsteht im idealen LC-Schwingkreis ein Wechsel zwischen elektrischer und magnetischer Feldenergie. Die Energie wandert nicht als aufgebrauchter Vorrat an Elektronen durch den Draht.",
-            "en": "A charged capacitor can discharge through a coil. Its electric field energy decreases while increasing current builds the coil's magnetic field. When the capacitor is momentarily discharged, current need not stop instantly. The coil opposes abrupt current change and continues transferring energy, charging the capacitor with opposite polarity. The development then reverses. An ideal LC circuit oscillates between electric and magnetic field energy. This is not a supply of electrons being consumed while travelling through the wire."
+            "de": "Wie kann ein elektrischer Strom hin- und herschwingen, ohne dass jemand ständig umschaltet? Ein geladener Kondensator kann sich über eine Spule entladen. Dabei nimmt seine elektrische Feldenergie ab, während der zunehmende Strom ein Magnetfeld der Spule aufbaut. Ist der Kondensator vorübergehend entladen, muss der Strom nicht sofort enden. Die Spule wirkt einer abrupten Stromänderung entgegen und kann Energie weiter übertragen. Dadurch lädt sich der Kondensator mit umgekehrter Polung wieder auf. Anschließend kehrt sich die Entwicklung um. So entsteht im idealen LC-Schwingkreis ein Wechsel zwischen elektrischer und magnetischer Feldenergie. Die Energie wandert nicht als aufgebrauchter Vorrat an Elektronen durch den Draht.",
+            "en": "How can current oscillate without someone repeatedly operating a switch? A charged capacitor can discharge through a coil. Its electric field energy decreases while increasing current builds the coil's magnetic field. When the capacitor is momentarily discharged, current need not stop instantly. The coil opposes abrupt current change and continues transferring energy, charging the capacitor with opposite polarity. The development then reverses. An ideal LC circuit oscillates between electric and magnetic field energy. This is not a supply of electrons being consumed while travelling through the wire."
           }
         },
         {
           "kind": "paragraph",
           "text": {
-            "de": "Der Kondensator übernimmt im Vergleich zur Feder eine energieaufnehmende Rolle, die Spule entspricht in wichtigen Hinsichten der Trägheit. Die Analogie vergleicht mathematische und energetische Beziehungen, nicht identische Gegenstände. Kapazität und Induktivität beeinflussen, wie rasch der Austausch erfolgt. Reale Widerstände entziehen der geordneten Schwingung Energie; die Amplitude klingt ab. Für eine dauernde Antwort braucht es wieder eine Energiequelle. Die elektrische Spannung und die Stromstärke erreichen ihre größten Beträge nicht gleichzeitig. Wenn das eine Feld besonders viel Energie trägt, befindet sich das andere in einem anderen Teil des Austauschs. Genau dieser zeitliche Zusammenhang verbindet Schwingkreis und mechanische Schwingung. Wir betrachten ihn ausschließlich in einer Animation oder Simulation. Reale Kondensatoren, Spulen und Netzgeräte werden weder geöffnet noch kurzgeschlossen.",
-            "en": "Compared with a spring system, the capacitor provides a related energy-storage role, while the coil resembles inertia in important ways. The analogy concerns mathematical and energetic relationships, not identical objects. Capacitance and inductance affect how quickly exchange occurs. Real resistance removes energy from organised oscillation, reducing amplitude. A continuing response again needs an energy source. Voltage and current do not reach their largest magnitudes simultaneously. When one field stores especially much energy, the other occupies a different stage of exchange. That timing connects electrical and mechanical oscillation. We investigate through animation or simulation only. Real capacitors, coils and supplies are neither opened nor short-circuited."
+            "de": "Der Kondensator speichert Energie im elektrischen Feld, die Spule im magnetischen Feld. Beim idealen LC-Schwingkreis bleibt ihre Summe konstant. Ist der Kondensator maximal geladen, ist der Strom gerade null; beim größten Strom ist der Kondensator gerade ungeladen. Die Schwingungsdauer lautet T = 2π√(LC), mit Induktivität L und Kapazität C. Größeres L oder C bedeutet einen langsameren Energieaustausch. Reale Widerstände wandeln Energie in Wärme um. Dauerhafte Schwingungen benötigen daher einen Antrieb, der die Verluste ausgleicht.",
+            "en": "The capacitor stores electric-field energy and the coil magnetic-field energy. In an ideal LC circuit their sum stays constant. At maximum capacitor charge, current is momentarily zero; at maximum current the capacitor is momentarily uncharged. The period is T = 2π√(LC), with inductance L and capacitance C. Larger L or C means slower energy exchange. Real resistances convert energy into heat. Sustained oscillations therefore require a drive that replaces losses."
           }
         },
         {
           "kind": "callout",
           "tone": "try",
           "title": {
-            "de": "Weiterdenken",
-            "en": "Think it through"
+            "de": "Denkstopp",
+            "en": "Pause and think"
           },
           "text": {
-            "de": "Gestalte vier aufeinanderfolgende Bilder des Energieaustauschs. Zeige getrennt Ladungstrennung, Strom und beide Felder, damit niemand größte Spannung mit größtem Strom gleichsetzt.",
-            "en": "Create four successive pictures of energy exchange. Show charge separation, current and both fields separately so maximum voltage is not confused with maximum current."
+            "de": "Ordne die Zustände „Kondensator voll“ und „Strom maximal“ den beiden Energiespeichern zu. Warum liegen sie zeitlich auseinander?",
+            "en": "Match “capacitor fully charged” and “maximum current” to the two energy stores. Why occur at different times?"
           }
         }
       ]
@@ -127,27 +133,27 @@
         {
           "kind": "lead",
           "text": {
-            "de": "Ein Funkempfänger soll ein gewünschtes Signal aus vielen zeitlichen Feldänderungen auswählen. Ein geeignet abgestimmter Schwingkreis reagiert auf bestimmte Frequenzbereiche stärker als auf andere. Resonanz wird dadurch zum Auswahlprinzip. Das bedeutet nicht, dass der Empfänger die Nachricht schon allein durch Schwingen versteht. Weitere Schaltungen verarbeiten das Signal und trennen die übertragene Information von ihrer Trägerbewegung. Auch Energieversorgung und Verstärkung sind zusätzliche Aufgaben. Eine starke Schwingungsantwort kann den Anfang einer technischen Verarbeitung bilden, ersetzt aber nicht deren gesamten Ablauf. Diese Unterscheidung schützt vor dem Bild eines Schwingkreises als universeller Zauberkiste.",
-            "en": "A radio receiver should select a desired signal from many changing fields. A suitably tuned oscillating circuit responds more strongly to some frequency ranges than others, making resonance a selection principle. Oscillating alone does not mean it understands the message. Further circuits process the signal and separate information from its carrier. Power supply and amplification are additional tasks. A strong oscillatory response can begin technical processing without replacing the whole process. This distinction prevents treating an oscillating circuit as a universal magic box."
+            "de": "Wie findet ein Radio einen Sender unter vielen gleichzeitig ankommenden Signalen? Ein Funkempfänger soll ein gewünschtes Signal aus vielen zeitlichen Feldänderungen auswählen. Ein geeignet abgestimmter Schwingkreis reagiert auf bestimmte Frequenzbereiche stärker als auf andere. Resonanz wird dadurch zum Auswahlprinzip. Das bedeutet nicht, dass der Empfänger die Nachricht schon allein durch Schwingen versteht. Weitere Schaltungen verarbeiten das Signal und trennen die übertragene Information von ihrer Trägerbewegung. Auch Energieversorgung und Verstärkung sind zusätzliche Aufgaben. Eine starke Schwingungsantwort kann den Anfang einer technischen Verarbeitung bilden, ersetzt aber nicht deren gesamten Ablauf. Diese Unterscheidung schützt vor dem Bild eines Schwingkreises als universeller Zauberkiste.",
+            "en": "How does a radio find one station among many arriving signals? A radio receiver should select a desired signal from many changing fields. A suitably tuned oscillating circuit responds more strongly to some frequency ranges than others, making resonance a selection principle. Oscillating alone does not mean it understands the message. Further circuits process the signal and separate information from its carrier. Power supply and amplification are additional tasks. A strong oscillatory response can begin technical processing without replacing the whole process. This distinction prevents treating an oscillating circuit as a universal magic box."
           }
         },
         {
           "kind": "paragraph",
           "text": {
-            "de": "Dasselbe Gestaltungsproblem taucht bei Sensoren und Schallsystemen auf: Gewünschte Reaktionen sollen deutlich, störende möglichst klein sein. Zu scharfe Auswahl kann aber auch Änderungen übersehen, die eigentlich noch zum Nutzsignal gehören. Dämpfung, Empfindlichkeit und Reaktionsdauer stehen deshalb oft in einem Zielkonflikt. Eine gedachte Wetterstation könnte langsame Änderungen sicher verfolgen, aber kurze Stöße nicht als neuen Dauerzustand melden. Ein Musikinstrument verfolgt andere Ziele. Dein Entwurf muss diese Zwecke benennen, statt nur „möglichst stark“ zu verlangen. Zeichne Eingabe, ausgewählten Bereich und gewünschte Ausgabe. Dabei kannst du die bekannte Energiegeschichte nutzen: Ohne Zufuhr und unter Verlusten entsteht keine endlos verstärkte Bewegung. Ein gutes technisches Konzept passt seine Antwort an eine Aufgabe an, nicht an einen Rekordwert.",
-            "en": "The same problem appears in sensors and sound systems: wanted responses should be clear and disturbances small. Extremely narrow selection can also miss changes that belong to the useful signal. Damping, sensitivity and response time therefore often compete. An imagined weather station might track slow changes reliably without interpreting brief shocks as a new permanent state. A musical instrument serves different goals. Name the purpose rather than asking only for “the strongest possible response”. Draw input, selected range and desired output. The energy account remains relevant: losses and absent input do not allow endless amplified motion. Good engineering fits a response to a task rather than a record-setting peak."
+            "de": "Ein abstimmbarer Schwingkreis reagiert bevorzugt auf einen Frequenzbereich. Verändert sich seine Kapazität oder Induktivität, verschiebt sich seine Resonanzfrequenz. Das ist ein erster Schritt der Senderauswahl, noch nicht die Rückgewinnung von Sprache oder Musik. Geringe Dämpfung ermöglicht eine schmale Auswahl, führt aber zu längerem Einschwingen. Stärkere Dämpfung lässt das System schneller reagieren, trennt benachbarte Frequenzen jedoch schlechter. Diese Abwägung begegnet auch in Messgeräten und Musikinstrumenten: Lange Nachwirkung kann erwünscht oder störend sein.",
+            "en": "A tunable resonant circuit responds preferentially to a frequency range. Changing capacitance or inductance shifts its resonant frequency. This is an initial step in station selection, not yet the recovery of speech or music. Low damping allows narrow selection but takes longer to settle. Greater damping responds faster but separates neighbouring frequencies less effectively. Measuring instruments and musical instruments face similar choices: a lasting response can be welcome or troublesome."
           }
         },
         {
           "kind": "callout",
           "tone": "try",
           "title": {
-            "de": "Weiterdenken",
-            "en": "Think it through"
+            "de": "Denkstopp",
+            "en": "Pause and think"
           },
           "text": {
-            "de": "Entwirf einen empfindlichen Sensor, der nicht auf jede kurze Störung anspringt. Welche Antwort möchtest du erhalten, welche unterdrücken, und welcher Nachteil könnte daraus entstehen?",
-            "en": "Design a sensitive sensor that does not react to every brief disturbance. Which response should remain, which should be suppressed and what drawback might follow?"
+            "de": "Du entwirfst einen Empfänger für dicht benachbarte Sender. Welche Dämpfung wäre hilfreich, und welchen Nachteil würdest du dafür akzeptieren?",
+            "en": "You design a receiver for closely spaced stations. What damping would help, and what disadvantage would you accept?"
           }
         },
         {

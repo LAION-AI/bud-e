@@ -10,8 +10,8 @@ from playwright.sync_api import sync_playwright, expect
 
 origin = sys.argv[1].rstrip('/')
 smoke = '--smoke' in sys.argv
-output = Path('/tmp/bude-physics-sek1-browser')
-output.mkdir(exist_ok=True)
+output = Path('/tmp/bude-physics-sek1-browser') / re.sub(r'[^A-Za-z0-9.-]', '_', origin)
+output.mkdir(parents=True, exist_ok=True)
 agreement = "if (window === window.top) { localStorage.setItem('bud-e-agreement','true');localStorage.setItem('school-bud-e-agreement','true'); }"
 with sync_playwright() as p:
     browser = p.chromium.launch(headless=True, args=['--no-sandbox'])
@@ -27,7 +27,7 @@ with sync_playwright() as p:
     physics = next(s for s in report['subjects'] if s['key'] == 'physik')
     modules = [m for m in physics['modules'] if m.get('level') != 'sek2']
     targets = [(m, path) for m in modules for path in m['paths']]
-    assert len(targets) == 35, len(targets)
+    assert len(targets) >= (35 if smoke else 50), len(targets)
     electricity = next(m for m in modules if m['key'] == 'elektrizitaetslehre')
     assert electricity['paths'][0]['key'] == 'atommodell'
     page.goto(origin, wait_until='domcontentloaded')
@@ -41,6 +41,10 @@ with sync_playwright() as p:
         targets = [(module, path) for module, path in targets if path['key'] in [
             'atommodell', 'strom-und-spannung-messen', 'reihe-und-parallel',
             'brechung-und-himmelsbilder', 'bewegung-und-tempo', 'kraftwerke-und-strommix',
+            'energieformen-im-alltag', 'energie-umwandeln-und-erhalten',
+            'luftdruck-im-alltag', 'impuls-und-schutz',
+            'faire-versuche', 'diagramme-und-behauptungen', 'reibung-und-bremsen',
+            'schwimmen-und-schweben', 'kreisbewegung-im-alltag',
         ]]
     diagrams = set()
     screens = 0
@@ -100,7 +104,9 @@ with sync_playwright() as p:
     small = mobile.new_page()
     small.on('pageerror', lambda error: errors.append(str(error)))
     for module, path in targets:
-        if path['key'] not in ['strom-und-spannung-messen', 'brechung-und-himmelsbilder', 'bewegung-und-tempo']:
+        if path['key'] not in ['strom-und-spannung-messen', 'brechung-und-himmelsbilder',
+                               'bewegung-und-tempo', 'energieformen-im-alltag',
+                               'energie-umwandeln-und-erhalten', 'diagramme-und-behauptungen']:
             continue
         small.goto(origin + '/?lernpfad=physik/' + module['key'] + '/' + path['key'], wait_until='domcontentloaded')
         for screen in path['screens']:

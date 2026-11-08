@@ -1,142 +1,17 @@
 {
   "key": "halbwertszeit-und-verantwortung",
   "title": {
-    "de": "Warum die Hälfte nicht nach der nächsten Hälfte verschwunden ist",
-    "en": "Why two half-lives do not make everything disappear"
+    "de": "Warum Kernenergie lange Verantwortung bedeutet",
+    "en": "Why nuclear energy brings long-term responsibility"
   },
   "summary": {
-    "de": "Warum lässt sich ein einzelner Zerfall nicht vorhersagen, ein großes Muster aber schon? Denke über Zufall, Schutz und Verantwortung nach.",
-    "en": "Why is one decay unpredictable while a large pattern is not? Think about chance, protection and responsibility."
+    "de": "Unterscheide Kernenergie, Schutz und Abfälle – und erkenne, welche Fragen lange bleiben.",
+    "en": "Distinguish nuclear energy, protection and waste, and identify the questions that last."
   },
   "icon": "⏳",
   "accent": "violet",
   "minutes": 15,
   "screens": [
-    {
-      "key": "zufall",
-      "title": {
-        "de": "Einzelne Kerne haben keinen sichtbaren Countdown",
-        "en": "Individual nuclei have no visible countdown"
-      },
-      "blocks": [
-        {
-          "kind": "lead",
-          "text": {
-            "de": "Warum schwankt eine Strahlungsmessung? Bei einem instabilen Kern lässt sich der genaue Zeitpunkt seiner spontanen Umwandlung nicht vorhersagen. Für sehr viele gleichartige Kerne kann man den Verlauf trotzdem statistisch beschreiben. Das ist kein Widerspruch: Auch bei vielen Münzwürfen sind Anteile vorhersehbarer als das nächste einzelne Ergebnis. Die Kerne besitzen dabei kein Alter, nach dem jeder zuverlässig an der Reihe wäre.",
-            "en": "Why does a radiation reading fluctuate? The precise moment when an unstable nucleus spontaneously changes cannot be predicted. A very large collection of identical nuclei can nevertheless be described statistically. There is no contradiction: with many coin tosses, overall proportions are more predictable than the next individual outcome. Nuclei do not carry an age after which each reliably takes its turn."
-          }
-        },
-        {
-          "kind": "paragraph",
-          "text": {
-            "de": "Die Aktivität A gibt die Zahl der Kernumwandlungen pro Sekunde an. Ihre Einheit ist Becquerel, kurz Bq. Eine Probe mit 1000 Bq erlebt im Mittel 1000 Umwandlungen pro Sekunde. Ein Messgerät registriert davon je nach Geometrie und Empfindlichkeit nur einen Teil. Eine hohe oder niedrige Zahl ohne Stoff, Strahlungsart und Einwirkungsbedingungen sagt noch nicht, welche Dosis ein Mensch erhält. Radioaktivität bezeichnet die Eigenschaft instabiler Kerne, Strahlung ist die ausgesandte Wirkung. Hier arbeitest du mit Modellen und Daten. Reale Strahlungsquellen gehören nur in zugelassene Schulversuche unter Aufsicht der Lehrkraft.",
-            "en": "Activity A gives the number of nuclear transformations per second. Its unit is the becquerel, Bq. A sample with 1000 Bq undergoes an average of 1000 transformations per second. Depending on geometry and sensitivity, a detector records only some of them. A large or small number alone does not tell us a person's dose without information about material, radiation type and exposure conditions. Radioactivity is the property of unstable nuclei; radiation is what they emit. Here you work with models and data. Real radiation sources belong only in approved school experiments supervised by your teacher."
-          }
-        },
-        {
-          "kind": "callout",
-          "tone": "try",
-          "title": {
-            "de": "Dein Denkstopp",
-            "en": "Pause and think"
-          },
-          "text": {
-            "de": "Bei vielen Münzwürfen erwartest du ungefähr gleich oft Kopf und Zahl. Warum weißt du trotzdem nicht, was beim nächsten Wurf kommt? Verbinde das mit dem Zerfallsmodell.",
-            "en": "With many coin tosses, you expect roughly equal numbers of heads and tails. Why can you still not predict the next toss? Connect this with the decay model."
-          }
-        }
-      ]
-    },
-    {
-      "key": "halbwertszeit",
-      "title": {
-        "de": "Es halbiert sich der Rest, nicht die Anfangsmenge",
-        "en": "The remainder halves, not the original amount"
-      },
-      "blocks": [
-        {
-          "kind": "lead",
-          "text": {
-            "de": "Warum verschwindet Radioaktivität nicht auf einmal? Die Halbwertszeit ist die Zeitspanne, nach der im statistischen Mittel die Hälfte der noch vorhandenen Kerne eines bestimmten radioaktiven Isotops umgewandelt ist. In einer Modellprobe mit 8000 instabilen Kernen bleiben nach einer Halbwertszeit etwa 4000, nach zwei etwa 2000 und nach drei etwa 1000. Jede Halbierung bezieht sich auf den aktuellen Rest.",
-            "en": "Why does radioactivity not disappear all at once? Half-life is the time after which, on statistical average, half the remaining nuclei of a particular radioactive isotope have transformed. In a model starting with 8000 unstable nuclei, about 4000 remain after one half-life, 2000 after two and 1000 after three. Each halving applies to the current remainder."
-          }
-        },
-        {
-          "kind": "paragraph",
-          "text": {
-            "de": "Nach zwei Halbwertszeiten ist also nicht alles verschwunden, sondern ungefähr ein Viertel des ursprünglichen Bestands vorhanden. Für ein einzelnes Isotop ohne Nachproduktion sinkt auch die Aktivität entsprechend. Eine kleine echte Stichprobe streut stärker als eine große, weshalb die Zahlen nicht bei jedem Lauf exakt gleich ausfallen. Die umgewandelten Kerne müssen zudem nicht zu dauerhaft stabilen Produkten werden; Zerfallsketten können weitere radioaktive Stoffe enthalten. Halbwertszeit allein ist deshalb kein vollständiger Gefahrenwert. Eine lange Halbwertszeit bedeutet langsame Umwandlung pro Kern, aber langfristige Beständigkeit. Die Bewertung braucht zusätzlich Menge, Strahlungsart, Energie und mögliche Aufnahme in den Körper.",
-            "en": "After two half-lives, therefore, about a quarter of the original inventory remains rather than none. For a single isotope without new production, activity decreases accordingly. Small samples fluctuate more than large ones, so repeated runs need not produce exactly identical numbers. Transformed nuclei also need not become permanently stable products; decay chains can include further radioactive materials. Half-life alone is therefore not a complete hazard measure. A long half-life means a slow transformation rate per nucleus but long persistence. Assessment also requires amount, radiation type, energy and possible uptake into the body."
-          }
-        },
-        {
-          "kind": "table",
-          "head": [
-            {
-              "de": "Vergangene Halbwertszeiten",
-              "en": "Elapsed half-lives"
-            },
-            {
-              "de": "Erwarteter Restbestand im Modell",
-              "en": "Expected model remainder"
-            }
-          ],
-          "rows": [
-            [
-              {
-                "de": "0",
-                "en": "0"
-              },
-              {
-                "de": "8000 Kerne",
-                "en": "8000 nuclei"
-              }
-            ],
-            [
-              {
-                "de": "1",
-                "en": "1"
-              },
-              {
-                "de": "4000 Kerne",
-                "en": "4000 nuclei"
-              }
-            ],
-            [
-              {
-                "de": "2",
-                "en": "2"
-              },
-              {
-                "de": "2000 Kerne",
-                "en": "2000 nuclei"
-              }
-            ],
-            [
-              {
-                "de": "3",
-                "en": "3"
-              },
-              {
-                "de": "1000 Kerne",
-                "en": "1000 nuclei"
-              }
-            ]
-          ]
-        },
-        {
-          "kind": "callout",
-          "tone": "try",
-          "title": {
-            "de": "Dein Denkstopp",
-            "en": "Pause and think"
-          },
-          "text": {
-            "de": "Falte einen Papierstreifen gedanklich immer wieder zur Hälfte. Erkläre damit, warum nach zwei Halbwertszeiten noch Kerne übrig sind.",
-            "en": "Imagine repeatedly folding a paper strip in half. Use this to explain why some nuclei remain after two half-lives."
-          }
-        }
-      ]
-    },
     {
       "key": "schutz",
       "title": {
@@ -218,41 +93,6 @@
       ]
     },
     {
-      "key": "medizin",
-      "title": {
-        "de": "Nutzen und Risiko hängen an der konkreten Anwendung",
-        "en": "Benefits and risks depend on the particular use"
-      },
-      "blocks": [
-        {
-          "kind": "lead",
-          "text": {
-            "de": "Wieso nutzt die Medizin Strahlung? Ionisierende Strahlung kann medizinisch Bilder ermöglichen oder gezielt Gewebe behandeln. Dabei unterscheiden sich Verfahren stark. Ein Röntgenbild nutzt eine externe Strahlungsquelle, während nuklearmedizinische Verfahren bestimmte radioaktive Stoffe verwenden können. Bei einer Therapie wird eine andere Wirkung angestrebt als bei einer Diagnose. „Strahlung in der Medizin“ ist deshalb keine einzige austauschbare Sache.",
-            "en": "Why does medicine use radiation? Ionising radiation can produce medical images or deliberately treat tissue. Procedures differ considerably: an X-ray image uses an external source, while nuclear-medicine procedures may use particular radioactive substances. Treatment aims for a different effect from diagnosis. “Radiation in medicine” is therefore not one interchangeable process."
-          }
-        },
-        {
-          "kind": "paragraph",
-          "text": {
-            "de": "Große Dosen in kurzer Zeit können Gewebe direkt schädigen. Kleinere Dosen können die Wahrscheinlichkeit späterer Erkrankungen erhöhen; sie bedeuten nicht, dass eine bestimmte Person sicher erkrankt. Nutzen, Dosis und Alternativen werden fachlich abgewogen. Jodtabletten sind kein allgemeiner Strahlenschutz: Sie können die Schilddrüse gegen aufgenommenes radioaktives Jod schützen, nicht gegen alle radioaktiven Stoffe oder äußere Strahlung. Nimm sie nur auf ausdrückliche behördliche Anweisung. Manche Rauchwarnmelder nutzen eine geschlossene radioaktive Quelle; viele arbeiten optisch. Keinen Melder öffnen oder für Versuche verwenden.",
-            "en": "Large doses received quickly can directly damage tissue. Smaller doses can increase the probability of later illness; they do not mean that a particular person will certainly become ill. Professionals weigh benefits, dose and alternatives. Iodine tablets are not general radiation protection: they can protect the thyroid against absorbed radioactive iodine, not all radioactive substances or external radiation. Take them only when explicitly instructed by the authorities. Some smoke alarms use a sealed radioactive source; many use optical detection. Never open a detector or use it for experiments."
-          }
-        },
-        {
-          "kind": "callout",
-          "tone": "try",
-          "title": {
-            "de": "Dein Denkstopp",
-            "en": "Pause and think"
-          },
-          "text": {
-            "de": "Ein Röntgenbild soll etwas sichtbar machen, eine Strahlentherapie Gewebe behandeln. Warum können dafür unterschiedliche Dosen sinnvoll sein?",
-            "en": "An X-ray image is meant to reveal something, while radiotherapy treats tissue. Why might different doses make sense for these purposes?"
-          }
-        }
-      ]
-    },
-    {
       "key": "kernenergie",
       "title": {
         "de": "Spalten und Verschmelzen sind unterschiedliche Kernvorgänge",
@@ -283,6 +123,76 @@
           "text": {
             "de": "Zeichne für Spaltung einen großen Kern, für Fusion zwei kleine Kerne vor und nach dem Vorgang. Erkläre, woher dabei Energie freiwerden kann.",
             "en": "For fission, draw one large nucleus before and after the process; for fusion, start with two small nuclei. Explain how energy can be released."
+          }
+        }
+      ]
+    },
+    {
+      "key": "abfaelle",
+      "title": {
+        "de": "Warum verschwinden Abfälle nicht mit dem Strombedarf?",
+        "en": "Why does waste not disappear when electricity demand ends?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Warum bleibt nach dem Betrieb eines Kernreaktors eine Aufgabe übrig? Bei Kernspaltung entstehen verschiedene neue Kerne. Manche davon sind radioaktiv und zerfallen weiter. Deshalb kann Wärme entstehen, obwohl die Kettenreaktion beendet wurde. Abkühlen, Abschirmen und sicheres Einschließen sind unterschiedliche Aufgaben. Ein abgeschalteter Reaktor ist nicht einfach sofort ein kalter Behälter.",
+            "en": "Why does a task remain after a nuclear reactor has operated? Fission produces different new nuclei. Some are radioactive and continue decaying. Heat can therefore be generated after the chain reaction has ended. Cooling, shielding and secure containment are different tasks. A shut-down reactor is not simply a cold container immediately."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Die Halbwertszeit beschreibt, nach welcher Zeit im Mittel die Hälfte eines bestimmten radioaktiven Kernbestands übrig bleibt. Es halbiert sich immer der Rest. Abfälle enthalten jedoch mehrere Stoffe mit unterschiedlichen Halbwertszeiten und Eigenschaften. Eine einzige Zahl reicht deshalb nicht aus, um ihren weiteren Umgang zu planen. Abschirmung schwächt Strahlung auf dem Weg nach außen ab. Einschluss soll verhindern, dass radioaktive Stoffe in die Umwelt gelangen. Für lange Zeiträume werden mehrere Schutzbarrieren kombiniert und mögliche Veränderungen untersucht.",
+            "en": "Half-life describes the time after which half a particular population of radioactive nuclei remains on average. Each halving applies to the remainder. Waste, however, contains several substances with different half-lives and properties. One number is therefore insufficient for planning its management. Shielding reduces radiation on its way out. Containment aims to prevent radioactive material reaching the environment. Long-term plans combine several protective barriers and investigate possible changes."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Vergleiche „Strahlung abschirmen“ mit „radioaktiven Stoff einschließen“. Warum braucht eine sichere Lagerung beides?",
+            "en": "Compare shielding radiation with containing radioactive material. Why does safe storage need both?"
+          }
+        }
+      ]
+    },
+    {
+      "key": "informationen",
+      "title": {
+        "de": "Welche Schutzmaßnahme passt wirklich?",
+        "en": "Which protective measure actually fits?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Schützt eine Jodtablette gegen jede Strahlung? Nein. Sie kann die Schilddrüse gegen aufgenommenes radioaktives Jod schützen. Gegen andere radioaktive Stoffe oder äußere Strahlung ist sie kein allgemeiner Schutz. Deshalb nur auf ausdrückliche behördliche Anweisung einnehmen. Zeitpunkt und betroffene Personengruppen gehören zur konkreten Situation. Ein einzelner Tipp aus einem Video kann solche Angaben nicht ersetzen.",
+            "en": "Does an iodine tablet protect against all radiation? No. It can protect the thyroid against absorbed radioactive iodine. It is not general protection against other radioactive substances or external radiation. Take it only when explicitly instructed by the authorities. Timing and the people concerned depend on the specific situation. One tip in a video cannot replace that information."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Auch Geräte im Alltag müssen genauer unterschieden werden. Manche Rauchwarnmelder verwenden eine geschlossene radioaktive Quelle, viele erkennen Rauch optisch. Öffne keinen Melder für Versuche. Beim Bewerten einer Meldung fragst du: Geht es um eine äußere Quelle oder um aufgenommene Stoffe? Welche Strahlungsart, Menge und Dauer sind gemeint? Hier arbeitest du mit Modellen und Daten; reale Quellen gehören nur in zugelassene Schulversuche unter Lehrkraftaufsicht. Gute Information nennt Bedingungen und verbleibende Unsicherheit statt pauschal „harmlos“ oder „gefährlich“ zu behaupten.",
+            "en": "Everyday devices need distinguishing too. Some smoke alarms use a sealed radioactive source; many detect smoke optically. Never open a detector for experiments. When assessing a report, ask whether it concerns an external source or material taken into the body. Which radiation type, amount and duration are involved? Here you work with models and data; real sources belong only in approved school experiments supervised by a teacher. Good information states conditions and uncertainty instead of simply declaring something harmless or dangerous."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Entwirf eine Prüffrage für eine Meldung über Strahlung. Warum hilft sie mehr als die Frage, ob Strahlung unsichtbar ist?",
+            "en": "Design one question to check a report about radiation. Why is it more helpful than asking whether the radiation is invisible?"
           }
         },
         {
@@ -322,42 +232,42 @@
         "en": "1. Fill in the blanks"
       },
       "intro": {
-        "de": "Ergänze die fehlenden Fachwörter. Alle Begriffe findest du im Pfad.",
-        "en": "Complete the missing technical words. Every term appears in this path."
+        "de": "Ergänze Begriffe aus dem Pfad.",
+        "en": "Complete the gaps using terms from this path."
       },
       "text": {
-        "de": "Die genaue Umwandlungszeit eines einzelnen Kerns unterliegt dem ___. Umwandlungen pro Sekunde beschreibt die ___. Ihre Einheit heißt ___. Die Zeit für die Halbierung des Restbestands ist die ___. Nach zwei Halbwertszeiten bleibt im Mittel ein ___ der Anfangsmenge. Eine Grundidee des Schutzes ist größerer ___. Aufgenommene Energie pro Masse wird in ___ gemessen. Gewichtete Dosisgrößen verwenden ___. Weitere Spaltungen durch freigesetzte Neutronen bilden eine ___. Die Verschmelzung leichter Kerne heißt ___.",
-        "en": "An individual nucleus's precise transformation time involves ___. Transformations per second are described by ___. Its unit is the ___. The time for the remaining inventory to halve is the ___. After two half-lives, on average one ___ of the original remains. One basic protective control is greater ___. Absorbed energy per mass is measured in ___. Weighted dose quantities use ___. Further fissions triggered by released neutrons form a ___. Combining light nuclei is called ___."
+        "de": "Eine Schutzmaßnahme ist größerer ___. Geeignetes Material bietet ___. Aufgenommene Energie pro Masse misst man in ___. Gewichtete Dosisgrößen verwenden ___. Das Teilen schwerer Kerne heißt ___. Weitere Spaltungen durch freigesetzte Neutronen bilden eine ___. Leichte Kerne verbinden sich bei der ___. Nach Abschalten kann weiterhin ___ entstehen. Gegen das Austreten radioaktiver Stoffe hilft sicherer ___. Jodtabletten betreffen den Schutz der ___.",
+        "en": "One protective measure is greater ___. Suitable material provides ___. Absorbed energy per mass is measured in ___. Weighted dose quantities use ___. Splitting heavy nuclei is ___. Further fissions triggered by released neutrons form a ___. Light nuclei combine through ___. After shutdown, ___ can still be generated. Preventing radioactive material escaping requires secure ___. Iodine tablets concern protection of the ___."
       }
     },
     {
       "kind": "compare",
       "title": {
-        "de": "2. Erklären und vergleichen (AB II)",
-        "en": "2. Explain and compare (level II)"
+        "de": "2. Vergleichen und erklären",
+        "en": "2. Compare and explain"
       },
       "intro": {
-        "de": "Antworte mit drei bis vier kurzen Sätzen. Nutze das Gelesene und begründe deinen Vergleich.",
-        "en": "Answer in three or four short sentences. Use what you have read and explain your comparison."
+        "de": "Begründe deine Idee in drei bis vier Sätzen.",
+        "en": "Explain your idea in three or four sentences."
       },
       "text": {
-        "de": "Vergleiche eine Halbierung des jeweils verbleibenden Bestands mit dem Abziehen einer gleichbleibenden Menge. Welche Darstellung passt zu radioaktivem Zerfall und warum? Erkläre außerdem, weshalb die Halbwertszeit allein keine Aussage über die persönliche Gefahr erlaubt.",
-        "en": "Compare halving the remaining amount with subtracting a fixed amount. Which description matches radioactive decay, and why? Also explain why half-life alone cannot determine personal risk."
+        "de": "Vergleiche einen beendeten Kernspaltungsprozess mit einem abgeschalteten Röntgengerät. Warum kann bei Spaltprodukten trotzdem weitere Strahlung und Wärme entstehen? Welche Aufgaben folgen daraus?",
+        "en": "Compare stopping nuclear fission with switching off an X-ray machine. Why can fission products still emit radiation and heat? What tasks follow from this?"
       }
     },
     {
       "kind": "reflect",
       "title": {
-        "de": "3. Deine Idee im Alltag (AB III)",
-        "en": "3. Your idea for everyday life (level III)"
+        "de": "3. Deine Alltagsidee",
+        "en": "3. Your everyday idea"
       },
       "intro": {
-        "de": "Entwickle eine eigene Idee in drei bis vier kurzen Sätzen. Begründe sie mit Physik; mehrere Lösungen sind möglich.",
-        "en": "Develop your own idea in three or four short sentences. Support it with physics; several answers are possible."
+        "de": "Begründe deine Idee in drei bis vier Sätzen.",
+        "en": "Explain your idea in three or four sentences."
       },
       "text": {
-        "de": "Entwirf eine faire Informationskarte zu Kernenergie oder medizinischer Strahlung. Trenne einen physikalischen Vorgang, eine noch zu prüfende Datenfrage und eine Wertentscheidung. Zeige, welche Angaben für eine begründete Bewertung fehlen.",
-        "en": "Design a fair information card about nuclear energy or medical radiation. Separate a physical process, a question still requiring evidence and a value judgement. Show which information is missing for a reasoned assessment."
+        "de": "Entwirf eine faire Informationskarte zu radioaktiven Abfällen. Trenne einen bekannten physikalischen Vorgang, eine noch benötigte Messangabe und eine Entscheidung über Verantwortung.",
+        "en": "Design a fair information card about radioactive waste. Separate a known physical process, a measurement still needed and a decision about responsibility."
       }
     }
   ],

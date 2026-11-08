@@ -1,0 +1,235 @@
+{
+  "key": "phys2-wellen-als-massstab",
+  "title": {
+    "de": "Wie messen Wellen, was kein Lineal zeigt?",
+    "en": "How do waves measure what rulers cannot?"
+  },
+  "summary": {
+    "de": "Interferometer erkennen winzige Wegänderungen, Dopplerverschiebungen verraten Bewegung – vom Sirenenton bis zum Stern.",
+    "en": "Interferometers detect tiny path changes and Doppler shifts reveal motion, from sirens to stars."
+  },
+  "icon": "〰️",
+  "accent": "sky",
+  "minutes": 18,
+  "screens": [
+    {
+      "key": "lichtwege",
+      "title": {
+        "de": "Ein Lichtstrahl wird zu zwei Wegen",
+        "en": "One beam takes two paths"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Wie misst man eine Verschiebung, die auf keinem gewöhnlichen Lineal sichtbar ist? Ein Michelson-Interferometer teilt einen Lichtstrahl mit einem Strahlteiler auf. Zwei Teilstrahlen laufen zu Spiegeln, werden zurückgeworfen und wieder zusammengeführt. Ihre Wellen überlagern sich. Die Helligkeit am Ausgang hängt von ihrem Phasenunterschied ab: also davon, wie ihre Schwingungen gegeneinander verschoben sind. Eine winzige Wegänderung kann deshalb eine gut messbare Helligkeitsänderung auslösen.",
+            "en": "How can you measure a displacement invisible on an ordinary ruler? A Michelson interferometer uses a beam splitter to divide light. Two beams travel to mirrors, return and recombine. Their waves overlap. Output brightness depends on phase difference: how far their oscillations are shifted relative to each other. A tiny path change can therefore produce an easily measured brightness change."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Verschiebt sich ein Spiegel um Δx, ändert sich der Hin-und-zurück-Weg um 2Δx. Eine Änderung des Wegunterschieds um eine Wellenlänge führt durch einen vollständigen Helligkeitszyklus. Entscheidend ist der optische Weg: Auch ein Material mit anderem Brechungsindex kann die Phase ändern, ohne dass ein Spiegel bewegt wird. Der Brechungsindex beschreibt, wie sich Licht im Material ausbreitet. Die Lichtquelle muss genügend kohärent sein, also eine stabile Phasenbeziehung der Teilstrahlen ermöglichen. Sonst verwischt das Muster.",
+            "en": "Moving one mirror by Δx changes its round-trip path by 2Δx. A one-wavelength change in path difference produces a complete brightness cycle. What matters is optical path: a material with a different refractive index can change phase without moving a mirror. Refractive index describes how light propagates through a material. The source must be sufficiently coherent to maintain a stable phase relationship between the beams. Otherwise the pattern washes out."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "title": {
+            "de": "Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Warum zählt eine Spiegelverschiebung doppelt? Zeichne Hin- und Rückweg und erkläre, weshalb Helligkeit allein noch keine eindeutige Entfernung angibt.",
+            "en": "Why does mirror movement count twice? Draw outgoing and returning paths and explain why brightness alone does not uniquely specify distance."
+          }
+        }
+      ]
+    },
+    {
+      "key": "messsignal",
+      "title": {
+        "de": "Ein Signal braucht Gegenproben",
+        "en": "A signal needs cross-checks"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Woran erkennt man, ob ein Lichtsignal von einer fernen Kollision oder einer nahen Erschütterung stammt? LIGO nutzt große Interferometer, um Wirkungen von Gravitationswellen zu messen. Das sind wandernde Änderungen der Raumzeit, die Abstände zwischen frei beweglichen Testmassen beeinflussen. Die beiden senkrechten Lichtwege reagieren unterschiedlich. Ihre Überlagerung übersetzt diese winzigen relativen Änderungen in ein auswertbares Signal. Das ist keine Aufnahme von Schall, der durchs Weltall gereist wäre.",
+            "en": "How can you tell whether a light signal comes from a distant collision or a nearby vibration? LIGO uses large interferometers to measure gravitational-wave effects. These are travelling changes in spacetime that affect separations between freely moving test masses. The perpendicular light paths respond differently. Their interference translates tiny relative changes into a measurable signal. This is not a recording of sound travelling through space."
+          }
+        },
+        {
+          "kind": "list",
+          "items": [
+            {
+              "de": "Große Empfindlichkeit macht auch Störungen sichtbar. Erschütterungen, Temperaturänderungen und Schwankungen der Lichtquelle müssen untersucht werden. Mehrere weit getrennte Detektoren helfen: Ein zusammenpassender Verlauf mit plausibler Zeitverschiebung ist überzeugender als eine einzelne Ausschlagkurve.",
+              "en": "High sensitivity also reveals disturbances. Vibrations, temperature changes and source fluctuations must be investigated. Widely separated detectors help: matching patterns with plausible time offsets provide stronger evidence than one isolated trace."
+            },
+            {
+              "de": "Modelle liefern erwartete Signalformen, etwa für verschmelzende kompakte Himmelskörper. Sie werden mit Messdaten verglichen, nicht einfach als Bild darübergelegt und für wahr erklärt. Interferometrie verbindet daher genaue Lichtmessung mit sorgfältiger Unterscheidung möglicher Ursachen.",
+              "en": "Models predict signal shapes, for example from merging compact objects. Predictions are compared with data, not simply placed over them and declared true. Interferometry therefore combines precise optical measurement with careful separation of possible causes."
+            }
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "title": {
+            "de": "Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Entwirf zwei Gegenproben für einen auffälligen Ausschlag. Wie hilft ein zweiter Detektor, und was müsste zwischen beiden Messungen zusammenpassen?",
+            "en": "Propose two checks for an unusual signal. How does a second detector help, and what must agree between their measurements?"
+          }
+        }
+      ]
+    },
+    {
+      "key": "doppler",
+      "title": {
+        "de": "Bewegung verändert den ankommenden Takt",
+        "en": "Motion changes the arriving rhythm"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Warum klingt eine vorbeifahrende Sirene nach dem Vorbeifahren tiefer? Bewegt sich eine Schallquelle auf dich zu, folgen ihre Wellenberge vor ihr enger aufeinander. Bei gleicher Schallgeschwindigkeit treffen sie häufiger ein: Du hörst eine höhere Frequenz. Entfernt sie sich, treffen weniger pro Sekunde ein. Dieser Zusammenhang heißt Dopplereffekt. Die ausgesendete Frequenz muss sich dafür nicht ändern. Bewegung verändert den Takt, mit dem die Wellen bei dir ankommen.",
+            "en": "Why does a passing siren sound lower after it passes? When a sound source approaches, wave crests ahead of it are closer together. At the same sound speed, more arrive each second, so you hear a higher frequency. When it recedes, fewer arrive per second. This is the Doppler effect. The emitted frequency need not change: motion changes the rhythm arriving at your position."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Für eine ruhende Person und eine direkt näherkommende Schallquelle gilt fₑ = fₛcₛ/(cₛ−vₛ). fₛ ist die Quellfrequenz, cₛ die Schallgeschwindigkeit und vₛ die Geschwindigkeit der Quelle relativ zur Luft, hier kleiner als cₛ. Die Richtung zählt: Rein seitliche Bewegung ergibt in diesem klassischen Moment keinen radialen Doppleranteil. Auch eine bewegte empfangende Person verändert den ankommenden Takt; bei Schall sind Quelle und Empfänger jeweils relativ zum Medium zu betrachten. Lautstärke und Tonhöhe sind getrennte Hinweise: Ein entfernter Ton kann leiser sein, ohne tiefer zu werden.",
+            "en": "For a stationary listener and a directly approaching source, fᵣ = fₛcₛ/(cₛ−vₛ). fₛ is source frequency, cₛ sound speed, and vₛ source speed relative to air, here below cₛ. Direction matters: purely sideways motion contributes no radial Doppler shift at that classical instant. A moving receiver also changes arrival frequency; for sound, both source and receiver must be considered relative to the medium. Loudness and pitch are separate clues: a distant tone can be quieter without being lower."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "title": {
+            "de": "Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Vergleiche eine entfernte ruhende Sirene mit einer sich entfernenden. Welche Beobachtung betrifft Lautstärke, welche die Frequenz?",
+            "en": "Compare a distant stationary siren with one moving away. Which observation concerns loudness, and which concerns frequency?"
+          }
+        }
+      ]
+    },
+    {
+      "key": "sternbewegung",
+      "title": {
+        "de": "Ein Stern verrät sein Wackeln",
+        "en": "A star reveals its wobble"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Wie findet man Bewegung, wenn ein Stern auf jedem Bild nur ein Punkt bleibt? Bekannte Spektrallinien liefern einen Vergleichsmaßstab. Bewegt sich der Stern von uns fort, liegen seine Linien bei längeren Wellenlängen; bei Annäherung bei kürzeren. Für kleine Geschwindigkeiten im Vergleich zu c gilt näherungsweise Δλ/λ₀ = vᵣ/c. λ₀ ist die Laborwellenlänge, vᵣ die Geschwindigkeit entlang der Sichtlinie, positiv beim Entfernen. Seitliche Bewegung wird damit nicht vollständig erfasst.",
+            "en": "How can motion be found when a star remains a dot in every image? Known spectral lines provide a reference. If the star recedes, its lines shift to longer wavelengths; if it approaches, to shorter ones. For speeds small compared with c, approximately Δλ/λ₀ = vᵣ/c. Here λ₀ is laboratory wavelength and vᵣ line-of-sight speed, positive for recession. This does not capture the full sideways motion."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Ein Planet und sein Stern umkreisen ihren gemeinsamen Schwerpunkt. Wiederkehrende Linienverschiebungen können deshalb einen unsichtbaren Begleiter anzeigen. Auch Sternaktivität und Messfehler können Signale beeinflussen; mehrere Linien und längere Beobachtungen helfen bei der Prüfung. Für Licht gibt es keine Luft als notwendiges Medium. Seine genaue Dopplerbeschreibung gehört zur Relativitätstheorie. Kosmologische Rotverschiebung durch die Expansion des Universums ist nochmals zu unterscheiden. Ein rotes Bild allein ist also keine Geschwindigkeitsmessung: Benötigt werden identifizierte Linien und ein passendes Modell.",
+            "en": "A planet and star orbit their shared centre of mass. Repeated line shifts can therefore reveal an unseen companion. Stellar activity and measurement errors can also affect signals; several lines and longer observation help test the interpretation. Light needs no air as a medium. Its exact Doppler description belongs to relativity. Cosmological redshift from universal expansion is a further distinct effect. A red-looking image alone is therefore no speed measurement: identified lines and an appropriate model are needed."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "title": {
+            "de": "Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Ein Bericht nennt einen Planetenfund aus „wackelndem Sternlicht“. Welche Messung würdest du zeigen, damit die Aussage verständlich und überprüfbar wird?",
+            "en": "A report announces a planet from “wobbling starlight”. What measurement would you show to make that claim understandable and testable?"
+          }
+        },
+        {
+          "kind": "sources",
+          "items": [
+            {
+              "label": {
+                "de": "LIGO/Caltech: Wie Interferometer messen",
+                "en": "LIGO/Caltech: how interferometers measure"
+              },
+              "url": "https://www.ligo.caltech.edu/LA/page/what-is-interferometer"
+            },
+            {
+              "label": {
+                "de": "OpenStax/Rice University: Dopplereffekt",
+                "en": "OpenStax/Rice University: Doppler effect"
+              },
+              "url": "https://openstax.org/books/university-physics-volume-1/pages/17-7-the-doppler-effect"
+            },
+            {
+              "label": {
+                "de": "NASA Exoplanet Archive: Radialgeschwindigkeitsmethode",
+                "en": "NASA Exoplanet Archive: radial-velocity method"
+              },
+              "url": "https://exoplanetarchive.ipac.caltech.edu/docs/rv.html"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "kind": "cloze",
+      "title": {
+        "de": "1. Lückentext",
+        "en": "1. Fill in the blanks"
+      },
+      "intro": {
+        "de": "Ergänze acht Fachwörter aus dem Gelesenen.",
+        "en": "Complete eight technical terms from the reading."
+      },
+      "text": {
+        "de": "Ein Interferometer teilt Licht mit einem ___. Am Ausgang überlagern sich die ___. Die Helligkeit hängt vom Unterschied ihrer ___ ab. Ein verschobener Spiegel verändert Hin- und ___. Gravitationswellen beeinflussen Abstände in der ___. Eine bewegte Schallquelle erzeugt den ___. Bekannte Spektrallinien liefern einen ___. Wiederkehrende Verschiebungen können auf einen ___ hinweisen.",
+        "en": "An interferometer divides light using a ___. At its output, the ___ overlap. Brightness depends on the difference in their ___. A displaced mirror changes the outgoing and returning ___. Gravitational waves affect distances in ___. A moving sound source produces the ___. Known spectral lines provide a ___. Repeated shifts can indicate a ___."
+      }
+    },
+    {
+      "kind": "compare",
+      "title": {
+        "de": "2. Erklären und vergleichen",
+        "en": "2. Explain and compare"
+      },
+      "intro": {
+        "de": "Antworte mit drei bis vier kurzen Sätzen. Begründe mit dem Gelesenen; du brauchst nichts auszurechnen.",
+        "en": "Answer in three or four short sentences. Use the reading to explain your reasoning; no calculation is needed."
+      },
+      "text": {
+        "de": "Vergleiche Interferometer und Dopplermessung als Bewegungsnachweise. Welche Eigenschaft der Welle wird jeweils ausgewertet? Erkläre außerdem, warum ein einzelnes Helligkeitssignal oder eine rote Bildfarbe noch keinen eindeutigen Schluss erlaubt.",
+        "en": "Compare interferometry and Doppler measurement as evidence of motion. Which wave property is examined in each? Explain why a single brightness signal or red image colour does not determine a unique conclusion."
+      }
+    },
+    {
+      "kind": "reflect",
+      "title": {
+        "de": "3. Deine Idee",
+        "en": "3. Your idea"
+      },
+      "intro": {
+        "de": "Entwickle in drei bis vier kurzen Sätzen eine eigene begründete Idee. Mehrere Antworten sind möglich.",
+        "en": "Develop your own reasoned idea in three or four short sentences. Several answers are possible."
+      },
+      "text": {
+        "de": "Wähle einen Messzweck, der dich interessiert: Bewegung eines Sterns, winzige Materialverformung oder Schall einer vorbeifahrenden Quelle. Entscheide dich für eine passende Wellenmethode. Begründe deine Wahl und entwirf eine Gegenprobe gegen eine falsche Deutung.",
+        "en": "Choose a measurement that interests you: stellar motion, tiny material deformation or sound from a passing source. Select a suitable wave method, justify your choice and propose a check against a mistaken interpretation."
+      }
+    }
+  ]
+}

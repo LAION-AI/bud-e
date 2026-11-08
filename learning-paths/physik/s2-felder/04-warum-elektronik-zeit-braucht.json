@@ -1,0 +1,235 @@
+{
+  "key": "phys2-warum-elektronik-zeit-braucht",
+  "title": {
+    "de": "Warum braucht Elektronik manchmal einen Moment?",
+    "en": "Why does electronics sometimes need a moment?"
+  },
+  "summary": {
+    "de": "Vom verzögerten Schaltsignal zum Filter: Lies, wie Kondensator und Spule elektrische Änderungen prägen.",
+    "en": "From delayed switching to filters: read how capacitors and coils shape electrical changes."
+  },
+  "icon": "⏱️",
+  "accent": "amber",
+  "minutes": 18,
+  "screens": [
+    {
+      "key": "rc-antwort",
+      "title": {
+        "de": "Ein Sprung wird zur Kurve",
+        "en": "A step becomes a curve"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Warum folgt eine Kondensatorspannung einem eingeschalteten Signal nicht sofort? Betrachte eine ideale Spannungsquelle U₀, einen Widerstand R und einen zunächst ungeladenen Kondensator C in Reihe. Ein Spannungssprung an der Quelle startet einen Ladestrom. Je höher die Spannung am Kondensator steigt, desto kleiner wird die Spannung am Widerstand. Daher wird der Ladestrom mit der Zeit schwächer. Der Verlauf beschreibt einen fortlaufenden Rückkopplungseffekt der bereits getrennten Ladungen.",
+            "en": "Why does capacitor voltage not follow a switched signal immediately? Consider an ideal voltage source U₀, resistor R and initially uncharged capacitor C in series. A step in source voltage starts a charging current. As capacitor voltage rises, less voltage remains across the resistor. Charging current therefore weakens over time. The curve reflects the continuing influence of charge already separated."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Die Zeitkonstante τ = RC gibt den zeitlichen Maßstab an. Beim Laden gilt U꜀(t) = U₀(1−e^(−t/τ)); beim Entladen aus U₀ gilt U꜀(t) = U₀e^(−t/τ). e ist die Basis der Exponentialfunktion. Nach einer Zeitkonstante sind beim Laden etwa 63 Prozent erreicht, beim Entladen etwa 37 Prozent übrig. Das bedeutet nicht „nach τ fertig“. In gleichen Zeitabschnitten geht jeweils derselbe Anteil der verbleibenden Abweichung verloren. Ein größerer Widerstand oder Kondensator streckt beide Kurven in die Länge.",
+            "en": "The time constant τ = RC sets the timescale. During charging, U꜀(t) = U₀(1−e^(−t/τ)); during discharge from U₀, U꜀(t) = U₀e^(−t/τ). Here e is the base of the exponential function. After one time constant, charging reaches about 63 percent while discharge leaves about 37 percent. This does not mean completion at τ. Equal time intervals remove the same fraction of the remaining difference. A larger resistor or capacitor stretches both curves over a longer time."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "title": {
+            "de": "Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Vergleiche eine Exponentialkurve mit einer Geraden. Woran erkennst du, dass nicht in jeder Sekunde dieselbe Spannung hinzukommt?",
+            "en": "Compare an exponential curve with a straight line. How do you see that equal voltage is not added every second?"
+          }
+        }
+      ]
+    },
+    {
+      "key": "strom-und-messung",
+      "title": {
+        "de": "Zwei Anzeigen, ein Vorgang",
+        "en": "Two displays, one process"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Warum kann ein Kondensator fast die volle Spannung anzeigen, während kaum Strom fließt? Beim Laden gilt I(t) = (U₀/R)e^(−t/τ). Der Strom ist anfangs am größten und fällt dann. Stromstärke beschreibt Ladungsänderung pro Zeit: I = dQ/dt. Bei konstanter Kapazität gilt Q = CU꜀. Die Steigung der Spannungskurve zeigt deshalb, wie stark gerade geladen wird. Eine fast waagerechte Kurve bedeutet kleinen Ladestrom, nicht kleine Spannung.",
+            "en": "Why can a capacitor show almost full voltage while hardly any current flows? During charging, I(t) = (U₀/R)e^(−t/τ). Current is greatest initially and then decreases. Current describes charge change per time: I = dQ/dt. With constant capacitance, Q = CU꜀. The voltage curve’s slope therefore indicates how strongly charging is proceeding. An almost horizontal curve means little charging current, not little voltage."
+          }
+        },
+        {
+          "kind": "list",
+          "items": [
+            {
+              "de": "Ein Oszilloskop stellt Spannung gegen Zeit dar. Zum Vergleichen zweier Aufzeichnungen brauchst du Achsenskalierung, Startzeit und denselben Messpunkt. Unterschiedliche Kurven können durch andere Bauteile entstehen, aber auch durch das Messgerät: Ein angeschlossener Eingang kann den Stromkreis zusätzlich belasten.",
+              "en": "An oscilloscope displays voltage against time. Comparing two recordings requires axis scales, start time and the same measurement point. Different curves may reflect different components, but also the instrument: its connected input can load the circuit."
+            },
+            {
+              "de": "Wiederholungen zeigen zufällige Streuung; sie beseitigen nicht automatisch eine falsche Zeitskalierung. Beim Entladen kehrt die Stromrichtung gegenüber dem Laden um. Ein negatives Vorzeichen kann deshalb eine Richtung anzeigen, nicht eine „negative Menge Strom“.",
+              "en": "Repetition reveals random spread but does not automatically correct a wrong timescale. During discharge, current reverses relative to charging. A negative sign can therefore indicate direction, not a negative amount of current."
+            }
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "title": {
+            "de": "Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Du erhältst zwei ähnlich aussehende Kurven ohne Achsen. Welche drei Angaben brauchst du, bevor du „gleich schnell“ behauptest?",
+            "en": "You receive two similar curves without axes. Which three details do you need before claiming equal response speed?"
+          }
+        }
+      ]
+    },
+    {
+      "key": "rl-antwort",
+      "title": {
+        "de": "Eine Spule hält den Strom nicht fest",
+        "en": "A coil does not freeze current"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Warum steigt der Strom durch eine Spule nicht sprunghaft auf seinen Endwert? Eine Stromänderung verändert ihr Magnetfeld. Dadurch entsteht eine Induktionsspannung, die der Änderung entgegenwirkt. Die Induktivität L beschreibt die Stärke dieses Effekts. In einem einfachen Reihenstromkreis aus Spule, Gesamtwiderstand R und konstanter Quelle U₀ steigt der Strom deshalb allmählich. Die Spule verhindert nicht jeden Strom, sondern reagiert auf seine Änderung.",
+            "en": "Why does current through a coil not jump to its final value? Changing current changes its magnetic field, producing an induced voltage that opposes the change. Inductance L describes the strength of this effect. In a simple series circuit containing a coil, total resistance R and constant source U₀, current therefore increases gradually. The coil does not prevent all current; it responds to changes."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Für dieses RL-Modell gilt τ = L/R und I(t) = (U₀/R)(1−e^(−t/τ)). Größeres L verlangsamt den Aufbau. Größeres R verkürzt hier die Zeitkonstante, senkt aber zugleich den Endstrom U₀/R. Beim Abschalten kann Strom nur über einen vorhandenen Entladeweg weiterfließen. Dort wird die gespeicherte magnetische Energie abgegeben. Ohne geeigneten Weg kann eine große Spannung entstehen. Der Vergleich mit RC ist hilfreich: Beim Kondensator steigt die Spannung verzögert, bei der Spule der Strom. Die ähnlichen Kurven beschreiben verschiedene Größen.",
+            "en": "For this RL model, τ = L/R and I(t) = (U₀/R)(1−e^(−t/τ)). Larger L slows the build-up. Larger R shortens this time constant but also reduces final current U₀/R. After switch-off, current can continue only along an available discharge path, releasing stored magnetic energy. Without a suitable path, a large voltage can arise. Comparing RC helps: capacitor voltage rises gradually, whereas coil current rises gradually. Similar curves represent different quantities."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "title": {
+            "de": "Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Warum ist „größerer Widerstand macht immer langsamer“ falsch? Vergleiche RC und RL sowie den jeweiligen Endwert.",
+            "en": "Why is “greater resistance always means slower response” wrong? Compare RC, RL and their final values."
+          }
+        }
+      ]
+    },
+    {
+      "key": "filter",
+      "title": {
+        "de": "Nicht jede Änderung soll durchkommen",
+        "en": "Not every change should get through"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Warum soll ein Sensor manchmal langsam reagieren? Ein Temperatursignal kann kurze elektrische Störungen enthalten. Ein RC-Tiefpass kann schnelle Schwankungen abschwächen: Der Eingang liegt an der Reihenschaltung aus Widerstand und Kondensator, der Ausgang wird am Kondensator gemessen. Langsame Änderungen lassen ihm Zeit zum Folgen. Bei schnellen Änderungen erreicht seine Spannung die wechselnden Zielwerte nicht mehr; die Ausgangsamplitude wird kleiner.",
+            "en": "Why might you want a sensor to respond slowly? A temperature signal can contain brief electrical disturbances. An RC low-pass filter reduces rapid fluctuations: the input drives a resistor and capacitor in series, and output is measured across the capacitor. Slow changes give it time to follow. During rapid changes its voltage no longer reaches the changing targets, reducing output amplitude."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "„Tiefpass“ meint niedrige Frequenzen, nicht kleine Spannungen. Beim einfachen Filter liegt die Grenzfrequenz bei f𝗀 = 1/(2πRC). Sie ist keine harte Mauer: Der Übergang ist allmählich. Eine größere Zeitkonstante glättet stärker, verzögert aber auch echte Änderungen. Für einen ruhigen Raumtemperaturwert kann das passen; bei einem schnellen Berührungssignal könnte es stören. Misst man bei derselben idealen Reihenschaltung stattdessen am Widerstand, erhält man ein Hochpassverhalten. Der Messpunkt gehört daher zur Beschreibung des Filters.",
+            "en": "“Low-pass” means low frequencies, not small voltages. For the simple filter, cutoff frequency is f𝗀 = 1/(2πRC). This is not a hard barrier: transition is gradual. A larger time constant smooths more strongly but also delays genuine changes. That may suit a stable room-temperature reading but hinder a rapid touch signal. Measuring across the resistor in the same ideal series circuit instead gives high-pass behaviour. The output measurement point therefore belongs in the filter description."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "title": {
+            "de": "Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Wähle eine Alltagsanzeige: Welche Änderungen soll sie glätten, welche schnell zeigen? Begründe deine Entscheidung mit der Zeitkonstante.",
+            "en": "Choose an everyday display: which changes should it smooth, and which should it show quickly? Explain using the time constant."
+          }
+        },
+        {
+          "kind": "sources",
+          "items": [
+            {
+              "label": {
+                "de": "OpenStax/Rice University: RC-Schaltungen",
+                "en": "OpenStax/Rice University: RC circuits"
+              },
+              "url": "https://openstax.org/books/university-physics-volume-2/pages/10-5-rc-circuits"
+            },
+            {
+              "label": {
+                "de": "OpenStax/Rice University: RL-Schaltungen",
+                "en": "OpenStax/Rice University: RL circuits"
+              },
+              "url": "https://openstax.org/books/university-physics-volume-2/pages/14-4-rl-circuits"
+            },
+            {
+              "label": {
+                "de": "MIT OpenCourseWare: RC-Filter",
+                "en": "MIT OpenCourseWare: RC filters"
+              },
+              "url": "https://ocw.mit.edu/courses/ec-s06-practical-electronics-fall-2004/5d70e7c37b7dc19e1e947e7a7b1d4ac6_MITEC_S06F04_lec04.pdf"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "kind": "cloze",
+      "title": {
+        "de": "1. Lückentext",
+        "en": "1. Fill in the blanks"
+      },
+      "intro": {
+        "de": "Ergänze acht Fachwörter aus dem Gelesenen.",
+        "en": "Complete eight technical terms from the reading."
+      },
+      "text": {
+        "de": "Ein RC-Kreis verbindet Kondensator und ___. Sein zeitlicher Maßstab heißt ___. Beim Laden steigt die Kondensatorspannung in einer ___. Die Änderung von Ladung pro Zeit ist die ___. Ein Oszilloskop zeigt Spannung gegen ___. Die Gegenwirkung einer Spule heißt ___. Im RL-Kreis speichert das Magnetfeld ___. Ein Tiefpass schwächt besonders hohe ___ ab.",
+        "en": "An RC circuit connects a capacitor and a ___. Its characteristic timescale is the ___. During charging, capacitor voltage rises along an exponential ___. Charge change per time is ___. An oscilloscope displays voltage against ___. A coil’s opposing response is called ___. In an RL circuit, the magnetic field stores ___. A low-pass filter particularly reduces high ___."
+      }
+    },
+    {
+      "kind": "compare",
+      "title": {
+        "de": "2. Erklären und vergleichen",
+        "en": "2. Explain and compare"
+      },
+      "intro": {
+        "de": "Antworte mit drei bis vier kurzen Sätzen. Begründe mit dem Gelesenen; du brauchst nichts auszurechnen.",
+        "en": "Answer in three or four short sentences. Use the reading to explain your reasoning; no calculation is needed."
+      },
+      "text": {
+        "de": "Vergleiche das Einschalten eines RC- und eines RL-Kreises. Welche Größe steigt jeweils verzögert an, wo wird Energie gespeichert, und warum wirkt ein größerer Widerstand nicht in beiden Fällen gleich auf die Zeitkonstante?",
+        "en": "Compare switching on RC and RL circuits. Which quantity rises gradually, where is energy stored, and why does greater resistance affect their time constants differently?"
+      }
+    },
+    {
+      "kind": "reflect",
+      "title": {
+        "de": "3. Deine Idee",
+        "en": "3. Your idea"
+      },
+      "intro": {
+        "de": "Entwickle in drei bis vier kurzen Sätzen eine eigene begründete Idee. Mehrere Antworten sind möglich.",
+        "en": "Develop your own reasoned idea in three or four short sentences. Several answers are possible."
+      },
+      "text": {
+        "de": "Du gestaltest eine Sensoranzeige für deinen Alltag. Entscheide, wie stark sie schnelle Schwankungen glätten soll. Begründe den Nutzen und einen möglichen Nachteil; nenne eine Beobachtung, mit der du deine Entscheidung prüfen würdest.",
+        "en": "Design a sensor display for your everyday life. Decide how strongly it should smooth rapid fluctuations. Explain a benefit and possible drawback, and name an observation that would test your choice."
+      }
+    }
+  ]
+}

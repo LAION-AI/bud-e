@@ -10,7 +10,7 @@
   },
   "icon": "⚡",
   "accent": "amber",
-  "minutes": 14,
+  "minutes": 12,
   "screens": [
     {
       "key": "reihe",
@@ -29,8 +29,8 @@
         {
           "kind": "paragraph",
           "text": {
-            "de": "Die Spannung der Quelle verteilt sich auf die Bauteile. Nur bei gleichen Bauteilen unter gleichen Bedingungen sind diese Teilspannungen gleich. Bei Widerständen addieren sich die Einzelwiderstände zum Gesamtwiderstand. Zwei gleiche Lampen an derselben geeigneten Quelle verhalten sich in Reihe deshalb anders als eine einzelne Lampe. Die genaue Helligkeit hängt aber von ihren Eigenschaften ab. Gekaufte Lichterketten können Gruppen, Elektronik und Überbrückungen enthalten; ihr Verhalten beweist keinen bestimmten einfachen Plan. Wir betrachten hier nur das gezeichnete Kleinspannungsmodell und öffnen oder verändern keine Lichterketten aus dem Haushalt.",
-            "en": "The source voltage is shared between the components. These individual voltages are equal only for matching components under matching conditions. For resistors, their resistances add to give the total. Two identical lamps in series with the same suitable source therefore behave differently from a single lamp. Exact brightness depends on their properties, however. Purchased light strings may contain groups, electronics and bypasses; their behaviour does not prove a particular simple circuit. Here we consider only the drawn low-voltage model and never open or modify household light strings."
+            "de": "Die Quellenspannung verteilt sich auf die Bauteile. Nur bei gleichen Bauteilen unter gleichen Bedingungen sind die Teilspannungen gleich. Bei Widerständen addieren sich die Einzelwerte zum Gesamtwiderstand. Zwei gleiche Lampen in Reihe leuchten deshalb anders als eine einzelne an derselben Quelle. Gekaufte Lichterketten können zusätzliche Zweige und Elektronik haben. Ihr Aussehen verrät den Plan nicht. Wir betrachten nur das Kleinspannungsmodell, keine umgebauten Haushalts-Lichterketten.",
+            "en": "Source voltage is shared between components. The individual voltages are equal only for matching components under matching conditions. For resistors, the individual values add to the total resistance. Two identical lamps in series therefore behave differently from one lamp on the same source. Purchased light strings may have extra branches and electronics. Their appearance does not reveal the circuit. We consider only the low-voltage model, not modified household lights."
           }
         },
         {
@@ -72,8 +72,8 @@
         {
           "kind": "paragraph",
           "text": {
-            "de": "Zwischen denselben Knoten liegt dieselbe Spannung, deshalb haben parallele Zweige gleiche Spannung. Ihre Stromstärken müssen dagegen nicht gleich sein: Die Bauteile können unterschiedlich sein. Am Knoten gilt die Ladungsbilanz: Gesamtstrom ist die Summe der Teilströme. Ein zusätzlicher leitender Zweig erhöht bei unveränderter Quellenspannung den Gesamtstrom. Er liefert keine kostenlose zusätzliche Energie; die Quelle wird stärker beansprucht. Eine ideale Quelle hält ihre Spannung im Modell fest. Reale Batterien können unter Belastung abweichen. Deshalb ist „doppelt so viele Lampen, genau halbe Batterielaufzeit“ keine allgemeingültige Regel.",
-            "en": "The same pair of junctions has the same voltage difference, so parallel branches share the voltage. Their currents need not be equal because the components may differ. Charge conservation at a junction gives total current as the sum of branch currents. An extra conducting branch increases total current if source voltage stays unchanged. It provides no free extra energy; the source works harder. An ideal source maintains fixed voltage in the model. Real batteries may behave differently under load. Twice as many lamps, exactly half the battery life is therefore not a universal rule."
+            "de": "Die Zweige liegen zwischen denselben Punkten und haben deshalb dieselbe Spannung. Ihre Stromstärken können verschieden sein. Am Knoten gilt: Die Teilströme ergeben zusammen den Gesamtstrom. Ein weiterer Zweig erhöht bei gleicher Quellenspannung den Gesamtstrom. Die Quelle liefert dann mehr Energie pro Sekunde. Echte Batterien halten ihre Spannung unter Belastung nicht immer gleich. Darum ist „doppelt so viele Lampen, genau halbe Laufzeit“ nur unter besonderen Annahmen richtig.",
+            "en": "Branches connect the same points, so they share the voltage. Their currents can differ. At a junction, branch currents add to the total. An extra branch increases total current if source voltage stays unchanged. The source then supplies more energy each second. Real batteries do not always maintain their voltage under load. Twice as many lamps, exactly half the running time is therefore true only under particular assumptions."
           }
         },
         {
@@ -107,8 +107,8 @@
         {
           "kind": "paragraph",
           "text": {
-            "de": "Bei echten Lampen musst du außerdem wissen, für welche Spannung und Stromstärke sie vorgesehen sind. Eine LED ist kein beliebig einsetzbarer ohmscher Widerstand. Moderne Lichterketten können sehr verschiedene Reihen-, Parallel- und Überbrückungskonzepte haben; das Weiterleuchten allein beweist keine bestimmte Schaltung. Darum analysierst du einen ausdrücklich angegebenen Plan statt einer Vermutung über ein gekauftes Gerät. Deine Gestaltungsidee kann Komfort, Ausfallsicherheit und Energiebedarf vergleichen. Bleibe bei einer Simulation oder einem mit der Lehrkraft vereinbarten Kleinspannungsmodell. Das Modell ist gerade deshalb nützlich, weil du Funktionen ohne diese Gefahren untersuchen kannst.",
-            "en": "Real lamps also have specified voltage and current requirements. An LED is not an arbitrary ohmic resistor. Modern strings of lights can use many combinations of series connections, parallel connections and bypasses. Remaining lit does not by itself prove a particular circuit. Analyse an explicitly supplied diagram instead of guessing the internals of a purchased product. Your design can compare convenience, failure behaviour and energy demand. Stay with a simulation or a teacher-approved low-voltage model. A model is useful precisely because it lets you investigate functions without those hazards."
+            "de": "Die Lampen müssen zur Quelle passen. Eine LED, also eine lichtemittierende Diode, braucht beispielsweise eine passende Strombegrenzung. Für dein Modellzimmer reicht zunächst ein fertiger Plan mit geeigneten Lampen. Du kannst Komfort und Energiebedarf vergleichen: Sollen beide immer leuchten oder jede einzeln? Eine Simulation hilft beim Ausprobieren. Echte Schulmodelle prüft die Lehrkraft vor dem Einschalten. Die Zeichnung ist keine Anleitung für Leitungen in einer Wohnung.",
+            "en": "The lamps must suit the source. An LED, a light-emitting diode, needs suitable current limiting, for example. For your model room, start with a supplied diagram and matching lamps. Compare convenience and energy demand: should both always light or should each work separately? A simulation lets you try this out. The teacher checks real school models before switching on. The drawing is not a guide to wiring a home."
           }
         },
         {
@@ -142,8 +142,8 @@
         {
           "kind": "paragraph",
           "text": {
-            "de": "Zwischen den Umschaltern liegen im Schema zwei Verbindungswege. Je nach Schalterstellung ergibt sich ein vollständiger Weg durch die Lampe oder eine Unterbrechung. Wird genau ein Umschalter umgelegt, wechselt der Zustand: an wird aus und aus wird an. Welches Hebelbild „an“ bedeutet, hängt von den Verbindungen ab, nicht allein von oben oder unten. Du prüfst das im Schaubild, indem du jeden möglichen Weg verfolgst. Dieses Bild ist ausschließlich ein Kleinspannungsmodell. Es ist keine Installationsanleitung für einen echten Treppenhausschalter. Netzspannung, Wandanschlüsse und Haustechnik bleiben Fachpersonal vorbehalten.",
-            "en": "Two connecting paths run between the switches in the diagram. Depending on their positions, there is either a complete path through the lamp or a break. Changing exactly one switch reverses the state: on becomes off and off becomes on. Which lever picture means on depends on the connections, not simply up or down. Check this by tracing each possible path in the diagram. This picture is exclusively a low-voltage model. It is not an installation guide for a real staircase switch. Mains voltage, wall connections and household wiring remain work for qualified professionals."
+            "de": "Zwischen den Umschaltern liegen zwei Verbindungswege. Je nach Stellung entsteht ein geschlossener Weg durch die Lampe oder eine Unterbrechung. Legst du genau einen Umschalter um, wechselt an zu aus oder aus zu an. „Hebel oben“ bedeutet daher nicht immer „Licht an“. Verfolge die Leitungen statt nur die Hebel. Das Schaubild zeigt ausschließlich ein Kleinspannungsmodell. Echte Treppenhausschalter und Netzleitungen bleiben Fachpersonal vorbehalten.",
+            "en": "Two connecting paths run between the changeover switches. Their positions create either a complete path through the lamp or a break. Changing exactly one switch turns on into off or off into on. Lever up therefore does not always mean light on. Follow the wires, not just the levers. The drawing shows a low-voltage model only. Real staircase switches and mains wiring are work for qualified professionals."
           }
         },
         {
@@ -214,12 +214,12 @@
     {
       "kind": "compare",
       "title": {
-        "de": "2. Vergleichen und erklären (AB II)",
-        "en": "2. Compare and explain (level II)"
+        "de": "2. Vergleichen und erklären",
+        "en": "2. Compare and explain"
       },
       "intro": {
-        "de": "Antworte in drei kurzen Sätzen und begründe.",
-        "en": "Answer in three short sentences and give reasons."
+        "de": "Erkläre deinen Vergleich in drei kurzen Sätzen.",
+        "en": "Explain your comparison in three short sentences."
       },
       "text": {
         "de": "Vergleiche einen offenen Lampenzweig in Reihe und parallel. Begründe mit vollständigen Wegen, ob die andere Lampe weiterarbeiten kann.",
@@ -229,12 +229,12 @@
     {
       "kind": "reflect",
       "title": {
-        "de": "3. Deine Entscheidung (AB III)",
-        "en": "3. Your decision (level III)"
+        "de": "3. Deine Idee",
+        "en": "3. Your idea"
       },
       "intro": {
-        "de": "Entwickle und begründe eine eigene Idee in drei kurzen Sätzen.",
-        "en": "Develop and justify your own idea in three short sentences."
+        "de": "Beschreibe und begründe deine Idee in drei kurzen Sätzen.",
+        "en": "Describe and explain your idea in three short sentences."
       },
       "text": {
         "de": "Entwirf ein virtuelles Modellzimmer mit zwei Leselampen. Entscheide, ob getrennte Schalter, ein Hauptschalter oder eine Wechselschaltung sinnvoll sind, und begründe.",

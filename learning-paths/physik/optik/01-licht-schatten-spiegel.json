@@ -185,8 +185,8 @@
         {
           "kind": "paragraph",
           "text": {
-            "de": "Du könntest auf Papier einen übersichtlicheren Fahrradabstellplatz entwerfen: Wo stehen Lampen? Welche dunklen Ecken bleiben? Wo blenden spiegelnde Flächen? Eine gute Idee erhöht nicht einfach überall die Helligkeit. Sie kann Licht dorthin lenken, wo es gebraucht wird, und unnötige Abstrahlung vermeiden. Ob eine Verkehrsbeleuchtung oder ein Reflektor zugelassen ist, bestimmen allerdings zusätzliche Regeln und Prüfungen. Unsere Skizze ersetzt sie nicht. Die Physik liefert dir eine überprüfbare Erklärung: Du zeichnest Lichtwege und zeigst, wer was unter welchen Bedingungen sehen kann. So wird aus „mehr Licht ist besser“ eine differenzierte, alltagsnahe Gestaltungsfrage.",
-            "en": "On paper, you could design a clearer bicycle parking area: where should lamps stand, which corners remain dark and where might shiny surfaces cause glare? A good idea does not simply make everything brighter. It directs light where it is needed and avoids unnecessary emission elsewhere. Actual approved vehicle lights or reflectors must also meet regulations and testing requirements; our sketch does not replace them. Physics provides a testable explanation: draw light paths and show who can see what under which conditions. “More light is better” then becomes a more thoughtful everyday design question."
+            "de": "Stell dir einen dunklen Fahrradabstellplatz vor. Eine Lampe über dem Eingang kann den Weg beleuchten, während eine glänzende Metallfläche ihr Licht direkt in Augenhöhe zurückwirft. Mehr Helligkeit allein löst das Problem nicht. Entscheidend ist, wohin Licht gelangt. Mit zwei eingezeichneten Augenpositionen prüfst du, ob jemand geblendet wird und ob ein Reflektor überhaupt angestrahlt wird. Helle matte Flächen verteilen Licht breiter; abgeschirmte Lampen können es gezielt nach unten lenken. So verbindest du gute Orientierung mit weniger unnötigem Licht in Fenstern und am Nachthimmel.",
+            "en": "Imagine a dark bicycle parking area. A lamp over the entrance can illuminate the route while a shiny metal surface reflects light straight towards people's eyes. More brightness alone does not solve this. What matters is where light goes. Mark two eye positions to check whether someone is dazzled and whether a reflector is illuminated at all. Light-coloured matte surfaces spread light more broadly; shielded lamps can direct it downwards. This combines clearer orientation with less unnecessary light entering windows and the night sky."
           }
         },
         {
@@ -235,8 +235,8 @@
     {
       "kind": "compare",
       "title": {
-        "de": "2. Erklären und vergleichen (AB II)",
-        "en": "2. Explain and compare (level II)"
+        "de": "2. Vergleichen und erklären",
+        "en": "2. Compare and explain"
       },
       "intro": {
         "de": "Antworte mit drei bis vier kurzen Sätzen. Nutze das Gelesene und begründe deinen Vergleich.",
@@ -250,8 +250,8 @@
     {
       "kind": "reflect",
       "title": {
-        "de": "3. Deine Idee im Alltag (AB III)",
-        "en": "3. Your idea for everyday life (level III)"
+        "de": "3. Deine Alltagsidee",
+        "en": "3. Your everyday idea"
       },
       "intro": {
         "de": "Entwickle eine eigene Idee in drei bis vier kurzen Sätzen. Begründe sie mit Physik; mehrere Lösungen sind möglich.",

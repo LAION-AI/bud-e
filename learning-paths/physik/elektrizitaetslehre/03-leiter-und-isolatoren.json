@@ -10,7 +10,7 @@
   },
   "icon": "⚡",
   "accent": "amber",
-  "minutes": 14,
+  "minutes": 12,
   "screens": [
     {
       "key": "kabel",
@@ -29,8 +29,8 @@
         {
           "kind": "paragraph",
           "text": {
-            "de": "Die positiven Atomrümpfe bilden das weitgehend ortsfeste Gerüst des festen Metalls. Kunststoff besitzt unter gewöhnlichen Bedingungen nur wenige frei bewegliche Ladungsträger. Solche Stoffe heißen Isolatoren. Die Kabelhülle trennt leitende Teile voneinander und verhindert unerwünschte Berührungen. Das ist eine Materialeigenschaft, kein Versprechen völliger Unzerstörbarkeit: Beschädigung, Feuchtigkeit oder zu hohe Spannung können Schutz unwirksam machen. Darum bleiben defekte Kabel außer Betrieb. Du untersuchst den Aufbau an einer Zeichnung, nicht durch Aufschneiden eines vorhandenen Kabels.",
-            "en": "The positive atomic cores form the largely fixed structure of the solid metal. Under ordinary conditions, plastic has few freely mobile charge carriers. Such materials are called insulators. The cable covering separates conducting parts and prevents unwanted contact. This material property is not a promise of indestructibility: damage, moisture or excessive voltage can defeat protection. Damaged cables therefore remain out of use. Study their construction in a drawing, not by cutting open an existing cable."
+            "de": "Die positiven Atomrümpfe bilden das fast ortsfeste Gerüst des Metalls. In Kunststoff gibt es nur wenige frei bewegliche Ladungsträger. Solche Stoffe heißen Isolatoren. Die Hülle hält leitende Teile getrennt und schützt vor Berührung. Sie kann aber beschädigt werden. Defekte Kabel bleiben deshalb außer Betrieb. Ein Bild zeigt dir den Aufbau genauso gut; du musst dafür kein Kabel aufschneiden.",
+            "en": "The positive atomic cores form the nearly fixed structure of the metal. Plastic has few freely mobile charge carriers. Materials like this are called insulators. The covering keeps conducting parts apart and protects against contact. But it can be damaged. Damaged leads must stay out of use. A picture shows the construction just as well; there is no need to cut open a cable."
           }
         },
         {
@@ -64,8 +64,8 @@
         {
           "kind": "paragraph",
           "text": {
-            "de": "Auch Isolatoren enthalten positive und negative Ladungen. Diese sind nur nicht so frei durch den ganzen Stoff beweglich. Ein geladener Kunststoff kann deshalb seine Ladung örtlich behalten. Die Einteilung Leiter oder Isolator gilt für bestimmte Bedingungen; sie ist keine Sicherheitsprüfung unbekannter Gegenstände. Wasser aus dem Alltag enthält häufig gelöste Stoffe. Es gehört niemals neben einen elektrischen Aufbau. Für einen Materialvergleich genügt eine Simulation mit bereits beschriebenen Proben. Bei realen Schulversuchen wählt die Lehrkraft Quelle, Proben und Strombegrenzung aus.",
-            "en": "Insulators also contain positive and negative charges. These simply cannot move as freely through the whole material. A charged plastic object can therefore retain charge locally. The categories conductor and insulator apply under particular conditions; they are not safety tests for unknown objects. Everyday water often contains dissolved substances. It never belongs beside an electrical setup. A simulation with specified samples is enough for comparing materials. For real school experiments, the teacher selects the source, samples and current limit."
+            "de": "Auch Isolatoren enthalten Ladungen. Diese können sich nur nicht so frei durch den ganzen Stoff bewegen. Geladener Kunststoff kann seine Ladung deshalb an einer Stelle behalten. Feuchtigkeit und andere Bedingungen können das Verhalten verändern. Wasser aus dem Alltag enthält oft gelöste Stoffe und kann leiten. Für Materialvergleiche nutzen wir eine Simulation. Echte Proben und eine passende strombegrenzte Kleinspannungsquelle wählt die Lehrkraft aus.",
+            "en": "Insulators contain charges too. These simply cannot move as freely through the whole material. Charged plastic can therefore keep charge in one place. Moisture and other conditions can change its behaviour. Everyday water often contains dissolved substances and can conduct. We compare materials in a simulation. The teacher selects real samples and a suitable current-limited low-voltage source."
           }
         },
         {
@@ -99,8 +99,8 @@
         {
           "kind": "paragraph",
           "text": {
-            "de": "Ein Rechenbeispiel verdeutlicht die Größenordnung: Bei einer Stromstärke von 1 Ampere in Kupfer mit 1 Quadratmillimeter Querschnitt beträgt die Drift ungefähr 0,07 Millimeter pro Sekunde. Angenommen werden etwa ein Leitungselektron je Kupferatom und eine typische Kupferdichte. Das ist kein allgemeines Tempo aller Elektronen. Ein anderer Querschnitt oder eine andere Stromstärke verändert den Wert. Ein elektrisches Feld, also die elektrische Wirkung auf Ladungen im Raum, beeinflusst die vorhandenen Elektronen. Es braucht keine Kette, in der jedes Atom erst ein neues Elektron herausschlägt.",
-            "en": "A numerical example shows the scale: at a current of 1 ampere through copper with a cross-sectional area of 1 square millimetre, drift is approximately 0.07 millimetres per second. This assumes about one conduction electron per copper atom and a typical copper density. It is not a universal speed of all electrons. Changing the cross-section or current changes the value. An electric field, meaning the electrical influence on charges throughout space, affects electrons already present. No chain of atoms knocking out fresh electrons is needed."
+            "de": "Ein Beispiel: Bei 1 Ampere in einem Kupferdraht mit 1 Quadratmillimeter Querschnitt beträgt die Drift etwa 0,07 Millimeter pro Sekunde. Dabei nimmt man ungefähr ein Leitungselektron pro Kupferatom an. Andere Stromstärken oder Drahtdicken ergeben andere Werte. Ein elektrisches Feld wirkt auf die vorhandenen Elektronen. Das Feld beschreibt die elektrische Wirkung auf Ladungen. Es braucht keine Kette von Atomen, die erst neue Elektronen herausschlagen.",
+            "en": "For example, at 1 ampere in copper with a cross-section of 1 square millimetre, drift is about 0.07 millimetres per second. This assumes roughly one conduction electron per copper atom. Other currents or wire thicknesses give other values. An electric field acts on the electrons already present. The field describes the electrical influence on charges. No chain of atoms knocking out fresh electrons is needed."
           }
         },
         {
@@ -134,8 +134,8 @@
         {
           "kind": "paragraph",
           "text": {
-            "de": "In vielen Kabelanordnungen liegt die Signalausbreitung größenordnungsmäßig bei 100.000 bis 200.000 Kilometern pro Sekunde. Sie hängt vom Kabelaufbau und besonders den umgebenden Isolierstoffen ab; die Angabe ist kein universeller Wert für Kupfer. Sie ist auch nicht allein durch die Netzteilspannung bestimmt. Als Bild hilft eine Reihe bereits wartender Menschen, die ein Signal weitergeben: Die Information wandert, ohne dass eine Person die ganze Strecke läuft. Das Bild erklärt den Unterschied, aber kein elektrisches Feld. Im echten Draht sind Ladungsträger bereits entlang des ganzen Wegs vorhanden.",
-            "en": "In many cable arrangements, signal speeds are of the order of 100,000 to 200,000 kilometres per second. They depend on cable construction and especially the surrounding insulating materials; this is not a universal copper value. Nor is speed determined by the supply voltage alone. Picture a line of people already waiting and passing along a message: information travels without one person running the whole distance. The picture explains the distinction, but not an electric field. Real wires already contain charge carriers along their entire length."
+            "de": "In vielen Kabeln liegt die Signalgeschwindigkeit ungefähr bei 100.000 bis 200.000 Kilometern pro Sekunde. Kabelaufbau und Isolierstoffe sind entscheidend. Das ist kein fester Wert für jedes Kupferkabel und folgt nicht allein aus der Spannung. Denk an Menschen, die eine Nachricht weitergeben: Die Nachricht kommt weiter, obwohl niemand die ganze Strecke läuft. Im Draht sind die Elektronen ebenfalls schon überall vorhanden.",
+            "en": "In many cables, signal speeds are roughly 100,000 to 200,000 kilometres per second. Cable construction and insulation matter. This is not a fixed value for every copper cable and does not follow from voltage alone. Think of people passing on a message: the message travels without anyone running the whole distance. Electrons are likewise already present throughout the wire."
           }
         },
         {
@@ -212,12 +212,12 @@
     {
       "kind": "compare",
       "title": {
-        "de": "2. Vergleichen und erklären (AB II)",
-        "en": "2. Compare and explain (level II)"
+        "de": "2. Vergleichen und erklären",
+        "en": "2. Compare and explain"
       },
       "intro": {
-        "de": "Antworte in drei kurzen Sätzen und begründe.",
-        "en": "Answer in three short sentences and give reasons."
+        "de": "Erkläre deinen Vergleich in drei kurzen Sätzen.",
+        "en": "Explain your comparison in three short sentences."
       },
       "text": {
         "de": "Vergleiche das Tempo eines einzelnen Leitungselektrons mit der Reaktion einer Lampe nach dem Einschalten. Warum widersprechen sich beide Beobachtungen nicht?",
@@ -227,12 +227,12 @@
     {
       "kind": "reflect",
       "title": {
-        "de": "3. Deine Entscheidung (AB III)",
-        "en": "3. Your decision (level III)"
+        "de": "3. Deine Idee",
+        "en": "3. Your idea"
       },
       "intro": {
-        "de": "Entwickle und begründe eine eigene Idee in drei kurzen Sätzen.",
-        "en": "Develop and justify your own idea in three short sentences."
+        "de": "Beschreibe und begründe deine Idee in drei kurzen Sätzen.",
+        "en": "Describe and explain your idea in three short sentences."
       },
       "text": {
         "de": "Entwirf eine kurze Bildlegende für ein Kabelmodell. Entscheide, wie du Material, Ladungsbewegung und Signal unterscheidest.",
