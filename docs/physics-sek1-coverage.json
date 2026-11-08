@@ -1,0 +1,1048 @@
+{
+  "reviewedAt": "2026-11-08",
+  "scope": "Physik Sekundarstufe I in Bud-E und School Bud-E. Themenabgleich mit Unterrichtsmaterial und Hamburger Bildungsplänen; kein Ersatz für einen vollständigen Fachunterricht oder lokale Stoffverteilung.",
+  "counts": {
+    "paths": 35,
+    "newPaths": 8,
+    "revisedExistingPaths": 27,
+    "contentScreens": 160,
+    "diagramTypes": 12
+  },
+  "principles": [
+    "Bestehende Modul- und Pfadkeys bleiben für Teilen-Links stabil.",
+    "Vier bis fünf kompakte Leseseiten mit Alltagsfrage und Denkstopp; zum Schluss Lückentext, Erklären/Vergleichen und begründeter eigener Transfer.",
+    "Neue Fachwörter im Zusammenhang erklären; Modelle und deren Grenzen deutlich machen.",
+    "Keine Schülernamen, Kontaktdaten oder übernommenen Klassenarbeitsaufgaben.",
+    "Sekundarstufe II und Natur/Technik 5–6 bleiben unverändert.",
+    "Schaubilder sind lokale, überprüfte SVGs ohne externe Bildabrufe und werden im Arbeitsblatt mitgedruckt."
+  ],
+  "curriculumSources": [
+    "https://www.hamburg.de/politik-und-verwaltung/behoerden/bsfb/veroeffentlichungen/bildungsplaene/gym-seki-122942",
+    "https://dokumente.hamburg.de/resource/blob/798534/4cf0047ad61effacd1ff7e6ad819fa41/physik-data.pdf",
+    "https://www.hamburg.de/politik-und-verwaltung/behoerden/bsfb/veroeffentlichungen/bildungsplaene/stadtteilschule-2022-122976"
+  ],
+  "electricity": {
+    "paths": [
+      {
+        "file": "physik/elektrizitaetslehre/01-atommodell.json",
+        "key": "atommodell",
+        "status": "new",
+        "topics": [
+          "Leukipp/Demokrit: philosophisches Teil-Gedankenexperiment, keine Beweisbehauptung",
+          "Atomkern/Hülle, Proton+/Neutron0/Elektron−, neutral und Ionen",
+          "Rutherford: Alphateilchen definiert, Goldfolie, Beobachtung und Kernschluss",
+          "Bohr historisch, Aufenthaltswahrscheinlichkeiten; 1836, >99,9%, Stadionmaßstab als Näherung"
+        ],
+        "sourceIds": [
+          "atom",
+          "mass"
+        ],
+        "screens": 4,
+        "exercises": [
+          "cloze",
+          "compare",
+          "reflect"
+        ],
+        "clozeGaps": {
+          "de": 9,
+          "en": 9
+        }
+      },
+      {
+        "file": "physik/elektrizitaetslehre/02-elektrostatik-und-ladung.json",
+        "key": "elektrostatik-und-ladung",
+        "status": "revised-existing-key",
+        "topics": [
+          "Elektronenübertragung und Ladungserhaltung",
+          "Gleichgeladene Ballons, Kräftevergleich bei gleichem Abstand",
+          "Polarisation neutraler Wand statt pauschal positive Wand",
+          "Wasserdipol mit Teilladungen und Gesamtneutralität"
+        ],
+        "sourceIds": [
+          "static",
+          "water"
+        ],
+        "screens": 4,
+        "exercises": [
+          "cloze",
+          "compare",
+          "reflect"
+        ],
+        "clozeGaps": {
+          "de": 8,
+          "en": 8
+        }
+      },
+      {
+        "file": "physik/elektrizitaetslehre/03-leiter-und-isolatoren.json",
+        "key": "leiter-und-isolatoren",
+        "status": "new",
+        "topics": [
+          "Leitungselektronen bereits im ganzen Metall, keine Herausschlag-Kette",
+          "Isolatoren und Ionenleiter",
+          "Driftbeispiel 1 A, 1 mm² Kupfer, ungefähr 0,07 mm/s mit Annahmen",
+          "Kabelabhängige Signalausbreitung Größenordnung 100000–200000 km/s, nicht aus Spannung allein"
+        ],
+        "sourceIds": [
+          "current",
+          "static",
+          "signal",
+          "signal2",
+          "safety"
+        ],
+        "screens": 4,
+        "exercises": [
+          "cloze",
+          "compare",
+          "reflect"
+        ],
+        "clozeGaps": {
+          "de": 8,
+          "en": 8
+        }
+      },
+      {
+        "file": "physik/elektrizitaetslehre/04-stromkreis.json",
+        "key": "stromkreis",
+        "status": "revised-existing-key",
+        "topics": [
+          "Sicherer Start: spannungsfrei, Strombegrenzung, Kurzschlusskontrolle/Freigabe VOR Einschalten",
+          "Geschlossener Weg, Schalter, vorliegende Spannung ohne Dauerstrom",
+          "Kurzschluss ausdrücklich nicht ausprobieren, Unterschied Unterbrechung",
+          "Schaltplan, Ladung erhalten/Energie umgewandelt"
+        ],
+        "sourceIds": [
+          "ohm",
+          "safety"
+        ],
+        "screens": 4,
+        "exercises": [
+          "cloze",
+          "compare",
+          "reflect"
+        ],
+        "clozeGaps": {
+          "de": 8,
+          "en": 8
+        }
+      },
+      {
+        "file": "physik/elektrizitaetslehre/05-stromstaerke.json",
+        "key": "stromstaerke",
+        "status": "new",
+        "topics": [
+          "Tür-/Verkehrsbild mit Modellgrenze",
+          "I=Q/t, Coulomb, Ampere, 1 A=1 C/s, etwa 6,24e18 Elementarladungen/s",
+          "André-Marie Ampère; technische Stromrichtung versus Elektronendrift",
+          "Strombilanz unverzweigt und am Knoten"
+        ],
+        "sourceIds": [
+          "current",
+          "amp",
+          "history"
+        ],
+        "screens": 4,
+        "exercises": [
+          "cloze",
+          "compare",
+          "reflect"
+        ],
+        "clozeGaps": {
+          "de": 8,
+          "en": 8
+        }
+      },
+      {
+        "file": "physik/elektrizitaetslehre/06-spannung.json",
+        "key": "spannung",
+        "status": "new",
+        "topics": [
+          "Spannung zwischen Punkten; übertragbare Energie pro Ladung U=E/Q, 1 V=1 J/C",
+          "Höhen-/Paketbild mit Grenzen, keine Elektronengeschwindigkeit/kinetische Energie",
+          "Offener Kreis: Spannung ohne Dauerstrom",
+          "Bei konstantem ohmschem Widerstand U und I nicht unabhängig"
+        ],
+        "sourceIds": [
+          "voltage",
+          "ohm",
+          "safety"
+        ],
+        "screens": 4,
+        "exercises": [
+          "cloze",
+          "compare",
+          "reflect"
+        ],
+        "clozeGaps": {
+          "de": 8,
+          "en": 8
+        }
+      },
+      {
+        "file": "physik/elektrizitaetslehre/07-strom-und-spannung-messen.json",
+        "key": "strom-und-spannung-messen",
+        "status": "new",
+        "topics": [
+          "A in Reihe, kleiner Innenwiderstand; niemals direkt über Quelle",
+          "V parallel, großer Innenwiderstand; Messpunkte/Einheiten",
+          "Spannungsfreie Planung und Änderung; Freigabe vor Einschalten",
+          "Messprotokoll statt gefahrvollem Ausprobieren"
+        ],
+        "sourceIds": [
+          "meter",
+          "safety"
+        ],
+        "screens": 4,
+        "exercises": [
+          "cloze",
+          "compare",
+          "reflect"
+        ],
+        "clozeGaps": {
+          "de": 8,
+          "en": 8
+        }
+      },
+      {
+        "file": "physik/elektrizitaetslehre/08-reihe-und-parallel.json",
+        "key": "reihe-und-parallel",
+        "status": "revised-existing-key",
+        "topics": [
+          "Reihe: ein Weg, gleiche Stromstärke, Teilspannungen",
+          "Parallel: gleiche Spannung, Teilströme und Quellenbelastung",
+          "Unabhängige Zweige und Hauptschalter",
+          "Wechselschaltung mit zwei Umschaltern, ausschließlich Kleinspannungsmodell"
+        ],
+        "sourceIds": [
+          "series",
+          "switch",
+          "safety"
+        ],
+        "screens": 4,
+        "exercises": [
+          "cloze",
+          "compare",
+          "reflect"
+        ],
+        "clozeGaps": {
+          "de": 8,
+          "en": 8
+        }
+      },
+      {
+        "file": "physik/elektrizitaetslehre/09-ohmsches-gesetz.json",
+        "key": "ohmsches-gesetz",
+        "status": "revised-existing-key",
+        "topics": [
+          "R=U/I, Ohm, Material/Länge/Querschnitt/Temperatur",
+          "U=RI nur mit konstantem R als Ohm-Proportionalität",
+          "Kennlinie und Glühdraht/LED als Grenzen",
+          "Sichere Diagnose in Simulation statt Reparatur"
+        ],
+        "sourceIds": [
+          "ohm",
+          "safety"
+        ],
+        "screens": 4,
+        "exercises": [
+          "cloze",
+          "compare",
+          "reflect"
+        ],
+        "clozeGaps": {
+          "de": 8,
+          "en": 8
+        }
+      },
+      {
+        "file": "physik/elektrizitaetslehre/10-energie-und-leistung.json",
+        "key": "energie-und-leistung",
+        "status": "revised-existing-key",
+        "topics": [
+          "P=E/t, Gleichstrom P=UI, Watt vs Energie",
+          "E=Pt bei konstanter Leistung, kWh=3,6MJ",
+          "Lastprofil, Dauer und Modellannahmen",
+          "Nutzenergie/Effizienz und sinnvolle Entscheidung statt Watt-Rangliste"
+        ],
+        "sourceIds": [
+          "power",
+          "safety"
+        ],
+        "screens": 4,
+        "exercises": [
+          "cloze",
+          "compare",
+          "reflect"
+        ],
+        "clozeGaps": {
+          "de": 8,
+          "en": 8
+        }
+      },
+      {
+        "file": "physik/elektrizitaetslehre/11-sicherheit-und-blitz.json",
+        "key": "sicherheit-und-blitz",
+        "status": "revised-existing-key",
+        "topics": [
+          "Keine Körpertests, beschädigte Kabel stoppen, Kleinspannung nur geprüft/strombegrenzt",
+          "Überlast/Kurzschluss, Schmelzsicherung und Leitungsschutzschalter",
+          "FI/RCD Differenzstrom, getrennte Aufgabe, keine Schutzgarantie",
+          "Fachpersonal; Gewitterschutz/Metallhülle statt Reifenmythos"
+        ],
+        "sourceIds": [
+          "safety",
+          "fuse",
+          "rcd",
+          "lightning"
+        ],
+        "screens": 4,
+        "exercises": [
+          "cloze",
+          "compare",
+          "reflect"
+        ],
+        "clozeGaps": {
+          "de": 8,
+          "en": 8
+        }
+      },
+      {
+        "file": "physik/elektrizitaetslehre/12-magnete-und-motoren.json",
+        "key": "magnete-und-motoren",
+        "status": "revised-existing-key",
+        "topics": [
+          "Magnetische Pole sind keine Ladungen, Materialien",
+          "Geschlossene Feldlinien außen N→S, keine wandernden Teilchen",
+          "Spule, Elektromagnet, kontrollierter Vergleich",
+          "Motor: Stromleiter im Feld, Kraft/Drehung, Kommutator, Energiezufuhr"
+        ],
+        "sourceIds": [
+          "magnet",
+          "field",
+          "motor",
+          "safety"
+        ],
+        "screens": 5,
+        "exercises": [
+          "cloze",
+          "compare",
+          "reflect"
+        ],
+        "clozeGaps": {
+          "de": 9,
+          "en": 9
+        }
+      },
+      {
+        "file": "physik/elektrizitaetslehre/13-induktion-und-generator.json",
+        "key": "induktion-und-generator",
+        "status": "revised-existing-key",
+        "topics": [
+          "Änderung des magnetischen Einflusses, ruhend keine Induktionsspannung",
+          "Bewegungsrichtung und Vorzeichen, geschlossener Kreis für Strom",
+          "Generator, Wechselspannung, mechanische Energie und Gegenwirkung",
+          "Transformator und Energieübertragung als kurze Vertiefung"
+        ],
+        "sourceIds": [
+          "induction",
+          "generator",
+          "transformer",
+          "power",
+          "safety"
+        ],
+        "screens": 5,
+        "exercises": [
+          "cloze",
+          "compare",
+          "reflect"
+        ],
+        "clozeGaps": {
+          "de": 9,
+          "en": 9
+        }
+      }
+    ],
+    "sources": {
+      "atom": {
+        "label": "OpenStax / Rice University: Aufbau und Modelle des Atoms",
+        "url": "https://openstax.org/books/physics/pages/22-1-the-structure-of-the-atom",
+        "verification": "Web search/open, 2026-11-08"
+      },
+      "mass": {
+        "label": "NIST: Proton-Elektron-Massenverhältnis",
+        "url": "https://srd.nist.gov/jpcrdreprint/5.0064853.pdf",
+        "verification": "Web search/open, 2026-11-08"
+      },
+      "amp": {
+        "label": "BIPM: Ampere und Elementarladung",
+        "url": "https://www.bipm.org/en/si-base-units/ampere",
+        "verification": "Web search/open, 2026-11-08"
+      },
+      "history": {
+        "label": "NIST: Geschichte des Ampere",
+        "url": "https://www.nist.gov/si-redefinition/ampere/ampere-history",
+        "verification": "Web search/open, 2026-11-08"
+      },
+      "current": {
+        "label": "OpenStax / Rice University: Strom und Drift",
+        "url": "https://openstax.org/books/college-physics/pages/20-1-current?modal=MH",
+        "verification": "Web search/open, 2026-11-08"
+      },
+      "signal": {
+        "label": "University of California Santa Barbara: Signalausbreitung im Kabel",
+        "url": "https://www.physics.ucsb.edu/~lecturedemonstrations/Composer/Pages/76.18.html",
+        "verification": "Web search/open, 2026-11-08"
+      },
+      "signal2": {
+        "label": "Deutsche Gesellschaft für EMV-Technologie: Signalausbreitung",
+        "url": "https://www.demvt.de/publish/viewfull.cfm?objectid=ba9b9aa1_e081_515d_7400bbf0a7fd1cc6",
+        "verification": "Web search/open, 2026-11-08"
+      },
+      "safety": {
+        "label": "Unfallkasse NRW / Sichere Schule: Elektrik",
+        "url": "https://www.sichere-schule.de/physik/praktisches-arbeiten/elektrik",
+        "verification": "Web search/open, 2026-11-08"
+      },
+      "voltage": {
+        "label": "OpenStax / Rice University: Spannung und Energie",
+        "url": "https://openstax.org/books/college-physics-2e/pages/19-section-summary",
+        "verification": "Web search/open, 2026-11-08"
+      },
+      "meter": {
+        "label": "OpenStax / Rice University: Strom- und Spannungsmessung",
+        "url": "https://openstax.org/books/college-physics-2e/pages/21-4-dc-voltmeters-and-ammeters",
+        "verification": "Web search/open, 2026-11-08"
+      },
+      "ohm": {
+        "label": "OpenStax / Rice University: Ohmsches Gesetz",
+        "url": "https://openstax.org/books/college-physics-ap-courses/pages/20-2-ohms-law-resistance-and-simple-circuits",
+        "verification": "Web search/open, 2026-11-08"
+      },
+      "power": {
+        "label": "OpenStax / Rice University: Elektrische Energie und Leistung",
+        "url": "https://openstax.org/books/college-physics/pages/20-4-electric-power-and-energy",
+        "verification": "Web search/open, 2026-11-08"
+      },
+      "magnet": {
+        "label": "OpenStax / Rice University: Elektromagnete",
+        "url": "https://openstax.org/books/college-physics-2e/pages/22-2-ferromagnets-and-electromagnets",
+        "verification": "Web search/open, 2026-11-08"
+      },
+      "rcd": {
+        "label": "DKE: Fehlerstromschutz und Überstromschutz",
+        "url": "https://www.dke.de/de/arbeitsfelder/core-safety/normenhinweise/konzept-0100-410",
+        "verification": "Web search/open, 2026-11-08"
+      },
+      "induction": {
+        "label": "OpenStax / Rice University: Induktion",
+        "url": "https://openstax.org/books/college-physics-2e/pages/23-1-induced-emf-and-magnetic-flux",
+        "verification": "Web search/open, 2026-11-08"
+      },
+      "motor": {
+        "label": "OpenStax / Rice University: Motorprinzip",
+        "url": "https://openstax.org/books/college-physics-2e/pages/22-8-torque-on-a-current-loop-motors-and-meters",
+        "verification": "Web search/open, 2026-11-08"
+      },
+      "series": {
+        "label": "OpenStax / Rice University: Reihen- und Parallelschaltung",
+        "url": "https://openstax.org/books/college-physics-2e/pages/21-1-resistors-in-series-and-parallel",
+        "verification": "Web search/open, 2026-11-08"
+      },
+      "static": {
+        "label": "OpenStax / Rice University: Ladung und Polarisation",
+        "url": "https://openstax.org/books/college-physics-2e/pages/18-2-conductors-and-insulators",
+        "verification": "Web search/open, 2026-11-08"
+      },
+      "water": {
+        "label": "OpenStax / Rice University: Wassermoleküle und Teilladungen",
+        "url": "https://openstax.org/books/biology/pages/2-2-water",
+        "verification": "Web search/open, 2026-11-08"
+      },
+      "lightning": {
+        "label": "NOAA / National Weather Service: Gewitterschutz",
+        "url": "https://www.weather.gov/safety/lightning-indoors",
+        "verification": "Web search/open, 2026-11-08"
+      },
+      "switch": {
+        "label": "Freie Universität Berlin: Wechselschaltung",
+        "url": "https://tetfolio.fu-berlin.de/web/1395270",
+        "verification": "Web search/open, 2026-11-08"
+      },
+      "fuse": {
+        "label": "Universität Mainz: Elektrische Schutzeinrichtungen",
+        "url": "https://www.jcp.physik.uni-mainz.de/downloads/unterrichtsreihen/leistung_aber_sicher/Unterrichtsreihe_Leistung_aber_sicher_Artikel.pdf",
+        "verification": "Web search/open, 2026-11-08"
+      },
+      "generator": {
+        "label": "OpenStax / Rice University: Generator",
+        "url": "https://openstax.org/books/college-physics-2e/pages/23-5-electric-generators",
+        "verification": "Web search/open, 2026-11-08"
+      },
+      "transformer": {
+        "label": "OpenStax / Rice University: Transformator",
+        "url": "https://openstax.org/books/college-physics-2e/pages/23-7-transformers",
+        "verification": "Web search/open, 2026-11-08"
+      },
+      "field": {
+        "label": "OpenStax / Rice University: Magnetische Feldlinien",
+        "url": "https://openstax.org/books/college-physics-2e/pages/22-3-magnetic-fields-and-magnetic-field-lines",
+        "verification": "Web search/open, 2026-11-08"
+      }
+    },
+    "numericalChecks": [
+      {
+        "claim": "Proton etwa 1836 Elektronenmassen; >99,9% Masse im Kern",
+        "basis": "NIST-Massenverhältnis; selbst beim Wasserstoff beträgt Kernanteil näherungsweise 1836/1837 > 99,9%; Bindungsenergie für diese Größenordnung vernachlässigt."
+      },
+      {
+        "claim": "Drift ungefähr 0,07 mm/s bei 1 A, 1 mm² Kupfer",
+        "basis": "v=I/(n e A), n≈8,5e28/m³, ein Leitungselektron pro Atom, e=1,602176634e-19 C; v≈7,34e-5 m/s."
+      },
+      {
+        "claim": "Signalausbreitung Größenordnung 100000–200000 km/s",
+        "basis": "Kabelabhängige Größenordnung, ausdrücklich kein universeller Kupferwert; UCSB ca.2/3c und DEMVT Kabel/Leiterplatten 2/3c bzw.1/2c. Untere Grenze grobe Größenordnung, nicht Messwert des benannten Beispiels."
+      },
+      {
+        "claim": "1 A entspricht etwa6,24e18 Elementarladungen/s",
+        "basis": "Kehrwert des exakten SI-Werts e=1,602176634e-19 C."
+      }
+    ]
+  },
+  "opticsRadiationCosmos": {
+    "paths": [
+      {
+        "file": "physik/optik/01-licht-schatten-spiegel.json",
+        "key": "licht-schatten-spiegel",
+        "status": "revised",
+        "screens": 5,
+        "topics": [
+          "Lichtquelle und reflektierender Gegenstand; Licht ins Auge",
+          "Strahlenmodell und homogene Medien",
+          "Undurchsichtiger Körper, Randstrahlen, Schattengröße",
+          "Zwei Quellen; Kernschatten und Halbschatten; ausgedehnte Quellen",
+          "Spiegel; Reflexionsgesetz; Winkel zum Lot",
+          "Diffuse Reflexion und Nebelstreuung",
+          "Virtuelles Spiegelbild; Rückverlängerungen; gleiche Entfernung",
+          "Reflektoren und blendungsarme Beleuchtung"
+        ],
+        "corrections": [
+          "Halbschatten nicht generell halbhell",
+          "Kernschatten kann Umgebungslicht erhalten",
+          "Auch diffuse Reflexion ist Reflexion",
+          "Bild ist geometrisch erklärbar, kein Gegenstand hinter dem Spiegel",
+          "Licht sammelt sich nicht als sichtbarer Belag an"
+        ]
+      },
+      {
+        "file": "physik/optik/02-linsen-farben-und-kamera.json",
+        "key": "linsen-farben-und-kamera",
+        "status": "revised",
+        "screens": 5,
+        "topics": [
+          "Brechung und scheinbarer Strohhalmknick",
+          "Sammel- und Zerstreuungslinse, Brennpunkt, Brennweite",
+          "Reelles und virtuelles Bild, Kamera und Scharfstellen",
+          "Auge, Netzhaut, Akkommodation, Brillengläser als Modell",
+          "Spektrum, additive Lichtmischung, Pigmente und Beleuchtung"
+        ],
+        "corrections": [
+          "Bestehende Themen erhalten, Wiederholungen und vorweggenommene Denkstoppantworten gekürzt",
+          "Sonnen-/Lupensicherheit erhalten; keine Selbstdiagnose"
+        ]
+      },
+      {
+        "file": "physik/optik/03-brechung-und-himmelsbilder.json",
+        "key": "brechung-und-himmelsbilder",
+        "status": "new",
+        "screens": 4,
+        "topics": [
+          "Brechung Luft/Wasser/Glas und Lot",
+          "Keine Richtungsänderung beim lotrechten Einfall",
+          "Sichere Münz-Schüssel-Beobachtung; scheinbar angehobener Ort",
+          "Heiße Asphaltluft: gekrümmte Strahlen und untere Luftspiegelung",
+          "Fata Morgana im engeren Sinn: komplexe Erscheinung bei Temperaturinversion",
+          "Sonne–Erde–Mond; Mondfinsternis; Blutmond"
+        ],
+        "corrections": [
+          "Blutmond durch Brechung in den Schatten und stärkere Streuung blauer Anteile aus dem Lichtweg",
+          "Asphaltspiegelung nicht pauschal mit enger Fata-Morgana-Bedeutung gleichgesetzt",
+          "Keine Speer-/Tiefentauchhinweise, keine Sonnenbeobachtung"
+        ]
+      },
+      {
+        "file": "physik/materie-und-strahlung/01-atome-und-strahlungsarten.json",
+        "key": "atome-und-strahlungsarten",
+        "status": "revised",
+        "screens": 5,
+        "topics": [
+          "Atomkern/Hülle; Protonen/Neutronen/Elektronen",
+          "Isotope, Ion, Element, Massenzahl und Ordnungszahl",
+          "Alpha: Heliumkern; Beta: Elektron/Positron; Gamma: hochenergetisches Licht",
+          "Ionisation, Röntgenstrahlung und abschaltbares Gerät",
+          "Geiger-Müller-Zählrate, Hintergrund, Aktivität vs Dosis"
+        ],
+        "corrections": [
+          "Betaelektron/Positron entstehen neu beim Kernprozess, nicht Hüllenelektronen",
+          "Röntgenstrahlung typischerweise Elektronenprozess statt radioaktiver Kernzerfall",
+          "Zählrate kein unfehlbares persönliches Dosimeter",
+          "Keine realen Quellenexperimente oder Gerätemontage"
+        ]
+      },
+      {
+        "file": "physik/materie-und-strahlung/02-halbwertszeit-und-verantwortung.json",
+        "key": "halbwertszeit-und-verantwortung",
+        "status": "revised",
+        "screens": 5,
+        "topics": [
+          "Zufälliger Einzelzerfall und statistischer Verlauf",
+          "Halbwertszeit; stets halber Rest; Aktivität",
+          "Alpha/Beta/Gamma-Abschirmung und Energieabhängigkeit",
+          "Abstand, Zeit, Abschirmung; Bq/Gy/Sv",
+          "Dosisrisiken, Medizin und Rauchwarnmelder",
+          "Jodtabletten nur behördlich, nur radioaktives Jod/Schilddrüse",
+          "Kernspaltung, Kettenreaktion, Restwärme; Fusion und Sonne"
+        ],
+        "corrections": [
+          "Alpha besonders bei Einatmen/Verschlucken gefährlich, nicht primär normaler Hautkontakt",
+          "Gamma wird abgeschwächt, nicht vollständig ausgeschaltet",
+          "Dosisfolgen von Risikoanstieg unterschieden",
+          "Keine unveränderte Anfangshälfte pro Halbwertsschritt",
+          "Sechste Seite gekürzt; gesellschaftliche Abwägung weiterhin in Reflexionsaufgabe und Energiepfaden"
+        ]
+      },
+      {
+        "file": "physik/kosmos-entdecken/01-sterne-lichtjahre-und-signale.json",
+        "key": "sterne-lichtjahre-und-signale",
+        "status": "new",
+        "screens": 5,
+        "topics": [
+          "Sterne, Planeten, Monde, Sonnensystem und Galaxie",
+          "Milchstraße, Scheibe und Sonnenposition",
+          "Sternenzahl als Größenordnung/Schätzung",
+          "Lichtjahr als Strecke; Lichtgeschwindigkeit; Blick in Vergangenheit",
+          "Proxima Centauri ca.4,24 Lichtjahre",
+          "Kommunikation: Hin- plus Rücklaufzeit, Signalstärke nicht Geschwindigkeit",
+          "Exoplaneten nicht Lebensnachweis; Leben unbestätigt",
+          "SETI: Richtung, Stärke, Frequenz, Zeitpunkt, Erkennung und Störungen",
+          "Galaxienzahl im beobachtbaren Universum als unsichere Schätzung"
+        ],
+        "corrections": [
+          "Keine absolute Galaxienzahl behauptet",
+          "Sonne nicht am äußersten Milchstraßenrand",
+          "Keine aktuellen Raumfahrtrekorde",
+          "100 Milliarden Sekunden ≈3170 Jahre",
+          "Hypothetische Station klar als Gedankenmodell",
+          "Kein Nullfundbeweis gegen Leben, kein unerklärtes Signal als Lebensbeweis"
+        ]
+      }
+    ],
+    "sources": {
+      "optik/01-licht-schatten-spiegel.json": [
+        {
+          "label": "OpenStax / Rice University: Reflexion",
+          "url": "https://openstax.org/books/university-physics-volume-3/pages/1-2-the-law-of-reflection",
+          "verification": "Webprüfung: Primärquelle geöffnet oder Suchergebnis inhaltlich geprüft"
+        }
+      ],
+      "optik/02-linsen-farben-und-kamera.json": [
+        {
+          "label": "Universität Colorado: Linsenmodell",
+          "url": "https://phet.colorado.edu/de/simulations/geometric-optics",
+          "verification": "Webprüfung: Primärquelle geöffnet oder Suchergebnis inhaltlich geprüft"
+        },
+        {
+          "label": "Universität Colorado: Farbensehen",
+          "url": "https://phet.colorado.edu/de/simulations/color-vision",
+          "verification": "Webprüfung: Primärquelle geöffnet oder Suchergebnis inhaltlich geprüft"
+        }
+      ],
+      "optik/03-brechung-und-himmelsbilder.json": [
+        {
+          "label": "OpenStax / Rice University: Brechung",
+          "url": "https://openstax.org/books/university-physics-volume-3/pages/1-3-refraction",
+          "verification": "Webprüfung: Primärquelle geöffnet oder Suchergebnis inhaltlich geprüft"
+        },
+        {
+          "label": "NASA: Aussehen von Mondfinsternissen",
+          "url": "https://eclipse.gsfc.nasa.gov/LEcat5/appearance.html",
+          "verification": "Webprüfung: Primärquelle geöffnet oder Suchergebnis inhaltlich geprüft"
+        },
+        {
+          "label": "Universität Messina: Fata Morgana",
+          "url": "https://cab.unime.it/journals/index.php/AAPP/article/download/AAPP.99S1A21/AAPP99S1A21",
+          "verification": "Webprüfung: Primärquelle geöffnet oder Suchergebnis inhaltlich geprüft"
+        }
+      ],
+      "materie-und-strahlung/01-atome-und-strahlungsarten.json": [
+        {
+          "label": "NRC: Strahlungsarten",
+          "url": "https://www.nrc.gov/facilities-safety/radiation-protection/radiation-and-its-health-effects/radiation-basics",
+          "verification": "Webprüfung: Primärquelle geöffnet oder Suchergebnis inhaltlich geprüft"
+        },
+        {
+          "label": "EPA: Strahlungsgrundlagen",
+          "url": "https://www.epa.gov/radiation/radiation-basics",
+          "verification": "Webprüfung: Primärquelle geöffnet oder Suchergebnis inhaltlich geprüft"
+        }
+      ],
+      "materie-und-strahlung/02-halbwertszeit-und-verantwortung.json": [
+        {
+          "label": "NRC: Radioaktivität und Halbwertszeit",
+          "url": "https://www.nrc.gov/education-regulatory-research/the-student-corner/unit-1-radiation",
+          "verification": "Webprüfung: Primärquelle geöffnet oder Suchergebnis inhaltlich geprüft"
+        },
+        {
+          "label": "Bundesumweltministerium: Jodtabletten",
+          "url": "https://www.jodblockade.de/jodtabletten/",
+          "verification": "Webprüfung: Primärquelle geöffnet oder Suchergebnis inhaltlich geprüft"
+        },
+        {
+          "label": "US-Energieministerium: Spaltung und Fusion",
+          "url": "https://www.energy.gov/ne/articles/fission-and-fusion-what-difference",
+          "verification": "Webprüfung: Primärquelle geöffnet oder Suchergebnis inhaltlich geprüft"
+        }
+      ],
+      "kosmos-entdecken/01-sterne-lichtjahre-und-signale.json": [
+        {
+          "label": "NASA: Sonnensystem",
+          "url": "https://science.nasa.gov/solar-system/solar-system-facts/",
+          "verification": "Webprüfung: Primärquelle geöffnet oder Suchergebnis inhaltlich geprüft"
+        },
+        {
+          "label": "NASA: Milchstraße und Universum",
+          "url": "https://science.nasa.gov/exoplanets/what-is-the-universe/",
+          "verification": "Webprüfung: Primärquelle geöffnet oder Suchergebnis inhaltlich geprüft"
+        },
+        {
+          "label": "IAU: Proxima Centauri",
+          "url": "https://astro4edu.org/resources/glossary/term/265/",
+          "verification": "Webprüfung: Primärquelle geöffnet oder Suchergebnis inhaltlich geprüft"
+        },
+        {
+          "label": "NASA: Suche nach Leben",
+          "url": "https://science.nasa.gov/exoplanets/search-for-life/",
+          "verification": "Webprüfung: Primärquelle geöffnet oder Suchergebnis inhaltlich geprüft"
+        },
+        {
+          "label": "SETI Institute: Fragen zur Signalsuche",
+          "url": "https://www.seti.org/about/faq",
+          "verification": "Webprüfung: Primärquelle geöffnet oder Suchergebnis inhaltlich geprüft"
+        }
+      ]
+    },
+    "additionalVerifiedSources": [
+      "https://science.nasa.gov/exoplanets/what-is-a-light-year/",
+      "https://science.nasa.gov/missions/hubble/hubble-reveals-observable-universe-contains-10-times-more-galaxies-than-previously-thought/",
+      "https://www.nrc.gov/education-regulatory-research/glossary/half-life",
+      "https://weather.metoffice.gov.uk/learn-about/weather/types-of-weather/temperature/temperature-inversion"
+    ]
+  },
+  "mechanicsHeatAcousticsEnergy": {
+    "paths": [
+      {
+        "topic": "Messen, Einheiten, Auflösung, zufällige/systematische Abweichung, Wiederholung/Mittelwert, Tabellen/Achsen, Masse kg versus Gewichtskraft N",
+        "path": "physikalisch-arbeiten/01-messen-statt-raten.json",
+        "key": "messen-statt-raten",
+        "screens": [
+          "frage",
+          "groessen",
+          "streuung",
+          "fair",
+          "modell"
+        ],
+        "sources": [
+          "https://www.hamburg.de/resource/blob/798534/4cf0047ad61effacd1ff7e6ad819fa41/physik-data.pdf",
+          "https://www.uni-ulm.de/fileadmin/website_uni_ulm/nawi.inst.100/krm-2014.pdf"
+        ]
+      },
+      {
+        "topic": "v=s/t, m/s und km/h, Bezugssystem, Tabelle→Orts-Zeit-Diagramm, Steigung/Vorzeichen/Ruhe, Beschleunigung einschließlich Bremsen/Richtung, freier Fall und Modellgrenzen",
+        "path": "mechanik/01-bewegung-und-tempo.json",
+        "key": "bewegung-und-tempo",
+        "screens": [
+          "tempo",
+          "diagramme",
+          "beschleunigung",
+          "fallen",
+          "verkehr"
+        ],
+        "sources": [
+          "https://www.hamburg.de/resource/blob/798534/4cf0047ad61effacd1ff7e6ad819fa41/physik-data.pdf",
+          "https://www.uni-ulm.de/fileadmin/website_uni_ulm/nawi.inst.100/krm-2014.pdf"
+        ]
+      },
+      {
+        "topic": "Newton I/II/III, Kräftebilanz eines Körpers versus Wechselwirkung zweier Körper, Masse/Gewichtskraft, Gurt/Bus, Kraftstoß",
+        "path": "mechanik/02-kraefte-und-traegheit.json",
+        "key": "kraefte-und-traegheit",
+        "screens": [
+          "wirkung",
+          "traegheit",
+          "masse",
+          "wechselwirkung",
+          "kraftstoss"
+        ],
+        "sources": [
+          "https://www.hamburg.de/resource/blob/798534/4cf0047ad61effacd1ff7e6ad819fa41/physik-data.pdf",
+          "https://www.uni-ulm.de/fileadmin/website_uni_ulm/nawi.inst.100/krm-2014.pdf"
+        ]
+      },
+      {
+        "topic": "Energieerhaltung/Umwandlung, Arbeit, Lage-/Bewegungsenergie, Rampe/Flaschenzug/Hebel/Goldene Regel, Reibung, Leistung und Wirkungsgrad",
+        "path": "mechanik/03-arbeit-energie-maschinen.json",
+        "key": "arbeit-energie-maschinen",
+        "screens": [
+          "energie",
+          "arbeit",
+          "rampe",
+          "tempo-energie",
+          "leistung"
+        ],
+        "sources": [
+          "https://www.hamburg.de/resource/blob/798534/4cf0047ad61effacd1ff7e6ad819fa41/physik-data.pdf",
+          "https://www.uni-ulm.de/fileadmin/website_uni_ulm/nawi.inst.100/krm-2014.pdf"
+        ]
+      },
+      {
+        "topic": "Wurfkomponenten, Impuls/Stoß, Kreisbewegung/Kettenkarussell/Autokurve, Zentripetalkraft als Resultierende, tangentiales Weiterbewegen, Zentrifugalkraft im rotierenden Bezugssystem",
+        "path": "uebergang-zur-oberstufe/01-impuls-kreis-und-wurf.json",
+        "key": "impuls-kreis-und-wurf",
+        "screens": [
+          "wurf",
+          "impuls",
+          "kreis",
+          "bezugssystem",
+          "anwendung"
+        ],
+        "sources": [
+          "https://www.hamburg.de/resource/blob/798534/4cf0047ad61effacd1ff7e6ad819fa41/physik-data.pdf",
+          "https://www.uni-ulm.de/fileadmin/website_uni_ulm/nawi.inst.100/krm-2014.pdf"
+        ]
+      },
+      {
+        "topic": "Kohle/Gas, Biomasse/Biogas, Kernspaltung, Wind, Wasserkraft, Pumpspeicher, PV versus Solarthermie, Turbine versus Generator, Strommix, Versorgung/Netz/Umweltvergleich",
+        "path": "energieversorgung/02-kraftwerke-und-strommix.json",
+        "key": "kraftwerke-und-strommix",
+        "screens": [
+          "waerme",
+          "brennstoff",
+          "wind-wasser",
+          "sonne",
+          "speicher-mix"
+        ],
+        "sources": [
+          "https://www.hamburg.de/resource/blob/798534/4cf0047ad61effacd1ff7e6ad819fa41/physik-data.pdf",
+          "https://www.eia.gov/energyexplained/electricity/how-electricity-is-generated.php",
+          "https://www.energy.gov/cmei/water/pumped-storage-hydropower",
+          "https://www.umweltbundesamt.de/themen/klima-energie/erneuerbare-energien/bioenergie",
+          "https://www.epa.gov/radtown/nuclear-power-plants",
+          "https://www.umweltbundesamt.de/daten/umweltzustand-trends/energie/erneuerbare-konventionelle-stromerzeugung"
+        ]
+      },
+      {
+        "topic": "Energie/Leistung/Zeit, Speicherung, Wärmepumpe, Versorgung/Netz, Effizienz, Quartierentwurf",
+        "path": "energieversorgung/01-energie-fuer-dein-quartier.json",
+        "key": "energie-fuer-dein-quartier",
+        "screens": [
+          "ketten",
+          "zeit",
+          "speicher",
+          "waermepumpe",
+          "quartier"
+        ],
+        "sources": [
+          "https://www.hamburg.de/resource/blob/798534/4cf0047ad61effacd1ff7e6ad819fa41/physik-data.pdf",
+          "https://www.eia.gov/energyexplained/electricity/how-electricity-is-generated.php",
+          "https://www.energy.gov/cmei/water/pumped-storage-hydropower",
+          "https://www.umweltbundesamt.de/umwelttipps-fuer-den-alltag/umweltfreundliches-heizen-dank-effizienter"
+        ]
+      },
+      {
+        "topic": "Teilchenmodell, Temperatur versus innere/thermische Energie und Wärme, Celsius/Kelvin, Wärmekapazität, Aggregatzustände, Abkühlkurven",
+        "path": "waerme-und-klima/01-temperatur-und-teilchen.json",
+        "key": "temperatur-und-teilchen",
+        "screens": [
+          "gefuehl",
+          "skala",
+          "energiemenge",
+          "zustaende",
+          "kurve"
+        ],
+        "sources": [
+          "https://www.hamburg.de/resource/blob/798534/4cf0047ad61effacd1ff7e6ad819fa41/physik-data.pdf",
+          "https://openstax.org/books/physics/pages/11-1-temperature-and-thermal-energy"
+        ]
+      },
+      {
+        "topic": "Wärmeleitung, Konvektion, Strahlung, Dämmung, Wärmebilder und Skalen",
+        "path": "waerme-und-klima/02-waerme-und-daemmung.json",
+        "key": "waerme-und-daemmung",
+        "screens": [
+          "leitung",
+          "konvektion",
+          "strahlung",
+          "daemmung",
+          "waermebild"
+        ],
+        "sources": [
+          "https://www.hamburg.de/resource/blob/798534/4cf0047ad61effacd1ff7e6ad819fa41/physik-data.pdf",
+          "https://openstax.org/books/physics/pages/11-1-temperature-and-thermal-energy"
+        ]
+      },
+      {
+        "topic": "Spektrum, Absorption/Emission/Albedo, Strahlungsbilanz, Treibhauseffekt, Rückkopplungen, Wetter/Klima und Bewertung",
+        "path": "waerme-und-klima/03-strahlung-und-klima.json",
+        "key": "strahlung-und-klima",
+        "screens": [
+          "spektrum",
+          "bilanz",
+          "treibhauseffekt",
+          "rueckkopplung",
+          "bewertung"
+        ],
+        "sources": [
+          "https://www.hamburg.de/resource/blob/798534/4cf0047ad61effacd1ff7e6ad819fa41/physik-data.pdf",
+          "https://openstax.org/books/physics/pages/11-1-temperature-and-thermal-energy",
+          "https://www.umweltbundesamt.de/themen/klima-energie/klimawandel/klima-treibhauseffekt"
+        ]
+      },
+      {
+        "topic": "Dichte, Volumen, Druck, hydrostatischer Druck und archimedischer Auftrieb, Grenzen des Schwimmens",
+        "path": "materie-und-druck/01-dichte-druck-auftrieb.json",
+        "key": "dichte-druck-auftrieb",
+        "screens": [
+          "dichte",
+          "volumen",
+          "druck",
+          "auftrieb",
+          "entwurf"
+        ],
+        "sources": [
+          "https://www.hamburg.de/resource/blob/798534/4cf0047ad61effacd1ff7e6ad819fa41/physik-data.pdf",
+          "https://www.uni-ulm.de/fileadmin/website_uni_ulm/nawi.inst.100/krm-2014.pdf"
+        ]
+      },
+      {
+        "topic": "Schalllaufzeit, Schallmodell, Echo, Tonhöhe/Lautstärke, zugängliche Schallumgebung",
+        "path": "akustik/schall.json",
+        "key": "schall-und-hoeren",
+        "screens": [
+          "die-luecke",
+          "was-schall-ist",
+          "wofuer-man-das-braucht",
+          "ton",
+          "hoerraum"
+        ],
+        "sources": [
+          "https://www.hamburg.de/resource/blob/798534/4cf0047ad61effacd1ff7e6ad819fa41/physik-data.pdf",
+          "https://openstax.org/books/physics/pages/14-1-speed-of-sound-frequency-and-wavelength",
+          "https://www.weather.gov/safety/lightning-tips"
+        ]
+      },
+      {
+        "topic": "Schwingung, Frequenz, Periodendauer, Amplitude, Wellenlänge, Überlagerung, Resonanz/Dämpfung",
+        "path": "akustik/02-schwingungen-und-wellen.json",
+        "key": "schwingungen-und-wellen",
+        "screens": [
+          "muster",
+          "groessen",
+          "ueberlagerung",
+          "resonanz",
+          "gestaltung"
+        ],
+        "sources": [
+          "https://www.hamburg.de/resource/blob/798534/4cf0047ad61effacd1ff7e6ad819fa41/physik-data.pdf",
+          "https://openstax.org/books/physics/pages/14-1-speed-of-sound-frequency-and-wavelength"
+        ]
+      },
+      {
+        "topic": "Grundton/Obertöne, Klangfarbe, Hüllkurve, Instrumente, Stimme/Formanten",
+        "path": "akustik/03-musik-und-klangfarben.json",
+        "key": "musik-und-klangfarben",
+        "screens": [
+          "schritt-1",
+          "schritt-2",
+          "schritt-3",
+          "schritt-4"
+        ],
+        "sources": [
+          "https://www.hamburg.de/resource/blob/798534/4cf0047ad61effacd1ff7e6ad819fa41/physik-data.pdf",
+          "https://openstax.org/books/physics/pages/14-1-speed-of-sound-frequency-and-wavelength",
+          "https://www.phonetik.uni-muenchen.de/studium/skripten/SGL/SGLKap2.html"
+        ]
+      },
+      {
+        "topic": "Reflexion/Echo/Nachhall, Absorption versus Dämmung, lokale aktive Geräuschunterdrückung",
+        "path": "akustik/04-echo-und-raumakustik.json",
+        "key": "echo-und-raumakustik",
+        "screens": [
+          "schritt-1",
+          "schritt-2",
+          "schritt-3",
+          "schritt-4"
+        ],
+        "sources": [
+          "https://www.hamburg.de/resource/blob/798534/4cf0047ad61effacd1ff7e6ad819fa41/physik-data.pdf",
+          "https://openstax.org/books/physics/pages/14-1-speed-of-sound-frequency-and-wavelength",
+          "https://lfu.rlp.de/bevoelkerung/laerm/raumakustik",
+          "https://www.dbu.de/projektdatenbank/24483-01/"
+        ]
+      },
+      {
+        "topic": "Doppler, Echolaufzeit, Ultraschall und Grenzen von Signalauswertung",
+        "path": "akustik/05-doppler-echo-und-ultraschall.json",
+        "key": "doppler-echo-und-ultraschall",
+        "screens": [
+          "schritt-1",
+          "schritt-2",
+          "schritt-3",
+          "schritt-4"
+        ],
+        "sources": [
+          "https://www.hamburg.de/resource/blob/798534/4cf0047ad61effacd1ff7e6ad819fa41/physik-data.pdf",
+          "https://openstax.org/books/physics/pages/14-1-speed-of-sound-frequency-and-wavelength",
+          "https://www.grc.nasa.gov/WWW/k-12/airplane/doppler.html"
+        ]
+      }
+    ],
+    "corrections": [
+      {
+        "topic": "Freier Fall",
+        "detail": "Masseunabhängigkeit mit experimentell bestätigter Proportionalität von Gewichtskraft und Trägheit erklärt, nicht aus bloßer Abwesenheit von m in einer Formel; g circa 9,81 m/s², gleiche Startbedingungen, ohne Luftwiderstand.",
+        "source": "https://www.uni-ulm.de/fileadmin/website_uni_ulm/nawi.inst.100/krm-2014.pdf"
+      },
+      {
+        "topic": "Diagramme",
+        "detail": "Ortskoordinate mit Vorzeichen ausdrücklich von kumulierter Strecke getrennt; negative Steigung bedeutet Bewegung in negativer Achsenrichtung, der Betrag der Steigung beschreibt das Tempo. Tabelle und lokale Grafik eingebaut."
+      },
+      {
+        "topic": "Kräfte",
+        "detail": "Newton III an unterschiedlichen Körpern; Zentripetalkraft keine zusätzliche Kraftart; Kettenspannungskomponenten, Haftreibung und Zentrifugalkraft im mitrotierenden Modell."
+      },
+      {
+        "topic": "Energieversorgung",
+        "detail": "Neuer eigener Kraftwerksvergleich vermeidet Überladung des Quartierpfads. PV ohne Turbine/Generator, Gas direkt versus Dampfturbine, Biogas auch Motor, Pumpspeicher keine Primärquelle, Kernspaltung keine Verbrennung. Keine aktuellen Prozentzahlen behauptet."
+      },
+      {
+        "topic": "Schall",
+        "detail": "Gaspartikel nicht als an feste Plätze gebunden dargestellt; thermische Zufallsbewegung getrennt von Luftbereichsschwingung. Lufttemperaturwerte nicht auf Echolot im Wasser übertragen. Noun-only Lückentext im Dopplerpfad."
+      },
+      {
+        "topic": "Lernumfang",
+        "detail": "Doppelte Denkstopp-Erklärungen gekürzt. Bewegung 6→5 Screens (Bezug/Tempo zusammen); Übergang 6→5 (allgemeine Einordnung entfällt); Klima 6→5 (Stefan-Boltzmann-Rechenvertiefung entfällt, Trend bleibt); Wellen 6→5 (harmonische Federgleichungen entfallen). Übungen angepasst, Basisinhalte erhalten."
+      }
+    ]
+  },
+  "verification": {
+    "schema": "Alle 35 Pfade: keine Fehler oder Warnungen, de/en und genau drei Abschlussaufgabentypen; bestehender Gesamtkatalog ohne Ladefehler.",
+    "tests": [
+      "tests/physicsLearning_test.ts",
+      "tests/learningDiagrams_test.ts",
+      "tests/learningDiagramsBrowser_test.py",
+      "tests/physicsSek1Browser_test.py",
+      "tests/physicsLearningBrowser_test.py",
+      "tests/learningStages_test.ts",
+      "tests/learningPathLinks_test.ts"
+    ]
+  }
+}

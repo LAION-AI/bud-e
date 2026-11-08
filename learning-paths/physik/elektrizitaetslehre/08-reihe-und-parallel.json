@@ -1,0 +1,245 @@
+{
+  "key": "reihe-und-parallel",
+  "title": {
+    "de": "Ein Weg oder mehrere?",
+    "en": "One path or several?"
+  },
+  "summary": {
+    "de": "Verstehe Lampengruppen und zwei Schalter für ein Modell-Treppenhaus.",
+    "en": "Understand groups of lamps and two switches for a model staircase."
+  },
+  "icon": "⚡",
+  "accent": "amber",
+  "minutes": 14,
+  "screens": [
+    {
+      "key": "reihe",
+      "title": {
+        "de": "Alle hintereinander",
+        "en": "All in one path"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Bei einer gedachten Lichterkette geht alles aus, sobald ein Weg unterbrochen wird. Welche Verbindung könnte dahinterstecken? In einer Reihenschaltung liegen die Bauteile nacheinander in einem einzigen Stromweg. Durch jedes fließt im gleichmäßig arbeitenden Kreis dieselbe Stromstärke. Eine Unterbrechung an beliebiger Stelle stoppt den anhaltenden Strom im ganzen Kreis.",
+            "en": "In an imagined string of lights, everything goes dark when one path breaks. What connection could explain this? In a series circuit, components follow each other along a single current path. Each carries the same current in steady operation. A break anywhere stops sustained current throughout the circuit."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Die Spannung der Quelle verteilt sich auf die Bauteile. Nur bei gleichen Bauteilen unter gleichen Bedingungen sind diese Teilspannungen gleich. Bei Widerständen addieren sich die Einzelwiderstände zum Gesamtwiderstand. Zwei gleiche Lampen an derselben geeigneten Quelle verhalten sich in Reihe deshalb anders als eine einzelne Lampe. Die genaue Helligkeit hängt aber von ihren Eigenschaften ab. Gekaufte Lichterketten können Gruppen, Elektronik und Überbrückungen enthalten; ihr Verhalten beweist keinen bestimmten einfachen Plan. Wir betrachten hier nur das gezeichnete Kleinspannungsmodell und öffnen oder verändern keine Lichterketten aus dem Haushalt.",
+            "en": "The source voltage is shared between the components. These individual voltages are equal only for matching components under matching conditions. For resistors, their resistances add to give the total. Two identical lamps in series with the same suitable source therefore behave differently from a single lamp. Exact brightness depends on their properties, however. Purchased light strings may contain groups, electronics and bypasses; their behaviour does not prove a particular simple circuit. Here we consider only the drawn low-voltage model and never open or modify household light strings."
+          }
+        },
+        {
+          "kind": "diagram",
+          "id": "series-parallel",
+          "caption": {
+            "de": "Reihe: ein gemeinsamer Weg. Parallel: getrennte Lampenzweige zwischen denselben Knoten. Kleinspannungsmodelle.",
+            "en": "Series: one shared path. Parallel: separate lamp branches between the same junctions. Low-voltage models."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Verfolge den einzigen Weg durch beide Lampen. Begründe, weshalb die zweite Lampe bei einer Unterbrechung der ersten keinen eigenen Rückweg besitzt.",
+            "en": "Trace the single path through both lamps. Explain why the second lamp has no separate return path if the first is disconnected."
+          }
+        }
+      ]
+    },
+    {
+      "key": "parallel",
+      "title": {
+        "de": "Jede Lampe hat einen eigenen Zweig",
+        "en": "Each lamp has its own branch"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Warum kann eine gedachte zweite Leselampe weiterleuchten, wenn du die erste ausschaltest? In einer Parallelschaltung liegen die Bauteile auf verschiedenen Zweigen zwischen denselben zwei Knoten. Knoten sind Stellen, an denen leitende Wege zusammentreffen. Jeder Zweig bildet mit der Quelle einen eigenen vollständigen Weg. Ein unterbrochener Zweig muss den anderen nicht öffnen.",
+            "en": "Why can a second imagined reading lamp stay lit when the first is switched off? In a parallel circuit, components occupy separate branches between the same two junctions. Junctions are points where conducting paths meet. Each branch forms its own complete path with the source. Opening one branch need not open the other."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Zwischen denselben Knoten liegt dieselbe Spannung, deshalb haben parallele Zweige gleiche Spannung. Ihre Stromstärken müssen dagegen nicht gleich sein: Die Bauteile können unterschiedlich sein. Am Knoten gilt die Ladungsbilanz: Gesamtstrom ist die Summe der Teilströme. Ein zusätzlicher leitender Zweig erhöht bei unveränderter Quellenspannung den Gesamtstrom. Er liefert keine kostenlose zusätzliche Energie; die Quelle wird stärker beansprucht. Eine ideale Quelle hält ihre Spannung im Modell fest. Reale Batterien können unter Belastung abweichen. Deshalb ist „doppelt so viele Lampen, genau halbe Batterielaufzeit“ keine allgemeingültige Regel.",
+            "en": "The same pair of junctions has the same voltage difference, so parallel branches share the voltage. Their currents need not be equal because the components may differ. Charge conservation at a junction gives total current as the sum of branch currents. An extra conducting branch increases total current if source voltage stays unchanged. It provides no free extra energy; the source works harder. An ideal source maintains fixed voltage in the model. Real batteries may behave differently under load. Twice as many lamps, exactly half the battery life is therefore not a universal rule."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Zeichne einen Knoten mit zwei unterschiedlich großen Teilströmen. Welche Summe muss der gemeinsame Rückweg führen, damit keine Ladung verschwindet?",
+            "en": "Draw a junction with two unequal branch currents. What sum must the shared return path carry so that charge does not disappear?"
+          }
+        }
+      ]
+    },
+    {
+      "key": "modellprojekt",
+      "title": {
+        "de": "Ein Modellzimmer darf anders aussehen als ein Haus",
+        "en": "A model room need not look like household wiring"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Wie könnte ein Modellzimmer zwei unabhängig schaltbare Lampen bekommen? Für ein virtuelles Modellzimmer sollen zwei Lampen unabhängig schaltbar sein. Jede bekommt einen eigenen Zweig mit Schalter in Reihe zur jeweiligen Lampe. Öffnest du einen Schalter, bleibt der andere Zweig geschlossen. Ein Hauptschalter vor der Verzweigung könnte dagegen beide Zweige zugleich unterbrechen. Der Schaltplan beschreibt diese Funktion, nicht die zulässige Installation in einer Wohnung.",
+            "en": "How could a model room have two independently switched lamps? A virtual model room needs two lamps that can be switched independently. Each has its own branch, with a switch in series with that lamp. Opening one switch leaves the other branch closed. A main switch before the junction could interrupt both branches together. The diagram describes function, not an approved installation inside a home."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Bei echten Lampen musst du außerdem wissen, für welche Spannung und Stromstärke sie vorgesehen sind. Eine LED ist kein beliebig einsetzbarer ohmscher Widerstand. Moderne Lichterketten können sehr verschiedene Reihen-, Parallel- und Überbrückungskonzepte haben; das Weiterleuchten allein beweist keine bestimmte Schaltung. Darum analysierst du einen ausdrücklich angegebenen Plan statt einer Vermutung über ein gekauftes Gerät. Deine Gestaltungsidee kann Komfort, Ausfallsicherheit und Energiebedarf vergleichen. Bleibe bei einer Simulation oder einem mit der Lehrkraft vereinbarten Kleinspannungsmodell. Das Modell ist gerade deshalb nützlich, weil du Funktionen ohne diese Gefahren untersuchen kannst.",
+            "en": "Real lamps also have specified voltage and current requirements. An LED is not an arbitrary ohmic resistor. Modern strings of lights can use many combinations of series connections, parallel connections and bypasses. Remaining lit does not by itself prove a particular circuit. Analyse an explicitly supplied diagram instead of guessing the internals of a purchased product. Your design can compare convenience, failure behaviour and energy demand. Stay with a simulation or a teacher-approved low-voltage model. A model is useful precisely because it lets you investigate functions without those hazards."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Entwirf einen virtuellen Raum mit zwei unabhängig schaltbaren Lampen und erkläre, wo ein gemeinsamer Hauptschalter liegen müsste.",
+            "en": "Design a virtual room with two independently switched lamps and explain where a shared main switch would go."
+          }
+        }
+      ]
+    },
+    {
+      "key": "wechselschaltung",
+      "title": {
+        "de": "Unten an, oben aus",
+        "en": "On downstairs, off upstairs"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Du möchtest ein Modell-Treppenhaus unten einschalten und oben ausschalten können. Zwei einfache Schalter in Reihe reichen dafür nicht: Ist einer offen, kann der andere den Kreis nicht schließen. Eine Wechselschaltung nutzt zwei Umschalter. Jeder verbindet seinen gemeinsamen Anschluss wahlweise mit einem von zwei anderen Anschlüssen.",
+            "en": "You want to switch a model staircase light on downstairs and off upstairs. Two simple switches in series are insufficient: if one is open, the other cannot complete the circuit. Two-way switching uses two changeover switches. Each connects its common terminal to one of two alternative terminals."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Zwischen den Umschaltern liegen im Schema zwei Verbindungswege. Je nach Schalterstellung ergibt sich ein vollständiger Weg durch die Lampe oder eine Unterbrechung. Wird genau ein Umschalter umgelegt, wechselt der Zustand: an wird aus und aus wird an. Welches Hebelbild „an“ bedeutet, hängt von den Verbindungen ab, nicht allein von oben oder unten. Du prüfst das im Schaubild, indem du jeden möglichen Weg verfolgst. Dieses Bild ist ausschließlich ein Kleinspannungsmodell. Es ist keine Installationsanleitung für einen echten Treppenhausschalter. Netzspannung, Wandanschlüsse und Haustechnik bleiben Fachpersonal vorbehalten.",
+            "en": "Two connecting paths run between the switches in the diagram. Depending on their positions, there is either a complete path through the lamp or a break. Changing exactly one switch reverses the state: on becomes off and off becomes on. Which lever picture means on depends on the connections, not simply up or down. Check this by tracing each possible path in the diagram. This picture is exclusively a low-voltage model. It is not an installation guide for a real staircase switch. Mains voltage, wall connections and household wiring remain work for qualified professionals."
+          }
+        },
+        {
+          "kind": "diagram",
+          "id": "two-way-switch",
+          "caption": {
+            "de": "Zwei Umschalter ändern den Lampenzustand von zwei Orten aus. Nur Kleinspannungsmodell, keine Hausinstallation.",
+            "en": "Two changeover switches control the lamp from two places. Low-voltage model only, not household wiring."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Prüfe im Modell die vier Kombinationen der beiden Umschalter. Begründe bei einer davon mit dem Leitungsweg, ob die Lampe leuchtet.",
+            "en": "Check all four combinations of the two changeover switches in the model. Explain one lamp state by tracing its conducting path."
+          }
+        },
+        {
+          "kind": "sources",
+          "items": [
+            {
+              "label": {
+                "de": "OpenStax / Rice University: Reihen- und Parallelschaltung",
+                "en": "OpenStax / Rice University: series and parallel circuits"
+              },
+              "url": "https://openstax.org/books/college-physics-2e/pages/21-1-resistors-in-series-and-parallel"
+            },
+            {
+              "label": {
+                "de": "Unfallkasse NRW / Sichere Schule: Elektrik",
+                "en": "Unfallkasse NRW / Safe School: electrical experiments"
+              },
+              "url": "https://www.sichere-schule.de/physik/praktisches-arbeiten/elektrik"
+            },
+            {
+              "label": {
+                "de": "Freie Universität Berlin: Wechselschaltung",
+                "en": "Freie Universität Berlin: two-way switching"
+              },
+              "url": "https://tetfolio.fu-berlin.de/web/1395270"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "kind": "cloze",
+      "title": {
+        "de": "1. Lückentext",
+        "en": "1. Fill in the blanks"
+      },
+      "intro": {
+        "de": "Ergänze die Fachwörter aus dem Pfad.",
+        "en": "Complete the terms from this path."
+      },
+      "text": {
+        "de": "Ein einziger gemeinsamer Weg heißt ___. Mehrere Zweige zwischen denselben Knoten bilden eine ___. In Reihe ist überall dieselbe ___. Parallele Zweige haben dieselbe ___. Eine Verzweigungsstelle heißt ___. Die Summe der Teilströme ergibt den ___. Ein gemeinsamer Schalter vor der Verzweigung heißt ___. Für zwei Bedienorte nutzt die Wechselschaltung zwei ___.",
+        "en": "A single shared path is a series ___. Separate branches between the same junctions form a parallel ___. In series, every component carries the same ___. Parallel branches share the same ___. A point where paths meet is a ___. Branch currents add to the total ___. A shared switch before the junction is a master ___. Two-way switching uses two changeover ___."
+      }
+    },
+    {
+      "kind": "compare",
+      "title": {
+        "de": "2. Vergleichen und erklären (AB II)",
+        "en": "2. Compare and explain (level II)"
+      },
+      "intro": {
+        "de": "Antworte in drei kurzen Sätzen und begründe.",
+        "en": "Answer in three short sentences and give reasons."
+      },
+      "text": {
+        "de": "Vergleiche einen offenen Lampenzweig in Reihe und parallel. Begründe mit vollständigen Wegen, ob die andere Lampe weiterarbeiten kann.",
+        "en": "Compare an open lamp branch in series and parallel circuits. Use complete paths to explain whether the other lamp can keep operating."
+      }
+    },
+    {
+      "kind": "reflect",
+      "title": {
+        "de": "3. Deine Entscheidung (AB III)",
+        "en": "3. Your decision (level III)"
+      },
+      "intro": {
+        "de": "Entwickle und begründe eine eigene Idee in drei kurzen Sätzen.",
+        "en": "Develop and justify your own idea in three short sentences."
+      },
+      "text": {
+        "de": "Entwirf ein virtuelles Modellzimmer mit zwei Leselampen. Entscheide, ob getrennte Schalter, ein Hauptschalter oder eine Wechselschaltung sinnvoll sind, und begründe.",
+        "en": "Design a virtual model room with two reading lamps. Decide whether separate switches, a master switch or two-way switching would be useful and justify your choice."
+      }
+    }
+  ]
+}

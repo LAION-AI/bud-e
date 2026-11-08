@@ -1,0 +1,15 @@
+{
+  "key": "kosmos-entdecken",
+  "level": "sek1",
+  "title": {
+    "de": "Kosmos entdecken",
+    "en": "Discovering the cosmos"
+  },
+  "description": {
+    "de": "Sterne, Galaxien und Nachrichten über riesige Entfernungen.",
+    "en": "Stars, galaxies and messages across enormous distances."
+  },
+  "icon": "🌌",
+  "accent": "violet",
+  "badge": "Sek I"
+}

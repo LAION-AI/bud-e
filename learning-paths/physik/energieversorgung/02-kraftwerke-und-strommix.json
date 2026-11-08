@@ -1,0 +1,293 @@
+{
+  "key": "kraftwerke-und-strommix",
+  "title": {
+    "de": "Wie wird aus Wind, Sonne und Brennstoff Strom?",
+    "en": "How do wind, sunshine and fuels become electricity?"
+  },
+  "summary": {
+    "de": "Verfolge Energie durch Kraftwerke und entdecke, warum ein Speicher keine Energiequelle ist.",
+    "en": "Follow energy through power plants and discover why storage is not an energy source."
+  },
+  "icon": "🏭",
+  "accent": "emerald",
+  "minutes": 14,
+  "screens": [
+    {
+      "key": "waerme",
+      "title": {
+        "de": "Vom Feuer zur Drehbewegung",
+        "en": "From fire to rotation"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Was verbindet ein Windrad mit einem Kohlekraftwerk? Beide treiben einen Generator an. Diese Maschine wandelt Bewegungsenergie in elektrische Energie um. Eine Turbine ist ein Rad mit Schaufeln: Strömendes Gas, Dampf oder Wasser versetzt es in Drehung. Energie wird dabei umgewandelt, nicht neu erschaffen.",
+            "en": "What connects a wind turbine with a coal plant? Both drive a generator. This machine converts kinetic energy into electrical energy. A turbine is a wheel with blades: flowing gas, steam or water makes it rotate. Energy is converted, not newly created."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Im Kohlekraftwerk setzt Verbrennung chemische Energie frei. Wasser wird erhitzt, Dampf treibt eine Turbine, diese den Generator. Bei einer Gasturbine treiben heiße Verbrennungsgase die Turbine direkt. Ein Gas-und-Dampf-Kraftwerk nutzt ihre Abwärme zusätzlich für eine Dampfturbine. Nicht die gesamte eingesetzte Energie wird elektrisch nutzbar: Wärme gelangt auch an die Umgebung. Kohle und Erdgas sind endliche fossile Energieträger. Ihre Verbrennung setzt CO₂ frei; weitere Luftschadstoffe hängen vom Verfahren ab. Regelbare Leistung ist ein Vorteil, bedeutet aber nicht Folgenlosigkeit.",
+            "en": "Burning coal releases chemical energy. Water is heated, steam drives a turbine, and the turbine drives the generator. In a gas turbine, hot combustion gases turn the turbine directly. A combined-cycle plant additionally uses their waste heat for a steam turbine. Not all input energy becomes useful electrical energy: heat also passes into the surroundings. Coal and natural gas are finite fossil fuels. Their combustion releases CO₂; other air pollutants depend on the process. Controllable output is an advantage, but does not mean there are no environmental consequences."
+          }
+        },
+        {
+          "kind": "diagram",
+          "id": "energy-chain",
+          "caption": {
+            "de": "Turbine und Generator sind verschiedene Bauteile. Photovoltaik nutzt keinen von beiden.",
+            "en": "Turbine and generator are different components. Photovoltaics use neither."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Zeichne Brennstoff → Erwärmung → Dampf → Turbine → Generator. Wo unterscheidet sich die Gasturbine?",
+            "en": "Draw fuel → heating → steam → turbine → generator. Where does the gas turbine differ?"
+          }
+        }
+      ]
+    },
+    {
+      "key": "brennstoff",
+      "title": {
+        "de": "Gleicher Dampf, andere Quelle",
+        "en": "Similar steam, different sources"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Ist jedes Kraftwerk mit Dampf ein Kohlekraftwerk? Nein. Auch Biomasse, etwa Holzreste, kann durch Verbrennung Wasser erhitzen. Pflanzen haben ihre chemische Energie mithilfe von Sonnenlicht gespeichert. Biogas entsteht beim Abbau organischer Stoffe ohne Sauerstoff. Es kann beispielsweise einen Motor antreiben, der mit einem Generator verbunden ist.",
+            "en": "Is every steam-driven plant a coal plant? No. Biomass, such as wood residues, can also heat water through combustion. Plants stored its chemical energy using sunlight. Biogas forms when organic material breaks down without oxygen. It can, for example, run an engine connected to a generator."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Im Kernkraftwerk liefert Kernspaltung Energie: Schwere Atomkerne werden gespalten. Die frei werdende Energie erhitzt Wasser; Dampf treibt Turbine und Generator. Kernspaltung ist keine Verbrennung. Im Betrieb entsteht wenig CO₂, doch Brennstoffgewinnung, Bau, Kühlung, Unfallvorsorge und radioaktive Abfälle bleiben wichtige Fragen. Biomasse ist ebenfalls nicht automatisch klimaneutral: Verbrennung setzt CO₂ frei; Nachwachsen, Landnutzung und Transport beeinflussen die Bilanz. Reststoffe können andere Folgen haben als eigens angebaute Energiepflanzen. Brennstoffe sind lagerbar und damit zeitlich gezielt nutzbar.",
+            "en": "In a nuclear plant, fission supplies energy: heavy atomic nuclei split. Released energy heats water; steam drives a turbine and generator. Fission is not combustion. Operation releases little CO₂, but fuel extraction, construction, cooling, accident precautions and radioactive waste remain important issues. Biomass is not automatically climate-neutral either: burning releases CO₂, while regrowth, land use and transport affect the balance. Residues can have different impacts from crops grown specifically for energy. Fuels can be stored, allowing their use to be timed."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Vergleiche Biomasse und Kernspaltung: Welche Stationen können gleich aussehen, obwohl die Quelle verschieden ist? Nenne jeweils eine Umweltfrage.",
+            "en": "Compare biomass and nuclear fission: which stages may look alike despite different sources? Name one environmental question for each."
+          }
+        }
+      ]
+    },
+    {
+      "key": "wind-wasser",
+      "title": {
+        "de": "Bewegung ohne Feuer",
+        "en": "Movement without fire"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Warum braucht ein Windrad keinen Dampfkessel? Wind ist bereits bewegte Luft. Der Rotor nimmt einen Teil ihrer Bewegungsenergie auf und treibt den Generator. Beim Wasserkraftwerk strömt Wasser durch eine Turbine. Bei einem Höhenunterschied wird Lageenergie des Wassers in Bewegung und anschließend in elektrische Energie umgewandelt. Beide Wege brauchen keine Verbrennung.",
+            "en": "Why does a wind turbine need no steam boiler? Wind is already moving air. The rotor takes up some of its kinetic energy and drives the generator. In a hydroelectric plant, water flows through a turbine. Where water drops in height, gravitational potential energy becomes motion and then electrical energy. Neither route needs combustion."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Windleistung schwankt mit dem Wetter; auch Wasserzufluss kann schwanken. Ein Stausee ermöglicht, vorhandenes Wasser gezielt zu nutzen, hat aber begrenzten Inhalt. Wasserkraft verändert Flüsse, Lebensräume und Wanderwege von Fischen. Windanlagen brauchen geeignete Standorte; Landschaft, Geräusche und Artenschutz gehören zur Planung. Beide benötigen Material und Bauarbeiten. „Erneuerbar“ beschreibt eine sich erneuernde Quelle, nicht eine folgenlose Anlage. Vergleiche deshalb Herkunft der Energie, zeitliche Verfügbarkeit und Umweltwirkungen getrennt. Eine einzige Kennzahl beschreibt nicht alles.",
+            "en": "Wind output varies with weather; river flow can vary too. A reservoir lets available water be used at selected times, but has limited contents. Hydropower changes rivers, habitats and fish migration routes. Wind installations need suitable locations; landscape, noise and wildlife protection matter in planning. Both require materials and construction. “Renewable” describes a replenished source, not an installation without consequences. Compare energy origin, availability over time and environmental effects separately. One figure cannot describe everything."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Beschreibe Wind → Rotor → Generator und Wasser → Turbine → Generator. Welche Station aus dem Kohlepfad fehlt jeweils?",
+            "en": "Describe wind → rotor → generator and water → turbine → generator. Which stage from the coal pathway is absent in each?"
+          }
+        }
+      ]
+    },
+    {
+      "key": "sonne",
+      "title": {
+        "de": "Zwei verschiedene Solardächer",
+        "en": "Two different solar roofs"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Warum liefert ein Solardach Strom und ein anderes warmes Wasser? Photovoltaik, kurz PV, wandelt Strahlungsenergie in Solarzellen direkt in elektrische Energie um. Die Zellen verwenden Halbleiter, Materialien mit besonderen elektrischen Eigenschaften. Hier drehen sich weder Turbine noch Generator. Ein Wechselrichter passt den erzeugten Gleichstrom für ein Wechselstromnetz an.",
+            "en": "Why does one solar roof supply electricity and another hot water? Photovoltaics, or PV, convert radiant energy directly into electrical energy in solar cells. The cells use semiconductors, materials with particular electrical properties. Neither a turbine nor a generator rotates here. An inverter adapts the resulting direct current for an alternating-current grid."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Solarthermie nutzt Sonnenstrahlung zum Erwärmen eines Stoffes, beispielsweise Wasser. Große solarthermische Kraftwerke können Sonnenlicht mit Spiegeln bündeln und darüber Dampf, Turbine und Generator antreiben. Das ist ein anderer Weg als PV auf dem Dach. Beide sind von Sonnenangebot und Standort abhängig; nachts fehlt direkte Sonnenstrahlung. Speicher und Netz können zeitliche Unterschiede ausgleichen. Auch Solaranlagen brauchen Fläche, Material und Herstellung. Vergleiche daher zuerst den gewünschten Ausgang: elektrische Energie oder Wärme? Gleiche Fläche allein beantwortet diese Frage nicht.",
+            "en": "Solar thermal systems use sunlight to heat a material, such as water. Large solar thermal power plants can concentrate sunlight with mirrors and then drive steam, a turbine and a generator. This differs from rooftop PV. Both depend on sunlight and location; direct sunlight is absent at night. Storage and the grid can balance differences over time. Solar installations also require area, materials and manufacturing. First compare the desired output: electricity or heat? Equal area alone does not answer this question."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Widerlege „Jede Solaranlage dreht einen Generator“ mit PV. Erkläre, wann Solarthermie tatsächlich einen Generator antreiben kann.",
+            "en": "Use PV to disprove “Every solar installation turns a generator”. Explain when solar thermal energy can drive a generator."
+          }
+        }
+      ]
+    },
+    {
+      "key": "speicher-mix",
+      "title": {
+        "de": "Warum Wasser bergauf gepumpt wird",
+        "en": "Why water is pumped uphill"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Kann ein Pumpspeicher immer neue Energie liefern? Nein: Elektrische Energie treibt zuerst eine Pumpe an, die Wasser in ein höheres Becken hebt. Später fließt es durch Turbine und Generator zurück. Gespeichert wird Lageenergie. Wegen Verlusten liefert ein vollständiger Zyklus weniger elektrische Energie zurück, als hineingesteckt wurde. Der Rest ist vor allem als Wärme verteilt, nicht vernichtet.",
+            "en": "Can pumped storage supply new energy forever? No: electricity first drives a pump that raises water into an upper reservoir. Later, water returns through a turbine and generator. Energy is stored as gravitational potential energy. Because of losses, a complete cycle returns less electrical energy than was put in. The remainder is mainly dispersed as heat, not destroyed."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Ein Pumpspeicher verschiebt Bereitstellung zeitlich; er ist keine neue Energiequelle. Das Stromnetz verbindet viele Anlagen und Nutzungen. Der Strommix beschreibt ihre gemeinsamen Beiträge für ein Gebiet und einen Zeitraum. Jahresanteile zeigen nicht, welche Leistung an einem bestimmten Abend verfügbar ist. Versorgung braucht deshalb regelbare Anlagen, wetterabhängige Quellen, Leitungen, Speicher und anpassbaren Bedarf zusammen. Vergleiche neben CO₂ im Betrieb auch Bau, Rohstoffe und Umweltfolgen. Aktuelle Anteile ändern sich; belastbare Angaben nennen Quelle, Jahr und Bezugsgröße.",
+            "en": "Pumped storage shifts availability in time; it is not a new energy source. The grid connects many plants and users. An electricity mix describes their combined contributions for a region and period. Annual shares do not show which power is available on a particular evening. Supply therefore involves controllable plants, weather-dependent sources, transmission lines, storage and flexible demand together. Compare construction, resources and environmental effects as well as operational CO₂. Current shares change; reliable figures state source, year and reference quantity."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Entwirf für einen bewölkten, windarmen Abend eine Kombination aus Netz und Speicher. Woher muss gespeicherte Energie vorher gekommen sein?",
+            "en": "Design a combination of grid and storage for a cloudy, calm evening. Where must stored energy have come from beforehand?"
+          }
+        },
+        {
+          "kind": "sources",
+          "items": [
+            {
+              "label": {
+                "de": "Hamburg: Bildungsplan Physik (2024)",
+                "en": "Hamburg: physics curriculum (2024)"
+              },
+              "url": "https://www.hamburg.de/resource/blob/798534/4cf0047ad61effacd1ff7e6ad819fa41/physik-data.pdf"
+            },
+            {
+              "label": {
+                "de": "EIA: Wie elektrische Energie bereitgestellt wird",
+                "en": "EIA: how electricity is generated"
+              },
+              "url": "https://www.eia.gov/energyexplained/electricity/how-electricity-is-generated.php"
+            },
+            {
+              "label": {
+                "de": "US-Energieministerium: Pumpspeicher",
+                "en": "US Department of Energy: pumped storage"
+              },
+              "url": "https://www.energy.gov/cmei/water/pumped-storage-hydropower"
+            },
+            {
+              "label": {
+                "de": "Umweltbundesamt: Bioenergie und Umweltwirkungen",
+                "en": "German Environment Agency: bioenergy and environmental impacts"
+              },
+              "url": "https://www.umweltbundesamt.de/themen/klima-energie/erneuerbare-energien/bioenergie"
+            },
+            {
+              "label": {
+                "de": "US-Umweltbehörde: Kernkraftwerke",
+                "en": "US Environmental Protection Agency: nuclear power plants"
+              },
+              "url": "https://www.epa.gov/radtown/nuclear-power-plants"
+            },
+            {
+              "label": {
+                "de": "Umweltbundesamt: Stromerzeugung, Daten mit Jahresbezug",
+                "en": "German Environment Agency: electricity generation, dated data"
+              },
+              "url": "https://www.umweltbundesamt.de/daten/umweltzustand-trends/energie/erneuerbare-konventionelle-stromerzeugung"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "kind": "cloze",
+      "title": {
+        "de": "1. Lückentext",
+        "en": "1. Fill in the blanks"
+      },
+      "intro": {
+        "de": "Ergänze die fehlenden Fachwörter. Alle Begriffe findest du im Pfad.",
+        "en": "Complete the missing technical words. Every term appears in this path."
+      },
+      "text": {
+        "de": "Ein Generator wandelt Bewegung in elektrische ___ um. Strömender Dampf dreht eine ___. Kohle und Erdgas enthalten chemische ___. Das Spalten schwerer Atomkerne heißt ___. Pflanzenmaterial bezeichnet man als ___. Ein Windrad nutzt die Bewegung der ___. Solarzellen ohne Generator gehören zur ___. Sonnenwärme nutzt die ___. Ein Pumpspeicher speichert ___. Die Beiträge verschiedener Anlagen beschreibt der ___.",
+        "en": "A generator converts motion into electrical ___. Flowing steam turns a ___. Coal and natural gas contain chemical ___. Splitting heavy atomic nuclei is called ___. Plant material is called ___. A wind rotor uses the movement of ___. Solar cells without a generator belong to ___. Using solar heat is called ___. Pumped storage holds gravitational potential ___. Contributions from different plants form an electricity ___."
+      }
+    },
+    {
+      "kind": "compare",
+      "title": {
+        "de": "2. Erklären und vergleichen (AB II)",
+        "en": "2. Explain and compare (level II)"
+      },
+      "intro": {
+        "de": "Antworte mit drei bis vier kurzen Sätzen. Nutze das Gelesene und begründe deinen Vergleich.",
+        "en": "Answer in three or four short sentences. Use what you have read and explain your comparison."
+      },
+      "text": {
+        "de": "Vergleiche Kohlekraftwerk, Windrad und Photovoltaik: Woher kommt die Energie? Welche Umwandlungen führen zur elektrischen Energie? Wovon hängt die Verfügbarkeit ab? Erkläre anschließend, warum ein Pumpspeicher eine andere Rolle hat.",
+        "en": "Compare a coal plant, wind turbine and photovoltaics: Where does energy come from? Which conversions lead to electrical energy? What determines availability? Then explain why pumped storage has a different role."
+      }
+    },
+    {
+      "kind": "reflect",
+      "title": {
+        "de": "3. Deine Idee im Alltag (AB III)",
+        "en": "3. Your idea for everyday life (level III)"
+      },
+      "intro": {
+        "de": "Entwickle eine eigene Idee in drei bis vier kurzen Sätzen. Begründe sie mit Physik; mehrere Lösungen sind möglich.",
+        "en": "Develop your own idea in three or four short sentences. Support it with physics; several answers are possible."
+      },
+      "text": {
+        "de": "Gestalte ein Infoplakat für deinen Wohnort. Wähle zwei verschiedene Quellen und einen Speicher. Erkläre, wie sie sich ergänzen könnten. Nenne eine Umweltfrage und eine fehlende Information. Mehrere Kombinationen sind möglich.",
+        "en": "Design an information poster for your neighbourhood. Choose two different sources and one storage method. Explain how they could complement each other. Name one environmental question and one missing piece of information. Several combinations are possible."
+      }
+    }
+  ]
+}

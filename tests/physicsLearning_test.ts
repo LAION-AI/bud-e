@@ -49,12 +49,6 @@ Deno.test("new physics paths are bilingual conceptual journeys with all three cl
   for (const module of physics.modules) {
     for (const path of module.paths) {
       const isUpper = module.level === "sek2";
-      const isAcoustics = [
-        "musik-und-klangfarben",
-        "echo-und-raumakustik",
-        "doppler-echo-und-ultraschall",
-      ].includes(path.key);
-      if (!isUpper && !isAcoustics) continue;
       if (isUpper) upper++;
       assert(path.screens.length >= 4 && path.screens.length <= 5, path.key);
       assertEquals(path.exercises?.map((e) => e.kind), [
@@ -73,7 +67,7 @@ Deno.test("new physics paths are bilingual conceptual journeys with all three cl
             index % 2 === lang
           ).join(" ").split(/\s+/).filter(Boolean).length;
           assert(
-            words >= 200,
+            isUpper ? words >= 200 : words >= 50 && words <= 210,
             `${path.key}/${screen.key}: only ${words} words in language ${lang}`,
           );
         }
@@ -87,4 +81,43 @@ Deno.test("new physics paths are bilingual conceptual journeys with all three cl
     }
   }
   assertEquals(upper, 13);
+});
+
+Deno.test("electricity starts with atoms and builds towards circuits, measurement and generators", async () => {
+  const report = await allSubjects(subjects, true);
+  assertEquals(report.errors, []);
+  assertEquals(report.warnings, []);
+  const physics = report.subjects.find((subject) => subject.key === "physik")!;
+  const electricity = physics.modules.find((module) =>
+    module.key === "elektrizitaetslehre"
+  )!;
+  assertEquals(electricity.paths.map((path) => path.key), [
+    "atommodell",
+    "elektrostatik-und-ladung",
+    "leiter-und-isolatoren",
+    "stromkreis",
+    "stromstaerke",
+    "spannung",
+    "strom-und-spannung-messen",
+    "reihe-und-parallel",
+    "ohmsches-gesetz",
+    "energie-und-leistung",
+    "sicherheit-und-blitz",
+    "magnete-und-motoren",
+    "induktion-und-generator",
+  ]);
+  const lower = physics.modules.filter((module) => module.level !== "sek2");
+  assertEquals(lower.reduce((n, module) => n + module.paths.length, 0), 35);
+  for (
+    const key of [
+      "sterne-lichtjahre-und-signale",
+      "kraftwerke-und-strommix",
+      "brechung-und-himmelsbilder",
+    ]
+  ) {
+    assert(
+      lower.some((module) => module.paths.some((path) => path.key === key)),
+      key,
+    );
+  }
 });

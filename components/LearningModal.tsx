@@ -9,6 +9,10 @@ import type { ComponentChildren } from "preact";
 import { useEffect, useRef, useState } from "preact/hooks";
 import { learningContent } from "../internalization/learning-content.ts";
 import { printWorksheet } from "../utils/worksheet.ts";
+import {
+  learningDiagramTitle,
+  learningDiagramUrl,
+} from "../utils/learningDiagrams.ts";
 import { learningStages, subjectsForStage } from "../utils/learningStages.ts";
 import {
   learningPathQuery,
@@ -1314,6 +1318,25 @@ function BlockView({
         <p class="text-slate-700 leading-relaxed">
           {inlineCode(L(block.text))}
         </p>
+      );
+
+    case "diagram":
+      return (
+        <figure
+          class="rounded-2xl border border-slate-200 bg-white p-3 sm:p-4"
+          data-learning-diagram={block.id}
+        >
+          <img
+            src={learningDiagramUrl(block.id, lang)}
+            alt={`${learningDiagramTitle(block.id, lang)}. ${L(block.caption)}`}
+            width="760"
+            class="block h-auto w-full max-w-full"
+            loading="lazy"
+          />
+          <figcaption class="mt-3 text-sm leading-relaxed text-slate-600">
+            {L(block.caption)}
+          </figcaption>
+        </figure>
       );
 
     case "code":

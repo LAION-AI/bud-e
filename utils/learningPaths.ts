@@ -5,6 +5,8 @@
 // touching any rendering code, and the renderer stays free of raw HTML - every
 // block below has a typed counterpart in LearningModal.tsx.
 
+import type { LearningDiagramId } from "./learningDiagrams.ts";
+
 /** Every user facing string carries both languages side by side. */
 export interface Localized {
   de: string;
@@ -47,6 +49,7 @@ export type Block =
   | { kind: "heading"; text: Localized }
   | { kind: "paragraph"; text: Localized }
   | { kind: "code"; text: Localized; caption?: Localized }
+  | { kind: "diagram"; id: LearningDiagramId; caption: Localized }
   | { kind: "list"; ordered?: boolean; items: Localized[] }
   | { kind: "steps"; items: StepEntry[] }
   | {

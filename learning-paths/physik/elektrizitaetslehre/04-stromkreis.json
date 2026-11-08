@@ -1,0 +1,238 @@
+{
+  "key": "stromkreis",
+  "title": {
+    "de": "Warum braucht die Lampe einen Kreis?",
+    "en": "Why does a lamp need a complete circuit?"
+  },
+  "summary": {
+    "de": "Plane eine sichere Modell-Taschenlampe und erkenne Unterbrechung und Kurzschluss.",
+    "en": "Plan a safe model torch and identify breaks and short circuits."
+  },
+  "icon": "⚡",
+  "accent": "amber",
+  "minutes": 14,
+  "screens": [
+    {
+      "key": "vorbereiten",
+      "title": {
+        "de": "Bevor etwas eingeschaltet wird",
+        "en": "Before anything is switched on"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Du möchtest verstehen, warum eine Taschenlampe leuchtet? Beginne mit einem gezeichneten Stromkreis oder einer Simulation. Ein echter Aufbau kommt erst später und nur mit Freigabe der Lehrkraft infrage. Verwendet werden geprüfte, strombegrenzte Kleinspannungsquellen und passende Schulbauteile. Kleinspannung ist kein Freibrief: Auch Batterien können bei falschen Verbindungen gefährlich heiß werden.",
+            "en": "Want to understand why a torch lights up? Start with a drawn circuit or a simulation. A real setup comes later and only with teacher approval. Use checked, current-limited low-voltage sources and suitable school components. Low voltage is not a free pass: batteries can also become dangerously hot when connected incorrectly."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Zuerst bleibt die Quelle getrennt und der Aufbau spannungsfrei. Du planst den Weg durch Quelle, Lampe und Schalter. Trockene Hände, ein trockener Tisch und keine Getränke gehören dazu. Beschädigte Kabel werden nicht verwendet. Vor dem Einschalten prüft die Lehrkraft die Anschlüsse und insbesondere, ob ein Kurzschlussweg vorhanden ist. Erst nach dieser Prüfung wird freigegeben. Bei einer Änderung wird wieder abgeschaltet und getrennt. Netzgeräte werden niemals geöffnet, Steckdosen niemals untersucht. Du brauchst weder große Spannung noch einen gefährlichen Selbstversuch, um den entscheidenden Zusammenhang zu verstehen.",
+            "en": "First disconnect the source and keep the setup unpowered. Plan the path through source, lamp and switch. Keep hands and the table dry and drinks away. Damaged leads must not be used. Before switching on, the teacher checks the connections, particularly for any short-circuit path. Approval comes only after this check. Switch off and disconnect again before changing anything. Never open power supplies or investigate sockets. Understanding the key relationship requires neither high voltage nor a dangerous personal experiment."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Ordne im Kopf: einschalten, planen, Kurzschlusskontrolle und Freigabe. Welche Reihenfolge verhindert, dass ein Fehler erst unter Strom entdeckt wird?",
+            "en": "Order these actions mentally: switch on, plan, check for short circuits and approve. Which sequence avoids discovering a fault only after power is applied?"
+          }
+        }
+      ]
+    },
+    {
+      "key": "der-kreis",
+      "title": {
+        "de": "Ein vollständiger Weg",
+        "en": "A complete path"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Warum genügt im einfachen Modell nicht ein einzelnes Kabel zur Lampe? Die Lampe besitzt zwei elektrische Anschlüsse. Ein leitender Weg muss von einem Quellenpol durch die Lampe und zum anderen Pol zurückführen. Erst dieser geschlossene Stromkreis ermöglicht einen anhaltenden Strom. Ein Schalter kann den Weg gezielt öffnen oder schließen.",
+            "en": "Why is a single wire to the lamp insufficient in the simple model? The lamp has two electrical terminals. A conducting path must run from one source terminal through the lamp and back to the other terminal. Only this complete circuit permits sustained current. A switch can deliberately open or close the path."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Leitend bedeutet, dass Ladungsträger sich durch den betreffenden Stoff bewegen können. Im Metalldraht sind bewegliche Elektronen schon überall vorhanden. Die Quelle liefert Energie und hält den elektrischen Antrieb aufrecht; sie muss nicht erst alle Elektronen zur Lampe schicken. Der Schalter öffnet den ganzen unverzweigten Weg, egal ob er im Bild vor oder hinter der Lampe liegt. Bei offenem Schalter kann weiterhin Spannung zwischen den Quellenpolen bestehen. Die Lampe bleibt trotzdem dunkel, weil durch ihren Weg kein anhaltender Strom fließt. Ein Stromkreis ist deshalb mehr als eine Verbindung in nur eine Richtung.",
+            "en": "Conducting means charge carriers can move through the material. Mobile electrons are already present throughout a metal wire. The source provides energy and maintains the electrical driving condition; it does not first have to send every electron to the lamp. The switch opens the whole unbranched path whether drawn before or after the lamp. With the switch open, voltage can still exist between source terminals. Nevertheless, the lamp stays dark because no sustained current passes through its path. A circuit is therefore more than a connection in one direction."
+          }
+        },
+        {
+          "kind": "diagram",
+          "id": "circuit",
+          "caption": {
+            "de": "Geschlossener Kleinspannungsmodellkreis: Quelle, Schalter und Lampe bilden einen vollständigen Weg.",
+            "en": "Closed low-voltage model circuit: source, switch and lamp form a complete path."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Verfolge im Schaubild den vollständigen Weg. Was ändert ein offener Schalter, und was muss deshalb nicht aus der Batterie verschwinden?",
+            "en": "Trace the complete path in the diagram. What does an open switch change, and what need not disappear from the battery?"
+          }
+        }
+      ]
+    },
+    {
+      "key": "kurzschluss",
+      "title": {
+        "de": "Eine Abkürzung ist hier kein Vorteil",
+        "en": "Here a shortcut is not helpful"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Eine Lampe wird in einer Zeichnung durch einen zusätzlichen Draht überbrückt. Wird sie dadurch heller? Nein: Der Draht bietet einen Weg mit sehr kleinem Widerstand an der Lampe vorbei. Widerstand beschreibt, wie stark ein Bauteil den Strom bei gegebener Spannung begrenzt. Ein solcher nahezu ungebremster Weg kann einen Kurzschluss verursachen.",
+            "en": "A drawing shows an extra wire bypassing a lamp. Will that make the lamp brighter? No: the wire provides a path with very small resistance around the lamp. Resistance describes how strongly a component limits current at a given voltage. Such an almost unrestricted path can cause a short circuit."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Dann kann eine große Stromstärke fließen, begrenzt durch Quelle, Leitungen und vorhandene Schutzmaßnahmen. Leitungen und Quelle können sich stark erwärmen. Ein Kurzschluss ist also nicht einfach ein anderer Name für einen offenen Schalter: Beim offenen Schalter fehlt der Weg; beim Kurzschluss ist ein unerwünscht leicht leitender Weg vorhanden. Die Lampe begrenzt ihn nicht mehr wie vorgesehen. Deshalb werden Kurzschlüsse niemals absichtlich hergestellt, auch nicht mit einer kleinen Batterie. Das Bild dient ausschließlich zum Erkennen des Fehlers. Eine passende Strombegrenzung ergänzt die Kontrolle, ersetzt sie aber nicht.",
+            "en": "A large current may then flow, limited by the source, leads and any protective equipment. The leads and source can heat strongly. A short circuit is therefore not another name for an open switch: an open switch removes a path, whereas a short circuit creates an unwanted easy conducting path. The lamp no longer limits that path as intended. Never deliberately create a short circuit, even with a small battery. The picture is only for recognising the fault. Appropriate current limiting supplements the check but does not replace it."
+          }
+        },
+        {
+          "kind": "diagram",
+          "id": "short-circuit",
+          "caption": {
+            "de": "Fehlerbild, nicht nachbauen: Der zusätzliche Draht überbrückt die Lampe und schafft einen Kurzschlussweg.",
+            "en": "Fault diagram, do not build: the extra wire bypasses the lamp and creates a short-circuit path."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Vergleiche das Kurzschlussbild mit einem offenen Kreis. Markiere jeweils den Grund, warum die Lampe nicht wie vorgesehen arbeitet.",
+            "en": "Compare the short-circuit picture with an open circuit. Mark why the lamp fails to operate as intended in each case."
+          }
+        }
+      ]
+    },
+    {
+      "key": "schaltplan",
+      "title": {
+        "de": "Ein Plan zeigt Verbindungen",
+        "en": "A diagram shows connections"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Wie kannst du eine Taschenlampe erklären, ohne sie aufzuschrauben? Ein Schaltplan ersetzt die Gegenstände durch Zeichen. Er zeigt, welche Anschlüsse verbunden sind, nicht wie das Gehäuse aussieht. Eine Linie steht für eine leitende Verbindung. Ein Lampensymbol steht für das Bauteil zwischen seinen zwei Anschlüssen. Ein Schalterzeichen zeigt die Unterbrechungsmöglichkeit.",
+            "en": "How can you explain a torch without opening it? A circuit diagram replaces objects with symbols. It shows which terminals are connected, not what the casing looks like. A line represents a conducting connection. A lamp symbol represents the component between its two terminals. A switch symbol shows where the path can be interrupted."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Im unverzweigten, gleichmäßig arbeitenden Stromkreis ist die Stromstärke vor und hinter der Lampe gleich. Die Lampe verbraucht keine Ladung. Sie wandelt elektrische Energie in Licht und innere Energie um, die ihre Temperatur und die Umgebung beeinflusst. In deinem Plan kannst du zwei Pfeilarten unterscheiden: Der Ladungsweg bildet einen Kreis; Energiepfeile zeigen von der Quelle zur Lampe und weiter zu Licht und Umgebung. Eine Batterie nutzt dabei chemische Energie. Wenn sie erschöpft ist, fehlen nicht sämtliche Elektronen. Sie kann die benötigte Energie nur nicht mehr ausreichend liefern.",
+            "en": "In an unbranched circuit operating steadily, current before and after the lamp is equal. The lamp does not consume charge. It converts electrical energy into light and internal energy, affecting its temperature and surroundings. Your diagram can distinguish two arrow types: the charge path forms a loop; energy arrows lead from the source to the lamp and onward into light and surroundings. A battery supplies chemical energy. When depleted, it has not lost all its electrons. It can simply no longer provide the required energy adequately."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Zeichne einen virtuellen Taschenlampenplan mit zwei unterschiedlich beschrifteten Pfeilarten. Warum darf der Ladungspfeil nicht als Licht aus dem Kreis verschwinden?",
+            "en": "Draw a virtual torch diagram with two differently labelled arrow types. Why must the charge arrow not disappear from the circuit as light?"
+          }
+        },
+        {
+          "kind": "sources",
+          "items": [
+            {
+              "label": {
+                "de": "OpenStax / Rice University: Ohmsches Gesetz",
+                "en": "OpenStax / Rice University: Ohm's law"
+              },
+              "url": "https://openstax.org/books/college-physics-ap-courses/pages/20-2-ohms-law-resistance-and-simple-circuits"
+            },
+            {
+              "label": {
+                "de": "Unfallkasse NRW / Sichere Schule: Elektrik",
+                "en": "Unfallkasse NRW / Safe School: electrical experiments"
+              },
+              "url": "https://www.sichere-schule.de/physik/praktisches-arbeiten/elektrik"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "kind": "cloze",
+      "title": {
+        "de": "1. Lückentext",
+        "en": "1. Fill in the blanks"
+      },
+      "intro": {
+        "de": "Ergänze die Fachwörter aus dem Pfad.",
+        "en": "Complete the terms from this path."
+      },
+      "text": {
+        "de": "Ein vollständiger leitender Weg heißt ___. Die Lampe wird durch einen ___ ein- und ausgeschaltet. Im Metall bewegen sich ___. Die Quelle stellt ___ bereit. Eine fast widerstandslose Abkürzung kann einen ___ verursachen. Ein offener Schalter bildet dagegen eine ___. Die Lampe verbraucht keine ___. Vor dem Einschalten braucht der Aufbau die ___.",
+        "en": "A complete conducting path is a ___. The lamp is controlled by a ___. In metal, ___ move. The source supplies ___. An almost resistance-free bypass can cause a short ___. An open switch instead creates a ___. The lamp does not consume ___. Before switching on, the setup needs teacher ___."
+      }
+    },
+    {
+      "kind": "compare",
+      "title": {
+        "de": "2. Vergleichen und erklären (AB II)",
+        "en": "2. Compare and explain (level II)"
+      },
+      "intro": {
+        "de": "Antworte in drei kurzen Sätzen und begründe.",
+        "en": "Answer in three short sentences and give reasons."
+      },
+      "text": {
+        "de": "Vergleiche Unterbrechung und Kurzschluss im Lampenmodell. Begründe, warum „Lampe dunkel“ allein den Fehler nicht verrät.",
+        "en": "Compare a break and a short circuit in the lamp model. Explain why a dark lamp alone does not identify the fault."
+      }
+    },
+    {
+      "kind": "reflect",
+      "title": {
+        "de": "3. Deine Entscheidung (AB III)",
+        "en": "3. Your decision (level III)"
+      },
+      "intro": {
+        "de": "Entwickle und begründe eine eigene Idee in drei kurzen Sätzen.",
+        "en": "Develop and justify your own idea in three short sentences."
+      },
+      "text": {
+        "de": "Gestalte einen sicheren Papierplan für eine Modell-Taschenlampe. Begründe, an welcher Stelle du die Prüfung vor dem Einschalten ausdrücklich vermerkst.",
+        "en": "Design a safe paper plan for a model torch. Explain where you would explicitly include the check before switching on."
+      }
+    }
+  ]
+}

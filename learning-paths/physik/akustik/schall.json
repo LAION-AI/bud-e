@@ -22,48 +22,27 @@
         {
           "kind": "lead",
           "text": {
-            "de": "Du siehst den Blitz und zählst: einundzwanzig, zweiundzwanzig, dreiundzwanzig - dann kracht es. Diese Lücke ist kein Zufall, sondern eine Messung, die du ohne jedes Gerät durchführen kannst.",
-            "en": "You see the flash and count: one, two, three - then the crash comes. That gap is not a coincidence but a measurement you can take without any instrument."
+            "de": "Warum siehst du den Blitz vor dem Donner? Licht legt ungefähr 300 000 Kilometer pro Sekunde zurück. Für wenige Kilometer ist seine Laufzeit kaum bemerkbar. Schall ist viel langsamer: In Luft bei 20 °C sind es ungefähr 343 Meter pro Sekunde. Die Verzögerung zeigt also hauptsächlich die Schalllaufzeit.",
+            "en": "Why do you see lightning before hearing thunder? Light travels approximately 300,000 kilometres each second. Over a few kilometres, its travel time is barely noticeable. Sound is much slower: around 343 metres per second in air at 20 °C. The delay therefore mainly shows sound's travel time."
           }
         },
         {
           "kind": "paragraph",
           "text": {
-            "de": "Licht ist so schnell, dass es für die paar Kilometer bis zum Gewitter praktisch keine Zeit braucht - rund 300 000 Kilometer schafft es in einer Sekunde. Der Schall dagegen legt in derselben Sekunde nur etwa 343 Meter zurück, gemessen in Luft bei 20 Grad Celsius. Fast eine Million mal langsamer.",
-            "en": "Light is so fast that the few kilometres to a thunderstorm take it practically no time - around 300,000 kilometres in a second. Sound, in that same second, covers only about 343 metres, measured in air at 20 degrees Celsius. Almost a million times slower."
+            "de": "Als grobe Entfernungsregel kannst du die Sekunden durch drei teilen und erhältst Kilometer. Sechs Sekunden entsprechen etwa zwei Kilometern. Das ist keine Sicherheitsregel: Wenn du Donner hörst, suche geeigneten Schutz in einem festen Gebäude oder geschlossenen Fahrzeug mit Metallkarosserie. Warte nicht auf einen bestimmten Sekundenabstand. Nach dem letzten Donner bleibst du mindestens 30 Minuten geschützt. Für diese Aufgabe genügen vorgegebene Zeiten oder eine Aufnahme. Gehe niemals für eine Gewittermessung hinaus.",
+            "en": "As a rough distance rule, divide seconds by three to obtain kilometres. Six seconds correspond to about two kilometres. This is not a safety rule: if you hear thunder, seek shelter in a substantial building or an enclosed metal-bodied vehicle. Do not wait for any particular time gap. Remain sheltered for at least 30 minutes after the last thunder. Supplied times or a recording are enough for this task. Never go outside to measure a thunderstorm."
           }
         },
         {
           "kind": "callout",
-          "tone": "tip",
-          "icon": "🧮",
+          "tone": "try",
           "title": {
-            "de": "Die Faustregel",
-            "en": "The rule of thumb"
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
           },
           "text": {
-            "de": "Sekunden zählen, durch drei teilen - das ist die Entfernung in Kilometern. Drei Sekunden sind also ungefähr ein Kilometer. Genau genommen sind es 343 Meter je Sekunde, also etwas mehr als ein Drittel Kilometer; für ein Gewitter ist die einfache Regel genau genug.",
-            "en": "Count the seconds and divide by three - that is the distance in kilometres. Three seconds is therefore roughly one kilometre. Strictly it is 343 metres per second, a little over a third of a kilometre; for a thunderstorm the simple rule is close enough."
-          }
-        },
-        {
-          "kind": "callout",
-          "tone": "warn",
-          "icon": "⛈️",
-          "title": {
-            "de": "Wann es ernst wird",
-            "en": "When it gets serious"
-          },
-          "text": {
-            "de": "Wenn du Donner hörst, suchst du rechtzeitig geeigneten Schutz: ein festes Gebäude oder ein geschlossenes Fahrzeug mit Metallkarosserie. Warte nicht auf einen bestimmten Sekundenabstand. Die Entfernungsregel ist keine Sicherheitsfreigabe. Nach dem letzten Donner bleibst du entsprechend amtlichen Hinweisen noch geschützt; als verbreitete Vorsichtsregel gelten mindestens 30 Minuten.",
-            "en": "If you hear thunder, seek suitable shelter promptly: a substantial building or an enclosed metal-bodied vehicle. Do not wait for a particular time gap. The distance rule is not a safety clearance. Remain sheltered afterwards according to official guidance; a widely used precaution is at least 30 minutes after the last thunder."
-          }
-        },
-        {
-          "kind": "paragraph",
-          "text": {
-            "de": "An einer bereitgestellten Aufnahme kannst du die Regel prüfen: sechs Sekunden Laufzeit entsprechen ungefähr zwei Kilometern. Eine echte Gewitterbeobachtung erfolgt nur aus geeignetem Schutz; du gehst dafür nicht nach draußen und bleibst nicht wegen einer Messung dort. Ein kleiner Abstand zwischen Blitz und Donner ist ein Warnsignal, keine Einladung, noch genauer hinzusehen.",
-            "en": "Check the rule with a supplied recording: six seconds of travel time corresponds to about two kilometres. Observe an actual storm only from suitable shelter; do not go outside or remain outdoors to measure it. A short gap between lightning and thunder is a warning, not an invitation to look more closely."
+            "de": "Erkläre, warum die Verzögerung nicht bedeutet, dass der Donner erst später entsteht. Welche Ausbreitung braucht länger?",
+            "en": "Explain why the delay does not mean that thunder starts later. Which signal takes longer to travel?"
           }
         }
       ]
@@ -78,121 +57,27 @@
         {
           "kind": "lead",
           "text": {
-            "de": "Es ist keine Luft, die von der Wolke zu dir fliegt. Was ankommt, ist eine Verdichtung, die durch die Luft weitergereicht wird - so wie eine Welle über ein Stadion läuft, ohne dass jemand seinen Platz verlässt.",
-            "en": "It is not air flying from the cloud to you. What arrives is a compression passed along through the air - like a wave running round a stadium without anybody leaving their seat."
+            "de": "Fliegt die Luft vom Lautsprecher bis zu deinem Ohr? Nicht als Luftpaket. Eine schwingende Membran, die bewegliche Fläche des Lautsprechers, erzeugt abwechselnd Verdichtungen und Verdünnungen. Das sind Bereiche mit etwas höherem und niedrigerem Druck. Dieses Muster breitet sich als Schallwelle aus.",
+            "en": "Does air fly from the loudspeaker all the way to your ear? Not as a parcel of air. A vibrating membrane, the speaker's moving surface, creates alternating compressions and rarefactions. These are regions with slightly higher and lower pressure. The pattern travels as a sound wave."
           }
         },
         {
           "kind": "paragraph",
           "text": {
-            "de": "Ein Lautsprecher drückt die Luft vor sich zusammen, zieht sich zurück, drückt wieder. Jedes Luftteilchen stößt sein Nachbarteilchen an und schwingt an seinen Platz zurück. Weitergegeben wird nur der Stoß, nicht das Teilchen. Deshalb braucht Schall auch immer einen Stoff, in dem er sich ausbreiten kann.",
-            "en": "A loudspeaker squeezes the air in front of it, pulls back, squeezes again. Every air particle nudges its neighbour and swings back to its place. Only the nudge is passed on, not the particle. That is also why sound always needs some material to travel through."
+            "de": "Im vereinfachten Modell schwingen kleine Luftbereiche hin und her. Einzelne Gasteilchen besitzen zusätzlich ungeordnete Wärmebewegung; sie sind nicht an feste Plätze gebunden. Mit dem Schall werden Energie und Information weitergegeben, ohne dass die ganze Luftmenge zum Ohr reist. Dafür braucht Schall einen Stoff, auch Medium genannt. Im Vakuum fehlt dieses Medium. In Wasser und Stahl breitet sich Schall anders aus als in Luft: Steifigkeit und Dichte wirken zusammen. „Teilchen liegen näher zusammen“ allein erklärt die Geschwindigkeit nicht. Vergleiche dafür bereitgestellte Daten für Luft und Stahl.",
+            "en": "In a simplified model, small regions of air move back and forth. Individual gas particles also have random thermal motion; they are not tied to fixed positions. Sound transfers energy and information without carrying the entire air mass to your ear. It needs a material, also called a medium. A vacuum lacks this medium. Sound propagates differently through water and steel than through air: stiffness and density act together. “Particles are closer together” alone does not explain speed. Compare supplied data for air and steel."
           }
-        },
-        {
-          "kind": "callout",
-          "tone": "fact",
-          "icon": "🌌",
-          "title": {
-            "de": "Im Weltall hört dich niemand",
-            "en": "In space nobody hears you"
-          },
-          "text": {
-            "de": "Der Satz aus dem Filmplakat stimmt tatsächlich. Wo fast keine Teilchen sind, kann auch niemand einen Stoß weitergeben. Explosionen im Weltraum wären lautlos - was Filme regelmäßig ignorieren, weil Stille im Kino schlecht wirkt.",
-            "en": "The line from the film poster is actually right. Where there are almost no particles, nobody can pass a nudge along. Explosions in space would be silent - which films routinely ignore, because silence works badly in a cinema."
-          }
-        },
-        {
-          "kind": "table",
-          "highlightFirst": true,
-          "caption": {
-            "de": "Beispielwerte: Ausbreitung hängt unter anderem von Steifigkeit, Dichte, Temperatur und Wellenart ab, nicht nur vom Teilchenabstand.",
-            "en": "Example values: propagation depends on stiffness, density, temperature and wave type, not particle spacing alone."
-          },
-          "head": [
-            {
-              "de": "Stoff",
-              "en": "Material"
-            },
-            {
-              "de": "Geschwindigkeit",
-              "en": "Speed"
-            },
-            {
-              "de": "Im Vergleich zu Luft",
-              "en": "Compared with air"
-            }
-          ],
-          "rows": [
-            [
-              {
-                "de": "Luft (20 °C)",
-                "en": "air (20 °C)"
-              },
-              {
-                "de": "343 m/s",
-                "en": "343 m/s"
-              },
-              {
-                "de": "-",
-                "en": "-"
-              }
-            ],
-            [
-              {
-                "de": "Wasser",
-                "en": "water"
-              },
-              {
-                "de": "1 480 m/s",
-                "en": "1,480 m/s"
-              },
-              {
-                "de": "gut 4-mal so schnell",
-                "en": "a good 4 times faster"
-              }
-            ],
-            [
-              {
-                "de": "Holz",
-                "en": "wood"
-              },
-              {
-                "de": "etwa 3 300 m/s",
-                "en": "about 3,300 m/s"
-              },
-              {
-                "de": "rund 10-mal",
-                "en": "around 10 times"
-              }
-            ],
-            [
-              {
-                "de": "Stahl",
-                "en": "steel"
-              },
-              {
-                "de": "5 900 m/s",
-                "en": "5,900 m/s"
-              },
-              {
-                "de": "rund 17-mal",
-                "en": "around 17 times"
-              }
-            ]
-          ]
         },
         {
           "kind": "callout",
           "tone": "try",
-          "icon": "👂",
           "title": {
-            "de": "Sicher vergleichen: vorgegebene Sensordaten",
-            "en": "Compare safely: supplied sensor data"
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
           },
           "text": {
-            "de": "Vergleiche bereitgestellte Sensordaten für Luft und einen festen Körper. Bei derselben Strecke kann ein Signal im Festkörper früher ankommen; das hängt von Steifigkeit und Dichte sowie der betrachteten Wellenart ab. Bei einem kurzen Tisch ist der Zeitunterschied meist nicht als zwei getrennte Klopfgeräusche erkennbar. Probiere solche Vergleiche niemals an Gleisen, Straßen oder mit lauten Schlägen direkt am Ohr.",
-            "en": "Compare supplied sensor data for air and a solid. Over the same distance, a signal may arrive earlier through the solid, depending on stiffness, density and wave type. Across a short table, the delay is usually not heard as two separate taps. Never test such comparisons on railway tracks, roads or with loud impacts close to an ear."
+            "de": "Zeichne einen Pfeil für die Ausbreitung und kleine Gegenpfeile für die Schwingung. Warum zeigen sie nicht dieselbe Bewegung?",
+            "en": "Draw an arrow for propagation and small opposing arrows for vibration. Why do these not show the same movement?"
           }
         }
       ]
@@ -207,63 +92,27 @@
         {
           "kind": "lead",
           "text": {
-            "de": "Wenn man weiß, wie schnell Schall ist, kann man aus einer Zeit eine Entfernung machen. Genau das tun Fledermäuse, Schiffe und Ärzte - und es ist dieselbe Rechnung wie beim Gewitter, nur rückwärts.",
-            "en": "Once you know how fast sound is, you can turn a time into a distance. That is exactly what bats, ships and doctors do - and it is the same sum as with the thunderstorm, just backwards."
-          }
-        },
-        {
-          "kind": "steps",
-          "items": [
-            {
-              "title": {
-                "de": "Fledermäuse",
-                "en": "Bats"
-              },
-              "text": {
-                "de": "Sie rufen und hören auf das Echo. Aus der Verzögerung ergibt sich die Entfernung, aus der Veränderung des Tons die Bewegung der Beute. Sie sehen mit den Ohren, und zwar genau genug, um eine Mücke im Dunkeln zu fangen.",
-                "en": "They call and listen for the echo. The delay gives the distance, the change in pitch gives the movement of the prey. They see with their ears, accurately enough to catch a mosquito in the dark."
-              }
-            },
-            {
-              "title": {
-                "de": "Schiffe",
-                "en": "Ships"
-              },
-              "text": {
-                "de": "Ein Echolot schickt einen Impuls nach unten und misst, wann er zurückkommt. Weil Schall im Wasser 1 480 Meter je Sekunde schafft, bedeutet eine Zehntelsekunde rund 74 Meter Wassertiefe - hin und zurück gerechnet.",
-                "en": "An echo sounder sends a pulse downwards and measures when it returns. Since sound manages 1,480 metres per second in water, a tenth of a second means about 74 metres of depth - counting there and back."
-              }
-            },
-            {
-              "title": {
-                "de": "Ultraschall beim Arzt",
-                "en": "Ultrasound at the doctor's"
-              },
-              "text": {
-                "de": "Medizinischer Ultraschall nutzt Schall oberhalb des üblichen Hörbereichs. Aus vielen reflektierten Signalen entsteht ein Bild. Er verwendet keine ionisierende Röntgenstrahlung, ist aber trotzdem eine fachlich zu planende medizinische Anwendung und kein Anlass für eigene Untersuchungen. Ob und wie er eingesetzt wird, entscheiden qualifizierte Fachpersonen.",
-                "en": "Medical ultrasound uses sound above the usual hearing range. Many reflected signals form an image. It does not use ionising X-rays, but remains a professionally planned medical procedure, not an invitation to perform your own examinations. Qualified professionals decide whether and how it should be used."
-              }
-            }
-          ]
-        },
-        {
-          "kind": "callout",
-          "tone": "note",
-          "icon": "🌡️",
-          "title": {
-            "de": "Warum die 343 nicht immer stimmen",
-            "en": "Why the 343 is not always right"
-          },
-          "text": {
-            "de": "Die Zahl gilt für 20 Grad. Bei null Grad sind es nur etwa 331 Meter je Sekunde, bei 30 Grad rund 349. Warme Luft leitet Schall schneller, weil sich die Teilchen ohnehin schon schneller bewegen. Für die Gewitterregel spielt das keine Rolle - für ein Echolot sehr wohl.",
-            "en": "The figure holds for 20 degrees. At zero it is only about 331 metres per second, at 30 degrees around 349. Warm air carries sound faster because the particles are already moving faster. For the thunderstorm rule this makes no difference - for an echo sounder it certainly does."
+            "de": "Wie erkennt eine Fledermaus ein Hindernis im Dunkeln? Sie sendet Rufe aus und empfängt zurückgeworfenen Schall, ein Echo. Aus der Laufzeit gewinnt sie Hinweise auf die Entfernung. Dabei reist der Schall hin und zurück. Das unterscheidet ein Echo von der einfachen Strecke zwischen Gewitter und dir.",
+            "en": "How does a bat detect an obstacle in darkness? It sends calls and receives reflected sound, an echo. Travel time provides information about distance. Sound travels out and back, unlike the one-way journey from a thunderstorm to you."
           }
         },
         {
           "kind": "paragraph",
           "text": {
-            "de": "Fledermäuse leben davon: Sie rufen im Ultraschall – über 20 Kilohertz, unhörbar für dich – und hören das Echo. Aus der Laufzeit bauen sie ein Bild der Nacht: Motte dort, Wand da. Ärzte machen dasselbe mit Ultraschallbildern, Schiffe mit Echolot. Wer Echos liest, sieht mit Ohren.",
-            "en": "Bats live on it: they call in ultrasound – above 20 kilohertz, inaudible to you – hearing the echo. From travel time they build a picture of the night: moth there, wall here. Doctors do the same with ultrasound images, ships with echo sounders. Whoever reads echoes sees with ears."
+            "de": "Auch ein Echolot auf einem Schiff nutzt Hin- und Rückweg. Im Wasser liegt die Schallgeschwindigkeit ungefähr bei 1480 m/s; sie hängt unter anderem von Temperatur, Salzgehalt und Druck ab. Die 343 m/s für Luft darfst du nicht übernehmen. Medizinischer Ultraschall nutzt Schall oberhalb des üblichen Hörbereichs, ungefähr über 20 Kilohertz. Ein Kilohertz bedeutet tausend Schwingungen pro Sekunde. Aus vielen Echos entsteht ein Bild. Ultraschall arbeitet mit mechanischen Wellen, nicht mit Röntgenstrahlung.",
+            "en": "A ship's echo sounder also uses an outward and return journey. Sound speed in water is approximately 1480 m/s and depends on temperature, salinity and pressure, among other factors. You cannot substitute the 343 m/s value for air. Medical ultrasound uses sound above the usual hearing range, approximately above 20 kilohertz. A kilohertz means a thousand oscillations each second. Many echoes are combined into an image. Ultrasound uses mechanical waves, not X-ray radiation."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Erkläre, warum dieselbe Laufzeit in Luft und Wasser verschiedene Entfernungen bedeuten kann. Warum muss beim Echo außerdem der Rückweg mitgezählt werden?",
+            "en": "Explain why the same travel time in air and water can indicate different distances. Why must the return journey also be included for an echo?"
           }
         }
       ]
@@ -278,15 +127,15 @@
         {
           "kind": "lead",
           "text": {
-            "de": "Eine schwingende Lautsprechermembran erzeugt zeitliche Druckänderungen in der Luft. Wie oft sich eine Schwingung pro Sekunde wiederholt, beschreibt die Frequenz in Hertz. Sie bestimmt wesentlich die wahrgenommene Tonhöhe. Die Stärke der Druckschwankung hängt dagegen mit der Amplitude zusammen und beeinflusst die Lautstärkewahrnehmung. Ein leiser hoher Ton und ein lauter tiefer Ton sind deshalb ohne Widerspruch möglich.",
-            "en": "A vibrating loudspeaker cone creates pressure changes in air over time. Frequency in hertz describes how many complete oscillations repeat each second and strongly determines perceived pitch. The size of pressure changes relates to amplitude and influences loudness. A quiet high-pitched sound and a loud low-pitched sound are therefore perfectly possible."
+            "de": "Kann ein hoher Ton leise sein? Eine schwingende Lautsprechermembran erzeugt zeitliche Druckänderungen in der Luft. Wie oft sich eine Schwingung pro Sekunde wiederholt, beschreibt die Frequenz in Hertz. Sie bestimmt wesentlich die wahrgenommene Tonhöhe. Die Stärke der Druckschwankung hängt dagegen mit der Amplitude zusammen und beeinflusst die Lautstärkewahrnehmung. Ein leiser hoher Ton und ein lauter tiefer Ton sind deshalb ohne Widerspruch möglich.",
+            "en": "Can a high-pitched tone be quiet? A vibrating loudspeaker cone creates pressure changes in air over time. Frequency in hertz describes how many complete oscillations repeat each second and strongly determines perceived pitch. The size of pressure changes relates to amplitude and influences loudness. A quiet high-pitched sound and a loud low-pitched sound are therefore perfectly possible."
           }
         },
         {
           "kind": "paragraph",
           "text": {
-            "de": "Eine Mikrofonkurve zeigt Messsignal über der Zeit. Engere Wiederholungen bedeuten höhere Frequenz, größere Ausschläge größere Amplitude. Prüfe aber zuerst, ob die Zeit- und Signalskalen gleich sind. Zwei automatisch skalierte Kurven können ähnlich aussehen, obwohl die zugrunde liegenden Signale verschieden sind. Ein Smartphone ist zudem kein automatisch geeichtes Schallmessgerät. Für die Grundidee reicht eine bereitgestellte Kurve oder eine Simulation mit leiser beziehungsweise ausgeschalteter Tonausgabe. Du sollst weder die eigene Hörgrenze ausprobieren noch Kopfhörer absichtlich lauter stellen. Unterschiedliches Hören ist eine menschliche Vielfalt, keine Rangliste für den Klassenraum.",
-            "en": "A microphone graph shows a measured signal against time. More closely spaced repetitions mean higher frequency; larger peaks mean greater amplitude. First check that time and signal scales match, however. Automatically scaled graphs can look alike while representing different signals. A smartphone is also not automatically a calibrated sound meter. Supplied graphs or a simulation with quiet or muted audio are sufficient for the basic idea. Do not test your hearing limits or deliberately turn headphones up. Differences in hearing are human variation, not a ranking exercise for a classroom. The aim is to distinguish quantities in the model, not compare personal health information."
+            "de": "Eine Mikrofonkurve zeigt Messsignal über der Zeit. Engere Wiederholungen bedeuten höhere Frequenz, größere Ausschläge größere Amplitude. Prüfe aber zuerst, ob die Zeit- und Signalskalen gleich sind. Zwei automatisch skalierte Kurven können ähnlich aussehen, obwohl die zugrunde liegenden Signale verschieden sind. Für die Grundidee reicht eine bereitgestellte Kurve oder eine Simulation mit leiser beziehungsweise ausgeschalteter Tonausgabe.",
+            "en": "A microphone graph shows a measured signal against time. More closely spaced repetitions mean higher frequency; larger peaks mean greater amplitude. First check that time and signal scales match, however. Automatically scaled graphs can look alike while representing different signals. Supplied graphs or a simulation with quiet or muted audio are sufficient for the basic idea."
           }
         },
         {
@@ -297,8 +146,8 @@
             "en": "Pause and think"
           },
           "text": {
-            "de": "Vergleiche zwei gleich skalierte Kurven: eine mit größeren Ausschlägen, die andere mit engeren Wiederholungen. Welche Größe verändert sich jeweils? Zwei gleich hohe Ausschläge können bei verschiedener Zeitskala sehr unterschiedliche Frequenzen darstellen. Die Kurvenform allein ist deshalb keine sichere Aussage über den Ton. Beschrifte zunächst beide Achsen und vergleiche einen gleich langen Zeitabschnitt. So erkennst du, ob wirklich mehr Schwingungen stattfinden oder ob nur die Darstellung gedehnt wurde. Für diesen Vergleich kann die Tonausgabe vollständig ausgeschaltet bleiben.",
-            "en": "Compare two graphs with equal scales: one has larger peaks, the other more closely spaced repetitions. Which quantity changes in each? Equal peaks can represent very different frequencies if time scales differ. Shape alone therefore does not identify the tone. Label both axes and compare equal durations to see whether there are genuinely more oscillations or merely a stretched display. Audio can remain completely muted for this comparison."
+            "de": "Vergleiche zwei gleich skalierte Kurven: eine mit größeren Ausschlägen, die andere mit engeren Wiederholungen. Welche Größe verändert sich jeweils?",
+            "en": "Compare two graphs with equal scales: one has larger peaks, the other more closely spaced repetitions. Which quantity changes in each?"
           }
         }
       ]
@@ -313,15 +162,15 @@
         {
           "kind": "lead",
           "text": {
-            "de": "Schall kann erwünschte Information sein und zugleich andere Menschen stören. Für eine Belastung zählen nicht nur einzelne Spitzen, sondern auch Dauer, Abstand und Erholung. Eine Dezibelangabe verwendet eine logarithmische Skala; doppelte Zahl bedeutet nicht doppelte empfundene Lautstärke. Aus einer Handy-App allein lässt sich deshalb keine verlässliche persönliche Sicherheitsfreigabe ableiten.",
-            "en": "Sound can provide useful information and still disturb other people. Exposure depends not only on peaks but also on duration, distance and recovery. Decibels use a logarithmic scale; doubling the number does not double perceived loudness. A phone application alone therefore cannot provide a reliable personal safety clearance."
+            "de": "Wie erreicht eine Ansage alle, ohne immer lauter zu werden? Schall kann erwünschte Information sein und zugleich andere Menschen stören. Für eine Belastung zählen nicht nur einzelne Spitzen, sondern auch Dauer, Abstand und Erholung. Eine Dezibelangabe verwendet eine logarithmische Skala; doppelte Zahl bedeutet nicht doppelte empfundene Lautstärke.",
+            "en": "How can an announcement reach everyone without growing louder? Sound can provide useful information and still disturb other people. Exposure depends not only on peaks but also on duration, distance and recovery. Decibels use a logarithmic scale; doubling the number does not double perceived loudness."
           }
         },
         {
           "kind": "paragraph",
           "text": {
-            "de": "Ein sinnvoller Klassenraum berücksichtigt Nachhall und Verständlichkeit. Geeignete absorbierende Materialien können Reflexionen verringern; sichtbare Hinweise ergänzen gesprochene Ansagen. Ein Pausensignal sollte nicht unnötig laut sein und trotzdem alle erreichen, etwa durch zusätzliche visuelle Information. Die konkrete Anlage muss fachgerecht geplant werden, einschließlich Brandschutz und Barrierefreiheit. Für deine Idee brauchst du keine persönlichen Hörtests oder lauten Versuche. Du kannst einen Raumplan zeichnen, laute und ruhige Nutzungen trennen und einen Messbedarf benennen. So verbindet sich die Schallphysik mit Rücksichtnahme: Eine gute Umgebung hilft nicht nur denen, die am lautesten sprechen, sondern auch denen, die konzentriert arbeiten oder Informationen auf anderem Weg brauchen.",
-            "en": "A useful classroom design considers reverberation and speech clarity. Suitable absorbing materials can reduce reflections, while visible messages supplement spoken announcements. A break signal should not be unnecessarily loud but should still reach everyone, perhaps with additional visual information. Real systems need professional planning, including fire safety and accessibility. Your idea requires no personal hearing tests or loud experiments. Draw a room plan, separate noisy and quiet uses and identify a measurement that would help. This connects sound physics with consideration for others: a good environment supports not only the loudest speakers but also people concentrating or receiving information in different ways."
+            "de": "Ein sinnvoller Klassenraum berücksichtigt Nachhall und Verständlichkeit. Geeignete absorbierende Materialien können Reflexionen verringern; sichtbare Hinweise ergänzen gesprochene Ansagen. Ein Pausensignal sollte nicht unnötig laut sein und trotzdem alle erreichen, etwa durch zusätzliche visuelle Information. Du kannst einen Raumplan zeichnen, laute und ruhige Nutzungen trennen und einen Messbedarf benennen. So verbindet sich die Schallphysik mit Rücksichtnahme: Eine gute Umgebung hilft nicht nur denen, die am lautesten sprechen, sondern auch denen, die konzentriert arbeiten oder Informationen auf anderem Weg brauchen.",
+            "en": "A useful classroom design considers reverberation and speech clarity. Suitable absorbing materials can reduce reflections, while visible messages supplement spoken announcements. A break signal should not be unnecessarily loud but should still reach everyone, perhaps with additional visual information. Draw a room plan, separate noisy and quiet uses and identify a measurement that would help. This connects sound physics with consideration for others: a good environment supports not only the loudest speakers but also people concentrating or receiving information in different ways."
           }
         },
         {
@@ -332,8 +181,8 @@
             "en": "Pause and think"
           },
           "text": {
-            "de": "Entwirf ein verständliches Schulsignal, das nicht allein auf hohe Lautstärke setzt und Menschen mit unterschiedlichem Hören einbezieht. Eine sichtbare Pausenanzeige macht ein Signal zugänglicher, ohne den Schallpegel erhöhen zu müssen. Geeignete Raumgestaltung kann zugleich die Verständlichkeit einer normalen Stimme verbessern. Beide Maßnahmen ergänzen sich, adressieren aber unterschiedliche Ursachen. Begründe daher getrennt, wie Reflexionen verändert werden und wie zusätzliche Information Menschen erreicht. Eine einzige Lautstärkeziffer kann diese soziale und räumliche Aufgabe nicht vollständig beschreiben.",
-            "en": "Design a clear school signal that does not depend only on high volume and includes people with different hearing abilities. A visible break indicator improves access without raising sound level. Room design can also improve ordinary speech clarity. These measures complement each other but address different causes. Explain separately how reflections change and how extra information reaches people. One loudness figure cannot fully describe this social and spatial task."
+            "de": "Entwirf ein verständliches Schulsignal, das nicht allein auf hohe Lautstärke setzt und Menschen mit unterschiedlichem Hören einbezieht.",
+            "en": "Design a clear school signal that does not depend only on high volume and includes people with different hearing abilities."
           }
         },
         {
@@ -341,38 +190,24 @@
           "items": [
             {
               "label": {
-                "de": "LEIFIphysik: Schallgeschwindigkeit",
-                "en": "LEIFIphysik: speed of sound"
-              },
-              "url": "https://www.leifiphysik.de/akustik/schallausbreitung"
-            },
-            {
-              "label": {
-                "de": "Deutscher Wetterdienst: Gewitter",
-                "en": "Deutscher Wetterdienst: thunderstorms"
-              },
-              "url": "https://www.dwd.de"
-            },
-            {
-              "label": {
-                "de": "Physikalisch-Technische Bundesanstalt",
-                "en": "Physikalisch-Technische Bundesanstalt"
-              },
-              "url": "https://www.ptb.de"
-            },
-            {
-              "label": {
-                "de": "Hamburg: Physik – fachlicher Hintergrund",
-                "en": "Hamburg: physics background"
+                "de": "Hamburg: Bildungsplan Physik (2024)",
+                "en": "Hamburg: physics curriculum (2024)"
               },
               "url": "https://www.hamburg.de/resource/blob/798534/4cf0047ad61effacd1ff7e6ad819fa41/physik-data.pdf"
             },
             {
               "label": {
-                "de": "Hamburg: Physik – weitere fachliche Grundlagen",
-                "en": "Hamburg: further physics background"
+                "de": "OpenStax/Rice University: Schallgeschwindigkeit und Wellen",
+                "en": "OpenStax/Rice University: sound speed and waves"
               },
-              "url": "https://www.hamburg.de/resource/blob/798426/ba414a0ace36d17b7813a855db625c42/physik-data.pdf"
+              "url": "https://openstax.org/books/physics/pages/14-1-speed-of-sound-frequency-and-wavelength"
+            },
+            {
+              "label": {
+                "de": "NOAA: Verhalten bei Gewitter",
+                "en": "NOAA: lightning safety"
+              },
+              "url": "https://www.weather.gov/safety/lightning-tips"
             }
           ]
         }
@@ -406,8 +241,8 @@
         "en": "Answer in three or four short sentences. Use what you have read and explain your comparison."
       },
       "text": {
-        "de": "Vorgegebene Sensordaten zeigen: Schall durchläuft 1700 m Stahl früher als 1700 m Luft. Erkläre den Unterschied mit Materialeigenschaften wie Steifigkeit und Dichte, nicht nur Teilchenabstand. Warum entspricht eine Echo-Laufzeit dem Hin- und Rückweg? Niemals an Gleisen ausprobieren.",
-        "en": "Supplied sensor data show sound travelling 1700 m through steel sooner than through air. Explain the difference using properties such as stiffness and density, not particle spacing alone. Why does an echo time include an outward and return journey? Never test this on railway tracks."
+        "de": "In bereitgestellten Daten kommt Schall durch Stahl früher an als über dieselbe Strecke durch Luft. Warum reicht „dichter bedeutet schneller“ als Erklärung nicht? Erkläre außerdem, weshalb ein Echo bei der Entfernungsauswertung anders behandelt wird als ein direktes Signal.",
+        "en": "Supplied data show sound arriving sooner through steel than through the same distance in air. Why is “denser means faster” insufficient? Also explain why distance calculations treat an echo differently from a direct signal."
       }
     },
     {
@@ -421,8 +256,8 @@
         "en": "Develop your own idea in three or four short sentences. Support it with physics; several answers are possible."
       },
       "text": {
-        "de": "Entwirf eine verständlichere Schallumgebung oder ein zugängliches Schulsignal. Begründe eine akustische Maßnahme und ergänze einen sichtbaren Informationsweg. Keine lauten Versuche oder persönlichen Hörtests.",
-        "en": "Design a clearer sound environment or accessible school signal. Explain one acoustic measure and add a visible information route. No loud experiments or personal hearing tests."
+        "de": "Entwirf eine verständlichere Schallumgebung oder ein zugängliches Schulsignal. Begründe eine akustische Maßnahme und ergänze einen sichtbaren Informationsweg.",
+        "en": "Design a clearer sound environment or accessible school signal. Explain one acoustic measure and add a visible information route."
       }
     }
   ]

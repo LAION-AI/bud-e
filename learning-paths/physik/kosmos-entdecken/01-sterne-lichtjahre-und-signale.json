@@ -1,0 +1,293 @@
+{
+  "key": "sterne-lichtjahre-und-signale",
+  "level": "sek1",
+  "title": {
+    "de": "Wie weit reicht ein Hallo ins Weltall?",
+    "en": "How far can a hello travel into space?"
+  },
+  "summary": {
+    "de": "Ordne Sterne und Galaxien ein und entdecke, warum Lichtjahre auch Gespräche verändern.",
+    "en": "Make sense of stars and galaxies, and discover why light-years change conversations."
+  },
+  "icon": "🌌",
+  "accent": "violet",
+  "minutes": 16,
+  "screens": [
+    {
+      "key": "adresse",
+      "title": {
+        "de": "Unsere Adresse zwischen den Sternen",
+        "en": "Our address among the stars"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Sind alle hellen Punkte am Nachthimmel Sterne? Nein: Auch Planeten, Satelliten oder Flugzeuge können auffallen. Ein Stern ist eine riesige heiße Gaskugel, die selbst Licht aussendet. Unsere Sonne ist ein Stern. Planeten wie die Erde umkreisen einen Stern; im sichtbaren Licht sehen wir sie hauptsächlich durch reflektiertes Sternlicht. Ein Mond umkreist einen Planeten oder einen anderen kleinen Himmelskörper.",
+            "en": "Are all bright points in the night sky stars? No: planets, satellites and aircraft can also catch your eye. A star is an enormous hot ball of gas that emits its own light. Our Sun is a star. Planets such as Earth orbit a star; in visible light we mainly see them by reflected starlight. A moon orbits a planet or another smaller celestial body."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Zum Sonnensystem gehören die Sonne und die durch ihre Schwerkraft gebundenen Begleiter. Schwerkraft ist die gegenseitige Anziehung von Körpern mit Masse. Unser Sonnensystem liegt wiederum in der Milchstraße, einer Galaxie. Eine Galaxie umfasst sehr viele Sterne sowie Gas, Staub und weitere Materie. Sie ist nicht einfach ein besonders großes Sonnensystem. Die Sterne am Himmel stehen außerdem in verschiedenen Entfernungen; ein Sternbild ist kein flaches Muster im Weltraum.",
+            "en": "The Solar System consists of the Sun and objects held by its gravity. Gravity is the mutual attraction between bodies with mass. Our Solar System is part of the Milky Way, a galaxy. A galaxy contains enormous numbers of stars, along with gas, dust and other matter. It is not simply a very large solar system. Stars also lie at different distances; a constellation is not a flat pattern in space."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Zeichne drei ineinanderliegende Kreise für Erde, Sonnensystem und Milchstraße. Was gehört wohin? Erkläre außerdem, warum der Mond kein Stern ist.",
+            "en": "Draw three nested circles for Earth, the Solar System and the Milky Way. Which belongs where? Also explain why the Moon is not a star."
+          }
+        }
+      ]
+    },
+    {
+      "key": "milchstrasse",
+      "title": {
+        "de": "Eine Galaxie lässt sich nicht einfach abzählen",
+        "en": "A galaxy is not easy to count"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Warum sieht die Milchstraße wie ein helles Band aus? Wir schauen aus ihrem Inneren entlang ihrer sternreichen Scheibe. Unsere Sonne liegt in dieser Scheibe, abseits des Zentrums, aber nicht am äußersten Rand. In einer dunklen Umgebung erscheint das Licht vieler einzelner Sterne zusammen als schwaches Band. Stadtlicht kann es überstrahlen. Eine Aufnahme der ganzen Milchstraße von außen ist deshalb keine gewöhnliche Fotografie von unserem Standort.",
+            "en": "Why does the Milky Way look like a bright band? We look from inside it along its star-rich disc. Our Sun lies within this disc, away from the centre but not at the outermost edge. In dark surroundings, light from many stars combines into a faint band. City lights can overwhelm it. A complete outside view of the Milky Way cannot therefore be an ordinary photograph taken from our location."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Die Milchstraße enthält schätzungsweise mindestens rund hundert Milliarden Sterne. Das ist eine Größenordnung, keine vollständige Zählung: Schwache Sterne und verdeckender Staub erschweren Messungen. Für einen Vergleich: Hundert Milliarden Sekunden entsprechen ungefähr 3170 Jahren. Selbst jede Sekunde nur einen Stern zu zählen wäre also eine riesige Aufgabe. Forschende nutzen ausgewählte Messungen und Modelle, um auf die Gesamtzahl zu schließen. Eine Schätzung kann wissenschaftlich begründet sein, ohne eine exakte Zahl zu liefern.",
+            "en": "The Milky Way is estimated to contain at least roughly one hundred billion stars. This gives a scale, not a complete count: faint stars and obscuring dust complicate measurements. For comparison, one hundred billion seconds is about 3170 years. Even counting one star each second would therefore be a huge task. Researchers use selected observations and models to estimate the total. An estimate can be scientifically justified without providing an exact number."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "In einem Beitrag steht eine genaue Sternenzahl für die Milchstraße. Warum würdest du nachfragen, wie sie ermittelt wurde?",
+            "en": "A post gives an exact number of stars in the Milky Way. Why would you ask how that number was obtained?"
+          }
+        }
+      ]
+    },
+    {
+      "key": "lichtjahr",
+      "title": {
+        "de": "Wie weit reist Licht in einem Jahr?",
+        "en": "How far does light travel in a year?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Wie kann ein Teleskop in die Vergangenheit schauen? Licht braucht Zeit für seinen Weg. Im Vakuum, also im nahezu leeren Raum, legt es rund 300 000 Kilometer pro Sekunde zurück. Ein Lichtjahr ist die Strecke, die Licht in einem Jahr im Vakuum zurücklegt: ungefähr 9,46 Billionen Kilometer. Das Wort enthält zwar „Jahr“, bezeichnet aber eine Entfernung, keine Zeitspanne.",
+            "en": "How can a telescope look into the past? Light takes time to travel. In a vacuum, essentially empty space, it travels about 300,000 kilometres each second. A light-year is the distance light travels through a vacuum in one year: approximately 9.46 trillion kilometres. Although the name contains “year”, it describes a distance, not a duration."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Proxima Centauri ist mit ungefähr 4,24 Lichtjahren die nächste Nachbarsonne unserer Sonne. Ihr Licht zeigt sie uns so, wie sie vor gut vier Jahren war. Eine bessere Kamera macht dieses Licht nicht schneller. Für entferntere Sterne sehen wir entsprechend ältere Zustände. Das bedeutet nicht, dass alle beobachteten Sterne inzwischen verschwunden sind. Es bedeutet nur, dass ihre neueren Informationen noch unterwegs sind. Raumsonden reisen viel langsamer als Licht; dieselbe Entfernung ist für sie eine ganz andere Reiseaufgabe.",
+            "en": "At about 4.24 light-years, Proxima Centauri is the Sun's nearest neighbouring star. Its light shows it as it was a little over four years ago. A better camera cannot make this light faster. More distant stars show correspondingly older states. This does not mean that all observed stars have disappeared by now. It only means their newer information is still travelling. Spacecraft move much slower than light, making the same distance a very different journey."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Erkläre jemandem, weshalb „vier Lichtjahre entfernt“ und „vier Jahre alt“ nicht dasselbe bedeuten.",
+            "en": "Explain why “four light-years away” and “four years old” do not mean the same thing."
+          }
+        }
+      ]
+    },
+    {
+      "key": "nachricht",
+      "title": {
+        "de": "Ein Gespräch braucht Hinweg und Rückweg",
+        "en": "A conversation needs an outward and return journey"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Wäre ein Videoanruf bei einer fernen Raumstation sofort möglich? Funkwellen sind wie sichtbares Licht elektromagnetische Wellen. Im Vakuum reisen beide mit Lichtgeschwindigkeit. Ein stärkerer Sender kann den Empfang erleichtern, aber keine Nachricht schneller machen. Schon ohne technische Verzögerung bleibt die Laufzeit: die Zeit, die ein Signal für den Weg benötigt.",
+            "en": "Could you make an instant video call to a distant space station? Radio waves, like visible light, are electromagnetic waves. Both travel at light speed in a vacuum. A stronger transmitter can improve reception but cannot make a message travel faster. Even without technical delays, travel time remains: the time a signal needs to cross the distance."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Denke dir eine Station vier Lichtjahre entfernt. Deine Frage erreicht sie erst nach vier Jahren. Selbst eine sofort abgeschickte Antwort braucht weitere vier Jahre zurück. Insgesamt wartest du mindestens acht Jahre. Das ist ein Gedankenmodell, keine Behauptung, dort gäbe es eine Station. Bei echten Missionen kommen Bearbeitung und ungünstige Empfangsbedingungen hinzu. Deshalb müssen entfernte Raumsonden manche Entscheidungen selbst ausführen. Lichtgeschwindigkeit begrenzt den Austausch, macht aber nicht grundsätzlich jede Kommunikation unmöglich.",
+            "en": "Imagine a station four light-years away. Your question reaches it after four years. Even an immediately transmitted reply takes another four years to return. You therefore wait at least eight years altogether. This is a thought experiment, not a claim that such a station exists. Real missions add processing delays and unfavourable reception conditions. Distant spacecraft must therefore execute some decisions independently. Light speed limits communication but does not make all communication fundamentally impossible."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Entwirf eine Nachricht, die ohne schnelle Rückfrage verständlich wäre. Welche Angaben müssten unbedingt mitgeschickt werden?",
+            "en": "Design a message that would make sense without a quick follow-up question. What information must it include?"
+          }
+        }
+      ]
+    },
+    {
+      "key": "leben",
+      "title": {
+        "de": "Viele Welten sind noch kein Lebensnachweis",
+        "en": "Many worlds do not prove life"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Bedeutet ein neu entdeckter Planet, dass dort jemand wohnt? Nein. Ein Planet außerhalb unseres Sonnensystems heißt Exoplanet. Sein Nachweis sagt zunächst nichts darüber, ob dort Leben existiert. Leben jenseits der Erde ist bislang nicht bestätigt. Auch die Zahl der Galaxien im beobachtbaren Universum ist eine unsichere Schätzung. „Beobachtbar“ meint den Bereich, aus dem uns Licht seit Beginn des Universums erreichen konnte, nicht zwingend das gesamte Universum.",
+            "en": "Does discovering a planet mean somebody lives there? No. A planet outside our Solar System is called an exoplanet. Detecting it does not establish that life exists there. Life beyond Earth has not been confirmed. The number of galaxies in the observable universe is also an uncertain estimate. “Observable” means the region from which light could have reached us since the universe began, not necessarily the entire universe."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "SETI bezeichnet die Suche nach Hinweisen auf außerirdische technische Intelligenz. Für ein Funksignal müssen unter anderem Blickrichtung, Signalstärke, beobachteter Frequenzbereich und Zeitpunkt passen. Frequenz beschreibt, wie oft eine Welle pro Sekunde schwingt. Ein auffälliges Signal muss außerdem von natürlichen Quellen und irdischen Störungen unterschieden werden. Kein Fund beweist deshalb nicht, dass es nirgends Leben gibt. Umgekehrt ist ein unerklärtes Signal noch kein Nachweis. Gute Forschung trennt Beobachtung, mögliche Erklärung und gesicherte Schlussfolgerung.",
+            "en": "SETI means searching for evidence of extraterrestrial technological intelligence. Detecting a radio signal depends on direction, signal strength, observed frequency range and timing, among other factors. Frequency describes how often a wave oscillates each second. A promising signal must also be distinguished from natural sources and interference from Earth. Finding nothing does not prove there is no life anywhere. Conversely, an unexplained signal is not proof either. Good research separates observation, possible explanation and established conclusion."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Formuliere eine faire Überschrift zu einem unbestätigten Signal. Nenne dazu zwei Prüfungen, die vor einer großen Behauptung nötig wären.",
+            "en": "Write a fair headline about an unconfirmed signal. Name two checks needed before making a major claim."
+          }
+        },
+        {
+          "kind": "sources",
+          "items": [
+            {
+              "label": {
+                "de": "NASA: Sonnensystem",
+                "en": "NASA: Solar System"
+              },
+              "url": "https://science.nasa.gov/solar-system/solar-system-facts/"
+            },
+            {
+              "label": {
+                "de": "NASA: Milchstraße und Universum",
+                "en": "NASA: Milky Way and universe"
+              },
+              "url": "https://science.nasa.gov/exoplanets/what-is-the-universe/"
+            },
+            {
+              "label": {
+                "de": "IAU: Proxima Centauri",
+                "en": "IAU: Proxima Centauri"
+              },
+              "url": "https://astro4edu.org/resources/glossary/term/265/"
+            },
+            {
+              "label": {
+                "de": "NASA: Suche nach Leben",
+                "en": "NASA: search for life"
+              },
+              "url": "https://science.nasa.gov/exoplanets/search-for-life/"
+            },
+            {
+              "label": {
+                "de": "SETI Institute: Fragen zur Signalsuche",
+                "en": "SETI Institute: signal-search questions"
+              },
+              "url": "https://www.seti.org/about/faq"
+            },
+            {
+              "label": {
+                "de": "NASA: Was ist ein Lichtjahr?",
+                "en": "NASA: What is a light-year?"
+              },
+              "url": "https://science.nasa.gov/exoplanets/what-is-a-light-year/"
+            },
+            {
+              "label": {
+                "de": "NASA: Warum Galaxienzahlen geschätzt werden",
+                "en": "NASA: why galaxy counts are estimates"
+              },
+              "url": "https://science.nasa.gov/missions/hubble/hubble-reveals-observable-universe-contains-10-times-more-galaxies-than-previously-thought/"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "kind": "cloze",
+      "title": {
+        "de": "1. Lückentext",
+        "en": "1. Fill in the blanks"
+      },
+      "intro": {
+        "de": "Ergänze Fachwörter aus dem Pfad.",
+        "en": "Complete the missing terms from the path."
+      },
+      "text": {
+        "de": "Unsere Sonne ist ein ___. Die Erde gehört zum ___. Unsere Heimatgalaxie heißt ___. Viele ihrer Sterne liegen in einer ___. Die gegenseitige Anziehung von Massen heißt ___. Die Lichtstrecke eines Jahres heißt ___. Ein Funksignal benötigt eine ___. Ein Gespräch mit einer fernen Station braucht Hinweg und ___. Ein Planet außerhalb unseres Sonnensystems heißt ___. Für eine Behauptung über außerirdisches Leben braucht man einen ___.",
+        "en": "Our Sun is a ___. Earth belongs to the ___. Our home galaxy is the ___. Many of its stars lie in a ___. Mutual attraction between masses is called ___. The distance light travels in one year is a ___. A radio signal needs ___. A conversation with a distant station requires an outward and a return ___. A planet outside our Solar System is an ___. A claim about extraterrestrial life requires ___."
+      }
+    },
+    {
+      "kind": "compare",
+      "title": {
+        "de": "2. Vergleichen und erklären (AB II)",
+        "en": "2. Compare and explain (level II)"
+      },
+      "intro": {
+        "de": "Begründe deine Antwort in drei bis vier Sätzen.",
+        "en": "Give reasons in three or four sentences."
+      },
+      "text": {
+        "de": "Vergleiche ein Foto eines fernen Sterns mit einer Frage an eine gleich weit entfernte gedachte Station samt Antwort. Warum entstehen unterschiedliche Wartezeiten? Begründe, warum stärkere Sender diese Grenze nicht aufheben.",
+        "en": "Compare receiving a photograph of a distant star with sending a question to an equally distant imaginary station and receiving a reply. Why do the waiting times differ? Explain why stronger transmitters cannot remove this limit."
+      }
+    },
+    {
+      "kind": "reflect",
+      "title": {
+        "de": "3. Deine Alltagsidee (AB III)",
+        "en": "3. Your everyday idea (level III)"
+      },
+      "intro": {
+        "de": "Begründe deine Antwort in drei bis vier Sätzen.",
+        "en": "Give reasons in three or four sentences."
+      },
+      "text": {
+        "de": "Gestalte Regeln für einen Schul-Nachrichtenkanal über das Weltall. Wie würdest du faszinierende Entdeckungen darstellen und trotzdem zwischen Messung, Schätzung und Vermutung unterscheiden? Begründe an einem Beispiel aus dem Pfad.",
+        "en": "Design rules for a school news channel about space. How would you make discoveries fascinating while distinguishing measurements, estimates and speculation? Explain using an example from this path."
+      }
+    }
+  ]
+}

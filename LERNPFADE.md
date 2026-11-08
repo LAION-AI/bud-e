@@ -264,6 +264,31 @@ enthält den Befehl oder die Ausgabe als Text, bei Bedarf mit Zeilenumbrüchen.
 }
 ```
 
+### `diagram` — geprüftes Schaubild
+
+Lokale, zweisprachige SVG-Schaubilder erscheinen direkt im Lernpfad und im
+druckbaren Arbeitsblatt. Sie laden keine externen Bilder oder Tracker.
+Kein freier HTML-/SVG-Code in der JSON-Datei; nur geprüfte Kennungen aus
+`LEARNING_DIAGRAM_IDS` in `utils/learningDiagrams.ts` sind erlaubt.
+
+```json
+{
+  "kind": "diagram",
+  "id": "ammeter-voltmeter",
+  "caption": {
+    "de": "A liegt im Stromweg, V parallel zur Lampe. Nur ein Kleinspannungsmodell.",
+    "en": "A is in the current path, V is across the lamp. A low-voltage model only."
+  }
+}
+```
+
+Kennungen: `atom`, `circuit`, `short-circuit`, `ammeter-voltmeter`,
+`series-parallel`, `two-way-switch`, `induction`, `shadow`, `reflection`,
+`refraction`, `motion-graphs`, `energy-chain`. Eine verständliche Bildunterschrift
+in beiden Sprachen ist Pflicht. Physik-Sek-I-Pfade verwenden vier bis fünf
+kompakte Leseseiten mit Alltagsfrage und Denkauftrag, meist etwa 110–180 Wörter
+pro Sprache und Seite. Das historische 200-Wörter-Minimum gilt hier nicht.
+
 ### `heading` — Zwischenüberschrift
 
 ```json

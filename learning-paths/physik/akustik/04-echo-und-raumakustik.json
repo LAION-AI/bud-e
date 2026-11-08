@@ -36,8 +36,8 @@
         {
           "kind": "paragraph",
           "text": {
-            "de": "Ein fehlendes deutliches Echo beweist nicht, dass keine Reflexion stattfindet. Die zurückkehrenden Signale können zu früh, zu schwach oder zu stark überlagert ankommen, um einzeln erkannt zu werden. Der Raum verändert trotzdem den Klang. Deine Position zählt ebenfalls: Zwei Menschen können im selben Raum unterschiedliche Mischungen aus direktem und reflektiertem Schall empfangen. Wir untersuchen solche Wege mit Zeichnungen oder vorhandenen Aufnahmen. Ein lauter Ruf, ein Knall oder ein Experiment an gefährlichen Orten ist dafür weder nötig noch sinnvoll.",
-            "en": "Not hearing a distinct echo does not prove there are no reflections. Returning signals may arrive too early, too weakly or too mixed together to be heard separately. The room still changes the sound. Your position matters too: two people in the same room can receive different mixtures of direct and reflected sound. Investigate these paths using drawings or existing recordings. Loud calls, bangs or experiments in dangerous places are unnecessary."
+            "de": "Auch ohne deutliches Echo kann Schall reflektiert werden: Rückwürfe kommen zu früh, zu schwach oder überlagert an. Verwende Zeichnungen oder Aufnahmen statt lauter Rufe. Die Position von Quelle und Ohr beeinflusst das Ergebnis.",
+            "en": "Sound can be reflected without a clear echo: reflections may arrive too early, too weakly or overlapping. Use drawings or recordings instead of loud calls. Source and ear positions affect the result."
           }
         },
         {
@@ -49,8 +49,8 @@
             "en": "Pause and think"
           },
           "text": {
-            "de": "Zeichne zwei Schallwege vom Mund einer Person zum Ohr einer anderen: einen direkten und einen über eine Wand. Welcher kommt später? Begründe ohne Rechnung und erkläre, warum ein fehlendes hörbares Echo Reflexion nicht ausschließt.",
-            "en": "Draw two sound paths between one person's mouth and another person's ear: one direct and one via a wall. Which arrives later? Explain without calculating, and say why not hearing an echo does not rule out reflection."
+            "de": "Zeichne zwei Schallwege vom Mund einer Person zum Ohr einer anderen: einen direkten und einen über eine Wand. Welcher kommt später?",
+            "en": "Draw two sound paths between one person's mouth and another person's ear: one direct and one via a wall. Which arrives later?"
           }
         }
       ]
@@ -79,8 +79,8 @@
         {
           "kind": "paragraph",
           "text": {
-            "de": "Die Nachhallzeit beschreibt ein vereinbartes Maß des Abklingens. Sie ist keine Uhr dafür, wann absolut jedes Geräusch verschwunden ist. Außerdem hängt das Abklingen von der Frequenz ab. Tiefe und hohe Klanganteile können sich unterschiedlich verhalten. Menschen, Möbel, Vorhänge und geeignete Absorber verändern den Raum, weil sie Schallenergie aufnehmen oder verteilen. Das erklärt, warum eine möblierte Wohnung anders klingt als ein leerer Raum. Eine Aufnahme allein verrät aber nicht alle Raumdaten: Mikrofon, Standort und Aufnahmeverarbeitung beeinflussen das Ergebnis ebenfalls.",
-            "en": "Reverberation time is a standardised measure of decay, not a clock indicating when absolutely every sound has disappeared. Decay also depends on frequency: low and high components can behave differently. People, furniture, curtains and suitable absorbers change a room by absorbing or scattering sound energy. This helps explain why a furnished home sounds different from an empty room. A recording alone does not reveal all room properties: the microphone, its position and recording processing affect the result too."
+            "de": "Die Nachhallzeit beschreibt ein vereinbartes Maß des Abklingens, nicht das Verschwinden jedes Geräuschs. Sie hängt auch von der Frequenz ab. Möbel und Absorber, also schallaufnehmende Materialien, verändern den Verlauf. Mikrofon und Standort beeinflussen Aufnahmen ebenfalls.",
+            "en": "Reverberation time measures an agreed amount of decay, not the disappearance of every sound. It also depends on frequency. Furniture and absorbers, materials that take up sound energy, change the decay. Microphone and position affect recordings too."
           }
         },
         {
@@ -92,8 +92,8 @@
             "en": "Pause and think"
           },
           "text": {
-            "de": "Ein Musikraum und ein Raum für ruhige Gespräche sollen umgestaltet werden. Warum könnten dieselben Maßnahmen unterschiedlich bewertet werden? Nenne für beide ein Ziel und erkläre, welche Rolle das Überlagern aufeinanderfolgender Laute dabei spielt.",
-            "en": "A music room and a room for quiet conversation are being redesigned. Why might the same measures be judged differently? Name a goal for each, and explain how overlapping successive sounds affects the choice."
+            "de": "Ein Musikraum und ein Raum für ruhige Gespräche sollen umgestaltet werden. Warum könnten dieselben Maßnahmen unterschiedlich bewertet werden?",
+            "en": "A music room and a room for quiet conversation are being redesigned. Why might the same measures be judged differently?"
           }
         }
       ]
@@ -122,8 +122,8 @@
         {
           "kind": "paragraph",
           "text": {
-            "de": "Passive Abschirmung durch Ohrpolster ist eine andere Wirkung als aktive Interferenz. Beide können zusammenarbeiten. Ein Kopfhörer mit Geräuschunterdrückung ist trotzdem nicht automatisch ein geprüfter Gehörschutz für gefährlichen Lärm. Auch Umgebungssignale können wichtig sein, etwa Warnungen im Verkehr. Wir betrachten hier das Prinzip, nicht die Eignung eines bestimmten Produkts. Ein Gedankenbild mit zwei gezeichneten Druckkurven genügt: Treffen gleichartige Ausschläge zusammen, verstärken sie sich; treffen entgegengesetzte zusammen, können sie sich verringern. Die genaue Wirkung muss immer am Ort des Empfängers beurteilt werden.",
-            "en": "Passive blocking by ear cushions is different from active interference; both may work together. Noise-cancelling headphones are not automatically certified protection against hazardous noise. Environmental signals can also matter, including traffic warnings. We consider the principle, not a particular product's suitability. Two drawn pressure curves are enough for a thought experiment: matching variations reinforce one another, whereas opposite variations can reduce one another. The effect must always be assessed at the receiver's location."
+            "de": "Ohrpolster schirmen außerdem passiv ab; das ist keine aktive Interferenz. Geräuschunterdrückung ersetzt keinen geprüften Gehörschutz bei gefährlichem Lärm. Fürs Verstehen reichen gezeichnete Druckkurven: Gegenläufige Ausschläge können sich am Empfänger verringern, nicht überall im Raum.",
+            "en": "Ear cushions also provide passive blocking, which is not active interference. Noise cancellation does not replace certified protection in hazardous noise. Drawn pressure curves suffice: opposite fluctuations can reduce each other at the receiver, not everywhere in the room."
           }
         },
         {
@@ -135,8 +135,8 @@
             "en": "Pause and think"
           },
           "text": {
-            "de": "Jemand sagt: „Gegenschall saugt die gesamte Schallenergie aus dem Raum.“ Verbessere diese Aussage. Verwende Überlagerung, Ort und Phase. Erkläre anschließend, warum die Wirkung nicht für alle Geräusche und Positionen gleich sein muss.",
-            "en": "Someone says, “Anti-noise sucks all sound energy out of the room.” Improve the statement using superposition, location and phase. Then explain why the effect need not be the same for all sounds and positions."
+            "de": "Jemand sagt: „Gegenschall saugt die gesamte Schallenergie aus dem Raum.“ Verbessere diese Aussage.",
+            "en": "Someone says, “Anti-noise sucks all sound energy out of the room.” Improve the statement using superposition, location and phase."
           }
         }
       ]
@@ -151,15 +151,15 @@
         {
           "kind": "lead",
           "text": {
-            "de": "Ein Raum kann Sprache verschlucken oder lange nachhallen lassen. Harte Flächen reflektieren Schall stark, während geeignete weiche oder poröse Materialien einen Teil der Schallenergie aufnehmen und in innere Energie umwandeln. Absorption ist nicht dasselbe wie vollständige Schalldämmung nach außen. Auch Materialdicke, Frequenz und Anordnung spielen eine Rolle.",
-            "en": "A room can make speech unclear or let sound reverberate for a long time. Hard surfaces strongly reflect sound, while suitable soft or porous materials absorb part of its energy and convert it to internal energy. Absorption is not the same as completely insulating sound from the outside. Material thickness, frequency and arrangement matter too."
+            "de": "Wie könnte dein Lieblingsraum verständlicher klingen? Ein Raum kann Sprache verschlucken oder lange nachhallen lassen. Harte Flächen reflektieren Schall stark, während geeignete weiche oder poröse Materialien einen Teil der Schallenergie aufnehmen und in innere Energie umwandeln. Absorption ist nicht dasselbe wie vollständige Schalldämmung nach außen. Auch Materialdicke, Frequenz und Anordnung spielen eine Rolle.",
+            "en": "How could your favourite room make speech clearer? A room can make speech unclear or let sound reverberate for a long time. Hard surfaces strongly reflect sound, while suitable soft or porous materials absorb part of its energy and convert it to internal energy. Absorption is not the same as completely insulating sound from the outside. Material thickness, frequency and arrangement matter too."
           }
         },
         {
           "kind": "paragraph",
           "text": {
-            "de": "Für einen Klassenraum könntest du auf Papier Maßnahmen gegen störenden Nachhall planen: große freie Reflexionsflächen verringern, Arbeitsbereiche passend anordnen und zugelassene absorbierende Elemente nutzen. Die konkrete Umsetzung muss Brandschutz, Reinigung und Barrierefreiheit berücksichtigen. Ein Sprachsignal sollte außerdem nicht nur akustisch erreichbar sein. Sichtbare Informationen können Menschen helfen, die unterschiedlich hören oder gerade Kopfhörer tragen. Dein Entwurf darf physikalische Wirkung und soziale Ziele gemeinsam benennen. Du brauchst keine persönlichen Hörtests und keine Messung mit lauten Signalen. Eine begründete Skizze kann bereits zeigen, wo Reflexion, Dämpfung und Verständlichkeit zusammenhängen und welche Fachprüfung vor einer echten Veränderung noch nötig wäre.",
-            "en": "On paper, plan ways to reduce unwanted reverberation in a classroom: reduce large bare reflecting areas, arrange work zones thoughtfully and use approved absorbing elements. Real implementation must consider fire safety, cleaning and accessibility. Information should also not depend entirely on hearing. Visible signals can help people with different hearing abilities or those currently wearing headphones. Your design can explicitly connect physical effects with social goals. You do not need personal hearing tests or loud measurement signals. A reasoned sketch can show how reflection, damping and intelligibility connect, and which professional checks would still be necessary before making real changes."
+            "de": "Für einen Klassenraum könntest du auf Papier Maßnahmen gegen störenden Nachhall planen: große freie Reflexionsflächen verringern, Arbeitsbereiche passend anordnen und schallabsorbierende Elemente nutzen. Ein Sprachsignal sollte außerdem nicht nur akustisch erreichbar sein. Sichtbare Informationen können Menschen helfen, die unterschiedlich hören oder gerade Kopfhörer tragen. Markiere in deiner Skizze, wo Schall zurückgeworfen wird und wo ein Material ihn aufnimmt.",
+            "en": "On paper, plan ways to reduce unwanted reverberation in a classroom: reduce large bare reflecting areas, arrange work zones thoughtfully and use sound-absorbing elements. Information should also not depend entirely on hearing. Visible signals can help people with different hearing abilities or those currently wearing headphones. Mark where sound is reflected and where a material absorbs it in your drawing."
           }
         },
         {
@@ -170,8 +170,8 @@
             "en": "Pause and think"
           },
           "text": {
-            "de": "Entwirf eine Raumidee, die Sprachverständlichkeit verbessert und wichtige Informationen zusätzlich sichtbar macht. Ein schallabsorbierendes Element soll Energie aus störenden Reflexionen aufnehmen. Eine Wand gegen Schallübertragung nach außen erfüllt eine andere Aufgabe. Beide dürfen deshalb nicht allein nach dem Wort „Schallschutz“ gleichgesetzt werden. Beschrifte in deinem Raumplan gewünschte Sprachwege und unerwünschte Reflexionswege getrennt. Dann wird sichtbar, warum gute Verständlichkeit nicht einfach durch immer größere Lautsprecherleistung entsteht.",
-            "en": "Design a room improvement that makes speech clearer and also presents important information visually. An absorber takes energy from unwanted reflections; a wall limiting transmission outside serves a different purpose. They cannot be treated as identical merely because both concern sound protection. Label desired speech paths and unwanted reflection paths separately. This shows why clearer communication does not simply come from increasing loudspeaker power."
+            "de": "Entwirf eine Raumidee, die Sprachverständlichkeit verbessert und wichtige Informationen zusätzlich sichtbar macht.",
+            "en": "Design a room improvement that makes speech clearer and also presents important information visually."
           }
         },
         {
@@ -179,29 +179,29 @@
           "items": [
             {
               "label": {
-                "de": "PhET: Wellen sicher in einer Simulation erkunden",
-                "en": "PhET: explore waves safely in a simulation"
+                "de": "Hamburg: Bildungsplan Physik (2024)",
+                "en": "Hamburg: physics curriculum (2024)"
               },
-              "url": "https://phet.colorado.edu/de/simulations/waves-intro"
+              "url": "https://www.hamburg.de/resource/blob/798534/4cf0047ad61effacd1ff7e6ad819fa41/physik-data.pdf"
             },
             {
               "label": {
-                "de": "Landesamt für Umwelt: Raumakustik",
-                "en": "State environmental agency: room acoustics"
+                "de": "OpenStax/Rice University: Schallgeschwindigkeit und Wellen",
+                "en": "OpenStax/Rice University: sound speed and waves"
+              },
+              "url": "https://openstax.org/books/physics/pages/14-1-speed-of-sound-frequency-and-wavelength"
+            },
+            {
+              "label": {
+                "de": "Landesamt für Umwelt Rheinland-Pfalz: Raumakustik",
+                "en": "Rhineland-Palatinate Environment Agency: room acoustics"
               },
               "url": "https://lfu.rlp.de/bevoelkerung/laerm/raumakustik"
             },
             {
               "label": {
-                "de": "IFA: Raumakustik und Planung",
-                "en": "IFA: room acoustics and planning"
-              },
-              "url": "https://dguv.de/ifa/;/praxishilfen/praxishilfen-laerm/laermmessung-und-laermminderung/ifa-raumakustikrechner/index.jsp"
-            },
-            {
-              "label": {
-                "de": "Deutsche Bundesstiftung Umwelt: lokal wirksamer Gegenschall",
-                "en": "German Federal Environmental Foundation: local active noise control"
+                "de": "DBU: lokal wirksamer Gegenschall",
+                "en": "DBU: local active noise control"
               },
               "url": "https://www.dbu.de/projektdatenbank/24483-01/"
             }

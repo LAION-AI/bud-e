@@ -29,8 +29,8 @@
         {
           "kind": "paragraph",
           "text": {
-            "de": "Aus „Diese Fahrradreifen rollen besser“ wird eine prüfbare Frage: Wie weit rollt derselbe unbeladene Modellwagen auf zwei Unterlagen nach demselben Start? Du brauchst eine messbare Größe und eine Vermutung, die auch scheitern könnte. „Besser“ allein sagt nicht, ob du Reichweite, Sicherheit oder Preis meinst. Solche Ziele müssen zuerst getrennt werden. Für das Rollbeispiel genügt eine Simulation oder ein kleines ungefährliches Tischmodell mit Auffangbegrenzung. Versuche im Straßenverkehr oder mit fahrenden Fahrrädern gehören nicht dazu.",
-            "en": "“These bicycle tyres roll better” can become a testable question: how far does the same unloaded model cart roll on two surfaces after an identical start? You need a measurable quantity and a prediction that could turn out to be wrong. “Better” alone does not tell us whether you mean range, safety or price. Those goals must be separated first. For this rolling example, a simulation or a small, safe table model with a stopping barrier is sufficient. Tests in traffic or on moving bicycles are not part of the investigation."
+            "de": "Aus „Diese Fahrradreifen rollen besser“ wird eine prüfbare Frage: Wie weit rollt derselbe unbeladene Modellwagen auf zwei Unterlagen nach demselben Start? Du brauchst eine messbare Größe und eine Vermutung, die auch scheitern könnte. „Besser“ allein sagt nicht, ob du Reichweite, Sicherheit oder Preis meinst. Solche Ziele müssen zuerst getrennt werden. Für das Rollbeispiel genügt eine Simulation oder ein kleines ungefährliches Tischmodell mit Auffangbegrenzung.",
+            "en": "“These bicycle tyres roll better” can become a testable question: how far does the same unloaded model cart roll on two surfaces after an identical start? You need a measurable quantity and a prediction that could turn out to be wrong. “Better” alone does not tell us whether you mean range, safety or price. Those goals must be separated first. For this rolling example, a simulation or a small, safe table model with a stopping barrier is sufficient."
           }
         },
         {
@@ -41,8 +41,8 @@
             "en": "Pause and think"
           },
           "text": {
-            "de": "Welche Angabe fehlt der Behauptung, ein Reifen sei einfach besser als ein anderer? Bei dem Tischbeispiel wäre ein Unterschied von vier Millimetern mit einem groben Zollstock womöglich nicht sicher aufzulösen. Ein anderer Messpunkt an einer abgerundeten Tischkante könnte ebenfalls abweichende Werte erzeugen. Das Ergebnis „120 cm“ ist deshalb erst zusammen mit Messstelle und Verfahren aussagekräftig. Genau solche Angaben unterscheiden eine nachprüfbare Messung von einer bloßen Zahl auf einem Bildschirm.",
-            "en": "What information is missing from the claim that one tyre is simply better than another? In the table example, a four-millimetre difference might not be resolvable with a coarse ruler. Choosing a different point on a rounded table edge could also change the result. “120 cm” becomes informative only when the measurement location and method are specified. These details distinguish a checkable measurement from a number merely displayed on a screen."
+            "de": "Welche Angabe fehlt der Behauptung, ein Reifen sei einfach besser als ein anderer?",
+            "en": "What information is missing from the claim that one tyre is simply better than another?"
           }
         }
       ]
@@ -57,15 +57,15 @@
         {
           "kind": "lead",
           "text": {
-            "de": "„Der Weg beträgt 12“ ist unvollständig. Zwölf Meter sind etwas anderes als zwölf Zentimeter. Eine physikalische Größe besteht aus Zahlenwert und Einheit, zum Beispiel s = 12 m. Das Formelzeichen bezeichnet die Größe, das Einheitenzeichen ihre Maßeinheit. Bei Zeit verwenden wir hier t und Sekunden, bei Masse m und Kilogramm. Dass m einmal ein Formelzeichen und einmal die Einheit Meter sein kann, erkennst du am Zusammenhang.",
-            "en": "“The distance is 12” is incomplete. Twelve metres is not the same as twelve centimetres. A physical quantity includes a numerical value and a unit, for example s = 12 m. The quantity symbol names what we measure; the unit symbol identifies its measurement unit. Here we use t and seconds for time, and m and kilograms for mass. The context tells you whether m is a symbol for mass or the unit metre."
+            "de": "Was fehlt einer Angabe wie „Der Weg beträgt 12“? „Der Weg beträgt 12“ ist unvollständig. Zwölf Meter sind etwas anderes als zwölf Zentimeter. Eine physikalische Größe besteht aus Zahlenwert und Einheit, zum Beispiel s = 12 m. Das Formelzeichen bezeichnet die Größe, das Einheitenzeichen ihre Maßeinheit. Bei Zeit verwenden wir hier t und Sekunden, bei Masse m und Kilogramm. Dass m einmal ein Formelzeichen und einmal die Einheit Meter sein kann, erkennst du am Zusammenhang.",
+            "en": "What is missing from a statement like “the distance is 12”? “The distance is 12” is incomplete. Twelve metres is not the same as twelve centimetres. A physical quantity includes a numerical value and a unit, for example s = 12 m. The quantity symbol names what we measure; the unit symbol identifies its measurement unit. Here we use t and seconds for time, and m and kilograms for mass. The context tells you whether m is a symbol for mass or the unit metre."
           }
         },
         {
           "kind": "paragraph",
           "text": {
-            "de": "Einheiten lassen sich umrechnen: 1 m sind 100 cm, 1 kg sind 1000 g und 1 min sind 60 s. Beim Vergleichen müssen die Einheiten zusammenpassen. Eine Strecke von 1,2 m ist genauso lang wie 120 cm. Ein Messgerät muss außerdem zur Aufgabe passen: Für eine Tischlänge ist ein Maßband sinnvoll, für eine Haarbreite nicht. Die kleinste angezeigte Stelle garantiert noch keine entsprechend hohe Genauigkeit. Auch ein digitales Gerät kann systematisch falsch anzeigen, etwa wenn sein Nullpunkt nicht stimmt.",
-            "en": "Units can be converted: 1 m equals 100 cm, 1 kg equals 1000 g and 1 minute equals 60 seconds. Units must match when you compare measurements. A distance of 1.2 m is exactly the same as 120 cm. The instrument must suit the task as well: a tape measure is useful for a table, but not for the width of a hair. The smallest displayed digit does not guarantee an equally accurate measurement. Even a digital instrument can have a systematic error, for instance if its zero point is incorrect."
+            "de": "Einheiten helfen beim Vergleichen: 1 m sind 100 cm, 1 kg sind 1000 g. Eine Waage zeigt gewöhnlich Masse in Kilogramm an; die Gewichtskraft ist dagegen eine Kraft und wird in Newton gemessen. Sie hängt auch vom Ort ab, etwa Erde oder Mond. Wähle ein passendes Gerät: Ein Maßband eignet sich für den Tisch, nicht für ein Haar. Auflösung heißt kleinster unterscheidbarer Anzeigeschritt. Sie ist nicht dasselbe wie Genauigkeit: Eine digitale Waage kann feine Schritte anzeigen und trotzdem wegen eines falschen Nullpunkts alle Werte verschieben.",
+            "en": "Units help comparisons: 1 m is 100 cm and 1 kg is 1000 g. Scales normally display mass in kilograms; weight, however, is a force measured in newtons. It also depends on location, such as Earth or the Moon. Choose a suitable instrument: a tape measure suits a table, not a hair. Resolution means the smallest distinguishable display step. It is not the same as accuracy: digital scales can display tiny steps yet shift every result because their zero point is wrong."
           }
         },
         {
@@ -76,8 +76,8 @@
             "en": "Pause and think"
           },
           "text": {
-            "de": "Wie würdest du auf einer Skizze zeigen, dass 120 cm und 1,2 m dieselbe Tischlänge beschreiben? Für einen Sportvergleich kann dieselbe Strecke als 100 m oder 0,1 km notiert werden. Die Bewegung ändert sich dadurch nicht. Schwieriger wird es, wenn eine Person Sekunden und eine andere Minuten verwendet, ohne das anzugeben. Eine gemeinsame Einheit im Tabellenkopf verhindert genau diesen Fehler. Ein digitales Display macht die fehlende Beschriftung nicht weniger wichtig als ein handschriftliches Protokoll.",
-            "en": "How would your sketch show that 120 cm and 1.2 m describe the same table length? For a sporting comparison, the same distance can be recorded as 100 m or 0.1 km; the motion does not change. Problems arise when one person uses seconds and another minutes without saying so. A shared unit in the table heading prevents this mistake. A digital display makes correct labels no less important than they are in a handwritten record."
+            "de": "Wie würdest du auf einer Skizze zeigen, dass 120 cm und 1,2 m dieselbe Tischlänge beschreiben?",
+            "en": "How would your sketch show that 120 cm and 1.2 m describe the same table length?"
           }
         }
       ]
@@ -92,8 +92,8 @@
         {
           "kind": "lead",
           "text": {
-            "de": "Drei Zeitmessungen ergeben 4,8 s, 5,0 s und 5,2 s. Der Mittelwert beträgt (4,8 + 5,0 + 5,2) / 3 = 5,0 s. Die Streuung zeigt, dass das Verfahren nicht beliebig genau ist. Eine ehrliche Zusammenfassung nennt deshalb neben dem Mittelwert auch die einzelnen Werte oder ihre Spannweite. Viele Nachkommastellen würden hier nur Genauigkeit vortäuschen.",
-            "en": "Three time measurements give 4.8 s, 5.0 s and 5.2 s. Their mean is (4.8 + 5.0 + 5.2) / 3 = 5.0 s. Their spread shows that the method is not infinitely precise. An honest summary therefore includes not just the mean but the individual results or their range. Adding many decimal places would only create an illusion of accuracy."
+            "de": "Warum zeigt die Stoppuhr nicht jedes Mal dasselbe? Drei Zeitmessungen ergeben 4,8 s, 5,0 s und 5,2 s. Der Mittelwert beträgt (4,8 + 5,0 + 5,2) / 3 = 5,0 s. Die Streuung zeigt, dass das Verfahren nicht beliebig genau ist. Eine ehrliche Zusammenfassung nennt deshalb neben dem Mittelwert auch die einzelnen Werte oder ihre Spannweite. Viele Nachkommastellen würden hier nur Genauigkeit vortäuschen.",
+            "en": "Why does a stopwatch not show exactly the same result every time? Three time measurements give 4.8 s, 5.0 s and 5.2 s. Their mean is (4.8 + 5.0 + 5.2) / 3 = 5.0 s. Their spread shows that the method is not infinitely precise. An honest summary therefore includes not just the mean but the individual results or their range. Adding many decimal places would only create an illusion of accuracy."
           }
         },
         {
@@ -111,8 +111,8 @@
             "en": "Pause and think"
           },
           "text": {
-            "de": "Welche Aussage ist ehrlicher: „exakt 5,000 s“ oder „Mittelwert 5,0 s, Werte zwischen 4,8 und 5,2 s“? Stell dir vor, alle drei Stoppzeiten stammen von derselben Uhr, die zu langsam läuft. Ein schöner Mittelwert würde diesen Fehler nicht aufdecken. Die Kontrolle mit einer zweiten geeigneten Zeitquelle prüft etwas anderes als die bloße Wiederholung. Vergleiche deshalb nicht nur Zahlen innerhalb einer Messreihe, sondern auch die Frage, ob das gesamte Verfahren einen gemeinsamen Fehler haben könnte.",
-            "en": "Which statement is more honest: “exactly 5.000 s” or “mean 5.0 s, readings from 4.8 to 5.2 s”? Imagine all three times came from the same slow-running clock. A neat average would not reveal that fault. Checking against another suitable time source tests something different from repetition. Compare not only the numbers within one series but also whether the entire method could share a common error. That distinction explains why more readings are not automatically better evidence."
+            "de": "Welche Aussage ist ehrlicher: „exakt 5,000 s“ oder „Mittelwert 5,0 s, Werte zwischen 4,8 und 5,2 s“?",
+            "en": "Which statement is more honest: “exactly 5.000 s” or “mean 5.0 s, readings from 4.8 to 5.2 s”?"
           }
         }
       ]
@@ -127,15 +127,15 @@
         {
           "kind": "lead",
           "text": {
-            "de": "Du willst wissen, ob eine längere Pendelschnur die Schwingungsdauer verändert. Wenn du gleichzeitig die Länge, die Masse und die Auslenkung änderst, weißt du hinterher nicht, wodurch ein Unterschied entstand. Ein fairer Vergleich verändert gezielt einen Einflussfaktor und hält andere wichtige Bedingungen möglichst gleich. In einer Simulation lässt sich das besonders leicht kontrollieren.",
-            "en": "You want to know whether a longer pendulum string changes its period. If you change length, mass and release angle all at once, you cannot tell which change caused a difference. A fair comparison deliberately varies one factor while keeping other important conditions as similar as possible. A simulation makes these controls particularly easy to manage."
+            "de": "Wie vergleichst du zwei schwingende Pendel fair? Du willst wissen, ob eine längere Pendelschnur die Schwingungsdauer verändert. Wenn du gleichzeitig die Länge, die Masse und die Auslenkung änderst, weißt du hinterher nicht, wodurch ein Unterschied entstand. Ein fairer Vergleich verändert gezielt einen Einflussfaktor und hält andere wichtige Bedingungen möglichst gleich. In einer Simulation lässt sich das besonders leicht kontrollieren.",
+            "en": "How can you compare two swinging pendulums fairly? You want to know whether a longer pendulum string changes its period. If you change length, mass and release angle all at once, you cannot tell which change caused a difference. A fair comparison deliberately varies one factor while keeping other important conditions as similar as possible. A simulation makes these controls particularly easy to manage."
           }
         },
         {
           "kind": "paragraph",
           "text": {
-            "de": "Auch die Messregel muss feststehen: Eine vollständige Schwingung führt vom Startpunkt über die andere Seite zurück zum gleichen Bewegungszustand. Die Zeit für zehn Schwingungen geteilt durch zehn ist oft verlässlicher als eine einzelne Stoppung. Eine Vermutung wird dadurch gestützt oder widerlegt, aber nicht für alle denkbaren Bedingungen endgültig bewiesen. Beobachte nur sichere Modelle: kleine Auslenkungen, keine schweren schwingenden Gegenstände über Menschen und keine eigenmächtigen Aufbauten. Vor jedem Schulversuch werden Gefährdungen, Schutzmaßnahmen und Abbruchregeln mit der Lehrkraft geklärt. Sicherheit ist keine lästige Ergänzung, sondern Teil einer guten Versuchsplanung.",
-            "en": "The measurement rule must be clear too: one complete oscillation returns from the starting point, through the other side, to the same state of motion. Timing ten oscillations and dividing by ten is often more reliable than timing only one. Such evidence can support or challenge a prediction, but it cannot prove it for every possible situation forever. Observe safe models only: small displacements, no heavy swinging objects above people and no improvised setups. Before any school experiment, hazards, protective measures and stopping rules are agreed with the teacher. Safety is part of good experimental planning, not an annoying extra."
+            "de": "Auch die Messregel muss feststehen: Eine vollständige Schwingung führt vom Startpunkt über die andere Seite zurück zum gleichen Bewegungszustand. Die Zeit für zehn Schwingungen geteilt durch zehn ist oft verlässlicher als eine einzelne Stoppung. Eine Vermutung wird dadurch gestützt oder widerlegt, aber nicht für alle denkbaren Bedingungen endgültig bewiesen.",
+            "en": "The measurement rule must be clear too: one complete oscillation returns from the starting point, through the other side, to the same state of motion. Timing ten oscillations and dividing by ten is often more reliable than timing only one. Such evidence can support or challenge a prediction, but it cannot prove it for every possible situation forever."
           }
         },
         {
@@ -146,8 +146,8 @@
             "en": "Pause and think"
           },
           "text": {
-            "de": "Warum wäre ein Vergleich zweier Pendel unfair, wenn sowohl Schnurlänge als auch Auslenkung deutlich verschieden sind? Ein Pendelvergleich kann an einer unscheinbaren Startregel scheitern: Wird ein Pendel angeschubst und das andere nur losgelassen, wurde mehr als die Länge verändert. Notiere daher auch den Startvorgang. In einer Simulation könntest du dieselbe Anfangsauslenkung einstellen und anschließend nur die Länge ändern. Erst danach wäre eine Zeitdifferenz ein sinnvoller Hinweis auf den untersuchten Einfluss.",
-            "en": "Why would comparing two pendulums be unfair if both their string lengths and their release angles differed substantially? A pendulum comparison can fail because of a small difference in the start rule: pushing one but merely releasing the other changes more than length. Record how the motion starts too. In a simulation, set the same initial displacement and then change only length. A difference in timing then becomes useful evidence about the factor being investigated."
+            "de": "Warum wäre ein Vergleich zweier Pendel unfair, wenn sowohl Schnurlänge als auch Auslenkung deutlich verschieden sind?",
+            "en": "Why would comparing two pendulums be unfair if both their string lengths and their release angles differed substantially?"
           }
         }
       ]
@@ -162,15 +162,15 @@
         {
           "kind": "lead",
           "text": {
-            "de": "Eine Wetterkarte ist nicht das Wetter. Trotzdem hilft sie dir, eine Jacke auszuwählen. Physikalische Modelle funktionieren ähnlich: Sie heben wichtige Zusammenhänge hervor und lassen anderes bewusst weg. Im Teilchenmodell kannst du etwa Temperaturänderungen erklären, ohne jedes einzelne Molekül zu kennen. Eine Pfeilzeichnung kann Bewegungsrichtung und Tempo zeigen, ohne das ganze Fahrrad abzubilden.",
-            "en": "A weather map is not the weather itself. Yet it can help you decide which jacket to wear. Physical models work similarly: they highlight important relationships and deliberately leave other details out. A particle model can help explain temperature changes without tracking every molecule. An arrow diagram can show speed and direction without drawing an entire bicycle."
+            "de": "Wie hilft dir eine Karte, obwohl sie vieles weglässt? Eine Wetterkarte ist nicht das Wetter. Trotzdem hilft sie dir, eine Jacke auszuwählen. Physikalische Modelle funktionieren ähnlich: Sie heben wichtige Zusammenhänge hervor und lassen anderes bewusst weg. Im Teilchenmodell kannst du etwa Temperaturänderungen erklären, ohne jedes einzelne Molekül zu kennen. Eine Pfeilzeichnung kann Bewegungsrichtung und Tempo zeigen, ohne das ganze Fahrrad abzubilden.",
+            "en": "How can a map help even though it leaves things out? A weather map is not the weather itself. Yet it can help you decide which jacket to wear. Physical models work similarly: they highlight important relationships and deliberately leave other details out. A particle model can help explain temperature changes without tracking every molecule. An arrow diagram can show speed and direction without drawing an entire bicycle."
           }
         },
         {
           "kind": "paragraph",
           "text": {
-            "de": "Ein gutes Modell liefert überprüfbare Vorhersagen. Stimmen diese wiederholt nicht mit Beobachtungen überein, musst du Annahmen prüfen oder das Modell erweitern. Dass Wissenschaft sich korrigiert, ist eine Stärke. Es bedeutet nicht, dass jede beliebige Behauptung gleich gut belegt ist. Achte bei einem erstaunlichen Netzvideo darauf, ob Aufbau, Messwerte und Bedingungen offenliegen und unabhängige Prüfungen möglich sind. Für eine belastbare Begründung verbindest du Behauptung, Beleg und Schlussfolgerung. Die Physik kann beispielsweise vergleichen, welche Dämmung Energie spart. Ob die Schule dafür Geld ausgeben soll, enthält zusätzlich soziale und wirtschaftliche Entscheidungen. Diese Ebenen gehören zusammen, sind aber nicht identisch.",
-            "en": "A useful model produces testable predictions. If these repeatedly disagree with observations, its assumptions must be checked or the model extended. Science correcting itself is a strength. It does not mean that every unsupported claim has equal evidence. When an online video makes an amazing claim, ask whether its setup, measurements and conditions are available and whether independent checks are possible. A convincing argument connects a claim, evidence and reasoning. Physics can compare how much energy different insulation saves, for example. Deciding whether a school should pay for it also involves social and economic choices. Those levels are connected, but they are not identical."
+            "de": "Ein Modell muss zur Frage passen und überprüfbare Vorhersagen liefern. Stimmen diese nicht mit Beobachtungen überein, prüfst du die Annahmen. Eine Karte darf Pflastersteine weglassen; eine gesperrte Treppe wäre für deine Wegeplanung wichtig. Auch ein Netzvideo ist erst überprüfbar, wenn Aufbau, Messwerte und Bedingungen bekannt sind. Eine Begründung verbindet Behauptung, Beleg und Schlussfolgerung. Physik kann zeigen, welche Dämmung bei gleichen Bedingungen weniger Energie überträgt. Ob man sie kauft, hängt zusätzlich etwa von Kosten und Platz ab. Wissenschaftliche Aussagen und persönliche Entscheidungen sind verbunden, aber nicht dasselbe.",
+            "en": "A model must suit the question and make testable predictions. If observations disagree, check its assumptions. A map can omit paving stones; a blocked staircase matters for planning a route. An online video is testable only when setup, measurements and conditions are known. An explanation connects a claim, evidence and a conclusion. Physics can show which insulation transfers less energy under equal conditions. Whether to buy it also depends on cost and space. Scientific findings and personal decisions are connected, but are not the same thing."
           }
         },
         {
@@ -181,8 +181,8 @@
             "en": "Pause and think"
           },
           "text": {
-            "de": "Entwirf eine einfache Prüfung für ein Werbeversprechen, das ein Produkt als besonders energiesparend bezeichnet. Bei einer Schulgeländekarte ist das Weglassen einzelner Pflastersteine hilfreich. Das Weglassen einer gesperrten Treppe wäre für eine Wegeplanung dagegen problematisch. Ob eine Vereinfachung gut ist, hängt also von der Frage ab. Übertrage diese Unterscheidung auf ein Energiesparversprechen: Für welche Nutzung soll es gelten, und welche ausgelassene Bedingung könnte das Ergebnis verändern? Ein Modell ist immer ein Werkzeug für einen Zweck.",
-            "en": "Design a simple check for an advertisement claiming that a product is especially energy-saving. Leaving individual paving stones out of a school map is useful. Leaving out a closed staircase would be a problem when planning a route. Whether a simplification is good depends on the question. Apply that distinction to an energy-saving claim: which use does it cover, and which omitted condition could change the result? A model is always a tool for a purpose."
+            "de": "Entwirf eine Prüfung für ein Energiesparversprechen. Welche Nutzung soll verglichen werden, und welche Bedingung muss gleich bleiben?",
+            "en": "Design a test for an energy-saving claim. Which use should be compared, and which condition must remain unchanged?"
           }
         },
         {
@@ -190,24 +190,17 @@
           "items": [
             {
               "label": {
-                "de": "Hamburg: Physik – fachlicher Hintergrund",
-                "en": "Hamburg: physics background"
+                "de": "Hamburg: Bildungsplan Physik (2024)",
+                "en": "Hamburg: physics curriculum (2024)"
               },
               "url": "https://www.hamburg.de/resource/blob/798534/4cf0047ad61effacd1ff7e6ad819fa41/physik-data.pdf"
             },
             {
               "label": {
-                "de": "Hamburg: Physik – weitere fachliche Grundlagen",
-                "en": "Hamburg: further physics background"
+                "de": "Universität Ulm: Mechanik, Kapitel 2–4 und 8",
+                "en": "Ulm University: mechanics, chapters 2–4 and 8"
               },
-              "url": "https://www.hamburg.de/resource/blob/798426/ba414a0ace36d17b7813a855db625c42/physik-data.pdf"
-            },
-            {
-              "label": {
-                "de": "PhET: sichere interaktive Simulation",
-                "en": "PhET: safe interactive simulation"
-              },
-              "url": "https://phet.colorado.edu/de/simulations/pendulum-lab"
+              "url": "https://www.uni-ulm.de/fileadmin/website_uni_ulm/nawi.inst.100/krm-2014.pdf"
             }
           ]
         }
@@ -226,8 +219,8 @@
         "en": "Complete the missing technical words. Every term appears in this path."
       },
       "text": {
-        "de": "Eine messbare Frage führt zu einer überprüfbaren ___. Jede Messgröße braucht eine ___. Mehrere Messwerte zeigen eine ___. Ihr gemeinsamer Durchschnitt heißt ___. Wiederholen beseitigt nicht jeden systematischen ___. Ein fairer Vergleich verändert möglichst nur einen ___. Im Diagramm werden beide ___ beschriftet. Eine vereinfachte Darstellung nennen wir ___. Zum Begründen brauchst du neben der Behauptung einen ___. Vor einem Versuch gehört die Prüfung der ___ zur Planung.",
-        "en": "A measurable question leads to a testable ___. Every measured quantity needs a ___. Repeated readings show a ___. Their average is called the ___. Repetition does not remove every systematic ___. A fair comparison changes only one relevant ___. Both ___ of a graph need labels. A simplified representation is called a ___. To justify a claim you also need ___. Before an experiment, checking ___ is part of planning."
+        "de": "Eine messbare Frage führt zu einer überprüfbaren ___. Jede Messgröße braucht eine ___. Mehrere Messwerte zeigen eine ___. Ihr gemeinsamer Durchschnitt heißt ___. Wiederholen beseitigt nicht jeden systematischen ___. Ein fairer Vergleich verändert möglichst nur einen ___. Im Diagramm werden beide ___ beschriftet. Eine vereinfachte Darstellung nennen wir ___. Zum Begründen brauchst du neben der Behauptung einen ___. Vor dem Vergleichen prüfst du am Messgerät den ___.",
+        "en": "A measurable question leads to a testable ___. Every measured quantity needs a ___. Repeated readings show a ___. Their average is called the ___. Repetition does not remove every systematic ___. A fair comparison changes only one relevant ___. Both ___ of a graph need labels. A simplified representation is called a ___. To justify a claim you also need ___. Before comparing measurements, check the instrument's ___."
       }
     },
     {

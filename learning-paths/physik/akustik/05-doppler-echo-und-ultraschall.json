@@ -22,15 +22,15 @@
         {
           "kind": "lead",
           "text": {
-            "de": "Bei einer Stadionwelle stehen Menschen nacheinander auf und setzen sich wieder. Das Muster läuft durch die Reihen, die Menschen reisen nicht um das Stadion. Eine mechanische Welle funktioniert ähnlich: Eine Störung wird über Wechselwirkungen weitergegeben, während Teilchen oder kleine Bereiche um ihre Gleichgewichtslage schwingen. Mit der Welle können Energie und Informationen übertragen werden.",
-            "en": "During a stadium wave, people stand up and sit down in sequence. The pattern travels around the stands, but the people do not. A mechanical wave works similarly: interactions pass on a disturbance while particles or small regions oscillate around an equilibrium position. The wave can transfer energy and information."
+            "de": "Warum reist bei einer Stadionwelle nicht das ganze Publikum mit? Bei einer Stadionwelle stehen Menschen nacheinander auf und setzen sich wieder. Das Muster läuft durch die Reihen, die Menschen reisen nicht um das Stadion. Eine mechanische Welle funktioniert ähnlich: Eine Störung wird über Wechselwirkungen weitergegeben, während Teilchen oder kleine Bereiche um ihre Gleichgewichtslage schwingen. Mit der Welle können Energie und Informationen übertragen werden.",
+            "en": "Why does a stadium wave not carry the whole audience along? During a stadium wave, people stand up and sit down in sequence. The pattern travels around the stands, but the people do not. A mechanical wave works similarly: interactions pass on a disturbance while particles or small regions oscillate around an equilibrium position. The wave can transfer energy and information."
           }
         },
         {
           "kind": "paragraph",
           "text": {
-            "de": "Bei Schall in Luft entstehen abwechselnd Verdichtungen und Verdünnungen. Die Teilchen schwingen dabei im Wesentlichen entlang der Ausbreitungsrichtung: Schall ist dort eine Longitudinalwelle. Bei einer idealisierten Seilwelle kann die Schwingung quer zur Ausbreitung liegen; das heißt transversal. Mit dieser Vorstellung kannst du Schall und eine Welle im Stadion vergleichen: Die Störung wandert, obwohl die einzelnen Beteiligten ungefähr an ihrem Platz bleiben. Das Modell erklärt viel, aber nicht jede Einzelheit einer Welle. Für eine sichere Darstellung verwendest du eine Animation oder Skizze. Niemand muss an gespannten Seilen ziehen, Menschen für eine Vorführung anfassen oder laute Töne erzeugen. Die Idee ist die Weitergabe einer Störung, nicht möglichst viel Bewegung im Raum.",
-            "en": "Sound in air produces alternating compressions and rarefactions. Particles move mainly along the direction of propagation, making it a longitudinal wave. In an idealised string wave, motion can instead be perpendicular to propagation: a transverse wave. This picture lets you compare sound with a stadium wave: the disturbance travels while the individual participants remain roughly in place. It explains a great deal, but not every detail of wave behaviour. Use an animation or sketch for a safe representation. There is no need to pull on tensioned ropes, touch people during a demonstration or produce loud tones. The important idea is the transmission of a disturbance, not creating the greatest possible movement in a room."
+            "de": "Bei Schall in Luft folgen Verdichtungen und Verdünnungen aufeinander. Kleine Luftbereiche schwingen entlang der Ausbreitungsrichtung; das heißt longitudinal. Einzelne Gasteilchen bewegen sich zusätzlich ungeordnet. Bei einer idealen Seilwelle liegt die Schwingung quer zur Ausbreitung; das heißt transversal. Das Stadionbild erklärt, dass ein Muster wandert, ohne alle Beteiligten mitzunehmen. Es bildet aber nicht jede Einzelheit von Luft ab. Vergleiche eine gezeichnete Verdichtung mit einem markierten Luftbereich. Verfolge die Ausbreitung in einer Animation oder Skizze.",
+            "en": "In sound waves in air, compressions and rarefactions follow each other. Small regions of air oscillate along the propagation direction; this is longitudinal. Individual gas particles also have random motion. An ideal string wave oscillates across the propagation direction; this is transverse. The stadium analogy shows a pattern travelling without carrying everyone along, but does not represent every detail of air. Compare a drawn compression with a marked region of air. Follow the propagation in an animation or drawing."
           }
         },
         {
@@ -41,8 +41,8 @@
             "en": "Pause and think"
           },
           "text": {
-            "de": "Welche Beobachtung an einer Stadionwelle hilft dir zu erklären, warum Welle und Materialbewegung nicht dasselbe sind? Markiere in der Animation ein einzelnes Teilchen. Wenn das Wellenmuster vorbeiläuft, bleibt seine Bewegung um einen örtlichen Bereich begrenzt. Die markierte Verdichtung wandert dagegen weiter. Zwei verschiedenfarbige Markierungen machen die beiden Bedeutungen von „Bewegung“ sichtbar. Das Stadionbild erklärt diesen Unterschied gut, bildet aber weder Luftteilchen noch ihre elastischen Wechselwirkungen vollständig ab.",
-            "en": "Which observation of a stadium wave helps explain why wave movement and material movement are different? Mark one particle in the animation. As the wave pattern passes, its motion remains near a local region, while a marked compression travels onwards. Two differently coloured markers distinguish the meanings of “motion”. The stadium analogy explains that difference well but does not fully represent air particles or their elastic interactions."
+            "de": "Welche Beobachtung an einer Stadionwelle hilft dir zu erklären, warum Welle und Materialbewegung nicht dasselbe sind?",
+            "en": "Which observation of a stadium wave helps explain why wave movement and material movement are different?"
           }
         }
       ]
@@ -71,8 +71,8 @@
         {
           "kind": "paragraph",
           "text": {
-            "de": "Die Lautstärke kann sich wegen des Abstands ebenfalls ändern, ist aber nicht die Ursache des Doppler-Effekts. Höher bedeutet nicht einfach näher und lauter. Ebenso wird Schall im gleichen ruhenden Medium nicht dadurch schneller, dass die Quelle schneller fährt. Eine Animation mit gleichmäßig ausgesendeten Kreisen macht den Unterschied sichtbar. Beobachte Verkehr dafür niemals von der Fahrbahn und versuche keine fahrenden Geräte mit lauten Signalen selbst zu bauen.",
-            "en": "Loudness may change with distance too, but this does not cause the Doppler effect. Higher pitch does not simply mean closer and louder. Nor does sound travel faster through the same stationary medium just because the source moves faster. An animation with regularly emitted circles makes the difference visible. Never observe traffic from the roadway or build moving devices with loud signals for this task."
+            "de": "Lautstärkeänderung durch den Abstand ist nicht die Ursache. Schall wird im gleichen ruhenden Medium auch nicht schneller, weil die Quelle fährt. Betrachte in einer Animation die Wellenfronten vor und hinter der Quelle.",
+            "en": "A loudness change due to distance is not the cause. Sound also does not travel faster in the same stationary medium because its source moves. Look at the wavefronts ahead of and behind the source in an animation."
           }
         },
         {
@@ -84,8 +84,8 @@
             "en": "Pause and think"
           },
           "text": {
-            "de": "Eine Person fährt mit der gleichmäßig tönenden Quelle mit, eine andere bleibt stehen. Warum können beide verschiedene Tonhöhen hören? Zeichne Wellenfronten vor und hinter der bewegten Quelle. Markiere ausdrücklich, was gleich bleibt und was sich für den stehenden Empfänger ändert.",
-            "en": "One person moves with a steadily sounding source while another stands still. Why might they hear different pitches? Draw wavefronts ahead of and behind the moving source. Mark what stays the same and what changes for the stationary receiver."
+            "de": "Eine Person fährt mit der gleichmäßig tönenden Quelle mit, eine andere bleibt stehen. Warum können beide verschiedene Tonhöhen hören?",
+            "en": "One person moves with a steadily sounding source while another stands still. Why might they hear different pitches?"
           }
         }
       ]
@@ -114,8 +114,8 @@
         {
           "kind": "paragraph",
           "text": {
-            "de": "Eine Messung ist eine Schlussfolgerung aus Signalen und einem Modell. Der Sensor muss auswählen, welches Echo zu welchem Weg gehört. Darum ist eine App-Anzeige keine unfehlbare Sicht auf die Umgebung. Laufzeit und Doppler-Verschiebung beantworten außerdem verschiedene Fragen: Die eine hilft bei Entfernungen, die andere bei Bewegung entlang der Verbindung von Quelle und Empfänger. Wir vergleichen Diagramme und Beispielsituationen, statt uns auf einen selbstgebauten Sensor zur sicheren Orientierung zu verlassen.",
-            "en": "A measurement is an inference from signals and a model. The sensor must identify which echo corresponds to which path, so an app display is not an infallible view of the surroundings. Travel time and Doppler shift also answer different questions: one helps determine distance; the other reveals motion along the source–receiver direction. We compare diagrams and situations rather than relying on a homemade sensor for safe navigation."
+            "de": "Laufzeit hilft bei Entfernungen, Doppler-Verschiebung bei Bewegung entlang der Verbindung von Quelle und Empfänger. Keine einzelne Anzeige liefert die gesamte Bewegungsgeschichte. Vergleiche beide Informationen an einer Zeichnung von Sensor und Hindernis.",
+            "en": "Travel time helps determine distance; Doppler shift indicates motion along the source–receiver direction. No single display gives a complete motion history. Compare both kinds of information in a drawing of the sensor and obstacle."
           }
         },
         {
@@ -127,8 +127,8 @@
             "en": "Pause and think"
           },
           "text": {
-            "de": "Ein Hindernis bleibt gleich weit entfernt, bewegt sich aber seitlich. Welche Information könnte die Laufzeit geben, und warum beweist eine unveränderte Doppler-Verschiebung nicht vollständigen Stillstand? Erkläre mit der Richtung der Bewegung, ohne eine Zahl auszurechnen.",
-            "en": "An obstacle stays equally far away but moves sideways. What might travel time tell you, and why would no Doppler shift not prove complete stillness? Explain using the direction of motion without calculating a number."
+            "de": "Ein Hindernis bleibt gleich weit entfernt, bewegt sich aber seitlich. Welche Information könnte die Laufzeit geben, und warum beweist eine unveränderte Doppler-Verschiebung nicht vollständigen Stillstand?",
+            "en": "An obstacle stays equally far away but moves sideways. What might travel time tell you, and why would no Doppler shift not prove complete stillness?"
           }
         }
       ]
@@ -157,8 +157,8 @@
         {
           "kind": "paragraph",
           "text": {
-            "de": "Doppler-Verfahren können zusätzlich Hinweise auf Bewegung liefern, etwa bei strömenden Flüssigkeiten. Richtung und Messanordnung gehören zur Interpretation. Eine einzelne farbige Darstellung erklärt nicht von selbst, was im Inneren passiert. Medizinische Anwendungen und die Bewertung solcher Bilder gehören zu ausgebildeten Fachpersonen. Hier geht es nur um physikalische Prinzipien; du sollst keine Diagnosen stellen, Geräte an Menschen ausprobieren oder Hörgrenzen testen. Die gemeinsame Idee bleibt spannend: Schall kann Informationen liefern, die nicht direkt sichtbar sind. Gute Technik zeigt zugleich, welche Unsicherheiten und Modellannahmen hinter einem scheinbar klaren Bild liegen.",
-            "en": "Doppler methods can also provide clues about motion, including flowing liquids. Direction and measurement geometry matter when interpreting them. A coloured display does not explain itself. Medical applications and interpretation belong to qualified professionals. This path concerns physical principles only: do not diagnose, test equipment on people or probe hearing limits. The shared idea is still fascinating: sound can provide information that is not directly visible. Good technology also makes clear which uncertainties and model assumptions sit behind an apparently sharp image."
+            "de": "Doppler-Verfahren liefern zusätzlich Bewegungshinweise, etwa bei strömenden Flüssigkeiten.",
+            "en": "Doppler methods add information about motion, such as flowing liquids."
           }
         },
         {
@@ -170,8 +170,8 @@
             "en": "Pause and think"
           },
           "text": {
-            "de": "Entwirf eine Erklärung für ein Technikmuseum: „Dieses Gerät sieht nicht direkt – es wertet Echos aus.“ Welche zwei Informationen misst es, welche Annahme benötigt es und welche Grenze sollte Besuchenden erklärt werden? Verwende ein erfundenes Sachbeispiel, keine persönliche Untersuchung.",
-            "en": "Design a museum explanation: “This device does not see directly; it analyses echoes.” Which two pieces of information does it measure, what assumption does it need, and what limitation should visitors know? Use an imaginary example, not a personal examination."
+            "de": "Formuliere eine Museumserklärung: „Dieses Gerät wertet Echos aus.“ Nenne eine gemessene Information und eine notwendige Annahme.",
+            "en": "Write a museum explanation: “This device analyses echoes.” Name one measured piece of information and one necessary assumption."
           }
         },
         {
@@ -179,24 +179,24 @@
           "items": [
             {
               "label": {
-                "de": "PhET: Wellen sicher in einer Simulation erkunden",
-                "en": "PhET: explore waves safely in a simulation"
+                "de": "Hamburg: Bildungsplan Physik (2024)",
+                "en": "Hamburg: physics curriculum (2024)"
               },
-              "url": "https://phet.colorado.edu/de/simulations/waves-intro"
+              "url": "https://www.hamburg.de/resource/blob/798534/4cf0047ad61effacd1ff7e6ad819fa41/physik-data.pdf"
+            },
+            {
+              "label": {
+                "de": "OpenStax/Rice University: Schallgeschwindigkeit und Wellen",
+                "en": "OpenStax/Rice University: sound speed and waves"
+              },
+              "url": "https://openstax.org/books/physics/pages/14-1-speed-of-sound-frequency-and-wavelength"
             },
             {
               "label": {
                 "de": "NASA: Doppler-Effekt",
-                "en": "NASA: the Doppler effect"
+                "en": "NASA: Doppler effect"
               },
               "url": "https://www.grc.nasa.gov/WWW/k-12/airplane/doppler.html"
-            },
-            {
-              "label": {
-                "de": "Fachverband für Strahlenschutz: Ultraschall und andere Bildverfahren",
-                "en": "Radiation protection association: ultrasound and other imaging methods"
-              },
-              "url": "https://www.fs-ev.org/fileadmin/user_upload/80_FAQs/anwendung_medizin/faq_frage_503.html"
             }
           ]
         }
@@ -215,8 +215,8 @@
         "en": "Complete the gaps using terms from this path. You may look back."
       },
       "text": {
-        "de": "Bei einer Annäherung der Schallquelle kann die empfangene ___ steigen. Diese Änderung heißt ___. Die erzeugte Frequenz kann dabei ___ bleiben. Ein Echo liefert eine ___. Der Schall legt den Weg hin und ___ zurück. Seine Geschwindigkeit hängt vom ___ ab. Schall oberhalb des üblichen Hörbereichs heißt ___. Ein Ultraschallbild wird aus vielen Signalen ___.",
-        "en": "When a sound source approaches, received ___ can increase. This change is the ___ effect. Emitted frequency can remain ___. An echo provides a travel ___. Sound travels out and ___. Its speed depends on the ___. Sound above the usual hearing range is ___. An ultrasound image is ___ from many signals."
+        "de": "Bei Annäherung kann die empfangene ___ steigen. Diese Änderung heißt ___. Die Zahl der erzeugten Schwingungen pro Sekunde ist die ___ der Quelle. Ein Echo liefert eine ___. Für die Entfernung zählt der Hin- und ___. Die Schallgeschwindigkeit hängt vom ___ ab. Schall oberhalb des üblichen Hörbereichs heißt ___. Ein Gerät rekonstruiert sein Bild aus vielen ___.",
+        "en": "During approach, received ___ can increase. This change is the ___ effect. The number of emitted oscillations per second is the source's ___. An echo provides a travel ___. Distance measurement includes the outward and return ___. Sound speed depends on the ___. Sound above the usual hearing range is ___. A device reconstructs its image from many ___."
       }
     },
     {

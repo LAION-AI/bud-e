@@ -12,7 +12,7 @@ with sync_playwright() as p:
     browser = p.chromium.launch(headless=True, args=['--no-sandbox'])
     context = browser.new_context(viewport={'width': 1400, 'height': 1000})
     context.grant_permissions(['clipboard-read', 'clipboard-write'])
-    context.add_init_script("localStorage.setItem('bud-e-agreement','true');localStorage.setItem('school-bud-e-agreement','true')")
+    context.add_init_script("if (window === window.top) { localStorage.setItem('bud-e-agreement','true');localStorage.setItem('school-bud-e-agreement','true'); }")
     page = context.new_page()
     errors = []
     page.on('pageerror', lambda error: errors.append(str(error)))
@@ -48,7 +48,7 @@ with sync_playwright() as p:
     print('PASS all', len(targets), 'new path links, every content page, copy link and exercise page', flush=True)
     context.close()
     mobile = browser.new_context(viewport={'width': 390, 'height': 844})
-    mobile.add_init_script("localStorage.setItem('bud-e-agreement','true');localStorage.setItem('school-bud-e-agreement','true')")
+    mobile.add_init_script("if (window === window.top) { localStorage.setItem('bud-e-agreement','true');localStorage.setItem('school-bud-e-agreement','true'); }")
     small = mobile.new_page()
     small.on('pageerror', lambda error: errors.append(str(error)))
     module = upper[-1]

@@ -36,8 +36,8 @@
         {
           "kind": "paragraph",
           "text": {
-            "de": "Frequenz, Wellenlänge und Ausbreitungsgeschwindigkeit hängen zusammen. Im selben gleichmäßigen Medium bedeutet eine höhere Frequenz normalerweise eine kürzere Wellenlänge. Das Material muss deshalb nicht schneller schwingen, indem es als Ganzes bis zu deinem Ohr wandert. Seine Teilchen geben eine Störung weiter. Für deine Erklärung genügen Skizzen: regelmäßige enge oder weite Abstände und unterschiedlich große Ausschläge. Du brauchst weder eigene Hörtests noch einen Lautstärkewettbewerb. Wir wollen Muster verstehen, nicht die Belastbarkeit unserer Ohren ausprobieren.",
-            "en": "Frequency, wavelength and propagation speed are related. In the same uniform medium, higher frequency normally means shorter wavelength. The material does not travel as a whole all the way to your ear; its particles pass on a disturbance. Sketches are enough for your explanation: draw regular closely or widely spaced features and different-sized variations. You need neither personal hearing tests nor a volume contest. The aim is understanding patterns, not finding out how much noise your ears can tolerate. A clear drawing also lets someone compare the ideas without needing to hear the sound personally."
+            "de": "Im gleichen Medium bedeutet höhere Frequenz eine kürzere Wellenlänge. Die Luft wandert dabei nicht als Ganzes zum Ohr; eine Druckänderung breitet sich aus. Zeichnungen reichen, ohne laute Töne oder Hörtests.",
+            "en": "In the same medium, higher frequency means shorter wavelength. Air does not travel to your ear as a whole; a pressure change propagates. Drawings are sufficient, without loud sounds or hearing tests."
           }
         },
         {
@@ -49,8 +49,8 @@
             "en": "Pause and think"
           },
           "text": {
-            "de": "Skizziere zwei Töne mit gleicher Frequenz und unterschiedlicher Amplitude. Ergänze danach einen dritten mit höherer Frequenz. Beschrifte die Zeitachse und erkläre, welche wahrgenommene Eigenschaft du jeweils verändern möchtest. Was bleibt an jeder Skizze nur ein Modell?",
-            "en": "Sketch two tones with equal frequency but different amplitudes. Add a third with higher frequency. Label the time axis and explain which perceived property you intend to change in each case. What remains only a model in each drawing?"
+            "de": "Skizziere zwei Töne mit gleicher Frequenz und verschiedener Amplitude. Ergänze einen dritten mit höherer Frequenz. Beschrifte die Zeitachse.",
+            "en": "Sketch two tones with equal frequency but different amplitudes. Add a third with higher frequency. Label the time axis."
           }
         }
       ]
@@ -79,8 +79,8 @@
         {
           "kind": "paragraph",
           "text": {
-            "de": "Ein Frequenzspektrum zeigt, welche Frequenzanteile wie stark vertreten sind. Die Wellenform zeigt dagegen den zeitlichen Verlauf. Beide Darstellungen beschreiben denselben Klang aus unterschiedlichen Blickwinkeln. Ein hoher Ausschlag im Spektrum bedeutet einen starken Anteil, nicht automatisch einen besonders hohen Ton. In einer Lernanimation kannst du einzelne Anteile ergänzen und beobachten, wie sich die zusammengesetzte Kurve verändert. Dafür musst du keine lauten Töne erzeugen.",
-            "en": "A frequency spectrum shows which components are present and how strong they are. A waveform instead shows change over time. These representations describe the same sound from different perspectives. A tall spectral peak indicates a strong component, not necessarily a high-pitched note. In an animation, add individual components and watch the resulting waveform change. There is no need to produce loud sounds."
+            "de": "Ein Frequenzspektrum zeigt, welche Frequenzanteile wie stark vertreten sind. Die Wellenform zeigt dagegen den zeitlichen Verlauf. Ein hoher Ausschlag im Spektrum bedeutet einen starken Anteil, nicht automatisch einen hohen Ton.",
+            "en": "A frequency spectrum shows the strength of each frequency component. A waveform instead shows changes over time. A tall peak in the spectrum means a strong component, not automatically a high-pitched tone."
           }
         },
         {
@@ -92,8 +92,8 @@
             "en": "Pause and think"
           },
           "text": {
-            "de": "Vergleiche zwei gezeichnete Spektren mit gleichem Grundton, aber verschieden starken Obertönen. Was würdest du über Tonhöhe und Klangfarbe vermuten? Nenne außerdem eine Klangeigenschaft, die ein einzelnes Spektrum ohne Zeitverlauf noch nicht vollständig zeigt.",
-            "en": "Compare two drawn spectra with the same fundamental but different overtone strengths. What would you predict about pitch and timbre? Also name one sound property that a single spectrum without time information does not fully reveal."
+            "de": "Vergleiche zwei gezeichnete Spektren mit gleichem Grundton, aber verschieden starken Obertönen. Was würdest du über Tonhöhe und Klangfarbe vermuten?",
+            "en": "Compare two drawn spectra with the same fundamental but different overtone strengths. What would you predict about pitch and timbre?"
           }
         }
       ]
@@ -122,8 +122,8 @@
         {
           "kind": "paragraph",
           "text": {
-            "de": "Auch Dämpfung gehört zum Klang. Sie beschreibt, wie Schwingungsenergie an andere Vorgänge abgegeben wird, etwa als Wärme oder abgestrahlter Schall. Mehr Dämpfung kann einen Ton kürzer machen. Das ist nicht grundsätzlich schlechter: Bei manchen Instrumenten ist ein kurzer, klarer Anschlag erwünscht. Bauformen sind also Entscheidungen über Energieübertragung, Frequenzen und gewünschte Wirkung. Du kannst solche Unterschiede mit Aufnahmen oder Animationen vergleichen, ohne Saiten straff zu spannen oder Instrumente zu zerlegen.",
-            "en": "Damping also contributes to sound. It describes vibration energy being transferred into other processes, including heat or emitted sound. Greater damping can shorten a note. That is not automatically worse: some instruments need a short, clear attack. Design involves choices about energy transfer, frequencies and the intended effect. Compare recordings or animations without stretching strings tightly or taking instruments apart."
+            "de": "Dämpfung bedeutet, dass Energie die Schwingung verlässt, etwa als Wärme oder abgestrahlter Schall. Stärkere Dämpfung kann einen Ton verkürzen. Das kann erwünscht sein. Vergleiche bereitgestellte Aufnahmen, mithilfe der Tonkurven.",
+            "en": "Damping means energy leaves the vibration, for example as heat or radiated sound. Stronger damping can shorten a note, which may be desirable. Compare supplied recordings using the waveforms."
           }
         },
         {
@@ -135,8 +135,8 @@
             "en": "Pause and think"
           },
           "text": {
-            "de": "Erkläre, warum „Der Gitarrenkorpus macht zusätzliche Energie“ nicht passt. Verfolge die Energie vom Anschlagen bis zum Schall. Überlege dann, warum eine lange nachklingende Gitarre nicht automatisch für jede Musik die beste Wahl wäre.",
-            "en": "Explain why “The guitar body makes extra energy” is misleading. Follow energy from plucking to sound. Then consider why a guitar that rings for a long time would not automatically be best for every kind of music."
+            "de": "Erkläre, warum „Der Gitarrenkorpus macht zusätzliche Energie“ nicht passt.",
+            "en": "Explain why “The guitar body makes extra energy” is misleading."
           }
         }
       ]
@@ -165,8 +165,8 @@
         {
           "kind": "paragraph",
           "text": {
-            "de": "Ein Computer kann in solchen Mustern Hinweise auf Wörter suchen, aber Hintergrundgeräusche und undeutliche Aufnahmen erschweren das. Aus einer Stimme darfst du nicht zuverlässig auf Charakter, Intelligenz oder Gesundheit schließen. Für gemeinsames Lernen helfen Untertitel, klare Gesprächsregeln und verschiedene Zugänge zu Informationen. Du musst weder eine persönliche Stimmprobe hochladen noch die Stimmen anderer ohne Erlaubnis aufnehmen. Physik erklärt hier Eigenschaften eines Signals, nicht den Wert eines Menschen.",
-            "en": "A computer can search these patterns for clues to words, but background noise and unclear recordings make that harder. A voice does not reliably reveal someone's character, intelligence or health. Captions, clear conversational rules and several ways to access information help learning. You need not upload a personal voice sample or record others without permission. Physics explains properties of a signal here, not the value of a person."
+            "de": "Computer suchen in solchen Mustern nach Wörtern; Störgeräusche erschweren das. Untertitel ergänzen Gesprochenes.",
+            "en": "Computers search these patterns for words; background noise makes this harder. Captions complement speech."
           }
         },
         {
@@ -178,8 +178,8 @@
             "en": "Pause and think"
           },
           "text": {
-            "de": "Du planst eine kurze Hörgeschichte. Welche Rolle spielen Tonhöhe, Klangfarbe, Pausen und Raum? Begründe zwei Gestaltungsentscheidungen. Ergänze eine Möglichkeit, wie die Geschichte auch für Menschen zugänglich bleibt, die sie nicht oder nicht gut hören.",
-            "en": "You are planning a short audio story. What roles do pitch, timbre, pauses and room acoustics play? Explain two design choices. Add one way to make the story accessible to people who cannot hear it clearly or at all."
+            "de": "Du planst eine kurze Hörgeschichte. Welche Rolle spielen Tonhöhe, Klangfarbe, Pausen und Raum?",
+            "en": "You are planning a short audio story. What roles do pitch, timbre, pauses and room acoustics play?"
           }
         },
         {
@@ -187,15 +187,22 @@
           "items": [
             {
               "label": {
-                "de": "PhET: Wellen sicher in einer Simulation erkunden",
-                "en": "PhET: explore waves safely in a simulation"
+                "de": "Hamburg: Bildungsplan Physik (2024)",
+                "en": "Hamburg: physics curriculum (2024)"
               },
-              "url": "https://phet.colorado.edu/de/simulations/waves-intro"
+              "url": "https://www.hamburg.de/resource/blob/798534/4cf0047ad61effacd1ff7e6ad819fa41/physik-data.pdf"
             },
             {
               "label": {
-                "de": "LMU München: Sprache, Vokale und Formanten",
-                "en": "LMU Munich: speech, vowels and formants"
+                "de": "OpenStax/Rice University: Schallgeschwindigkeit und Wellen",
+                "en": "OpenStax/Rice University: sound speed and waves"
+              },
+              "url": "https://openstax.org/books/physics/pages/14-1-speed-of-sound-frequency-and-wavelength"
+            },
+            {
+              "label": {
+                "de": "LMU München: Sprache und Formanten",
+                "en": "LMU Munich: speech and formants"
               },
               "url": "https://www.phonetik.uni-muenchen.de/studium/skripten/SGL/SGLKap2.html"
             }

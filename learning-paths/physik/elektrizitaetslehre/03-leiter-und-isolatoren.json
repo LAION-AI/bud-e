@@ -1,0 +1,243 @@
+{
+  "key": "leiter-und-isolatoren",
+  "title": {
+    "de": "Warum ist im Kabel Metall?",
+    "en": "Why is there metal inside a cable?"
+  },
+  "summary": {
+    "de": "Bewegliche Ladungen, schützende Hüllen und zwei sehr verschiedene Geschwindigkeiten.",
+    "en": "Mobile charges, protective coverings and two very different speeds."
+  },
+  "icon": "⚡",
+  "accent": "amber",
+  "minutes": 14,
+  "screens": [
+    {
+      "key": "kabel",
+      "title": {
+        "de": "Innen und außen haben andere Aufgaben",
+        "en": "Different jobs inside and outside"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Warum steckt in einem Kabel Kupfer, außen aber Kunststoff? Kupfer ist ein Leiter: Es besitzt viele bewegliche Ladungsträger. In Metallen sind das Leitungselektronen. Sie gehören nicht nur zu einem einzelnen Atom, sondern können sich durch das Material bewegen. Sie sind schon überall im Draht vorhanden, bevor eine Quelle angeschlossen wird.",
+            "en": "Why does a cable contain copper inside and plastic outside? Copper is a conductor: it has many mobile charge carriers. In metals these are conduction electrons. They do not belong to just one atom, but can move through the material. They are already present throughout the wire before a source is connected."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Die positiven Atomrümpfe bilden das weitgehend ortsfeste Gerüst des festen Metalls. Kunststoff besitzt unter gewöhnlichen Bedingungen nur wenige frei bewegliche Ladungsträger. Solche Stoffe heißen Isolatoren. Die Kabelhülle trennt leitende Teile voneinander und verhindert unerwünschte Berührungen. Das ist eine Materialeigenschaft, kein Versprechen völliger Unzerstörbarkeit: Beschädigung, Feuchtigkeit oder zu hohe Spannung können Schutz unwirksam machen. Darum bleiben defekte Kabel außer Betrieb. Du untersuchst den Aufbau an einer Zeichnung, nicht durch Aufschneiden eines vorhandenen Kabels.",
+            "en": "The positive atomic cores form the largely fixed structure of the solid metal. Under ordinary conditions, plastic has few freely mobile charge carriers. Such materials are called insulators. The cable covering separates conducting parts and prevents unwanted contact. This material property is not a promise of indestructibility: damage, moisture or excessive voltage can defeat protection. Damaged cables therefore remain out of use. Study their construction in a drawing, not by cutting open an existing cable."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Beschrifte in einem Kabelbild zwei Aufgaben: Wo soll Ladung transportiert werden, und wo soll gerade kein leitender Kontakt entstehen?",
+            "en": "Label two jobs in a cable drawing: where should charge be transported, and where should conducting contact be prevented?"
+          }
+        }
+      ]
+    },
+    {
+      "key": "materialien",
+      "title": {
+        "de": "Leiten ohne Metall?",
+        "en": "Conducting without metal?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Kann etwas leiten, obwohl es kein Metall ist? In einer Salzlösung können sich Ionen bewegen. Ionen sind elektrisch geladene Atome oder Moleküle. Hier tragen also nicht nur Elektronen zum Strom bei. In Metallen bleiben die positiven Atomrümpfe dagegen weitgehend an ihrem Platz. Der Stoff entscheidet, welche Ladungsträger beweglich sind.",
+            "en": "Can something conduct without being a metal? Ions can move in a salt solution. Ions are electrically charged atoms or molecules. Here electrons are not the only possible current carriers. In metals, by contrast, positive atomic cores remain largely in place. The material determines which charge carriers can move."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Auch Isolatoren enthalten positive und negative Ladungen. Diese sind nur nicht so frei durch den ganzen Stoff beweglich. Ein geladener Kunststoff kann deshalb seine Ladung örtlich behalten. Die Einteilung Leiter oder Isolator gilt für bestimmte Bedingungen; sie ist keine Sicherheitsprüfung unbekannter Gegenstände. Wasser aus dem Alltag enthält häufig gelöste Stoffe. Es gehört niemals neben einen elektrischen Aufbau. Für einen Materialvergleich genügt eine Simulation mit bereits beschriebenen Proben. Bei realen Schulversuchen wählt die Lehrkraft Quelle, Proben und Strombegrenzung aus.",
+            "en": "Insulators also contain positive and negative charges. These simply cannot move as freely through the whole material. A charged plastic object can therefore retain charge locally. The categories conductor and insulator apply under particular conditions; they are not safety tests for unknown objects. Everyday water often contains dissolved substances. It never belongs beside an electrical setup. A simulation with specified samples is enough for comparing materials. For real school experiments, the teacher selects the source, samples and current limit."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Vergleiche Kupfer und Salzlösung: Welche Teilchen können jeweils Ladung transportieren? Zeichne keine wandernden Protonen durch einen Kupferdraht.",
+            "en": "Compare copper and salt solution: which particles can transport charge in each? Do not draw protons travelling through a copper wire."
+          }
+        }
+      ]
+    },
+    {
+      "key": "drift",
+      "title": {
+        "de": "Langsame Bewegung, viele Beteiligte",
+        "en": "Slow movement, many carriers"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Wie kann eine Lampe leuchten, wenn Elektronen nur langsam vorankommen? Im eingeschalteten Stromkreis überlagert eine kleine gerichtete Bewegung die sonst ungeordnete Elektronenbewegung. Diese mittlere gerichtete Bewegung heißt Drift. Sie ist nicht die gesamte Bewegung eines Elektrons. Viele vorhandene Elektronen tragen gleichzeitig zum Ladungstransport bei.",
+            "en": "How can a lamp light when electrons make only slow progress? In a working circuit, a small directed motion is added to the otherwise disordered motion of electrons. This average directed motion is called drift. It is not an electron's entire motion. Many electrons already present contribute to transporting charge at the same time."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Ein Rechenbeispiel verdeutlicht die Größenordnung: Bei einer Stromstärke von 1 Ampere in Kupfer mit 1 Quadratmillimeter Querschnitt beträgt die Drift ungefähr 0,07 Millimeter pro Sekunde. Angenommen werden etwa ein Leitungselektron je Kupferatom und eine typische Kupferdichte. Das ist kein allgemeines Tempo aller Elektronen. Ein anderer Querschnitt oder eine andere Stromstärke verändert den Wert. Ein elektrisches Feld, also die elektrische Wirkung auf Ladungen im Raum, beeinflusst die vorhandenen Elektronen. Es braucht keine Kette, in der jedes Atom erst ein neues Elektron herausschlägt.",
+            "en": "A numerical example shows the scale: at a current of 1 ampere through copper with a cross-sectional area of 1 square millimetre, drift is approximately 0.07 millimetres per second. This assumes about one conduction electron per copper atom and a typical copper density. It is not a universal speed of all electrons. Changing the cross-section or current changes the value. An electric field, meaning the electrical influence on charges throughout space, affects electrons already present. No chain of atoms knocking out fresh electrons is needed."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Warum gehören Stromstärke, Material und Querschnitt zur Zahlenangabe dazu? Erkläre, was an „Elektronen sind immer so schnell“ falsch wäre.",
+            "en": "Why must the current, material and cross-section accompany this number? Explain what would be wrong with saying electrons always travel at this speed."
+          }
+        }
+      ]
+    },
+    {
+      "key": "signal",
+      "title": {
+        "de": "Die Nachricht kommt viel früher an",
+        "en": "The message arrives much sooner"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Du betätigst einen Schalter, und die Lampe reagiert fast sofort. Muss dafür ein Elektron von der Quelle bis zur Lampe reisen? Nein. Eine Änderung des elektromagnetischen Feldes breitet sich entlang der Anordnung aus und beeinflusst die Ladungen vor Ort. Signalgeschwindigkeit und Elektronendrift beantworten deshalb zwei verschiedene Fragen.",
+            "en": "You press a switch and the lamp responds almost immediately. Must an electron first travel all the way from the source to the lamp? No. A change in the electromagnetic field propagates along the arrangement and affects charges locally. Signal speed and electron drift therefore answer two different questions."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "In vielen Kabelanordnungen liegt die Signalausbreitung größenordnungsmäßig bei 100.000 bis 200.000 Kilometern pro Sekunde. Sie hängt vom Kabelaufbau und besonders den umgebenden Isolierstoffen ab; die Angabe ist kein universeller Wert für Kupfer. Sie ist auch nicht allein durch die Netzteilspannung bestimmt. Als Bild hilft eine Reihe bereits wartender Menschen, die ein Signal weitergeben: Die Information wandert, ohne dass eine Person die ganze Strecke läuft. Das Bild erklärt den Unterschied, aber kein elektrisches Feld. Im echten Draht sind Ladungsträger bereits entlang des ganzen Wegs vorhanden.",
+            "en": "In many cable arrangements, signal speeds are of the order of 100,000 to 200,000 kilometres per second. They depend on cable construction and especially the surrounding insulating materials; this is not a universal copper value. Nor is speed determined by the supply voltage alone. Picture a line of people already waiting and passing along a message: information travels without one person running the whole distance. The picture explains the distinction, but not an electric field. Real wires already contain charge carriers along their entire length."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Formuliere zwei getrennte Antworten: Was bewegt sich langsam gerichtet, und welche Änderung erreicht die Lampe sehr viel schneller?",
+            "en": "Give two separate answers: what drifts slowly, and which change reaches the lamp much faster?"
+          }
+        },
+        {
+          "kind": "sources",
+          "items": [
+            {
+              "label": {
+                "de": "OpenStax / Rice University: Strom und Drift",
+                "en": "OpenStax / Rice University: current and drift"
+              },
+              "url": "https://openstax.org/books/college-physics/pages/20-1-current?modal=MH"
+            },
+            {
+              "label": {
+                "de": "University of California Santa Barbara: Signalausbreitung im Kabel",
+                "en": "University of California Santa Barbara: signal propagation in cables"
+              },
+              "url": "https://www.physics.ucsb.edu/~lecturedemonstrations/Composer/Pages/76.18.html"
+            },
+            {
+              "label": {
+                "de": "Deutsche Gesellschaft für EMV-Technologie: Signalausbreitung",
+                "en": "German Society for EMC Technology: signal propagation"
+              },
+              "url": "https://www.demvt.de/publish/viewfull.cfm?objectid=ba9b9aa1_e081_515d_7400bbf0a7fd1cc6"
+            },
+            {
+              "label": {
+                "de": "Unfallkasse NRW / Sichere Schule: Elektrik",
+                "en": "Unfallkasse NRW / Safe School: electrical experiments"
+              },
+              "url": "https://www.sichere-schule.de/physik/praktisches-arbeiten/elektrik"
+            },
+            {
+              "label": {
+                "de": "OpenStax / Rice University: Ladung und Polarisation",
+                "en": "OpenStax / Rice University: charge and polarisation"
+              },
+              "url": "https://openstax.org/books/college-physics-2e/pages/18-2-conductors-and-insulators"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "kind": "cloze",
+      "title": {
+        "de": "1. Lückentext",
+        "en": "1. Fill in the blanks"
+      },
+      "intro": {
+        "de": "Ergänze die Fachwörter aus dem Pfad.",
+        "en": "Complete the terms from this path."
+      },
+      "text": {
+        "de": "Ein Material mit beweglichen Ladungsträgern heißt ___. Kunststoff ist häufig ein ___. Im Kupfer transportieren ___ die Ladung. In Salzlösung können sich ___ bewegen. Im festen Metall bleiben die positiven ___ weitgehend ortsfest. Die mittlere gerichtete Bewegung heißt ___. Die elektrische Wirkung im Raum beschreibt ein ___. Viel schneller als die Drift ist die Ausbreitung eines ___.",
+        "en": "A material with mobile charge carriers is a ___. Plastic is often an ___. In copper, ___ transport charge. In salt solution, ___ can move. In a solid metal, the positive atomic ___ remain largely fixed. The average directed motion is called ___. The electrical influence throughout space is described by a ___. Much faster than drift is the propagation of a ___."
+      }
+    },
+    {
+      "kind": "compare",
+      "title": {
+        "de": "2. Vergleichen und erklären (AB II)",
+        "en": "2. Compare and explain (level II)"
+      },
+      "intro": {
+        "de": "Antworte in drei kurzen Sätzen und begründe.",
+        "en": "Answer in three short sentences and give reasons."
+      },
+      "text": {
+        "de": "Vergleiche das Tempo eines einzelnen Leitungselektrons mit der Reaktion einer Lampe nach dem Einschalten. Warum widersprechen sich beide Beobachtungen nicht?",
+        "en": "Compare the progress of a conduction electron with a lamp's response after switching on. Why do these observations not contradict each other?"
+      }
+    },
+    {
+      "kind": "reflect",
+      "title": {
+        "de": "3. Deine Entscheidung (AB III)",
+        "en": "3. Your decision (level III)"
+      },
+      "intro": {
+        "de": "Entwickle und begründe eine eigene Idee in drei kurzen Sätzen.",
+        "en": "Develop and justify your own idea in three short sentences."
+      },
+      "text": {
+        "de": "Entwirf eine kurze Bildlegende für ein Kabelmodell. Entscheide, wie du Material, Ladungsbewegung und Signal unterscheidest.",
+        "en": "Design a short legend for a cable model. Decide how to distinguish material, charge motion and signal."
+      }
+    }
+  ]
+}

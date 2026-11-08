@@ -1,0 +1,238 @@
+{
+  "key": "brechung-und-himmelsbilder",
+  "level": "sek1",
+  "title": {
+    "de": "Warum Wasser täuscht und der Mond rot wird",
+    "en": "Why water deceives and the Moon turns red"
+  },
+  "summary": {
+    "de": "Verfolge Licht durch Wasser und Luft – vom Münztrick bis zur Mondfinsternis.",
+    "en": "Follow light through water and air, from an apparent coin trick to a lunar eclipse."
+  },
+  "icon": "🌒",
+  "accent": "sky",
+  "minutes": 15,
+  "screens": [
+    {
+      "key": "grenze",
+      "title": {
+        "de": "Was passiert an einer durchsichtigen Grenze?",
+        "en": "What happens at a transparent boundary?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Warum scheint ein Strohhalm im Wasserglas geknickt? Der Strohhalm bleibt gerade. Licht vom untergetauchten Teil wechselt an der Wasseroberfläche den Stoff und bei schrägem Einfall meist die Richtung. Diese Richtungsänderung heißt Brechung. In Wasser und Glas breitet sich Licht langsamer aus als in Luft. Das Strahlenmodell beschreibt den Weg mit Pfeilen, nicht mit Dingen, die sich am Glas ansammeln.",
+            "en": "Why does a straw in a glass of water look bent? The straw stays straight. Light from its submerged part changes material at the water surface and, for oblique incidence, usually changes direction. This change is called refraction. Light travels more slowly in water and glass than in air. The ray model describes its path using arrows, not objects collecting on the glass."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Das Lot ist eine gedachte Senkrechte auf der Grenzfläche. Von Luft in Wasser oder gewöhnliches Glas wird ein schräger Strahl zum Lot hin gebrochen. Beim umgekehrten Übergang läuft der durchgelassene Strahl vom Lot weg. Bei lotrechtem Einfall ändert sich die Richtung nicht. Die Regel hängt von den beiden Stoffen ab. An derselben Grenze kann gleichzeitig ein Teil des Lichts reflektiert werden.",
+            "en": "The normal is an imaginary line perpendicular to the boundary. From air into water or ordinary glass, an oblique ray bends towards the normal. In the reverse direction, the transmitted ray bends away from it. At perpendicular incidence, its direction does not change. The rule depends on both materials. At the same boundary, part of the light can also be reflected."
+          }
+        },
+        {
+          "kind": "diagram",
+          "id": "refraction",
+          "caption": {
+            "de": "Schräger Übergang von Luft in Wasser: zum Lot hin.",
+            "en": "Oblique passage from air into water: towards the normal."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Skizziere einen schrägen und einen lotrechten Lichtweg von Luft in Wasser. Markiere, was sich jeweils ändert.",
+            "en": "Sketch an oblique and a perpendicular light path from air into water. Mark what changes in each case."
+          }
+        }
+      ]
+    },
+    {
+      "key": "muenze",
+      "title": {
+        "de": "Eine Münze taucht auf, ohne aufzusteigen",
+        "en": "A coin appears without moving upwards"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Kann Wasser eine verdeckte Münze sichtbar machen? Stelle eine leere, undurchsichtige Schüssel auf eine feste Unterlage und lege eine Münze hinein. Schau so flach über den Rand, dass er die Münze gerade verdeckt. Bleib an dieser Stelle. Gieße vorsichtig etwas Wasser hinein, ohne die Münze zu verschieben. Halte elektrische Geräte fern und wische verschüttetes Wasser auf.",
+            "en": "Can water reveal a hidden coin? Place an empty opaque bowl on a stable surface and put a coin inside. Look low across the rim until it just hides the coin. Keep your viewing position. Carefully add some water without moving the coin. Keep electrical devices away and wipe up spilled water."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Nun kann Licht von der Münze nach der Brechung an der Wasseroberfläche über den Rand in dein Auge gelangen. Verlängert man die ankommenden Strahlen gerade zurück, liegt der scheinbare Ort höher als die echte Münze. Das Wasser hebt also nicht die Münze an. Ähnlich wirkt ein Becken flacher, als es wirklich ist. Ein Blick ins Wasser ist deshalb kein zuverlässiger Tiefenmesser.",
+            "en": "Light from the coin can now reach your eye over the rim after refraction at the water surface. Extending the arriving rays straight backwards places its apparent position above the real coin. Water has not lifted the coin. A pool similarly appears shallower than it really is. Looking into water is therefore not a reliable way to measure depth."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Erkläre die Beobachtung mit einem Pfeilweg Münze–Wasseroberfläche–Auge. Kennzeichne die scheinbare Verlängerung gestrichelt.",
+            "en": "Explain the observation with arrows from coin to water surface to eye. Use a dashed line for the apparent extension."
+          }
+        }
+      ]
+    },
+    {
+      "key": "luft",
+      "title": {
+        "de": "Warum sieht trockener Asphalt nass aus?",
+        "en": "Why can dry asphalt look wet?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Siehst du an heißen Tagen eine scheinbare Pfütze in der Ferne? Über stark erwärmtem Asphalt ist die Luft direkt am Boden oft heißer als darüber. Dadurch ändern sich ihre optischen Eigenschaften mit der Höhe. Lichtwege können in diesen Schichten gekrümmt werden. Licht vom Himmel erreicht dein Auge dann aus einer Richtung, aus der du gewöhnlich Bodenlicht erwartest.",
+            "en": "Have you seen an apparent puddle in the distance on a hot day? Above strongly heated asphalt, air close to the ground is often hotter than the air above. Its optical properties therefore change with height. Light paths can curve through these layers. Light from the sky can then reach your eye from a direction where you would normally expect light from the ground."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Das ist eine untere Luftspiegelung, keine wirkliche Wasserfläche. Die Regel „Licht läuft gerade“ galt für ein gleichmäßiges Medium; hier ist die Luft gerade nicht gleichmäßig. Eine Fata Morgana im engeren Sinn ist eine komplexe Luftspiegelung bei einer Temperaturinversion: Wärmere Luft liegt über kälterer Luft. Dabei können ferne Gegenstände verzerrt, gestapelt oder angehoben erscheinen. Beide Erscheinungen beruhen auf veränderten Lichtwegen, sind aber nicht dieselbe Wetterlage.",
+            "en": "This is an inferior mirage, not real water. The rule that light travels straight applied to a uniform medium; here the air is not uniform. A Fata Morgana in the narrower sense is a complex mirage associated with a temperature inversion: warmer air lies above colder air. Distant objects can appear distorted, stacked or lifted. Both effects involve altered light paths, but not the same atmospheric arrangement."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Über heißem Asphalt wirkt der Himmel wie eine Pfütze. Erkläre, was die unterschiedlich warme Luft mit dem Lichtweg macht. Beobachte nur von einem sicheren Ort, nie auf einer Fahrbahn.",
+            "en": "Above hot asphalt, the sky looks like a puddle. Explain how the air layers at different temperatures change the light path. Observe only from a safe location, never from a roadway."
+          }
+        }
+      ]
+    },
+    {
+      "key": "mond",
+      "title": {
+        "de": "Warum bleibt der verfinsterte Mond oft sichtbar?",
+        "en": "Why can an eclipsed Moon remain visible?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Warum wird der Vollmond bei einer Mondfinsternis manchmal kupferrot? Sonne, Erde und Mond stehen dann nahezu auf einer Linie, die Erde in der Mitte. Der Mond wandert durch den Erdschatten. Im Halbschatten verdeckt die Erde nur einen Teil der Sonnenscheibe; im Kernschatten blockiert sie das direkte Sonnenlicht vollständig. Weil die Mondbahn gegen die Erdbahn geneigt ist, geschieht das nicht bei jedem Vollmond.",
+            "en": "Why does the full Moon sometimes turn copper-red during a lunar eclipse? The Sun, Earth and Moon then lie almost along one line, with Earth in the middle. The Moon passes through Earth's shadow. In the penumbra, Earth hides only part of the Sun's disc; in the umbra it blocks all direct sunlight. The Moon's orbit is tilted relative to Earth's orbit, so this does not happen at every full moon."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Trotzdem kann indirektes Sonnenlicht den Mond erreichen. Die Erdatmosphäre bricht Licht in den Schattenraum hinein. Auf dem langen Weg durch die Luft wird blaues Licht stärker aus der ursprünglichen Richtung gestreut als rotes. Das verbleibende rötliche Licht beleuchtet den Mond. Staub und Wolken beeinflussen seine Helligkeit. Der sogenannte Blutmond ist also weder selbstleuchtend noch ein Zeichen für Blut.",
+            "en": "Indirect sunlight can still reach the Moon. Earth's atmosphere refracts light into the shadow. During its long passage through air, blue light is scattered out of the original direction more strongly than red. The remaining reddish light illuminates the Moon. Dust and clouds affect its brightness. The so-called blood moon neither shines by itself nor has anything to do with blood."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Zeichne die Reihenfolge Sonne–Erde–Mond und erkläre, weshalb „Kernschatten“ nicht automatisch „gar kein Licht“ bedeutet.",
+            "en": "Draw Sun–Earth–Moon in order and explain why being in the umbra need not mean receiving no light at all."
+          }
+        },
+        {
+          "kind": "sources",
+          "items": [
+            {
+              "label": {
+                "de": "OpenStax / Rice University: Brechung",
+                "en": "OpenStax / Rice University: refraction"
+              },
+              "url": "https://openstax.org/books/university-physics-volume-3/pages/1-3-refraction"
+            },
+            {
+              "label": {
+                "de": "NASA: Aussehen von Mondfinsternissen",
+                "en": "NASA: appearance of lunar eclipses"
+              },
+              "url": "https://eclipse.gsfc.nasa.gov/LEcat5/appearance.html"
+            },
+            {
+              "label": {
+                "de": "Universität Messina: Fata Morgana",
+                "en": "University of Messina: Fata Morgana"
+              },
+              "url": "https://cab.unime.it/journals/index.php/AAPP/article/download/AAPP.99S1A21/AAPP99S1A21"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "kind": "cloze",
+      "title": {
+        "de": "1. Lückentext",
+        "en": "1. Fill in the blanks"
+      },
+      "intro": {
+        "de": "Ergänze Fachwörter aus dem Pfad.",
+        "en": "Complete the missing terms from the path."
+      },
+      "text": {
+        "de": "Die Richtungsänderung an einer Stoffgrenze heißt ___. Die Senkrechte auf einer Grenzfläche heißt ___. Beim Übergang von Luft in Wasser werden schräge Strahlen zum ___ hin gebrochen. Eine Münze scheint höher zu liegen durch veränderte ___. Über heißem Asphalt entsteht eine untere ___. Wärmere Luft über kälterer Luft heißt ___. Bei einer Mondfinsternis steht zwischen Sonne und Mond die ___. Das direkte Sonnenlicht fehlt im ___. Rötliches Licht erreicht den Mond durch Brechung in der ___.",
+        "en": "The direction change at a material boundary is called ___. The perpendicular to a boundary is the ___. Oblique rays entering water from air bend towards the ___. A coin seems higher because of changed ___. Above hot asphalt, an inferior ___ can form. Warmer air over colder air is a temperature ___. During a lunar eclipse, the ___ lies between Sun and Moon. Direct sunlight is blocked in the ___. Reddish light reaches the Moon through refraction in the ___."
+      }
+    },
+    {
+      "kind": "compare",
+      "title": {
+        "de": "2. Vergleichen und erklären (AB II)",
+        "en": "2. Compare and explain (level II)"
+      },
+      "intro": {
+        "de": "Begründe deine Antwort in drei bis vier Sätzen.",
+        "en": "Give reasons in three or four sentences."
+      },
+      "text": {
+        "de": "Vergleiche den scheinbar angehobenen Ort einer Münze mit der scheinbaren Pfütze über Asphalt. Wo ändert sich der Lichtweg jeweils, und warum reicht eine gerade Rückverlängerung nicht zur Bestimmung des echten Gegenstands?",
+        "en": "Compare a coin's apparent raised position with an apparent puddle above asphalt. Where does the light path change in each case, and why is extending a ray straight backwards insufficient to locate the real object?"
+      }
+    },
+    {
+      "kind": "reflect",
+      "title": {
+        "de": "3. Deine Alltagsidee (AB III)",
+        "en": "3. Your everyday idea (level III)"
+      },
+      "intro": {
+        "de": "Begründe deine Antwort in drei bis vier Sätzen.",
+        "en": "Give reasons in three or four sentences."
+      },
+      "text": {
+        "de": "Gestalte eine kurze Museumsstation zu einer dieser Beobachtungen. Welche sichere Beobachtung und welche beschriftete Skizze würdest du kombinieren, damit Besucher Erscheinung und Erklärung auseinanderhalten?",
+        "en": "Design a small museum station about one observation. Which safe observation and labelled diagram would you combine to help visitors distinguish appearance from explanation?"
+      }
+    }
+  ]
+}

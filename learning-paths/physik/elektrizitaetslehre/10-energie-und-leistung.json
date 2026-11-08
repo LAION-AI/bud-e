@@ -1,0 +1,222 @@
+{
+  "key": "energie-und-leistung",
+  "title": {
+    "de": "Was zählt der Stromzähler?",
+    "en": "What does the electricity meter count?"
+  },
+  "summary": {
+    "de": "Watt beschreibt das Tempo der Energieübertragung, Kilowattstunden ihre Menge.",
+    "en": "Watts describe the rate of energy transfer; kilowatt-hours describe its amount."
+  },
+  "icon": "⚡",
+  "accent": "amber",
+  "minutes": 14,
+  "screens": [
+    {
+      "key": "watt",
+      "title": {
+        "de": "Leistung: Energie pro Zeit",
+        "en": "Power: energy per time"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Eine Lampe und ein Heizgerät tragen unterschiedliche Watt-Angaben. Was vergleichst du damit? Leistung P beschreibt, wie viel Energie E pro Zeitspanne t übertragen oder umgewandelt wird: P = E/t. Die Einheit heißt Watt, W. Ein Watt bedeutet ein Joule pro Sekunde. Es beschreibt ein Tempo der Energieübertragung, keine gesamte Energiemenge.",
+            "en": "A lamp and a heater carry different wattage ratings. What do those ratings compare? Power P describes how much energy E is transferred or converted per time interval t: P = E/t. Its unit is the watt, W. One watt means one joule per second. It describes the rate of energy transfer, not the total energy amount."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Im einfachen Gleichstromkreis gilt außerdem P = U · I: Spannung mal Stromstärke. Die Spannung nennt Energie pro Ladung, die Stromstärke Ladung pro Zeit. Zusammen ergibt sich Energie pro Zeit. Die größere Wattzahl bedeutet nicht automatisch ein besseres Gerät. Eine Lampe soll brauchbares Licht liefern, eine Heizung soll erwärmen. Auch LEDs werden warm; nicht die ganze elektrische Energie wird zu Licht. Vergleiche deshalb immer den gewünschten Nutzen. Haushaltsleitungen lassen sich aus solchen Schulformeln nicht eigenständig freigeben. Dieser Pfad nutzt nur vorgegebene Gerätedaten und sichere Modelle.",
+            "en": "In a simple direct-current circuit, P = U · I: voltage times current. Voltage describes energy per charge and current describes charge per time. Together they give energy per time. A higher wattage does not automatically mean a better device. A lamp should provide useful light, while a heater should warm things. LEDs also get warm; not all their electrical energy becomes light. Always compare the intended benefit. These school formulas do not authorise independent decisions about household wiring. This path uses supplied device data and safe models only."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Erkläre, warum „mehr Watt“ bei einer Lampe nicht automatisch „mehr nützliches Licht pro Energie“ bedeutet.",
+            "en": "Explain why more watts in a lamp does not automatically mean more useful light per amount of energy."
+          }
+        }
+      ]
+    },
+    {
+      "key": "kilowattstunde",
+      "title": {
+        "de": "Energie: Leistung braucht eine Dauer",
+        "en": "Energy: power needs a duration"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Warum steht auf der Stromrechnung Kilowattstunde statt Watt? Für die gesamte umgewandelte Energie zählt auch die Dauer. Bei konstanter Leistung gilt E = P · t. Eine Kilowattstunde, kWh, ist die Energie, die bei einer Leistung von einem Kilowatt während einer Stunde übertragen wird. Sie ist keine Leistung pro Stunde.",
+            "en": "Why does an electricity bill use kilowatt-hours rather than watts? Total converted energy also depends on duration. At constant power, E = P · t. One kilowatt-hour, kWh, is the energy transferred at a power of one kilowatt over one hour. It is not power per hour."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Ein Kilowatt sind tausend Watt. Daher entspricht eine Kilowattstunde 3,6 Millionen Joule. Ein Gerät mit großer Leistung kann in kurzer Zeit weniger Energie benötigen als ein schwaches Gerät über viele Stunden. Die Betriebsdauer gehört also immer zum Vergleich. Bei schwankender Leistung betrachtest du einzelne Zeitabschnitte oder einen passenden Mittelwert. Der Stromzähler summiert elektrische Energie, nicht verbrauchte Elektronen. Für Kosten kommt ein Preis pro Kilowattstunde hinzu; ein Rechenpreis wäre nur eine Annahme und keine aktuelle Tarifauskunft. Hier vergleichen wir Energiemengen, ohne persönliche Rechnungen oder echte Geräteversuche zu benötigen.",
+            "en": "One kilowatt is one thousand watts. A kilowatt-hour therefore equals 3.6 million joules. A high-power device operating briefly can use less energy than a low-power device running for many hours. Operating time must always be part of the comparison. If power changes, consider separate time intervals or a suitable average. The electricity meter adds up electrical energy, not consumed electrons. Costs additionally require a price per kilowatt-hour; an example price would be an assumption, not current tariff information. Here we compare energy amounts without personal bills or experiments on real appliances."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Erkläre einer Person, die nur auf Watt schaut, welche zweite Angabe sie für einen fairen Energievergleich braucht.",
+            "en": "Explain to someone looking only at watts which second quantity they need for a fair energy comparison."
+          }
+        }
+      ]
+    },
+    {
+      "key": "lastprofil",
+      "title": {
+        "de": "Der Tagesverlauf kann wichtiger sein als die Höchstzahl",
+        "en": "A daily profile can matter more than the largest number"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Kann ein kleines Gerät über den Tag viel Energie brauchen? Ein Gerät mit 100 W läuft drei Stunden und benötigt dabei im vereinfachten Modell 0,3 kWh. Ein Gerät mit 10 W über 24 Stunden braucht 0,24 kWh. Die Leistungen unterscheiden sich um den Faktor zehn, die Energiemengen aber nur wenig. Für reale Geräte kann die Leistung während des Betriebs schwanken. Ein Kühlschrank schaltet beispielsweise seinen Kompressor nicht ununterbrochen ein.",
+            "en": "Can a small device use much energy over a whole day? A 100 W device running for three hours uses 0.3 kWh in a simplified model. A 10 W device running for 24 hours uses 0.24 kWh. Their powers differ by a factor of ten, but their energy amounts differ only slightly. Real device power may vary during operation. A refrigerator, for example, does not run its compressor continuously."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Ein Lastprofil zeigt Leistung über der Zeit. Die Energiemenge ergibt sich aus den einzelnen Abschnitten, nicht blind aus der höchsten Wattzahl mal dem ganzen Tag. Für eine Kostenrechnung kannst du einen ausdrücklich angenommenen Rechenpreis verwenden. Die früher oft genannten 40 Cent pro kWh sind hier nur ein fiktiver Beispielpreis, keine aktuelle Tarifauskunft. Grundpreise und andere Vertragsbestandteile bleiben im einfachen Modell weg. Für einen Vergleich reichen bereitgestellte Geräteangaben und Zeitpläne. Eine klare Modellrechnung macht Unterschiede sichtbar, ohne solche Eingriffe.",
+            "en": "A load profile shows power over time. Energy comes from adding the separate intervals, not blindly multiplying peak power by an entire day. For cost calculations, use an explicitly assumed example price. The often-used 40 cents per kWh here is only a fictional calculation price, not current tariff information. Standing charges and other contract details are left out of the simple model. Supplied device ratings and schedules are sufficient for comparison. A clear model calculation makes differences visible without those interventions."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Warum dürfen zwei Geräte mit sehr unterschiedlicher Wattzahl trotzdem ähnliche Tagesenergiemengen benötigen?",
+            "en": "Why can devices with very different wattages still use similar daily energy amounts?"
+          }
+        }
+      ]
+    },
+    {
+      "key": "entscheidung",
+      "title": {
+        "de": "Sparen heißt nicht jede Nutzung verbieten",
+        "en": "Saving energy does not mean banning every useful activity"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Wie würdest du Licht sparen, ohne eine Treppe unsicher zu machen? Wenn eine Lampe weniger elektrische Energie für dieselbe gewünschte Beleuchtung benötigt, ist sie für diese Aufgabe effizienter. Wenn sie kürzer eingeschaltet wird, verändert sich die Nutzungsdauer. Beide Maßnahmen können den Bedarf senken, sind aber nicht dieselbe Strategie. Eine zu dunkle Treppe wäre keine sinnvolle Verbesserung, auch wenn der Zähler langsamer läuft.",
+            "en": "How could you save lighting energy without making stairs unsafe? If a lamp uses less electrical energy for the same useful illumination, it is more efficient for that task. Switching it on for less time changes its duration of use. Both may reduce demand, but they are different strategies. Making stairs too dark would not be a sensible improvement merely because the meter runs more slowly."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Für eine Schulidee könntest du ein gut lesbares Energieschild entwerfen. Es zeigt eine Beispiel-Leistung, eine angenommene tägliche Dauer und die daraus berechnete Energiemenge. Statt einzelne Personen bloßzustellen, erklärt es einen Zusammenhang. Auch Lebensdauer, Reparatur und Herstellung eines neuen Geräts gehören zu einer vollständigen Umweltbewertung. Ein kleiner Betriebsunterschied rechtfertigt nicht automatisch einen Neukauf. Die Physik liefert eine transparente Rechnung; welche Nutzung wichtig und welcher Aufwand vertretbar ist, braucht zusätzliche Kriterien. Du entscheidest deshalb nicht nur nach einer Wattzahl. Das lässt Raum für Bedürfnisse unterschiedlicher Menschen statt pauschaler Verbote.",
+            "en": "For a school idea, design an easy-to-read energy label. Show an example power, an assumed daily duration and the resulting energy amount. Explain the relationship without singling out or shaming individuals. A complete environmental assessment also considers service life, repair and production of a new appliance. A small operational difference does not automatically justify replacing equipment. Physics provides a transparent calculation; deciding which uses matter and which effort is reasonable requires additional criteria. Do not decide from wattage alone. That leaves room for different people's needs rather than blanket prohibitions."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Entwirf ein Energieschild, das eine sinnvolle Nutzung verbessert und zugleich verständlich zeigt, welche Annahmen die Rechnung verwendet.",
+            "en": "Design an energy label that improves a useful activity while clearly stating the assumptions behind its calculation."
+          }
+        },
+        {
+          "kind": "sources",
+          "items": [
+            {
+              "label": {
+                "de": "OpenStax / Rice University: Elektrische Energie und Leistung",
+                "en": "OpenStax / Rice University: electrical power and energy"
+              },
+              "url": "https://openstax.org/books/college-physics/pages/20-4-electric-power-and-energy"
+            },
+            {
+              "label": {
+                "de": "Unfallkasse NRW / Sichere Schule: Elektrik",
+                "en": "Unfallkasse NRW / Safe School: electrical experiments"
+              },
+              "url": "https://www.sichere-schule.de/physik/praktisches-arbeiten/elektrik"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "kind": "cloze",
+      "title": {
+        "de": "1. Lückentext",
+        "en": "1. Fill in the blanks"
+      },
+      "intro": {
+        "de": "Ergänze die Fachwörter aus dem Pfad.",
+        "en": "Complete the terms from this path."
+      },
+      "text": {
+        "de": "Die Energieübertragung pro Zeit heißt ___. Ihre Einheit heißt ___. Die Energieeinheit im SI heißt ___. Bei konstanter Leistung ist Energie das Produkt aus Leistung und ___. Auf Stromrechnungen steht häufig die ___. Der zeitliche Verlauf der Leistung heißt ___. Eine Lampe wandelt Energie unter anderem in ___ um. Gleicher Nutzen bei weniger Energie bedeutet höhere ___.",
+        "en": "Energy transfer per time is called ___. Its unit is the ___. The SI energy unit is the ___. At constant power, energy is power multiplied by ___. Electricity bills often use the ___. Power over time is shown by a load ___. A lamp converts energy into forms including ___. Equal benefit from less energy means higher ___."
+      }
+    },
+    {
+      "kind": "compare",
+      "title": {
+        "de": "2. Vergleichen und erklären (AB II)",
+        "en": "2. Compare and explain (level II)"
+      },
+      "intro": {
+        "de": "Antworte in drei kurzen Sätzen und begründe.",
+        "en": "Answer in three short sentences and give reasons."
+      },
+      "text": {
+        "de": "Vergleiche ein leistungsstarkes Gerät mit kurzer Laufzeit und ein schwaches mit langer Laufzeit. Warum ist ihre Wattzahl allein keine Rangliste des Energiebedarfs?",
+        "en": "Compare a powerful device used briefly and a weaker one used for a long time. Why does wattage alone not rank their energy demands?"
+      }
+    },
+    {
+      "kind": "reflect",
+      "title": {
+        "de": "3. Deine Entscheidung (AB III)",
+        "en": "3. Your decision (level III)"
+      },
+      "intro": {
+        "de": "Entwickle und begründe eine eigene Idee in drei kurzen Sätzen.",
+        "en": "Develop and justify your own idea in three short sentences."
+      },
+      "text": {
+        "de": "Entwirf eine Energiesparidee für eine beleuchtete Treppe. Begründe, welchen Nutzen du erhältst und welche Daten du vor einer Entscheidung benötigst.",
+        "en": "Design an energy-saving idea for illuminated stairs. Explain which benefit you retain and which data you need before deciding."
+      }
+    }
+  ]
+}

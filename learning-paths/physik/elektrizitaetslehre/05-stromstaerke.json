@@ -1,0 +1,229 @@
+{
+  "key": "stromstaerke",
+  "title": {
+    "de": "Wie viel Ladung kommt vorbei?",
+    "en": "How much charge passes by?"
+  },
+  "summary": {
+    "de": "Vom Andrang an einer Tür zu Coulomb, Ampere und Stromrichtung.",
+    "en": "From people passing a doorway to coulombs, amperes and current direction."
+  },
+  "icon": "⚡",
+  "accent": "amber",
+  "minutes": 14,
+  "screens": [
+    {
+      "key": "tuer",
+      "title": {
+        "de": "Zählen reicht noch nicht",
+        "en": "Counting is not enough"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Vor einer Tür gehen zwanzig Menschen vorbei. War das viel Andrang? Ohne Zeitangabe weißt du es nicht: Zwanzig in einer Minute sind etwas anderes als zwanzig in einer Stunde. Ähnlich beschreibt elektrische Stromstärke, wie viel Ladung in einer bestimmten Zeit durch eine Stelle des Stromkreises transportiert wird.",
+            "en": "Twenty people pass a doorway. Was that a busy entrance? Without a time interval you cannot tell: twenty in one minute differs from twenty in an hour. Similarly, electric current describes how much charge is transported through a particular point in a circuit during a given time."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Das Formelzeichen der Stromstärke ist I. Die Ladungsmenge heißt Q, die Zeitspanne t. Bei gleichbleibendem Strom gilt I = Q/t. Bei veränderlichem Strom liefert dieser Quotient den Mittelwert über die betrachtete Zeitspanne. Du brauchst nicht jede Teilchenbahn zu verfolgen; entscheidend ist die Ladungsbilanz durch einen gedachten Querschnitt. Menschen sind dabei nur ein Zählbild. Elektrische Ladung ist eine Teilcheneigenschaft und wird in der Lampe nicht aufgebraucht. Das Bild sagt noch nichts über die übertragene Energie aus.",
+            "en": "The symbol for current is I. Charge is denoted Q and the time interval t. For steady current, I = Q/t. If current changes, this ratio gives its average over the time interval considered. You need not track every particle's path; what matters is the charge passing through an imaginary cross-section. People are only a counting analogy here. Electric charge is a particle property and is not used up in a lamp. The analogy does not yet describe the energy transferred."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Zwei Türen zählen gleich viele Menschen, aber über unterschiedlich lange Zeiten. Bei welcher ist der durchschnittliche Durchsatz größer? Übertrage die Begründung auf Ladung.",
+            "en": "Two doorways count the same number of people over different times. Which has the greater average flow? Apply your reasoning to charge."
+          }
+        }
+      ]
+    },
+    {
+      "key": "einheit",
+      "title": {
+        "de": "Ampere heißt Coulomb pro Sekunde",
+        "en": "Ampere means coulomb per second"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Auf einem Gerät steht ein Wert in A. Was bedeutet dieses Zeichen? A steht für Ampere, die Einheit der Stromstärke. Die Einheit der Ladung ist Coulomb, abgekürzt C. Ein Strom von 1 A transportiert pro Sekunde 1 C Ladung durch den betrachteten Querschnitt: 1 A = 1 C/s.",
+            "en": "A device shows a value in A. What does that symbol mean? A stands for ampere, the unit of electric current. The unit of charge is the coulomb, abbreviated C. A current of 1 A transports 1 C of charge through the cross-section considered every second: 1 A = 1 C/s."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Ein Coulomb ist nicht ein einzelnes Elektron, sondern eine große Ladungsmenge. Der Betrag entspricht ungefähr 6,24 mal 10 hoch 18 Elementarladungen. Eine Elementarladung ist der Betrag der Ladung eines Protons oder Elektrons. Bei 1 A entspricht der Nettotransport deshalb dieser riesigen Zahl pro Sekunde. André-Marie Ampère erforschte im 19. Jahrhundert Zusammenhänge zwischen Strom und Magnetismus; nach ihm wurde die Einheit benannt. Kleine Stromstärken werden oft in Milliampere angegeben: 1000 mA sind 1 A. Die Einheit gehört immer zur Zahl.",
+            "en": "A coulomb is not one electron, but a large amount of charge. Its magnitude corresponds to about 6.24 times 10 to the power of 18 elementary charges. An elementary charge is the magnitude of the charge of a proton or electron. At 1 A, net transport corresponds to this huge number per second. André-Marie Ampère studied connections between electricity and magnetism in the nineteenth century; the unit was named after him. Small currents are often stated in milliamperes: 1000 mA equal 1 A. Always include the unit."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Erkläre jemandem den Unterschied zwischen „ein Coulomb“ und „ein Ampere“, ohne nur die Formel vorzulesen.",
+            "en": "Explain the difference between one coulomb and one ampere without simply reading out the formula."
+          }
+        }
+      ]
+    },
+    {
+      "key": "richtung",
+      "title": {
+        "de": "Zwei Pfeile, kein Widerspruch",
+        "en": "Two arrows, no contradiction"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Warum zeigt ein Strompfeil manchmal entgegen der Elektronenbewegung? Die technische Stromrichtung wurde für positive Ladung festgelegt. Im äußeren Gleichstromkreis zeigt sie von Plus nach Minus. Elektronen sind negativ geladen und driften im Metall entgegengesetzt. Beide Pfeile können deshalb dieselbe Situation beschreiben, wenn die Legende klar ist.",
+            "en": "Why does a current arrow sometimes point against electron motion? Conventional current direction was defined for positive charge. In the external direct-current circuit it points from positive to negative. Electrons are negatively charged and drift the other way through metal. Both arrows can therefore describe the same situation if the legend is clear."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Die Stromstärke ist nicht einfach die Geschwindigkeit eines einzelnen Teilchens. Auch die Anzahl beweglicher Ladungsträger und der Drahtquerschnitt beeinflussen den Ladungstransport. Auf einer mehrspurigen Straße können mehr Autos pro Sekunde vorbeikommen, obwohl sie gleich schnell fahren. Dieses Verkehrsbild hilft beim Durchsatz, aber Autos erklären weder elektrische Ladung noch Spannung. Ein Strommessgerät erfasst die Stromstärke an einer Stelle; die richtige Anschlussweise lernst du in einem eigenen Pfad. Ein Körperkontakt ist niemals eine Messmethode. Alle echten Aufbauten brauchen vorher die Freigabe der Lehrkraft.",
+            "en": "Current is not simply the speed of one particle. The number of mobile carriers and the wire's cross-sectional area also affect charge transport. A road with more lanes can carry more cars per second even when they travel at the same speed. This traffic analogy helps with flow rate, but cars explain neither electric charge nor voltage. An ammeter measures current at a location; a separate path explains its correct connection. Body contact is never a measuring method. Every real setup needs the teacher's approval first."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Zeichne an einem Metalldraht je einen beschrifteten Pfeil für technische Stromrichtung und Elektronendrift. Warum müssen die Beschriftungen verschieden sein?",
+            "en": "Draw labelled arrows for conventional current and electron drift in a metal wire. Why must their labels be different?"
+          }
+        }
+      ]
+    },
+    {
+      "key": "bilanz",
+      "title": {
+        "de": "Die Lampe verbraucht keinen Strom",
+        "en": "The lamp does not consume current"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Kommt hinter einer Lampe weniger Strom an als davor? In einem unverzweigten, gleichmäßig arbeitenden Stromkreis ist die Stromstärke überall gleich. Es sammelt sich nicht dauerhaft Ladung vor der Lampe. Die Lampe wandelt elektrische Energie in Licht und innere Energie um. Ladung und Energie sind deshalb unbedingt zu unterscheiden.",
+            "en": "Is there less current after a lamp than before it? In an unbranched circuit operating steadily, current is the same everywhere. Charge does not continuously pile up in front of the lamp. The lamp converts electrical energy into light and internal energy. Charge and energy must therefore be distinguished."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Stell dir in der Simulation zwei Zählstellen im selben Drahtkreis vor. Durch beide muss im gleichen Zeitraum dieselbe Ladungsmenge transportiert werden. Eine Verzweigung verändert die Bilanz: Der zufließende Strom verteilt sich auf mehrere Wege, deren Teilströme zusammen wieder den Gesamtstrom ergeben. Die Teilströme müssen nicht gleich groß sein. Diese Regel beschreibt Erhaltung von Ladung, nicht die Helligkeit jeder Lampe. Wenn eine Batterie leer wird, sind nicht alle Elektronen verschwunden. Vielmehr kann die Batterie die nötige Energie nicht mehr ausreichend bereitstellen.",
+            "en": "Imagine two counting points in the same simulated wire loop. The same amount of charge must pass both in the same time. A junction changes the accounting: incoming current splits among several paths, whose currents add up to the total again. The branch currents need not be equal. This rule describes conservation of charge, not the brightness of each lamp. When a battery becomes depleted, its electrons have not all disappeared. Instead, the battery can no longer adequately supply the required energy."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Eine Zeichnung zeigt einen großen Strompfeil vor und einen kleinen hinter derselben Lampe ohne Verzweigung. Welche falsche Vorstellung steckt darin?",
+            "en": "A drawing shows a large current arrow before a lamp and a smaller one after it, with no branches. What misconception does it contain?"
+          }
+        },
+        {
+          "kind": "sources",
+          "items": [
+            {
+              "label": {
+                "de": "OpenStax / Rice University: Strom und Drift",
+                "en": "OpenStax / Rice University: current and drift"
+              },
+              "url": "https://openstax.org/books/college-physics/pages/20-1-current?modal=MH"
+            },
+            {
+              "label": {
+                "de": "BIPM: Ampere und Elementarladung",
+                "en": "BIPM: ampere and elementary charge"
+              },
+              "url": "https://www.bipm.org/en/si-base-units/ampere"
+            },
+            {
+              "label": {
+                "de": "NIST: Geschichte des Ampere",
+                "en": "NIST: history of the ampere"
+              },
+              "url": "https://www.nist.gov/si-redefinition/ampere/ampere-history"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "kind": "cloze",
+      "title": {
+        "de": "1. Lückentext",
+        "en": "1. Fill in the blanks"
+      },
+      "intro": {
+        "de": "Ergänze die Fachwörter aus dem Pfad.",
+        "en": "Complete the terms from this path."
+      },
+      "text": {
+        "de": "Die Stromstärke beschreibt Ladung pro ___. Ihre Einheit heißt ___. Die Einheit der Ladung heißt ___. Den Ladungsbetrag eines Elektrons nennt man ___. Bewegliche Ladungsträger im Metall sind ___. Für positive Ladung wurde die technische ___ festgelegt. In einer Verzweigung verteilt sich der ___. Die Lampe wandelt elektrische ___ um.",
+        "en": "Current describes charge per unit of ___. Its unit is the ___. The unit of charge is the ___. The magnitude of an electron's charge is the elementary ___. Mobile charge carriers in metal are ___. Conventional current ___ was defined for positive charge. At a junction, the ___ splits. A lamp converts electrical ___."
+      }
+    },
+    {
+      "kind": "compare",
+      "title": {
+        "de": "2. Vergleichen und erklären (AB II)",
+        "en": "2. Compare and explain (level II)"
+      },
+      "intro": {
+        "de": "Antworte in drei kurzen Sätzen und begründe.",
+        "en": "Answer in three short sentences and give reasons."
+      },
+      "text": {
+        "de": "Vergleiche den Strom direkt vor und hinter einer Lampe im unverzweigten Kreis. Erkläre mit der Ladungsbilanz, warum die Lampe trotzdem Energie abgeben kann.",
+        "en": "Compare current just before and after a lamp in an unbranched circuit. Use charge conservation to explain why the lamp can still transfer energy."
+      }
+    },
+    {
+      "kind": "reflect",
+      "title": {
+        "de": "3. Deine Entscheidung (AB III)",
+        "en": "3. Your decision (level III)"
+      },
+      "intro": {
+        "de": "Entwickle und begründe eine eigene Idee in drei kurzen Sätzen.",
+        "en": "Develop and justify your own idea in three short sentences."
+      },
+      "text": {
+        "de": "Entwickle ein Tür- oder Verkehrsbild für Stromstärke. Nenne einen Nutzen und eine Grenze deines Bildes.",
+        "en": "Develop a doorway or traffic analogy for current. Explain one useful feature and one limitation."
+      }
+    }
+  ]
+}

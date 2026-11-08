@@ -23,6 +23,10 @@ import {
   type Localized,
   pick,
 } from "./learningPaths.ts";
+import {
+  learningDiagramTitle,
+  learningDiagramUrl,
+} from "./learningDiagrams.ts";
 
 /** Escapes text for HTML. Everything printed goes through here. */
 function esc(text: string): string {
@@ -71,6 +75,9 @@ const STYLE = `
         font-size: 9pt; background: #f2f2f2; border: 0.6pt solid #bbb;
         padding: 2mm 3mm; margin: 0 0 3mm; break-inside: avoid; }
   pre code { background: none; padding: 0; }
+  figure.diagram { margin: 3mm 0; break-inside: avoid; }
+  figure.diagram img { display: block; width: 100%; max-height: 145mm; object-fit: contain; }
+  figure.diagram figcaption { font-size: 9pt; color: #444; margin-top: 2mm; }
 
   .masthead {
     display: flex;
@@ -176,8 +183,16 @@ function renderBlock(block: Block, lang: string): string {
       return `<h3>${L(block.text)}</h3>`;
     case "paragraph":
       return `<p>${I(block.text)}</p>`;
+    case "diagram":
+      return `<figure class="diagram"><img src="${
+        esc(learningDiagramUrl(block.id, lang))
+      }" alt="${esc(learningDiagramTitle(block.id, lang))}" /><figcaption>${
+        L(block.caption)
+      }</figcaption></figure>`;
     case "code":
-      return `${block.caption ? `<p><b>${L(block.caption)}</b></p>` : ""}<pre><code>${L(block.text)}</code></pre>`;
+      return `${
+        block.caption ? `<p><b>${L(block.caption)}</b></p>` : ""
+      }<pre><code>${L(block.text)}</code></pre>`;
     case "list": {
       const tag = block.ordered ? "ol" : "ul";
       const items = block.items.map((i) => `<li>${L(i)}</li>`).join("");
@@ -234,7 +249,9 @@ function renderBlock(block: Block, lang: string): string {
     case "notebook": {
       // On paper there is nothing to click, so the block becomes a plain
       // note saying where the exercise lives.
-      const title = block.title ? `<span class="t">${L(block.title)}</span> ` : "";
+      const title = block.title
+        ? `<span class="t">${L(block.title)}</span> `
+        : "";
       const at = block.cell ? ` (Zelle ${block.cell})` : "";
       return `<div class="callout">${title}${L(block.text)}` +
         ` <em>[Notizbuch: ${esc(block.example)}${at}]</em></div>`;

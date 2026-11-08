@@ -1,0 +1,236 @@
+{
+  "key": "sicherheit-und-blitz",
+  "title": {
+    "de": "Was schützt Leitungen und Menschen?",
+    "en": "What protects wires and people?"
+  },
+  "summary": {
+    "de": "Unterscheide Sicherungen und Fehlerstromschutz und erkenne klare Sicherheitsgrenzen.",
+    "en": "Distinguish overcurrent protection from residual-current protection and recognise safety limits."
+  },
+  "icon": "⚡",
+  "accent": "amber",
+  "minutes": 14,
+  "screens": [
+    {
+      "key": "gefahr",
+      "title": {
+        "de": "Eine Voltzahl ist keine Entwarnung",
+        "en": "A voltage number is not a safety guarantee"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Ein Kabel ist beschädigt. Reicht es, zu wissen, welche Spannung am Gerät steht? Nein: Elektrische Gefahr hängt unter anderem von Stromstärke, Stromweg, Dauer und Stromart ab. Feuchtigkeit und Kontaktbedingungen verändern die Situation zusätzlich. Du darfst daraus keine persönliche sichere Berührungsgrenze ableiten. Ein beschädigtes Gerät wird nicht weiter benutzt.",
+            "en": "A cable is damaged. Is knowing the device's voltage enough? No: electrical danger depends on current, its path, duration and type, among other factors. Moisture and contact conditions also change the situation. You cannot derive a personally safe touch threshold from these details. A damaged device must not remain in use."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Halte Abstand und informiere eine zuständige erwachsene Person; Reparaturen gehören in fachkundige Hände. Trockene Haut ist keine verlässliche elektrische Isolation. Batterien werden weder an Zunge oder Haut getestet noch geöffnet oder kurzgeschlossen. Im Unterricht arbeiten wir ausschließlich mit geprüften, strombegrenzten Kleinspannungsquellen. Geplant und geändert wird spannungsfrei. Die Lehrkraft kontrolliert mögliche Kurzschlusswege und gibt den Aufbau vor dem Einschalten frei. Trockene Hände und ein Arbeitsplatz ohne Getränke gehören dazu. Eine Simulation kann Gefahrenprinzipien verständlich machen, ohne jemanden einer echten elektrischen Wirkung auszusetzen.",
+            "en": "Keep your distance and inform a responsible adult; repairs belong in qualified hands. Dry skin is not dependable electrical insulation. Never test batteries on your tongue or skin, open them or short-circuit them. Lessons use only checked, current-limited low-voltage sources. Planning and changes happen with power disconnected. The teacher checks for possible short-circuit paths and approves the setup before switching on. Keep hands dry and drinks away from the workspace. A simulation can make hazard principles understandable without exposing anyone to an actual electrical effect."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Warum ist „Die Spannung ist klein, also kann nichts passieren“ keine ausreichende Begründung für einen beliebigen Aufbau?",
+            "en": "Why is the voltage is low, so nothing can happen insufficient justification for an arbitrary setup?"
+          }
+        }
+      ]
+    },
+    {
+      "key": "sicherung",
+      "title": {
+        "de": "Zu viel Strom: den Weg unterbrechen",
+        "en": "Too much current: interrupt the path"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Warum soll eine Sicherung einen Stromkreis absichtlich öffnen? Bei Überlast fließt mehr Strom, als die betreffende Leitung verträgt, etwa durch zu viele gleichzeitig betriebene Geräte. Beim Kurzschluss entsteht ein unerwünschter Weg mit sehr kleinem Widerstand. Beides kann Leitungen gefährlich erwärmen. Überstromschutz soll den Kreis rechtzeitig unterbrechen.",
+            "en": "Why should a protective device deliberately open a circuit? Overload means more current than the wiring is designed to carry, for example from too many devices operating together. A short circuit creates an unwanted path with very small resistance. Either can heat wiring dangerously. Overcurrent protection should interrupt the circuit in time."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Eine Schmelzsicherung enthält ein dafür vorgesehenes Element, das bei entsprechender Überlastung schmilzt und den Weg unterbricht. Ein Leitungsschutzschalter öffnet mechanische Kontakte; thermische und magnetische Auslöser reagieren auf verschiedene Überstromsituationen. Solche Einrichtungen sind auf Leitungen und Betriebsbedingungen abgestimmt. Sie schalten nicht bei jeder kleinsten Überschreitung sofort ab und schützen nicht zuverlässig vor jedem Körperstrom. Auslösen ist ein Hinweis auf ein Problem, keine Aufforderung zum Überbrücken oder zum Einsetzen einer stärkeren Sicherung. Auswahl, Fehlersuche, Austausch und Reparatur sind Aufgaben zuständiger Fachkräfte. Du untersuchst nur das Prinzip im Modell.",
+            "en": "A fuse contains a designed element that melts under sufficient overcurrent and breaks the path. A circuit breaker opens mechanical contacts; thermal and magnetic release mechanisms respond to different overcurrent situations. These protective devices are matched to the wiring and operating conditions. They do not necessarily trip instantly at every slight excess and do not reliably protect against every current through a person. Tripping indicates a problem, not permission to bypass protection or install a larger fuse. Selection, diagnosis, replacement and repairs belong to qualified professionals. You investigate only the model principle."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Vergleiche Überlast und Kurzschluss. Welche gemeinsame Wirkung soll die Sicherung verhindern, obwohl die Ursachen verschieden sind?",
+            "en": "Compare overload and short circuit. What shared effect should the protective device prevent even though the causes differ?"
+          }
+        }
+      ]
+    },
+    {
+      "key": "fi",
+      "title": {
+        "de": "Fehlerstrom: eine andere Bilanz",
+        "en": "Residual current: a different balance"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Warum gibt es zusätzlich einen FI-Schalter, auch RCD genannt? Er vergleicht die Ströme in den zugehörigen hin- und zurückführenden Leitern. Eine Differenz kann anzeigen, dass Strom über einen unerwünschten Weg fließt. Dann kann ein geeignetes Gerät schnell abschalten. FI bedeutet Fehlerstrom; RCD ist die englische Abkürzung für diese Schutzgeräteart.",
+            "en": "Why is there also a residual-current device, or RCD? It compares currents in its associated outgoing and returning conductors. A difference may indicate current taking an unwanted path. A suitable device can then disconnect quickly. FI is a German name referring to fault current; RCD is the English abbreviation for this protective device type."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Ein reiner FI/RCD ersetzt nicht die Sicherung gegen Überlast und Kurzschluss. Kombinationsgeräte können beide Funktionen enthalten, die Aufgaben bleiben aber verschieden. Der FI erkennt keinen Menschen und verhindert nicht jeden gefährlichen Kontakt. Unter bestimmten Fehlerbedingungen kann ein Körperstrom fließen, ohne dass die verglichenen Ströme eine entsprechende Differenz zeigen. Deshalb ist ein vorhandener FI keine Erlaubnis zum Berühren aktiver Leiter. Auch eine aufgedruckte Auslösestromstärke ist keine harmlose Körperstromgrenze. Gute Sicherheit kombiniert mehrere Schutzmaßnahmen. Du öffnest oder prüfst keine Verteiler; zuständige Fachpersonen übernehmen Installation und Instandhaltung.",
+            "en": "A plain RCD does not replace protection against overload and short circuits. Combined devices can provide both functions, but the jobs remain different. An RCD does not detect a person and cannot prevent every dangerous contact. Under some fault conditions, current can pass through a body without causing a corresponding imbalance in the conductors being compared. An installed RCD is therefore no permission to touch live conductors. A printed trip-current rating is not a harmless body-current threshold either. Good safety combines multiple measures. Do not open or test distribution boards; responsible qualified personnel handle installation and maintenance."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Erkläre, warum „Sicherung“ und „FI“ keine austauschbaren Antworten auf jede elektrische Gefahr sind. Nenne jeweils die beobachtete Größe.",
+            "en": "Explain why fuse and RCD are not interchangeable answers to every electrical danger. Name what each responds to."
+          }
+        }
+      ]
+    },
+    {
+      "key": "blitz",
+      "title": {
+        "de": "Beim Donner zählt rechtzeitiger Schutz",
+        "en": "Thunder calls for timely shelter"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Du hörst beim Ausflug Donner. Wartest du erst auf einen besonders nahen Blitz? Nein: Suche rechtzeitig ein geeignetes festes Gebäude oder ein geschlossenes Fahrzeug mit Metallkarosserie auf. Bäume und offene Unterstände bieten keinen gleichwertigen Schutz. Amtliche Warnungen und Anweisungen verantwortlicher Personen haben Vorrang. Eine Entfernungsschätzung erklärt keinen Aufenthaltsort für sicher.",
+            "en": "You hear thunder during an outing. Should you wait for a particularly close flash? No: promptly seek a suitable substantial building or a closed metal-bodied vehicle. Trees and open shelters do not provide equivalent protection. Follow official warnings and responsible adults' instructions. Estimating a distance does not establish that a location is safe."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Beim Gewitter werden große Ladungsmengen getrennt. Ein Blitz ist eine starke elektrische Entladung; die schnelle Erwärmung des Luftkanals erzeugt den Donner. In einem geeigneten Fahrzeug kann die Metallhülle den Blitzstrom überwiegend außen führen. Dieses Prinzip heißt Faradayscher Käfig; die Gummireifen sind nicht der entscheidende Schutz. Andere Unwettergefahren bleiben bestehen. Auch drinnen hältst du Abstand zu Fenstern und vermeidest Berührung elektrischer Geräte, Leitungen und Wasserinstallationen während des Gewitters. Ein guter Ausflugsplan klärt vorher, welcher Schutzraum erreichbar ist. Physikalisches Wissen hilft besonders dann, wenn daraus frühzeitig eine sichere Entscheidung wird.",
+            "en": "Thunderstorms separate large amounts of charge. Lightning is a powerful electrical discharge; rapid heating of the air channel produces thunder. In a suitable vehicle, the metal body can conduct most lightning current around the outside. This principle is called a Faraday cage; rubber tyres are not the main protection. Other severe-weather hazards remain. Indoors, also stay away from windows and avoid touching electrical equipment, wires and plumbing during a storm. A good outing plan identifies accessible shelter beforehand. Physics is especially useful when it leads to an early safe decision."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Entwirf eine kurze Warnung, die eine konkrete Schutzhandlung nennt statt nur „Vorsicht!“ zu sagen. Warum ist ein erreichbarer Schutzraum wichtig?",
+            "en": "Write a short warning naming a concrete protective action instead of merely saying be careful. Why does accessible shelter matter?"
+          }
+        },
+        {
+          "kind": "sources",
+          "items": [
+            {
+              "label": {
+                "de": "Unfallkasse NRW / Sichere Schule: Elektrik",
+                "en": "Unfallkasse NRW / Safe School: electrical experiments"
+              },
+              "url": "https://www.sichere-schule.de/physik/praktisches-arbeiten/elektrik"
+            },
+            {
+              "label": {
+                "de": "Universität Mainz: Elektrische Schutzeinrichtungen",
+                "en": "University of Mainz: electrical protective devices"
+              },
+              "url": "https://www.jcp.physik.uni-mainz.de/downloads/unterrichtsreihen/leistung_aber_sicher/Unterrichtsreihe_Leistung_aber_sicher_Artikel.pdf"
+            },
+            {
+              "label": {
+                "de": "DKE: Fehlerstromschutz und Überstromschutz",
+                "en": "DKE: residual-current and overcurrent protection"
+              },
+              "url": "https://www.dke.de/de/arbeitsfelder/core-safety/normenhinweise/konzept-0100-410"
+            },
+            {
+              "label": {
+                "de": "NOAA / National Weather Service: Gewitterschutz",
+                "en": "NOAA / National Weather Service: lightning safety"
+              },
+              "url": "https://www.weather.gov/safety/lightning-indoors"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "kind": "cloze",
+      "title": {
+        "de": "1. Lückentext",
+        "en": "1. Fill in the blanks"
+      },
+      "intro": {
+        "de": "Ergänze die Fachwörter aus dem Pfad.",
+        "en": "Complete the terms from this path."
+      },
+      "text": {
+        "de": "Zu viel Strom für die Leitung heißt ___. Ein fast widerstandsloser Fehlerweg heißt ___. Ein schmelzendes Element gehört zur ___. Mechanische Kontakte öffnet der ___. Hin- und Rückströme vergleicht der ___. Ihre Differenz kann einen ___ anzeigen. Die schnelle Erwärmung des Blitzkanals verursacht den ___. Die schützende Metallhülle veranschaulicht den Faradayschen ___.",
+        "en": "Too much current for the wiring is an ___. An almost resistance-free fault path is a short ___. A melting element belongs to a ___. Mechanical contacts are opened by a circuit ___. Outgoing and returning currents are compared by an ___. Their difference can indicate a residual ___. Rapid heating of a lightning channel produces ___. The protective metal shell illustrates a Faraday ___."
+      }
+    },
+    {
+      "kind": "compare",
+      "title": {
+        "de": "2. Vergleichen und erklären (AB II)",
+        "en": "2. Compare and explain (level II)"
+      },
+      "intro": {
+        "de": "Antworte in drei kurzen Sätzen und begründe.",
+        "en": "Answer in three short sentences and give reasons."
+      },
+      "text": {
+        "de": "Vergleiche Leitungsschutz und FI/RCD. Erkläre, warum beide unterschiedliche Fehler erkennen und keiner eine Berührungserlaubnis gibt.",
+        "en": "Compare overcurrent protection and an RCD. Explain why they detect different faults and neither gives permission to touch electrical conductors."
+      }
+    },
+    {
+      "kind": "reflect",
+      "title": {
+        "de": "3. Deine Entscheidung (AB III)",
+        "en": "3. Your decision (level III)"
+      },
+      "intro": {
+        "de": "Entwickle und begründe eine eigene Idee in drei kurzen Sätzen.",
+        "en": "Develop and justify your own idea in three short sentences."
+      },
+      "text": {
+        "de": "Entwirf eine kurze Sicherheitskarte für einen Ausflug oder Schulversuch. Begründe eine konkrete Handlung und nenne, wer bei Unsicherheit entscheidet.",
+        "en": "Design a short safety card for an outing or school experiment. Justify a concrete action and state who decides when there is uncertainty."
+      }
+    }
+  ]
+}

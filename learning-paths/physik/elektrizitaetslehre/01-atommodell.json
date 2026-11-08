@@ -1,0 +1,230 @@
+{
+  "key": "atommodell",
+  "title": {
+    "de": "Was steckt in einem Stück Holz?",
+    "en": "What is inside a piece of wood?"
+  },
+  "summary": {
+    "de": "Vom Teil-Gedanken zum kleinen Atomkern: Modelle erklären Unsichtbares.",
+    "en": "From dividing wood to a tiny nucleus: models explain the invisible."
+  },
+  "icon": "⚡",
+  "accent": "amber",
+  "minutes": 14,
+  "screens": [
+    {
+      "key": "teilen",
+      "title": {
+        "de": "Immer weiter teilen?",
+        "en": "Keep dividing?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Stell dir vor, du teilst ein Holzstück in Gedanken immer weiter. Gibt es irgendwann kleinste Bausteine? Die griechischen Denker Leukipp und Demokrit vermuteten solche Bausteine. Sie nannten sie Atome: Das griechische Wort atomos bedeutet unteilbar. Dafür hatten sie noch keine experimentellen Belege.",
+            "en": "Imagine dividing a piece of wood into smaller and smaller pieces in your mind. Would you eventually reach smallest building blocks? The Greek thinkers Leucippus and Democritus proposed such building blocks. They called them atoms: the Greek word atomos means indivisible. They did not yet have experimental evidence."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Das war eine philosophische Vermutung, kein Beweis. Aus „sehr klein“ folgt nicht „nichts“. Heute wissen wir durch viele verschiedene Experimente, dass Stoffe aus Atomen bestehen. Holz enthält mehrere Arten davon, die in großen Molekülen verbunden sind; ein Molekül ist eine Verbindung aus Atomen. Ein Atom ist also kein winziges fertiges Holzstück. Außerdem ist es selbst zusammengesetzt. Ein Modell ist eine vereinfachte Vorstellung, mit der wir Beobachtungen erklären und neue Vorhersagen prüfen.",
+            "en": "This was a philosophical proposal, not a proof. Very small does not mean nothing. Many different experiments now show that materials consist of atoms. Wood contains several kinds, joined into large molecules; a molecule is a group of bonded atoms. An atom is therefore not a tiny ready-made piece of wood. It also has internal parts. A model is a simplified representation that helps us explain observations and test new predictions."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Welche zusätzliche Beobachtung würdest du verlangen, bevor du aus einer guten Idee gesichertes Wissen machst? Beschreibe den Unterschied zwischen Vermutung und überprüfbarem Modell.",
+            "en": "What extra observation would you want before treating a good idea as established knowledge? Describe the difference between a proposal and a testable model."
+          }
+        }
+      ]
+    },
+    {
+      "key": "bausteine",
+      "title": {
+        "de": "Drei Bausteine, zwei Ladungen",
+        "en": "Three particles, two charges"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Was wäre auf einem vergrößerten Bauplan eines Atoms zu sehen? In der Mitte liegt der Atomkern. Er enthält positiv geladene Protonen und meist auch Neutronen ohne elektrische Ladung. Um den Kern befindet sich die Elektronenhülle mit negativ geladenen Elektronen. Gewöhnlicher Wasserstoff hat einen Kern ohne Neutron.",
+            "en": "What would an enlarged plan of an atom show? At its centre is the nucleus. It contains positively charged protons and usually also neutrons with no electric charge. Around the nucleus is the electron region containing negatively charged electrons. Ordinary hydrogen has a nucleus without a neutron."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Ladung ist eine Eigenschaft, durch die Teilchen elektrische Kräfte ausüben. Proton und Elektron tragen gleich große, aber entgegengesetzte Ladungen. Gleichnamige Ladungen stoßen sich ab, ungleichnamige ziehen sich an. Ein neutrales Atom enthält gleich viele Protonen und Elektronen: Seine Ladungen gleichen sich insgesamt aus. Neutral bedeutet nicht ladungsfrei. Verliert ein Atom Elektronen, wird es positiv geladen; nimmt es welche auf, negativ. Ein solches geladenes Atom heißt Ion. Auch ein ganzes Molekül kann ein Ion sein.",
+            "en": "Charge is a property that makes particles exert electric forces. A proton and an electron have equal amounts of charge with opposite signs. Like charges repel; unlike charges attract. A neutral atom has equal numbers of protons and electrons, so its charges balance overall. Neutral does not mean containing no charges. Losing electrons makes an atom positive; gaining electrons makes it negative. Such a charged atom is called an ion. A whole molecule can also be an ion."
+          }
+        },
+        {
+          "kind": "diagram",
+          "id": "atom",
+          "caption": {
+            "de": "Helium: zwei Protonen und zwei Neutronen im vergrößerten Kern, zwei Elektronen in der Hülle. Größen und Positionen sind schematisch, keine festen Bahnen.",
+            "en": "Helium: two protons and two neutrons in an enlarged nucleus, two electrons in the surrounding region. Sizes and positions are schematic, not fixed orbits."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Zeichne ein neutrales Modell mit drei Protonen und drei Elektronen. Streiche ein Elektron und begründe, welche Gesamtladung übrig bleibt.",
+            "en": "Draw a neutral model with three protons and three electrons. Remove one electron and explain the sign of the remaining total charge."
+          }
+        }
+      ]
+    },
+    {
+      "key": "goldfolie",
+      "title": {
+        "de": "Ein überraschender Umweg",
+        "en": "An unexpected deflection"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Wie erforscht man etwas, das kein Auge direkt erkennt? Rutherfords Team ließ Alphateilchen auf eine sehr dünne Goldfolie treffen. Alphateilchen sind schnelle, positiv geladene Heliumkerne mit zwei Protonen und zwei Neutronen. Ein Nachweisgerät zeigte, wohin sie nach der Folie flogen. Dies ist Wissenschaftsgeschichte, kein Schulversuch zum Nachbauen.",
+            "en": "How can you investigate something your eyes cannot see directly? Rutherford's team directed alpha particles at a very thin gold foil. Alpha particles are fast, positively charged helium nuclei containing two protons and two neutrons. A detector showed where they travelled after the foil. This is scientific history, not an experiment to copy."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Die meisten Teilchen flogen nahezu gerade durch. Einige wurden abgelenkt; sehr wenige kamen sogar stark zurück. Eine gleichmäßig verteilte positive Ladung konnte diese seltenen starken Ablenkungen nicht gut erklären. Rutherford schloss auf einen sehr kleinen, dichten, positiv geladenen Kern, in dem fast die gesamte Atommasse sitzt. Nahe Vorbeiflüge führen zu starker elektrischer Abstoßung. Die Beobachtung zeigte nicht kleine Planetenbahnen der Elektronen. Sie lieferte vor allem Hinweise darauf, wie Ladung und Masse im Atom verteilt sind.",
+            "en": "Most particles passed almost straight through. Some were deflected; very few even turned sharply backwards. A spread-out positive charge could not explain those rare large deflections well. Rutherford inferred a very small, dense, positively charged nucleus holding almost all the atomic mass. Close approaches produce strong electric repulsion. The observation did not reveal little planetary orbits of electrons. It mainly provided evidence about how charge and mass are distributed inside an atom."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Verbinde „meist gerade durch“ und „selten stark abgelenkt“ jeweils mit einer Eigenschaft des Kernmodells. Warum braucht die Erklärung beide Beobachtungen?",
+            "en": "Connect mostly straight through and rarely strongly deflected with different features of the nuclear model. Why does the explanation need both observations?"
+          }
+        }
+      ]
+    },
+    {
+      "key": "massstab",
+      "title": {
+        "de": "Ein Stadion mit winziger Mitte",
+        "en": "A stadium with a tiny centre"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Stell dir ein Atom so groß wie ein Stadion von etwa 100 Metern vor. Sein Kern wäre im groben Größenmodell nur ungefähr einen Millimeter groß. Das Verhältnis hängt vom Atom ab: Es ist ein Anschauungsbild, kein maßgetreuer Bauplan jedes Elements. Die Hülle bestimmt den größten Teil der Ausdehnung.",
+            "en": "Imagine an atom enlarged to a stadium about 100 metres across. In this rough size model, its nucleus would be only about a millimetre across. The ratio depends on the atom: this is an illustration, not an exact plan for every element. The electron region accounts for most of the atom's extent."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Ein Proton hat ungefähr die Masse von 1836 Elektronen. Deshalb stecken näherungsweise mehr als 99,9 Prozent der Atommasse im Kern. Größe und Masse sind also sehr unterschiedlich verteilt. Das historische Bohr-Modell ordnete Elektronen bestimmten Schalen zu. Solche Schalenbilder helfen beim Sortieren, sind aber keine Fotografien. Elektronen kreisen nicht wie kleine Planeten auf festgelegten Bahnen. Moderne Modelle beschreiben Aufenthaltswahrscheinlichkeiten: Sie sagen, in welchen Bereichen ein Elektron bei einer Messung eher gefunden wird. Für elektrische Vorgänge genügt zunächst die Unterscheidung zwischen Kern und Elektronen.",
+            "en": "A proton has approximately the mass of 1836 electrons. Consequently, more than 99.9 percent of an atom's mass is approximately concentrated in its nucleus. Size and mass are distributed very differently. The historical Bohr model assigned electrons to particular shells. Shell diagrams help organise ideas, but they are not photographs. Electrons do not circle like tiny planets on fixed paths. Modern models describe probabilities of finding an electron: they indicate where a measurement is more likely to detect it. For electrical processes, distinguishing the nucleus from electrons is enough initially."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Welche zwei Warnhinweise würdest du neben ein Atomposter schreiben, damit niemand Größenverhältnis und Elektronenbahnen wörtlich nimmt?",
+            "en": "What two warnings would you place beside an atom poster so nobody takes its sizes and electron paths literally?"
+          }
+        },
+        {
+          "kind": "sources",
+          "items": [
+            {
+              "label": {
+                "de": "OpenStax / Rice University: Aufbau und Modelle des Atoms",
+                "en": "OpenStax / Rice University: atomic structure and models"
+              },
+              "url": "https://openstax.org/books/physics/pages/22-1-the-structure-of-the-atom"
+            },
+            {
+              "label": {
+                "de": "NIST: Proton-Elektron-Massenverhältnis",
+                "en": "NIST: proton–electron mass ratio"
+              },
+              "url": "https://srd.nist.gov/jpcrdreprint/5.0064853.pdf"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "kind": "cloze",
+      "title": {
+        "de": "1. Lückentext",
+        "en": "1. Fill in the blanks"
+      },
+      "intro": {
+        "de": "Ergänze die Fachwörter aus dem Pfad.",
+        "en": "Complete the terms from this path."
+      },
+      "text": {
+        "de": "Die antike Vorstellung war eine ___. Atome sind heute keine unteilbaren ___. In der Mitte liegt der ___. Positiv geladen sind die ___. Negativ geladen sind die ___. Ungeladen sind die ___. Ein geladenes Atom heißt ___. Rutherford untersuchte eine dünne ___. Bohrs Darstellung ist ein historisches ___.",
+        "en": "The ancient idea was a ___. Atoms are not indivisible building ___. At the centre lies the ___. The positively charged particles are ___. The negatively charged particles are ___. The uncharged particles are ___. A charged atom is an ___. Rutherford investigated a thin gold ___. Bohr's representation is a historical ___."
+      }
+    },
+    {
+      "kind": "compare",
+      "title": {
+        "de": "2. Vergleichen und erklären (AB II)",
+        "en": "2. Compare and explain (level II)"
+      },
+      "intro": {
+        "de": "Antworte in drei kurzen Sätzen und begründe.",
+        "en": "Answer in three short sentences and give reasons."
+      },
+      "text": {
+        "de": "Vergleiche Demokrits Teil-Gedanken mit Rutherfords Goldfolienversuch. Was macht die zweite Begründung überprüfbarer?",
+        "en": "Compare Democritus's dividing idea with Rutherford's gold-foil experiment. What makes the second explanation more testable?"
+      }
+    },
+    {
+      "kind": "reflect",
+      "title": {
+        "de": "3. Deine Entscheidung (AB III)",
+        "en": "3. Your decision (level III)"
+      },
+      "intro": {
+        "de": "Entwickle und begründe eine eigene Idee in drei kurzen Sätzen.",
+        "en": "Develop and justify your own idea in three short sentences."
+      },
+      "text": {
+        "de": "Entwirf eine Beschriftung für ein Atommodell im Museum. Entscheide, welche Vereinfachung unbedingt genannt werden muss, und begründe.",
+        "en": "Design a label for an atom model in a museum. Decide which simplification must be mentioned and explain why."
+      }
+    }
+  ]
+}

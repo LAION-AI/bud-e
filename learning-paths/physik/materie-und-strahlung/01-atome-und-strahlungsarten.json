@@ -10,7 +10,7 @@
   },
   "icon": "⚛️",
   "accent": "violet",
-  "minutes": 22,
+  "minutes": 15,
   "screens": [
     {
       "key": "kern",
@@ -22,15 +22,15 @@
         {
           "kind": "lead",
           "text": {
-            "de": "Ein Atom ist nicht einfach eine massive winzige Kugel. Im Kern sitzen positiv geladene Protonen und elektrisch neutrale Neutronen. Die negative Elektronenladung gehört zur Hülle. Fast die gesamte Masse liegt im Kern, während die Hülle die Größenordnung des Atoms bestimmt. Eine einfache Zeichnung ist gewöhnlich nicht maßstabsgetreu.",
-            "en": "An atom is not simply a tiny solid ball. Its nucleus contains positively charged protons and electrically neutral neutrons. Negative electron charge belongs to the surrounding region. Almost all atomic mass is concentrated in the nucleus, while the electron region sets the atom's overall scale. A simple drawing is usually not to scale."
+            "de": "Was steckt in einem Stück Kreide? Ein Atom ist nicht einfach eine massive winzige Kugel. Im Kern sitzen positiv geladene Protonen und elektrisch neutrale Neutronen. Die negative Elektronenladung gehört zur Hülle. Fast die gesamte Masse liegt im Kern, während die Hülle die Größenordnung des Atoms bestimmt. Eine einfache Zeichnung ist gewöhnlich nicht maßstabsgetreu.",
+            "en": "What is inside a piece of chalk? An atom is not simply a tiny solid ball. Its nucleus contains positively charged protons and electrically neutral neutrons. Negative electron charge belongs to the surrounding region. Almost all atomic mass is concentrated in the nucleus, while the electron region sets the atom's overall scale. A simple drawing is usually not to scale."
           }
         },
         {
           "kind": "paragraph",
           "text": {
-            "de": "Protonen und Neutronen heißen zusammen Nukleonen. Zwischen ihnen wirkt auf sehr kurzen Abständen die starke Kernwechselwirkung. Sie kann trotz der elektrischen Abstoßung zwischen Protonen für gebundene Kerne sorgen. Nicht jede Kombination ist stabil. In der Hülle erklärt elektrische Wechselwirkung viele chemische und elektrische Eigenschaften. Kernvorgänge sind davon zu unterscheiden. Ein glühender Draht und ein radioaktiver Stoff geben beide Energie ab, aber nicht durch denselben mikroskopischen Prozess. Wir betrachten Kerne ausschließlich in Modellen und Simulationen. Weder unbekannte Mineralien noch alte Leuchtfarben, Rauchmelder oder andere mögliche Strahlungsquellen sollen gesammelt, geöffnet oder untersucht werden. Unsichtbare Vorgänge sind kein Anlass für riskante Materialsuche.",
-            "en": "Protons and neutrons together are called nucleons. The strong nuclear interaction acts between them over very short distances and can bind nuclei despite the electrical repulsion between protons. Not every combination is stable. Electrical interactions in the surrounding electron region explain many chemical and electrical properties; nuclear processes must be distinguished from them. A glowing wire and a radioactive substance both release energy, but not through the same microscopic process. We study nuclei only through models and simulations. Do not collect, open or investigate unknown minerals, old luminous paint, smoke detectors or other possible radiation sources. Invisible processes are not an invitation to search for risky materials."
+            "de": "Protonen und Neutronen heißen zusammen Nukleonen. Zwischen ihnen wirkt auf sehr kurzen Abständen die starke Kernwechselwirkung. Sie kann trotz der elektrischen Abstoßung zwischen Protonen für gebundene Kerne sorgen. Nicht jede Kombination ist stabil. In der Hülle erklärt elektrische Wechselwirkung viele chemische und elektrische Eigenschaften. Kernvorgänge sind davon zu unterscheiden. Ein glühender Draht und ein radioaktiver Stoff geben beide Energie ab, aber nicht durch denselben mikroskopischen Prozess. Hier arbeitest du mit Modellen und Daten. Reale Strahlungsquellen gehören nur in zugelassene Schulversuche unter Aufsicht der Lehrkraft.",
+            "en": "Protons and neutrons together are called nucleons. The strong nuclear interaction acts between them over very short distances and can bind nuclei despite the electrical repulsion between protons. Not every combination is stable. Electrical interactions in the surrounding electron region explain many chemical and electrical properties; nuclear processes must be distinguished from them. A glowing wire and a radioactive substance both release energy, but not through the same microscopic process. Here you work with models and data. Real radiation sources belong only in approved school experiments supervised by your teacher."
           }
         },
         {
@@ -41,8 +41,8 @@
             "en": "Pause and think"
           },
           "text": {
-            "de": "Warum ist ein Atommodell ohne Maßstabsangabe keine verlässliche Abbildung der wirklichen Größenverhältnisse? Die Zeichnung eines großen Kerns mit eng darum kreisenden Punkten ist meist eine Orientierungsskizze. Sie zeigt weder Größenmaßstab noch das moderne Verhalten der Elektronen vollständig. Beschrifte ausdrücklich, welche Information sie liefern soll: Ladung, Teilchenart oder Kernzahl. So bleibt das Bild nützlich, ohne ein falsches Miniatur-Sonnensystem als vollständige Wirklichkeit zu behaupten. Ein Modellwechsel erweitert die Erklärung statt sie beliebig zu machen.",
-            "en": "Why is an atomic drawing without scale information not a reliable picture of actual size relationships? A large nucleus with nearby orbiting dots is usually a schematic guide, not an accurate scale or full modern electron description. Label what it is intended to show: charge, particle type or nuclear number. This keeps it useful without presenting a miniature solar system as complete reality. Changing models extends explanation rather than making it arbitrary."
+            "de": "Eine Zeichnung zeigt einen großen Kern und Elektronen direkt daneben. Was könnte daran einen falschen Eindruck von einem echten Atom vermitteln?",
+            "en": "A drawing shows a large nucleus with electrons right beside it. What could give a misleading impression of a real atom?"
           }
         }
       ]
@@ -57,8 +57,8 @@
         {
           "kind": "lead",
           "text": {
-            "de": "Die Ordnungszahl Z zählt die Protonen und bestimmt das chemische Element. Die Massenzahl A zählt Protonen und Neutronen zusammen. Daraus ergibt sich die Neutronenzahl N = A − Z. Kohlenstoff besitzt immer sechs Protonen. Kohlenstoff-12 hat sechs Neutronen, Kohlenstoff-14 acht. Solche Varianten desselben Elements heißen Isotope.",
-            "en": "Atomic number Z counts protons and determines the element. Mass number A counts protons and neutrons together. The neutron number is therefore N = A − Z. Carbon always has six protons. Carbon-12 has six neutrons; carbon-14 has eight. These variants of the same element are called isotopes."
+            "de": "Warum gibt es verschiedene Kohlenstoffsorten? Die Ordnungszahl Z zählt die Protonen und bestimmt das chemische Element. Die Massenzahl A zählt Protonen und Neutronen zusammen. Daraus ergibt sich die Neutronenzahl N = A − Z. Kohlenstoff besitzt immer sechs Protonen. Kohlenstoff-12 hat sechs Neutronen, Kohlenstoff-14 acht. Solche Varianten desselben Elements heißen Isotope.",
+            "en": "Why are there different kinds of carbon? Atomic number Z counts protons and determines the element. Mass number A counts protons and neutrons together. The neutron number is therefore N = A − Z. Carbon always has six protons. Carbon-12 has six neutrons; carbon-14 has eight. These variants of the same element are called isotopes."
           }
         },
         {
@@ -76,8 +76,8 @@
             "en": "Pause and think"
           },
           "text": {
-            "de": "Wie würdest du Kohlenstoff-12, Kohlenstoff-14 und ein Kohlenstoff-Ion in einer Skizze eindeutig unterscheiden? Für ¹⁴₆C ergibt A−Z acht Neutronen. Eine Änderung auf fünf Elektronen würde dagegen die Kernzahlen nicht verändern, sondern einen anderen Ladungszustand erzeugen. Zwei getrennte Beschriftungsfelder für Kern und Hülle helfen deshalb beim Vergleichen. Prüfe erst die Protonenzahl, wenn du das Element bestimmen willst. Eine große Zahl im Namen allein sagt weder die Elektronenzahl noch eine persönliche Strahlungsgefahr aus.",
-            "en": "How would you clearly distinguish carbon-12, carbon-14 and a carbon ion in a diagram? For ¹⁴₆C, A−Z gives eight neutrons. Changing to five electrons would alter charge, not nuclear numbers. Separate labels for nucleus and electron region help comparison. Check proton number to identify the element. A large number in an isotope name alone states neither electron count nor personal radiation risk."
+            "de": "Wie würdest du Kohlenstoff-12, Kohlenstoff-14 und ein Kohlenstoff-Ion in einer Skizze eindeutig unterscheiden?",
+            "en": "How would you clearly distinguish carbon-12, carbon-14 and a carbon ion in a diagram?"
           }
         }
       ]
@@ -92,15 +92,15 @@
         {
           "kind": "lead",
           "text": {
-            "de": "Bei einem Alphazerfall verlässt ein Heliumkern mit zwei Protonen und zwei Neutronen den ursprünglichen Kern. Die Massenzahl sinkt um vier, die Ordnungszahl um zwei. Alphateilchen sind positiv geladen und geben auf kurzen Wegen viel Energie ab. Betastrahlung kann aus Elektronen oder Positronen bestehen. Beim hier betrachteten Beta-minus-Zerfall wird im Kern ein Neutron zu einem Proton; dabei entstehen ein Elektron und ein Antineutrino.",
-            "en": "In alpha decay, a helium nucleus containing two protons and two neutrons leaves the original nucleus. Mass number decreases by four and atomic number by two. Alpha particles carry positive charge and deposit substantial energy over short paths. Beta radiation can consist of electrons or positrons. In the beta-minus case considered here, a neutron in the nucleus becomes a proton, producing an electron and an antineutrino."
+            "de": "Was bedeuten Alpha, Beta und Gamma? Radioaktivität bedeutet: Instabile Atomkerne wandeln sich spontan um und geben dabei Strahlung ab. Alphastrahlung besteht aus Heliumkernen mit zwei Protonen und zwei Neutronen. Betastrahlung besteht aus Elektronen oder Positronen. Ein Positron ist das positiv geladene Gegenstück zum Elektron. Beide entstehen beim jeweiligen Kernprozess neu; sie kommen nicht aus der Atomhülle.",
+            "en": "What do alpha, beta and gamma mean? Radioactivity means that unstable atomic nuclei change spontaneously and emit radiation. Alpha radiation consists of helium nuclei with two protons and two neutrons. Beta radiation consists of electrons or positrons. A positron is the positively charged counterpart of an electron. Both are newly produced in the respective nuclear process; they do not come from the electron shell."
           }
         },
         {
           "kind": "paragraph",
           "text": {
-            "de": "Das Betaelektron war also nicht einfach vorher ein Hüllenelektron. Die Massenzahl bleibt beim Beta-minus-Zerfall gleich, die Ordnungszahl steigt um eins. Gammastrahlung ist elektromagnetische Strahlung aus einem angeregten Kern. Sie ändert für sich genommen weder Protonen- noch Nukleonenzahl. Diese Eigenschaften erklären unterschiedliche Ablenkung und Wechselwirkung, nicht bloß drei Namen. Eine Tabelle hilft beim Vergleichen. Die Reichweite hängt zusätzlich von Energie und Material ab; pauschale Schutzversprechen aus einer Schulskizze sind unzulässig. Keine dieser Strahlungsarten wird hier mit echten Quellen ausprobiert.",
-            "en": "The beta electron was therefore not simply an electron previously orbiting outside the nucleus. In beta-minus decay, mass number stays unchanged and atomic number increases by one. Gamma radiation is electromagnetic radiation emitted by an excited nucleus. By itself it changes neither proton number nor nucleon number. These properties explain different deflection and interactions, not merely three labels. A table helps compare them. Range also depends on energy and material; a school diagram cannot justify blanket shielding guarantees. None of these radiation types is tested here using actual sources."
+            "de": "Beim Beta-minus-Zerfall wird ein Neutron zu einem Proton; dabei entstehen ein Elektron und ein weiteres winziges Teilchen, ein Antineutrino. Gammastrahlung ist hochenergetisches Licht aus einem angeregten Kern: Er besitzt zunächst überschüssige Energie und gibt sie ab. Gamma verändert allein nicht die Anzahl der Kernbausteine. Die Tabelle zeigt, wie sich Massenzahl A und Protonenzahl Z verändern.",
+            "en": "In beta-minus decay, a neutron becomes a proton, producing an electron and another tiny particle, an antineutrino. Gamma radiation is high-energy light from an excited nucleus: it initially has excess energy and releases it. Gamma emission alone does not change the number of nuclear particles. The table shows changes in mass number A and proton number Z."
           }
         },
         {
@@ -172,8 +172,8 @@
             "en": "Pause and think"
           },
           "text": {
-            "de": "Vergleiche beim Alpha- und Beta-minus-Zerfall, welche Kernzahlen sich verändern und warum die Produkte verschieden sind. Bei Gamma-Abgabe kann der Kern Energie verlieren, ohne dass sich A oder Z ändern. Beim Alpha-Zerfall ändern sich beide Zahlen. Die Tabelle unterscheidet also Kernzusammensetzung von Energiezustand. Ein gleichbleibendes Elementsymbol beweist nicht, dass überhaupt nichts passiert ist. Umgekehrt bedeutet ein ausgesandtes Elektron beim Beta-minus-Zerfall nicht, dass lediglich die Hülle ein Elektron verloren hätte.",
-            "en": "Compare which nuclear numbers change in alpha and beta-minus decay and why their products differ. Gamma emission can reduce nuclear energy without changing A or Z, while alpha decay changes both. The table distinguishes composition from energy state. An unchanged element symbol does not prove nothing happened. Conversely, an electron emitted in beta-minus decay does not mean only the surrounding electron region lost one electron."
+            "de": "Was verlässt den Kern beim Alpha-Zerfall, was entsteht beim Beta-minus-Zerfall? Erkläre damit die Unterschiede in der Tabelle.",
+            "en": "What leaves the nucleus in alpha decay, and what is produced in beta-minus decay? Use this to explain the differences in the table."
           }
         }
       ]
@@ -188,15 +188,15 @@
         {
           "kind": "lead",
           "text": {
-            "de": "Ionisierende Strahlung kann Elektronen aus Atomen oder Molekülen entfernen. Dadurch entstehen Ionen und Veränderungen im Material. In lebendem Gewebe können daraus Schäden an biologisch wichtigen Strukturen folgen. Ob und wie stark eine Wirkung entsteht, hängt unter anderem von Strahlungsart, Energie, Dosis und betroffenem Gewebe ab. Unsichtbar bedeutet weder automatisch gefährlich noch automatisch harmlos.",
-            "en": "Ionising radiation can remove electrons from atoms or molecules, producing ions and changing the material. In living tissue, this can damage biologically important structures. Whether an effect occurs and how strong it is depend on radiation type, energy, dose and affected tissue, among other factors. Invisible does not automatically mean dangerous or harmless."
+            "de": "Warum lässt sich ein Röntgengerät abschalten? Ionisierende Strahlung kann Elektronen aus Atomen oder Molekülen entfernen. Das heißt Ionisation. Dadurch entstehen Ionen, also elektrisch geladene Atome oder Moleküle. In lebendem Gewebe können daraus Schäden an wichtigen Strukturen folgen. Ob und wie stark eine Wirkung entsteht, hängt von Strahlungsart, Energie, Dosis und betroffenem Gewebe ab. Unsichtbar bedeutet weder automatisch gefährlich noch automatisch harmlos.",
+            "en": "Why can an X-ray machine be switched off? Ionising radiation can remove electrons from atoms or molecules. This is ionisation. It produces ions: electrically charged atoms or molecules. In living tissue, this can damage important structures. Whether an effect occurs and how strong it is depend on radiation type, energy, dose and affected tissue. Invisible does not automatically mean dangerous or harmless."
           }
         },
         {
           "kind": "paragraph",
           "text": {
-            "de": "Röntgenstrahlung ist wie Gammastrahlung elektromagnetisch, entsteht aber typischerweise bei anderen Prozessen, etwa beim Abbremsen schneller Elektronen. Ein ausgeschaltetes medizinisches Röntgengerät ist deshalb nicht mit einer fortlaufend zerfallenden radioaktiven Quelle gleichzusetzen. Sichtbares Licht und übliche Mobilfunkstrahlung sind nicht ionisierend; das bedeutet nicht, dass jede beliebige Intensität folgenlos wäre. Starke Strahlung kann beispielsweise erwärmen oder Augen schädigen. Die richtige Frage ist immer konkret: Welche Art, welche Einwirkung, welches Material? Für den Unterricht verwenden wir nur Datensätze und Simulationen. Persönliche Gesundheitsentscheidungen lassen sich daraus nicht ableiten und gehören in fachkundige Beratung.",
-            "en": "Like gamma rays, X-rays are electromagnetic radiation, but they typically arise from other processes, such as rapid electrons slowing down. A switched-off medical X-ray machine is therefore not the same as a continuously decaying radioactive source. Visible light and ordinary radio communication are non-ionising; that does not mean every possible intensity is without effects. Intense radiation can, for example, cause heating or eye injury. The useful question is specific: which type, which exposure and which material? We use supplied data and simulations only. These lessons do not determine personal healthcare decisions, which require qualified professional advice."
+            "de": "Röntgenstrahlung ist wie Gammastrahlung elektromagnetisch, entsteht aber typischerweise bei anderen Prozessen, etwa beim Abbremsen schneller Elektronen. Ein ausgeschaltetes medizinisches Röntgengerät ist deshalb nicht mit einer fortlaufend zerfallenden radioaktiven Quelle gleichzusetzen. Sichtbares Licht und übliche Mobilfunkstrahlung sind nicht ionisierend; das bedeutet nicht, dass jede beliebige Intensität folgenlos wäre. Starke Strahlung kann beispielsweise erwärmen oder Augen schädigen. Die richtige Frage ist immer konkret: Welche Art, welche Einwirkung, welches Material? Erkläre: Warum endet die Röntgenstrahlung beim Abschalten des Geräts, der Zerfall einer radioaktiven Quelle aber nicht?",
+            "en": "Like gamma rays, X-rays are electromagnetic radiation, but they typically arise from other processes, such as rapid electrons slowing down. A switched-off medical X-ray machine is therefore not the same as a continuously decaying radioactive source. Visible light and ordinary radio communication are non-ionising; that does not mean every possible intensity is without effects. Intense radiation can, for example, cause heating or eye injury. The useful question is specific: which type, which exposure and which material? Explain: why does switching off the machine stop its X-rays, but not stop a radioactive source from decaying?"
           }
         },
         {
@@ -207,8 +207,8 @@
             "en": "Pause and think"
           },
           "text": {
-            "de": "Welche Bedingung fehlt der Aussage, nichtionisierende Strahlung könne unabhängig von Intensität nie eine Wirkung haben? Ein starkes nichtionisierendes Lichtsignal kann Augen gefährden, während eine schwache Anzeige für einen anderen Zweck ausgelegt ist. Das gemeinsame Wort „Licht“ legt die Einwirkung nicht fest. Dasselbe gilt für „Strahlung“ allgemein. Nenne deshalb stets Art und Bedingungen. Die Unterscheidung zwischen ionisierend und nichtionisierend erklärt einen Mechanismus, ersetzt aber keine vollständige Sicherheitsbewertung einer realen Quelle.",
-            "en": "What condition is missing from the claim that non-ionising radiation can never have effects regardless of intensity? Intense non-ionising light can injure eyes, while a weak indicator serves another purpose. The shared word “light” does not specify exposure. The same applies to “radiation”. Always name type and conditions. Ionising versus non-ionising distinguishes a mechanism but does not replace a complete safety assessment of a real source."
+            "de": "Sichtbares Licht ist nicht ionisierend. Warum solltest du trotzdem nicht in einen starken Lichtstrahl schauen?",
+            "en": "Visible light is non-ionising. Why should you still avoid looking into an intense beam of light?"
           }
         }
       ]
@@ -223,15 +223,15 @@
         {
           "kind": "lead",
           "text": {
-            "de": "Ein Geiger-Müller-Zählrohr registriert bestimmte ionisierende Ereignisse. Die Anzahl pro Zeit heißt Zählrate. Auch ohne zusätzliche Probe kann es Ereignisse durch Umgebungsstrahlung geben; diese Messung wird Nullrate oder Hintergrundmessung genannt. „Nullrate“ bedeutet hier also nicht zwingend null Ereignisse. Eine Messung schwankt, weil viele zugrunde liegende Vorgänge zufällig sind.",
-            "en": "A Geiger–Müller tube detects certain ionising events. Their number per unit time is the count rate. Even without an added sample, background radiation may produce counts; this is a background measurement. The German term Nullrate therefore does not necessarily mean zero events. Readings fluctuate because many underlying processes are random."
+            "de": "Was bedeutet das Klicken eines Strahlungszählers? Ein Geiger-Müller-Zählrohr registriert bestimmte ionisierende Ereignisse. Die Anzahl pro Zeit heißt Zählrate. Auch ohne zusätzliche Probe kann es Ereignisse durch Umgebungsstrahlung geben; diese Messung wird Nullrate oder Hintergrundmessung genannt. „Nullrate“ bedeutet hier also nicht zwingend null Ereignisse. Eine Messung schwankt, weil viele zugrunde liegende Vorgänge zufällig sind.",
+            "en": "What do clicks from a radiation counter mean? A Geiger–Müller tube detects certain ionising events. Their number per unit time is the count rate. Even without an added sample, background radiation may produce counts; this is a background measurement. The German term Nullrate therefore does not necessarily mean zero events. Readings fluctuate because many underlying processes are random."
           }
         },
         {
           "kind": "paragraph",
           "text": {
-            "de": "Gedachte Daten ergeben mit Probe 120 und ohne Probe 40 Ereignisse pro Minute. Die Differenz beträgt 80 pro Minute. Sie ist nicht automatisch die Aktivität der Probe: Geometrie, Abschirmung und Nachweiswahrscheinlichkeit beeinflussen, welcher Anteil registriert wird. Die Aktivität zählt tatsächliche Kernumwandlungen pro Sekunde und wird in Becquerel angegeben. Eine Dosis beschreibt dagegen Energieaufnahme oder bewertete Wirkung im Empfänger. Diese Größen darfst du nicht gleichsetzen. Im Unterricht untersuchen wir hier nur vorgegebene Messdaten. Eine gute Infografik würde Einheit, Messbedingungen und Unsicherheit zeigen, statt aus einem großen Zählerwert ohne Zusammenhang eine Schlagzeile zu machen.",
-            "en": "Imagined data give 120 events per minute with a sample and 40 without it. The difference is 80 per minute, but that is not automatically the sample's activity. Geometry, shielding and detection efficiency affect which fraction is recorded. Activity counts actual nuclear transformations per second and is measured in becquerels. Dose instead concerns absorbed energy or a weighted effect in the recipient. These quantities must not be treated as identical. Here we examine supplied data only. A sound infographic would show units, conditions and uncertainty rather than turn a large unexplained counter reading into a sensational headline."
+            "de": "Gedachte Daten ergeben mit Probe 120 und ohne Probe 40 Ereignisse pro Minute. Die Differenz beträgt 80 pro Minute. Sie ist nicht automatisch die Aktivität der Probe: Geometrie, Abschirmung und Nachweiswahrscheinlichkeit beeinflussen, welcher Anteil registriert wird. Die Aktivität zählt tatsächliche Kernumwandlungen pro Sekunde und wird in Becquerel angegeben. Eine Dosis beschreibt dagegen Energieaufnahme oder bewertete Wirkung im Empfänger. Diese Größen darfst du nicht gleichsetzen. Eine gute Infografik würde Einheit, Messbedingungen und Unsicherheit zeigen, statt aus einem großen Zählerwert ohne Zusammenhang eine Schlagzeile zu machen.",
+            "en": "Imagined data give 120 events per minute with a sample and 40 without it. The difference is 80 per minute, but that is not automatically the sample's activity. Geometry, shielding and detection efficiency affect which fraction is recorded. Activity counts actual nuclear transformations per second and is measured in becquerels. Dose instead concerns absorbed energy or a weighted effect in the recipient. These quantities must not be treated as identical. A sound infographic would show units, conditions and uncertainty rather than turn a large unexplained counter reading into a sensational headline."
           }
         },
         {
@@ -242,8 +242,8 @@
             "en": "Pause and think"
           },
           "text": {
-            "de": "Wie müsste eine Infografik Messwert, Hintergrund und Grenzen zeigen, damit ein Zählerwert nicht fälschlich als persönliche Dosis gelesen wird? Die Differenz 120−40 ergibt 80 registrierte Ereignisse pro Minute unter den gewählten Bedingungen. Wird der Abstand verändert, kann sich die registrierte Rate ändern, ohne dass die Quelle plötzlich eine andere Aktivität besitzt. Ein Diagramm sollte deshalb den Aufbau mitnennen. Der Schritt von Messwert zu Eigenschaft der Quelle verlangt ein Nachweismodell; der Schritt zu einer Dosis zusätzlich ein Modell des Empfängers.",
-            "en": "How should an infographic present readings, background and limitations so a count is not mistaken for personal dose? The difference 120−40 gives 80 recorded events per minute under the chosen conditions. Changing distance can change that count without changing source activity. A graph should therefore describe the setup. Inferring source properties needs a detection model; inferring dose additionally needs a model of the recipient."
+            "de": "Ein Zähler klickt schneller als vorher. Welche Angaben brauchst du, bevor du daraus auf eine Gefahr schließt? Nenne zwei.",
+            "en": "A counter clicks faster than before. What information would you need before deciding that this means danger? Give two examples."
           }
         },
         {
@@ -251,38 +251,17 @@
           "items": [
             {
               "label": {
-                "de": "Hamburg: Physik – fachlicher Hintergrund",
-                "en": "Hamburg: physics background"
+                "de": "NRC: Strahlungsarten",
+                "en": "NRC: radiation types"
               },
-              "url": "https://www.hamburg.de/resource/blob/798534/4cf0047ad61effacd1ff7e6ad819fa41/physik-data.pdf"
+              "url": "https://www.nrc.gov/facilities-safety/radiation-protection/radiation-and-its-health-effects/radiation-basics"
             },
             {
               "label": {
-                "de": "Hamburg: Physik – weitere fachliche Grundlagen",
-                "en": "Hamburg: further physics background"
+                "de": "EPA: Strahlungsgrundlagen",
+                "en": "EPA: radiation basics"
               },
-              "url": "https://www.hamburg.de/resource/blob/798426/ba414a0ace36d17b7813a855db625c42/physik-data.pdf"
-            },
-            {
-              "label": {
-                "de": "PhET: sichere interaktive Simulation",
-                "en": "PhET: safe interactive simulation"
-              },
-              "url": "https://phet.colorado.edu/de/simulations/build-an-atom"
-            },
-            {
-              "label": {
-                "de": "PhET: sichere interaktive Simulation",
-                "en": "PhET: safe interactive simulation"
-              },
-              "url": "https://phet.colorado.edu/de/simulations/rutherford-scattering"
-            },
-            {
-              "label": {
-                "de": "LfU Bayern: Grundbegriffe Radioaktivität und Strahlung",
-                "en": "Bavarian environment agency: radiation and radioactivity basics"
-              },
-              "url": "https://www.lfu.bayern.de/buerger/doc/uw_56_radioaktivitaet_strahlung_grundbegriffe.pdf"
+              "url": "https://www.epa.gov/radiation/radiation-basics"
             }
           ]
         }
@@ -301,8 +280,8 @@
         "en": "Complete the missing technical words. Every term appears in this path."
       },
       "text": {
-        "de": "Im Atomkern sitzen Protonen und ___. Gemeinsam heißen sie ___. Die Protonenzahl bestimmt das ___. Varianten mit verschiedener Neutronenzahl heißen ___. Ein Alphateilchen ist ein ___. Beim Beta-minus-Zerfall entsteht ein ___. Gammastrahlung ist elektromagnetische ___. Das Entfernen eines Elektrons heißt ___. Registrierte Ereignisse pro Zeit ergeben eine ___. Die Messung ohne zusätzliche Probe liefert den ___.",
-        "en": "The nucleus contains protons and ___. Together they are ___. Proton number determines the ___. Variants with different neutron numbers are ___. An alpha particle is a ___. Beta-minus decay produces an ___. Gamma radiation is electromagnetic ___. Removing an electron is ___. Recorded events per unit time give the ___. A reading without an added sample gives the ___."
+        "de": "Im Atomkern sitzen Protonen und ___. Gemeinsam heißen sie ___. Die Protonenzahl bestimmt das ___. Varianten mit verschiedener Neutronenzahl heißen ___. Ein Alphateilchen ist ein ___. Beim Beta-minus-Zerfall entsteht ein ___. Gammastrahlung ist elektromagnetische ___. Das Entfernen eines Elektrons heißt ___. Registrierte Ereignisse pro Zeit ergeben eine ___. Eine Messung ohne zusätzliche Probe heißt ___.",
+        "en": "The nucleus contains protons and ___. Together they are ___. Proton number determines the ___. Variants with different neutron numbers are ___. An alpha particle is a ___. Beta-minus decay produces an ___. Gamma radiation is electromagnetic ___. Removing an electron is ___. Recorded events per unit time give the ___. A reading without an added sample is a ___ measurement."
       }
     },
     {
@@ -335,5 +314,6 @@
         "en": "Design an understandable infographic addressing a radiation misconception. Choose count rate versus dose or invisible versus dangerous. Identify one necessary contextual detail and a limit of your model."
       }
     }
-  ]
+  ],
+  "level": "sek1"
 }

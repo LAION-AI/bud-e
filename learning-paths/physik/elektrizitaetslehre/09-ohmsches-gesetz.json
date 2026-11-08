@@ -1,0 +1,222 @@
+{
+  "key": "ohmsches-gesetz",
+  "title": {
+    "de": "Was begrenzt den Strom?",
+    "en": "What limits current?"
+  },
+  "summary": {
+    "de": "Widerstand verstehen und erkennen, wann das ohmsche Gesetz passt.",
+    "en": "Understand resistance and recognise when Ohm's law applies."
+  },
+  "icon": "⚡",
+  "accent": "amber",
+  "minutes": 14,
+  "screens": [
+    {
+      "key": "widerstand",
+      "title": {
+        "de": "Warum bremst ein dünner Draht stärker?",
+        "en": "Why does a thin wire resist more?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Zwei virtuelle Drähte bestehen aus Kupfer, sind aber unterschiedlich dick. Warum muss durch sie nicht gleich viel Strom fließen? Der elektrische Widerstand R beschreibt das Verhältnis von Spannung zu Stromstärke: R = U/I. Seine Einheit heißt Ohm, Zeichen Ω. Größerer Widerstand bedeutet bei gleicher Spannung eine kleinere Stromstärke.",
+            "en": "Two virtual wires are both copper, but their thickness differs. Why need their currents not be equal? Electrical resistance R describes the ratio of voltage to current: R = U/I. Its unit is the ohm, symbol Ω. At the same voltage, greater resistance means smaller current."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Der Widerstand hängt vom Material, der Länge, dem Querschnitt und der Temperatur ab. Bei sonst gleichen Bedingungen besitzt ein längerer Draht mehr Widerstand, ein größerer Querschnitt weniger. Die Ladungsträger verschwinden dabei nicht. Elektrische Energie kann an das Material übertragen werden und seine innere Energie erhöhen. Im Heizgerät ist diese Erwärmung erwünscht, in einer Zuleitung meist nicht. Ein Widerstand ist deshalb weder ein Ladungsverbraucher noch nur ein Hindernis ohne Wirkung. Wir vergleichen vorbereitete Daten oder Simulationen; echte Drähte werden nicht absichtlich erhitzt und unbekannte Geräte nicht untersucht.",
+            "en": "Resistance depends on material, length, cross-sectional area and temperature. With other conditions unchanged, a longer wire has greater resistance and a larger cross-section has less. Charge carriers do not disappear. Electrical energy can be transferred to the material, increasing its internal energy. Such heating is useful in a heater but usually unwanted in a supply lead. A resistor therefore neither consumes charge nor merely obstructs it without any effect. We compare supplied data or simulations; do not deliberately heat real wires or investigate unknown appliances."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Welche Bedingung musst du beim Vergleich eines dicken und dünnen Drahtes gleich halten, damit du den Unterschied wirklich dem Querschnitt zuordnen kannst?",
+            "en": "What conditions must remain unchanged when comparing thick and thin wires so you can attribute the difference to cross-section?"
+          }
+        }
+      ]
+    },
+    {
+      "key": "die-formel",
+      "title": {
+        "de": "Wann gilt doppelte Spannung, doppelter Strom?",
+        "en": "When does twice the voltage mean twice the current?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Du erhöhst in einer Simulation die Spannung an einem Widerstand. Steigt die Stromstärke genau im selben Verhältnis? Bei einem ohmschen Bauteil gilt unter gleichbleibenden Bedingungen U = R · I mit konstantem R. Doppelte Spannung bedeutet dann doppelte Stromstärke. Diese Beziehung heißt ohmsches Gesetz, benannt nach Georg Simon Ohm.",
+            "en": "You increase the voltage across a resistor in a simulation. Does current increase in exactly the same proportion? For an ohmic component under unchanged conditions, U = R · I with constant R. Doubling voltage then doubles current. This relationship is called Ohm's law, named after Georg Simon Ohm."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Das Wort konstant ist entscheidend. Ein Glühdraht wird im Betrieb heiß; sein Widerstand steigt dabei deutlich. Eine LED, eine lichtemittierende Diode, hat ebenfalls keinen allgemein proportionalen Zusammenhang zwischen Strom und Spannung. Für einen einzelnen Betriebspunkt kannst du bei von null verschiedener Stromstärke den Quotienten U/I bilden. Das macht das Bauteil noch nicht ohmsch über alle Spannungen hinweg. Eine Kennlinie, also ein Diagramm zusammengehöriger Spannungs- und Stromwerte, zeigt den Unterschied. Für einen fairen Vergleich müssen Temperatur und weitere Bedingungen genannt werden. Eine Formel ist nur so hilfreich wie die Prüfung ihrer Voraussetzungen.",
+            "en": "The word constant matters. A lamp filament gets hot in operation and its resistance rises significantly. An LED, a light-emitting diode, also does not generally have a proportional current-voltage relationship. You can form U/I at an individual operating point with nonzero current. That does not make the component ohmic over every voltage. A characteristic curve, a graph of matching current and voltage values, reveals the difference. A fair comparison must specify temperature and other conditions. A formula is only as useful as the checks on its assumptions."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Erkläre, warum ein einzelnes Paar aus Spannung und Stromstärke nicht genügt, um ein Bauteil als ohmsch zu bezeichnen.",
+            "en": "Explain why one pair of voltage and current readings is not enough to call a component ohmic."
+          }
+        }
+      ]
+    },
+    {
+      "key": "kennlinie",
+      "title": {
+        "de": "Nicht jeder Quotient bleibt konstant",
+        "en": "Not every voltage-to-current ratio stays constant"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Was verrät die Form einer Messkurve? Ein Bauteil wird in einer Simulation bei verschiedenen Spannungen untersucht. Bei 1 V fließen 0,05 A, bei 2 V 0,10 A und bei 3 V 0,15 A. Der Quotient U/I beträgt jeweils 20 Ω. Im U-I-Diagramm ergibt sich unter diesen Bedingungen eine Gerade durch den Ursprung. Das Bauteil verhält sich ohmsch.",
+            "en": "What does the shape of a measured curve reveal? A component is tested at different voltages in a simulation. At 1 V, current is 0.05 A; at 2 V it is 0.10 A; at 3 V it is 0.15 A. The ratio U/I is 20 Ω each time. Under these conditions, a voltage–current graph is a straight line through the origin. The component behaves ohmically."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "R = U/I kann auch für einen einzelnen Betriebspunkt eines nichtohmschen Bauteils berechnet werden. Daraus folgt aber nicht, dass derselbe Widerstand bei jeder Spannung gelten muss. Bei einem Glühdraht ändert Erwärmung den Widerstand; eine Diode besitzt ebenfalls eine andere Kennlinie. Die genaue Messrichtung der Achsen ist wichtig, bevor du aus einer Steigung einen Widerstand abliest. Für den fairen Vergleich müssen Temperatur und andere Bedingungen genannt werden. Eine Simulation zeigt diese Unterschiede ohne heiße Drähte oder riskante Stromquellen. Das Gesetz ist ein starkes Werkzeug, gerade weil du seine Gültigkeitsbedingungen ausdrücklich prüfen kannst. Eine gerade Linie allein ersetzt diese Prüfung nicht.",
+            "en": "R = U/I can also be calculated at a single operating point of a non-ohmic component. That does not mean the same resistance applies at every voltage. Heating changes a filament's resistance, while a diode has another characteristic curve. Check which quantity is on each axis before interpreting a gradient as resistance. A fair comparison must state temperature and other relevant conditions. A simulation shows these differences without hot wires or risky power supplies. The law is especially powerful when its validity conditions are checked explicitly. A straight line alone does not replace that check."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Vergleiche drei Betriebspunkte mit gleichem Quotienten U/I mit einer gekrümmten Kennlinie.",
+            "en": "Compare three operating points with equal U/I ratios with a curved characteristic."
+          }
+        }
+      ]
+    },
+    {
+      "key": "fehlersuche",
+      "title": {
+        "de": "Eine Diagnose braucht mehr als einen Zahlenwert",
+        "en": "Diagnosis needs more than one reading"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Die virtuelle Lampe ist zu dunkel: Wo beginnst du die Suche? In einem virtuellen Stromkreis liegen 6 V an einem vorgesehenen Widerstand von 20 Ω. Erwartet werden I = U/R = 0,3 A. Zeigt die Simulation keinen Strom, prüfst du zuerst, ob der Kreis geschlossen und die Messung richtig angeordnet ist. Zeigt sie einen anderen Wert, könnten Bauteil, Spannung oder Modellbedingungen anders sein.",
+            "en": "The virtual lamp is too dim: where should you start looking? A virtual circuit applies 6 V to a specified 20 Ω resistor. The expected current is I = U/R = 0.3 A. If the simulation shows no current, first check whether the circuit is closed and the meter connected correctly. A different reading could indicate a different component, voltage or set of model conditions."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Eine gute Diagnose verändert nicht alles gleichzeitig. Du nennst eine Vermutung und wählst eine gezielte, sichere Prüfung. Ein größerer Widerstand würde bei gleicher Spannung die Stromstärke verkleinern. Eine größere Spannung würde bei gleichbleibendem Widerstand die Stromstärke vergrößern. Eine heiße Glühlampe folgt dem einfachen konstanten Widerstandsmodell dagegen nicht zuverlässig. Im Alltag bedeutet Fehlersuche deshalb nicht, ein Netzgerät zu öffnen oder eine Sicherung zu überbrücken. Auch ein dickes Kabel macht einen unzulässigen Anschluss nicht sicher. Für den Lernpfad reichen vorhandene Daten und die Simulation. Du entwirfst eine nachvollziehbare Reihenfolge von Fragen, keine Reparaturanleitung für Haushaltsstrom.",
+            "en": "Good diagnosis does not change everything at once. State a hypothesis and choose one targeted, safe check. Greater resistance at the same voltage would reduce current. Greater voltage at unchanged resistance would increase current. A hot filament, however, does not reliably follow a constant-resistance model. In everyday life, troubleshooting does not mean opening a mains appliance or bypassing a fuse. A thicker cable does not make an unsuitable connection safe either. Your task is to design an understandable sequence of questions, not instructions for repairing household wiring."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Entwirf drei sichere Diagnosefragen für eine Simulation mit unerwartet kleiner Stromstärke und begründe ihre Reihenfolge.",
+            "en": "Design three safe diagnostic questions for a simulation showing unexpectedly low current, and explain their order."
+          }
+        },
+        {
+          "kind": "sources",
+          "items": [
+            {
+              "label": {
+                "de": "OpenStax / Rice University: Ohmsches Gesetz",
+                "en": "OpenStax / Rice University: Ohm's law"
+              },
+              "url": "https://openstax.org/books/college-physics-ap-courses/pages/20-2-ohms-law-resistance-and-simple-circuits"
+            },
+            {
+              "label": {
+                "de": "Unfallkasse NRW / Sichere Schule: Elektrik",
+                "en": "Unfallkasse NRW / Safe School: electrical experiments"
+              },
+              "url": "https://www.sichere-schule.de/physik/praktisches-arbeiten/elektrik"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "kind": "cloze",
+      "title": {
+        "de": "1. Lückentext",
+        "en": "1. Fill in the blanks"
+      },
+      "intro": {
+        "de": "Ergänze die Fachwörter aus dem Pfad.",
+        "en": "Complete the terms from this path."
+      },
+      "text": {
+        "de": "Das Verhältnis U/I heißt ___. Seine Einheit ist ___. Bei ohmschem Verhalten bleibt R unter gleichen Bedingungen eine ___. Der Zusammenhang heißt ohmsches ___. Bei einem Draht spielt neben Material und Länge auch der ___ eine Rolle. Eine Glühlampe verändert beim Erwärmen ihren ___. Zusammengehörige Messwerte ergeben eine ___. Vor einer Erklärung prüfst du die Bedingungen des ___.",
+        "en": "The ratio U/I is called ___. Its unit is the ___. For ohmic behaviour under unchanged conditions, R remains a ___. The relationship is called Ohm's ___. For a wire, material and length matter along with its cross-sectional ___. A lamp filament changes its ___ when heated. Matching measurements produce a characteristic ___. Before explaining, check the conditions of the ___."
+      }
+    },
+    {
+      "kind": "compare",
+      "title": {
+        "de": "2. Vergleichen und erklären (AB II)",
+        "en": "2. Compare and explain (level II)"
+      },
+      "intro": {
+        "de": "Antworte in drei kurzen Sätzen und begründe.",
+        "en": "Answer in three short sentences and give reasons."
+      },
+      "text": {
+        "de": "Vergleiche einen konstanten Widerstand und einen wärmer werdenden Glühdraht bei steigender Spannung. Warum reicht „mehr Spannung, mehr Strom“ nicht als Nachweis für Ohm?",
+        "en": "Compare a constant resistor and a warming filament as voltage rises. Why is more voltage, more current insufficient evidence of Ohm's law?"
+      }
+    },
+    {
+      "kind": "reflect",
+      "title": {
+        "de": "3. Deine Entscheidung (AB III)",
+        "en": "3. Your decision (level III)"
+      },
+      "intro": {
+        "de": "Entwickle und begründe eine eigene Idee in drei kurzen Sätzen.",
+        "en": "Develop and justify your own idea in three short sentences."
+      },
+      "text": {
+        "de": "Entwirf eine sichere virtuelle Untersuchung für eine unbekannte Kennlinie. Entscheide, welche Bedingung du kontrollierst, und begründe.",
+        "en": "Design a safe virtual investigation of an unknown characteristic curve. Decide which condition to control and explain why."
+      }
+    }
+  ]
+}

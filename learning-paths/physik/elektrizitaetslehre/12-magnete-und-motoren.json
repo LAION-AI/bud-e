@@ -1,0 +1,271 @@
+{
+  "key": "magnete-und-motoren",
+  "title": {
+    "de": "Vom Kühlschrankmagneten zum Elektromotor",
+    "en": "From a fridge magnet to an electric motor"
+  },
+  "summary": {
+    "de": "Warum dreht sich ein Elektromotor? Entdecke, wie Magnete, Strom und bewegliche Teile zusammenwirken.",
+    "en": "Why does an electric motor turn? Discover how magnets, current and moving parts work together."
+  },
+  "icon": "🧲",
+  "accent": "amber",
+  "minutes": 15,
+  "screens": [
+    {
+      "key": "pole",
+      "title": {
+        "de": "Ein Magnet zieht nicht jedes Metall an",
+        "en": "Magnets do not attract every metal"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Warum hält ein Kühlschrankmagnet nicht überall? Ein Kühlschrankmagnet hält an manchen Metallflächen, an anderen nicht. Stark magnetisch anziehbar sind beispielsweise Eisen und viele Stähle; Aluminium oder Kupfer reagieren im Alltag nicht so. „Metall“ allein ist deshalb keine ausreichende Materialbeschreibung. Ein Permanentmagnet besitzt Nord- und Südpol. Gleichnamige Pole stoßen sich ab, ungleichnamige ziehen sich an.",
+            "en": "Why does a fridge magnet not stick everywhere? A fridge magnet sticks to some metal surfaces but not others. Iron and many steels are strongly attracted; aluminium and copper do not respond that way in ordinary situations. “Metal” is therefore not a sufficient material description. A permanent magnet has a north pole and a south pole. Like poles repel and unlike poles attract."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Magnetpole sind keine positiven und negativen elektrischen Ladungen. Teilst du einen gewöhnlichen Stabmagneten gedanklich, entstehen nicht ein einzelner Nordpol und ein einzelner Südpol, sondern wieder kleinere Magnete mit beiden Polen. Als einfaches Materialmodell helfen ausgerichtete magnetische Bereiche. In unmagnetisiertem Eisen ist ihre gemeinsame Wirkung klein, beim Magnetisieren können sie sich stärker ausrichten. Dieses Modell ist eine Vereinfachung, keine Sammlung winziger sichtbarer Stabmagnete im Material. Prüfen lässt sich die Grundidee mit einer Simulation. Kleine starke Magnete gehören nicht in den Mund und nicht in die Nähe empfindlicher Geräte oder medizinischer Implantate. Sie können außerdem Finger einklemmen. Eine große Kraft ist nicht automatisch eine gute Versuchsidee.",
+            "en": "Magnetic poles are not positive and negative electric charges. If you imagine dividing an ordinary bar magnet, you do not obtain an isolated north pole and an isolated south pole. You obtain smaller magnets, each with both poles. Aligned magnetic regions provide a simple material model. Their combined effect is small in unmagnetised iron; magnetising can increase their alignment. This is a simplification, not a collection of tiny visible bar magnets inside the material. A simulation can illustrate the basic idea. A large force does not automatically make a good experiment."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Welche Beobachtung würde der Behauptung widersprechen, dass ein Magnet jedes Metall gleich stark anzieht?",
+            "en": "Which observation would contradict the claim that a magnet attracts every metal equally strongly?"
+          }
+        }
+      ]
+    },
+    {
+      "key": "feld",
+      "title": {
+        "de": "Feldlinien sind eine Landkarte der Wirkung",
+        "en": "Field lines map the magnetic effect"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Wie findet ein Kompass seine Richtung? Ein Kompass dreht sich in der Nähe eines Magneten, auch ohne Berührung. Ein Magnetfeld beschreibt, welche magnetische Wirkung an verschiedenen Orten zu erwarten ist. Die Kompassnadel zeigt dort eine Vorzugsrichtung. Feldlinien veranschaulichen diese Richtung: Außerhalb eines Stabmagneten werden sie vom Nordpol zum Südpol gezeichnet. Ihre Dichte kann die Stärke des Feldes andeuten.",
+            "en": "How does a compass find its direction? A compass turns near a magnet even without physical contact. A magnetic field describes the magnetic effect expected at different locations. The compass needle shows a preferred direction there. Field lines represent that direction: outside a bar magnet, they are drawn from the north pole to the south pole. Their spacing can indicate field strength."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Magnetische Feldlinien sind geschlossene Linien; im Magneten laufen sie vom Süd- zum Nordpol zurück. Sie zeigen keine wandernden Teilchen. Feldlinien sind keine unsichtbaren Drähte und liegen nicht als gezeichnete Kurven im Raum. Sie gehören zu einem Modell. Eine Kompasssimulation liefert eine sichere Alternative. Die Erde besitzt ebenfalls ein Magnetfeld, das Orientierung ermöglicht. Eine lokale Störung durch Stahl oder andere Magnete kann die Anzeige aber verändern. Aus einem Feldlinienbild liest du daher nicht blind „die wahre Nordrichtung“ ab. Du klärst zuerst, welche Quelle das Feld erzeugt und welche anderen Quellen im Modell vernachlässigt wurden.",
+            "en": "Magnetic field lines form closed loops, returning inside the magnet from south to north. They do not show travelling particles. Field lines are not invisible wires or drawn curves physically lying in space. They belong to a model. A compass simulation is a safe alternative. Earth has a magnetic field too, which allows orientation. Nearby steel or other magnets can disturb the compass reading, however. A field-line diagram therefore does not automatically reveal “true north”. That distinction keeps a useful map from becoming a misleading picture."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Wie würdest du eine Feldskizze beschriften, damit niemand die Linien für wirkliche Fäden hält?",
+            "en": "How would you label a field diagram so that nobody mistakes its lines for real threads?"
+          }
+        }
+      ]
+    },
+    {
+      "key": "spule",
+      "title": {
+        "de": "Strom kann ein Magnetfeld erzeugen",
+        "en": "Current can produce a magnetic field"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Wie könnte ein Kran Metall wieder loslassen? Ein elektrischer Strom erzeugt ein Magnetfeld. Um einen geraden Leiter verläuft dessen Richtung kreisförmig. Wickelst du den Leiter zu einer Spule, überlagern sich die Wirkungen der einzelnen Windungen. Das Feld ähnelt außerhalb einer längeren Spule dem eines Stabmagneten. Mit einem geeigneten Eisenkern lässt sich die Wirkung verstärken.",
+            "en": "How could a crane release metal again? An electric current produces a magnetic field. Around a straight wire, its direction follows circles. When the wire is wound into a coil, the effects of individual turns combine. Outside a sufficiently long coil, the field resembles that of a bar magnet. A suitable iron core can strengthen it."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Im einfachen Vergleich gilt: Mehr Strom oder mehr Windungen können die magnetische Wirkung erhöhen, wenn andere Bedingungen gleich bleiben. Die genaue Wirkung hängt zusätzlich von Länge, Form und Material ab. Für deinen Vergleich zählt zunächst die Frage, was du veränderst und was gleich bleibt. Ein stärkeres Feld bedeutet nicht automatisch einen besseren Motor, wenn dabei mehr Energie als Wärme verloren geht. Ein Elektromagnet lässt sich einschalten, ausschalten und durch Umkehren der Stromrichtung umpolen. Das unterscheidet ihn vom gewöhnlichen Permanentmagneten. Wir vergleichen Spulen nur in einer Simulation; selbst gewickelte Spulen können überhitzen.",
+            "en": "In a simple comparison, more current or more turns can increase the magnetic effect when other conditions stay unchanged. The detailed effect also depends on length, shape and material. Begin your comparison by identifying what changes and what stays the same. A stronger field does not automatically make a better motor if more energy is then lost as heat. An electromagnet can be switched on, switched off and have its polarity reversed by reversing current. That distinguishes it from an ordinary permanent magnet. We compare coils only in a simulation; homemade coils can overheat."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Welche Bedingungen müssten beim Vergleich zweier Spulen gleich bleiben, wenn du nur die Windungszahl untersuchen willst?",
+            "en": "Which conditions should remain unchanged when comparing two coils to investigate only the number of turns?"
+          }
+        }
+      ]
+    },
+    {
+      "key": "motor",
+      "title": {
+        "de": "Vom Magnetfeld zur Drehung",
+        "en": "From magnetic field to rotation"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Warum dreht sich ein elektrischer Ventilator? Auf einen stromdurchflossenen Leiter kann in einem äußeren Magnetfeld eine Kraft wirken. Ordnet man Leiterstücke zu einer drehbaren Spule an, können Kräfte an verschiedenen Seiten gemeinsam eine Drehwirkung erzeugen. Das ist die Grundidee eines Elektromotors: Elektrische Energie wird über magnetische Wechselwirkungen in mechanische Energie, hier Energie der Bewegung, übertragen.",
+            "en": "Why does an electric fan turn? A wire carrying current can experience a force in an external magnetic field. Arranging wire sections as a rotating coil allows forces on different sides to produce a combined turning effect. This is the basic idea of an electric motor: magnetic interactions transfer electrical energy into mechanical energy, here energy of motion."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Damit ein einfacher Gleichstrommotor weiterdreht, muss die Stromrichtung in der Spule jeweils passend geändert werden. Ein Kommutator, ein mitdrehender Stromwender, übernimmt das im klassischen Modell. Andere Motorbauarten verwenden elektronische Steuerungen. Der Magnet allein liefert dabei keine unbegrenzte Energiequelle. Nimmt der Motor eine Last mit, muss die elektrische Quelle Energie nachliefern. Reibung und elektrische Erwärmung führen zu unerwünschten Anteilen. Dass der Motor warm wird, ist keine Verletzung der Energieerhaltung. Die Energie verteilt sich nur auf mehr Empfänger als die gewünschte Bewegung. Öffne keine Haushaltsgeräte und baue keine Anordnung, die Haare, Finger oder Kleidung in eine rotierende Welle ziehen könnte.",
+            "en": "For a simple direct-current motor to keep rotating, current through the coil must reverse at appropriate points. In the classical model, a commutator, a rotating current-reversing switch, performs that task. Other motor designs use electronic control. The magnet itself is not an unlimited energy source. If a motor drives a load, the electrical supply must keep providing energy. Friction and electrical heating produce unwanted energy transfers. Do not open household appliances or create a setup that could catch fingers, hair or clothing in a rotating shaft."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Unter welcher Voraussetzung wird aus einer einmaligen Drehwirkung ein dauerhaft laufender einfacher Gleichstrommotor?",
+            "en": "What is needed to turn a single turning effect into a continuously running simple direct-current motor?"
+          }
+        }
+      ]
+    },
+    {
+      "key": "alltag",
+      "title": {
+        "de": "Welcher Magnet passt zu welcher Aufgabe?",
+        "en": "Which magnet suits which job?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Welche Magnetidee wäre im Alltag nützlich? Ein Schrottplatzkran soll Metallteile aufnehmen und an anderer Stelle wieder loslassen. Ein schaltbarer Elektromagnet ist dafür sinnvoll. Eine magnetische Türhalterung kann dagegen ohne dauernden Strom auskommen. Ein Lautsprecher nutzt eine stromdurchflossene Spule in einem Magnetfeld, um eine Membran hin und her zu bewegen. Die elektrische Ansteuerung bestimmt dabei den zeitlichen Verlauf der Bewegung.",
+            "en": "Which magnetic idea could be useful every day? A scrapyard crane must pick up metal parts and release them somewhere else. A switchable electromagnet is useful for that task. A magnetic door holder may instead work without a continuous electrical supply. A loudspeaker uses a current-carrying coil in a magnetic field to move a cone back and forth. Its electrical signal determines the movement over time."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Die Wahl hängt also von der Aufgabe ab: Muss sich die Stärke ändern? Soll die Wirkung ohne Strom erhalten bleiben? Sind Erwärmung und Energiebedarf wichtig? Auch Materialgewinnung, Reparierbarkeit und Lebensdauer gehören zu einer vernünftigen Bewertung. Eine Zeichnung von einem gedachten elektromagnetischen Sortierer kann diese Ziele sichtbar machen. Du markierst Energiequelle, Spule, bewegtes Teil und Steuerung. Anschließend erklärst du, was beim Ausschalten geschieht. Du musst dafür kein echtes Hebegerät bauen. Dein Entwurf zeigt, dass Physik nicht nur Gegenstände beschreibt, sondern auch hilft, begründete Entscheidungen über ihre Gestaltung zu treffen.",
+            "en": "The choice therefore depends on the task: must strength change, should the effect remain without power, and how important are heating and energy demand? Material extraction, repairability and service life also belong in a sensible assessment. A drawing of an imagined electromagnetic sorter can make these goals visible. Label its energy source, coil, moving component and control, then explain what happens when it is switched off. It shows how physics helps make justified design choices, not merely describe objects."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Entwirf einen schaltbaren magnetischen Helfer für eine ungefährliche Modellaufgabe und benenne Energiebedarf und Grenze.",
+            "en": "Design a switchable magnetic helper for a harmless model task and identify its energy demand and one limitation."
+          }
+        },
+        {
+          "kind": "sources",
+          "items": [
+            {
+              "label": {
+                "de": "OpenStax / Rice University: Elektromagnete",
+                "en": "OpenStax / Rice University: electromagnets"
+              },
+              "url": "https://openstax.org/books/college-physics-2e/pages/22-2-ferromagnets-and-electromagnets"
+            },
+            {
+              "label": {
+                "de": "OpenStax / Rice University: Motorprinzip",
+                "en": "OpenStax / Rice University: the motor principle"
+              },
+              "url": "https://openstax.org/books/college-physics-2e/pages/22-8-torque-on-a-current-loop-motors-and-meters"
+            },
+            {
+              "label": {
+                "de": "Unfallkasse NRW / Sichere Schule: Elektrik",
+                "en": "Unfallkasse NRW / Safe School: electrical experiments"
+              },
+              "url": "https://www.sichere-schule.de/physik/praktisches-arbeiten/elektrik"
+            },
+            {
+              "label": {
+                "de": "OpenStax / Rice University: Magnetische Feldlinien",
+                "en": "OpenStax / Rice University: magnetic field lines"
+              },
+              "url": "https://openstax.org/books/college-physics-2e/pages/22-3-magnetic-fields-and-magnetic-field-lines"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "kind": "cloze",
+      "title": {
+        "de": "1. Lückentext",
+        "en": "1. Fill in the blanks"
+      },
+      "intro": {
+        "de": "Ergänze die fehlenden Fachwörter. Alle Begriffe findest du im Pfad.",
+        "en": "Complete the missing technical words. Every term appears in this path."
+      },
+      "text": {
+        "de": "Ein Permanentmagnet besitzt Nord- und ___. Gleichnamige Pole bewirken eine ___. Die Wirkung im Raum beschreibt ein ___. Seine Richtung veranschaulichen ___. Ein Strom durch viele Windungen erzeugt das Feld einer ___. Ein Eisenkern kann eine magnetische ___ bewirken. Ein schaltbarer Magnet heißt ___. Ein Motor wandelt elektrische in mechanische ___ um. Im einfachen Gleichstrommotor übernimmt die passende Stromumkehr ein ___.",
+        "en": "A permanent magnet has a north and a ___. Like poles produce ___. A ___ describes the effect in space. Its direction is represented by ___. Current through many turns creates the field of a ___. An iron core can provide ___. A switchable magnet is an ___. A motor converts electrical into mechanical ___. In a simple direct-current motor, current reversal is performed by a ___."
+      }
+    },
+    {
+      "kind": "compare",
+      "title": {
+        "de": "2. Erklären und vergleichen (AB II)",
+        "en": "2. Explain and compare (level II)"
+      },
+      "intro": {
+        "de": "Antworte mit drei bis vier kurzen Sätzen. Nutze das Gelesene und begründe deinen Vergleich.",
+        "en": "Answer in three or four short sentences. Use what you have read and explain your comparison."
+      },
+      "text": {
+        "de": "Vergleiche Permanentmagnet und Elektromagnet für einen gedachten Sortierkran. Erkläre, wann Schaltbarkeit wichtig ist. Begründe außerdem, warum ein Motor Energie benötigt, obwohl bereits Magnete vorhanden sind.",
+        "en": "Compare a permanent magnet and an electromagnet for an imagined sorting crane. Explain when switchability matters. Also explain why a motor needs energy even when magnets are already present."
+      }
+    },
+    {
+      "kind": "reflect",
+      "title": {
+        "de": "3. Deine Idee im Alltag (AB III)",
+        "en": "3. Your idea for everyday life (level III)"
+      },
+      "intro": {
+        "de": "Entwickle eine eigene Idee in drei bis vier kurzen Sätzen. Begründe sie mit Physik; mehrere Lösungen sind möglich.",
+        "en": "Develop your own idea in three or four short sentences. Support it with physics; several answers are possible."
+      },
+      "text": {
+        "de": "Gestalte auf Papier einen magnetischen Alltagshelfer für eine ungefährliche Modellaufgabe. Beschreibe seine Steuerung, den Energiebedarf und eine technische Grenze.",
+        "en": "On paper, design a magnetic everyday helper for a harmless model task. Describe its control, energy demand and one engineering limitation."
+      }
+    }
+  ]
+}

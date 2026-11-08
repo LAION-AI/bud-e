@@ -1,0 +1,230 @@
+{
+  "key": "strom-und-spannung-messen",
+  "title": {
+    "de": "Wo gehört das Messgerät hin?",
+    "en": "Where should the meter go?"
+  },
+  "summary": {
+    "de": "Strom durch eine Stelle, Spannung zwischen zwei Punkten: sicher messen im Modell.",
+    "en": "Current through a point, voltage between points: measuring safely in a model."
+  },
+  "icon": "⚡",
+  "accent": "amber",
+  "minutes": 14,
+  "screens": [
+    {
+      "key": "frage",
+      "title": {
+        "de": "Erst die Frage, dann der Anschluss",
+        "en": "The question comes before the connection"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Die virtuelle Lampe leuchtet schwächer als erwartet. Welche Messung könnte helfen? Bevor du Leitungen zeichnest, entscheidest du, was du wissen willst: die Stromstärke durch die Lampe oder die Spannung zwischen ihren Anschlüssen. Ein Multimeter kann verschiedene Größen messen, braucht dafür aber jeweils die passende Einstellung und Anschlussart.",
+            "en": "The virtual lamp looks dimmer than expected. Which measurement could help? Before drawing wires, decide what you want to know: current through the lamp or voltage between its terminals. A multimeter can measure different quantities, but each requires the correct setting and connection."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Stromstärke bedeutet Ladung pro Zeit und wird in Ampere, A, angegeben. Spannung bedeutet übertragbare Energie pro Ladung und wird in Volt, V, angegeben. Ein Zahlenwert ohne Einheit beantwortet deine Frage nicht. Auch ein funktionierendes Display beweist keinen sicheren Anschluss. Im echten Unterricht werden Messfunktion, Buchsen, Messbereich und Leitungen vor dem Einschalten geprüft. Die Lehrkraft gibt den Aufbau frei. Verwendet werden nur geprüfte, strombegrenzte Kleinspannungsquellen. Alle Änderungen erfolgen spannungsfrei. Steckdosen, Geräteinneres und Körperkontakte gehören niemals zu diesen Messaufgaben.",
+            "en": "Current means charge per time and is measured in amperes, A. Voltage means transferable energy per charge and is measured in volts, V. A number without a unit does not answer your question. A working display does not prove a connection is safe either. In real lessons, the function, sockets, range and leads are checked before power is applied. The teacher approves the setup. Only checked, current-limited low-voltage sources are used. All changes are made with power disconnected. Sockets, device interiors and body contact never belong to these measurements."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Formuliere für eine Lampe je eine Messfrage mit „durch“ und mit „zwischen“. Welche Einheit erwartest du jeweils?",
+            "en": "Write one measurement question using through and another using between for a lamp. Which unit do you expect for each?"
+          }
+        }
+      ]
+    },
+    {
+      "key": "ampere",
+      "title": {
+        "de": "Strommessgerät in den Weg einfügen",
+        "en": "Put the ammeter into the path"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Wie zählt man, was durch eine Tür geht? Man beobachtet genau diesen Durchgang. Ähnlich muss das Strommessgerät, auch Amperemeter genannt, in den untersuchten Stromweg eingefügt werden. Der Kreis wird dafür spannungsfrei an einer Stelle geöffnet und das Gerät in Reihe eingezeichnet. Der Lampenstrom fließt dann auch durch das Messgerät.",
+            "en": "How do you count what passes through a doorway? You observe that particular passage. Similarly, a current meter, or ammeter, must be inserted into the current path being investigated. With the source disconnected, the path is opened at one point and the meter is drawn in series. The lamp current then also passes through the meter."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Ein Amperemeter hat einen kleinen Innenwiderstand, damit es den Strom möglichst wenig verändert. Genau deshalb darf es niemals direkt zwischen die beiden Quellenpole geschaltet werden: Das könnte einen Kurzschluss verursachen, also einen nahezu widerstandslosen Weg an den vorgesehenen Bauteilen vorbei. Auch kleine Quellen können dabei heiß werden. Ein Messgerät ist keine Schutzmaßnahme gegen falsche Verbindungen. Im Modell verfolgst du deshalb zuerst den einzigen vollständigen Weg durch Quelle, Messgerät und Lampe. Im Unterricht erfolgt zusätzlich die Kurzschlusskontrolle und Freigabe durch die Lehrkraft vor dem Einschalten.",
+            "en": "An ammeter has a small internal resistance so it changes current as little as possible. That is exactly why it must never be connected directly across the source terminals: this could create a short circuit, an almost resistance-free path bypassing the intended components. Even small sources can become hot. A meter does not protect against wrong connections. In the model, first trace the complete path through source, meter and lamp. In class, the teacher must additionally check for short circuits and approve the setup before switching on."
+          }
+        },
+        {
+          "kind": "diagram",
+          "id": "ammeter-voltmeter",
+          "caption": {
+            "de": "A in Reihe im Lampenweg; V parallel zwischen den Lampenanschlüssen. Ausschließlich ein Kleinspannungsmodell.",
+            "en": "A in series with the lamp; V in parallel across its terminals. Low-voltage model only."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Markiere in einer Zeichnung den Weg durch das Amperemeter. Warum wäre eine Verbindung nur zwischen den Quellenpolen gefährlich?",
+            "en": "Mark the path through the ammeter in a drawing. Why would a connection only between the source terminals be dangerous?"
+          }
+        }
+      ]
+    },
+    {
+      "key": "volt",
+      "title": {
+        "de": "Spannungsmessgerät daneben anschließen",
+        "en": "Connect the voltmeter alongside"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Wie vergleichst du die Höhe zweier Regalbretter? Du brauchst beide Bezugspunkte. Ein Spannungsmessgerät, auch Voltmeter genannt, vergleicht ebenfalls zwei Punkte: die elektrischen Zustände an den Anschlüssen eines Bauteils. Es wird parallel zur Lampe angeschlossen, nicht anstelle eines Stücks ihres Stromwegs. Die Lampe bleibt im ursprünglichen Kreis.",
+            "en": "How do you compare the heights of two shelves? You need both reference points. A voltage meter, or voltmeter, likewise compares two points: the electrical states at a component's terminals. It is connected in parallel with the lamp, not in place of a section of its current path. The lamp remains in the original circuit."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Ein Voltmeter hat einen großen Innenwiderstand. Dadurch fließt durch das Messgerät nur ein kleiner zusätzlicher Strom, und der untersuchte Kreis wird möglichst wenig verändert. Idealisiert nimmt man an, dass es gar keinen Strom entnimmt; echte Geräte weichen etwas davon ab. Diese Eigenschaft ist das Gegenteil des Amperemeters mit seinem kleinen Innenwiderstand. Bei Gleichspannung zeigen vertauschte Messleitungen häufig ein negatives Vorzeichen: Es kennzeichnet die umgekehrte Vergleichsrichtung. Du korrigierst einen echten Aufbau trotzdem nur spannungsfrei und nach Anleitung, nicht durch hektisches Umstecken bei eingeschalteter Quelle.",
+            "en": "A voltmeter has a large internal resistance. Consequently, only a small extra current passes through it and the circuit is disturbed as little as possible. An ideal voltmeter is assumed to draw no current; real meters differ slightly. This is opposite to the ammeter with its small internal resistance. With direct voltage, swapping measurement leads often gives a negative reading: this indicates the reversed comparison direction. Still, any real setup is corrected only with power disconnected and following instructions, not by hurriedly moving leads with the source on."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Erkläre, warum großer Innenwiderstand für das Voltmeter sinnvoll ist, für das Amperemeter im Lampenweg aber stören würde.",
+            "en": "Explain why high internal resistance helps a voltmeter but would interfere with an ammeter in the lamp's path."
+          }
+        }
+      ]
+    },
+    {
+      "key": "protokoll",
+      "title": {
+        "de": "Ein Messwert braucht eine Geschichte",
+        "en": "A reading needs context"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Zwei Gruppen nennen für eine Lampe unterschiedliche Werte. Wer hat recht? Vielleicht haben sie verschiedene Größen oder Bedingungen gemessen. Ein Messprotokoll hält deshalb fest, was untersucht wurde: Schaltung, Messstelle, Messfunktion, Einheit und Betriebszustand. Auch die passende Anzeigeauflösung gehört zur Interpretation. Viele Nachkommastellen machen eine Messung nicht automatisch genauer.",
+            "en": "Two groups report different readings for a lamp. Who is right? They may have measured different quantities or conditions. A measurement record therefore states what was investigated: circuit, measurement location, function, unit and operating conditions. Display resolution also matters for interpretation. Many decimal places do not automatically make a measurement more accurate."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Für eine sichere Reihenfolge planst du zunächst spannungsfrei. Dann kontrollierst du den vollständigen Ladungsweg, den Messanschluss und mögliche Kurzschlusswege. Erst nach Freigabe durch die Lehrkraft wird eingeschaltet. Bei ungewöhnlicher Erwärmung, Geruch oder beschädigten Leitungen wird gestoppt und die Lehrkraft informiert; nichts wird angefasst oder selbst repariert. Vor jeder Änderung wird wieder abgeschaltet und die Quelle getrennt. In einer Simulation kannst du stattdessen gefahrlos vorhersagen, wie zwei korrekt angeschlossene Messgeräte reagieren. Begründe die erwartete Einheit, bevor du auf die Zahl schaust.",
+            "en": "For a safe sequence, first plan with the source disconnected. Then check the complete charge path, meter connections and possible short-circuit paths. Power is applied only after the teacher approves. Unusual heating, smells or damaged leads mean stopping and informing the teacher; do not touch or repair anything yourself. Before any change, switch off and disconnect the source again. In a simulation, you can instead safely predict what two correctly connected meters will show. Explain the expected unit before looking at the number."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Entwirf eine kurze Protokollzeile für eine virtuelle Messung. Welche Angaben braucht jemand, der dein Ergebnis nachvollziehen möchte?",
+            "en": "Design a short record entry for a virtual measurement. Which details does someone need to understand your result?"
+          }
+        },
+        {
+          "kind": "sources",
+          "items": [
+            {
+              "label": {
+                "de": "OpenStax / Rice University: Strom- und Spannungsmessung",
+                "en": "OpenStax / Rice University: current and voltage measurements"
+              },
+              "url": "https://openstax.org/books/college-physics-2e/pages/21-4-dc-voltmeters-and-ammeters"
+            },
+            {
+              "label": {
+                "de": "Unfallkasse NRW / Sichere Schule: Elektrik",
+                "en": "Unfallkasse NRW / Safe School: electrical experiments"
+              },
+              "url": "https://www.sichere-schule.de/physik/praktisches-arbeiten/elektrik"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "kind": "cloze",
+      "title": {
+        "de": "1. Lückentext",
+        "en": "1. Fill in the blanks"
+      },
+      "intro": {
+        "de": "Ergänze die Fachwörter aus dem Pfad.",
+        "en": "Complete the terms from this path."
+      },
+      "text": {
+        "de": "Die Stromstärke wird in ___ gemessen. Die Spannung wird in ___ gemessen. Ein Strommessgerät heißt ___. Es gehört in ___. Ein Spannungsmessgerät heißt ___. Es wird ___ angeschlossen. Eine direkte Verbindung der Quellenpole kann einen ___ verursachen. Vor dem Einschalten braucht der Aufbau eine ___.",
+        "en": "Current is measured in ___. Voltage is measured in ___. A current meter is an ___. It belongs in ___. A voltage meter is a ___. Its connection is in ___. A direct path between source terminals can cause a short ___. Before switching on, the setup needs teacher ___."
+      }
+    },
+    {
+      "kind": "compare",
+      "title": {
+        "de": "2. Vergleichen und erklären (AB II)",
+        "en": "2. Compare and explain (level II)"
+      },
+      "intro": {
+        "de": "Antworte in drei kurzen Sätzen und begründe.",
+        "en": "Answer in three short sentences and give reasons."
+      },
+      "text": {
+        "de": "Vergleiche Innenwiderstand und Anschlussart von Ampere- und Voltmeter. Begründe, weshalb Vertauschen der Geräte nicht bloß einen anderen Zahlenwert liefert.",
+        "en": "Compare the internal resistance and connection of ammeters and voltmeters. Explain why swapping them does more than change a reading."
+      }
+    },
+    {
+      "kind": "reflect",
+      "title": {
+        "de": "3. Deine Entscheidung (AB III)",
+        "en": "3. Your decision (level III)"
+      },
+      "intro": {
+        "de": "Entwickle und begründe eine eigene Idee in drei kurzen Sätzen.",
+        "en": "Develop and justify your own idea in three short sentences."
+      },
+      "text": {
+        "de": "Gestalte eine Warnkarte für den Messplatz. Wähle die zwei wichtigsten Prüfungen vor dem Einschalten und begründe deine Auswahl.",
+        "en": "Design a warning card for a measurement station. Choose the two most important checks before switching on and justify your choices."
+      }
+    }
+  ]
+}

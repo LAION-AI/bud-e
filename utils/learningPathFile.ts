@@ -31,6 +31,7 @@ import type {
   Subject,
 } from "./learningPaths.ts";
 import { EXAMPLES } from "./notebookExamples.ts";
+import { isLearningDiagramId } from "./learningDiagrams.ts";
 
 /**
  * The example notebooks a "notebook" block may point at.
@@ -65,6 +66,7 @@ const BLOCK_KINDS = [
   "heading",
   "paragraph",
   "code",
+  "diagram",
   "list",
   "steps",
   "callout",
@@ -180,6 +182,16 @@ function parseBlock(raw: any, where: string, p: Problems): Block | null {
         return { kind, text, ...(source ? { source } : {}) };
       }
       return { kind, text };
+    }
+
+    case "diagram": {
+      const id = str(raw.id);
+      const caption = localized(raw.caption, `${where}.caption`, p);
+      if (!isLearningDiagramId(id)) {
+        p.fail(`${where}.id`, "unknown reviewed diagram identifier");
+        return null;
+      }
+      return caption ? { kind, id, caption } : null;
     }
 
     case "code": {

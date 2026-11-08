@@ -10,7 +10,7 @@
   },
   "icon": "📷",
   "accent": "sky",
-  "minutes": 22,
+  "minutes": 15,
   "screens": [
     {
       "key": "brechung",
@@ -22,15 +22,15 @@
         {
           "kind": "lead",
           "text": {
-            "de": "Ein Strohhalm wirkt an der Wasseroberfläche geknickt, obwohl er gerade bleibt. Licht vom eingetauchten Teil ändert beim Übergang zwischen Wasser und Luft seine Richtung. Dein Auge verlängert die ankommenden Strahlen gedanklich geradlinig zurück und ordnet den Gegenstand deshalb an einem anderen scheinbaren Ort ein. Das Phänomen heißt Brechung.",
-            "en": "A straw appears bent at the water surface although it remains straight. Light from the submerged part changes direction when passing between water and air. Your eye mentally extends the arriving rays backwards in straight lines, placing the object at a different apparent location. This phenomenon is refraction."
+            "de": "Warum wirkt ein gerader Strohhalm geknickt? Ein Strohhalm wirkt an der Wasseroberfläche geknickt, obwohl er gerade bleibt. Licht vom eingetauchten Teil ändert beim Übergang zwischen Wasser und Luft seine Richtung. Dein Auge verlängert die ankommenden Strahlen gedanklich geradlinig zurück und ordnet den Gegenstand deshalb an einem anderen scheinbaren Ort ein. Das Phänomen heißt Brechung.",
+            "en": "Why does a straight straw look bent? A straw appears bent at the water surface although it remains straight. Light from the submerged part changes direction when passing between water and air. Your eye mentally extends the arriving rays backwards in straight lines, placing the object at a different apparent location. This phenomenon is refraction."
           }
         },
         {
           "kind": "paragraph",
           "text": {
             "de": "In verschiedenen durchsichtigen Stoffen breitet sich Licht unterschiedlich schnell aus. Beim schrägen Übergang in ein optisch dichteres Medium wird ein Strahl gewöhnlich zum Lot hin gebrochen, beim umgekehrten Übergang vom Lot weg. Optisch dichter meint hier größere Brechzahl, nicht unbedingt größere Massendichte. Beim senkrechten Einfall bleibt die Richtung unverändert. Reflexion kann zugleich auftreten: Ein Teil des Lichts wird zurückgeworfen. Mit dem Strahlenmodell kannst du nun verfolgen, welcher Lichtweg tatsächlich in dein Auge führt und welcher nur als rückwärtige Verlängerung eingezeichnet wird. Die tatsächliche Materialgrenze und der scheinbare Knick sind nicht dasselbe. Eine Simulation erlaubt, Winkel und Materialien zu vergleichen, ohne mit stark gebündelten Lichtquellen zu experimentieren.",
-            "en": "Light travels at different speeds in different transparent materials. At an oblique boundary into an optically denser medium, a ray usually bends towards the normal; in the reverse direction it bends away. Here “optically denser” means a greater refractive index, not necessarily greater mass density. For perpendicular incidence, direction remains unchanged. Reflection can occur at the same boundary too, sending some light back. Use the ray model to trace which path actually carries light into your eye and which line is merely drawn as a backward extension. The real material boundary and the apparent bend are not the same thing. A simulation lets you compare angles and materials without experimenting with strongly concentrated light sources."
+            "en": "Light travels at different speeds in different transparent materials. At an oblique boundary into an optically denser medium, a ray usually bends towards the normal; in the reverse direction it bends away. Here “optically denser” means a greater refractive index, not necessarily greater mass density. For perpendicular incidence, direction remains unchanged. Reflection can occur at the same boundary too, sending some light back. Use the ray model to trace which path actually carries light into your eye and which line is merely drawn as a backward extension. The real material boundary and the apparent bend are not the same thing."
           }
         },
         {
@@ -41,8 +41,8 @@
             "en": "Pause and think"
           },
           "text": {
-            "de": "Was würde eine Beobachtung aus verschiedenen Blickrichtungen darüber zeigen, ob der Strohhalm wirklich verbogen ist? Zeichne einen Lichtweg vom untergetauchten Teil zur Oberfläche und anschließend zum Auge. Verlängere nur das letzte Teilstück gedanklich zurück. Diese Verlängerung zeigt den scheinbaren Ort, nicht den wirklichen Weg im Wasser. Wenn du beide Linien unterschiedlich markierst, wird verständlich, warum die Wahrnehmung einen Knick nahelegt, ohne dass der Gegenstand selbst seine Form geändert hat.",
-            "en": "What would observations from different viewing directions reveal about whether the straw is actually bent? Draw a path from the submerged part to the surface and then to the eye. Extend only the last section backwards mentally. That extension shows apparent position, not the real path through water. Marking the lines differently explains why perception suggests a bend although the object itself has not changed shape."
+            "de": "Der Strohhalm sieht im Wasser geknickt aus. Wie könntest du prüfen, ob sich wirklich der Strohhalm oder nur sein Bild verändert?",
+            "en": "The straw looks bent in water. How could you check whether the straw itself or only its appearance has changed?"
           }
         }
       ]
@@ -57,15 +57,15 @@
         {
           "kind": "lead",
           "text": {
-            "de": "Eine Sammellinse ist im einfachen Modell in der Mitte dicker als am Rand. Parallel zur optischen Achse einfallende Strahlen werden hinter ihr ungefähr in einem Brennpunkt gebündelt. Der Abstand zwischen Linse und Brennpunkt heißt Brennweite. Eine Zerstreuungslinse lässt parallel einfallende Strahlen auseinanderlaufen; ihre rückwärtigen Verlängerungen treffen sich an einem virtuellen Brennpunkt.",
-            "en": "In a simple model, a converging lens is thicker in the middle than at its edge. Rays parallel to the optical axis are brought approximately together at a focal point behind it. The distance from lens to focus is the focal length. A diverging lens spreads parallel incoming rays; their backwards extensions meet at a virtual focus."
+            "de": "Wie vergrößert eine Lupe kleine Schrift? Eine Sammellinse ist im einfachen Modell in der Mitte dicker als am Rand. Parallel zur optischen Achse einfallende Strahlen werden hinter ihr ungefähr in einem Brennpunkt gebündelt. Der Abstand zwischen Linse und Brennpunkt heißt Brennweite. Eine Zerstreuungslinse lässt parallel einfallende Strahlen auseinanderlaufen; ihre rückwärtigen Verlängerungen treffen sich an einem virtuellen Brennpunkt.",
+            "en": "How does a magnifier enlarge small print? In a simple model, a converging lens is thicker in the middle than at its edge. Rays parallel to the optical axis are brought approximately together at a focal point behind it. The distance from lens to focus is the focal length. A diverging lens spreads parallel incoming rays; their backwards extensions meet at a virtual focus."
           }
         },
         {
           "kind": "paragraph",
           "text": {
             "de": "Für eine Bildkonstruktion reichen ausgewählte Strahlen, obwohl tatsächlich viele Strahlen von jedem Gegenstandspunkt ausgehen. Ein achsenparalleler Strahl läuft bei der Sammellinse durch den Brennpunkt, ein Strahl durch die dünne Linsenmitte näherungsweise geradlinig. Ihr Treffpunkt bestimmt den Bildpunkt. Das Modell vernachlässigt Linsendicke und manche Abbildungsfehler. Es ist trotzdem nützlich, solange du seine Bedingungen kennst. Bündelung kann Licht und Wärme gefährlich konzentrieren. Deshalb niemals mit einer Lupe in die Sonne sehen oder Sonnenlicht auf Menschen und brennbare Materialien bündeln. Hier genügen virtuelle Linsen und sichere Zeichnungen vollkommen.",
-            "en": "An image construction uses a few selected rays even though many rays leave every point on the object. A ray parallel to the axis passes through the focus after a converging lens. A ray through the centre of a thin lens travels approximately straight on. Their intersection locates the image point. The model neglects lens thickness and some image defects. It remains useful when its assumptions are clear. Concentration can make light and heating dangerous. Never look at the Sun through a magnifying glass or focus sunlight onto people or flammable material. Virtual lenses and safe diagrams are entirely sufficient here."
+            "en": "An image construction uses a few selected rays even though many rays leave every point on the object. A ray parallel to the axis passes through the focus after a converging lens. A ray through the centre of a thin lens travels approximately straight on. Their intersection locates the image point. The model neglects lens thickness and some image defects. It remains useful when its assumptions are clear. Concentration can make light and heating dangerous. Never look at the Sun through a magnifying glass or focus sunlight onto people or flammable material."
           }
         },
         {
@@ -76,8 +76,8 @@
             "en": "Pause and think"
           },
           "text": {
-            "de": "Welche Teile muss eine Linsenskizze zeigen, damit Gegenstand, Brennpunkt und Bildpunkt nicht verwechselt werden? Eine kleinere Brennweite bedeutet stärkere Bündelung achsenparallel einfallender Strahlen im dünnen Linsenmodell. Das sagt noch nicht, wo jeder beliebige Gegenstand scharf abgebildet wird. Dafür brauchst du seine Lage zusätzlich. Beschrifte Brennpunkt und Bildpunkt deshalb getrennt. Sie können zusammenhängen, sind aber nicht grundsätzlich derselbe Ort. Diese Trennung ist besonders für die spätere Kameraerklärung hilfreich.",
-            "en": "What must a lens diagram show so that the object, focal point and image point are not confused? A shorter focal length means stronger convergence of initially parallel rays in the thin-lens model. It does not locate the sharp image of every possible object; object position is also needed. Label focal point and image point separately. They are related but are not generally the same location, which matters for understanding cameras."
+            "de": "Zeichne eine Sammellinse und zwei parallel einfallende Strahlen. Markiere ihren gemeinsamen Brennpunkt und die Brennweite.",
+            "en": "Draw a converging lens and two incoming parallel rays. Mark their shared focal point and the focal length."
           }
         }
       ]
@@ -92,15 +92,15 @@
         {
           "kind": "lead",
           "text": {
-            "de": "Liegt ein Gegenstand weit genug außerhalb der Brennweite einer Sammellinse, können die gebrochenen Strahlen hinter ihr tatsächlich zusammentreffen. Ein Schirm an der passenden Stelle zeigt ein reelles Bild. Bei der einfachen Abbildung ist es umgekehrt. Eine Kamera platziert ihren Sensor dort, wo das Bild scharf entsteht. Liegt der Sensor davor oder dahinter, treffen Strahlen eines Punktes auf eine größere Fläche: Das Bild wird unscharf.",
-            "en": "If an object lies sufficiently far beyond the focal length of a converging lens, refracted rays can actually meet behind the lens. A screen at the appropriate location shows a real image. In the simple arrangement, that image is inverted. A camera places its sensor where a sharp image forms. If the sensor is in front of or behind that position, rays from one point spread across a larger area, making the image blurred."
+            "de": "Warum wird ein Foto beim Fokussieren scharf? Liegt ein Gegenstand weit genug außerhalb der Brennweite einer Sammellinse, können die gebrochenen Strahlen hinter ihr tatsächlich zusammentreffen. Ein Schirm an der passenden Stelle zeigt ein reelles Bild. Bei der einfachen Abbildung ist es umgekehrt. Eine Kamera platziert ihren Sensor dort, wo das Bild scharf entsteht. Liegt der Sensor davor oder dahinter, treffen Strahlen eines Punktes auf eine größere Fläche: Das Bild wird unscharf.",
+            "en": "Why does focusing make a photo sharp? If an object lies sufficiently far beyond the focal length of a converging lens, refracted rays can actually meet behind the lens. A screen at the appropriate location shows a real image. In the simple arrangement, that image is inverted. A camera places its sensor where a sharp image forms. If the sensor is in front of or behind that position, rays from one point spread across a larger area, making the image blurred."
           }
         },
         {
           "kind": "paragraph",
           "text": {
             "de": "Beim Fokussieren wird die Lage der Linse oder der Bildaufnahme passend verändert. Der Abstand zum Gegenstand spielt dabei eine Rolle. Eine Lupe nahe am Gegenstand kann dagegen ein vergrößertes virtuelles Bild erzeugen; dieses lässt sich nicht einfach auf einen dahinterstehenden Schirm auffangen. „Vergrößert“ und „reell“ sind also verschiedene Eigenschaften. Du musst für einen Vergleich Gegenstandsabstand und Brennweite kennen. Eine Simulation kann zeigen, dass dieselbe Linse je nach Anordnung sehr verschiedene Bilder liefert. Nicht die Linse allein, sondern das ganze optische System bestimmt die Abbildung.",
-            "en": "Focusing adjusts the lens or image-recording position to match the object distance. A magnifying glass close to an object can instead create an enlarged virtual image, which cannot simply be caught on a screen behind it. “Magnified” and “real” are therefore different image properties. A comparison must specify object distance and focal length. A simulation shows that the same lens can produce very different images in different arrangements. The entire optical system, not just the lens itself, determines the image."
+            "en": "Focusing adjusts the lens or image-recording position to match the object distance. A magnifying glass close to an object can instead create an enlarged virtual image, which cannot simply be caught on a screen behind it. “Magnified” and “real” are therefore different image properties. A comparison must specify object distance and focal length. A simulation shows that the same lens can produce very different images in different arrangements."
           }
         },
         {
@@ -111,8 +111,8 @@
             "en": "Pause and think"
           },
           "text": {
-            "de": "Vergleiche ein scharfes und ein unscharfes Kamerabild: Was geschieht mit Strahlen vom selben Gegenstandspunkt am Sensor? Ein unscharfer Gegenstandspunkt erscheint als kleiner Fleck statt als einzelner Punkt am Sensor. Viele solche Flecken überlagern sich zum verschwommenen Bild. Mit dieser Vorstellung kannst du Schärfe erklären, ohne nur „Linse falsch“ zu sagen. Eine passend verschobene Abbildung verkleinert die Flecken wieder. Das Modell beschreibt geometrische Unschärfe; Bildrauschen und Bewegungsunschärfe wären andere zusätzliche Ursachen.",
-            "en": "Compare a sharp and a blurred camera image: what happens to rays from the same object point at the sensor? An out-of-focus object point appears as a small patch rather than one point on the sensor. Many patches overlap into a blurred image. This explains focus more clearly than saying “the lens is wrong”. Adjusting the image position reduces those patches. The model describes geometrical defocus; noise and motion blur are additional, different causes."
+            "de": "Vergleiche ein scharfes und ein unscharfes Kamerabild: Was geschieht mit Strahlen vom selben Gegenstandspunkt am Sensor?",
+            "en": "Compare a sharp and a blurred camera image: what happens to rays from the same object point at the sensor?"
           }
         }
       ]
@@ -127,8 +127,8 @@
         {
           "kind": "lead",
           "text": {
-            "de": "Auch im Auge muss Licht ein Bild an einer bestimmten Stelle erzeugen: auf der Netzhaut. Hornhaut und Augenlinse wirken gemeinsam brechend. Die Linse kann ihre Form ändern und damit die Brechwirkung anpassen. Dieses Scharfstellen heißt Akkommodation. Ein physikalisches Augenmodell erklärt den Lichtweg, aber nicht allein, wie dein Gehirn Wahrnehmung entstehen lässt.",
-            "en": "In the eye, light must also form an image at a particular place: the retina. The cornea and lens jointly refract light. The lens can change shape and adjust its focusing effect, a process called accommodation. A physical eye model explains the light path, but cannot by itself explain how the brain produces perception."
+            "de": "Wie erkennst du abwechselnd Buch und Tafel? Auch im Auge muss Licht ein Bild an einer bestimmten Stelle erzeugen: auf der Netzhaut. Hornhaut und Augenlinse wirken gemeinsam brechend. Die Linse kann ihre Form ändern und damit die Brechwirkung anpassen. Dieses Scharfstellen heißt Akkommodation. Ein physikalisches Augenmodell erklärt den Lichtweg, aber nicht allein, wie dein Gehirn Wahrnehmung entstehen lässt.",
+            "en": "How can you focus on a book and then a distant board? In the eye, light must also form an image at a particular place: the retina. The cornea and lens jointly refract light. The lens can change shape and adjust its focusing effect, a process called accommodation. A physical eye model explains the light path, but cannot by itself explain how the brain produces perception."
           }
         },
         {
@@ -146,8 +146,8 @@
             "en": "Pause and think"
           },
           "text": {
-            "de": "Welche Modellbedingung entscheidet darüber, ob ein Gegenstand auf der Netzhaut scharf abgebildet wird? Im Augenmodell ist die Netzhaut der vorgesehene Aufnahmeort. Eine zusätzliche Brillenlinse soll die Lichtwege passend ändern, nicht ein Bild hinter dem Kopf erzeugen. Vergleiche die Lage der Strahlen vor und nach der Korrektur schematisch. Die Zeichnung kann das Prinzip erklären, aber ohne individuelle Untersuchung keine benötigte Brillenstärke bestimmen. Diese Grenze gehört ausdrücklich zur verständlichen Darstellung.",
-            "en": "Which condition in the model determines whether an object forms a sharp image on the retina? The retina is the intended recording location in the eye model. A corrective lens changes light paths appropriately; it does not create an image behind the head. Compare the rays schematically before and after correction. The drawing explains the principle but cannot determine a prescription without individual assessment. That limit belongs in the explanation."
+            "de": "Wo müssen die Lichtstrahlen von einem Buchstaben im Auge zusammentreffen, damit du ihn scharf siehst? Erkläre mit einer Skizze.",
+            "en": "Where must light rays from one letter meet inside the eye for you to see it sharply? Explain with a sketch."
           }
         }
       ]
@@ -162,8 +162,8 @@
         {
           "kind": "lead",
           "text": {
-            "de": "Weißes Licht kann viele Wellenlängen enthalten. Ein Prisma lenkt unterschiedliche Wellenlängen verschieden stark ab und macht so ein Spektrum sichtbar. Lichtfarben können sich addieren: Rotes, grünes und blaues Licht ergeben bei geeigneter Mischung einen weißen Eindruck. Ein Bildschirm nutzt diese additive Mischung mit kleinen leuchtenden Teilflächen.",
-            "en": "White light can contain many wavelengths. A prism bends different wavelengths by different amounts, revealing a spectrum. Light colours can add together: red, green and blue light in suitable proportions can create a white impression. A screen uses this additive mixing through tiny illuminated areas."
+            "de": "Warum verändert Bühnenlicht die Plakatfarben? Weißes Licht kann viele Wellenlängen enthalten. Ein Prisma lenkt unterschiedliche Wellenlängen verschieden stark ab und macht so ein Spektrum sichtbar. Lichtfarben können sich addieren: Rotes, grünes und blaues Licht ergeben bei geeigneter Mischung einen weißen Eindruck. Ein Bildschirm nutzt diese additive Mischung mit kleinen leuchtenden Teilflächen.",
+            "en": "Why does stage lighting change a poster's colours? White light can contain many wavelengths. A prism bends different wavelengths by different amounts, revealing a spectrum. Light colours can add together: red, green and blue light in suitable proportions can create a white impression. A screen uses this additive mixing through tiny illuminated areas."
           }
         },
         {
@@ -181,8 +181,8 @@
             "en": "Pause and think"
           },
           "text": {
-            "de": "Wie würdest du Beleuchtung für ein farbiges Plakat planen, damit seine Information nicht nur bei einer einzigen Lichtquelle verständlich bleibt? Wenn ein farbiges Plakat unter ungewöhnlichem Bühnenlicht schlecht unterscheidbare Flächen zeigt, muss nicht die Druckfarbe verändert worden sein. Die Quelle kann bestimmte benötigte Anteile kaum liefern. Ergänzende Formen, Texte und Helligkeitsunterschiede machen Information unabhängiger von Farbwahrnehmung. Deine Gestaltung verbindet dadurch ein optisches Modell mit Zugänglichkeit, statt darauf zu vertrauen, dass jede Person dieselben Farben unter denselben Bedingungen erkennt.",
-            "en": "How would you light a coloured poster so its information remains understandable under more than one light source? If a poster becomes hard to distinguish under unusual stage lighting, its printed pigments need not have changed. The source may lack necessary components. Adding shapes, text and brightness contrasts makes information less dependent on colour perception. This connects the optical model with accessibility instead of assuming everyone perceives the same colours under every condition."
+            "de": "Ein rotes Plakat wirkt unter blauem Bühnenlicht fast schwarz. Erkläre das und schlage eine passendere Beleuchtung vor.",
+            "en": "A red poster looks almost black under blue stage lighting. Explain why and suggest more suitable lighting."
           }
         },
         {
@@ -190,29 +190,15 @@
           "items": [
             {
               "label": {
-                "de": "Hamburg: Naturphänomene – fachlicher Hintergrund",
-                "en": "Hamburg: natural phenomena background"
-              },
-              "url": "https://www.hamburg.de/resource/blob/798520/700d66232c2d07bad97d72b6e107e083/naturwissenschaften-technik-data.pdf"
-            },
-            {
-              "label": {
-                "de": "PhET: sichere interaktive Simulation",
-                "en": "PhET: safe interactive simulation"
-              },
-              "url": "https://phet.colorado.edu/de/simulations/bending-light"
-            },
-            {
-              "label": {
-                "de": "PhET: sichere interaktive Simulation",
-                "en": "PhET: safe interactive simulation"
+                "de": "Universität Colorado: Linsenmodell",
+                "en": "University of Colorado: lens model"
               },
               "url": "https://phet.colorado.edu/de/simulations/geometric-optics"
             },
             {
               "label": {
-                "de": "PhET: sichere interaktive Simulation",
-                "en": "PhET: safe interactive simulation"
+                "de": "Universität Colorado: Farbensehen",
+                "en": "University of Colorado: colour vision"
               },
               "url": "https://phet.colorado.edu/de/simulations/color-vision"
             }
@@ -233,8 +219,8 @@
         "en": "Complete the missing technical words. Every term appears in this path."
       },
       "text": {
-        "de": "Eine Richtungsänderung an einer Stoffgrenze heißt ___. Winkel werden zum ___ angegeben. Eine Sammellinse bündelt achsenparallele Strahlen im ___. Dessen Abstand zur Linse ist die ___. Tatsächlich zusammentreffende Strahlen erzeugen ein reelles ___. Der Sensor einer Kamera muss zum Bildort passen, damit das Bild ___ zeigt. Das Auge verändert zum Scharfstellen die Form seiner ___. Weißes Licht kann ein ___ ergeben. Ein Bildschirm nutzt additive ___.",
-        "en": "A direction change at a material boundary is ___. Angles are measured from the ___. A converging lens brings parallel rays together at the ___. Its distance from the lens is the ___. Rays actually meeting produce a real ___. A camera sensor must match the image position to give ___. To focus, the eye changes the shape of its ___. White light can produce a ___. A screen uses additive ___."
+        "de": "Eine Richtungsänderung an einer Stoffgrenze heißt ___. Winkel werden zum ___ angegeben. Eine Sammellinse bündelt achsenparallele Strahlen im ___. Dessen Abstand zur Linse ist die ___. Tatsächlich zusammentreffende Strahlen erzeugen ein reelles ___. Die Kamera nimmt das Bild auf einem ___ auf. Das Auge verändert zum Scharfstellen die Form seiner ___. Weißes Licht kann ein ___ ergeben. Ein Bildschirm nutzt additive ___.",
+        "en": "A direction change at a material boundary is ___. Angles are measured from the ___. A converging lens brings parallel rays together at the ___. Its distance from the lens is the ___. Rays actually meeting produce a real ___. A camera records the image on a ___. To focus, the eye changes the shape of its ___. White light can produce a ___. A screen uses additive ___."
       }
     },
     {
@@ -267,5 +253,6 @@
         "en": "Design a camera, exhibition or stage idea. Justify one decision using focal length or image position, and another using light colour or material. Respect safety boundaries."
       }
     }
-  ]
+  ],
+  "level": "sek1"
 }

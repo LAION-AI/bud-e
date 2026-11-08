@@ -22,15 +22,15 @@
         {
           "kind": "lead",
           "text": {
-            "de": "Ein Ball oben auf einer Bahn besitzt Lageenergie. Beim Herabrollen wird daraus Bewegungsenergie; durch Reibung gelangen Anteile in die innere Energie von Ball, Bahn und Umgebung. Energie ist keine zusätzliche Substanz im Ball. Sie ist eine physikalische Größe, mit der du Veränderungen verschiedener Systeme gemeinsam bilanzieren kannst. Ihre Einheit ist Joule, abgekürzt J.",
-            "en": "A ball at the top of a track has gravitational potential energy. As it rolls down, this becomes kinetic energy; friction transfers some energy into the internal energy of the ball, track and surroundings. Energy is not an extra substance inside the ball. It is a physical quantity that lets us keep a common account of changes in different systems. Its unit is the joule, abbreviated J."
+            "de": "Warum kann ein Ball von oben etwas antreiben? Ein Ball oben auf einer Bahn besitzt Lageenergie. Beim Herabrollen wird daraus Bewegungsenergie; durch Reibung gelangen Anteile in die innere Energie von Ball, Bahn und Umgebung. Energie ist keine zusätzliche Substanz im Ball. Sie ist eine physikalische Größe, mit der du Veränderungen verschiedener Systeme gemeinsam bilanzieren kannst. Ihre Einheit ist Joule, abgekürzt J.",
+            "en": "Why can a ball released higher up drive something? A ball at the top of a track has gravitational potential energy. As it rolls down, this becomes kinetic energy; friction transfers some energy into the internal energy of the ball, track and surroundings. Energy is not an extra substance inside the ball. It is a physical quantity that lets us keep a common account of changes in different systems. Its unit is the joule, abbreviated J."
           }
         },
         {
           "kind": "paragraph",
           "text": {
-            "de": "Du legst zuerst fest, welches System du betrachtest. Nur der Ball? Oder Ball, Bahn und Umgebung zusammen? Energie kann eine Systemgrenze überschreiten, beispielsweise durch mechanische Arbeit, Wärmeübertragung oder Strahlung. In einem abgeschlossenen System bleibt die Gesamtenergie erhalten. „Energieverbrauch“ bedeutet im Alltag meist, dass gut nutzbare Energie in schwerer nutzbare Formen übergeht. Sie verschwindet nicht. Ein Energieflussdiagramm kann das zeigen: Die Pfeile führen zu verschiedenen Empfängern, statt einfach zu enden. Dieses Denken hilft bei einer Kugelbahn genauso wie bei einer Diskussion über Heizungen. Du musst aber immer sagen, welche Energieform für welchen Zweck nutzbar sein soll.",
-            "en": "First decide which system you are considering: the ball alone, or the ball, track and surroundings together? Energy can cross a system boundary through mechanical work, heat transfer or radiation. In a closed system, total energy is conserved. In everyday speech, “energy consumption” usually means useful energy becomes forms that are harder to use. It does not disappear. An energy-flow diagram shows arrows going to different recipients rather than simply ending. This approach helps with a ball track and with discussions about heating. But you must always specify which form of energy is useful for which purpose."
+            "de": "Ein System ist der Teil der Welt, den du gerade betrachtest: nur der Ball oder auch Bahn und Umgebung? Energie kann seine Grenze überschreiten, etwa durch Arbeit, Wärme oder Strahlung. In einem abgeschlossenen System bleibt die Gesamtenergie erhalten. Energie ermöglicht Veränderungen und das Verrichten von Arbeit. Alltagssprachlicher „Verbrauch“ bedeutet meist: Gut nutzbare Energie wird in schwerer nutzbare Formen umgewandelt. Sie verschwindet nicht. Ein Energieflussbild zeigt deshalb auch Pfeile zur Umgebung, statt sie einfach enden zu lassen. Benenne immer, welche Energieform für welchen Zweck nutzbar ist.",
+            "en": "A system is the part of the world you are considering: just the ball, or also the track and surroundings? Energy can cross its boundary through work, heat or radiation. Total energy is conserved in an isolated system. Energy enables changes and the performance of work. Everyday “consumption” usually means useful energy becoming less useful forms. It does not disappear. An energy-flow drawing therefore includes arrows to the surroundings rather than letting them simply end. Always identify which form is useful for which purpose."
           }
         },
         {
@@ -41,8 +41,8 @@
             "en": "Pause and think"
           },
           "text": {
-            "de": "Wo steckt nach dem Stillstand einer rollenden Kugel die zuvor vorhandene Bewegungsenergie? Wenn deine Systemgrenze nur die Kugel umfasst, kann Energie an die Bahn abgegeben werden. Bei der größeren Grenze „Kugel plus Bahn plus Umgebung“ bleibt dieser Transfer innerhalb des betrachteten Systems. Ein scheinbarer Verlust hängt also oft an der gewählten Grenze. Markiere sie ausdrücklich, bevor du Pfeile zeichnest und eine verschwundene Energieform als verletzte Erhaltung interpretierst.",
-            "en": "Where has the kinetic energy of a rolling ball gone after it comes to rest? If the system includes only the ball, energy can leave for the track. With the wider boundary “ball plus track plus surroundings”, that transfer remains inside the system. An apparent loss therefore often depends on the chosen boundary. Mark it explicitly before drawing arrows or interpreting a missing energy form as a violation of conservation."
+            "de": "Wo steckt nach dem Stillstand einer rollenden Kugel die zuvor vorhandene Bewegungsenergie?",
+            "en": "Where has the kinetic energy of a rolling ball gone after it comes to rest?"
           }
         }
       ]
@@ -57,15 +57,15 @@
         {
           "kind": "lead",
           "text": {
-            "de": "Hebst du einen Gegenstand an, überträgst du mechanisch Energie. Bei konstanter Kraft entlang des Weges gilt W = F · s. Eine Kraft von 20 N über 0,5 m überträgt 10 J. Der Zusammenhang gilt so einfach nur, wenn Kraft und Bewegung dieselbe Richtung haben. Bei einer seitlichen Kraft oder veränderlicher Kraft musst du genauer hinschauen.",
-            "en": "Lifting an object transfers energy mechanically. For a constant force along the displacement, W = F · s. A force of 20 N acting over 0.5 m transfers 10 J. The relationship is this simple only when force and movement point in the same direction. Sideways forces or changing forces require a more careful treatment."
+            "de": "Was verändert sich, wenn du einen Rucksack anhebst? Hebst du einen Gegenstand an, überträgst du mechanisch Energie. Bei konstanter Kraft entlang des Weges gilt W = F · s. Eine Kraft von 20 N über 0,5 m überträgt 10 J. Der Zusammenhang gilt so einfach nur, wenn Kraft und Bewegung dieselbe Richtung haben. Bei einer seitlichen Kraft oder veränderlicher Kraft musst du genauer hinschauen.",
+            "en": "What changes when you lift a backpack? Lifting an object transfers energy mechanically. For a constant force along the displacement, W = F · s. A force of 20 N acting over 0.5 m transfers 10 J. The relationship is this simple only when force and movement point in the same direction. Sideways forces or changing forces require a more careful treatment."
           }
         },
         {
           "kind": "paragraph",
           "text": {
-            "de": "Für das Anheben nahe der Erdoberfläche lässt sich die Zunahme der Lageenergie mit E_pot = m · g · h berechnen. Ein 2-kg-Gegenstand, den du um 0,5 m hebst, gewinnt bei g ≈ 10 N/kg ungefähr 10 J. Ob du ihn schnell oder langsam hebst, ändert diese Energiedifferenz nicht. Dein Körper kann sich trotzdem unterschiedlich anstrengen. Wenn du einen schweren Rucksack nur still hältst, ist der mechanische Weg des Rucksacks null. Dein Körper setzt dabei dennoch Energie um. Physikalische Arbeit am betrachteten Gegenstand und empfundene Anstrengung sind also nicht dasselbe. Genau diese Unterscheidung macht die Fachsprache nützlich.",
-            "en": "Near Earth's surface, the gain in gravitational potential energy is E_pot = m · g · h. Raising a 2 kg object through 0.5 m increases its energy by roughly 10 J using g approximately 10 N/kg. Lifting it quickly or slowly does not change that energy difference. Your body may nevertheless experience the task differently. If you simply hold a heavy backpack still, the backpack's mechanical displacement is zero. Your body still converts energy while doing so. Physical work on the chosen object is therefore not the same thing as perceived effort. This is exactly why distinguishing everyday language from technical language is useful."
+            "de": "Für das Anheben nahe der Erdoberfläche lässt sich die Zunahme der Lageenergie mit E_pot = m · g · h berechnen. Ein 2-kg-Gegenstand, den du um 0,5 m hebst, gewinnt bei g ≈ 10 N/kg ungefähr 10 J. Ob du ihn schnell oder langsam hebst, ändert diese Energiedifferenz nicht. Dein Körper kann sich trotzdem unterschiedlich anstrengen. Wenn du einen schweren Rucksack nur still hältst, ist der mechanische Weg des Rucksacks null. Dein Körper setzt dabei dennoch Energie um. Physikalische Arbeit am betrachteten Gegenstand und empfundene Anstrengung sind also nicht dasselbe.",
+            "en": "Near Earth's surface, the gain in gravitational potential energy is E_pot = m · g · h. Raising a 2 kg object through 0.5 m increases its energy by roughly 10 J using g approximately 10 N/kg. Lifting it quickly or slowly does not change that energy difference. Your body may nevertheless experience the task differently. If you simply hold a heavy backpack still, the backpack's mechanical displacement is zero. Your body still converts energy while doing so. Physical work on the chosen object is therefore not the same thing as perceived effort."
           }
         },
         {
@@ -76,8 +76,8 @@
             "en": "Pause and think"
           },
           "text": {
-            "de": "Wie zeigt eine Skizze, worauf sich Weg und Kraft beim Anheben beziehen und warum Halten ein anderer Fall ist? Beim ruhigen Tragen auf gleichbleibender Höhe zeigt die Stützkraft näherungsweise nach oben, die Bewegung aber seitwärts. Die einfache Rechnung mit Kraft mal seitlichem Weg passt dann nicht. Dein Körper benötigt trotzdem Energie. Dieses Gegenbeispiel zeigt, warum beim Wort „Arbeit“ sowohl die Richtung als auch der betrachtete Körper genannt werden müssen; Anstrengung allein bestimmt keine mechanische Bilanz.",
-            "en": "How can a sketch show which force and displacement matter when lifting, and why holding still is a different case? When carrying something steadily at constant height, the support force points approximately upwards while movement is sideways. Simply multiplying that force by the sideways distance is inappropriate. Your body still needs energy. This example shows why “work” requires both a direction and a chosen object; perceived effort alone does not determine the mechanical energy account."
+            "de": "Wie zeigt eine Skizze, worauf sich Weg und Kraft beim Anheben beziehen und warum Halten ein anderer Fall ist?",
+            "en": "How can a sketch show which force and displacement matter when lifting, and why holding still is a different case?"
           }
         }
       ]
@@ -92,15 +92,15 @@
         {
           "kind": "lead",
           "text": {
-            "de": "Eine ideale Rampe führt einen Gegenstand auf dieselbe Höhe wie senkrechtes Heben. Die nötige Energie bleibt m · g · h. Auf einer längeren, flacheren Rampe genügt eine kleinere Kraft entlang der Rampe, dafür musst du weiter schieben. Bei 100 J Energieübertragung brauchen 50 N einen Weg von 2 m, 25 N dagegen 4 m. Reibung ist dabei zunächst weggelassen.",
-            "en": "An ideal ramp raises an object to the same height as lifting it vertically. The required energy remains m · g · h. A longer, shallower ramp needs a smaller force along its surface, but the object must travel farther. Transferring 100 J requires 50 N over 2 m, or 25 N over 4 m. We initially leave friction out of this comparison."
+            "de": "Warum hilft eine längere Rampe beim Hochschieben? Eine ideale Rampe führt einen Gegenstand auf dieselbe Höhe wie senkrechtes Heben. Die nötige Energie bleibt m · g · h. Auf einer längeren, flacheren Rampe genügt eine kleinere Kraft entlang der Rampe, dafür musst du weiter schieben. Bei 100 J Energieübertragung brauchen 50 N einen Weg von 2 m, 25 N dagegen 4 m. Reibung ist dabei zunächst weggelassen.",
+            "en": "Why does a longer ramp make pushing upwards easier? An ideal ramp raises an object to the same height as lifting it vertically. The required energy remains m · g · h. A longer, shallower ramp needs a smaller force along its surface, but the object must travel farther. Transferring 100 J requires 50 N over 2 m, or 25 N over 4 m. We initially leave friction out of this comparison."
           }
         },
         {
           "kind": "paragraph",
           "text": {
-            "de": "Ähnlich arbeitet ein idealer Flaschenzug: Mehr tragende Seilabschnitte verringern die nötige Zugkraft, aber du ziehst mehr Seil heraus. Ein Hebel dreht sich um einen Drehpunkt. Im Gleichgewicht sind die Drehwirkungen gleich; bei senkrechten Kräften gilt F_1 · l_1 = F_2 · l_2. Ein doppelt so langer Kraftarm erlaubt die halbe Kraft am kurzen Lastarm. Auch hier wächst der Weg am langen Arm. Diese Maschinen erzeugen keine Energie. In der Wirklichkeit kosten Reibung und Verformung zusätzliche Energie. Die Modelle erklären den Grundgedanken, nicht die sichere Auslegung eines Krans oder einer Hebevorrichtung.",
-            "en": "An ideal pulley system works similarly: more supporting rope sections reduce the pulling force, but require pulling a greater length of rope. A lever turns around a pivot. At equilibrium, its turning effects balance; for perpendicular forces, F_1 · l_1 = F_2 · l_2. Doubling the effort arm allows half the force compared with the shorter load arm. The longer arm also travels farther. These machines do not create energy. Real friction and deformation require additional energy. The models explain the underlying principle, not the safe engineering design of a crane or lifting device."
+            "de": "Ähnlich arbeitet ein idealer Flaschenzug: Mehr tragende Seilabschnitte verringern die nötige Zugkraft, aber du ziehst mehr Seil heraus. Ein Hebel dreht sich um einen Drehpunkt. Im Gleichgewicht sind die Drehwirkungen gleich; bei senkrechten Kräften gilt F_1 · l_1 = F_2 · l_2. Ein doppelt so langer Kraftarm erlaubt die halbe Kraft am kurzen Lastarm. Auch hier wächst der Weg am langen Arm. Diese Maschinen erzeugen keine Energie. In der Wirklichkeit kosten Reibung und Verformung zusätzliche Energie.",
+            "en": "An ideal pulley system works similarly: more supporting rope sections reduce the pulling force, but require pulling a greater length of rope. A lever turns around a pivot. At equilibrium, its turning effects balance; for perpendicular forces, F_1 · l_1 = F_2 · l_2. Doubling the effort arm allows half the force compared with the shorter load arm. The longer arm also travels farther. These machines do not create energy. Real friction and deformation require additional energy."
           }
         },
         {
@@ -111,8 +111,8 @@
             "en": "Pause and think"
           },
           "text": {
-            "de": "Vergleiche für dieselben 100 J die Kombinationen 50 N über 2 m und 25 N über 4 m. Ein längerer Kraftarm am Hebel kann die Handkraft verringern, bewegt sich aber über einen größeren Bogen als der kurze Lastarm. Eine Zeichnung beider Wege ergänzt deshalb die Kraftgleichung. Dasselbe Austauschprinzip erkennst du an der Rampe. Vergleiche nicht nur, was sich leichter anfühlt, sondern auch, welcher zusätzliche Weg für die Kraftersparnis nötig ist.",
-            "en": "Compare the combinations 50 N over 2 m and 25 N over 4 m for the same 100 J transfer. A longer lever arm can reduce hand force, but travels through a larger arc than the short load arm. Drawing both paths therefore complements the force equation. The same exchange principle appears with a ramp. Compare not just what feels easier but also the extra distance needed in exchange for the reduced force."
+            "de": "Erkläre die Goldene Regel der Mechanik: Was du bei einer idealen Maschine an Kraft sparst, musst du an Weg zusetzen. Wie verändert Reibung die Energiebilanz?",
+            "en": "Explain the golden rule of mechanics: an ideal machine exchanges less force for more distance. How does friction change the energy balance?"
           }
         }
       ]
@@ -127,15 +127,15 @@
         {
           "kind": "lead",
           "text": {
-            "de": "Für die Bewegungsenergie eines Körpers gilt E_kin = ½ · m · v². Bei gleicher Masse führt doppeltes Tempo zu vierfacher Bewegungsenergie. Ein Modellwagen mit 2 kg hat bei 3 m/s eine Bewegungsenergie von 9 J, bei 6 m/s sind es 36 J. Beim Abbremsen muss diese Energie anderswohin übertragen werden. Das erklärt einen Teil der starken Tempoabhängigkeit von Bremswegen.",
-            "en": "The kinetic energy of an object is E_kin = ½ · m · v². With the same mass, doubling speed quadruples kinetic energy. A 2 kg model cart has 9 J at 3 m/s, but 36 J at 6 m/s. Braking must transfer that energy elsewhere. This helps explain why stopping distance depends so strongly on speed."
+            "de": "Warum verändert doppeltes Tempo mehr als du denkst? Für die Bewegungsenergie eines Körpers gilt E_kin = ½ · m · v². Bei gleicher Masse führt doppeltes Tempo zu vierfacher Bewegungsenergie. Ein Modellwagen mit 2 kg hat bei 3 m/s eine Bewegungsenergie von 9 J, bei 6 m/s sind es 36 J. Beim Abbremsen muss diese Energie anderswohin übertragen werden. Das erklärt einen Teil der starken Tempoabhängigkeit von Bremswegen.",
+            "en": "Why does doubling speed change more than you might expect? The kinetic energy of an object is E_kin = ½ · m · v². With the same mass, doubling speed quadruples kinetic energy. A 2 kg model cart has 9 J at 3 m/s, but 36 J at 6 m/s. Braking must transfer that energy elsewhere. This helps explain why stopping distance depends so strongly on speed."
           }
         },
         {
           "kind": "paragraph",
           "text": {
-            "de": "Auf einer idealen reibungsfreien Bahn kann Lageenergie vollständig in Bewegungsenergie übergehen. Aus m · g · h = ½ · m · v² fällt die Masse heraus: Bei gleicher Starthöhe ergibt sich dieselbe Endgeschwindigkeit. Das einfache Modell behandelt einen gleitenden Punktkörper. Ein tatsächlich rollender Gegenstand besitzt zusätzlich Rotationsenergie; diese ist hier nicht berücksichtigt. Auch Luftwiderstand verändert das Ergebnis. Eine reale Kugel kann deshalb langsamer sein, ohne dass Energieerhaltung verletzt wäre. Gute Modellarbeit benennt solche Voraussetzungen ausdrücklich. Für das Nachdenken reichen Simulationen und Datensätze; schwere oder schnelle Gegenstände sind dafür unnötig.",
-            "en": "On an ideal frictionless track, gravitational potential energy can become kinetic energy completely. Equating m · g · h and ½ · m · v² cancels the mass: equal starting heights produce equal final speeds. This simple model treats the object as a sliding point mass. A real rolling object also has rotational energy, which is not included here. Air resistance changes the outcome too. A real ball may therefore travel more slowly without violating conservation of energy. Good modelling states these assumptions clearly. Simulations and supplied data are enough to investigate; heavy or fast-moving physical objects are unnecessary."
+            "de": "Auf einer idealen reibungsfreien Bahn kann Lageenergie vollständig in Bewegungsenergie übergehen. Aus m · g · h = ½ · m · v² fällt die Masse heraus: Bei gleicher Starthöhe ergibt sich dieselbe Endgeschwindigkeit. Das einfache Modell behandelt einen gleitenden Punktkörper. Ein tatsächlich rollender Gegenstand besitzt zusätzlich Rotationsenergie; diese ist hier nicht berücksichtigt. Auch Luftwiderstand verändert das Ergebnis. Eine reale Kugel kann deshalb langsamer sein, ohne dass Energieerhaltung verletzt wäre.",
+            "en": "On an ideal frictionless track, gravitational potential energy can become kinetic energy completely. Equating m · g · h and ½ · m · v² cancels the mass: equal starting heights produce equal final speeds. This simple model treats the object as a sliding point mass. A real rolling object also has rotational energy, which is not included here. Air resistance changes the outcome too. A real ball may therefore travel more slowly without violating conservation of energy."
           }
         },
         {
@@ -146,8 +146,8 @@
             "en": "Pause and think"
           },
           "text": {
-            "de": "Unter welchen Bedingungen darfst du aus gleicher Starthöhe auf gleiche Endgeschwindigkeit schließen? Bei 3 m/s stehen im Modell 9 J, bei 6 m/s bereits 36 J in der Bewegungsbilanz. Eine Verdopplung der Masse hätte dagegen bei unverändertem Tempo nur eine Verdopplung bewirkt. Masse und Tempo wirken also unterschiedlich auf die Energie. Genau diese Unterscheidung hilft dir, eine Sicherheitsbehauptung aus einem Sport- oder Technikvideo sorgfältiger zu beurteilen.",
-            "en": "Under what conditions can you infer equal final speed from equal starting height? The model gives 9 J at 3 m/s but 36 J at 6 m/s. Doubling mass at unchanged speed would instead only double the energy. Mass and speed therefore affect the account differently. This distinction helps you evaluate safety claims in sports or technology videos more carefully, rather than assuming every doubling has the same consequence."
+            "de": "Unter welchen Bedingungen darfst du aus gleicher Starthöhe auf gleiche Endgeschwindigkeit schließen?",
+            "en": "Under what conditions can you infer equal final speed from equal starting height?"
           }
         }
       ]
@@ -162,8 +162,8 @@
         {
           "kind": "lead",
           "text": {
-            "de": "Zwei Aufzüge heben dieselbe Last auf dieselbe Höhe. Einer braucht zehn Sekunden, der andere zwanzig. Ideal übertragen beide dieselbe Energie, aber der schnellere braucht die doppelte mittlere Leistung. Es gilt P = E / t; ein Watt ist ein Joule pro Sekunde. Leistung beschreibt also, wie schnell Energie übertragen oder umgewandelt wird. Sie ist nicht selbst die Energiemenge.",
-            "en": "Two lifts raise the same load through the same height. One takes ten seconds, the other twenty. Ideally they transfer the same energy, but the faster lift needs twice the average power. P = E / t, and one watt equals one joule per second. Power describes how quickly energy is transferred or converted; it is not the energy amount itself."
+            "de": "Was unterscheidet einen schnellen von einem langsamen Aufzug? Zwei Aufzüge heben dieselbe Last auf dieselbe Höhe. Einer braucht zehn Sekunden, der andere zwanzig. Ideal übertragen beide dieselbe Energie, aber der schnellere braucht die doppelte mittlere Leistung. Es gilt P = E / t; ein Watt ist ein Joule pro Sekunde. Leistung beschreibt also, wie schnell Energie übertragen oder umgewandelt wird. Sie ist nicht selbst die Energiemenge.",
+            "en": "What distinguishes a fast lift from a slow one? Two lifts raise the same load through the same height. One takes ten seconds, the other twenty. Ideally they transfer the same energy, but the faster lift needs twice the average power. P = E / t, and one watt equals one joule per second. Power describes how quickly energy is transferred or converted; it is not the energy amount itself."
           }
         },
         {
@@ -181,8 +181,8 @@
             "en": "Pause and think"
           },
           "text": {
-            "de": "Wie würdest du eine zugängliche Rampe begründen, obwohl ihr längerer Weg keine ideale Energieersparnis bringt? Ein langsamer Aufzug kann für denselben Hub dieselbe ideale Energie benötigen wie ein schneller. Für Menschen kann die längere Fahrzeit dennoch relevant sein. Eine barrierearme Gestaltung bewertet deshalb nicht nur den Energiebedarf. Platz, Wartezeit und selbstständige Bedienbarkeit können wichtige zusätzliche Ziele sein. Die Rechnung macht einen Teil des Vergleichs klar, entscheidet aber nicht allein, welche Lösung sozial sinnvoll ist.",
-            "en": "How would you justify an accessible ramp even though its longer route does not ideally save energy? A slower lift can require the same ideal energy per lift as a faster one, while its longer travel time still matters to people. Accessible design therefore considers more than energy use. Space, waiting and independent operation may be important additional goals. The calculation clarifies part of the comparison but does not decide by itself which solution is socially useful."
+            "de": "Warum kann eine lange, flache Rampe hilfreich sein, obwohl du beim Hochschieben insgesamt keine Energie sparst?",
+            "en": "Why can a long, gentle ramp be useful even though pushing something up it does not save energy overall?"
           }
         },
         {
@@ -190,31 +190,17 @@
           "items": [
             {
               "label": {
-                "de": "Hamburg: Physik – fachlicher Hintergrund",
-                "en": "Hamburg: physics background"
+                "de": "Hamburg: Bildungsplan Physik (2024)",
+                "en": "Hamburg: physics curriculum (2024)"
               },
               "url": "https://www.hamburg.de/resource/blob/798534/4cf0047ad61effacd1ff7e6ad819fa41/physik-data.pdf"
             },
             {
               "label": {
-                "de": "Hamburg: Physik – weitere fachliche Grundlagen",
-                "en": "Hamburg: further physics background"
+                "de": "Universität Ulm: Mechanik, Kapitel 2–4 und 8",
+                "en": "Ulm University: mechanics, chapters 2–4 and 8"
               },
-              "url": "https://www.hamburg.de/resource/blob/798426/ba414a0ace36d17b7813a855db625c42/physik-data.pdf"
-            },
-            {
-              "label": {
-                "de": "PhET: sichere interaktive Simulation",
-                "en": "PhET: safe interactive simulation"
-              },
-              "url": "https://phet.colorado.edu/de/simulations/energy-skate-park"
-            },
-            {
-              "label": {
-                "de": "PhET: sichere interaktive Simulation",
-                "en": "PhET: safe interactive simulation"
-              },
-              "url": "https://phet.colorado.edu/de/simulations/balancing-act"
+              "url": "https://www.uni-ulm.de/fileadmin/website_uni_ulm/nawi.inst.100/krm-2014.pdf"
             }
           ]
         }
@@ -233,8 +219,8 @@
         "en": "Complete the missing technical words. Every term appears in this path."
       },
       "text": {
-        "de": "Energie wird in ___ gemessen. Durch eine Kraft entlang eines Weges wird mechanische ___ verrichtet. Beim Anheben wächst die ___. Ein Hebel besitzt einen ___. Eine ideale Maschine spart Kraft, aber keinen entsprechenden ___. Bei doppeltem Tempo vervierfacht sich die ___. Energie pro Zeit heißt ___. Deren Einheit ist das ___. Das Verhältnis von nutzbarer zu zugeführter Energie heißt ___.",
-        "en": "Energy is measured in ___. A force acting along a displacement performs mechanical ___. Lifting increases ___. A lever has a ___. An ideal machine saves force but not the corresponding ___. Doubling speed quadruples ___. Energy transferred per unit time is called ___. Its unit is the ___. The ratio of useful output energy to input energy is called ___."
+        "de": "Energie wird in ___ gemessen. Durch eine Kraft entlang eines Weges wird mechanische ___ verrichtet. Beim Anheben wächst die ___. Ein Hebel besitzt einen ___. Eine ideale Maschine spart Kraft durch einen längeren ___. Bei doppeltem Tempo vervierfacht sich die ___. Energie pro Zeit heißt ___. Deren Einheit ist das ___. Das Verhältnis von nutzbarer zu zugeführter Energie heißt ___.",
+        "en": "Energy is measured in ___. A force acting along a displacement performs mechanical ___. Lifting increases ___. A lever has a ___. An ideal machine reduces force by increasing the travelled ___. Doubling speed quadruples ___. Energy transferred per unit time is called ___. Its unit is the ___. The ratio of useful output energy to input energy is called ___."
       }
     },
     {

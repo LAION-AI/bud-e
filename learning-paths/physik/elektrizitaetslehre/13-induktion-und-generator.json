@@ -1,0 +1,286 @@
+{
+  "key": "induktion-und-generator",
+  "title": {
+    "de": "Wie Bewegung dein Fahrradlicht versorgt",
+    "en": "How motion powers your bicycle light"
+  },
+  "summary": {
+    "de": "Wie kann Bewegung eine Spannung erzeugen? Entdecke Generatoren und Transformatoren mit Modellen statt Steckdosenversuchen.",
+    "en": "How can motion produce a voltage? Explore generators and transformers through models, not mains experiments."
+  },
+  "icon": "⚙️",
+  "accent": "amber",
+  "minutes": 15,
+  "screens": [
+    {
+      "key": "aenderung",
+      "title": {
+        "de": "Ein Magnet allein macht noch keinen Dauerstrom",
+        "en": "A magnet alone does not make a continuous current"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Woher bekommt ein Fahrraddynamo seine Spannung? In der Simulation bewegt sich ein Magnet auf eine Spule zu. Ein Messgerät zeigt eine Spannung. Bleibt der Magnet ruhig liegen, verschwindet die Anzeige wieder, obwohl weiterhin ein Magnetfeld vorhanden ist. Entfernst du ihn, kehrt sich das Vorzeichen um. Entscheidend ist nicht einfach „Magnet in der Nähe“, sondern eine Änderung der magnetischen Wirkung durch die Spulenfläche.",
+            "en": "Where does a bicycle dynamo get its voltage? In a simulation, a magnet moves towards a coil and a meter shows a voltage. When the magnet stops, the reading disappears even though the magnetic field remains. Moving it away reverses the sign. What matters is not simply “a magnet nearby”, but a change in the magnetic effect passing through the area of the coil."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Dieses Phänomen heißt elektromagnetische Induktion. Eine Spannung kann auch entstehen, wenn die Spule bewegt oder ein benachbartes Magnetfeld durch wechselnden Strom verändert wird. Für einen Strom braucht es zusätzlich einen geschlossenen leitenden Weg. Spannung und Strom bleiben also verschiedene Größen. Die Richtung der Spannung hängt von Bewegungsrichtung, Polung und Wicklungsrichtung ab. Eine ruhende Spule neben einem unveränderten Magneten ist keine Energiequelle. Wir untersuchen solche Vergleiche in einer Simulation. Das Grundprinzip braucht keine gefährliche Spannung, um sichtbar zu werden.",
+            "en": "This phenomenon is electromagnetic induction. Voltage can also appear when the coil moves, or when changing current alters a neighbouring magnetic field. Current additionally requires a closed conducting path, so voltage and current remain different quantities. Voltage direction depends on motion direction, magnet polarity and winding direction. A stationary coil beside an unchanged magnet is not an energy source. We investigate these comparisons in a simulation. The basic principle does not require dangerous voltage to become understandable."
+          }
+        },
+        {
+          "kind": "diagram",
+          "id": "induction",
+          "caption": {
+            "de": "Hinein, ruhend, heraus: Die Änderung entscheidet. Die Vorzeichen sind beispielhaft und hängen auch von Polung und Wicklungsrichtung ab.",
+            "en": "Moving in, resting, moving out: change matters. The example signs also depend on polarity and winding direction."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Welche Beobachtung trennt die Behauptung „ein Magnet erzeugt immer Spannung“ vom tatsächlichen Induktionsprinzip?",
+            "en": "Which observation distinguishes “a magnet always produces voltage” from the actual principle of induction?"
+          }
+        }
+      ]
+    },
+    {
+      "key": "vergleich",
+      "title": {
+        "de": "Es kommt auf die Änderung an",
+        "en": "The rate of change matters"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Macht schnelleres Drehen einen Unterschied? Bewegst du denselben Magneten bei sonst gleichem Aufbau schneller durch eine Spule, wird die angezeigte Spannung typischerweise größer. Mehr Windungen können ebenfalls die Spannung erhöhen, weil sich die Beiträge der Windungen addieren. Entscheidend ist jeweils ein fairer Vergleich: Form, Ausrichtung und Magnetstärke dürfen nicht unbemerkt mitgeändert werden.",
+            "en": "Does turning faster make a difference? Moving the same magnet through the same coil faster typically produces a larger voltage reading. More turns can also increase voltage because the contributions from different turns add together. Each claim needs a fair comparison: shape, alignment and magnet strength must not change unnoticed."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Ein Bild mit dichter gezeichneten Feldlinien allein reicht nicht zur Vorhersage. Du musst betrachten, wie sich die magnetische Wirkung durch die Spulenfläche zeitlich verändert. Selbst eine Drehung kann das verändern, obwohl die Feldstärke am Ort ähnlich bleibt. Die vertiefte mathematische Feldbeschreibung ist Übergangsstoff; hier genügt die qualitative Idee. In der Simulation kannst du langsam hinein, schnell hinein und ruhig innen vergleichen. Schreibe nicht nur „mehr Strom“, wenn das Messgerät Spannung anzeigt. Beobachtete Größe, Einheit und Erklärung gehören auseinandergehalten. So erkennst du den besonderen Gedanken: Nicht allein ein Zustand, sondern seine Änderung führt zu einer neuen Wirkung.",
+            "en": "A picture with more closely spaced field lines alone cannot predict the result. You must consider how the magnetic effect through the coil's area changes with time. Even rotation can change that effect while the local field strength remains similar. A more advanced mathematical field description belongs to transition study; the qualitative idea is enough here. In a simulation, compare moving in slowly, moving in quickly and remaining still inside. Do not write “more current” when the meter actually measures voltage. This reveals the special idea: a change, not merely a state, produces the new effect."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Wie sähe eine faire Simulation aus, die nur den Einfluss der Bewegungsgeschwindigkeit auf die Induktionsspannung prüft?",
+            "en": "What would a fair simulation look like if it tested only how movement speed affects induced voltage?"
+          }
+        }
+      ]
+    },
+    {
+      "key": "generator",
+      "title": {
+        "de": "Woher kommt die elektrische Energie?",
+        "en": "Where does the electrical energy come from?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Woher kommt die Energie für dein Fahrradlicht? Ein Generator verändert die magnetische Wirkung durch eine Spule fortlaufend, etwa durch eine Drehbewegung. Dabei kehrt die Spannungsrichtung regelmäßig um: Es entsteht Wechselspannung. Im Fahrraddynamo stammt die dafür nötige mechanische Energie letztlich aus deiner Bewegung. Im Windkraftwerk liefert der Wind einen Teil seiner Bewegungsenergie. Ein Generator erzeugt keine Energie aus dem Nichts, sondern wandelt Energie um.",
+            "en": "Where does your bicycle light get its energy? A generator repeatedly changes the magnetic effect through a coil, often by rotation. The voltage direction reverses repeatedly, producing alternating voltage. In a bicycle dynamo, the necessary mechanical energy ultimately comes from your motion. In a wind turbine, wind supplies part of its kinetic energy. A generator does not create energy from nothing; it converts energy."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Wenn der Generator Strom an eine Lampe liefert, wirkt eine bremsende Gegenwirkung. Du musst mechanisch nachliefern. Diese Richtung fasst die Lenzsche Regel zusammen: Die induzierte Wirkung ist so gerichtet, dass sie der verursachenden Änderung entgegenwirkt. Sonst könnte sich die Änderung selbst verstärken und Energie ohne Zufuhr entstehen. Reibung und Erwärmung sorgen zusätzlich dafür, dass nicht die gesamte zugeführte Energie als gewünschte elektrische Energie ankommt. Die unerwünschten Energieanteile fehlen nicht, sondern erhöhen überwiegend die innere Energie der Umgebung.",
+            "en": "When a generator supplies current to a lamp, a resisting effect occurs, so mechanical energy must be supplied. Lenz's law summarises the direction: the induced effect opposes the change that caused it. Otherwise the change could reinforce itself and produce energy without input. Friction and heating additionally prevent all input energy from emerging as the desired electrical energy. Unwanted energy transfers do not disappear; they mainly increase the internal energy of the surroundings."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Ein Generator erhält 100 J und gibt 80 J elektrisch ab. Welche Energieangabe fehlt in der Bilanz? Begründe, warum der Magnet kein Selbstläufer ist.",
+            "en": "A generator receives 100 J and delivers 80 J electrically. What energy entry is missing? Explain why the magnet cannot power itself indefinitely."
+          }
+        }
+      ]
+    },
+    {
+      "key": "transformator",
+      "title": {
+        "de": "Zwei Spulen können Energie übertragen",
+        "en": "Two coils can transfer energy"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Wie kann Energie zwischen getrennten Spulen übertragen werden? Ein Transformator besitzt im einfachen Modell zwei Spulen an einem gemeinsamen Eisenkern. Ein veränderlicher Strom in der ersten Spule erzeugt eine veränderliche magnetische Wirkung. Dadurch wird in der zweiten Spule eine Spannung induziert. Zwischen den beiden Wicklungen muss dabei keine direkte leitende Verbindung bestehen. Genau deshalb kann ein geeignet konstruiertes Gerät elektrisch trennen.",
+            "en": "How can energy transfer between separate coils? A simple transformer has two coils sharing an iron core. Changing current in the first coil produces a changing magnetic effect, which induces a voltage in the second coil. The windings need not have a direct conducting connection. A properly designed device can therefore provide electrical isolation."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Für den idealen unbelasteten Vergleich entspricht das Spannungsverhältnis ungefähr dem Windungsverhältnis: doppelt so viele Windungen können die doppelte Spannung ergeben. Dieser quantitative Zusatz ist eine Modellvertiefung; die gemeinsame Grundlage ist die Induktion durch Änderung. Ein idealer Transformator vermehrt keine Leistung. Höhere Spannung bedeutet bei gleicher übertragener Leistung entsprechend geringere Stromstärke. Mit gleichbleibender Gleichspannung funktioniert die fortlaufende Übertragung im einfachen Modell nicht: Nach dem Einschalten verändert sich das Feld nicht mehr. Reale Netzteile können elektronisch erzeugte Wechselvorgänge nutzen. Wir bleiben bei Schaubildern und sicheren Simulationen.",
+            "en": "In an ideal unloaded comparison, the voltage ratio approximately matches the turns ratio: twice as many turns can give twice the voltage. This numerical relationship is an extension of the model; the common foundation is induction through change. An ideal transformer does not multiply power. Higher voltage means lower current for the same transferred power. A steady direct voltage cannot sustain the transfer in this simple model, because after switching on, the field no longer changes. We stay with diagrams and safe simulations."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Warum liefert eine unveränderte Gleichspannung im einfachen Transformator keine dauerhafte Induktionswirkung in der zweiten Spule?",
+            "en": "Why does an unchanged direct voltage not produce a sustained induced effect in the second coil of a simple transformer?"
+          }
+        }
+      ]
+    },
+    {
+      "key": "netz",
+      "title": {
+        "de": "Warum das Stromnetz hohe Spannungen verwendet",
+        "en": "Why power grids use high voltages"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Wie gelangt elektrische Energie über weite Strecken? Für elektrische Leistung gilt P = U · I. Bei gleicher übertragener Leistung ermöglicht eine höhere Spannung eine kleinere Stromstärke. Die Erwärmung einer Leitung wächst für festen Leitungswiderstand mit I² · R. Wird die Stromstärke halbiert, sinkt diese Wärmeleistung auf ein Viertel. Deshalb können Transformatoren den Transport über weite Strecken effizienter machen.",
+            "en": "How is electrical energy transported over long distances? Electrical power is P = U · I. For the same transmitted power, a higher voltage permits a lower current. With fixed wire resistance, heating power grows as I² · R. Halving the current reduces this heating power to one quarter. Transformers can therefore make long-distance transmission more efficient."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Das bedeutet nicht, hohe Spannung sei sicher. Genau das Gegenteil verlangt aufwendige Isolation, Abstände und ausgebildetes Fachpersonal. Die technischen Vorteile rechtfertigen keine Experimente mit Netzspannung. Auch kabelloses Laden nutzt veränderliche magnetische Felder, aber die genaue Regelung und Verlustleistung hängen vom Gerät ab. Du kannst für eine gedachte Ladestation eine Energiekette zeichnen: elektrische Zufuhr, magnetische Übertragung, elektrische Energie im Empfänger und Erwärmung. Beurteile dann Komfort und Energieverluste getrennt. Eine innovative Idee muss nicht „verlustfrei“ versprechen. Sie kann ehrlich zeigen, welches Problem sie löst und welche neue Belastung sie dafür in Kauf nimmt.",
+            "en": "This does not mean high voltage is safe. It requires extensive insulation, separation distances and trained professionals. Its technical advantages do not justify mains-voltage experiments. Wireless charging also uses changing magnetic fields, although its exact control and losses depend on the device. For an imagined charging station, draw an energy chain: electrical input, magnetic transfer, electrical energy in the receiver and heating. Then assess convenience and energy losses separately. It can honestly state which problem it solves and which new cost or burden it accepts in return."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Wie würdest du eine Ladestation bewerten, die bequemer ist, aber mehr unerwünschte Erwärmung verursacht?",
+            "en": "How would you assess a charging station that is more convenient but causes more unwanted heating?"
+          }
+        },
+        {
+          "kind": "sources",
+          "items": [
+            {
+              "label": {
+                "de": "OpenStax / Rice University: Induktion",
+                "en": "OpenStax / Rice University: induction"
+              },
+              "url": "https://openstax.org/books/college-physics-2e/pages/23-1-induced-emf-and-magnetic-flux"
+            },
+            {
+              "label": {
+                "de": "OpenStax / Rice University: Elektrische Energie und Leistung",
+                "en": "OpenStax / Rice University: electrical power and energy"
+              },
+              "url": "https://openstax.org/books/college-physics/pages/20-4-electric-power-and-energy"
+            },
+            {
+              "label": {
+                "de": "Unfallkasse NRW / Sichere Schule: Elektrik",
+                "en": "Unfallkasse NRW / Safe School: electrical experiments"
+              },
+              "url": "https://www.sichere-schule.de/physik/praktisches-arbeiten/elektrik"
+            },
+            {
+              "label": {
+                "de": "OpenStax / Rice University: Generator",
+                "en": "OpenStax / Rice University: generators"
+              },
+              "url": "https://openstax.org/books/college-physics-2e/pages/23-5-electric-generators"
+            },
+            {
+              "label": {
+                "de": "OpenStax / Rice University: Transformator",
+                "en": "OpenStax / Rice University: transformers"
+              },
+              "url": "https://openstax.org/books/college-physics-2e/pages/23-7-transformers"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "kind": "cloze",
+      "title": {
+        "de": "1. Lückentext",
+        "en": "1. Fill in the blanks"
+      },
+      "intro": {
+        "de": "Ergänze die fehlenden Fachwörter. Alle Begriffe findest du im Pfad.",
+        "en": "Complete the missing technical words. Every term appears in this path."
+      },
+      "text": {
+        "de": "Eine Änderung der magnetischen Wirkung erzeugt eine ___. Das Phänomen heißt ___. Für einen Strom braucht es zusätzlich einen geschlossenen ___. Ein Generator wandelt mechanische in elektrische ___ um. Der Energiezufuhr wirkt eine magnetische ___ entgegen. Zwei Spulen am gemeinsamen Kern bilden einen ___. Die induzierte Spannung hängt im Modell von der Zahl der ___ ab. Gleiche Leistung bei höherer Spannung bedeutet kleinere ___. In einer Leitung entsteht unerwünschte ___.",
+        "en": "A changing magnetic effect produces a ___. The phenomenon is called ___. Current additionally requires a closed ___. A generator converts mechanical into electrical ___. A magnetic ___ opposes the input motion. Two coils on a shared core form a ___. In the model, induced voltage depends on the number of ___. Equal power at higher voltage means lower ___. A wire produces unwanted ___."
+      }
+    },
+    {
+      "kind": "compare",
+      "title": {
+        "de": "2. Erklären und vergleichen (AB II)",
+        "en": "2. Explain and compare (level II)"
+      },
+      "intro": {
+        "de": "Antworte mit drei bis vier kurzen Sätzen. Nutze das Gelesene und begründe deinen Vergleich.",
+        "en": "Answer in three or four short sentences. Use what you have read and explain your comparison."
+      },
+      "text": {
+        "de": "Vergleiche einen ruhenden Magneten in einer Spule mit einem bewegten Magneten. Erkläre die jeweilige Spannungsanzeige. Übertrage dieselbe Idee auf die Frage, warum ein einfacher Transformator eine zeitliche Änderung braucht.",
+        "en": "Compare a magnet resting inside a coil with one moving through it. Explain the voltage reading in each case. Apply the same idea to explain why a simple transformer needs change over time."
+      }
+    },
+    {
+      "kind": "reflect",
+      "title": {
+        "de": "3. Deine Idee im Alltag (AB III)",
+        "en": "3. Your idea for everyday life (level III)"
+      },
+      "intro": {
+        "de": "Entwickle eine eigene Idee in drei bis vier kurzen Sätzen. Begründe sie mit Physik; mehrere Lösungen sind möglich.",
+        "en": "Develop your own idea in three or four short sentences. Support it with physics; several answers are possible."
+      },
+      "text": {
+        "de": "Entwirf auf Papier eine mobile Energieversorgung, etwa für ein Fahrradlicht oder eine Wetterstation. Zeige Energiequelle, Generator oder Solarzelle, Speicher und Verluste. Begründe eine Entscheidung für deinen Alltag.",
+        "en": "On paper, design a mobile energy supply, perhaps for a bicycle light or weather station. Show its energy source, generator or solar cell, storage and losses. Justify one everyday design choice."
+      }
+    }
+  ]
+}
