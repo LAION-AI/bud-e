@@ -1,0 +1,61 @@
+{
+  "scope": "Zwölf zusätzliche deutsche Lernpodcasts; der veröffentlichte Atommodell-Pilot bleibt unverändert.",
+  "authoredScripts": "podcast-scripts/elektrizitaetslehre/*.json",
+  "scriptCount": 12,
+  "spokenWords": 7280,
+  "speechTurns": 294,
+  "thinkingPausesPerLesson": 2,
+  "style": "Zwei Stimmen, vertraute Alltagssituation, neue Begriffe direkt erklärt, kurze Denkpausen, Hinweise für Lückentext sowie Vergleich und eigene Idee. Keine persönlichen Daten.",
+  "coverage": "Jedes Skript enthält eine explizite Zuordnung zu allen Inhaltsseiten und zu den drei Abschlussaufgaben des bestehenden Lernpfads.",
+  "batches": [
+    ["elektrostatik-und-ladung", "leiter-und-isolatoren", "stromkreis"],
+    ["stromstaerke", "spannung", "strom-und-spannung-messen"],
+    ["reihe-und-parallel", "ohmsches-gesetz", "energie-und-leistung"],
+    ["sicherheit-und-blitz", "magnete-und-motoren", "induktion-und-generator"]
+  ],
+  "synthesis": {
+    "bestOf": 4,
+    "temperature": 1,
+    "cfg": 2.5,
+    "voices": ["reference_s1", "reference_s2"],
+    "reasonForBatches": "Drei vollständige Folgen pro Auftrag sparen Modellladewechsel. Der Sprachserver arbeitet seriell; die unabhängige CPU-Prüfung kann parallel zur nächsten Sprachproduktion laufen.",
+    "credentials": "Nur private Job-Receipts außerhalb Git und öffentlichem Audioordner; keine API-Keys benötigt."
+  },
+  "productionTools": {
+    "client": "scripts/produce-learning-podcasts.py",
+    "watcher": "scripts/watch-learning-podcasts.py",
+    "review": "scripts/review-learning-podcasts.py",
+    "release": "scripts/release-learning-podcast.py",
+    "privateWorkDir": "/var/lib/bude-podcast-production/elektrizitaetslehre-20261109",
+    "asrEnvironment": "Isolierte Python-Umgebung mit faster-whisper und num2words. PODCAST_ASR_PYTHON zeigt auf ihren Interpreter. Kein ASR-Paket in der Webanwendung nötig.",
+    "resume": "Vorhandene Receipts und Prüf-Checkpoints wiederverwenden. Unsichere Einreichung ohne Receipt nicht blind duplizieren. Der Watcher veröffentlicht niemals automatisch."
+  },
+  "qualityRules": [
+    "Fertiger Serverstatus ist keine Inhaltsfreigabe.",
+    "Jeden gesprochenen Beitrag unabhängig lokal transkribieren; ursprüngliche Auswahl und Warnungen erhalten.",
+    "Fehlende Verneinungen, abweichende Zahlen und nicht übereinstimmende Satzenden zur Prüfung markieren.",
+    "Zusätze nur nach vollständig erkanntem Skriptende mit geprüftem Wortabstand oder gemessenem stillen Schnittbereich entfernen.",
+    "Keine geratenen Schnitte; unsichere Stellen bleiben gesperrt und brauchen eine dokumentierte Entscheidung oder Neuaufnahme.",
+    "Jede zusammengesetzte MP3 vollständig decodieren und erneut als Ganzes mit dem Skript abgleichen.",
+    "Erst nach expliziter redaktioneller Textprüfung freigeben; Hörabnahme durch Menschen nicht behaupten.",
+    "Öffentliche Audiodatei und Hörskript bereitstellen, dann Podcast-Metadaten mittels apply_patch in beiden Lernpfad-Dateien ergänzen.",
+    "Echte Wiedergabe, Download, Seitenwechsel, Range und Stoppen beim Schließen im Browser prüfen."
+  ],
+  "tests": ["tests/learningPodcastProduction_test.py", "tests/learningPodcast_test.ts", "tests/electricityPodcastBrowser_test.py"],
+  "publicationStatus": "Alle zwölf neuen Folgen auf Buddy und SchoolBuddy live; mit Atommodell-Pilot 13/13. Beide vollständigen echten Browser-Durchläufe bestanden: Wiedergabe, Download, Dauer, Range, Desktop/Mobil, Seitenwechsel und Stoppen. Zwei Einzelstellen ausdrücklich neu aufgenommen; alle ganzen Folgen erneut unabhängig transkribiert. Keine menschliche Hörabnahme.",
+  "published": [
+    { "key": "elektrostatik-und-ladung", "durationSeconds": 240.36, "sha256": "ee3c38be16ebaa0847d5daf52bf3444a6abe3b818183897fbe1cef0db56716c9" },
+    { "key": "leiter-und-isolatoren", "durationSeconds": 249.216, "sha256": "b8f154ac08c42b793aa149a8fab575ce3446620d2ad9fb13c73a5d409411fee5" },
+    { "key": "stromkreis", "durationSeconds": 252.36, "sha256": "f74190c3f7ec01b7760f33f03022d67b1699e7d0ef6464f14d0015c802991289" },
+    { "key": "stromstaerke", "durationSeconds": 249.72, "sha256": "2438c1be8473661841fa840ab564b23d9dcb21b469fa17309f3c87349ee659ff" },
+    { "key": "spannung", "durationSeconds": 246.912, "sha256": "9f124e51c36955d05492ae0b0755d06e34ac68ed855d252078da0fed496f7403" },
+    { "key": "strom-und-spannung-messen", "durationSeconds": 257.52, "sha256": "597e7857dffd8f8a0d499f48a84d5f59b4fc301ea12f8cf3f7f5021de89eefac" },
+    { "key": "reihe-und-parallel", "durationSeconds": 249.552, "sha256": "204f59d28f58af3df00fbcee388dcdca8d181368384cd7b31cc4f4d5dc067d80" },
+    { "key": "energie-und-leistung", "durationSeconds": 274.032, "sha256": "33c935568e670084c886c2a2abbbf75ca2bb75910d4610e63c4f6a3ddf1d0f2b" },
+    {"key":"ohmsches-gesetz","durationSeconds":254.616,"sha256":"49958775754bc7e6287fe1a72de39ccf2c0dde98e424f5d40652bea16ef354fc"},
+    {"key":"sicherheit-und-blitz","durationSeconds":302.616,"sha256":"5d00888115f9e6e0225493b039850e04aad320e30153ac0d8f2c51c9c6f75b95"},
+    {"key":"magnete-und-motoren","durationSeconds":286.944,"sha256":"234d4e8278bf1f438a30d429adb5ebd11447d9eb7d1976b53dd84c3474df6b54"},
+    {"key":"induktion-und-generator","durationSeconds":298.08,"sha256":"be07422e2de5eb1b5be128d005fe1d4d0b9b0f6f8dac28948540953ccd5ce18c"}
+  ],
+  "limitation": "Automatischer Textabgleich ersetzt keine menschliche Hörprobe, insbesondere bei Eigennamen und Aussprache. Audioassets getrennt von Git sichern und bei neuem Deployment übernehmen."
+}

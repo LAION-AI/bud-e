@@ -1,0 +1,57 @@
+{
+  "pathFile": "06-wirbelstroeme.json",
+  "title": "Wie bremst ein Magnet ohne Berührung?",
+  "thinkingAfter": [
+    7,
+    15,
+    22
+  ],
+  "coverage": {
+    "screens": [
+      "Stromkreise ohne aufgewickelten Draht",
+      "Kontaktlos heißt nicht verlustfrei",
+      "Warum Schlitze eine Bremse schwächen können",
+      "Wenn dieselbe Erwärmung erwünscht ist"
+    ],
+    "cloze": [
+      "Flusses",
+      "Wirbelströme",
+      "Lenzschen",
+      "Widerstand",
+      "innere",
+      "Schlitze",
+      "isoliert",
+      "Wechselstrom",
+      "Rekuperation"
+    ],
+    "compare": "Induktionskochfeld und Wirbelstrombremse hinsichtlich Flussänderung, Energiequelle und Energieziel vergleichen.",
+    "reflect": "Isolierte Kernbleche begründen und ihre Aufgabe mit dem erwünschten Erhitzen eines Topfbodens vergleichen."
+  },
+  "turns": [
+    "Warum kann ein Aluminiumblech zwischen Magnetpolen gebremst werden, obwohl Aluminium nicht wie Eisen am Magneten haftet?",
+    "Bewegt sich das Blech in einen räumlich begrenzten Feldbereich, ändert sich der magnetische Fluss durch mögliche Stromschleifen im Blech.",
+    "Eine Flussänderung kann eine elektrische Umlaufwirkung erzeugen: Induktion. Das zusammenhängende Metall bietet viele geschlossene Wege für Ladungsträger.",
+    "Die entstehenden Wirbelströme heißen so, weil ihre Wege Schleifen bilden. Das Metall muss dafür nicht sichtbar wie Wasser herumwirbeln.",
+    "Ihre Magnetfelder wirken nach der Lenzschen Regel der verursachenden Flussänderung entgegen. Beim Ein- und Austreten kann eine bremsende Kraft entstehen.",
+    "Nicht jede Bewegung eines Leiters in jedem Feld führt zu dauernden Wirbelströmen. Feldverteilung, Geometrie und geschlossene Stromwege sind entscheidend.",
+    "Ein völlig gleichförmiges Feld über einer gleichförmig bewegten Platte erklärt deshalb nicht jede Wirbelstrombremse. Was ändert sich beim Eintritt in einen begrenzten Feldbereich?",
+    "Die Ströme fließen durch Metall mit elektrischem Widerstand. Dabei steigt seine innere Energie: Das Bremsmaterial wird warm.",
+    "Die magnetische Wechselwirkung vermittelt eine Umwandlung von Bewegungsenergie in Wärme, auch ohne reibende Bremsbeläge.",
+    "Das ist nicht dasselbe wie Rekuperation, bei der ein Teil der Energie gezielt elektrisch weitergeleitet und gespeichert wird.",
+    "Weniger Verschleiß durch Reibkontakt bedeutet nicht verlustfrei. Kühlung bleibt wichtig und eine vollständige Energiebilanz zeigt das Ziel der Energie.",
+    "Ist der Leiter im unveränderten Magnetfeld relativ zu den Magneten vollständig ruhig, endet diese bewegungsbedingte Induktion.",
+    "Die Wirbelstrombremse kann ein Fahrzeug daher nicht allein dauerhaft im Stand festhalten. Dafür braucht es eine andere Haltevorrichtung.",
+    "Schlitze können eine Bremse schwächen: Sie unterbrechen große Stromwege. Kleinere oder ungünstigere Schleifen können trotzdem bleiben.",
+    "Vergleiche eine geschlossene und eine geschlitzte Platte in vorbereiteten Darstellungen. Warum sind die möglichen Stromwege wichtig?",
+    "Bei Transformatoren soll veränderlicher Magnetfluss Spannung in einer zweiten Spule induzieren und nicht unnötig den Kern erwärmen.",
+    "Viele Kerne für niedrige Frequenzen bestehen aus dünnen gegeneinander elektrisch isolierten Blechen. Isolierschichten erschweren große Wirbelstromschleifen durch den Stapel.",
+    "Das verringert bestimmte Verluste, beseitigt aber nicht alle. Kernmaterial, Frequenz und Aufbau müssen zusammenpassen.",
+    "Wir betrachten nur Schnittzeichnungen. Netzgeräte werden dafür weder geöffnet noch verändert.",
+    "Bei einem Induktionskochfeld treibt Wechselstrom eine Spule unter der Oberfläche. Ihr veränderliches Magnetfeld induziert Ströme im geeigneten leitenden Topfboden.",
+    "Diesmal kann der Topf relativ zur Spule stillstehen, weil sich das Feld selbst ändert. Elektrischer Widerstand trägt zur Erwärmung bei.",
+    "Bei magnetisch gut ansprechenden Materialien kann auch das wiederholte Ändern der Magnetisierung zur Wärme beitragen. Nicht jeder Metalltopf funktioniert gleich gut.",
+    "Die Energie kommt aus der elektrischen Versorgung, nicht aus einem sich verbrauchenden Magneten. Die Glasfläche kann durch den heißen Topf ebenfalls heiß werden.",
+    "Kontaktlose Übertragung bedeutet weder kalte Oberfläche noch gefahrloses Berühren. Vergleiche Kochfeld und Bremse nach Flussänderung, Energiequelle und Energieziel.",
+    "Begründe isolierte Kernbleche in einem Transformator. Warum ist der Wunsch nach kleinen Wirbelströmen beim erhitzten Topfboden anders?"
+  ]
+}

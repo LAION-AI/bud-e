@@ -1,0 +1,366 @@
+{
+  "key": "c1-t03-ist-klares-wasser-automatisch-ein-reinstoff",
+  "title": {
+    "de": "Ist klares Wasser automatisch ein Reinstoff?",
+    "en": "Is clear water necessarily a pure substance?"
+  },
+  "summary": {
+    "de": "Mineralwasser sieht klar aus und enthält trotzdem mehrere Stoffe. Warum kannst du Reinheit nicht einfach mit den Augen prüfen?",
+    "en": "Mineral water looks clear but contains several substances. Why can purity not simply be judged by sight?"
+  },
+  "icon": "🧪",
+  "accent": "sky",
+  "minutes": 20,
+  "screens": [
+    {
+      "key": "entdecken-1",
+      "title": {
+        "de": "Warum kann klares Wasser mehrere Stoffe enthalten?",
+        "en": "Why can clear water contain several substances?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Mineralwasser sieht klar aus und enthält trotzdem mehrere Stoffe. Warum kannst du Reinheit nicht einfach mit den Augen prüfen? Ein Reinstoff besteht im vereinfachten Modell aus einer festgelegten Teilchenart. Ein Gemisch enthält mehrere Stoffe. Gelöstes Salz kann unsichtbar verteilt sein. Durchsichtig bedeutet deshalb nicht automatisch rein. Entscheidend ist die Zusammensetzung, nicht nur der erste Blick.",
+            "en": "Mineral water looks clear but contains several substances. Why can purity not simply be judged by sight? A pure substance has one defined particle type in a simple model; a mixture contains multiple substances. Dissolved salt can be invisible. Transparency does not establish purity."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Warum ist durchsichtiges Salzwasser ein Gemisch? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "Why is transparent salt water a mixture? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-2",
+      "title": {
+        "de": "Was bedeutet homogen?",
+        "en": "What does homogeneous mean?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Ein homogenes Gemisch erscheint auf der betrachteten Ebene einheitlich. Bei einem heterogenen Gemisch lassen sich unterschiedliche Bereiche oder Phasen unterscheiden. Die Einteilung hängt auch von Beobachtungsmaßstab und Verfahren ab. Ein optisch einheitliches Getränk kann trotzdem mehrere gelöste Stoffe enthalten.",
+            "en": "A homogeneous mixture appears uniform at the relevant scale; a heterogeneous mixture has distinguishable phases. Appearance depends on observation scale. A uniform drink can contain several dissolved substances."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Was unterscheidet homogen von heterogen? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "What distinguishes homogeneous from heterogeneous? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-3",
+      "title": {
+        "de": "Sind alle trüben Flüssigkeiten gleich?",
+        "en": "Are cloudy liquids all the same?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Eine Suspension enthält fein verteilten Feststoff in einer Flüssigkeit. Eine Emulsion enthält verteilte Flüssigkeitströpfchen in einer anderen Flüssigkeit. Beide sind Gemische, aber unterschiedlich aufgebaut. Stoffart und Verteilung helfen bei der Wahl eines Trennverfahrens. Trübung allein erklärt nicht die genaue Zusammensetzung.",
+            "en": "A suspension contains solid particles in liquid; an emulsion contains liquid droplets in another liquid. These different mixtures need different separation methods. Cloudiness alone does not establish composition."
+          }
+        },
+        {
+          "kind": "table",
+          "caption": {
+            "de": "Beispiele auf der betrachteten Ebene vergleichen",
+            "en": "Examples at the observation scale used"
+          },
+          "head": [
+            {
+              "de": "Beispiel",
+              "en": "Example"
+            },
+            {
+              "de": "Einordnung",
+              "en": "Classification"
+            },
+            {
+              "de": "Warum?",
+              "en": "Why?"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "de": "Reines Wasser als Modell",
+                "en": "Pure water model"
+              },
+              {
+                "de": "Reinstoff",
+                "en": "Pure substance"
+              },
+              {
+                "de": "eine festgelegte Molekülart",
+                "en": "one defined molecule type"
+              }
+            ],
+            [
+              {
+                "de": "Wasser mit gelöstem Kochsalz",
+                "en": "Salt dissolved in water"
+              },
+              {
+                "de": "homogenes Gemisch",
+                "en": "Homogeneous mixture"
+              },
+              {
+                "de": "mehrere Bestandteile, gleichmäßiger Eindruck",
+                "en": "several components, uniform appearance"
+              }
+            ],
+            [
+              {
+                "de": "Sand in Wasser",
+                "en": "Sand in water"
+              },
+              {
+                "de": "Suspension",
+                "en": "Suspension"
+              },
+              {
+                "de": "Feststoff in Flüssigkeit",
+                "en": "solid in liquid"
+              }
+            ],
+            [
+              {
+                "de": "Öltröpfchen in Wasser",
+                "en": "Oil droplets in water"
+              },
+              {
+                "de": "Emulsion",
+                "en": "Emulsion"
+              },
+              {
+                "de": "Flüssigkeit in Flüssigkeit",
+                "en": "liquid in liquid"
+              }
+            ]
+          ],
+          "highlightFirst": true
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Ist fein verteilter Feststoff eine Suspension oder Emulsion? Was ist beim anderen anders? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "Is a finely dispersed solid a suspension or an emulsion? How does the other differ? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-4",
+      "title": {
+        "de": "Ist gelöst gleich verschwunden?",
+        "en": "Does dissolved mean gone?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Bei einer Lösung bleiben Bestandteile vorhanden, auch wenn du sie nicht einzeln erkennst. Rückgewinnung kann durch passende Verfahren möglich sein. Ob beim Lösen weitere Reaktionen auftreten, hängt vom Stoffsystem ab. Lösen ist daher weder immer Vernichtung noch immer eine neue chemische Verbindung.",
+            "en": "A solution retains its components even when they are invisible. Suitable separation can recover them. Additional reactions depend on the system; dissolving is not automatically destruction or new compound formation."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Warum kann man gelöstes Salz zurückgewinnen, obwohl man es nicht sieht? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "Why can dissolved salt be recovered even when it is invisible? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "zusammenhaenge",
+      "title": {
+        "de": "Was kannst du jetzt erklären?",
+        "en": "What can you explain now?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Zurück zur Einstiegsfrage: „Ist klares Wasser automatisch ein Reinstoff?“ Die Merktabelle verbindet die vier Erklärungen. Wähle zwei davon und zeige, wie sie dir beim Beantworten helfen.",
+            "en": "Return to the opening question: “Is clear water necessarily a pure substance?” The memory table connects four explanations. Choose two and show how they help you answer it."
+          }
+        },
+        {
+          "kind": "table",
+          "caption": {
+            "de": "Vier Zusammenhänge zum Merken",
+            "en": "Four connections to remember"
+          },
+          "head": [
+            {
+              "de": "Deine Frage",
+              "en": "Your question"
+            },
+            {
+              "de": "Die wichtige Idee",
+              "en": "The important idea"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "de": "Warum kann klares Wasser mehrere Stoffe enthalten?",
+                "en": "Why can clear water contain several substances?"
+              },
+              {
+                "de": "Ein Reinstoff besteht im vereinfachten Modell aus einer festgelegten Teilchenart.",
+                "en": "A pure substance has one defined particle type in a simple model; a mixture contains multiple substances."
+              }
+            ],
+            [
+              {
+                "de": "Was bedeutet homogen?",
+                "en": "What does homogeneous mean?"
+              },
+              {
+                "de": "Ein homogenes Gemisch erscheint auf der betrachteten Ebene einheitlich.",
+                "en": "A homogeneous mixture appears uniform at the relevant scale; a heterogeneous mixture has distinguishable phases."
+              }
+            ],
+            [
+              {
+                "de": "Sind alle trüben Flüssigkeiten gleich?",
+                "en": "Are cloudy liquids all the same?"
+              },
+              {
+                "de": "Eine Suspension enthält fein verteilten Feststoff in einer Flüssigkeit.",
+                "en": "A suspension contains solid particles in liquid; an emulsion contains liquid droplets in another liquid."
+              }
+            ],
+            [
+              {
+                "de": "Ist gelöst gleich verschwunden?",
+                "en": "Does dissolved mean gone?"
+              },
+              {
+                "de": "Bei einer Lösung bleiben Bestandteile vorhanden, auch wenn du sie nicht einzeln erkennst.",
+                "en": "A solution retains its components even when they are invisible."
+              }
+            ]
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "🧩",
+          "title": {
+            "de": "Dein nächster Schritt",
+            "en": "Your next step"
+          },
+          "text": {
+            "de": "Beantworte die Einstiegsfrage mit zwei passenden Fachbegriffen. Ergänze ein eigenes Beispiel oder eine Frage, die noch offen ist. Danach kommen die drei Abschlussaufgaben.",
+            "en": "Answer the opening question using two relevant terms. Add your own example or an unresolved question. The three final activities follow next."
+          }
+        },
+        {
+          "kind": "sources",
+          "items": [
+            {
+              "label": {
+                "de": "Hamburg: Chemie, Gymnasium",
+                "en": "Hamburg: chemistry curriculum"
+              },
+              "url": "https://dokumente.hamburg.de/resource/blob/798504/525ea40e785e1788a07082bfd216a72d/chemie-data.pdf#page=26"
+            },
+            {
+              "label": {
+                "de": "Hamburg: Chemie, Stadtteilschule",
+                "en": "Hamburg: comprehensive school chemistry"
+              },
+              "url": "https://dokumente.hamburg.de/resource/blob/798370/d2ebe12ab087b60136959e18fc89074a/chemie-data.pdf#page=29"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "kind": "cloze",
+      "title": {
+        "de": "1. Lückentext",
+        "en": "1. Fill in the blanks"
+      },
+      "intro": {
+        "de": "Ergänze die acht Lücken mit passenden Begriffen aus den Erklärungen. Du darfst zurückblättern.",
+        "en": "Complete the eight gaps using terms from the explanations. You may look back."
+      },
+      "text": {
+        "de": "Zur Erinnerung: Ein ___ besteht im vereinfachten Modell aus einer festgelegten Teilchenart. Ein ___ enthält mehrere Stoffe. Ein ___ Gemisch erscheint auf der betrachteten Ebene einheitlich. Bei einem ___ Gemisch lassen sich unterschiedliche Bereiche oder Phasen unterscheiden. Eine ___ enthält fein verteilten Feststoff in einer Flüssigkeit. Eine ___ enthält verteilte Flüssigkeitströpfchen in einer anderen Flüssigkeit. Bei einer ___ bleiben Bestandteile vorhanden, auch wenn du sie nicht einzeln erkennst. Ob beim Lösen weitere ___ auftreten, hängt vom Stoffsystem ab.",
+        "en": "Remember: A ___ has one defined particle type in a simple model; a ___ contains multiple substances. A ___ mixture appears uniform at the relevant scale; a ___ mixture has distinguishable phases. A ___ contains solid particles in liquid; an ___ contains liquid droplets in another liquid. A ___ retains its components even when they are invisible. Additional ___ depend on the system; dissolving is not automatically destruction or new compound formation."
+      }
+    },
+    {
+      "kind": "compare",
+      "title": {
+        "de": "2. Erklären und vergleichen",
+        "en": "2. Explain and compare"
+      },
+      "intro": {
+        "de": "Erkläre den Zusammenhang in drei bis fünf Sätzen. Nutze passende Begriffe und begründe deine Antwort.",
+        "en": "Explain the connection in three to five sentences. Use relevant terms and justify your answer."
+      },
+      "text": {
+        "de": "Unterscheide zwei klare Flüssigkeiten auf Basis von Daten.",
+        "en": "Explain why two transparent liquids may differ in composition."
+      }
+    },
+    {
+      "kind": "reflect",
+      "title": {
+        "de": "3. Deine Idee für den Alltag",
+        "en": "3. Your idea for everyday life"
+      },
+      "intro": {
+        "de": "Entwickle eine eigene Idee und begründe sie. Mehrere Antworten sind möglich; entscheidend ist deine nachvollziehbare Erklärung.",
+        "en": "Develop and justify your own idea. Several answers are possible; what matters is your reasoning."
+      },
+      "text": {
+        "de": "Eine Werbung behauptet: „Glasklar heißt frei von anderen Stoffen.“ Schreibe eine verständliche Richtigstellung mit dem Beispiel Salzwasser.",
+        "en": "An advert claims: “Crystal clear means free of other substances.” Write a clear correction using salt water."
+      }
+    }
+  ]
+}

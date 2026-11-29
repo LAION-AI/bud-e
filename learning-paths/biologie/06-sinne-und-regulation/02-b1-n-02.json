@@ -1,0 +1,286 @@
+{
+  "key": "b1-n02-wie-stellt-dein-auge-auf-die-tafel-scharf",
+  "title": {
+    "de": "Wie stellt dein Auge auf die Tafel scharf?",
+    "en": "How does your eye focus on the classroom board?"
+  },
+  "summary": {
+    "de": "Vom Handy zur Tafel: Wie schaffst du es, beides scharf zu sehen? Verfolge den Weg des Lichts und entdecke, was sich im Auge verändert.",
+    "en": "From your phone to the board: how can you see both clearly? Follow the light and discover what changes inside your eye."
+  },
+  "icon": "👁️",
+  "accent": "violet",
+  "minutes": 20,
+  "screens": [
+    {
+      "key": "entdecken-1",
+      "title": {
+        "de": "Warum ist das Auge keine einfache Kamera?",
+        "en": "Why is the eye not just a camera?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Vom Handy zur Tafel: Wie schaffst du es, beides scharf zu sehen? Verfolge den Weg des Lichts und entdecke, was sich im Auge verändert. Licht muss ins Auge gelangen, damit du sehen kannst. Hornhaut und Linse lenken es; auf der Netzhaut entsteht ein optisches Bild. Sinneszellen wandeln Lichtreize in Signale um. Erst die weitere Verarbeitung ermöglicht deine bewusste Wahrnehmung.",
+            "en": "From your phone to the board: how can you see both clearly? Follow the light and discover what changes inside your eye. Light enters the eye. The cornea and lens direct it onto the retina. Sensory cells convert light into signals; further processing supports conscious perception."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Verfolge das Licht: Was passiert an Hornhaut und Linse, was an der Netzhaut? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "Follow the light: what happens at the cornea and lens, and what happens at the retina? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-2",
+      "title": {
+        "de": "Was regelt die Pupille?",
+        "en": "What does the pupil regulate?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Die Pupille ist eine Öffnung in der Iris. Ihre Größe beeinflusst den Lichteinfall. Sie stellt nicht selbst das Bild scharf. Eine größere oder kleinere Öffnung ist daher ein anderer Vorgang als die Veränderung der Linse. Diese Unterscheidung hilft beim Erklären von Augenmodellen.",
+            "en": "The pupil is an opening in the iris. Its size affects incoming light, not focusing itself. Changing this opening differs from changing lens shape."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Eine Kameraöffnung wird größer. Welcher Teil des Auges erfüllt eine ähnliche Aufgabe – und was regelt er? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "A camera opening gets larger. Which part of the eye has a similar role, and what does it regulate? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-3",
+      "title": {
+        "de": "Wie wird das nahe Buch scharf?",
+        "en": "How does a nearby book come into focus?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Bei der Akkommodation verändert sich die Linsenform. Für nahes und fernes Sehen wird die Brechkraft angepasst. Das ist keine bewusste Verschiebung der Netzhaut. Bei manchen Sehfehlern können passende Sehhilfen den Lichtweg verändern. Eine genaue Beurteilung ist Aufgabe von Fachleuten.",
+            "en": "Accommodation changes lens shape and optical power for near or distant objects. The retina does not move to focus. Suitable corrective lenses can alter light paths; assessment requires professionals."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Du blickst vom nahen Buch zur fernen Tafel. Was verändert das Auge zum Scharfstellen? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "You look from a nearby book to the distant board. What does the eye change to focus? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-4",
+      "title": {
+        "de": "Warum braucht das Auge Schutz?",
+        "en": "Why does the eye need protection?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Der Sehnerv führt Informationen weiter, während das Gehirn sie verarbeitet. Ein Kameravergleich erklärt nur einen Teil davon. Schaue niemals direkt in die Sonne oder in Laser. Wenn du Veränderungen deines Sehens bemerkst, ist dieser Lernpfad kein Test zur Diagnose, sondern eine Erklärung des Grundprinzips.",
+            "en": "The optic nerve carries information for brain processing. A camera analogy explains only part of this. Never look into the Sun or lasers. This lesson cannot diagnose vision changes."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Warum erklärt ein Kameravergleich noch nicht, wie du einen Freund auf einem Foto erkennst? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "Why does comparing the eye with a camera not fully explain recognising a friend in a photo? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "zusammenhaenge",
+      "title": {
+        "de": "Was kannst du jetzt erklären?",
+        "en": "What can you explain now?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Zurück zur Einstiegsfrage: „Wie stellt dein Auge auf die Tafel scharf?“ Die Merktabelle verbindet die vier Erklärungen. Wähle zwei davon und zeige, wie sie dir beim Beantworten helfen.",
+            "en": "Return to the opening question: “How does your eye focus on the classroom board?” The memory table connects four explanations. Choose two and show how they help you answer it."
+          }
+        },
+        {
+          "kind": "table",
+          "caption": {
+            "de": "Vier Zusammenhänge zum Merken",
+            "en": "Four connections to remember"
+          },
+          "head": [
+            {
+              "de": "Deine Frage",
+              "en": "Your question"
+            },
+            {
+              "de": "Die wichtige Idee",
+              "en": "The important idea"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "de": "Warum ist das Auge keine einfache Kamera?",
+                "en": "Why is the eye not just a camera?"
+              },
+              {
+                "de": "Licht muss ins Auge gelangen, damit du sehen kannst.",
+                "en": "Light enters the eye."
+              }
+            ],
+            [
+              {
+                "de": "Was regelt die Pupille?",
+                "en": "What does the pupil regulate?"
+              },
+              {
+                "de": "Die Pupille ist eine Öffnung in der Iris.",
+                "en": "The pupil is an opening in the iris."
+              }
+            ],
+            [
+              {
+                "de": "Wie wird das nahe Buch scharf?",
+                "en": "How does a nearby book come into focus?"
+              },
+              {
+                "de": "Bei der Akkommodation verändert sich die Linsenform.",
+                "en": "Accommodation changes lens shape and optical power for near or distant objects."
+              }
+            ],
+            [
+              {
+                "de": "Warum braucht das Auge Schutz?",
+                "en": "Why does the eye need protection?"
+              },
+              {
+                "de": "Der Sehnerv führt Informationen weiter, während das Gehirn sie verarbeitet.",
+                "en": "The optic nerve carries information for brain processing."
+              }
+            ]
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "🧩",
+          "title": {
+            "de": "Dein nächster Schritt",
+            "en": "Your next step"
+          },
+          "text": {
+            "de": "Beantworte die Einstiegsfrage mit zwei passenden Fachbegriffen. Ergänze ein eigenes Beispiel oder eine Frage, die noch offen ist. Danach kommen die drei Abschlussaufgaben.",
+            "en": "Answer the opening question using two relevant terms. Add your own example or an unresolved question. The three final activities follow next."
+          }
+        },
+        {
+          "kind": "sources",
+          "items": [
+            {
+              "label": {
+                "de": "Hamburg: Biologie, Gymnasium",
+                "en": "Hamburg: biology curriculum"
+              },
+              "url": "https://dokumente.hamburg.de/resource/blob/798502/841e2c216f485a6f79d3e6705a65294d/biologie-data.pdf#page=23"
+            },
+            {
+              "label": {
+                "de": "Hamburg: Biologie, Stadtteilschule",
+                "en": "Hamburg: comprehensive school biology"
+              },
+              "url": "https://dokumente.hamburg.de/resource/blob/798368/4a4ae47a31b14fb40d06d07b4ebfe405/biologie-data.pdf#page=26"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "kind": "cloze",
+      "title": {
+        "de": "1. Lückentext",
+        "en": "1. Fill in the blanks"
+      },
+      "intro": {
+        "de": "Ergänze die acht Lücken mit passenden Begriffen aus den Erklärungen. Du darfst zurückblättern.",
+        "en": "Complete the eight gaps using terms from the explanations. You may look back."
+      },
+      "text": {
+        "de": "Zur Erinnerung: ___ und Linse lenken es; auf der ___ entsteht ein optisches Bild. Die ___ ist eine Öffnung in der ___. Bei der ___ verändert sich die Linsenform. Für nahes und fernes Sehen wird die ___ angepasst. Der ___ führt Informationen weiter, während das Gehirn sie verarbeitet. Ein ___ erklärt nur einen Teil davon.",
+        "en": "Remember: The ___ and lens direct it onto the ___. The ___ is an opening in the ___. ___ changes lens shape and ___ for near or distant objects. The ___ carries information for brain processing. A ___ explains only part of this."
+      }
+    },
+    {
+      "kind": "compare",
+      "title": {
+        "de": "2. Erklären und vergleichen",
+        "en": "2. Explain and compare"
+      },
+      "intro": {
+        "de": "Erkläre den Zusammenhang in drei bis fünf Sätzen. Nutze passende Begriffe und begründe deine Antwort.",
+        "en": "Explain the connection in three to five sentences. Use relevant terms and justify your answer."
+      },
+      "text": {
+        "de": "Unterscheide Pupillenreaktion und Scharfstellen.",
+        "en": "Distinguish pupil adjustment from focusing."
+      }
+    },
+    {
+      "kind": "reflect",
+      "title": {
+        "de": "3. Deine Idee für den Alltag",
+        "en": "3. Your idea for everyday life"
+      },
+      "intro": {
+        "de": "Entwickle eine eigene Idee und begründe sie. Mehrere Antworten sind möglich; entscheidend ist deine nachvollziehbare Erklärung.",
+        "en": "Develop and justify your own idea. Several answers are possible; what matters is your reasoning."
+      },
+      "text": {
+        "de": "Verfasse einen alltagstauglichen Erklärtext für Sehhilfen.",
+        "en": "Write a clear explanation of how corrective lenses can help, without diagnosing an individual."
+      }
+    }
+  ]
+}

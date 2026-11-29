@@ -1,0 +1,22 @@
+{"pathFile":"02-halbwertszeit-und-verantwortung.json","title":"Warum Kernenergie lange Verantwortung bedeutet","coverage":{"screens":["Abstand, Zeit und Abschirmung sind verschiedene Hebel","Spalten und Verschmelzen sind unterschiedliche Kernvorgänge","Warum verschwinden Abfälle nicht mit dem Strombedarf?","Welche Schutzmaßnahme passt wirklich?"],"cloze":["Abstand","Abschirmung","Gray","Sievert","Spaltung","Kettenreaktion","Fusion","Zerfallswärme","Einschluss","Schilddrüse"],"compare":"Beendete Kettenreaktion mit ausgeschaltetem Röntgengerät und Aufgaben durch Zerfallswärme vergleichen.","reflect":"Informationskarte zu Abfällen mit physikalischem Vorgang, benötigter Messangabe und Verantwortung entwerfen."},"thinkingAfter":[5,12,18],"turns":[
+"Warum können Kernenergie und radioaktive Abfälle Aufgaben hinterlassen, nachdem eine Anlage keinen Strom mehr liefert?",
+"Schutz hängt von Strahlungsart, Energie und Material ab. Zeit verkürzen, Abstand vergrößern und geeignete Abschirmung sind verschiedene Hebel.",
+"Papier oder äußere Hautschicht kann Alphateilchen stoppen. Aufgenommene Alphastrahler können im Körper trotzdem besonders gefährlich sein.",
+"Geeigneter Kunststoff oder Aluminium kann Betastrahlung je nach Energie abschirmen. Dickes Blei oder Beton schwächt Gammastrahlung ab, schaltet sie nicht vollständig aus.",
+"Aktivität in Becquerel beschreibt Umwandlungen der Quelle. Gray misst aufgenommene Energie pro Masse; Sievert bezeichnet gewichtete Dosisgrößen.",
+"Bei der Kernspaltung zerfällt ein schwerer Kern in kleinere Kerne. Frei werdende Neutronen können weitere Spaltungen auslösen: eine Kettenreaktion.",
+"In einem Kraftwerksreaktor muss sie kontrolliert werden. Freigesetzte Energie kann über einen erwärmten Kreislauf Turbine und Generator antreiben.",
+"Fusion verbindet leichte Kerne. Geeignete Fusionsreaktionen liefern die Energie der Sonne und unterscheiden sich von chemischem Verbrennen.",
+"Bei geeigneten Kernreaktionen kann durch veränderte Kernbindung Energie freiwerden. Welche Unterschiede würdest du in einem Spaltungs- und Fusionsmodell zeigen?",
+"Spaltprodukte können weiter radioaktiv zerfallen. Auch nach beendeter Kettenreaktion kann deshalb Zerfallswärme entstehen.",
+"Ein abgeschaltetes Röntgengerät erzeugt dagegen keine Röntgenstrahlung mehr. Abkühlen, Abschirmen und sicheres Einschließen von Abfällen sind verschiedene Aufgaben.",
+"Abschirmung schwächt Strahlung auf dem Weg nach außen. Einschluss soll verhindern, dass radioaktive Stoffe in die Umwelt gelangen.",
+"Die Halbwertszeit beschreibt die mittlere Halbierung eines bestimmten Kernbestands; es halbiert sich jeweils der Rest. Abfälle enthalten verschiedene Stoffe und Halbwertszeiten.",
+"Eine einzige Halbwertszeit genügt daher nicht für eine Lagerungsentscheidung. Mehrere Barrieren und mögliche Veränderungen müssen untersucht werden.",
+"Schützt eine Jodtablette gegen jede Strahlung? Nein: Sie kann die Schilddrüse gegen aufgenommenes radioaktives Jod schützen, nicht gegen jede andere Einwirkung.",
+"Jodtabletten nur auf ausdrückliche behördliche Anweisung einnehmen. Zeitpunkt und betroffene Personengruppen hängen von der konkreten Lage ab.",
+"Manche Rauchwarnmelder enthalten geschlossene radioaktive Quellen, viele funktionieren optisch. Öffne keinen Melder für Versuche.",
+"Entwirf eine faire Abfall-Infokarte mit einem physikalischen Vorgang, einer benötigten Messangabe und einer Frage der Verantwortung.",
+"Wir führen keine Experimente mit Quellen durch. Für die Bewertung sind Art, Menge, Dauer und mögliche Aufnahme entscheidend.",
+"Im Lückentext helfen Abstand, Abschirmung, Gray, Sievert, Spaltung, Kettenreaktion, Fusion, Zerfallswärme, Einschluss und Schilddrüse."
+]}

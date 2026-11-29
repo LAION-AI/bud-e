@@ -1,0 +1,37 @@
+{
+  "pathFile": "04-stromkreis.json",
+  "title": "Warum braucht die Lampe einen Kreis?",
+  "thinkingAfter": [8, 18],
+  "coverage": {
+    "screens": ["Sicher planen und Freigabe", "Geschlossener Weg und Quelle", "Kurzschluss versus Unterbrechung", "Schaltplan und Ladungs-/Energiebilanz"],
+    "cloze": ["Stromkreis", "Schalter", "Elektronen", "Energie", "Kurzschluss", "Unterbrechung", "Ladung", "Freigabe"],
+    "compare": "Dunkle Lampe bei Unterbrechung und Kurzschluss verschieden erklären",
+    "reflect": "Sicheren Papierplan mit Prüfung vor Einschalten gestalten"
+  },
+  "turns": [
+    "Du drückst auf eine Taschenlampe, aber sie bleibt dunkel. Ist die Batterie leer, ist der Weg unterbrochen, oder steckt ein anderer Fehler dahinter?",
+    "Wir beginnen mit einem gezeichneten Modell oder einer Simulation. So kannst du den vollständigen Weg verfolgen, bevor überhaupt eine echte Stromquelle angeschlossen wird.",
+    "Echte Schulaufbauten brauchen passende Bauteile und eine geprüfte, strombegrenzte Kleinspannungsquelle. Auch eine kleine Batterie kann bei einer falschen Verbindung gefährlich heiß werden.",
+    "Zuerst bleibt die Quelle getrennt. Hände und Tisch sind trocken, Getränke stehen woanders. Beschädigte Kabel werden nicht benutzt. Steckdosen sind niemals unsere Versuchsstationen.",
+    "Plane den Weg durch Quelle, Lampe und Schalter. Die Lehrkraft prüft auch mögliche Kurzschlusswege. Erst nach ihrer Freigabe wird eingeschaltet. Vor Änderungen wieder ausschalten und trennen.",
+    "Warum reicht nun ein einziges Kabel zur Lampe nicht? Eine Lampe besitzt zwei Anschlüsse. Der leitende Weg muss von einem Quellenpol durch die Lampe zum anderen zurückführen.",
+    "Das ist ein geschlossener Stromkreis. Nur mit diesem vollständigen Weg kann im einfachen Modell dauerhaft Strom fließen. Der Schalter öffnet oder schließt diesen Weg.",
+    "Überleg kurz: Ist der Schalter offen, muss dann auch die Spannung der Batterie verschwunden sein? Oder fehlt etwas anderes, damit die Lampe arbeiten kann?",
+    "Die Batterie kann weiterhin Spannung zwischen ihren Polen haben. Aber die Unterbrechung verhindert den anhaltenden Strom durch die Lampe. Spannung und geschlossener Stromweg sind verschiedene Bedingungen.",
+    "Im unverzweigten Kreis funktioniert der Schalter auf beiden Seiten der Lampe. Ob er im Plan davor oder dahinter liegt: Geöffnet unterbricht er denselben gemeinsamen Weg.",
+    "Die Elektronen sind schon überall im Metalldraht. Die Quelle liefert vor allem Energie. Sie muss nicht erst neue Elektronen von der Batterie bis zur Lampe schicken.",
+    "Jetzt die gefährliche Abkürzung: In einer Zeichnung verbindet ein zusätzlicher Draht die beiden Lampenanschlüsse. Er überbrückt die Lampe mit einem fast widerstandslosen Weg.",
+    "Widerstand beschreibt, wie stark ein Bauteil den Strom bei gegebener Spannung begrenzt. Ein sehr kleiner Widerstand kann eine viel zu große Stromstärke ermöglichen.",
+    "So entsteht möglicherweise ein Kurzschluss. Quelle und Kabel können sich stark erwärmen. Stelle deshalb niemals absichtlich einen Kurzschluss her, auch nicht zum Ausprobieren mit einer Batterie.",
+    "Kurzschluss und Unterbrechung sind nicht dasselbe. Bei der Unterbrechung fehlt ein Weg. Beim Kurzschluss gibt es einen unerwünschten Weg mit sehr kleinem Widerstand.",
+    "In beiden Fällen kann die Lampe dunkel sein. Aus dem Dunkelbleiben allein kannst du den Fehler deshalb nicht erkennen. Verfolge stattdessen alle eingezeichneten Verbindungen.",
+    "Ein Schaltplan ersetzt Gegenstände durch Zeichen. Eine Linie bedeutet leitende Verbindung. Das Lampenzeichen liegt zwischen zwei Anschlüssen. Der Plan zeigt Verbindungen, nicht die Form des Gehäuses.",
+    "Noch ein Denkstopp: Fließt im gleichmäßig arbeitenden, unverzweigten Kreis hinter der Lampe weniger Strom als davor? Schließlich gibt die Lampe doch Licht ab.",
+    "Die Stromstärke ist davor und dahinter gleich. Die Lampe verbraucht keine Ladung. Sie wandelt elektrische Energie in Licht und innere Energie, also Erwärmung, um.",
+    "Ladung läuft im Kreis; Energie wird übertragen und umgewandelt. In der Batterie stammt sie aus chemischen Vorgängen. Eine leere Batterie hat nicht sämtliche Elektronen verloren.",
+    "Für eine gute Zeichnung helfen daher zwei verschiedene Pfeilarten: Ein Pfeil verfolgt den Ladungsweg. Andere Pfeile zeigen die Energie von der Quelle zur Lampe und zur Umgebung.",
+    "Damit hast du die Fachwörter zusammen: Stromkreis, Schalter und Elektronen gehören zum vollständigen Weg. Die Quelle stellt Energie bereit, und die Lampe verbraucht keine Ladung.",
+    "Kurzschluss bedeutet unerwünschte Abkürzung; Unterbrechung bedeutet fehlender Weg. Vor einem echten Einschalten braucht der gesamte Aufbau immer die Prüfung und Freigabe der Lehrkraft.",
+    "Entwirf jetzt deine Modell-Taschenlampe auf Papier. Wo vermerkst du die Sicherheitsprüfung? Begründe außerdem, warum du eine dunkle Lampe nicht sofort für eine leere Batterie hältst."
+  ]
+}

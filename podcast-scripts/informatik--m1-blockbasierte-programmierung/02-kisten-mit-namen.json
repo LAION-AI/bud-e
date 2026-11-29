@@ -1,0 +1,35 @@
+{
+  "pathFile": "02-kisten-mit-namen.json",
+  "title": "Kisten mit Namen",
+  "thinkingAfter": [8, 18],
+  "coverage": {
+    "screens": ["Variable, Name und aktueller Wert; Anzeige und Zurücksetzen bei jedem Flaggenstart korrekt erklären", "Zuweisung und Änderung unterscheiden; Schleifenbeispiel und Initialisierung", "Zahlen, Zeichenketten und Wahrheitswerte; Scratch verbinde statt allgemeine Plus-Regel; Antwort und Grenzen des Kistenmodells"],
+    "cloze": ["Variable", "Zuweisung", "überschrieben", "ändere", "Datentyp", "ganze Zahl", "Zeichenkette", "Wahrheitswert", "Text"],
+    "compare": "Zehnmal ändern und zehnmal auf eins setzen von gleichem Startwert vergleichen",
+    "reflect": "Überschreiben von aktuellen Werten, bewusstes Speichern und gewünschtes Vergessen im Alltag abwägen"
+  },
+  "turns": [
+    "Stell dir vor, dein Spiel vergisst nach jedem gefangenen Apfel sofort den Punktestand. Dann könntest du kaum gewinnen. Programme brauchen eine Möglichkeit, sich Informationen während eines Ablaufs zu merken. Dafür schauen wir heute in Kisten mit Namen.",
+    "Eine solche Kiste heißt Variable. Der Name hilft dir, die richtige Kiste wiederzufinden. Der Wert ist das, was gerade darin steht. Bei einer Variablen namens punkte könnte der aktuelle Wert sieben sein. Name und Inhalt sind zwei verschiedene Dinge.",
+    "Kann in der Kiste immer nur dieselbe Zahl stehen? Nein. Der Wert kann sich ändern. Aus sieben Punkten können acht werden. Das Programm muss dafür aber eine passende Anweisung ausführen. Die Variable zählt nicht von allein mit.",
+    "Wähle im Scratch-Editor die Kategorie Variablen und lege eine neue Variable an. Nenne sie zum Beispiel punkte. Mit dem Häkchen neben ihrem Namen kannst du die Anzeige auf der Bühne einblenden. So wird ein unsichtbarer Programmzustand sichtbar.",
+    "Unter die grüne Flagge kommt zunächst: setze punkte auf null. Darunter kommt: ändere punkte um eins. Nach diesem Ablauf steht dort eins. Klickst du wieder auf die Flagge, setzt der erste Block erneut auf null. Anschließend wird wieder eins addiert.",
+    "Das ist wichtig: Bei diesem Aufbau sammelt die Katze nicht mit jedem Flaggenklick einen weiteren Punkt. Du startest jedes Mal dieselbe kleine Rechnung neu. Soll während eines Spiels gezählt werden, trennst du den einmaligen Start vom späteren Punktesammeln.",
+    "Was bedeutet dann setzen genau? Eine Zuweisung legt einen bestimmten Wert fest. Setze punkte auf eins interessiert sich nicht dafür, ob vorher null, sieben oder hundert dastand. Danach ist der aktuelle Wert eins. Der frühere Wert wird an dieser Stelle überschrieben.",
+    "Stell dir vor, in deiner Kiste liegen sieben Punkte. Du führst zuerst setze auf eins aus. Im zweiten Versuch führst du stattdessen ändere um eins aus. Welche Zahl erwartest du jeweils? Überlege erst selbst, bevor du die beiden Blöcke ausprobierst.",
+    "Ändern baut auf dem vorhandenen Wert auf. Aus sieben wird bei ändere um eins acht. Eine negative Änderung kann etwas abziehen: ändere leben um minus eins reduziert die Zahl der Leben um eins. Setzen und Ändern lösen also verschiedene Aufgaben.",
+    "Am Spielanfang willst du häufig einen festen Startzustand: null Punkte, drei Leben, erstes Level. Deshalb setzt du diese Werte ausdrücklich. Wenn später ein Apfel gefangen wird, möchtest du dagegen einen Punkt zum bisherigen Stand addieren.",
+    "Jetzt wird daraus ein kleines Experiment. Setze punkte auf null und wiederhole zehnmal: ändere punkte um eins. Beobachte die Anzeige. Ersetze anschließend nur den inneren Block durch setze punkte auf eins. Starte wieder bei null und vergleiche.",
+    "Zähle dabei gedanklich mit. Nach dem ersten Durchlauf steht in beiden Fällen eins. Was macht der zweite Durchlauf mit diesem vorhandenen Wert? Genau diese Frage erklärt den Unterschied besser als der bloße Blick auf die Zahl am Ende.",
+    "In Variablen können auch andere Werte stehen. Eine ganze Zahl passt zu Punkten oder Leben. Eine Kommazahl kann eine Zeitdauer beschreiben. Text ist eine Zeichenkette. Ein Ergebnis wie wahr oder falsch nennen wir Wahrheitswert, etwa beim Prüfen einer Bedingung.",
+    "Der Datentyp sagt dir, welche Art von Wert du gerade betrachtest. Verschiedene Sprachen behandeln das unterschiedlich streng. In Scratch kannst du Zahlen und Texte in Variablen verwenden; die Bedeutung ergibt sich auch daraus, welcher Block den Wert weiterverarbeitet.",
+    "Darum lohnt ein genauer Blick auf die Drei. Als Zahl kann sie mit einer anderen Drei zur Sechs addiert werden. Als Textzeichen kann sie neben eine andere Drei gesetzt werden. Dann liest du dreiunddreißig, ohne dass etwas addiert wurde.",
+    "In Scratch heißt der Textbaustein dafür verbinde. Das normale Plus rechnet dagegen mit Zahlen; es ist dort nicht einfach der Textkleber. In manchen anderen Sprachen kann Plus auch Texte verbinden. Du musst deshalb immer die verwendete Sprache und den konkreten Befehl beachten.",
+    "Mit frage und warte kann eine Figur eine Eingabe erbitten. Der eingetippte Text steht danach im Antwort-Baustein. Mit verbinde kannst du Hallo und diese Antwort zusammensetzen und mit sage ausgeben. Verwende für die Übung ruhig einen erfundenen Namen.",
+    "Dein Spiel zeigt beim Test nur noch einen Punkt, obwohl du mehrfach getroffen hast. Welcher Block könnte versehentlich an der Trefferstelle stehen? Und welchen Block brauchst du am Anfang trotzdem? Suche den Unterschied zwischen Zurücksetzen und Weiterzählen in deinem eigenen Ablauf.",
+    "Für die Vergleichsaufgabe hältst du beide Endstände fest und erklärst den Weg dorthin. Nenne nicht nur die Blocknamen. Beschreibe, ob der alte Wert im nächsten Durchlauf noch eine Rolle spielt. So wird deine Erklärung auch ohne Scratch-Bild verständlich.",
+    "Das Bild der Kiste hat Grenzen. Eine einzelne Variable enthält zunächst nur ihren aktuellen Wert. Das bedeutet aber nicht, dass jede frühere Information überall endgültig verschwunden ist. Ein Programm kann Kopien, Listen, Sicherungen oder einen Verlauf anlegen, wenn das vorgesehen ist.",
+    "Überlege deshalb für die letzte Aufgabe: Welche Information soll ein Programm für dich behalten, und welche lieber vergessen? Ein gespeicherter Spielstand kann hilfreich sein. Ein unnötig gespeicherter echter Name vielleicht nicht. Es geht um bewusstes Merken, nicht um möglichst viel Speicher.",
+    "Wenn du Name, Wert und Datentyp auseinanderhalten kannst, erkennst du in vielen Programmen denselben Bauplan wieder. Und wenn dein nächster Punktestand seltsam aussieht, hast du eine konkrete erste Frage: Wird hier etwas neu gesetzt oder zum vorhandenen Wert dazugerechnet?"
+  ]
+}

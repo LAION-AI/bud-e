@@ -1,0 +1,510 @@
+{
+  "version": 1,
+  "date": "2026-11-13",
+  "language": "de",
+  "bestOf": 8,
+  "requested": 50,
+  "words": 26987,
+  "paths": [
+    {
+      "id": "informatik/m3-textbasierte-programmierung/hallo-welt",
+      "scope": "informatik--m3-textbasierte-programmierung",
+      "number": 1,
+      "script": "podcast-scripts/informatik--m3-textbasierte-programmierung/01-hallo-welt.json",
+      "source": "learning-paths/informatik/m3-textbasierte-programmierung/01-hallo-welt.json",
+      "sourceSha256": "36ab1033fa81f80e1bf38aacc2abcd5050eae8117799dbe690726f83919c4952",
+      "scriptSha256": "4ec30e9c62fe6cb7837dd8529ad2389822180eb9a4c2baa16cbcc4c18f1c67cf",
+      "words": 573
+    },
+    {
+      "id": "informatik/m3-textbasierte-programmierung/kisten-mit-namen-py",
+      "scope": "informatik--m3-textbasierte-programmierung",
+      "number": 2,
+      "script": "podcast-scripts/informatik--m3-textbasierte-programmierung/02-kisten-mit-namen-py.json",
+      "source": "learning-paths/informatik/m3-textbasierte-programmierung/02-kisten-mit-namen.json",
+      "sourceSha256": "58455b73e3ed941a5b92abed84d0b49104319157f49429fd537682336694772a",
+      "scriptSha256": "0e76355d483890a888c04105fdff12c86fbb4ab5eb58d9673f3bcbcc1e44cd9a",
+      "words": 579
+    },
+    {
+      "id": "informatik/m3-textbasierte-programmierung/das-programm-fragt-zurueck",
+      "scope": "informatik--m3-textbasierte-programmierung",
+      "number": 3,
+      "script": "podcast-scripts/informatik--m3-textbasierte-programmierung/03-das-programm-fragt-zurueck.json",
+      "source": "learning-paths/informatik/m3-textbasierte-programmierung/03-das-programm-fragt-zurueck.json",
+      "sourceSha256": "597ed57c93f3fcb8f870ed0f833c41dfd036f9f2e8c8d8de0ce7298607dfef0b",
+      "scriptSha256": "7d20606b6464a33db9dde08b4b9dc41268bdcb425c3b378c9b0a0db31057aa03",
+      "words": 562
+    },
+    {
+      "id": "informatik/m3-textbasierte-programmierung/wenn-dann-sonst-py",
+      "scope": "informatik--m3-textbasierte-programmierung",
+      "number": 4,
+      "script": "podcast-scripts/informatik--m3-textbasierte-programmierung/04-wenn-dann-sonst-py.json",
+      "source": "learning-paths/informatik/m3-textbasierte-programmierung/04-wenn-dann-sonst.json",
+      "sourceSha256": "ffa20cdc443a994ec356bdcd7de0b5cef8de694e6e3ffcf52229980b2fed08de",
+      "scriptSha256": "f12db32759eff773ec46881ad3a174da108baae45bde33f35b74a3185e8af005",
+      "words": 557
+    },
+    {
+      "id": "informatik/m3-textbasierte-programmierung/zehnmal-dasselbe-py",
+      "scope": "informatik--m3-textbasierte-programmierung",
+      "number": 5,
+      "script": "podcast-scripts/informatik--m3-textbasierte-programmierung/05-zehnmal-dasselbe-py.json",
+      "source": "learning-paths/informatik/m3-textbasierte-programmierung/05-zehnmal-dasselbe.json",
+      "sourceSha256": "3b2d895b50d59695352e4b80eb76cea298cb38bbe0fcd045ecd655ac6fad9d91",
+      "scriptSha256": "4367c41aa23997c14aa11ddfb39b37c8067db4d92659eac3209b63681a59ccd7",
+      "words": 573
+    },
+    {
+      "id": "informatik/m3-textbasierte-programmierung/zufall-und-bibliotheken",
+      "scope": "informatik--m3-textbasierte-programmierung",
+      "number": 6,
+      "script": "podcast-scripts/informatik--m3-textbasierte-programmierung/06-zufall-und-bibliotheken.json",
+      "source": "learning-paths/informatik/m3-textbasierte-programmierung/06-zufall-und-bibliotheken.json",
+      "sourceSha256": "6530e3a8cbceb589649e0ea122d35986e27ab37654420e6ba807beb5da0d7092",
+      "scriptSha256": "f7a5cf6c7c4f31b9e6f6e99df7d6ac9884b0d7376c6291521d0ecd5f1f130556",
+      "words": 560
+    },
+    {
+      "id": "informatik/m3-textbasierte-programmierung/eigene-bausteine-py",
+      "scope": "informatik--m3-textbasierte-programmierung",
+      "number": 7,
+      "script": "podcast-scripts/informatik--m3-textbasierte-programmierung/07-eigene-bausteine-py.json",
+      "source": "learning-paths/informatik/m3-textbasierte-programmierung/07-eigene-bausteine.json",
+      "sourceSha256": "ce8b7b1d5dc2f78a7e0297808e00fd5e4e0b86ef7a1cc85c6e5e998edc8089a4",
+      "scriptSha256": "a3cfb88159d2490fc53276922155c51ba6e1c2a8851602770bc55a697daa6178",
+      "words": 558
+    },
+    {
+      "id": "informatik/m3-textbasierte-programmierung/spiegel-im-spiegel",
+      "scope": "informatik--m3-textbasierte-programmierung",
+      "number": 8,
+      "script": "podcast-scripts/informatik--m3-textbasierte-programmierung/08-spiegel-im-spiegel.json",
+      "source": "learning-paths/informatik/m3-textbasierte-programmierung/08-spiegel-im-spiegel.json",
+      "sourceSha256": "174a9f08d16edf28487b3f2e159e806bef95fa9b41caebebd7796068bdba5e43",
+      "scriptSha256": "41fd7342107d0b26a58e33cd65d3dba47cfee42582855b5a887171e25751d0e8",
+      "words": 584
+    },
+    {
+      "id": "informatik/m4-daten-und-datenschutz/einzeln-harmlos",
+      "scope": "informatik--m4-daten-und-datenschutz",
+      "number": 1,
+      "script": "podcast-scripts/informatik--m4-daten-und-datenschutz/01-einzeln-harmlos.json",
+      "source": "learning-paths/informatik/m4-daten-und-datenschutz/01-einzeln-harmlos.json",
+      "sourceSha256": "7e116cd172d61eb498e298644af3442946c877b85c1646cdfc4d264068195604",
+      "scriptSha256": "42de8e351638543764226e008ce179cc2092d672959edb61c17fa85e65064478",
+      "words": 548
+    },
+    {
+      "id": "informatik/m4-daten-und-datenschutz/die-ordentliche-tabelle",
+      "scope": "informatik--m4-daten-und-datenschutz",
+      "number": 2,
+      "script": "podcast-scripts/informatik--m4-daten-und-datenschutz/02-die-ordentliche-tabelle.json",
+      "source": "learning-paths/informatik/m4-daten-und-datenschutz/02-die-ordentliche-tabelle.json",
+      "sourceSha256": "f4746fc01a36b711d134a72a0e35f0a5dae2345fbbb9ea708f19b9217089c2bc",
+      "scriptSha256": "77e0135582b251188580fefed6cf01a0ebaa236b9e156f7b5c1825bb46130576",
+      "words": 549
+    },
+    {
+      "id": "informatik/m4-daten-und-datenschutz/fragen-an-die-daten",
+      "scope": "informatik--m4-daten-und-datenschutz",
+      "number": 3,
+      "script": "podcast-scripts/informatik--m4-daten-und-datenschutz/03-fragen-an-die-daten.json",
+      "source": "learning-paths/informatik/m4-daten-und-datenschutz/03-fragen-an-die-daten.json",
+      "sourceSha256": "80103e1e1204bd5370120228433b6141d154b450deefce18011aa6e985dc5b06",
+      "scriptSha256": "b5fe03cef9dd0ee3bcf3319e2072f9efd07589b0c763a5cced2ce2a7a5664de1",
+      "words": 541
+    },
+    {
+      "id": "informatik/m4-daten-und-datenschutz/verboten-ausser-erlaubt",
+      "scope": "informatik--m4-daten-und-datenschutz",
+      "number": 4,
+      "script": "podcast-scripts/informatik--m4-daten-und-datenschutz/04-verboten-ausser-erlaubt.json",
+      "source": "learning-paths/informatik/m4-daten-und-datenschutz/04-verboten-ausser-erlaubt.json",
+      "sourceSha256": "a5cc956fdbe4b3888f6355d7354d69619b38b541021c0a15df1af7bcd2d400ab",
+      "scriptSha256": "5408defad376f0609ef36db85e9ad7628ca6c1de4b7b24db3995489217f33646",
+      "words": 552
+    },
+    {
+      "id": "informatik/m4-daten-und-datenschutz/dein-recht-auf-auskunft",
+      "scope": "informatik--m4-daten-und-datenschutz",
+      "number": 5,
+      "script": "podcast-scripts/informatik--m4-daten-und-datenschutz/05-dein-recht-auf-auskunft.json",
+      "source": "learning-paths/informatik/m4-daten-und-datenschutz/05-dein-recht-auf-auskunft.json",
+      "sourceSha256": "5843ee3a13abdbcadfda639200f9834ee677e83254cd7e352d752c43cf8ff53d",
+      "scriptSha256": "4622f5a79d1dac6b923b6737b17acc6a79a738afa392ce902f55f2d379fce931",
+      "words": 565
+    },
+    {
+      "id": "informatik/m4-daten-und-datenschutz/ueber-menschen-wenig",
+      "scope": "informatik--m4-daten-und-datenschutz",
+      "number": 6,
+      "script": "podcast-scripts/informatik--m4-daten-und-datenschutz/06-ueber-menschen-wenig.json",
+      "source": "learning-paths/informatik/m4-daten-und-datenschutz/06-ueber-menschen-wenig.json",
+      "sourceSha256": "1c5c0082bdd1b0f88a95d6e8a3447b172c00072e469f37b497261c9e246aec50",
+      "scriptSha256": "ded2d36bed06a750f2e0e5c005929163497b8b5a8b253d494e78f06729719eed",
+      "words": 550
+    },
+    {
+      "id": "informatik/m5-kuenstliche-intelligenz/regel-die-niemand-aufschreiben-kann",
+      "scope": "informatik--m5-kuenstliche-intelligenz",
+      "number": 1,
+      "script": "podcast-scripts/informatik--m5-kuenstliche-intelligenz/01-regel-die-niemand-aufschreiben-kann.json",
+      "source": "learning-paths/informatik/m5-kuenstliche-intelligenz/01-die-regel-die-niemand-aufschreiben-kann.json",
+      "sourceSha256": "9d2a0b74635e4648e80a321c614c0a191dab57e6dd37868e92bbdea506d7c1a5",
+      "scriptSha256": "578037fc85120e60c9ca5dca4014a21d499b5c6817639a3781c84467c9688b0f",
+      "words": 569
+    },
+    {
+      "id": "informatik/m5-kuenstliche-intelligenz/was-im-netz-passiert",
+      "scope": "informatik--m5-kuenstliche-intelligenz",
+      "number": 2,
+      "script": "podcast-scripts/informatik--m5-kuenstliche-intelligenz/02-was-im-netz-passiert.json",
+      "source": "learning-paths/informatik/m5-kuenstliche-intelligenz/02-was-im-netz-passiert.json",
+      "sourceSha256": "aea28b1c7d2e358879cddfdb92cec98ce7b37452e7ec4f6cbc0e1a01ca0e548d",
+      "scriptSha256": "2ca17989091df18bf3265d58b0285c790206f904b27d80b90e09dbf778f9f49d",
+      "words": 559
+    },
+    {
+      "id": "informatik/m5-kuenstliche-intelligenz/trainier-dir-ein-modell",
+      "scope": "informatik--m5-kuenstliche-intelligenz",
+      "number": 3,
+      "script": "podcast-scripts/informatik--m5-kuenstliche-intelligenz/03-trainier-dir-ein-modell.json",
+      "source": "learning-paths/informatik/m5-kuenstliche-intelligenz/03-trainier-dir-ein-modell.json",
+      "sourceSha256": "74a21fa3de163235e106cad29e27cc41ff51da439c9881aa8f0c324e352f8bd1",
+      "scriptSha256": "62618ef4e01d09f37afe884f1ce6ae87ebed63e0b615e417388dac2d485d5cb4",
+      "words": 564
+    },
+    {
+      "id": "informatik/m5-kuenstliche-intelligenz/der-spiegel-nicht-der-richter",
+      "scope": "informatik--m5-kuenstliche-intelligenz",
+      "number": 4,
+      "script": "podcast-scripts/informatik--m5-kuenstliche-intelligenz/04-der-spiegel-nicht-der-richter.json",
+      "source": "learning-paths/informatik/m5-kuenstliche-intelligenz/04-der-spiegel-nicht-der-richter.json",
+      "sourceSha256": "5aee6948a6453cb8248a6d73d94dfc8562bb2d52256b0629166f555227723494",
+      "scriptSha256": "892b96137e64c6e68fd2726fea1ddc368b176ace4541e8b01ef974214371857e",
+      "words": 574
+    },
+    {
+      "id": "informatik/m5-kuenstliche-intelligenz/wer-entscheidet",
+      "scope": "informatik--m5-kuenstliche-intelligenz",
+      "number": 5,
+      "script": "podcast-scripts/informatik--m5-kuenstliche-intelligenz/05-wer-entscheidet.json",
+      "source": "learning-paths/informatik/m5-kuenstliche-intelligenz/05-wer-entscheidet.json",
+      "sourceSha256": "058d978aab969612865b3244f1cacf4ffb64b78432872561b694615fb0c3c146",
+      "scriptSha256": "b9a7f6c3dab304676d853d3dcc5f4db9f2794b6403427ac136a9fa7ebb17e5f1",
+      "words": 559
+    },
+    {
+      "id": "informatik/m6-objektorientierte-modellierung/was-ist-ein-modell",
+      "scope": "informatik--m6-objektorientierte-modellierung",
+      "number": 1,
+      "script": "podcast-scripts/informatik--m6-objektorientierte-modellierung/01-was-ist-ein-modell.json",
+      "source": "learning-paths/informatik/m6-objektorientierte-modellierung/01-was-ist-ein-modell.json",
+      "sourceSha256": "6f361e19bb7ce10fbed07fe87adc46da4233ca5b4f252bead4ab169bc117176d",
+      "scriptSha256": "0cef99c80fb66a1f45719abfd7d20185036e5f7f8d5518df73d2f1da38f3d784",
+      "words": 543
+    },
+    {
+      "id": "informatik/m6-objektorientierte-modellierung/was-ist-simulation",
+      "scope": "informatik--m6-objektorientierte-modellierung",
+      "number": 2,
+      "script": "podcast-scripts/informatik--m6-objektorientierte-modellierung/02-was-ist-simulation.json",
+      "source": "learning-paths/informatik/m6-objektorientierte-modellierung/02-was-ist-simulation.json",
+      "sourceSha256": "03bfe7daa03ba79828009c1ab8a069c084ac911ab0b9ee2f0f785d1dcee4093b",
+      "scriptSha256": "e600663da81c1fad2dd48a1f88c1ebe93d94388adf7b5a996b7a697ef4cbda47",
+      "words": 541
+    },
+    {
+      "id": "informatik/m6-objektorientierte-modellierung/objektorientierte-modellierung",
+      "scope": "informatik--m6-objektorientierte-modellierung",
+      "number": 3,
+      "script": "podcast-scripts/informatik--m6-objektorientierte-modellierung/03-objektorientierte-modellierung.json",
+      "source": "learning-paths/informatik/m6-objektorientierte-modellierung/03-objektorientierte-modellierung.json",
+      "sourceSha256": "e7feeb3a8f9e3f94e10a356fa672d3dbe1a919521b99b3ba0102dbe747e191b5",
+      "scriptSha256": "5f3c226c3cbf447058a873b4d838131760c890fa22537a1fff91c2f8f5f90b00",
+      "words": 525
+    },
+    {
+      "id": "informatik/m6-objektorientierte-modellierung/vererbung-und-polymorphie",
+      "scope": "informatik--m6-objektorientierte-modellierung",
+      "number": 4,
+      "script": "podcast-scripts/informatik--m6-objektorientierte-modellierung/04-vererbung-und-polymorphie.json",
+      "source": "learning-paths/informatik/m6-objektorientierte-modellierung/04-vererbung-und-polymorphie.json",
+      "sourceSha256": "7edb8a91a1ffb3faf63d62e3ddc6077a981e208f56c9c52cd14c73272a8c61a9",
+      "scriptSha256": "0cdfdfe9f18107b6db27316aecd011fc60d9d1942bb08a03505a4b00568619d3",
+      "words": 519
+    },
+    {
+      "id": "informatik/m6-objektorientierte-modellierung/datenkapselung",
+      "scope": "informatik--m6-objektorientierte-modellierung",
+      "number": 5,
+      "script": "podcast-scripts/informatik--m6-objektorientierte-modellierung/05-datenkapselung.json",
+      "source": "learning-paths/informatik/m6-objektorientierte-modellierung/05-datenkapselung.json",
+      "sourceSha256": "f11d8cc1cd0cd8ff8d2ab6444df781722dc02bdb54904643251de19fc6a65559",
+      "scriptSha256": "c2ce17e12f8491ec90c67a194f56c7434ccc17aaae64ea4dbb6ce5cd278e1595",
+      "words": 526
+    },
+    {
+      "id": "informatik/m7-kryptographie/caesar-und-vigenere",
+      "scope": "informatik--m7-kryptographie",
+      "number": 1,
+      "script": "podcast-scripts/informatik--m7-kryptographie/01-caesar-und-vigenere.json",
+      "source": "learning-paths/informatik/m7-kryptographie/01-caesar-und-vigenere.json",
+      "sourceSha256": "6d667bfb0fec491afb9cf25f16bb851320434e6034ed354c34e63f3f966513fa",
+      "scriptSha256": "98cbe1412a664d95c3aa0ea06ffc49c281008c61057e70a13db77e1839a1edcb",
+      "words": 516
+    },
+    {
+      "id": "informatik/m7-kryptographie/schluessel-ohne-uebergabe",
+      "scope": "informatik--m7-kryptographie",
+      "number": 2,
+      "script": "podcast-scripts/informatik--m7-kryptographie/02-schluessel-ohne-uebergabe.json",
+      "source": "learning-paths/informatik/m7-kryptographie/02-schluessel-ohne-uebergabe.json",
+      "sourceSha256": "936a60e4cebfc475b0ca637e183ed9d32bc73a27478ad51d267a8a4e9246a81f",
+      "scriptSha256": "450d574893fdc3ffb68c8dd380b948304d2087e9fca80e8af70869d9d0127e42",
+      "words": 549
+    },
+    {
+      "id": "informatik/m7-kryptographie/tinte-stab-und-maschine",
+      "scope": "informatik--m7-kryptographie",
+      "number": 3,
+      "script": "podcast-scripts/informatik--m7-kryptographie/03-tinte-stab-und-maschine.json",
+      "source": "learning-paths/informatik/m7-kryptographie/03-tinte-stab-und-maschine.json",
+      "sourceSha256": "98d522c2bd641de363b6cdf3b242e71055c72c754e09206fe23127ffedf7a072",
+      "scriptSha256": "0ddad0fb0110b4a8a13cf9dceb1493c0bbbe83735889809141e478ad1f581c4c",
+      "words": 530
+    },
+    {
+      "id": "informatik/m7-kryptographie/der-mann-in-der-mitte",
+      "scope": "informatik--m7-kryptographie",
+      "number": 4,
+      "script": "podcast-scripts/informatik--m7-kryptographie/04-der-mann-in-der-mitte.json",
+      "source": "learning-paths/informatik/m7-kryptographie/04-der-mann-in-der-mitte.json",
+      "sourceSha256": "ad8f0a5494158d557623e73c0c8c31779908212d0c04523dbfd43736322642b2",
+      "scriptSha256": "e571200c59bf17f2d2e8bb4323960c62951f6875b1c8daef32840200be9f26f6",
+      "words": 536
+    },
+    {
+      "id": "informatik/m7-kryptographie/fingerabdruecke-fuer-daten",
+      "scope": "informatik--m7-kryptographie",
+      "number": 5,
+      "script": "podcast-scripts/informatik--m7-kryptographie/05-fingerabdruecke-fuer-daten.json",
+      "source": "learning-paths/informatik/m7-kryptographie/05-fingerabdruecke-fuer-daten.json",
+      "sourceSha256": "2ab9e68bcd8712ddcc297029f30be4001a3b1fd384289e02988283e5169c282e",
+      "scriptSha256": "678632f3c2079d5f2cc267ed28058ea4760ed7478d4d55cd5c2607277daaa1e5",
+      "words": 535
+    },
+    {
+      "id": "informatik/m7-kryptographie/geheimnisse-teilen",
+      "scope": "informatik--m7-kryptographie",
+      "number": 6,
+      "script": "podcast-scripts/informatik--m7-kryptographie/06-geheimnisse-teilen.json",
+      "source": "learning-paths/informatik/m7-kryptographie/06-geheimnisse-teilen.json",
+      "sourceSha256": "c3c51aa132b10b307b385e0e9788f3050343c8777308c4f40795a80cfe0d41b8",
+      "scriptSha256": "c9e7bff39dc622e6ffc9c80886f503ad8e4a81ef71a11ceb1abc81c919655ff1",
+      "words": 547
+    },
+    {
+      "id": "informatik/m7-kryptographie/zwiebeln-im-netz",
+      "scope": "informatik--m7-kryptographie",
+      "number": 7,
+      "script": "podcast-scripts/informatik--m7-kryptographie/07-zwiebeln-im-netz.json",
+      "source": "learning-paths/informatik/m7-kryptographie/07-zwiebeln-im-netz.json",
+      "sourceSha256": "2aa744000df12d71d9b836813be53d58b93217db71972241dc4651af9d63451d",
+      "scriptSha256": "6f9050f70e184992156e3f77dd0cc3dd3221d7af4622761e24ef17e0bb9d1938",
+      "words": 538
+    },
+    {
+      "id": "informatik/m7-kryptographie/kette-der-alle-trauen",
+      "scope": "informatik--m7-kryptographie",
+      "number": 8,
+      "script": "podcast-scripts/informatik--m7-kryptographie/08-kette-der-alle-trauen.json",
+      "source": "learning-paths/informatik/m7-kryptographie/08-kette-der-alle-trauen.json",
+      "sourceSha256": "45b37ed104586badd9d021b0283616ce648b0187ac086b5bbf0f5a8167ea1724",
+      "scriptSha256": "962e300979375f03fcf28c5e8acaf2d13b74823379fbfeac2b1d5efa0a7d38a1",
+      "words": 551
+    },
+    {
+      "id": "informatik/m8-kuenstliche-intelligenz/enge-und-breite-ki",
+      "scope": "informatik--m8-kuenstliche-intelligenz",
+      "number": 1,
+      "script": "podcast-scripts/informatik--m8-kuenstliche-intelligenz/01-enge-und-breite-ki.json",
+      "source": "learning-paths/informatik/m8-kuenstliche-intelligenz/01-enge-und-breite-ki.json",
+      "sourceSha256": "8b881a56270ee2f148570b1e907ecdf6020951aa4a0c6f5cb9731926b6caf55c",
+      "scriptSha256": "bd8ad8a0eec70262f3978ea393d621ee9ea07949a43c3d35a3a0ec4e945482d4",
+      "words": 553
+    },
+    {
+      "id": "informatik/m8-kuenstliche-intelligenz/algorithmen-die-nichts-lernen",
+      "scope": "informatik--m8-kuenstliche-intelligenz",
+      "number": 2,
+      "script": "podcast-scripts/informatik--m8-kuenstliche-intelligenz/02-algorithmen-die-nichts-lernen.json",
+      "source": "learning-paths/informatik/m8-kuenstliche-intelligenz/02-algorithmen-die-nichts-lernen.json",
+      "sourceSha256": "8b32180edd80ab1177244c91da52e6c38a283ddf901d0a1694f08b8d8970d45d",
+      "scriptSha256": "8124d1dd35c8bfa38288357a22ede9fd9bc31d900c0b51c9843705d054ef1bb1",
+      "words": 558
+    },
+    {
+      "id": "informatik/m8-kuenstliche-intelligenz/das-perzeptron",
+      "scope": "informatik--m8-kuenstliche-intelligenz",
+      "number": 3,
+      "script": "podcast-scripts/informatik--m8-kuenstliche-intelligenz/03-das-perzeptron.json",
+      "source": "learning-paths/informatik/m8-kuenstliche-intelligenz/03-das-perzeptron.json",
+      "sourceSha256": "82eb7a8fb7a01d219c47bcc5b105d5d0c75a1ae075d46ae3c721fafdeffce8e0",
+      "scriptSha256": "fc99d20c927fde68b3c4221e2f031bcc14fca89c109c507a76b1ce5fcbc8d744",
+      "words": 534
+    },
+    {
+      "id": "informatik/m8-kuenstliche-intelligenz/wie-gpt-denkt",
+      "scope": "informatik--m8-kuenstliche-intelligenz",
+      "number": 4,
+      "script": "podcast-scripts/informatik--m8-kuenstliche-intelligenz/04-wie-gpt-denkt.json",
+      "source": "learning-paths/informatik/m8-kuenstliche-intelligenz/04-wie-gpt-denkt.json",
+      "sourceSha256": "74dad1a7f15c2f1c66250ae7564dc127d138125b1ae6169f90d2d91ea6c0df34",
+      "scriptSha256": "88736267d35cc1bef194eb21b7de28bb654570fba1797269ec5d18595d8f5a3d",
+      "words": 550
+    },
+    {
+      "id": "informatik/m8-kuenstliche-intelligenz/was-kein-computer-kann",
+      "scope": "informatik--m8-kuenstliche-intelligenz",
+      "number": 5,
+      "script": "podcast-scripts/informatik--m8-kuenstliche-intelligenz/05-was-kein-computer-kann.json",
+      "source": "learning-paths/informatik/m8-kuenstliche-intelligenz/05-was-kein-computer-kann.json",
+      "sourceSha256": "572267139add1b1acc6a7ce35f1c11429618beb68ac29e2a7395d325ce6be60d",
+      "scriptSha256": "9d356cbd1122128a6a12fed6496558a818968d95267862fb16248bdd9b0c1696",
+      "words": 544
+    },
+    {
+      "id": "informatik/m9-daten-und-codes/nullen-und-einsen",
+      "scope": "informatik--m9-daten-und-codes",
+      "number": 1,
+      "script": "podcast-scripts/informatik--m9-daten-und-codes/01-nullen-und-einsen.json",
+      "source": "learning-paths/informatik/m9-daten-und-codes/01-nullen-und-einsen.json",
+      "sourceSha256": "7d847cd79d57e1203bef4034613a03c5972b02f5196c912c1e92222041550f97",
+      "scriptSha256": "566aa29b8bc280bda01fba4479aa99fa6327285d9c4a5c5dd4d46467bae01fc9",
+      "words": 530
+    },
+    {
+      "id": "informatik/m9-daten-und-codes/qr-codes",
+      "scope": "informatik--m9-daten-und-codes",
+      "number": 2,
+      "script": "podcast-scripts/informatik--m9-daten-und-codes/02-qr-codes.json",
+      "source": "learning-paths/informatik/m9-daten-und-codes/02-qr-codes.json",
+      "sourceSha256": "f422ccc4e3ecec106f41874506b9ac6ac98cfd434c84bb16e748f10fb3572962",
+      "scriptSha256": "c092b72e1ad9f5b8881086a315746ad90fdea23fb0bf1ce280b8ca617a4153b7",
+      "words": 554
+    },
+    {
+      "id": "natur-und-technik/forschen-und-messen/nwt-fair-forschen",
+      "scope": "natur-und-technik--forschen-und-messen",
+      "number": 1,
+      "script": "podcast-scripts/natur-und-technik--forschen-und-messen/01-nwt-fair-forschen.json",
+      "source": "learning-paths/natur-und-technik/01-forschen-und-messen/fair-forschen.json",
+      "sourceSha256": "2492142323470465cb463a37d3b4b2db4dcab25fa45d52bdc26f4706fa419a6f",
+      "scriptSha256": "3365577276bdfae5e909c468b1b7c0e9cd5fa099050309011529fd71229813ad",
+      "words": 474
+    },
+    {
+      "id": "natur-und-technik/leben-und-lebensraeume/nt-l01-von-der-bluete-zum-samen-und-warum-menschen-sorten-zuechten",
+      "scope": "natur-und-technik--leben-und-lebensraeume",
+      "number": 1,
+      "script": "podcast-scripts/natur-und-technik--leben-und-lebensraeume/01-nt-l01-von-der-bluete-zum-samen-und-warum-menschen-sorten-zuechten.json",
+      "source": "learning-paths/natur-und-technik/02-leben-und-lebensraeume/01-nt-l-01.json",
+      "sourceSha256": "40291e6ac29fae4cccf4811570e3d759c8957eaad86a43c5380ab9d1b39384bd",
+      "scriptSha256": "a3b26af742fd6f6dcaa23eaec99bec3c573731aa6f55fdbb9612f7c5997b3467",
+      "words": 489
+    },
+    {
+      "id": "natur-und-technik/leben-und-lebensraeume/nwt-natur-vor-der-schultuer",
+      "scope": "natur-und-technik--leben-und-lebensraeume",
+      "number": 2,
+      "script": "podcast-scripts/natur-und-technik--leben-und-lebensraeume/02-nwt-natur-vor-der-schultuer.json",
+      "source": "learning-paths/natur-und-technik/02-leben-und-lebensraeume/natur-vor-der-schultuer.json",
+      "sourceSha256": "78c7cc247b8bababddbe3acc66a6832b4ea0af0e98e2edab3cbbfc35640ad520",
+      "scriptSha256": "1cf4ddbd82a7630e7e243d12ff237f141d4f2d92c3373674ff9b2b2001588759",
+      "words": 507
+    },
+    {
+      "id": "natur-und-technik/leben-und-lebensraeume/nwt-pflanzen-starten-durch",
+      "scope": "natur-und-technik--leben-und-lebensraeume",
+      "number": 3,
+      "script": "podcast-scripts/natur-und-technik--leben-und-lebensraeume/03-nwt-pflanzen-starten-durch.json",
+      "source": "learning-paths/natur-und-technik/02-leben-und-lebensraeume/pflanzen-starten-durch.json",
+      "sourceSha256": "f0cf45e8351e410a84193984fc5fafd69bcb1cbe61a48dfa5454184a40ec0b48",
+      "scriptSha256": "075680acbf8aaec3287b7611e70e3cf91bb9621bbabe45c582e67fd70bfbcdc9",
+      "words": 502
+    },
+    {
+      "id": "natur-und-technik/leben-und-lebensraeume/nwt-tiere-sind-kein-spielzeug",
+      "scope": "natur-und-technik--leben-und-lebensraeume",
+      "number": 4,
+      "script": "podcast-scripts/natur-und-technik--leben-und-lebensraeume/04-nwt-tiere-sind-kein-spielzeug.json",
+      "source": "learning-paths/natur-und-technik/02-leben-und-lebensraeume/tiere-sind-kein-spielzeug.json",
+      "sourceSha256": "8482ed15cd1be10adddb4590af122a0ec33cbbc3d17ca849fcb400b150f4ad61",
+      "scriptSha256": "c6a6fab32aecd66dde7f489f6d449d27c5740e43a97adf53bf9f7254b4fbd82c",
+      "words": 511
+    },
+    {
+      "id": "natur-und-technik/leben-und-lebensraeume/nwt-was-ist-leben",
+      "scope": "natur-und-technik--leben-und-lebensraeume",
+      "number": 5,
+      "script": "podcast-scripts/natur-und-technik--leben-und-lebensraeume/05-nwt-was-ist-leben.json",
+      "source": "learning-paths/natur-und-technik/02-leben-und-lebensraeume/was-ist-leben.json",
+      "sourceSha256": "31dc5f9bb4030976604b2708bd9b5eb428e80486dd0b1b93de4cb71dae78765c",
+      "scriptSha256": "050eb57eb4a2e8d13dcacb7282e64ba63c054994ac2d122b4f85875424961603",
+      "words": 512
+    },
+    {
+      "id": "natur-und-technik/leben-und-lebensraeume/nwt-wirbeltiere-entdecken",
+      "scope": "natur-und-technik--leben-und-lebensraeume",
+      "number": 6,
+      "script": "podcast-scripts/natur-und-technik--leben-und-lebensraeume/06-nwt-wirbeltiere-entdecken.json",
+      "source": "learning-paths/natur-und-technik/02-leben-und-lebensraeume/wirbeltiere-entdecken.json",
+      "sourceSha256": "a49f4bd634f937d2e5a987f723f3091c3b5f1d3abedfc7af0b52fc2a8bf4cab5",
+      "scriptSha256": "5ea061c53e18f2e406d9cc97a2f10e016c34038e7d438bc4bf25975f48d4d8a2",
+      "words": 496
+    },
+    {
+      "id": "natur-und-technik/luft-und-wasser/nwt-luft-ist-nicht-nichts",
+      "scope": "natur-und-technik--luft-und-wasser",
+      "number": 1,
+      "script": "podcast-scripts/natur-und-technik--luft-und-wasser/01-nwt-luft-ist-nicht-nichts.json",
+      "source": "learning-paths/natur-und-technik/03-luft-und-wasser/luft-ist-nicht-nichts.json",
+      "sourceSha256": "ae13d6236c8a77a803a6641bba81037f46188c15b2b3a3bd158adb986d93f063",
+      "scriptSha256": "8fe6280c342dee43cf6a340187a9d969fd7e933e94345d9247b2182bb5dc5e02",
+      "words": 487
+    },
+    {
+      "id": "natur-und-technik/luft-und-wasser/nwt-schiffe-und-wasser",
+      "scope": "natur-und-technik--luft-und-wasser",
+      "number": 2,
+      "script": "podcast-scripts/natur-und-technik--luft-und-wasser/02-nwt-schiffe-und-wasser.json",
+      "source": "learning-paths/natur-und-technik/03-luft-und-wasser/schiffe-und-wasser.json",
+      "sourceSha256": "f03e3d20298eb485012dcf29bdc99ca7ccb2fde70e90b7110adc905f0974821c",
+      "scriptSha256": "745d01186e96809a965366d0fb827aa10570f16b0d090fb0ad6ca989a2ee1c90",
+      "words": 526
+    },
+    {
+      "id": "natur-und-technik/luft-und-wasser/nwt-wasser-verwandelt-sich",
+      "scope": "natur-und-technik--luft-und-wasser",
+      "number": 3,
+      "script": "podcast-scripts/natur-und-technik--luft-und-wasser/03-nwt-wasser-verwandelt-sich.json",
+      "source": "learning-paths/natur-und-technik/03-luft-und-wasser/wasser-verwandelt-sich.json",
+      "sourceSha256": "c4b3005e097d76b9a90ba36fd35b33d4cd0a2dc56c90d47bc97b8e8a4c003e44",
+      "scriptSha256": "f5d81288e32acfd7aeb6568d1bc37c8e24d92d9ade336ac64c6805f9105357d6",
+      "words": 515
+    },
+    {
+      "id": "natur-und-technik/licht-schall-und-sinne/nwt-licht-und-schatten",
+      "scope": "natur-und-technik--licht-schall-und-sinne",
+      "number": 1,
+      "script": "podcast-scripts/natur-und-technik--licht-schall-und-sinne/01-nwt-licht-und-schatten.json",
+      "source": "learning-paths/natur-und-technik/04-licht-schall-und-sinne/licht-und-schatten.json",
+      "sourceSha256": "bf770ac82f5e2d071480f214ca265f26910ccb162e7ab318051e69e416db1d97",
+      "scriptSha256": "b21f4e65be8f6e6d15feb4c1c618a43b4d26a0fe61c46ab311f0a1fb5d41f598",
+      "words": 513
+    }
+  ]
+}

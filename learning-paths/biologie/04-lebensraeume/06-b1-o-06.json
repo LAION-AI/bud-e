@@ -1,0 +1,286 @@
+{
+  "key": "b1-o06-kann-ein-schulessen-etwas-mit-artenvielfalt-zu-tun-haben",
+  "title": {
+    "de": "Kann ein Schulessen etwas mit Artenvielfalt zu tun haben?",
+    "en": "Can school lunch affect biodiversity?"
+  },
+  "summary": {
+    "de": "Dein Schulessen ist mit Feldern, Insekten und Lebensräumen verbunden – entdecke diese oft unsichtbaren Wege.",
+    "en": "School meals connect fields, insects and habitats: explore these often invisible pathways."
+  },
+  "icon": "🐝",
+  "accent": "teal",
+  "minutes": 20,
+  "screens": [
+    {
+      "key": "entdecken-1",
+      "title": {
+        "de": "Welche Wege stecken hinter einem Essen?",
+        "en": "What journeys lie behind a meal?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Dein Schulessen ist mit Feldern, Insekten und Lebensräumen verbunden – entdecke diese oft unsichtbaren Wege. Eine Mahlzeit verbindet Landwirtschaft, Verarbeitung und Transport. Für ihre Umweltwirkung zählt nicht nur die Entfernung zur Schule. Anbauweise, Flächenbedarf und weitere Bedingungen spielen mit hinein. Vergleiche Angebote mit derselben Fragestellung, statt aus einem einzelnen Merkmal sofort ein Gesamturteil abzuleiten.",
+            "en": "School meals connect fields, insects and habitats: explore these often invisible pathways. A meal connects farming, processing and transport. Environmental effects depend on more than distance: production and land use matter. Compare options using the same question."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Warum sagt die Transportentfernung allein noch nicht alles über die Umweltwirkung eines Essens? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "Why does transport distance alone not establish a meal's environmental impact? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-2",
+      "title": {
+        "de": "Warum ist Vielfalt mehr als die Zahl der Tiere?",
+        "en": "Why is diversity more than animal numbers?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Biodiversität bedeutet Vielfalt auf mehreren Ebenen: verschiedene Arten, unterschiedliche Erbanlagen innerhalb einer Art und verschiedene Ökosysteme. Die Zahl aller Tiere allein reicht deshalb nicht als Maß. Flächennutzung kann Nahrung und Unterschlupf verändern oder Lebensräume voneinander trennen. Für einen Vergleich musst du festlegen, welche Form von Vielfalt du untersuchst.",
+            "en": "Biodiversity includes different species, genetic differences within a species and different ecosystems. Total animal numbers alone cannot describe it. Land use can change food and shelter or separate habitats. A comparison must specify which kind of diversity is being investigated."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Vergleiche viele Tiere einer Art mit mehreren verschiedenen Arten. Was beschreibt welche Art von Vielfalt? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "Compare many animals of one species with several species. Which kind of diversity does each show? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-3",
+      "title": {
+        "de": "Was verändert ein wärmeres Klima?",
+        "en": "What does a warmer climate change?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Klimawandel verschiebt Bedingungen wie Temperaturen und Niederschläge. Arten reagieren unterschiedlich; Zeitpunkte von Blüte und Insektenentwicklung können auseinanderlaufen. Ein ökologischer Fußabdruck bündelt bestimmte Umweltansprüche, aber nicht alle Wirkungen. Er ist ein vereinfachter Indikator, kein vollständiger moralischer Wert einer Person.",
+            "en": "Climate change shifts temperatures and rainfall. Species respond differently, potentially separating flowering and insect timing. An ecological footprint summarises selected pressures, not every effect or a person’s moral worth."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Was könnte passieren, wenn Blüte und Insektenentwicklung auf Erwärmung unterschiedlich reagieren? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "What could happen if flowering and insect development respond differently to warming? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-4",
+      "title": {
+        "de": "Wie würdest du eine Schulidee abwägen?",
+        "en": "How would you assess a school proposal?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Prüfe Nutzen, Kosten und mögliche Nebenwirkungen einer Maßnahme. Konventionelle und ökologische Landwirtschaft unterscheiden sich, doch ein Etikett ersetzt keine konkrete Betrachtung. Eine Entscheidung kann begründet sein und trotzdem Zielkonflikte enthalten. Arbeite mit fiktiven Beispielen; persönliche Ernährungsdaten sind nicht nötig.",
+            "en": "Assess benefits, costs and side effects. Farming labels do not replace concrete comparisons. A justified decision may involve trade-offs. Use fictional examples rather than personal diet records."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Nenne zu einer möglichen Schulmaßnahme einen Vorteil und einen Zielkonflikt. Ein Satz oder eine kleine Skizze reicht.",
+            "en": "Name one benefit and one trade-off of a possible school measure. One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "zusammenhaenge",
+      "title": {
+        "de": "Was kannst du jetzt erklären?",
+        "en": "What can you explain now?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Zurück zur Einstiegsfrage: „Kann ein Schulessen etwas mit Artenvielfalt zu tun haben?“ Die Merktabelle verbindet die vier Erklärungen. Wähle zwei davon und zeige, wie sie dir beim Beantworten helfen.",
+            "en": "Return to the opening question: “Can school lunch affect biodiversity?” The memory table connects four explanations. Choose two and show how they help you answer it."
+          }
+        },
+        {
+          "kind": "table",
+          "caption": {
+            "de": "Vier Zusammenhänge zum Merken",
+            "en": "Four connections to remember"
+          },
+          "head": [
+            {
+              "de": "Deine Frage",
+              "en": "Your question"
+            },
+            {
+              "de": "Die wichtige Idee",
+              "en": "The important idea"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "de": "Welche Wege stecken hinter einem Essen?",
+                "en": "What journeys lie behind a meal?"
+              },
+              {
+                "de": "Eine Mahlzeit verbindet Landwirtschaft, Verarbeitung und Transport.",
+                "en": "A meal connects farming, processing and transport."
+              }
+            ],
+            [
+              {
+                "de": "Warum ist Vielfalt mehr als die Zahl der Tiere?",
+                "en": "Why is diversity more than animal numbers?"
+              },
+              {
+                "de": "Biodiversität umfasst Vielfalt der Arten, genetische Vielfalt und unterschiedliche Ökosysteme.",
+                "en": "Biodiversity includes species, genetic and ecosystem diversity."
+              }
+            ],
+            [
+              {
+                "de": "Was verändert ein wärmeres Klima?",
+                "en": "What does a warmer climate change?"
+              },
+              {
+                "de": "Klimawandel verschiebt Bedingungen wie Temperaturen und Niederschläge.",
+                "en": "Climate change shifts temperatures and rainfall."
+              }
+            ],
+            [
+              {
+                "de": "Wie würdest du eine Schulidee abwägen?",
+                "en": "How would you assess a school proposal?"
+              },
+              {
+                "de": "Prüfe Nutzen, Kosten und mögliche Nebenwirkungen einer Maßnahme.",
+                "en": "Assess benefits, costs and side effects."
+              }
+            ]
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "🧩",
+          "title": {
+            "de": "Dein nächster Schritt",
+            "en": "Your next step"
+          },
+          "text": {
+            "de": "Beantworte die Einstiegsfrage mit zwei passenden Fachbegriffen. Ergänze ein eigenes Beispiel oder eine Frage, die noch offen ist. Danach kommen die drei Abschlussaufgaben.",
+            "en": "Answer the opening question using two relevant terms. Add your own example or an unresolved question. The three final activities follow next."
+          }
+        },
+        {
+          "kind": "sources",
+          "items": [
+            {
+              "label": {
+                "de": "Hamburg: Biologie, Gymnasium",
+                "en": "Hamburg: biology curriculum"
+              },
+              "url": "https://dokumente.hamburg.de/resource/blob/798502/841e2c216f485a6f79d3e6705a65294d/biologie-data.pdf#page=23"
+            },
+            {
+              "label": {
+                "de": "Hamburg: Biologie, Stadtteilschule",
+                "en": "Hamburg: comprehensive school biology"
+              },
+              "url": "https://dokumente.hamburg.de/resource/blob/798368/4a4ae47a31b14fb40d06d07b4ebfe405/biologie-data.pdf#page=26"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "kind": "cloze",
+      "title": {
+        "de": "1. Lückentext",
+        "en": "1. Fill in the blanks"
+      },
+      "intro": {
+        "de": "Ergänze die acht Lücken mit passenden Begriffen aus den Erklärungen. Du darfst zurückblättern.",
+        "en": "Complete the eight gaps using terms from the explanations. You may look back."
+      },
+      "text": {
+        "de": "Zur Erinnerung: Eine Mahlzeit verbindet ___, Verarbeitung und ___. ___ umfasst Vielfalt der Arten, genetische Vielfalt und unterschiedliche Ökosysteme. Viele Individuen nur einer Art sind nicht dasselbe wie hohe ___. ___ verschiebt Bedingungen wie Temperaturen und Niederschläge. Ein ökologischer ___ bündelt bestimmte Umweltansprüche, aber nicht alle Wirkungen. Prüfe Nutzen, ___ und mögliche Nebenwirkungen einer Maßnahme. Eine ___ kann begründet sein und trotzdem Zielkonflikte enthalten.",
+        "en": "Remember: A meal connects ___, processing and ___. ___ includes species, genetic and ecosystem diversity. Many individuals of one species do not equal high ___. ___ shifts temperatures and rainfall. An ecological ___ summarises selected pressures, not every effect or a person’s moral worth. Assess benefits, ___ and side effects. A justified ___ may involve trade-offs."
+      }
+    },
+    {
+      "kind": "compare",
+      "title": {
+        "de": "2. Erklären und vergleichen",
+        "en": "2. Explain and compare"
+      },
+      "intro": {
+        "de": "Erkläre den Zusammenhang in drei bis fünf Sätzen. Nutze passende Begriffe und begründe deine Antwort.",
+        "en": "Explain the connection in three to five sentences. Use relevant terms and justify your answer."
+      },
+      "text": {
+        "de": "Erkläre mit mehreren Zwischenschritten, wie die Umgestaltung eines Schulhofs Lebensbedingungen und Arten beeinflussen könnte. Trenne sichere Zusammenhänge von Vermutungen.",
+        "en": "Explain in several steps how redesigning a schoolyard could affect conditions and species. Distinguish established links from assumptions."
+      }
+    },
+    {
+      "kind": "reflect",
+      "title": {
+        "de": "3. Deine Idee für den Alltag",
+        "en": "3. Your idea for everyday life"
+      },
+      "intro": {
+        "de": "Entwickle eine eigene Idee und begründe sie. Mehrere Antworten sind möglich; entscheidend ist deine nachvollziehbare Erklärung.",
+        "en": "Develop and justify your own idea. Several answers are possible; what matters is your reasoning."
+      },
+      "text": {
+        "de": "Schlage eine realistische Maßnahme mit Gegenargument vor.",
+        "en": "Propose a realistic school measure, including one drawback and a way to judge its effect."
+      }
+    }
+  ]
+}

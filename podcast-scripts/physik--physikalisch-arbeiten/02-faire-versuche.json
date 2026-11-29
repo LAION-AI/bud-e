@@ -1,0 +1,52 @@
+{
+  "pathFile": "02-faire-versuche.json",
+  "title": "Wie findest du heraus, welcher Becher länger warm hält?",
+  "thinkingAfter": [
+    6,
+    13,
+    20
+  ],
+  "coverage": {
+    "screens": [
+      "Was möchtest du wirklich wissen?",
+      "Ändere möglichst nur eine Sache",
+      "Ein Plan macht Ergebnisse vergleichbar",
+      "Was darfst du aus dem Versuch schließen?"
+    ],
+    "cloze": [
+      "Hypothese",
+      "Einflussgröße",
+      "Ergebnisgröße",
+      "Vergleich",
+      "Protokoll",
+      "Wiederholungen",
+      "Streuung",
+      "Erklärung"
+    ],
+    "compare": "Deckelvergleich mit einem Plan vergleichen, der zugleich Deckel, Wassermenge und Bechertyp ändert.",
+    "reflect": "Einen ungefährlichen Vergleich auf Papier mit Einflussgröße, Messgröße und gleichen Bedingungen entwerfen."
+  },
+  "turns": [
+    "Ein Becher verspricht, besonders lange warm zu halten. Was möchtest du messen, bevor du ihn einfach besser nennst?",
+    "Du könntest die Temperatur nach derselben Wartezeit vergleichen. Damit wird aus einem unklaren Wort eine messbare Frage.",
+    "Eine prüfbare Vermutung heißt Hypothese: Vielleicht kühlt Wasser im Becher mit Deckel langsamer ab. Auch das gegenteilige Ergebnis wäre interessant.",
+    "Für einen Schulversuch genügt angenehm warmes, nicht heißes Wasser. Material und Ablauf legt die Lehrkraft fest.",
+    "Wenn ein Becher zugleich mehr Wasser enthält, weißt du später nicht, ob der Deckel oder die Menge den Unterschied verursacht hat.",
+    "Ändere für diesen Vergleich gezielt nur den Deckel. Die absichtlich veränderte Größe heißt Einflussgröße; die gemessene Temperatur ist die Ergebnisgröße.",
+    "Bechertyp, Wassermenge, Starttemperatur, Standort und Wartezeit sollen möglichst gleich bleiben. Welche drei davon würdest du in deinem Plan festhalten?",
+    "Vollkommen gleiche Bedingungen sind selten erreichbar. Dokumentiere erkennbare Unterschiede, statt sie zu verstecken.",
+    "Ein Versuchsplan braucht Material, Mengen, Messzeiten und die Stelle der Temperaturmessung. Dann kann eine andere Gruppe den Ablauf nachvollziehen.",
+    "Der Fühler sollte nicht einmal die Becherwand berühren und beim nächsten Mal frei im Wasser hängen. Eine konstante Messregel ist wichtig.",
+    "Mehrere Durchgänge heißen Wiederholungen. Sie zeigen, wie stark Messergebnisse schwanken; diese Unterschiede nennen wir Streuung.",
+    "Ein ständig falsch anzeigender Fühler wird durch Wiederholen nicht automatisch richtig. Prüfe das Messverfahren und dokumentiere auch unerwartete Beobachtungen.",
+    "Vergleiche zwei Pläne: Eine Gruppe ändert nur den Deckel, die andere zugleich Deckel, Wassermenge und Bechertyp.",
+    "Bei welchem Plan kannst du einen Unterschied eher dem Deckel zuordnen? Welche einzelne Ursache lässt sich beim anderen Plan nicht isolieren?",
+    "Ein kleines Plus bei der Temperatur beweist nicht, dass jeder Deckel immer gewinnt. Vergleiche den Unterschied mit Streuung und Messgenauigkeit.",
+    "Schreibe zuerst auf, was du beobachtet hast, und danach deine Erklärung. Ein Protokoll trennt Ergebnis und Deutung.",
+    "Mit Deckel nach zehn Minuten wärmer gilt zunächst für genau die untersuchten Bedingungen. Für andere Becher oder Abläufe ist das kein allgemeiner Beweis.",
+    "Ein Ergebnis gegen die ursprüngliche Vermutung ist kein gescheiterter Versuch. Es kann eine bessere Erklärung oder einen neuen Test anregen.",
+    "Welche Angaben müsste eine andere Gruppe erhalten, um deinen Versuch zu wiederholen? Denke an Messzeit, Menge und Position des Fühlers.",
+    "Wie würdest du ein Ergebnis freundlich vorstellen, das deiner ersten Hypothese widerspricht? Nenne Beobachtung und verbleibende Unsicherheit.",
+    "Entwirf auf Papier einen ungefährlichen Vergleich zu Kleidung, Sport oder Verpackung. Was veränderst du, was misst du, und was bleibt gleich?"
+  ]
+}

@@ -1,0 +1,352 @@
+{
+  "key": "c1-o06-warum-steckt-in-deinem-essen-auch-molekuelarchitektur",
+  "title": {
+    "de": "Warum steckt in deinem Essen auch Molekülarchitektur?",
+    "en": "Why is food also molecular architecture?"
+  },
+  "summary": {
+    "de": "Dein Pausenbrot ist auch Chemie. Warum liefern Kohlenhydrate, Fette und Proteine nicht einfach dieselbe Art von Bausteinen?",
+    "en": "Your lunch is chemistry too. Why do carbohydrates, fats and proteins not simply supply the same building blocks?"
+  },
+  "icon": "🧩",
+  "accent": "emerald",
+  "minutes": 20,
+  "screens": [
+    {
+      "key": "entdecken-1",
+      "title": {
+        "de": "Sind Nährstoffe nur Kalorien?",
+        "en": "Are nutrients merely calories?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Dein Pausenbrot ist auch Chemie. Warum liefern Kohlenhydrate, Fette und Proteine nicht einfach dieselbe Art von Bausteinen? Nährstoffe liefern nicht nur Energie, sondern auch Baustoffe. Kohlenhydrate, Fette und Proteine unterscheiden sich im molekularen Aufbau. Gleicher Energiegehalt bedeutet deshalb nicht dieselbe Aufgabe im Körper. Verdauung verändert viele Stoffe, bevor Zellen ihre Bausteine nutzen.",
+            "en": "Your lunch is chemistry too. Why do carbohydrates, fats and proteins not simply supply the same building blocks? Nutrients supply energy and building materials. Carbohydrates, fats and proteins differ structurally, so equal energy content does not mean identical roles. Digestion prepares building blocks."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Warum sind Nährstoffe mehr als nur ein Energiegehalt? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "Why are nutrients more than an energy value? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-2",
+      "title": {
+        "de": "Was verbindet Zucker und Stärke?",
+        "en": "What connects sugar and starch?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Kohlenhydrate umfassen einfache Zucker und größere verknüpfte Strukturen. Stärke besteht aus vielen Zuckerbausteinen. Der Aufbau beeinflusst Eigenschaften und Verarbeitung. Ein süßer Geschmack ist kein allgemeiner Nachweis für jede Art von Kohlenhydrat. Unbekannte Stoffe werden niemals probiert.",
+            "en": "Carbohydrates include sugars and larger structures. Starch contains many sugar units. Structure affects behaviour; sweetness cannot detect every carbohydrate. Never taste unknown substances."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Wie hängen Zucker und Stärke strukturell zusammen? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "How are sugar and starch structurally related? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-3",
+      "title": {
+        "de": "Warum sind Fette und Proteine anders?",
+        "en": "Why do fats and proteins differ?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Fette enthalten vereinfacht Glycerin und Fettsäurereste in Esterverknüpfung. Proteine bestehen aus Aminosäureketten mit bestimmter räumlicher Struktur. Diese groben Modelle erklären verschiedene Bausteine. Sie sind keine vollständige Zeichnung jedes Lebensmittels, das weitere Stoffe enthalten kann.",
+            "en": "Fats contain glycerol and fatty-acid residues joined as esters. Proteins contain amino-acid chains. These broad models describe classes, not every component of a food."
+          }
+        },
+        {
+          "kind": "table",
+          "caption": {
+            "de": "Drei Nährstoffgruppen: grober Überblick",
+            "en": "Three nutrient groups: broad overview"
+          },
+          "head": [
+            {
+              "de": "Gruppe",
+              "en": "Group"
+            },
+            {
+              "de": "Grundbausteine oder Aufbau",
+              "en": "Building blocks or structure"
+            },
+            {
+              "de": "Beispielrolle",
+              "en": "Example role"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "de": "Kohlenhydrate",
+                "en": "Carbohydrates"
+              },
+              {
+                "de": "Zuckerbausteine, einzeln oder verknüpft",
+                "en": "single or linked sugar units"
+              },
+              {
+                "de": "Energieversorgung, teils Struktur",
+                "en": "energy supply and some structures"
+              }
+            ],
+            [
+              {
+                "de": "Fette",
+                "en": "Fats"
+              },
+              {
+                "de": "oft Glycerin und Fettsäurereste",
+                "en": "often glycerol and fatty-acid residues"
+              },
+              {
+                "de": "Energiespeicher, weitere Funktionen",
+                "en": "energy storage and other functions"
+              }
+            ],
+            [
+              {
+                "de": "Proteine",
+                "en": "Proteins"
+              },
+              {
+                "de": "Aminosäureketten",
+                "en": "amino-acid chains"
+              },
+              {
+                "de": "Enzyme, Struktur und weitere Aufgaben",
+                "en": "enzymes, structure and other roles"
+              }
+            ]
+          ],
+          "highlightFirst": true
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Was unterscheidet die Bausteine von Fetten und Proteinen? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "What distinguishes the building blocks of fats and proteins? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-4",
+      "title": {
+        "de": "Wie beurteilst du eine Werbeaussage?",
+        "en": "How can you assess advertising?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Ein Vergleich braucht Vorkommen, Funktion und sinnvolle Bezugsgrößen. Nur Energie oder nur Eiweiß sind vereinfachende Etiketten. Gesundheit hängt von vielen Bedingungen ab. Nutze fiktive Produkte und erkläre chemische Unterschiede, statt Menschen anhand ihres Essens oder Körpers zu bewerten.",
+            "en": "Compare composition, function and appropriate reference quantities. Energy-only or protein-only slogans oversimplify. Use fictional products and explain chemistry without judging bodies or eating habits."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Verbessere die Werbung „Dieses Essen liefert nur Energie und sonst nichts“. Ein Satz oder eine kleine Skizze reicht.",
+            "en": "Improve the advert “This food supplies only energy and nothing else.” One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "zusammenhaenge",
+      "title": {
+        "de": "Was kannst du jetzt erklären?",
+        "en": "What can you explain now?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Zurück zur Einstiegsfrage: „Warum steckt in deinem Essen auch Molekülarchitektur?“ Die Merktabelle verbindet die vier Erklärungen. Wähle zwei davon und zeige, wie sie dir beim Beantworten helfen.",
+            "en": "Return to the opening question: “Why is food also molecular architecture?” The memory table connects four explanations. Choose two and show how they help you answer it."
+          }
+        },
+        {
+          "kind": "table",
+          "caption": {
+            "de": "Vier Zusammenhänge zum Merken",
+            "en": "Four connections to remember"
+          },
+          "head": [
+            {
+              "de": "Deine Frage",
+              "en": "Your question"
+            },
+            {
+              "de": "Die wichtige Idee",
+              "en": "The important idea"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "de": "Sind Nährstoffe nur Kalorien?",
+                "en": "Are nutrients merely calories?"
+              },
+              {
+                "de": "Nährstoffe liefern nicht nur Energie, sondern auch Baustoffe.",
+                "en": "Nutrients supply energy and building materials."
+              }
+            ],
+            [
+              {
+                "de": "Was verbindet Zucker und Stärke?",
+                "en": "What connects sugar and starch?"
+              },
+              {
+                "de": "Kohlenhydrate umfassen einfache Zucker und größere verknüpfte Strukturen.",
+                "en": "Carbohydrates include sugars and larger structures."
+              }
+            ],
+            [
+              {
+                "de": "Warum sind Fette und Proteine anders?",
+                "en": "Why do fats and proteins differ?"
+              },
+              {
+                "de": "Fette enthalten vereinfacht Glycerin und Fettsäurereste in Esterverknüpfung.",
+                "en": "Fats contain glycerol and fatty-acid residues joined as esters."
+              }
+            ],
+            [
+              {
+                "de": "Wie beurteilst du eine Werbeaussage?",
+                "en": "How can you assess advertising?"
+              },
+              {
+                "de": "Ein Vergleich braucht Vorkommen, Funktion und sinnvolle Bezugsgrößen.",
+                "en": "Compare composition, function and appropriate reference quantities."
+              }
+            ]
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "🧩",
+          "title": {
+            "de": "Dein nächster Schritt",
+            "en": "Your next step"
+          },
+          "text": {
+            "de": "Beantworte die Einstiegsfrage mit zwei passenden Fachbegriffen. Ergänze ein eigenes Beispiel oder eine Frage, die noch offen ist. Danach kommen die drei Abschlussaufgaben.",
+            "en": "Answer the opening question using two relevant terms. Add your own example or an unresolved question. The three final activities follow next."
+          }
+        },
+        {
+          "kind": "sources",
+          "items": [
+            {
+              "label": {
+                "de": "Hamburg: Chemie, Gymnasium",
+                "en": "Hamburg: chemistry curriculum"
+              },
+              "url": "https://dokumente.hamburg.de/resource/blob/798504/525ea40e785e1788a07082bfd216a72d/chemie-data.pdf#page=26"
+            },
+            {
+              "label": {
+                "de": "Hamburg: Chemie, Stadtteilschule",
+                "en": "Hamburg: comprehensive school chemistry"
+              },
+              "url": "https://dokumente.hamburg.de/resource/blob/798370/d2ebe12ab087b60136959e18fc89074a/chemie-data.pdf#page=29"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "kind": "cloze",
+      "title": {
+        "de": "1. Lückentext",
+        "en": "1. Fill in the blanks"
+      },
+      "intro": {
+        "de": "Ergänze die acht Lücken mit passenden Begriffen aus den Erklärungen. Du darfst zurückblättern.",
+        "en": "Complete the eight gaps using terms from the explanations. You may look back."
+      },
+      "text": {
+        "de": "Zur Erinnerung: ___ liefern nicht nur ___, sondern auch Baustoffe. ___, ___ und ___ unterscheiden sich im molekularen Aufbau. ___ besteht aus vielen Zuckerbausteinen. Ein Vergleich braucht Vorkommen, ___ und sinnvolle ___.",
+        "en": "Remember: ___ supply ___ and building materials. ___, ___ and ___ differ structurally, so equal energy content does not mean identical roles. ___ contains many sugar units. Compare composition, ___ and appropriate ___."
+      }
+    },
+    {
+      "kind": "compare",
+      "title": {
+        "de": "2. Erklären und vergleichen",
+        "en": "2. Explain and compare"
+      },
+      "intro": {
+        "de": "Erkläre den Zusammenhang in drei bis fünf Sätzen. Nutze passende Begriffe und begründe deine Antwort.",
+        "en": "Explain the connection in three to five sentences. Use relevant terms and justify your answer."
+      },
+      "text": {
+        "de": "Vergleiche zwei Nährstoffklassen chemisch und funktional.",
+        "en": "Compare two nutrient classes by molecular building blocks and biological role."
+      }
+    },
+    {
+      "kind": "reflect",
+      "title": {
+        "de": "3. Deine Idee für den Alltag",
+        "en": "3. Your idea for everyday life"
+      },
+      "intro": {
+        "de": "Entwickle eine eigene Idee und begründe sie. Mehrere Antworten sind möglich; entscheidend ist deine nachvollziehbare Erklärung.",
+        "en": "Develop and justify your own idea. Several answers are possible; what matters is your reasoning."
+      },
+      "text": {
+        "de": "Verbessere einen Werbesatz über „nur Energie“.",
+        "en": "Improve an advertisement that describes food as nothing but energy."
+      }
+    }
+  ]
+}

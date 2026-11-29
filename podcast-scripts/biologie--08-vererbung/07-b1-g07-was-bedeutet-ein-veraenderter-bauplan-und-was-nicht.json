@@ -1,0 +1,28 @@
+{
+  "pathFile":"07-b1-g-07.json",
+  "title":"Was bedeutet ein veränderter Bauplan – und was nicht?",
+  "coverage":{"screens":["Ist jede Veränderung dieselbe Art Fehler?","Was kann an einem Chromosom verändert sein?","Was bedeutet eine veränderte Anzahl?","Warum ist Beratung mehr als ein Testergebnis?","Was kannst du jetzt erklären?"],"cloze":["Mutation","Genmutation","Chromosomenmutation","Struktur","Genommutation","Zahl","Beratung","Risiko"],"compare":"Eine ersetzte Base, einen fehlenden Chromosomenabschnitt und ein zusätzliches Chromosom begründet den drei Mutationsebenen zuordnen.","reflect":"Eine faire Information zu einem fiktiven Gentest mit Grenzen und Datenschutz formulieren."},
+  "thinkingAfter":[5,12,18],
+  "turns":[
+    "Stell dir einen veränderten Buchstaben vor und daneben eine fehlende Buchseite. Ist beides dieselbe Art von Veränderung?",
+    "Als Vergleich hilft uns das Bild. Bei Erbinformation müssen wir aber genau unterscheiden, auf welcher Ebene etwas verändert ist.",
+    "Mutation bezeichnet eine Veränderung genetischer Information. Das Wort sagt allein noch nicht, welche Folgen diese Veränderung hat.",
+    "Eine Genmutation betrifft eine Sequenz der DNA. Zum Beispiel kann darin eine einzelne Base durch eine andere ersetzt sein.",
+    "Manche Veränderungen bleiben ohne sichtbare Folge, andere beeinflussen Proteinfunktionen. Eine Mutation ist nicht automatisch eine Krankheit oder ein Vorteil.",
+    "Warum wäre es also voreilig, aus dem Begriff Mutation schon auf die Gesundheit einer Person zu schließen?",
+    "Bei einer Chromosomenmutation verändert sich dagegen die Struktur eines Chromosoms. Ein Abschnitt kann zum Beispiel fehlen oder umgelagert werden.",
+    "Das ist eine andere Betrachtungsebene als eine ersetzte Base. Eine Zeichnung sollte deshalb deutlich machen, welchen Abschnitt sie meint.",
+    "Und wenn nicht die Struktur, sondern die Anzahl verändert ist? Dann sprechen wir von einer Genommutation.",
+    "Sie betrifft die Zahl der Chromosomen oder Chromosomensätze. Fehler bei der Verteilung können zu einer solchen Veränderung beitragen.",
+    "Sequenz, Struktur und Zahl beschreiben biologische Sachverhalte. Sie sagen nichts über den Wert eines Menschen aus.",
+    "Ordne nun drei erfundene Fälle zu: eine ersetzte Base, ein fehlender Chromosomenabschnitt und ein zusätzliches Chromosom.",
+    "Nimm dir Zeit und begründe jede Zuordnung. Welche der drei Veränderungen betrifft jeweils die Sequenz, die Struktur oder die Zahl?",
+    "Zur Kontrolle: Die Base betrifft hier ein Gen, der fehlende Abschnitt die Chromosomenstruktur und das zusätzliche Chromosom die Anzahl.",
+    "Was wäre, wenn ein erfundener Gentest ein erhöhtes Risiko meldet? Ein Risiko ist keine sichere Vorhersage für eine Person.",
+    "Genetische Beratung verbindet Befunde und Wahrscheinlichkeiten mit persönlichen Fragen. Fachkundige Beratung kann selbstbestimmte Entscheidungen unterstützen.",
+    "Tests haben Grenzen und private Daten brauchen Schutz. Wir verwenden erfundene Beispiele und entscheiden nicht über die Gesundheit anderer.",
+    "Welche faire Information könnte erklären, was ein fiktiver Test aussagt und was er gerade nicht sicher vorhersagt?",
+    "Kehre zur Ausgangsfrage zurück und verwende zwei Fachbegriffe. Ergänze ein erfundenes Beispiel oder eine noch offene Frage.",
+    "Im Lückentext brauchst du Mutation, Genmutation, Chromosomenmutation, Struktur, Genommutation und Zahl sowie Beratung und Risiko."
+  ]
+}

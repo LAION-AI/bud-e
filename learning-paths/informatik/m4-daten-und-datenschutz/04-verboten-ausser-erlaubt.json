@@ -11,6 +11,13 @@
   "icon": "⚖️",
   "accent": "rose",
   "minutes": 21,
+  "podcast": {
+    "src": "/learning-audio/lernweg-7d10ac32-verboten-ausser-erlaubt-de-qf70d93057f.mp3",
+    "language": "de",
+    "filename": "verboten-ausser-erlaubt.mp3",
+    "transcript": "/learning-audio/lernweg-7d10ac32-verboten-ausser-erlaubt-de-qf70d93057f.txt",
+    "durationSeconds": 249.216
+  },
   "screens": [
     {
       "key": "umgekehrter-grundsatz",

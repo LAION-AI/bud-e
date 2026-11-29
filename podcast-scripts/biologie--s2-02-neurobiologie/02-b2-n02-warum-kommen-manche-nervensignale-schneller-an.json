@@ -1,0 +1,22 @@
+{"pathFile":"02-b2-n-02.json","title":"Warum kommen manche Nervensignale schneller an?","coverage":{"screens":["Reist eine Spannungsspitze wie eine Kugel?","Wie funktioniert kontinuierliche Leitung?","Was verändert Myelin?","Was verrät eine Laufzeit?","Was kannst du jetzt erklären?"],"cloze":["Erregungsleitung","Aktionspotenzial","kontinuierlicher","Membran","Geschwindigkeit","Myelin","saltatorische","Modell"],"compare":"Erklären, wie elektrische Isolation durch Myelin die saltatorische Leitung unterstützen kann.","reflect":"Eine Kügelchenanimation durch lokale Ströme und an geeigneten Stellen neu ausgelöste Aktionspotenziale ersetzen."},"thinkingAfter":[5,12,18],"turns":[
+"Eine schnelle Bewegung braucht schnelle Signale. Reist dabei eine fertige Spannungsspitze wie eine Kugel durch das Axon?",
+"Nein. Lokale elektrische Ströme beeinflussen benachbarte Membranbereiche. Dort kann jeweils ein neues Aktionspotenzial ausgelöst werden.",
+"Es wandert also nicht ein einzelnes unverändertes Objekt durch einen Schlauch. Die geordnete Folge vermittelt die Erregung entlang des Axons.",
+"Bei kontinuierlicher Erregungsleitung werden aufeinanderfolgende Abschnitte der Membran aktiviert. Refraktäre Bereiche beeinflussen die Richtung der Ausbreitung.",
+"Axoneigenschaften bestimmen die Geschwindigkeit mit. Eine einfache Zeichnung zeigt die Abfolge, aber nicht den vollständigen Strom jedes einzelnen Ions.",
+"Warum ähnelt diese Weiterleitung eher einer nacheinander ausgelösten Reihe als einer Kugel, die durch einen Schlauch rollt?",
+"Bei vielen Axonen isoliert Myelin Teile der Membran. Zwischen den isolierten Bereichen liegen die sogenannten Schnürringe.",
+"An diesen Stellen kann ein Aktionspotenzial erneut entstehen. Die saltatorische Leitung erscheint deshalb wie ein Springen zwischen Schnürringen.",
+"Aber es springen keine fertigen elektrischen Pakete durch leeren Raum. Auch zwischen den Stellen wirken weiterhin elektrische Prozesse.",
+"Die Isolation unterstützt die schnelle Weiterleitung, weil lokale Spannungsänderungen unter der Hülle den nächsten geeigneten Bereich erreichen können.",
+"Dort wird das Signal erneut ausgelöst. Vergleiche diese Folge mit der kontinuierlichen Aktivierung aufeinanderfolgender Membranbereiche.",
+"Für eine Leitungsgeschwindigkeit müssen wir Strecke und Zeit verbinden. Welche Angaben braucht ein sinnvoller Vergleich zweier Laufzeiten?",
+"Messpunkte und Bedingungen müssen bekannt sein. Eine kürzere Laufzeit allein beweist ohne passende Kontrollen keine einzige bestimmte Ursache.",
+"Eine Animation ist ein Modell und keine Messung am Körper. Ein ansprechendes Bild muss nicht jede Einzelheit der Biologie abbilden.",
+"Stell dir vor, eine Animation lässt ein Kügelchen durch das gesamte Axon hüpfen. Was wäre daran irreführend?",
+"Entwirf stattdessen eine Bildfolge mit lokalen Strömen und neu ausgelösten Aktionspotenzialen. Zeige auch die isolierten Abschnitte und Schnürringe.",
+"Erkläre nun, warum elektrische Isolation die Weiterleitung unterstützen kann, ohne zu behaupten, dass zwischen Schnürringen nichts Elektrisches geschieht.",
+"Beantworte die Einstiegsfrage mit zwei Fachbegriffen und ergänze ein eigenes Beispiel oder eine offene Frage.",
+"Im Lückentext helfen Erregungsleitung, Aktionspotenzial, kontinuierliche Leitung, Membran, Geschwindigkeit, Myelin, saltatorische Leitung und Modell.",
+"So unterscheiden wir die biologische Abfolge von ihrer Darstellung. Auch eine Laufzeit benötigt Strecke und passende Vergleichsbedingungen."
+]}

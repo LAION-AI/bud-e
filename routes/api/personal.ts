@@ -5,6 +5,7 @@ import {
   PERSONAL_KDF_ITERATIONS,
   toBase64,
 } from "../../utils/personalCrypto.ts";
+import { PERSONAL_FILE_WRITE_BODY } from "../../utils/personalCrypto.ts";
 import {
   personalCookie,
   PersonalError,
@@ -32,7 +33,10 @@ function originAllowed(req: Request) {
     return false;
   }
 }
-async function body(req: Request): Promise<Record<string, unknown>> {
+async function body(
+  req: Request,
+  limit = 8 * 1024 * 1024,
+): Promise<Record<string, unknown>> {
   if (!req.headers.get("content-type")?.startsWith("application/json")) {
     throw new PersonalError("JSON-Anfrage erwartet.", 415);
   }
@@ -45,9 +49,9 @@ async function body(req: Request): Promise<Record<string, unknown>> {
       const part = await reader.read();
       if (part.done) break;
       size += part.value.length;
-      if (size > 8 * 1024 * 1024) {
+      if (size > limit) {
         throw new PersonalError(
-          "Speicherpaket zu groß. Bitte weniger Bilder auf einmal wählen.",
+          "Speicherpaket zu groß. Bitte weniger Anhänge auf einmal wählen.",
           413,
         );
       }
@@ -122,7 +126,7 @@ export const handler: Handlers = {
       const data = await body(req), store = await personalStore();
       if (
         Object.keys(data).some((key) =>
-          !["action", "slug", "salt", "auth", "value"].includes(key)
+          !["action", "slug", "salt", "auth", "value", "rememberDevice"].includes(key)
         )
       ) {
         throw new PersonalError(
@@ -147,6 +151,11 @@ export const handler: Handlers = {
         data.action === "register" ? 10 : 120,
         data.action === "register" ? 3600000 : 600000,
       );
+      if (data.action === "resume") {
+        const session = personalSession(req);
+        store.renewDevice(session, slug);
+        return json({ ok: true }, 200, personalCookie(session, true));
+      }
       if (!/^[a-f0-9]{64}$/.test(String(data.auth ?? ""))) {
         throw new PersonalError("Ungültige Anmeldedaten.");
       }
@@ -163,8 +172,10 @@ export const handler: Handlers = {
       } else if (data.action !== "login") {
         throw new PersonalError("Unbekannte Aktion.");
       }
-      const session = store.login(slug, String(data.auth));
-      return json({ ok: true }, 200, personalCookie(session));
+      const rememberDevice = data.rememberDevice === true;
+      const session = store.login(slug, String(data.auth), rememberDevice);
+      store.logout(personalSession(req)); // rotate this browser's previous session
+      return json({ ok: true }, 200, personalCookie(session, rememberDevice));
     } catch (error) {
       return failure(error);
     }
@@ -177,9 +188,22 @@ export const handler: Handlers = {
           403,
         );
       }
-      const data = await body(req),
-        slug = String(data.slug ?? "").toLowerCase(),
-        store = await personalStore();
+      const upload = new URL(req.url).searchParams.get("upload");
+      const store = await personalStore();
+      if (upload !== null) {
+        if (!validSlug(upload)) throw new PersonalError("Ungültiger Raumname.");
+        // Unauthenticated clients never get the larger attachment body limit.
+        store.authenticate(personalSession(req), upload);
+        store.limit("personal-upload:" + upload, 24, 60000);
+      }
+      const data = await body(
+        req,
+        upload === null ? undefined : PERSONAL_FILE_WRITE_BODY,
+      );
+      const slug = String(data.slug ?? "").toLowerCase();
+      if (upload !== null && upload !== slug) {
+        throw new PersonalError("Falscher Raum für diesen Upload.", 403);
+      }
       store.authenticate(personalSession(req), slug);
       store.limit("personal-write:" + slug, 120, 60000);
       if (

@@ -1,0 +1,27 @@
+{
+ "pathFile":"06-b2-e-06.json", "title":"Wie wird Energie aus Nahrung für Zellen nutzbar?",
+ "coverage":{"screens":["Warum ist der Ort wichtig?","Was geschieht vor dem Citratzyklus?","Was liefert der weitere Abbau?","Warum wird Sauerstoff am Ende wichtig?","Was kannst du jetzt erklären?"],"cloze":["Mitochondrien","Matrix","Glykolyse","Decarboxylierung","Citratzyklus","Elektronenträger","Atmungskette","Chemiosmose"],"compare":"Kohlenstoffweg und Elektronenweg bei der Zellatmung unterscheiden.","reflect":"Die Behauptung eines direkten Sauerstoffverbrauchs in der Glykolyse widerlegen."},
+ "thinkingAfter":[6,13,19],
+ "turns":[
+  "Wir nutzen Energie aus Nahrung und atmen Sauerstoff. Wie hängen diese Vorgänge mit den Abläufen in unseren Zellen zusammen?",
+  "Mitochondrien besitzen eine äußere und eine gefaltete innere Membran. Matrix und Membranzwischenraum bilden verschiedene Kompartimente.",
+  "Einige Schritte der Zellatmung laufen dort ab, andere im Cytoplasma. Eine einzige ungegliederte Zellblase zeigt die Orte nicht ausreichend.",
+  "Beginnen wir im Zellplasma: Die Glykolyse zerlegt Glucose in kleinere Moleküle, die Pyruvat heißen.",
+  "Dabei entstehen etwas ATP und beladene Elektronenträger. Bevor der Citratzyklus anschließt, wird Pyruvat weiter vorbereitet.",
+  "Bei dieser oxidativen Decarboxylierung werden Elektronen übertragen und Kohlenstoffdioxid abgespalten. Sie läuft in der mitochondrialen Matrix ab.",
+  "Oxidativ verweist hier auf Elektronenabgabe, Decarboxylierung auf die Abspaltung von Kohlenstoffdioxid. Das sind kontrollierte Reaktionen, keine kleine Flamme.",
+  "Im Citratzyklus, ebenfalls in der Matrix, wird Kohlenstoff weiter umgesetzt. Elektronenträger nehmen dabei übertragene Elektronen auf.",
+  "Der Zyklus dient nicht nur einer einfachen direkten ATP-Ausbeute. Die beladenen Träger verbinden ihn mit weiteren Schritten.",
+  "Verfolgst du eine Stoffbilanz, achtest du auf Kohlenstoff. Beim Elektronenweg achtest du zusätzlich auf Träger und ihre Übertragungen.",
+  "An der inneren Mitochondrienmembran überträgt die Atmungskette Elektronen. Diese Schritte unterstützen den Aufbau eines Protonengradienten.",
+  "Am Ende nimmt Sauerstoff Elektronen auf; dabei entsteht Wasser. Die Glykolyse selbst benötigt Sauerstoff nicht direkt.",
+  "Der Protonenfluss durch die ATP-Synthase ist an ATP-Bildung gekoppelt. Diese Kopplung über den Gradienten heißt Chemiosmose.",
+  "Kohlenstoffweg, Elektronenweg und Energieübertragung hängen zusammen, sind aber nicht identisch. Auch ein ATP-Ertrag hängt von Modellannahmen ab.",
+  "Warum braucht ein Bild sowohl verschiedene Orte als auch getrennte Pfeile für Kohlenstoff und Elektronen? Denk kurz darüber nach.",
+  "Beantworte die Einstiegsfrage mit zwei Fachbegriffen und ergänze ein Beispiel oder eine offene Frage.",
+  "Im Lückentext helfen Mitochondrien, Matrix, Glykolyse und Decarboxylierung. Dazu kommen Citratzyklus, Elektronenträger, Atmungskette und Chemiosmose.",
+  "Für den Vergleich unterscheide, was mit Kohlenstoff geschieht und wie Elektronen durch Träger und Atmungskette weitergegeben werden.",
+  "Jemand behauptet, Sauerstoff werde direkt in der Glykolyse verbraucht. Welche spätere Station und welche Aufgabe korrigieren diese Aussage?",
+  "Nutze deine Erklärung zur Atmungskette und denke daran: Energieübertragung ist mit Stoffumwandlungen gekoppelt, aber nicht dieselbe Frage."
+ ]
+}

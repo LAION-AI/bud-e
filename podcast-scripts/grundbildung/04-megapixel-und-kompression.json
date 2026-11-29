@@ -1,0 +1,35 @@
+{
+  "pathFile": "04-megapixel-und-kompression.json",
+  "title": "Von Pixeln und Megapixeln",
+  "thinkingAfter": [8, 18],
+  "coverage": {
+    "screens": ["Mega gleich Million; zwölf Megapixel; Pixelzahl ist kein vollständiges Qualitätsurteil", "Rot-Grün-Blau, additive Farbmischung, drei Bytes pro Pixel und 36 Megabyte Rohdaten", "Kompression mit klar gekennzeichnetem Kürzelmodell, zwei Byte Referenz, 0,5 gegen 58 Byte Ersparnis", "PNG verlustfrei, übliches JPEG verlustbehaftet, erneutes Kodieren und zum Inhalt passende Formate"],
+    "cloze": ["Million", "Pixel", "zwölf", "Grün", "RGB", "Byte", "Megabyte", "Wiederholungen", "Kompression", "PNG", "JPEG"],
+    "compare": "Gleiches Zwei-Byte-Kürzel spart bei zwanzig Ein-Bit-Pixeln 0,5 Byte, bei Drei-Byte-Pixeln 58 Byte; Modellkosten ehrlich benennen",
+    "reflect": "Zwischen komprimiertem Teilen und dem Erhalten eines wichtigen Originals begründet entscheiden"
+  },
+  "turns": [
+    "Auf der Handywerbung steht eine riesige Megapixelzahl. Gleichzeitig passt ein Foto als ziemlich kleine Datei in eine Nachricht. Wie passen Millionen Bildpunkte in so wenig Speicher? Die Antwort verbindet Bildaufbau mit einer cleveren Idee: nicht alles unnötig wiederholen.",
+    "Mega bedeutet Million. Ein Megapixel sind also eine Million Pixel. Bei viertausend Bildpunkten in der Breite und dreitausend in der Höhe erhältst du zwölf Millionen Bildpunkte: zwölf Megapixel. Du multiplizierst Breite und Höhe, statt sie zu addieren.",
+    "Die Pixelzahl beschreibt das Raster, nicht die ganze Qualität. Licht, Objektiv, Bildsensor und Verarbeitung sind ebenfalls wichtig. Mehr Megapixel garantieren deshalb kein besseres Foto. Zusätzliche Details helfen nur, wenn die Aufnahme diese Details überhaupt sinnvoll erfasst.",
+    "Für eine einfache Rechnung verwenden wir drei Farbkanäle: Rot, Grün und Blau. Ihre Anfangsbuchstaben ergeben die Abkürzung R G B. Auf einem Bildschirm wird Licht gemischt. Rotes und grünes Licht können dabei zusammen gelb wirken, anders als Farben im Malkasten.",
+    "Wir geben jeder Grundfarbe ein Byte, also acht Bits. Damit braucht ein Pixel drei Bytes. Null bedeutet im jeweiligen Kanal dunkel, zweihundertfünfundfünfzig die höchste Stufe dieses Zahlenbereichs. Die drei Kanalwerte zusammen legen die Farbe fest.",
+    "Bei zwölf Millionen Pixeln und drei Bytes pro Pixel sind die reinen unkomprimierten Farbwerte sechsunddreißig Millionen Bytes groß. Dezimal gerechnet sind das sechsunddreißig Megabyte. Weitere Dateiangaben oder andere Farbformate können die tatsächliche Größe verändern.",
+    "Für Videos wird die Datenmenge schnell enorm, weil viele Bilder pro Sekunde gebraucht werden. Darum speichern und übertragen wir Bilddaten oft in verkürzter Form. Diese Verringerung des benötigten Speicherplatzes nennen wir Kompression.",
+    "Stell dir eine Zeile aus zwanzig völlig gleichen Bildpunkten vor. Könntest du statt aller Einzelwerte eine kurze Anweisung für die Wiederholung speichern? Überlege auch, welche Information ein Leser dieser Abkürzung kennen müsste, um die Zeile wiederherzustellen.",
+    "Er müsste wissen, welche Farbe gemeint ist und wie oft sie vorkommt. Im vereinfachten Beispiel unseres Lernpfads ist ein solches Kürzel schon vereinbart und kostet zwei Bytes. Zusätzliche Tabellen und Formatangaben lassen wir in dieser Modellrechnung zunächst weg.",
+    "Bei einem Schwarz-Weiß-Raster mit einem Bit pro Pixel kosten zwanzig Pixel zwanzig Bits. Das sind zweieinhalb Bytes. Ersetzt du sie durch das vereinbarte Zwei-Byte-Kürzel, sparst du rechnerisch ein halbes Byte in diesem Modell.",
+    "In Farbe kostet ein Pixel hier drei Bytes. Zwanzig davon belegen sechzig Bytes. Dasselbe vereinbarte Kürzel braucht zwei Bytes. Diesmal sparst du achtundfünfzig Bytes, also ungefähr siebenundneunzig Prozent. Derselbe Trick wirkt unterschiedlich, weil die ursprünglichen Einzelwerte verschieden groß waren.",
+    "Das bedeutet nicht, dass jedes echte Format genau diese zwei Bytes benutzt. Eine Farbangabe kann selbst schon mehr Platz brauchen. Die Modellrechnung erklärt den Vergleich. Bei realen Dateien müssen alle Hilfsinformationen mitgezählt werden, sonst wirkt die Ersparnis größer als sie ist.",
+    "Große gleichförmige Flächen lassen sich oft gut komprimieren. Unregelmäßige, detailreiche Muster sind meist schwieriger. Es gibt aber mehrere technische Verfahren. Kompression bedeutet nicht immer nur, buchstäblich gleiche Pixel hintereinander durch ein Kürzel zu ersetzen.",
+    "Das Format P N G speichert Bildwerte verlustfrei. Nach dem Entpacken kannst du die gespeicherten Pixelwerte genau wiederherstellen. Komprimieren muss also nicht automatisch Bildinformation wegwerfen. Genauigkeit und kleine Dateigröße sind keine grundsätzlichen Gegensätze.",
+    "Das übliche Fotoformat JPEG arbeitet dagegen verlustbehaftet. Es vereinfacht Bildinformationen, um stärker Platz zu sparen. Die genaue ursprüngliche Fassung lässt sich aus dieser vereinfachten Datei nicht vollständig zurückholen. Bei Fotos kann der Unterschied zunächst unauffällig wirken.",
+    "Wenn ein Bild immer wieder verändert und neu verlustbehaftet kodiert wird, können zusätzliche Verluste entstehen. Nur eine fertige Datei unverändert zu kopieren ist etwas anderes. Nicht jeder Download oder jedes bloße Öffnen macht ein Foto automatisch schlechter.",
+    "Scharfe Schrift und klare Kanten können durch verlustbehaftete Kompression störende Flecken oder Blöcke bekommen. Dafür ist eine verlustfreie Datei oft sinnvoll. Bei Fotos kann ein passend eingestelltes JPEG viel kleiner sein. Das Ergebnis hängt vom Bild und den Einstellungen ab.",
+    "Du willst eine scharfe Zeichnung für ein Arbeitsblatt und ein Erinnerungsfoto schnell teilen. Muss für beide dieselbe Dateiendung die beste sein? Überlege, wann kleine Übertragung und wann die genaue Erhaltung der Bildwerte besonders wichtig sind.",
+    "Vergleiche die Formate an deinen eigenen unpersönlichen Beispielbildern. Schau auf Dateigröße und sichtbare Kanten. Behalte für den Vergleich eine unveränderte Originalfassung. Manche Geräte benutzen weitere Bildformate; die zwei Beispiele erklären das Prinzip, nicht jede Kameraeinstellung.",
+    "Für die Vergleichsaufgabe kannst du jetzt die Ausgangsgrößen nennen: einmal ein Bit, einmal drei Bytes pro Pixel. Das Kürzel bleibt im Modell gleich groß. Deshalb zählt das Verhältnis zwischen ursprünglichen Daten und Ersatz, nicht allein die Zahl der gleichen Pixel.",
+    "Und was möchtest du bei wichtigen Bildern bewahren? Für eine schnelle Nachricht reicht dir vielleicht eine kleinere Fassung. Bei einer eigenen Zeichnung oder einem besonderen Foto willst du zusätzlich das Original behalten. Begründe deine Entscheidung, statt ein Format pauschal gut oder schlecht zu nennen.",
+    "Megapixel verraten dir also etwas über das Raster. Bytes beschreiben benötigten Speicher, und Kompression erklärt die Abkürzung dazwischen. Wenn du diese drei Dinge unterscheidest, liest du Werbung, Speicheranzeigen und Dateinamen schon deutlich selbstständiger."
+  ]
+}

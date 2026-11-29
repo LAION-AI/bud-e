@@ -1,0 +1,35 @@
+{
+  "pathFile": "03-pixel-und-aufloesung.json",
+  "title": "Pixel und Auflösung",
+  "thinkingAfter": [8, 18],
+  "coverage": {
+    "screens": ["Pixel als Bildelement, Breite mal Höhe, Full HD und progressive Bilddarstellung", "Farbtiefe, Bits und Rot-Grün-Blau; mehr Farbabstufungen statt mehr Bildpunkte", "Auflösungsstufen, 144p als Beispiel, vierfache Pixelzahl bei verdoppelten Seiten; Verbindung und Datenmenge", "Historische Hardwaregrenzen, bewusste Pixelkunst und eigenes Acht-mal-acht-Raster"],
+    "cloze": ["Pixel", "Auflösung", "Höhe", "1080", "Bits", "Farbtiefe", "Grün", "144p", "Daten"],
+    "compare": "Alte Konsole durch Bildhardware begrenzt, heutiges Streaming durch Verbindung; beide reduzieren Details, aber aus verschiedenen Gründen",
+    "reflect": "Bewusste Pixelgestaltung mit Ästhetik in Spielen und anderen Lebensbereichen verbinden"
+  },
+  "turns": [
+    "Du schaust im Zug ein Video. Plötzlich wird das Gesicht darin ganz grob, obwohl dein Handybildschirm unverändert bleibt. Was wurde kleiner, wenn nicht dein Display? Um das zu verstehen, schauen wir uns die Bausteine digitaler Bilder an.",
+    "Ein digitales Rasterbild besteht aus vielen einzelnen Bildpunkten. Sie heißen Pixel, abgeleitet vom englischen Ausdruck für Bildelement. Ein Pixel im Bild trägt einen Farbwert. Viele passend angeordnete Punkte ergeben für dein Auge ein Gesicht, eine Landschaft oder eine Spielfigur.",
+    "Die Auflösung beschreibt hier die Größe dieses Rasters: Breite mal Höhe, jeweils in Pixeln. Ein Full-HD-Bild ist neunzehnhundertzwanzig Pixel breit und eintausendachtzig Pixel hoch. Insgesamt sind das etwas mehr als zwei Millionen Bildpunkte.",
+    "Das Wort hier ist wichtig: Auflösung kann je nach Zusammenhang auch anderes bedeuten. Im Lernpfad vergleichen wir Pixelraster. Bei einem Video kommen viele solcher Bilder nacheinander. Ein einzelnes Pixel bleibt dabei kein kleines Foto, sondern ein Farbwert an einer Rasterstelle.",
+    "In der Bezeichnung tausendachtzig p steht die Zahl für die Bildhöhe. Das p bedeutet progressive: Ein Bild wird vollständig dargestellt, nicht in abwechselnden Halbbildern. Das Seitenverhältnis bestimmt dazu die Breite. Die Zahl allein bezeichnet also nicht sämtliche Bildpunkte.",
+    "Mehr Pixel bedeuten zunächst ein feineres Raster. Davon getrennt ist die Farbtiefe. Sie beschreibt, wie viele Bits für die Farbdarstellung vorgesehen sind. Ein Bit ermöglicht nur zwei Werte, etwa Schwarz und Weiß. Mehr Bits ermöglichen mehr Abstufungen.",
+    "Im verbreiteten Farbmodell mischt ein Bildschirm rotes, grünes und blaues Licht. Bekommt jede dieser drei Grundfarben acht Bits, sind es vierundzwanzig Bits pro Pixel. Jede Grundfarbe hat dann zweihundertsechsundfünfzig Abstufungen, zusammen rund sechzehn Komma sieben Millionen Kombinationen.",
+    "Du kannst ein Raster fein auflösen und trotzdem nur Schwarz und Weiß zulassen. Oder wenige Pixel haben, aber viele Farben. Welche Einstellung verändert die Zahl der Kästchen, und welche ihre möglichen Farbwerte? Sortiere die beiden Begriffe für dich.",
+    "Die Zahl der Kästchen gehört zur Auflösung. Die möglichen Farbwerte gehören zur Farbtiefe. Sie sind nicht dasselbe. Auch viele mögliche Farbcodes garantieren nicht, dass ein Bildschirm alle Unterschiede perfekt zeigt oder ein Foto automatisch gut aussieht.",
+    "Bei höherer Farbtiefe können Übergänge feiner abgestuft werden. Manche Bildschirme unterstützen außerdem einen größeren Helligkeitsumfang. Das ist mehr als nur eine neue Pixelzahl. Für ein Urteil über Bildqualität musst du mehrere Eigenschaften zusammen betrachten.",
+    "Nun zurück zum Zug. Die Verbindung kann gerade nur wenig Daten übertragen. Ein Streamingdienst kann daraufhin ein kleineres Bildraster liefern. Das wird auf dem gleich großen Bildschirm vergrößert und wirkt gröber. Der Bildschirm hat dabei keine eingebauten Pixel verloren.",
+    "Eine sehr kleine Beispielstufe im Lernpfad heißt hundertvierundvierzig p. Bei einem Bildverhältnis von sechzehn zu neun sind das zweihundertsechsundfünfzig mal hundertvierundvierzig Bildpunkte. Solche Stufen hängen vom Dienst und Video ab; nicht jedes Angebot benutzt dieselbe Auswahl.",
+    "Full HD und Ultra HD zeigen einen weiteren wichtigen Unterschied. Wenn sich die Breite verdoppelt und zugleich die Höhe verdoppelt, gibt es viermal so viele Pixel. Es werden nicht bloß doppelt so viele, weil beide Richtungen beitragen.",
+    "Bei sonst gleichen Bedingungen erfordert ein größeres Raster mehr Bilddaten. Wie groß die übertragene Datei tatsächlich ist, hängt außerdem von Bildrate, Farbdarstellung, Inhalt und Kompression ab. Eine Pixelzahl allein verrät dir deshalb noch keinen genauen Verbrauch deines Datenvolumens.",
+    "Auch der Nutzen hängt vom Anschauen ab. Ein kleiner Bildschirm aus größerem Abstand zeigt dir vielleicht kaum zusätzliche Details. Auf einem großen Display können sie auffallen. Die größte Zahl ist deshalb nicht in jeder Situation die beste praktische Wahl.",
+    "Frühe Spielkonsolen hatten dagegen enge Grenzen direkt in ihrer Bildhardware. Das Nintendo-System aus dem Lernpfad zeigte ein Raster von zweihundertsechsundfünfzig mal zweihundertvierzig Pixeln. Zusätzlich war die gleichzeitig nutzbare Farbauswahl stark begrenzt. Trotzdem entstanden sofort erkennbare Figuren.",
+    "Mütze, Umriss und auffällige Kontraste konnten mehr bewirken als viele feine Details. Entwickler mussten mit den verfügbaren Kästchen gestalten. Heute wählen manche Spiele einen pixeligen Stil bewusst, obwohl ihre Hardware auch andere Bilder darstellen könnte.",
+    "Vergleiche nun die alte Konsole mit deinem Video im Zug. Beide wirken grob. Aber fehlt in beiden Situationen dasselbe? Überlege, ob die Grenze am Bildschirm und Grafiksystem liegt oder an den gerade verfügbaren Daten für das Video.",
+    "Bei der alten Konsole begrenzte die Hardware die darstellbaren Details. Beim heutigen Streaming kann eine schwache Verbindung den Dienst zu weniger übertragenen Details bewegen. Das ähnliche Ergebnis hat verschiedene Ursachen. Genau das sollst du in der Vergleichsaufgabe erklären.",
+    "Zeichne selbst ein Herz auf kariertem Papier mit acht mal acht Kästchen. Jedes Kästchen ist entweder ausgemalt oder leer. Das sind vierundsechzig Pixel. Mit einem Bit pro Pixel sind dafür acht Bytes nötig, wenn du nur die reinen Bildwerte zählst.",
+    "Ein Dateiformat braucht zusätzlich Angaben darüber, wie diese Werte zu lesen sind. Deine kleine Rechnung ist also eine Modellrechnung für das Raster, nicht zwingend die vollständige Dateigröße. Diese Unterscheidung hilft dir auch bei großen Fotos.",
+    "Warum mögen Menschen trotzdem absichtlich grobe Spielebilder? Vielleicht zählen Stil, Wiedererkennung oder die eigene Fantasie mehr als Fotorealismus. Finde einen Vergleich aus Musik, Kleidung oder Bildern. Gute Gestaltung ist nicht einfach die größte Zahl auf einer Verpackung."
+  ]
+}

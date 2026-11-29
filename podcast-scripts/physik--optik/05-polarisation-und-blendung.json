@@ -1,0 +1,54 @@
+{
+  "pathFile": "05-polarisation-und-blendung.json",
+  "title": "Warum wird das Display durch die Brille dunkel?",
+  "thinkingAfter": [
+    7,
+    14,
+    21
+  ],
+  "coverage": {
+    "screens": [
+      "Warum verschwindet die Spiegelung?",
+      "Nicht jede Reflexion verschwindet",
+      "Warum wird der Bildschirm dunkel?",
+      "Dunkel, entspiegelt und geschützt sind verschieden"
+    ],
+    "cloze": [
+      "Feld",
+      "Polarisation",
+      "Polarisationsfilter",
+      "Reflexion",
+      "Kontrast",
+      "Polarisationsfilter",
+      "Tönung",
+      "UV-Schutz"
+    ],
+    "compare": "Dunklen Farbfilter und Polarisationsfilter beim Drehen vergleichen und die offene Frage nach UV-Schutz benennen.",
+    "reflect": "Eine Infokarte für einen Bildschirmplatz am Fenster über Umstellen und Filter gestalten."
+  },
+  "turns": [
+    "Warum kann eine polarisierende Sonnenbrille manche Spiegelungen auf Wasser verringern? Dazu schauen wir auf eine besondere Ordnung im Licht.",
+    "Neben Farbe und Helligkeit betrachten wir die Schwingungsrichtung des elektrischen Feldes. Damit ist kein seitliches Wackeln des ganzen Lichtstrahls gemeint.",
+    "Bei linear polarisiertem Licht bleibt diese Richtung fest. Unpolarisiertes Licht enthält dagegen wechselnde Schwingungsrichtungen.",
+    "Ein Polarisationsfilter lässt einen passenden Anteil durch und schwächt den quer dazu gerichteten Anteil ab.",
+    "Nach einem idealen Filter bleibt eine bevorzugte Richtung übrig. Ein zweiter Filter kann dieses Licht weiter abschwächen.",
+    "Stehen beide Filterrichtungen quer zueinander, wird die Kombination besonders dunkel. Dabei erzeugen die Filter keine neue Lichtfarbe.",
+    "Zeichne den Lichtweg und zwei Filterrichtungen mit verschiedenen Pfeilen. Welche Richtung ändert sich, wenn du einen Filter drehst?",
+    "Bei Reflexion an Wasser oder Glas kann Licht teilweise polarisiert werden. Wie stark, hängt unter anderem vom Einfallswinkel ab.",
+    "Eine passende Filterrichtung schwächt den störenden Reflex stärker als manche anderen Lichtanteile. Einzelheiten unter Wasser können so besser erkennbar werden.",
+    "Nicht jede Spiegelung verschwindet. Metallische Oberflächen verhalten sich anders als Wasser, und mehrere Reflexionen können zusammenkommen.",
+    "Auch die Umgebung wird dunkler. Weniger Licht kann dennoch mehr Einzelheiten zeigen, wenn der blendende Anteil stärker abgeschwächt wird.",
+    "Das betrifft den Kontrast: Wie gut hebt sich ein Detail von seiner Umgebung ab? Weniger Blendung und mehr Helligkeit sind also verschiedene Dinge.",
+    "Viele Flüssigkristallbildschirme, kurz LCDs, arbeiten mit Polarisationsfiltern. Flüssigkristalle beeinflussen zwischen ihnen den Polarisationszustand des Lichts.",
+    "Elektrische Signale steuern diese Wirkung und machen Bildpunkte heller oder dunkler. Farbe entsteht zusätzlich durch passende Farbfilter und Beleuchtung.",
+    "Durch eine gedrehte polarisierende Brille kann ein Display fast dunkel werden. Nicht jeder Bildschirm ist gleich aufgebaut; ausbleibende Verdunkelung widerlegt Polarisation nicht.",
+    "Für eine sichere Beobachtung genügen ein gewöhnlicher Bildschirm bei angenehmer Helligkeit und eine vorhandene polarisierende Brille.",
+    "Drehe nur die Brille, nicht deinen Blick in eine starke Lichtquelle. Vergleiche dieselbe Bildschirmstelle und halte die Bildanzeige gleich.",
+    "Welche zwei Bedingungen würdest du bei verschiedenen Filterstellungen konstant halten, damit ein wechselndes Bild das Ergebnis nicht verfälscht?",
+    "Eine dunkle Tönung beschreibt zunächst, wie viel sichtbares Licht durchkommt. Polarisation beschreibt dagegen die Auswahl nach Schwingungsrichtung.",
+    "UV-Schutz betrifft unsichtbare ultraviolette Strahlung. Eine Bildschirmbeobachtung oder eine dunkle Tönung beweist keinen zuverlässigen UV-Schutz.",
+    "Gewöhnliche Sonnenbrillen eignen sich niemals zum direkten Betrachten der Sonne. Bildschirm und Zeichnung bleiben hier die Beobachtungsmodelle.",
+    "Vergleiche einen dunklen Farbfilter mit einem Polarisationsfilter beim Drehen vor einem geeigneten Display. Welche Beobachtung unterscheidet sie, und welche Schutzfrage bleibt offen?",
+    "Entwirf eine Infokarte für einen Bildschirmplatz am Fenster. Wann könnte Umstellen helfen, wann ein Filter, und welche Eigenschaft prüfst du damit jeweils?"
+  ]
+}

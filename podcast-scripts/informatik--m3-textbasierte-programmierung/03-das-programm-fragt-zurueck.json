@@ -1,0 +1,52 @@
+{
+  "pathFile": "03-das-programm-fragt-zurueck.json",
+  "title": "Das Programm fragt zurück",
+  "thinkingAfter": [
+    8,
+    18
+  ],
+  "coverage": {
+    "screens": [
+      "Bis jetzt hat nur das Programm geredet",
+      "Der Satz, der die Hälfte aller Fehler erklärt",
+      "Warum eine Frage alles ändert",
+      "Programme, die zuhören"
+    ],
+    "cloze": [
+      "input",
+      "wartet",
+      "Variable",
+      "Text",
+      "int",
+      "float",
+      "TypeError",
+      "str",
+      "eingibt",
+      "denkt"
+    ],
+    "compare": "Schreib zwei Programme, die sich in genau einem Wort unterscheiden. Programm A: `zahl = input(\"Zahl: \")` und `print(zahl + zahl)`. Programm B: dasselbe mit `int(...)` um das `input`. Gib beide Male 3 ein und notiere die Ausgaben. Erkläre, warum dasselbe Pluszeichen zweimal etwas anderes bedeutet. Gib danach bei Programm B absichtlich dein Vorname ein statt einer Zahl, lies die Fehlermeldung und schreib die letzte Zeile davon ab - sie sagt dir genau, was schiefging.",
+    "reflect": "Ein Programm, das dich mit deinem Namen begrüßt, wirkt sofort persönlicher - dabei hat es nur einen Text in eine Kiste gelegt und wieder herausgeholt. Genau so funktionierten die ersten Chatprogramme der Welt; das berühmteste hieß ELIZA, war 1966 fertig und bestand fast nur aus solchen Zeilen. Menschen haben ihm trotzdem ihre Sorgen erzählt. Überlege, warum das so gut funktioniert - und ob es einen Unterschied macht, ob man weiß, wie es gemacht ist."
+  },
+  "turns": [
+    "Ein Fahrkartenautomat fragt nach deinem Ziel, bevor er etwas berechnet. Ein Programm kann genauso auf dich reagieren. Heute bleibt es nicht beim fertigen Text: Dein eigener Code stellt eine Frage.",
+    "Der Python-Befehl dafür heißt input. Das Programm zeigt eine Frage an und wartet auf eine Eingabe. Wenn du deine Antwort bestätigst, kann die Verarbeitung weitergehen.",
+    "Die Antwort speicherst du am besten gleich in einer Variable. Sonst hast du keinen passenden Namen, über den du sie anschließend bequem abrufen kannst. Frage, Antwort und Weiterverarbeitung gehören zusammen.",
+    "Im Notizbuch findest du ein fertiges Beispiel. Starte die Zelle, beantworte die Frage im Eingabefeld und bestätige mit Enter. In dieser Browserumgebung kopierst du zunächst genau die gezeigte Struktur.",
+    "Danach kann print die gespeicherte Antwort mit einer Begrüßung verbinden. Ein persönlicher Satz entsteht hier durch das Zusammensetzen von Texten. Dahinter muss noch kein verstehender Gesprächspartner stecken.",
+    "Die wichtigste Überraschung: input liefert Text zurück. Auch wenn du nur Ziffern eintippst. Die eingegebene Zwölf ist zunächst eine Zeichenfolge und nicht automatisch eine Zahl zum Weiterrechnen.",
+    "Deshalb musst du bei Rechenaufgaben umwandeln. int macht aus einem passenden Text eine ganze Zahl. float ist für passende Dezimalzahlen gedacht, im Code mit einem Punkt geschrieben.",
+    "Wenn du die Drei eingibst und sie mit sich selbst addieren lässt: Erwartest du sechs oder dreiunddreißig? Welche Information brauchst du über den gespeicherten Wert, um das sicher zu sagen?",
+    "Ist die Antwort noch Text, hängt das Plus zwei Dreien aneinander. Es entsteht dreiunddreißig als Text. Wurde sie vorher in eine ganze Zahl umgewandelt, ergibt die Rechnung sechs.",
+    "Ein TypeError kann entstehen, wenn du Text und Zahl auf unpassende Weise zusammenrechnen willst. Das ist eine Typfrage: Welche Arten von Werten passen zu dieser Operation?",
+    "Wenn du stattdessen deinen Vornamen mit int umwandeln willst, erscheint normalerweise ein ValueError. Die Umwandlung kennt zwar die Textart, findet darin aber keine gültig geschriebene ganze Zahl.",
+    "Lies bei deinem Versuch die letzte Zeile der Fehlermeldung. Sie benennt oft die Fehlerart. Du musst nicht sofort jede englische Zeile verstehen, um den entscheidenden Hinweis zu entdecken.",
+    "Auch die Gegenrichtung ist nützlich: str macht aus einer Zahl Text. Das hilft, wenn du ein Rechenergebnis mit einem Satz verbinden möchtest. Umwandeln ist also eine bewusste Entscheidung.",
+    "In der Vergleichsaufgabe baust du die beiden Varianten nebeneinander. Gleiche Eingabe, einmal Text und einmal Zahl. Notiere die verschiedenen Ausgaben und erkläre die Ursache statt nur das Ergebnis abzuschreiben.",
+    "Sobald Menschen antworten dürfen, musst du mit Überraschungen rechnen. Eine leere Eingabe, ein Tippfehler oder ein Wort statt einer Zahl sind keine exotischen Fälle. Sie gehören zu echten Programmen.",
+    "Ein freundliches Programm erklärt deshalb, was erwartet wird. Etwa: Gib eine ganze Zahl ein. Mit späteren Bedingungen und Fehlerbehandlung kannst du unerwartete Eingaben sinnvoll abfangen.",
+    "Für ein kleines eigenes Gespräch reichen erst einmal Fragen nach einem erfundenen Namen und einem Lieblingsessen. Persönliche Geheimnisse musst du zum Üben nicht in einen Chat oder ein Programm eingeben.",
+    "Warum wirkt ein Programm persönlicher, sobald es deinen Namen benutzt? Überlege, ob dieser Eindruck schon etwas darüber verrät, was das Programm wirklich versteht oder wie es mit deinen Angaben umgeht.",
+    "Der frühe Chatbot ELIZA arbeitete mit Sprachmustern und Umformungen. Menschen konnten trotzdem das Gefühl eines Gesprächs entwickeln. Persönliche Wirkung und tatsächliches Verständnis sind also verschiedene Fragen.",
+    "Mit input wird dein Programm ansprechbar. Deine neue Aufgabe ist nicht nur, eine Antwort entgegenzunehmen, sondern ihren Typ und mögliche Überraschungen mitzudenken. Damit wird aus einer Vorführung langsam ein benutzbares Werkzeug."
+  ]
+}

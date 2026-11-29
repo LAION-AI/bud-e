@@ -1,0 +1,286 @@
+{
+  "key": "b1-g02-wie-wachsen-deine-zellen-ohne-die-anleitung-zu-verlieren",
+  "title": {
+    "de": "Wie wachsen deine Zellen, ohne die Anleitung zu verlieren?",
+    "en": "How do growing cells keep their instructions?"
+  },
+  "summary": {
+    "de": "Eine kleine Schramme heilt, weil neue Zellen entstehen. Wie bekommen sie die Information, die sie zum Arbeiten brauchen?",
+    "en": "A small scratch heals as new cells form. How do they receive the information they need to work?"
+  },
+  "icon": "🧬",
+  "accent": "indigo",
+  "minutes": 20,
+  "screens": [
+    {
+      "key": "entdecken-1",
+      "title": {
+        "de": "Woher kommen neue Hautzellen?",
+        "en": "Where do new skin cells come from?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Eine kleine Schramme heilt, weil neue Zellen entstehen. Wie bekommen sie die Information, die sie zum Arbeiten brauchen? Zellteilung vermehrt Zellen. Vor einer normalen Teilung muss die Erbinformation passend vorbereitet werden. Der Zellzyklus umfasst Wachstum, DNA-Verdopplung und Teilung. Die Zeichnung eines Kreises ordnet Vorgänge; sie bedeutet nicht, dass jede Zelle ununterbrochen gleich schnell weiterteilt.",
+            "en": "A small scratch heals as new cells form. How do they receive the information they need to work? Cell division produces more cells. The cell cycle includes growth, DNA duplication and division. A circular diagram organises events; it does not mean every cell divides continuously at one rate."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Warum gehören Wachstum, Kopieren und Teilen zu einem gemeinsamen Ablauf? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "Why do growth, copying and division belong to one process? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-2",
+      "title": {
+        "de": "Warum wird zuerst kopiert?",
+        "en": "Why is copying needed first?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Chromosomen sind geordnete DNA-Pakete mit Erbinformation. Vor der Teilung wird ihre DNA kopiert. Ein verdoppeltes Chromosom besteht dann aus zwei zunächst verbundenen Kopien, den Schwesterchromatiden. Die Zelle hat damit mehr DNA, aber zählt die verbundenen Kopien zunächst noch als ein Chromosom. Erst bei der späteren Trennung werden sie einzeln verteilt. So bekommen beide Tochterzellen die benötigte Information.",
+            "en": "Chromosomes are organised DNA packages carrying genetic information. Before division their DNA is copied. A replicated chromosome then contains two initially joined copies, called sister chromatids. The cell has more DNA, but initially counts the joined copies as one chromosome. They are later separated and distributed so both daughter cells receive the required information."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Eine kopierte Buchseite ist nicht automatisch ein neues Buch. Wie hilft der Vergleich bei Chromatid und Chromosom? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "A copied page is not automatically a new book. How can this help distinguish chromatid and chromosome? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-3",
+      "title": {
+        "de": "Was geschieht bei der Mitose?",
+        "en": "What happens during mitosis?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Bei der Mitose werden die vorbereiteten Chromosomen geordnet verteilt. Anschließend kann die eigentliche Zellteilung zwei Zellen trennen. Das vereinfachte Modell zeigt Zuordnung und Verteilung. Es ist kein Foto und muss nicht jeden molekularen Arbeitsschritt enthalten, um den Grundgedanken verständlich zu machen.",
+            "en": "Mitosis distributes prepared chromosomes in an organised way. Cell separation can follow. A simplified model shows allocation, not every molecular step or an actual photograph."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Warum wäre zufälliges Verteilen der Chromosomen für die Tochterzellen problematisch? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "Why would randomly distributing chromosomes be a problem for daughter cells? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-4",
+      "title": {
+        "de": "Warum braucht Wachstum Kontrolle?",
+        "en": "Why does growth need control?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Ein Organismus benötigt nicht überall jederzeit neue Zellen. Signale und Kontrollmechanismen beeinflussen den Ablauf. Unkontrolliertes Wachstum kann problematisch werden, ist aber nicht mit jedem sichtbaren Zellhaufen gleichzusetzen. Erkläre erst den normalen Zusammenhang, bevor du komplizierte Krankheitsmodelle beurteilst.",
+            "en": "An organism does not need new cells everywhere continuously. Signals and checkpoints regulate division. Uncontrolled growth can be problematic, but not every cell cluster means disease."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Warum braucht eine heilende Schramme Zellteilung, aber kein unbegrenztes Weiterwachsen? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "Why does a healing scratch need cell division but not endless growth? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "zusammenhaenge",
+      "title": {
+        "de": "Was kannst du jetzt erklären?",
+        "en": "What can you explain now?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Zurück zur Einstiegsfrage: „Wie wachsen deine Zellen, ohne die Anleitung zu verlieren?“ Die Merktabelle verbindet die vier Erklärungen. Wähle zwei davon und zeige, wie sie dir beim Beantworten helfen.",
+            "en": "Return to the opening question: “How do growing cells keep their instructions?” The memory table connects four explanations. Choose two and show how they help you answer it."
+          }
+        },
+        {
+          "kind": "table",
+          "caption": {
+            "de": "Vier Zusammenhänge zum Merken",
+            "en": "Four connections to remember"
+          },
+          "head": [
+            {
+              "de": "Deine Frage",
+              "en": "Your question"
+            },
+            {
+              "de": "Die wichtige Idee",
+              "en": "The important idea"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "de": "Woher kommen neue Hautzellen?",
+                "en": "Where do new skin cells come from?"
+              },
+              {
+                "de": "Zellteilung vermehrt Zellen.",
+                "en": "Cell division produces more cells."
+              }
+            ],
+            [
+              {
+                "de": "Warum wird zuerst kopiert?",
+                "en": "Why is copying needed first?"
+              },
+              {
+                "de": "Bei der Verdopplung entsteht zusätzliches DNA-Material.",
+                "en": "Duplication produces additional DNA for daughter cells."
+              }
+            ],
+            [
+              {
+                "de": "Was geschieht bei der Mitose?",
+                "en": "What happens during mitosis?"
+              },
+              {
+                "de": "Bei der Mitose werden die vorbereiteten Chromosomen geordnet verteilt.",
+                "en": "Mitosis distributes prepared chromosomes in an organised way."
+              }
+            ],
+            [
+              {
+                "de": "Warum braucht Wachstum Kontrolle?",
+                "en": "Why does growth need control?"
+              },
+              {
+                "de": "Ein Organismus benötigt nicht überall jederzeit neue Zellen.",
+                "en": "An organism does not need new cells everywhere continuously."
+              }
+            ]
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "🧩",
+          "title": {
+            "de": "Dein nächster Schritt",
+            "en": "Your next step"
+          },
+          "text": {
+            "de": "Beantworte die Einstiegsfrage mit zwei passenden Fachbegriffen. Ergänze ein eigenes Beispiel oder eine Frage, die noch offen ist. Danach kommen die drei Abschlussaufgaben.",
+            "en": "Answer the opening question using two relevant terms. Add your own example or an unresolved question. The three final activities follow next."
+          }
+        },
+        {
+          "kind": "sources",
+          "items": [
+            {
+              "label": {
+                "de": "Hamburg: Biologie, Gymnasium",
+                "en": "Hamburg: biology curriculum"
+              },
+              "url": "https://dokumente.hamburg.de/resource/blob/798502/841e2c216f485a6f79d3e6705a65294d/biologie-data.pdf#page=23"
+            },
+            {
+              "label": {
+                "de": "Hamburg: Biologie, Stadtteilschule",
+                "en": "Hamburg: comprehensive school biology"
+              },
+              "url": "https://dokumente.hamburg.de/resource/blob/798368/4a4ae47a31b14fb40d06d07b4ebfe405/biologie-data.pdf#page=26"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "kind": "cloze",
+      "title": {
+        "de": "1. Lückentext",
+        "en": "1. Fill in the blanks"
+      },
+      "intro": {
+        "de": "Ergänze die acht Lücken mit passenden Begriffen aus den Erklärungen. Du darfst zurückblättern.",
+        "en": "Complete the eight gaps using terms from the explanations. You may look back."
+      },
+      "text": {
+        "de": "Zur Erinnerung: ___ vermehrt Zellen. Der ___ umfasst ___, DNA-___ und Teilung. Zwei ___ sind zunächst zusammengehörige Kopien eines verdoppelten Chromosoms, nicht automatisch zwei verschiedene Erbanlagen. Bei der ___ werden die vorbereiteten Chromosomen geordnet verteilt. Anschließend kann die eigentliche Zellteilung zwei Zellen trennen. Das vereinfachte Modell zeigt Zuordnung und ___. Signale und ___ beeinflussen den Ablauf.",
+        "en": "Remember: ___ produces more cells. The ___ includes ___, DNA ___ and division. ___ are copies of one duplicated chromosome, not automatically different genetic variants. ___ distributes prepared chromosomes in an organised way. A simplified model shows ___, not every molecular step or an actual photograph. Signals and ___ regulate division."
+      }
+    },
+    {
+      "kind": "compare",
+      "title": {
+        "de": "2. Erklären und vergleichen",
+        "en": "2. Explain and compare"
+      },
+      "intro": {
+        "de": "Erkläre den Zusammenhang in drei bis fünf Sätzen. Nutze passende Begriffe und begründe deine Antwort.",
+        "en": "Explain the connection in three to five sentences. Use relevant terms and justify your answer."
+      },
+      "text": {
+        "de": "Erkläre, warum das Kopieren vor der Teilung nötig ist.",
+        "en": "Explain why copying genetic information is needed before division."
+      }
+    },
+    {
+      "kind": "reflect",
+      "title": {
+        "de": "3. Deine Idee für den Alltag",
+        "en": "3. Your idea for everyday life"
+      },
+      "intro": {
+        "de": "Entwickle eine eigene Idee und begründe sie. Mehrere Antworten sind möglich; entscheidend ist deine nachvollziehbare Erklärung.",
+        "en": "Develop and justify your own idea. Several answers are possible; what matters is your reasoning."
+      },
+      "text": {
+        "de": "Ein fehlerhaftes Erklärbild zeigt eine Teilung ohne vorheriges Kopieren und mit zufälliger DNA-Verteilung. Entwirf drei bessere Bilder mit kurzen Beschriftungen.",
+        "en": "A faulty diagram shows division without copying and with random DNA distribution. Design three improved pictures with short captions."
+      }
+    }
+  ]
+}

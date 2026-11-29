@@ -1,0 +1,35 @@
+{
+  "pathFile": "04-b1-n-04.json",
+  "title": "Warum bleibt dein Blutzucker nicht einfach immer gleich?",
+  "coverage": {
+    "screens": ["Wie kommen Botschaften zu entfernten Zellen?", "Warum braucht der Körper Regelung?", "Wie hilft das Blutzuckermodell?", "Ist mehr Hormon immer besser?", "Was kannst du jetzt erklären?"],
+    "cloze": ["Hormone", "Zielzellen", "Regelkreis", "Rückkopplung", "Insulin", "Glucagon", "Konzentration", "Heizung"],
+    "compare": "Erklären, wie gegensinnige Wirkungen gemeinsam zur Stabilisierung beitragen können.",
+    "reflect": "Die Behauptung prüfen, von einem hilfreichen Hormon sei möglichst viel immer besser."
+  },
+  "thinkingAfter": [6, 13, 20],
+  "turns": [
+    "Nach dem Essen und zwischen Mahlzeiten verändert sich die Menge an Zucker im Blut. Warum bleibt sie nicht einfach immer genau gleich?",
+    "Der Körper verbindet viele Vorgänge miteinander. Wir schauen uns ein vereinfachtes Modell an, nicht die Diagnose einer einzelnen Person.",
+    "Hormone sind Botenstoffe. Sie können zu entfernten Zellen gelangen und dort an passenden Bindungsstellen wirken.",
+    "Zielzellen besitzen solche passenden Bindungsstellen. Ein Hormon wirkt deshalb nicht einfach auf jede Zelle in derselben Weise.",
+    "Eine Nachricht als Vergleich kann helfen. Zellen lesen aber keine Wörter und verstehen auch keine Absichten wie Menschen.",
+    "Was müsste eine Zelle im Modell besitzen, damit die Botschaft eines bestimmten Hormons überhaupt ankommen kann?",
+    "Nach einer Mahlzeit können sich Stoffmengen im Blut verändern. Wie kann ein Körper auf solche Schwankungen reagieren?",
+    "Ein Regelkreis verbindet Erfassung, Reaktion und Rückmeldung. Dabei beeinflusst ein Ergebnis die weitere Steuerung: Das heißt Rückkopplung.",
+    "Eine Regelung kann Schwankungen begrenzen, ohne einen Wert für immer vollkommen unveränderlich zu halten.",
+    "Denk an eine Heizung, die bei erreichter Temperatur herunterregelt. Welche Information dient dort als Rückmeldung?",
+    "Der Vergleich ist nur ein Modell. Der Körper besitzt viele miteinander verbundene Regelungen und keine einzige einfache Stellschraube.",
+    "Nun zum Blutzucker: Glucose ist ein Zucker. Zwei Hormone haben im vereinfachten Modell unterschiedliche, gegensinnige Wirkungen.",
+    "Insulin unterstützt unter anderem die Aufnahme und Speicherung von Glucose. Glucagon fördert unter geeigneten Bedingungen ihre Bereitstellung.",
+    "Diese Wirkungen helfen gemeinsam bei der Blutzuckerregulation. Welche Aufgabe würdest du im Modell jedem der beiden Hormone zuordnen?",
+    "Die Erklärung beschreibt Zusammenhänge, aber keine individuelle Erkrankung und keine richtige Medikamentendosis. Dafür ist fachkundige persönliche Beratung nötig.",
+    "Wir brauchen für diese Aufgabe weder eigene Messwerte noch eine persönliche Krankengeschichte. Eine Skizze mit erfundenen Pfeilen genügt.",
+    "Ist von einem hilfreichen Hormon automatisch möglichst viel besser? Was würdest du zu dieser Behauptung sagen?",
+    "Nicht unbedingt. Bedarf, Konzentration und die Reaktion des Systems sind entscheidend. Besonders viel bedeutet nicht automatisch besonders gesund.",
+    "Vergleiche die Heizung mit dem Regelkreis im Körper. Wo hilft die Analogie, und wo vereinfacht sie die Zusammenhänge?",
+    "Für den Lückentext helfen Hormone, Zielzellen, Regelkreis, Rückkopplung, Insulin, Glucagon, Konzentration und Heizung.",
+    "Erkläre mit eigenen Worten, wie unterschiedliche Wirkungen gemeinsam zur Stabilisierung beitragen können, ohne Schwankungen vollständig auszuschließen.",
+    "Korrigiere zum Schluss die Aussage mehr Hormon ist immer besser. Begründe deine Antwort mit dem Bedarf und den Grenzen des Modells."
+  ]
+}

@@ -11,6 +11,13 @@
   "icon": "🚦",
   "accent": "indigo",
   "minutes": 21,
+  "podcast": {
+    "src": "/learning-audio/lernweg-eba79755-wenn-dann-sonst-py-de-qb3d0fb86ae.mp3",
+    "language": "de",
+    "filename": "wenn-dann-sonst-py.mp3",
+    "transcript": "/learning-audio/lernweg-eba79755-wenn-dann-sonst-py-de-qb3d0fb86ae.txt",
+    "durationSeconds": 235.008
+  },
   "screens": [
     {
       "key": "die-gabelung",

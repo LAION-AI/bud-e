@@ -11,6 +11,13 @@
   "icon": "🔎",
   "accent": "sky",
   "minutes": 12,
+  "podcast": {
+    "src": "/learning-audio/lernweg-aa1f8721-nwt-fair-forschen-de-q44a595ed78.mp3",
+    "language": "de",
+    "filename": "nwt-fair-forschen.mp3",
+    "transcript": "/learning-audio/lernweg-aa1f8721-nwt-fair-forschen-de-q44a595ed78.txt",
+    "durationSeconds": 197.208
+  },
   "screens": [
     {
       "key": "entdecken-1",

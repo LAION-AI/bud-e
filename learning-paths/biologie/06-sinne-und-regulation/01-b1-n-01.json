@@ -1,0 +1,286 @@
+{
+  "key": "b1-n01-sieht-dein-gehirn-wirklich-alles-was-dein-auge-sieht",
+  "title": {
+    "de": "Sieht dein Gehirn wirklich alles, was dein Auge sieht?",
+    "en": "Does your brain notice everything your eyes receive?"
+  },
+  "summary": {
+    "de": "Warum übersiehst du manchmal etwas, das direkt vor dir liegt? Dein Gehirn wählt aus und deutet – beim Scrollen genauso wie im Klassenraum.",
+    "en": "Why do you sometimes miss something right in front of you? Your brain selects and interprets, on your phone and in class."
+  },
+  "icon": "👁️",
+  "accent": "violet",
+  "minutes": 20,
+  "screens": [
+    {
+      "key": "entdecken-1",
+      "title": {
+        "de": "Warum kann ein Bild zwei Bedeutungen haben?",
+        "en": "Why can one picture have two meanings?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Warum übersiehst du manchmal etwas, das direkt vor dir liegt? Dein Gehirn wählt aus und deutet – beim Scrollen genauso wie im Klassenraum. Wahrnehmung ist nicht einfach ein Foto im Kopf. Dein Gehirn verarbeitet Informationen und deutet sie mit Erfahrung und Aufmerksamkeit. Ein mehrdeutiges Bild kann deshalb unterschiedlich erscheinen. Das bedeutet nicht, dass eine Person absichtlich falsch sieht.",
+            "en": "Why do you sometimes miss something right in front of you? Your brain selects and interprets, on your phone and in class. Perception is not a photograph in your head. Your brain interprets information using experience and attention. An ambiguous image can therefore appear different without anyone deliberately seeing wrongly."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Zwei Menschen deuten dasselbe Bild unterschiedlich. Warum muss deshalb niemand lügen? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "Two people interpret the same picture differently. Why does that not mean anyone is lying? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-2",
+      "title": {
+        "de": "Was ist ein Reiz?",
+        "en": "What is a stimulus?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Ein Reiz ist ein Einfluss, auf den Sinneszellen reagieren können. Licht, Schall oder Druck sind unterschiedliche Reizarten. Ein Sinnesorgan ist für bestimmte Einflüsse eingerichtet. Das Auge registriert nicht automatisch dieselben Informationen wie die Haut, auch wenn beide dasselbe Objekt betreffen.",
+            "en": "A stimulus is an influence detected by sensory cells. Light, sound and pressure are different types. A sense organ detects particular influences; eyes and skin do not register identical information."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Du fasst eine kalte Wasserflasche an und siehst sie gleichzeitig. Welche zwei Reizarten spielen mit? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "You touch a cold water bottle while looking at it. Which two kinds of stimulus are involved? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-3",
+      "title": {
+        "de": "Wie wird daraus eine Reaktion?",
+        "en": "How does this lead to a response?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Rezeptoren nehmen geeignete Reize auf. Nervensignale leiten Informationen weiter; die Verarbeitung kann eine Reaktion auslösen. Aufnahme, Weiterleitung und Deutung sind verschiedene Schritte. Eine Zeichnung mit Pfeilen macht diesen Weg sichtbar, darf aber nicht so tun, als liefen alle Wahrnehmungen exakt gleich ab.",
+            "en": "Receptors detect suitable stimuli. Nerve signals carry information, which can produce a response. Detection, transmission and interpretation are distinct. A diagram simplifies processes that are not identical for every sense."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Ordne beim Lesen einer Nachricht: Lichtreiz, Verarbeitung im Gehirn, Nervensignal, Reaktion. Ein Satz oder eine kleine Skizze reicht.",
+            "en": "Put these in order when reading a message: light stimulus, brain processing, nerve signal, reaction. One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-4",
+      "title": {
+        "de": "Warum ist Aufmerksamkeit wichtig?",
+        "en": "Why does attention matter?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Aufmerksamkeit beeinflusst, welche Informationen besonders verarbeitet werden. In einer vollen Umgebung kann dir ein Detail entgehen, obwohl es sichtbar war. Ein Wahrnehmungsmodell erklärt solche Grenzen, nicht den Wert einer Person. Unterschiedliche Sinnesleistungen sind kein Anlass für Beschämung.",
+            "en": "Attention affects which information is processed. A visible detail can be missed in a busy scene. Models explain limits, not a person’s value. Sensory differences are no reason for humiliation."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Du suchst im vollen Klassenraum deinen Rucksack. Warum könntest du dabei ein anderes sichtbares Detail übersehen? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "You search a crowded classroom for your bag. Why might you miss another visible detail? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "zusammenhaenge",
+      "title": {
+        "de": "Was kannst du jetzt erklären?",
+        "en": "What can you explain now?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Zurück zur Einstiegsfrage: „Sieht dein Gehirn wirklich alles, was dein Auge sieht?“ Die Merktabelle verbindet die vier Erklärungen. Wähle zwei davon und zeige, wie sie dir beim Beantworten helfen.",
+            "en": "Return to the opening question: “Does your brain notice everything your eyes receive?” The memory table connects four explanations. Choose two and show how they help you answer it."
+          }
+        },
+        {
+          "kind": "table",
+          "caption": {
+            "de": "Vier Zusammenhänge zum Merken",
+            "en": "Four connections to remember"
+          },
+          "head": [
+            {
+              "de": "Deine Frage",
+              "en": "Your question"
+            },
+            {
+              "de": "Die wichtige Idee",
+              "en": "The important idea"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "de": "Warum kann ein Bild zwei Bedeutungen haben?",
+                "en": "Why can one picture have two meanings?"
+              },
+              {
+                "de": "Wahrnehmung ist nicht einfach ein Foto im Kopf.",
+                "en": "Perception is not a photograph in your head."
+              }
+            ],
+            [
+              {
+                "de": "Was ist ein Reiz?",
+                "en": "What is a stimulus?"
+              },
+              {
+                "de": "Ein Reiz ist ein Einfluss, auf den Sinneszellen reagieren können.",
+                "en": "A stimulus is an influence detected by sensory cells."
+              }
+            ],
+            [
+              {
+                "de": "Wie wird daraus eine Reaktion?",
+                "en": "How does this lead to a response?"
+              },
+              {
+                "de": "Rezeptoren nehmen geeignete Reize auf.",
+                "en": "Receptors detect suitable stimuli."
+              }
+            ],
+            [
+              {
+                "de": "Warum ist Aufmerksamkeit wichtig?",
+                "en": "Why does attention matter?"
+              },
+              {
+                "de": "Aufmerksamkeit beeinflusst, welche Informationen besonders verarbeitet werden.",
+                "en": "Attention affects which information is processed."
+              }
+            ]
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "🧩",
+          "title": {
+            "de": "Dein nächster Schritt",
+            "en": "Your next step"
+          },
+          "text": {
+            "de": "Beantworte die Einstiegsfrage mit zwei passenden Fachbegriffen. Ergänze ein eigenes Beispiel oder eine Frage, die noch offen ist. Danach kommen die drei Abschlussaufgaben.",
+            "en": "Answer the opening question using two relevant terms. Add your own example or an unresolved question. The three final activities follow next."
+          }
+        },
+        {
+          "kind": "sources",
+          "items": [
+            {
+              "label": {
+                "de": "Hamburg: Biologie, Gymnasium",
+                "en": "Hamburg: biology curriculum"
+              },
+              "url": "https://dokumente.hamburg.de/resource/blob/798502/841e2c216f485a6f79d3e6705a65294d/biologie-data.pdf#page=23"
+            },
+            {
+              "label": {
+                "de": "Hamburg: Biologie, Stadtteilschule",
+                "en": "Hamburg: comprehensive school biology"
+              },
+              "url": "https://dokumente.hamburg.de/resource/blob/798368/4a4ae47a31b14fb40d06d07b4ebfe405/biologie-data.pdf#page=26"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "kind": "cloze",
+      "title": {
+        "de": "1. Lückentext",
+        "en": "1. Fill in the blanks"
+      },
+      "intro": {
+        "de": "Ergänze die acht Lücken mit passenden Begriffen aus den Erklärungen. Du darfst zurückblättern.",
+        "en": "Complete the eight gaps using terms from the explanations. You may look back."
+      },
+      "text": {
+        "de": "Zur Erinnerung: ___ ist nicht einfach ein Foto im Kopf. Dein ___ verarbeitet ___ und deutet sie mit Erfahrung und ___. Ein ___ ist ein Einfluss, auf den Sinneszellen reagieren können. Ein ___ ist für bestimmte Einflüsse eingerichtet. ___ nehmen geeignete Reize auf. Nervensignale leiten Informationen weiter; die Verarbeitung kann eine ___ auslösen.",
+        "en": "Remember: ___ is not a photograph in your head. Your ___ interprets ___ using experience and ___. A ___ is an influence detected by sensory cells. A ___ detects particular influences; eyes and skin do not register identical information. ___ detect suitable stimuli. Nerve signals carry information, which can produce a ___."
+      }
+    },
+    {
+      "kind": "compare",
+      "title": {
+        "de": "2. Erklären und vergleichen",
+        "en": "2. Explain and compare"
+      },
+      "intro": {
+        "de": "Erkläre den Zusammenhang in drei bis fünf Sätzen. Nutze passende Begriffe und begründe deine Antwort.",
+        "en": "Explain the connection in three to five sentences. Use relevant terms and justify your answer."
+      },
+      "text": {
+        "de": "Unterscheide Reiz und Wahrnehmung an einem neuen Beispiel.",
+        "en": "Distinguish a physical stimulus from its perception using a new example."
+      }
+    },
+    {
+      "kind": "reflect",
+      "title": {
+        "de": "3. Deine Idee für den Alltag",
+        "en": "3. Your idea for everyday life"
+      },
+      "intro": {
+        "de": "Entwickle eine eigene Idee und begründe sie. Mehrere Antworten sind möglich; entscheidend ist deine nachvollziehbare Erklärung.",
+        "en": "Develop and justify your own idea. Several answers are possible; what matters is your reasoning."
+      },
+      "text": {
+        "de": "Du konzentrierst dich auf einen Ball und übersiehst dabei eine andere Bewegung. Entwirf eine kurze Erklärung mit Aufmerksamkeit und Verarbeitung. Warum ist das noch keine Diagnose einer Sehschwäche?",
+        "en": "You focus on a ball and miss another movement. Explain this using attention and processing. Why is this not a diagnosis of a visual impairment?"
+      }
+    }
+  ]
+}

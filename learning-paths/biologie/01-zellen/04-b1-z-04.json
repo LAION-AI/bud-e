@@ -1,0 +1,286 @@
+{
+  "key": "b1-z04-wie-arbeitet-die-kleine-stadt-in-deiner-zelle",
+  "title": {
+    "de": "Wie arbeitet die kleine Stadt in deiner Zelle?",
+    "en": "How does the tiny city inside your cell work?"
+  },
+  "summary": {
+    "de": "Auch eine Zelle muss herstellen, sortieren und transportieren – verfolge die Reise eines Proteins durch ihre Arbeitsbereiche.",
+    "en": "Cells manufacture, sort and transport: follow a protein through their working spaces."
+  },
+  "icon": "🔬",
+  "accent": "emerald",
+  "minutes": 20,
+  "screens": [
+    {
+      "key": "entdecken-1",
+      "title": {
+        "de": "Warum braucht eine Zelle getrennte Räume?",
+        "en": "Why does a cell need separate spaces?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Auch eine Zelle muss herstellen, sortieren und transportieren – verfolge die Reise eines Proteins durch ihre Arbeitsbereiche. In deiner Zelle laufen gleichzeitig viele Reaktionen ab. Kompartimente sind abgegrenzte Räume mit eigenen Bedingungen. Membranen trennen solche Bereiche. Dadurch können verschiedene Prozesse nebeneinander arbeiten, ohne sich ständig zu stören. Das ist keine bewusst geplante Fabrik, sondern eine gewachsene biologische Organisation.",
+            "en": "Cells manufacture, sort and transport: follow a protein through their working spaces. Many reactions occur simultaneously inside a cell. Compartments are bounded spaces with particular conditions. Membranes separate them, allowing different processes to coexist. This organisation was not consciously designed like a factory."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Warum könnten zwei unterschiedliche Reaktionen von getrennten Arbeitsräumen in derselben Zelle profitieren? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "Why might two different reactions benefit from separate spaces in one cell? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-2",
+      "title": {
+        "de": "Was unterscheidet die beiden großen Zelltypen?",
+        "en": "How do the two major cell types differ?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Zellen mit einem Zellkern heißen Eukaryoten; Tiere, Pflanzen und Pilze gehören dazu. Der Kern grenzt Erbinformation ab. Prokaryoten, zum Beispiel Bakterien, besitzen keinen solchen Kern. Beide haben aber eine Zellmembran, DNA als Träger der Erbinformation und Ribosomen als Werkstätten für Proteine. Einfacher gegliedert bedeutet also nicht „kann nichts“: Bakterien erfüllen mit ihrer Ausstattung viele Aufgaben.",
+            "en": "Cells with a nucleus are called eukaryotes; animals, plants and fungi belong here. The nucleus encloses genetic information. Prokaryotes, such as bacteria, have no such nucleus. Both still have a cell membrane, DNA carrying genetic information and ribosomes as protein workshops. Simpler organisation does not mean incapable: bacteria perform many tasks with their equipment."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Vergleiche eine Bakterienzelle mit einer Pflanzenzelle: Was unterscheidet ihre räumliche Gliederung? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "Compare how space is organised inside a bacterium and a plant cell. One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-3",
+      "title": {
+        "de": "Wie gelangt ein Protein nach draußen?",
+        "en": "How does a protein leave a cell?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Ribosomen verknüpfen Aminosäuren, die Bausteine von Proteinen. Viele Proteine für den Export gelangen dabei in das endoplasmatische Retikulum, kurz ER: ein verzweigtes Membransystem. Vesikel sind kleine Membranbläschen. Sie bringen Proteine zum Golgi-Apparat, der sie verändert und sortiert. Weitere Vesikel können ihren Inhalt an der Zellmembran nach außen abgeben. Andere Proteine bleiben innerhalb der Zelle und nehmen andere Wege.",
+            "en": "Ribosomes join amino acids, the building blocks of proteins. Many proteins for export enter the endoplasmic reticulum, or ER, a branching membrane system. Vesicles are small membrane-bound packets carrying proteins to the Golgi apparatus for modification and sorting. Further vesicles release contents at the cell membrane. Other proteins remain inside and follow different routes."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Zeichne die Proteinreise mit vier beschrifteten Stationen und Transportpfeilen. Ein Satz oder eine kleine Skizze reicht.",
+            "en": "Draw the protein journey with four labelled stations and transport arrows. One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-4",
+      "title": {
+        "de": "Warum ist die Zellstadt nur ein Vergleich?",
+        "en": "Why is the cell-city idea only an analogy?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Mitochondrien und Chloroplasten besitzen gefaltete beziehungsweise gestapelte Membransysteme. Große Oberflächen helfen bei bestimmten Energieumwandlungen. Im Stadtvergleich wären das besondere Arbeitsbereiche, aber Organellen denken und entscheiden nicht. Ein Modell hilft, Beziehungen zu erkennen; seine Grenzen gehören zur Erklärung dazu.",
+            "en": "Mitochondria and chloroplasts contain organised internal membranes. Their large surface areas support energy conversion. A city analogy can show cooperation, but organelles do not think or make decisions. Explain both the model’s usefulness and its limits."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Wo hilft dir der Stadtvergleich, und wo könnte er einen falschen Eindruck erzeugen? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "Where does the city analogy help, and where could it mislead? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "zusammenhaenge",
+      "title": {
+        "de": "Was kannst du jetzt erklären?",
+        "en": "What can you explain now?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Zurück zur Einstiegsfrage: „Wie arbeitet die kleine Stadt in deiner Zelle?“ Die Merktabelle verbindet die vier Erklärungen. Wähle zwei davon und zeige, wie sie dir beim Beantworten helfen.",
+            "en": "Return to the opening question: “How does the tiny city inside your cell work?” The memory table connects four explanations. Choose two and show how they help you answer it."
+          }
+        },
+        {
+          "kind": "table",
+          "caption": {
+            "de": "Vier Zusammenhänge zum Merken",
+            "en": "Four connections to remember"
+          },
+          "head": [
+            {
+              "de": "Deine Frage",
+              "en": "Your question"
+            },
+            {
+              "de": "Die wichtige Idee",
+              "en": "The important idea"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "de": "Warum braucht eine Zelle getrennte Räume?",
+                "en": "Why does a cell need separate spaces?"
+              },
+              {
+                "de": "Abgegrenzte Zellbereiche ermöglichen verschiedene Aufgaben gleichzeitig.",
+                "en": "Separate cell compartments enable different tasks to happen at the same time."
+              }
+            ],
+            [
+              {
+                "de": "Was unterscheidet die beiden großen Zelltypen?",
+                "en": "How do the two major cell types differ?"
+              },
+              {
+                "de": "Eukaryoten besitzen einen Zellkern und weitere membranumgrenzte Bereiche; Tiere, Pflanzen und Pilze gehören dazu.",
+                "en": "Eukaryotes have a nucleus and other membrane-bounded spaces; animals, plants and fungi belong here."
+              }
+            ],
+            [
+              {
+                "de": "Wie gelangt ein Protein nach draußen?",
+                "en": "How does a protein leave a cell?"
+              },
+              {
+                "de": "Ribosomen verknüpfen Aminosäuren zu Proteinen.",
+                "en": "Ribosomes join amino acids into proteins."
+              }
+            ],
+            [
+              {
+                "de": "Warum ist die Zellstadt nur ein Vergleich?",
+                "en": "Why is the cell-city idea only an analogy?"
+              },
+              {
+                "de": "Mitochondrien und Chloroplasten besitzen gefaltete beziehungsweise gestapelte Membransysteme.",
+                "en": "Mitochondria and chloroplasts contain organised internal membranes."
+              }
+            ]
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "🧩",
+          "title": {
+            "de": "Dein nächster Schritt",
+            "en": "Your next step"
+          },
+          "text": {
+            "de": "Beantworte die Einstiegsfrage mit zwei passenden Fachbegriffen. Ergänze ein eigenes Beispiel oder eine Frage, die noch offen ist. Danach kommen die drei Abschlussaufgaben.",
+            "en": "Answer the opening question using two relevant terms. Add your own example or an unresolved question. The three final activities follow next."
+          }
+        },
+        {
+          "kind": "sources",
+          "items": [
+            {
+              "label": {
+                "de": "Hamburg: Biologie, Gymnasium",
+                "en": "Hamburg: biology curriculum"
+              },
+              "url": "https://dokumente.hamburg.de/resource/blob/798502/841e2c216f485a6f79d3e6705a65294d/biologie-data.pdf#page=23"
+            },
+            {
+              "label": {
+                "de": "Hamburg: Biologie, Stadtteilschule",
+                "en": "Hamburg: comprehensive school biology"
+              },
+              "url": "https://dokumente.hamburg.de/resource/blob/798368/4a4ae47a31b14fb40d06d07b4ebfe405/biologie-data.pdf#page=26"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "kind": "cloze",
+      "title": {
+        "de": "1. Lückentext",
+        "en": "1. Fill in the blanks"
+      },
+      "intro": {
+        "de": "Ergänze die acht Lücken mit passenden Begriffen aus den Erklärungen. Du darfst zurückblättern.",
+        "en": "Complete the eight gaps using terms from the explanations. You may look back."
+      },
+      "text": {
+        "de": "Zur Erinnerung: ___ sind abgegrenzte Räume mit eigenen Bedingungen. ___ trennen solche Bereiche. ___ besitzen einen Zellkern und weitere membranumgrenzte Bereiche; Tiere, Pflanzen und Pilze gehören dazu. ___, etwa Bakterien, haben keinen solchen Zellkern. Ribosomen verknüpfen Aminosäuren zu ___. ___ transportieren sie zum Golgi-Apparat, wo sie verändert und sortiert werden. ___ und Chloroplasten besitzen gefaltete beziehungsweise gestapelte Membransysteme. Im Stadtvergleich wären das besondere Arbeitsbereiche, aber ___ denken und entscheiden nicht.",
+        "en": "Remember: ___ are bounded spaces with particular conditions. ___ separate them, allowing different processes to coexist. ___ have a nucleus and other membrane-bounded spaces; animals, plants and fungi belong here. ___ such as bacteria lack that nucleus. Ribosomes join amino acids into ___. Many secreted proteins pass through the endoplasmic reticulum, or ER, in ___ to the Golgi apparatus for modification and sorting. ___ and chloroplasts contain organised internal membranes. A city analogy can show cooperation, but ___ do not think or make decisions."
+      }
+    },
+    {
+      "kind": "compare",
+      "title": {
+        "de": "2. Erklären und vergleichen",
+        "en": "2. Explain and compare"
+      },
+      "intro": {
+        "de": "Erkläre den Zusammenhang in drei bis fünf Sätzen. Nutze passende Begriffe und begründe deine Antwort.",
+        "en": "Explain the connection in three to five sentences. Use relevant terms and justify your answer."
+      },
+      "text": {
+        "de": "Erkläre den Weg eines typischen ausgeschleusten Proteins vom Ribosom über ER und Golgi bis zur Zellmembran. Welche Aufgabe haben Vesikel?",
+        "en": "Trace a typical secreted protein from ribosome through ER and Golgi to the membrane. Explain the role of vesicles."
+      }
+    },
+    {
+      "kind": "reflect",
+      "title": {
+        "de": "3. Deine Idee für den Alltag",
+        "en": "3. Your idea for everyday life"
+      },
+      "intro": {
+        "de": "Entwickle eine eigene Idee und begründe sie. Mehrere Antworten sind möglich; entscheidend ist deine nachvollziehbare Erklärung.",
+        "en": "Develop and justify your own idea. Several answers are possible; what matters is your reasoning."
+      },
+      "text": {
+        "de": "Im Zellstadt-Vergleich heißt es: „Der Zellkern entscheidet alles; die Membran ist eine starre Mauer.“ Verbessere beide Aussagen mit dem Wissen aus dem Pfad.",
+        "en": "A cell-city analogy says: “The nucleus decides everything; the membrane is a rigid wall.” Improve both claims using this lesson."
+      }
+    }
+  ]
+}

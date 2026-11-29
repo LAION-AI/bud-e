@@ -1,0 +1,22 @@
+{"pathFile":"03-c2-o-03.json","title":"Warum ist Benzol nicht einfach ein Ring mit drei normalen Doppelbindungen?","coverage":{"screens":["Warum genügt eine einfache Wechselzeichnung nicht?","Wechselt das Molekül zwischen Bildern?","Wie beginnt eine elektrophile Substitution?","Warum ist Addition nicht einfach derselbe Vorgang?","Was kannst du jetzt erklären?"],"cloze":["Benzol","Delokalisierung","Mesomerie","Grenzformeln","Elektrophil","Substitution","Stabilisierung","Alken"],"compare":"Addition an einem einfachen Alken und elektrophile Substitution am aromatischen System anhand der Struktur und Aromatizität vergleichen.","reflect":"Animation zweier wechselnder Moleküle durch Grenzformeln einer gemeinsamen delokalisierten Struktur ersetzen."},"thinkingAfter":[5,12,18],"turns":[
+"Benzol wird oft als Ring mit wechselnden Doppelbindungen gezeichnet. Ist das eine Aufnahme von drei unabhängigen gewöhnlichen Doppelbindungen?",
+"Nein. Benzol besitzt ein aromatisches Elektronensystem. Seine Elektronenverteilung lässt sich nicht auf einzelne gezeichnete Bindungen beschränkt beschreiben.",
+"Das nennen wir Delokalisierung. Die Wechselzeichnung ist ein nützlicher Zugang, aber keine vollständige Aufnahme der realen Verteilung.",
+"Mesomerie verwendet mehrere Grenzformeln für dieselbe reale Struktur. Zwischen ihnen wechseln nicht ständig zwei verschiedene Benzolmoleküle hin und her.",
+"Der Mesomeriepfeil ist daher kein gewöhnlicher Reaktionspfeil. Welche falsche Vorstellung entstünde, wenn eine Animation zwei getrennte Moleküle zeigte?",
+"Eine bessere Erklärung zeigt Grenzformeln und bezeichnet die gemeinsame delokalisierte Struktur. Sie behauptet keinen zeitlichen Wechsel zwischen fertigen Molekülen.",
+"Wie kann das aromatische System reagieren? Bei elektrophiler Substitution greift ein Elektrophil am System an.",
+"Eine Zwischenstufe und weitere Schritte führen zum Austausch; dabei wird die Aromatizität wiederhergestellt. Das ist ein Modell eines möglichen Reaktionswegs.",
+"Die Erstsubstitution bei einer Halogenierung ist ein konkretes Beispiel für dieses Modell. Wir beschreiben keine praktische Durchführung.",
+"Benzol ist ein Gefahrstoff. Es gehört nicht in selbstständige Schülerexperimente; wir prüfen hier ausschließlich Modelle und Daten.",
+"Warum wenden wir das Additionsmodell eines einfachen Alkens nicht unverändert auf Benzol an? Die Stabilisierung des aromatischen Systems beeinflusst den Reaktionsweg.",
+"Bei einer Addition an eine einfache Doppelbindung entstehen zusätzliche Bindungen unter Veränderung dieser Doppelbindung. Die aromatische Delokalisierung ist eine andere Ausgangssituation.",
+"Bei der beschriebenen elektrophilen Substitution wird ein gebundener Partner ersetzt und die Aromatizität nach der Zwischenstufe wiederhergestellt.",
+"Ein Vergleich muss deshalb die Struktur und den jeweiligen Reaktionsweg benennen, statt ähnliche Ringzeichnungen als identisch zu behandeln.",
+"Begründe den Unterschied zwischen Addition und Substitution anhand dieser Modelle. Warum ist die Wiederherstellung der Aromatizität hier wichtig?",
+"Überarbeite die fehlerhafte Animation: Welche Beschriftung unterscheidet eine Grenzformel von einem tatsächlich verschiedenen Molekül?",
+"Die grafischen Formen helfen beim Denken, ersetzen aber keine direkte Aufnahme der Elektronenverteilung oder experimentelle Prüfung.",
+"Beantworte die Einstiegsfrage mit zwei Fachbegriffen und ergänze ein Beispiel oder eine offene Frage.",
+"Im Lückentext helfen Benzol, Delokalisierung, Mesomerie, Grenzformeln, Elektrophil, Substitution, Stabilisierung und Alken.",
+"So verbinden wir Struktur, Modell und Reaktion, ohne aus einer Zeichnung eine praktische Anleitung oder einen ungeprüften Mechanismus zu machen."
+]}

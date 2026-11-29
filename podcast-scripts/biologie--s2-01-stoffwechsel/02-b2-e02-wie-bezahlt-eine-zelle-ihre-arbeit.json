@@ -1,0 +1,22 @@
+{"pathFile":"02-b2-e-02.json","title":"Wie bezahlt eine Zelle ihre Arbeit?","coverage":{"screens":["Warum reichen Bausteine allein nicht?","Was leistet ATP?","Warum braucht eine Zelle Membranen?","Wie treibt ein Gefälle ATP-Bildung an?","Was kannst du jetzt erklären?"],"cloze":["Anabolismus","Katabolismus","ATP","ADP","Kompartimente","Antiport","Chemiosmose","Protonengradient"],"compare":"Erklären, warum ATP kein unbegrenzt gefüllter Langzeitspeicher ist.","reflect":"Das Zellwährungsmodell anhand seines Nutzens und seiner Grenzen prüfen."},"thinkingAfter":[5,12,18],"turns":[
+"Ob Bewegung oder Aufbau neuer Zellstoffe: Zellen brauchen nutzbare Energie. Wie hilft ihnen dabei das Molekül ATP?",
+"Zuerst das Stoffnetz: Anabolismus baut körpereigene Stoffe auf, Katabolismus baut Stoffe ab. Beide sind miteinander verbunden.",
+"Energieübertragung und gemeinsame Zwischenprodukte verknüpfen die Wege. Stoffwechsel ist ein Netz und keine einzelne gerade Fließbandstraße.",
+"Zellen tauschen dabei Stoffe und Energie mit ihrer Umgebung aus. Warum reicht es für Aufbau also nicht, nur Bausteine zu betrachten?",
+"Das ATP-ADP-System koppelt energieabgebende mit energiebenötigenden Vorgängen. Die Umsetzung von ATP kann andere Reaktionen bei passender Kopplung antreiben.",
+"ATP ist kein unbegrenzt gefüllter Langzeitspeicher. Es wird umgesetzt und unter Energiezufuhr aus ADP wieder gebildet.",
+"Wichtig: Energie entsteht nicht einfach durch das bloße Zerschneiden einer einzelnen Bindung. Entscheidend ist die gesamte gekoppelte Reaktion.",
+"Der Vergleich mit einer Zellwährung zeigt diese Kopplung anschaulich. Wo endet das Bild, wenn ein Molekül keine Münze ist?",
+"Membranen bilden Kompartimente mit unterschiedlichen Bedingungen. Sie helfen damit auch, Konzentrations- und Ladungsunterschiede aufrechtzuerhalten.",
+"Passiver Transport folgt einem elektrochemischen Gefälle. Aktiver Transport gegen dieses Gefälle benötigt eine Energiequelle.",
+"Uniport betrifft eine Stoffart. Beim Symport werden Stoffe gekoppelt in dieselbe, beim Antiport in entgegengesetzte Richtungen transportiert.",
+"Ordne die drei Namen selbst zu: eine Stoffart, gekoppelt gleiche Richtung und gekoppelt entgegengesetzte Richtungen.",
+"Bei der Chemiosmose wird ein Protonengradient mit ATP-Synthese verbunden. Weshalb ist eine trennende Membran dafür wichtig?",
+"Die ATP-Synthase nutzt den Rückfluss von Protonen durch die Membran. Redoxreaktionen können helfen, den dafür nötigen Gradienten aufzubauen.",
+"Dabei wird Energie umgewandelt, nicht aus dem Nichts erzeugt. Energieentwertung bedeutet, dass Energie nach Umwandlungen weniger nutzbar wird.",
+"Sie verschwindet dabei nicht. Das unterscheidet den Weg der Energie von den Stoffen, die aufgenommen, umgebaut und abgegeben werden.",
+"Erkläre nun, warum ATP kein unbegrenzter Langzeitspeicher ist, und prüfe Nutzen und Grenzen des anschaulichen Zellwährungsmodells.",
+"Beantworte die Ausgangsfrage mit zwei Fachbegriffen und ergänze ein eigenes Beispiel oder eine noch offene Frage.",
+"Im Lückentext helfen Anabolismus und Katabolismus, ATP und ADP, Kompartimente, Antiport, Chemiosmose und Protonengradient.",
+"So wird sichtbar: Die Zelle koppelt Vorgänge und unterhält Unterschiede. Energie und Stoffe erfüllen dabei verschiedene Rollen."
+]}

@@ -11,6 +11,13 @@
   "icon": "🖥️",
   "accent": "emerald",
   "minutes": 30,
+  "podcast": {
+    "src": "/learning-audio/lernweg-003-mein-computer-wird-webserver-de.mp3",
+    "language": "de",
+    "filename": "mein-computer-wird-webserver.mp3",
+    "transcript": "/learning-audio/lernweg-003-mein-computer-wird-webserver-de.txt",
+    "durationSeconds": 428.184
+  },
   "screens": [
     {
       "key": "datei-holen",

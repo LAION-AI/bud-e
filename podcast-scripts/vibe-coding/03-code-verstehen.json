@@ -1,0 +1,37 @@
+{
+  "pathFile": "03-dein-ki-spiel-verstehen-und-aendern.json",
+  "title": "Dein KI-Spiel verstehen und gezielt ändern",
+  "thinkingAfter": [10, 18],
+  "coverage": {
+    "screens": ["Dateikopie im Editor über Öffnen mit öffnen", "Doctype, Tags, CSS, Body, PyScript und Python-Bereich unterscheiden", "Kommentare, Variablen, Punktregel und Einrückungen", "CSS-Pixel anhand der tatsächlichen Verwendung erkennen", "Kleine Codeabschnitte mit Kontext, Funktionen und Bedingungen erklären lassen", "Vorhersagen, gezielt ändern, speichern, richtige Kopie neu laden und testen"],
+    "cloze": ["Editor", "HTML-Tag", "script type=py", "Kommentar", "Variable", "Funktion", "CSS-Pixel", "Kopie"],
+    "compare": "Nur Kommentar ändern verändert keine Punktregel; Anweisung ändern und Erklärung nachführen",
+    "reflect": "Zwei kleine Abschnitte untersuchen, Frage klären und Verbesserung mit Vorhersage und Beobachtung begründen"
+  },
+  "turns": [
+    "Dein KI-Spiel läuft. Aber wo steht die Regel, die einen Punkt vergibt? Du musst nicht hundert Zeilen auf einmal verstehen. Eine kleine verstandene Stelle gibt dir schon mehr Kontrolle über dein Projekt.",
+    "Arbeite zuerst mit einer Kopie deiner HTML-Datei. Die alte Version bleibt unangetastet. So kannst du zurückkehren, wenn eine Änderung nicht funktioniert. Eine Kopie ist dein Sicherheitsnetz, kein überflüssiger Umweg.",
+    "Unter Windows öffnest du die Kopie mit Rechtsklick, Öffnen mit und Editor. Fehlt Editor, wähle Andere App auswählen und gegebenenfalls Weitere Apps. Ein vorhandener Codeeditor eignet sich ebenfalls.",
+    "Ändere nicht die Standard-App für alle HTML-Dateien. Du möchtest nur diese Datei als Text ansehen. Auf anderen Systemen nimmst du ebenfalls einen reinen Texteditor; bei abweichenden Menüs frage mit dem Programmnamen nach.",
+    "Ganz oben steht in spitzen Klammern die Angabe des Dokumenttyps. Sie kennzeichnet ein modernes HTML-Dokument, keinen Python-Befehl. Die Webseite ist die Hülle, in der verschiedene Arten von Anweisungen zusammenarbeiten.",
+    "Eine Markierung in spitzen Klammern heißt HTML-Tag. Der Body-Bereich enthält hier Überschrift, Anzeige und Knöpfe. Im Style-Bereich steht CSS: die Sprache für Farben, Abstände und Gestaltung.",
+    "Im Beispiel beginnt Python beim Script-Tag mit dem Typ py und endet beim zugehörigen schließenden Tag. Den genauen Text siehst du im Lernpfad. Suche danach mit der Suchfunktion des Editors.",
+    "Zusätzlich muss die Datei PyScript laden. Die Markierung allein führt Python nicht aus. Auch enthält nicht jeder Script-Bereich Python. Frage bei anderen Lösungen nach Anfang, Ende und verwendeter Laufzeit.",
+    "Suche nun nach dem Punktestand. Eine Variable ist ein Name mit gespeichertem Inhalt. Unter Punkte pro Treffer kann zum Beispiel die Zahl eins stehen. Eine weitere Anweisung addiert sie zum bisherigen Punktestand.",
+    "Über dem Code steht ein Kommentar: Ein Punkt pro Stern. Du änderst nur die Notiz in zwei Punkte, aber keine Anweisung. Was wird nach dem nächsten Treffer passieren? Überleg kurz.",
+    "Weiterhin kommt nur ein Punkt dazu. Kommentare erklären für Menschen, bestimmen aber nicht die Ausführung. Erst die passende Änderung des gespeicherten Trefferwerts verändert die Rechnung. Danach solltest du auch die Notiz anpassen.",
+    "Python-Kommentare beginnen mit der Raute. HTML-Kommentare haben eine andere Schreibweise, die im Lernpfad gezeigt wird. Du erkennst den Sinn deshalb nicht nur am Aussehen, sondern auch am jeweiligen Sprachbereich.",
+    "Achte außerdem auf Einrückungen. Sie zeigen Python, welche Anweisungen etwa zu einer Funktion oder Bedingung gehören. Versehentlich verschobene Leerzeichen können das Programm verändern oder einen Fehler auslösen.",
+    "Eine Funktion ist ein benannter Ablauf, etwa Stern versetzen. Eine Bedingung prüft etwas, etwa ob das Punkteziel erreicht ist. Solche Begriffe darfst du dir direkt am eigenen Ausschnitt erklären lassen.",
+    "Jetzt findest du die Zahl vierhundertachtzig bei einer Breite. Sind das Zentimeter, Pixel oder Punkte? Der Name allein beweist es nicht. Verfolge, wofür die Zahl später verwendet wird.",
+    "Im Beispiel hängt der Code beim Gestalten der Seite die Einheit px an. Sie steht hier für CSS-Pixel, Maßeinheiten der Webdarstellung. Sie sind nicht immer genau ein einzelner Leuchtpunkt deines Bildschirms.",
+    "Eine maximale Breite begrenzt die größte Darstellung. Auf einem schmalen Handy kann das Feld kleiner erscheinen. Dieselbe Zahl könnte in anderem Code dagegen eine Wartezeit bedeuten. Entscheidend ist der konkrete Zusammenhang.",
+    "Du fragst die KI nur: Was bedeutet vierhundertachtzig? Welche Information fehlt ihr, um die Einheit zuverlässig zu erklären? Überleg, welchen kleinen Ausschnitt du stattdessen mitschicken würdest.",
+    "Schicke die Festlegung zusammen mit der späteren Verwendung und vorhandenen Kommentaren. Bitte um eine Erklärung, nicht gleich um Änderungen. Die KI soll neue Begriffe erklären und sagen, wenn weiterer Kontext fehlt.",
+    "Untersuche fünf bis zehn zusammengehörige Zeilen. Frage nach Bedeutung, Einheiten und einem kleinen Beispiel. Fasse die Antwort danach selbst zusammen. Auch eine sicher klingende KI-Erklärung muss zum tatsächlichen Code passen.",
+    "Für deinen nächsten Versuch änderst du in der Kopie den Trefferwert von eins auf zwei. Sage vorher voraus, was ein Treffer und drei Treffer bringen. Ändere zunächst keine weiteren Regeln.",
+    "Speichere im Editor und lade genau diese Kopie im Browser neu. Warte gegebenenfalls auf die Python-Laufzeit und beginne eine neue Runde. Ein altes Browserfenster zeigt nicht automatisch jede andere gespeicherte Datei.",
+    "Vergleiche Vorhersage und Beobachtung. Bei einem Fehler hast du deine alte Version und kannst einen gezielten Ausschnitt erfragen. Verstehen zeigt sich daran, dass du die Wirkung begründen kannst, nicht nur auf die KI verweist.",
+    "Wähle jetzt zwei kleine Abschnitte, etwa Punktregel und Spielfeldgröße. Kläre pro Abschnitt eine echte Frage. Begründe anschließend eine Änderung für dein gewünschtes Spielerlebnis und zeige, ob dein Test die Vorhersage bestätigt."
+  ]
+}

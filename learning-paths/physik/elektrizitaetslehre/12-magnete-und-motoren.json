@@ -11,6 +11,13 @@
   "icon": "🧲",
   "accent": "amber",
   "minutes": 12,
+  "podcast": {
+    "src": "/learning-audio/elektrizitaetslehre-magnete-und-motoren-de.mp3",
+    "language": "de",
+    "filename": "magnete-und-motoren.mp3",
+    "transcript": "/learning-audio/elektrizitaetslehre-magnete-und-motoren-de.txt",
+    "durationSeconds": 286.944
+  },
   "screens": [
     {
       "key": "pole",

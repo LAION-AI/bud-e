@@ -21,6 +21,7 @@ import {
   toIpynb,
 } from "../utils/notebookStore.ts";
 import { EXAMPLES, notebookFromExample } from "../utils/notebookExamples.ts";
+import { fromIpynb, MAX_NOTEBOOK_IMPORT_BYTES } from "../utils/notebookImport.ts";
 import { type KernelStatus, pythonKernel } from "../utils/pythonKernel.ts";
 import {
   DEFAULT_LIMITS,
@@ -97,6 +98,10 @@ export default function NotebookModal({
 
   const counterRef = useRef(0);
   const notebookRef = useRef(notebook);
+  const importInput = useRef<HTMLInputElement>(null);
+  const [importing, setImporting] = useState(false);
+  const [importMessage, setImportMessage] = useState("");
+  const [importFailed, setImportFailed] = useState(false);
 
   useEffect(() => {
     notebookRef.current = notebook;
@@ -415,6 +420,31 @@ export default function NotebookModal({
     URL.revokeObjectURL(url);
   };
 
+  const importIpynb = async (file?: File) => {
+    if (!file || importing || kernel === "running") return;
+    setImporting(true);
+    setImportMessage("");
+    setImportFailed(false);
+    try {
+      if (!/\.ipynb$/i.test(file.name) || file.size > MAX_NOTEBOOK_IMPORT_BYTES) throw new Error("invalid file");
+      const { notebook: imported, omittedOutputs } = fromIpynb(await file.text(), file.name);
+      // Save first: a full browser store must not replace the current work.
+      try { saveNotebook(imported); }
+      catch { throw new Error("storage full"); }
+      setNotebook(imported);
+      setNotebooks(listNotebooks());
+      counterRef.current = 0;
+      setShowHelp(false);
+      setImportMessage(t("importSuccess") + (omittedOutputs ? " " + t("importOmitted") : ""));
+    } catch (error) {
+      setImportFailed(true);
+      setImportMessage(error instanceof Error && error.message === "storage full" ? t("importStorageError") : t("importError"));
+    } finally {
+      setImporting(false);
+      if (importInput.current) importInput.current.value = "";
+    }
+  };
+
   // Escape closes - unless a cell is waiting for input, where it cancels that.
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
@@ -499,6 +529,10 @@ export default function NotebookModal({
           <ToolButton onClick={downloadIpynb} title={t("exportHint")}>
             <DownloadIcon /> {t("exportIpynb")}
           </ToolButton>
+          <ToolButton onClick={() => importInput.current?.click()} disabled={importing || kernel === "running"} title={t("importHint")}>
+            ↑ {importing ? t("importing") : t("importIpynb")}
+          </ToolButton>
+          <input ref={importInput} type="file" accept=".ipynb,application/x-ipynb+json" class="hidden" aria-label={t("importIpynb")} onChange={(event) => void importIpynb(event.currentTarget.files?.[0])} />
 
           <div class="flex-1" />
           <ToolButton
@@ -508,6 +542,8 @@ export default function NotebookModal({
             ? {t("helpTitle")}
           </ToolButton>
         </div>
+
+        {importMessage && <div role={importFailed ? "alert" : "status"} class={`px-4 py-2 text-sm border-b ${importFailed ? "bg-red-50 text-red-800" : "bg-blue-50 text-blue-900"}`}>{importMessage}</div>}
 
         {/* ------------------------------------------- assistant permission */}
         <div class="px-4 py-2 border-b bg-white shrink-0">

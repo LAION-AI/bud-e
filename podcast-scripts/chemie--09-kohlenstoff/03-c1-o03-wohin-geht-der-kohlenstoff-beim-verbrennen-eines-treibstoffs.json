@@ -1,0 +1,22 @@
+{"pathFile":"03-c1-o-03.json","title":"Wohin geht der Kohlenstoff beim Verbrennen eines Treibstoffs?","coverage":{"screens":["Verschwindet der Treibstoff?","Wie wird das ausgeglichen?","Woher stammt nutzbare Energie?","Ist die Auspuffbetrachtung schon die ganze Bilanz?","Was kannst du jetzt erklären?"],"cloze":["Verbrennung","Sauerstoff","Methan","Koeffizienten","Energiebilanz","Bindungsbruch","Lebenswegbetrachtung","Systemgrenzen"],"compare":"Methanverbrennung anhand aller Atomzahlen und des Sauerstoffs aus der Luft in der Massenbilanz prüfen.","reflect":"Keinen Auspuff von emissionsfreiem gesamten Lebensweg unterscheiden und Energie- und Rohstoffwege benennen."},"thinkingAfter":[5,12,18],"turns":[
+"Ein Tank wird leer. Verschwinden dabei die Kohlenstoffatome des Treibstoffs einfach aus der Welt?",
+"Nein. Bei vollständiger Verbrennung eines Kohlenwasserstoffs entstehen Kohlenstoffdioxid und Wasser. Die Atome werden neu angeordnet, nicht vernichtet.",
+"Sauerstoff kommt als Reaktionspartner hinzu. Gasförmige Produkte können entweichen und sind deshalb nicht unbedingt unmittelbar sichtbar.",
+"Für Methan lautet das Modellbeispiel: C H vier plus zwei O zwei ergibt C O zwei plus zwei H zwei O.",
+"Zähle zuerst Kohlenstoff: Links und rechts steht jeweils ein Kohlenstoffatom. Was ist mit Wasserstoff und Sauerstoff?",
+"Links sind vier Wasserstoffatome im Methan und vier Sauerstoffatome in zwei Sauerstoffmolekülen. Rechts sind vier Wasserstoff- und vier Sauerstoffatome.",
+"Die Koeffizienten sichern dieses Verhältnis. Die Stoffformeln werden beim Ausgleichen nicht willkürlich verändert.",
+"Die Sauerstoffmasse aus der Luft gehört zur Massenbilanz dazu. Wer nur den Treibstoff betrachtet, lässt einen Reaktionspartner aus.",
+"Woher kommt nutzbare Energie? Die Energiebilanz betrifft den gesamten Reaktionsweg und die beteiligten Zustände.",
+"Bindungsbruch allein setzt nicht einfach gespeicherte Energie frei. Auch die Bildung neuer Bindungen muss betrachtet werden.",
+"Energie wird umgewandelt, nicht zusätzlich erzeugt. Frei werdende Wärme kann unter passenden Bedingungen einen Antrieb oder andere Nutzung ermöglichen.",
+"Eine Auspuffbetrachtung ist noch keine vollständige Lebenswegbilanz. Gewinnung, Verarbeitung und Nutzung gehören ebenfalls dazu.",
+"Fossile und andere Ausgangsstoffe unterscheiden sich in Herkunft und Folgen. Klare Systemgrenzen machen Vergleiche überprüfbar.",
+"Unvollständige Verbrennung kann gefährliche Produkte liefern. Wir führen keine Verbrennungsversuche durch und nutzen nur die beschriebenen Modelle.",
+"Vergleiche zwei Aussagen: Das Fahrzeug hat keinen Auspuff; seine gesamte Nutzung verursacht keine Emissionen. Sind sie gleichbedeutend?",
+"Nein. Für die zweite Aussage müssten auch Wege der Energie und Rohstoffe sowie die betrachteten Lebensphasen einbezogen werden.",
+"Welche Daten zu Herstellung und Energieversorgung würdest du zusätzlich suchen, bevor du eine solche Behauptung beurteilst?",
+"Beantworte die Einstiegsfrage mit zwei Fachbegriffen und ergänze ein gedankliches Beispiel oder eine offene Frage.",
+"Im Lückentext helfen Verbrennung, Sauerstoff, Methan, Koeffizienten, Energiebilanz, Bindungsbruch, Lebenswegbetrachtung und Systemgrenzen.",
+"Die Atombilanz und die Klimabilanz stellen unterschiedliche Fragen. Welche Wege muss jede von ihnen jeweils berücksichtigen?"
+]}

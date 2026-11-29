@@ -1,0 +1,14 @@
+{
+  "key": "s2-04-elektrochemie",
+  "title": {
+    "de": "Elektronen und Mobilität",
+    "en": "Electrons and mobility"
+  },
+  "description": {
+    "de": "Akkus, Wasserstoff und Korrosionsschutz als chemische Systeme verstehen.",
+    "en": "Understand batteries, hydrogen and corrosion protection as chemical systems."
+  },
+  "icon": "🔋",
+  "accent": "teal",
+  "level": "sek2"
+}

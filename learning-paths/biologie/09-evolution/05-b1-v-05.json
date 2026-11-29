@@ -1,0 +1,286 @@
+{
+  "key": "b1-v05-was-wissen-wir-ueber-die-ersten-lebewesen-und-was-bleibt-offen",
+  "title": {
+    "de": "Was wissen wir über die ersten Lebewesen – und was bleibt offen?",
+    "en": "What do we know about the earliest life?"
+  },
+  "summary": {
+    "de": "Wie könnte aus unbelebten Stoffen erstes Leben entstanden sein? Unterscheide, was Experimente zeigen, von dem, was eine spannende Vermutung bleibt.",
+    "en": "How might the first life have arisen from non-living materials? Distinguish experimental findings from intriguing ideas."
+  },
+  "icon": "🦎",
+  "accent": "amber",
+  "minutes": 20,
+  "screens": [
+    {
+      "key": "entdecken-1",
+      "title": {
+        "de": "Ist Lebensentstehung dieselbe Frage wie Evolution?",
+        "en": "Is life's origin the same question as evolution?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Wie könnte aus unbelebten Stoffen erstes Leben entstanden sein? Unterscheide, was Experimente zeigen, von dem, was eine spannende Vermutung bleibt. Evolution untersucht Veränderungen von Populationen und Abstammung. Lebensentstehung fragt nach dem Übergang zu ersten lebenden Systemen. Beide Forschungsgebiete hängen zusammen, beantworten aber nicht dieselbe Frage. Eine offene Frage zum Anfang widerlegt deshalb nicht die Belege für spätere Evolution.",
+            "en": "How might the first life have arisen from non-living materials? Distinguish experimental findings from intriguing ideas. Evolution studies population change and ancestry. Life’s origin concerns the transition to early living systems. These related fields ask different questions; uncertainty about origins does not erase evolutionary evidence."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Was unterscheidet die Frage nach erstem Leben von der Frage nach Veränderungen späterer Arten? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "How does asking about the first life differ from asking how later species changed? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-2",
+      "title": {
+        "de": "Welche Bedingungen könnten wichtig gewesen sein?",
+        "en": "Which conditions might have mattered?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Die frühe Erde bot andere Bedingungen als heute. Chemische Bausteine, Energiequellen und abgegrenzte Bereiche sind mögliche Teile von Entstehungsmodellen. Ein Modell erklärt eine untersuchte Möglichkeit. Es beweist nicht automatisch, dass genau dieser Weg historisch stattgefunden hat.",
+            "en": "Early Earth differed from today. Chemical building blocks, energy sources and bounded spaces feature in origin models. A possible pathway does not automatically establish the actual historical pathway. Each model needs evidence."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Warum braucht ein Entstehungsmodell mehr als nur eine Liste chemischer Bausteine? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "Why does an origin-of-life model need more than a list of chemical ingredients? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-3",
+      "title": {
+        "de": "Was können Experimente prüfen?",
+        "en": "What can experiments test?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Ein Experiment kann zeigen, ob ein Teilprozess unter bestimmten Bedingungen möglich ist. Kontrolle und Vergleich helfen bei der Deutung. Ein einzelner Versuch stellt nicht die gesamte frühe Erde nach. Aussagekraft entsteht aus mehreren passenden Befunden und klar begrenzten Schlussfolgerungen.",
+            "en": "An experiment tests whether a process is possible under specified conditions. Controls aid interpretation. No single experiment recreates all early Earth; evidence and limited conclusions must fit together."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Ein Versuch zeigt einen möglichen Teilprozess. Warum ist damit noch nicht die ganze Lebensentstehung erklärt? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "An experiment shows a possible subprocess. Why does that not explain the whole origin of life? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-4",
+      "title": {
+        "de": "Warum gehören offene Fragen zur Wissenschaft?",
+        "en": "Why do open questions belong in science?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Unsicherheit muss benannt werden, statt eine spannende Geschichte als fertige Wahrheit zu erzählen. Unterscheide Befund, Hypothese und Spekulation. Eine gute Museumstafel kann neugierig machen und zugleich zeigen, was offenbleibt. Gerade prüfbare neue Fragen ermöglichen weitere Forschung.",
+            "en": "Uncertainty should be stated. Distinguish evidence, hypothesis and speculation. A good museum display can inspire curiosity while identifying unresolved issues. Testable questions enable further research."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Formuliere eine Museumsüberschrift, die neugierig macht, ohne eine unbewiesene Geschichte als sicher darzustellen. Ein Satz oder eine kleine Skizze reicht.",
+            "en": "Write a museum heading that sparks curiosity without presenting an unproven story as certain. One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "zusammenhaenge",
+      "title": {
+        "de": "Was kannst du jetzt erklären?",
+        "en": "What can you explain now?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Zurück zur Einstiegsfrage: „Was wissen wir über die ersten Lebewesen – und was bleibt offen?“ Die Merktabelle verbindet die vier Erklärungen. Wähle zwei davon und zeige, wie sie dir beim Beantworten helfen.",
+            "en": "Return to the opening question: “What do we know about the earliest life?” The memory table connects four explanations. Choose two and show how they help you answer it."
+          }
+        },
+        {
+          "kind": "table",
+          "caption": {
+            "de": "Vier Zusammenhänge zum Merken",
+            "en": "Four connections to remember"
+          },
+          "head": [
+            {
+              "de": "Deine Frage",
+              "en": "Your question"
+            },
+            {
+              "de": "Die wichtige Idee",
+              "en": "The important idea"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "de": "Ist Lebensentstehung dieselbe Frage wie Evolution?",
+                "en": "Is life's origin the same question as evolution?"
+              },
+              {
+                "de": "Evolution untersucht Veränderungen von Populationen und Abstammung.",
+                "en": "Evolution studies population change and ancestry."
+              }
+            ],
+            [
+              {
+                "de": "Welche Bedingungen könnten wichtig gewesen sein?",
+                "en": "Which conditions might have mattered?"
+              },
+              {
+                "de": "Die frühe Erde bot andere Bedingungen als heute.",
+                "en": "Early Earth differed from today."
+              }
+            ],
+            [
+              {
+                "de": "Was können Experimente prüfen?",
+                "en": "What can experiments test?"
+              },
+              {
+                "de": "Ein Experiment kann zeigen, ob ein Teilprozess unter bestimmten Bedingungen möglich ist.",
+                "en": "An experiment tests whether a process is possible under specified conditions."
+              }
+            ],
+            [
+              {
+                "de": "Warum gehören offene Fragen zur Wissenschaft?",
+                "en": "Why do open questions belong in science?"
+              },
+              {
+                "de": "Unsicherheit muss benannt werden, statt eine spannende Geschichte als fertige Wahrheit zu erzählen.",
+                "en": "Uncertainty should be stated."
+              }
+            ]
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "🧩",
+          "title": {
+            "de": "Dein nächster Schritt",
+            "en": "Your next step"
+          },
+          "text": {
+            "de": "Beantworte die Einstiegsfrage mit zwei passenden Fachbegriffen. Ergänze ein eigenes Beispiel oder eine Frage, die noch offen ist. Danach kommen die drei Abschlussaufgaben.",
+            "en": "Answer the opening question using two relevant terms. Add your own example or an unresolved question. The three final activities follow next."
+          }
+        },
+        {
+          "kind": "sources",
+          "items": [
+            {
+              "label": {
+                "de": "Hamburg: Biologie, Gymnasium",
+                "en": "Hamburg: biology curriculum"
+              },
+              "url": "https://dokumente.hamburg.de/resource/blob/798502/841e2c216f485a6f79d3e6705a65294d/biologie-data.pdf#page=23"
+            },
+            {
+              "label": {
+                "de": "Hamburg: Biologie, Stadtteilschule",
+                "en": "Hamburg: comprehensive school biology"
+              },
+              "url": "https://dokumente.hamburg.de/resource/blob/798368/4a4ae47a31b14fb40d06d07b4ebfe405/biologie-data.pdf#page=26"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "kind": "cloze",
+      "title": {
+        "de": "1. Lückentext",
+        "en": "1. Fill in the blanks"
+      },
+      "intro": {
+        "de": "Ergänze die acht Lücken mit passenden Begriffen aus den Erklärungen. Du darfst zurückblättern.",
+        "en": "Complete the eight gaps using terms from the explanations. You may look back."
+      },
+      "text": {
+        "de": "Zur Erinnerung: ___ untersucht Veränderungen von Populationen und Abstammung. ___ fragt nach dem Übergang zu ersten lebenden Systemen. Chemische ___, Energiequellen und abgegrenzte Bereiche sind mögliche Teile von Entstehungsmodellen. Ein ___ erklärt eine untersuchte Möglichkeit. Ein ___ kann zeigen, ob ein Teilprozess unter bestimmten Bedingungen möglich ist. ___ und Vergleich helfen bei der Deutung. Unterscheide Befund, ___ und ___.",
+        "en": "Remember: ___ studies population change and ancestry. ___ concerns the transition to early living systems. Chemical ___, energy sources and bounded spaces feature in origin models. Each ___ needs evidence. An ___ tests whether a process is possible under specified conditions. ___ aid interpretation. Distinguish evidence, ___ and ___."
+      }
+    },
+    {
+      "kind": "compare",
+      "title": {
+        "de": "2. Erklären und vergleichen",
+        "en": "2. Explain and compare"
+      },
+      "intro": {
+        "de": "Erkläre den Zusammenhang in drei bis fünf Sätzen. Nutze passende Begriffe und begründe deine Antwort.",
+        "en": "Explain the connection in three to five sentences. Use relevant terms and justify your answer."
+      },
+      "text": {
+        "de": "Ordne ein: „Im Versuch entstand unter bestimmten Bedingungen ein organischer Baustein“ und „Genau so entstand das erste Leben“. Welche Aussage reicht weiter als der beschriebene Befund?",
+        "en": "Compare: “An organic building block formed under certain experimental conditions” and “This is exactly how the first life arose.” Which claim goes beyond the finding?"
+      }
+    },
+    {
+      "kind": "reflect",
+      "title": {
+        "de": "3. Deine Idee für den Alltag",
+        "en": "3. Your idea for everyday life"
+      },
+      "intro": {
+        "de": "Entwickle eine eigene Idee und begründe sie. Mehrere Antworten sind möglich; entscheidend ist deine nachvollziehbare Erklärung.",
+        "en": "Develop and justify your own idea. Several answers are possible; what matters is your reasoning."
+      },
+      "text": {
+        "de": "Entwirf eine spannende, aber nicht übertriebene Museumstafel.",
+        "en": "Design an engaging museum panel that distinguishes findings, models and open questions."
+      }
+    }
+  ]
+}

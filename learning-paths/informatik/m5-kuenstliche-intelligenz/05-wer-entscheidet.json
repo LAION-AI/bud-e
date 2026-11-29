@@ -11,6 +11,13 @@
   "icon": "🧑‍⚖️",
   "accent": "violet",
   "minutes": 21,
+  "podcast": {
+    "src": "/learning-audio/lernweg-9afcca96-wer-entscheidet-de-qc817c19008.mp3",
+    "language": "de",
+    "filename": "wer-entscheidet.mp3",
+    "transcript": "/learning-audio/lernweg-9afcca96-wer-entscheidet-de-qc817c19008.txt",
+    "durationSeconds": 257.112
+  },
   "screens": [
     {
       "key": "monate-vorher",

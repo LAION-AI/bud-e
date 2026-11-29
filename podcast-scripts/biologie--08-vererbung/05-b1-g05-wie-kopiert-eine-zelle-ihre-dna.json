@@ -1,0 +1,35 @@
+{
+  "pathFile": "05-b1-g-05.json",
+  "title": "Wie kopiert eine Zelle ihre DNA?",
+  "coverage": {
+    "screens": ["Was ist an der DNA aufgebaut?", "Warum passen die Stränge zueinander?", "Was bedeutet halb alt und halb neu?", "Ist RNA dieselbe Kopie?", "Was kannst du jetzt erklären?"],
+    "cloze": ["Nukleotide", "Doppelhelix", "Basenpaarung", "Strang", "Vorlage", "Replikation", "RNA", "Transkription"],
+    "compare": "Erklären, weshalb halb alt und halb neu die Stränge jeder neuen Doppelhelix meint.",
+    "reflect": "Ein falsches Modell mit einer ganz alten und einer ganz neuen Doppelhelix korrigieren und Stränge beschriften."
+  },
+  "thinkingAfter": [5, 12, 19],
+  "turns": [
+    "Vor einer Zellteilung wird die DNA kopiert. Wie kann ein Molekül dafür als seine eigene Vorlage dienen?",
+    "DNA ist ein langes Molekül aus Nukleotiden. Jeder dieser Bausteine enthält Zucker, Phosphat und eine Base.",
+    "Die vier DNA-Basen heißen Adenin, Thymin, Guanin und Cytosin. Wir kürzen sie mit A, T, G und C ab.",
+    "Ihre Reihenfolge trägt Information. Zwei zusammenpassende Stränge bilden eine Doppelhelix, die wir uns als verdrehte Leiter vorstellen können.",
+    "Das Modell ist hilfreich, zeigt aber nicht alle molekularen Einzelheiten. Was könnte die Reihenfolge der Basen zur Information beitragen?",
+    "Die Basenpaarung verbindet in der DNA A mit T und G mit C. Dadurch ergänzen sich die beiden Stränge.",
+    "Sie sind also nicht einfach identische Kopien. Bei genauen Darstellungen sind auch Reihenfolge und Leserichtung zu beachten.",
+    "Probier es mit A, G, T, C auf einem Strang: Welche passenden Basen stehen gegenüber, wenn du sie paarweise zuordnest?",
+    "Weil die Zuordnung festliegt, kann jeder ursprüngliche Strang als Vorlage für einen passenden neuen Gegenstrang dienen.",
+    "Beim Kopieren, der Replikation, werden die beiden alten Stränge getrennt. Zu jedem wird ein neuer passender Strang ergänzt.",
+    "So entstehen zwei Doppelhelices. Jede enthält einen alten und einen neuen Strang: Das heißt semikonservative Replikation.",
+    "Halb alt und halb neu bedeutet nicht, dass eine Doppelhelix vollständig alt und die andere vollständig neu wäre.",
+    "Es bedeutet auch keine zufällige Mischung aus alten und neuen Stückchen. Zeichne zwei Doppelstränge und markiere jeweils Alt und Neu.",
+    "Und wo kommt RNA ins Bild? RNA unterscheidet sich unter anderem im Zucker und enthält Uracil statt Thymin.",
+    "Viele RNA-Moleküle sind einzelsträngig. DNA und RNA ähneln sich zwar, erfüllen aber nicht einfach dieselbe Aufgabe.",
+    "Replikation verdoppelt DNA für Zellteilungen. Bei der Transkription entsteht dagegen RNA nach einem DNA-Abschnitt als Vorlage.",
+    "Das ist ein anderer Vorgang als die Verdopplung der DNA. Warum hilft uns diese Unterscheidung beim Beschreiben?",
+    "Beantworte die Einstiegsfrage mit zwei Fachbegriffen. Du kannst dazu ein eigenes Beispiel oder eine offene Frage ergänzen.",
+    "Für den Lückentext brauchst du unter anderem Nukleotide, Doppelhelix, Basenpaarung, Strang und Vorlage sowie Replikation, RNA und Transkription.",
+    "Beim Vergleich erkläre genau, worauf sich alt und neu beziehen. Beschreibe dazu beide entstandenen Doppelhelices.",
+    "In der letzten Aufgabe zeigt ein Modell eine ganz alte und eine ganz neue Doppelhelix. Zeichne und beschrifte eine bessere Darstellung.",
+    "Wenn jeder alte Strang eine neue Ergänzung bekommt, wird die Bezeichnung semikonservativ anschaulich. Welcher Teil deiner Zeichnung zeigt das?"
+  ]
+}

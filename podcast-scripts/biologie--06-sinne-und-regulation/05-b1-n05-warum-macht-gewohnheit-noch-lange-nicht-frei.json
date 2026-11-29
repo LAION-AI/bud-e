@@ -1,0 +1,35 @@
+{
+  "pathFile": "05-b1-n-05.json",
+  "title": "Warum macht Gewohnheit noch lange nicht frei?",
+  "coverage": {
+    "screens": ["Wann bestimmt eine Gewohnheit den Alltag?", "Warum können Belohnungen Verhalten verstärken?", "Ist legal oder medizinisch automatisch harmlos?", "Wie könnte hilfreiche Unterstützung aussehen?", "Was kannst du jetzt erklären?"],
+    "cloze": ["Sucht", "Lernen", "Belohnungssystem", "Gewöhnung", "Alkohol", "Doping", "Gruppendruck", "Schutzfaktoren"],
+    "compare": "Einen körperlichen und einen sozialen Einfluss auf eine mögliche Suchtentwicklung anhand einer erfundenen Situation unterscheiden.",
+    "reflect": "Eine unterstützende Reaktion auf eine erfundene Gruppendruck-Situation formulieren."
+  },
+  "thinkingAfter": [6, 13, 20],
+  "turns": [
+    "Noch ein Video, noch eine Runde: Wiederholung gehört zum Alltag. Wann könnte ein Verhalten für jemanden zum Problem werden?",
+    "Nicht jede Gewohnheit ist eine Sucht. Und Sucht ist nicht einfach eine schlechte Eigenschaft oder ein Grund, jemanden abzustempeln.",
+    "Wenn Kontrolle verloren geht und ein Verhalten trotz schädlicher Folgen fortgesetzt wird, braucht die Situation ernsthafte Betrachtung.",
+    "Körper, Lernen und soziale Bedingungen wirken zusammen. Aus einem einzelnen Beispiel stellen wir hier keine Diagnose.",
+    "Welche Hinweise unterscheiden eine mögliche Sucht von einer beliebigen Gewohnheit? Du musst dafür nichts Persönliches erzählen.",
+    "Warum kann etwas Angenehmes dazu führen, dass wir eine Handlung später noch einmal ausführen möchten?",
+    "Das Belohnungssystem beteiligt sich am Lernen. Angenehme Wirkungen können die Wahrscheinlichkeit erhöhen, ein Verhalten zu wiederholen.",
+    "Gewöhnung und Erwartungen können den Umgang mit einem Verhalten oder Stoff verändern. Dabei verlaufen Erfahrungen nicht bei allen Menschen gleich.",
+    "Auch folgt daraus nicht, dass sich das Gehirn nie wieder verändern kann. Ein einzelner Mechanismus erklärt nicht die ganze Person.",
+    "Vergleiche einen körperlichen und einen sozialen Einfluss auf eine mögliche Entwicklung. Verwende dafür eine erfundene Situation.",
+    "Ist etwas automatisch harmlos, nur weil es legal ist oder als Medikament verwendet werden kann?",
+    "Nein. Alkohol, Nikotin und Medikamente haben unterschiedliche Wirkungen und Risiken. Aus ihrer Legalität allein lässt sich Sicherheit nicht ablesen.",
+    "Ein Stoff kann medizinisch sinnvoll und bei falschem Gebrauch schädlich sein. Werbung ersetzt keine verlässliche Information.",
+    "Doping versucht Leistung mit bestimmten Mitteln zu verändern und wirft zusätzlich Fragen nach Fairness auf.",
+    "Das sind allgemeine Zusammenhänge, keine Aufforderung zum Ausprobieren und keine persönliche Behandlungsanweisung.",
+    "Auch Gruppendruck kann Entscheidungen beeinflussen. Wie könnte jemand reagieren, ohne eine andere Person zu verspotten?",
+    "Eine hilfreiche Antwort nimmt die Person ernst und bietet Unterstützung an. Verlässliche Beziehungen und erreichbare Beratung können Schutzfaktoren sein.",
+    "In unserer Aufgabe genügt eine erfundene Szene. Niemand muss eigene Konsumerfahrungen offenlegen, um mitdenken zu können.",
+    "Formuliere eine freundliche Reaktion auf erfundenen Gruppendruck. Welche Unterstützung könnte die angesprochene Person annehmen oder ablehnen?",
+    "Für den Lückentext helfen Sucht, Lernen, Belohnungssystem, Gewöhnung, Alkohol, Doping, Gruppendruck und Schutzfaktoren.",
+    "Erkläre mit zwei Fachbegriffen, warum Wiederholen nicht automatisch dasselbe wie Sucht ist. Welche Rolle können Körper und Umfeld spielen?",
+    "Beende dein Beispiel mit einer begründeten unterstützenden Antwort. Eine offene Frage darf bleiben, ohne dass du jemanden bewerten musst."
+  ]
+}

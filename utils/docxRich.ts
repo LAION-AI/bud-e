@@ -729,7 +729,9 @@ function runToHtml(rPr: string, text: string): string {
   let out = esc(text).replace(/\n/g, "<br>");
   const styles: string[] = [];
   const font = attr(rPr, "w:ascii");
-  if (font) styles.push(`font-family: ${font}`);
+  if (font && /^[\p{L}\p{N} _-]{1,80}$/u.test(font)) {
+    styles.push(`font-family: ${font}`);
+  }
   const sz = rPr.match(/<w:sz w:val="(\d+)"/)?.[1];
   if (sz) styles.push(`font-size: ${halfPointsToPx(Number(sz))}px`);
   const color = rPr.match(/<w:color w:val="([0-9A-Fa-f]{6})"/)?.[1];

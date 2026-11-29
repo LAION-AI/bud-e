@@ -58,6 +58,13 @@
   "icon": "🔳",
   "key": "qr-codes",
   "minutes": 17,
+  "podcast": {
+    "src": "/learning-audio/lernweg-118e33e4-qr-codes-de-q4a8d02468d.mp3",
+    "language": "de",
+    "filename": "qr-codes.mp3",
+    "transcript": "/learning-audio/lernweg-118e33e4-qr-codes-de-q4a8d02468d.txt",
+    "durationSeconds": 236.568
+  },
   "screens": [
     {
       "blocks": [

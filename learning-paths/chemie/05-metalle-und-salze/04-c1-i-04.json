@@ -1,0 +1,286 @@
+{
+  "key": "c1-i04-warum-kann-salzwasser-leiten-und-eine-batterie-spannung-liefern",
+  "title": {
+    "de": "Warum kann Salzwasser leiten und eine Batterie Spannung liefern?",
+    "en": "Why can salt water conduct and a battery supply voltage?"
+  },
+  "summary": {
+    "de": "Festes Salz leitet schlecht, Salzwasser kann leiten. Warum reicht es nicht, nur nach vorhandenen Ladungen zu fragen?",
+    "en": "Solid salt conducts poorly, while salt water can conduct. Why is asking only whether charges exist not enough?"
+  },
+  "icon": "🔋",
+  "accent": "teal",
+  "minutes": 20,
+  "screens": [
+    {
+      "key": "entdecken-1",
+      "title": {
+        "de": "Warum leitet festes Salz anders als seine Lösung?",
+        "en": "Why does solid salt differ from its solution?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Festes Salz leitet schlecht, Salzwasser kann leiten. Warum reicht es nicht, nur nach vorhandenen Ladungen zu fragen? Elektrische Leitung braucht bewegliche Ladungsträger. Im festen Ionengitter sind Ionen nicht frei verschiebbar. In einer Salzlösung können sie sich bewegen. Das Salz enthält also schon im festen Zustand Ladungen, aber ihre Beweglichkeit ist anders. Ladung vorhanden bedeutet nicht automatisch gute Leitfähigkeit.",
+            "en": "Solid salt conducts poorly, while salt water can conduct. Why is asking only whether charges exist not enough? Conduction needs mobile charge carriers. Ions are fixed in a solid lattice but mobile in solution. Charge presence alone does not establish conductivity."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Was ändert sich an der Beweglichkeit der Ionen beim Lösen? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "How does ion mobility change on dissolving? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-2",
+      "title": {
+        "de": "Was passiert beim Lösen?",
+        "en": "What happens during dissolution?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Wasser kann Ionen aus dem Gitter lösen und Hydrathüllen bilden. Wechselwirkungen werden dabei verändert. Nicht jeder Lösungsvorgang erzeugt einen neuen Stoff wie eine typische Stoffumwandlungsreaktion. Beurteile das konkrete System, statt Lösen immer mit Vernichtung oder jeder chemischen Reaktion gleichzusetzen.",
+            "en": "Water can separate ions and form hydration shells. Interactions change. Dissolving is not universally equivalent to creating a new substance; interpret the actual system."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Was ist eine Hydrathülle? Beschreibe sie als Wasserteilchen um ein Ion. Ein Satz oder eine kleine Skizze reicht.",
+            "en": "What is a hydration shell? Describe it as water particles around an ion. One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-3",
+      "title": {
+        "de": "Was braucht ein galvanisches Element?",
+        "en": "What does a galvanic cell need?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Getrennte Redoxteilreaktionen können Elektronen durch einen äußeren Leiter fließen lassen. Innen ermöglicht Ionenbewegung den Ladungsausgleich. Ohne passenden Gesamtweg funktioniert das System nicht wie gezeichnet. Die Batterie liefert keine unbegrenzt neu entstehenden Elektronen, sondern ermöglicht Energieumwandlung.",
+            "en": "Separated redox reactions drive electrons through an external conductor while ions balance charge internally. A complete pathway matters. Batteries transform energy rather than creating unlimited electrons."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Welche Aufgabe haben Elektronen außen und Ionen innen im galvanischen Element? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "What roles do external electrons and internal ions play in a galvanic cell? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-4",
+      "title": {
+        "de": "Warum betrifft das Umwelt und Alltag?",
+        "en": "Why does this matter environmentally?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Batterien benötigen Rohstoffe und geeignete Entsorgung. Düngesalze können Pflanzen versorgen, aber zu viel Eintrag kann Ökosysteme verändern. Nützlichkeit hängt von Verwendung und Bedingungen ab. Öffne keine Alltagsakkus und experimentiere niemals mit Netzspannung.",
+            "en": "Batteries require resources and proper disposal. Fertiliser salts supply nutrients but excessive inputs affect ecosystems. Use and conditions matter. Never open batteries or experiment with mains electricity."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Warum darf ein ausgedienter Akku nicht als Experimentiermaterial geöffnet werden? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "Why must an old rechargeable battery not be opened for experimentation? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "zusammenhaenge",
+      "title": {
+        "de": "Was kannst du jetzt erklären?",
+        "en": "What can you explain now?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Zurück zur Einstiegsfrage: „Warum kann Salzwasser leiten und eine Batterie Spannung liefern?“ Die Merktabelle verbindet die vier Erklärungen. Wähle zwei davon und zeige, wie sie dir beim Beantworten helfen.",
+            "en": "Return to the opening question: “Why can salt water conduct and a battery supply voltage?” The memory table connects four explanations. Choose two and show how they help you answer it."
+          }
+        },
+        {
+          "kind": "table",
+          "caption": {
+            "de": "Vier Zusammenhänge zum Merken",
+            "en": "Four connections to remember"
+          },
+          "head": [
+            {
+              "de": "Deine Frage",
+              "en": "Your question"
+            },
+            {
+              "de": "Die wichtige Idee",
+              "en": "The important idea"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "de": "Warum leitet festes Salz anders als seine Lösung?",
+                "en": "Why does solid salt differ from its solution?"
+              },
+              {
+                "de": "Elektrische Leitung braucht bewegliche Ladungsträger.",
+                "en": "Conduction needs mobile charge carriers."
+              }
+            ],
+            [
+              {
+                "de": "Was passiert beim Lösen?",
+                "en": "What happens during dissolution?"
+              },
+              {
+                "de": "Wasser kann Ionen aus dem Gitter lösen und Hydrathüllen bilden.",
+                "en": "Water can separate ions and form hydration shells."
+              }
+            ],
+            [
+              {
+                "de": "Was braucht ein galvanisches Element?",
+                "en": "What does a galvanic cell need?"
+              },
+              {
+                "de": "Getrennte Redoxteilreaktionen können Elektronen durch einen äußeren Leiter fließen lassen.",
+                "en": "Separated redox reactions drive electrons through an external conductor while ions balance charge internally."
+              }
+            ],
+            [
+              {
+                "de": "Warum betrifft das Umwelt und Alltag?",
+                "en": "Why does this matter environmentally?"
+              },
+              {
+                "de": "Batterien benötigen Rohstoffe und geeignete Entsorgung.",
+                "en": "Batteries require resources and proper disposal."
+              }
+            ]
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "🧩",
+          "title": {
+            "de": "Dein nächster Schritt",
+            "en": "Your next step"
+          },
+          "text": {
+            "de": "Beantworte die Einstiegsfrage mit zwei passenden Fachbegriffen. Ergänze ein eigenes Beispiel oder eine Frage, die noch offen ist. Danach kommen die drei Abschlussaufgaben.",
+            "en": "Answer the opening question using two relevant terms. Add your own example or an unresolved question. The three final activities follow next."
+          }
+        },
+        {
+          "kind": "sources",
+          "items": [
+            {
+              "label": {
+                "de": "Hamburg: Chemie, Gymnasium",
+                "en": "Hamburg: chemistry curriculum"
+              },
+              "url": "https://dokumente.hamburg.de/resource/blob/798504/525ea40e785e1788a07082bfd216a72d/chemie-data.pdf#page=26"
+            },
+            {
+              "label": {
+                "de": "Hamburg: Chemie, Stadtteilschule",
+                "en": "Hamburg: comprehensive school chemistry"
+              },
+              "url": "https://dokumente.hamburg.de/resource/blob/798370/d2ebe12ab087b60136959e18fc89074a/chemie-data.pdf#page=29"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "kind": "cloze",
+      "title": {
+        "de": "1. Lückentext",
+        "en": "1. Fill in the blanks"
+      },
+      "intro": {
+        "de": "Ergänze die acht Lücken mit passenden Begriffen aus den Erklärungen. Du darfst zurückblättern.",
+        "en": "Complete the eight gaps using terms from the explanations. You may look back."
+      },
+      "text": {
+        "de": "Zur Erinnerung: Elektrische Leitung braucht bewegliche ___. In einer ___ können sie sich bewegen. ___ kann Ionen aus dem Gitter lösen und ___ bilden. Getrennte Redoxteilreaktionen können ___ durch einen äußeren Leiter fließen lassen. Innen ermöglicht Ionenbewegung den ___. Batterien benötigen ___ und geeignete ___.",
+        "en": "Remember: Conduction needs mobile ___. Ions are fixed in a solid lattice but mobile in ___. ___ can separate ions and form ___. Separated redox reactions drive ___ through an external conductor while ions ___ charge internally. Batteries require ___ and proper ___."
+      }
+    },
+    {
+      "kind": "compare",
+      "title": {
+        "de": "2. Erklären und vergleichen",
+        "en": "2. Explain and compare"
+      },
+      "intro": {
+        "de": "Erkläre den Zusammenhang in drei bis fünf Sätzen. Nutze passende Begriffe und begründe deine Antwort.",
+        "en": "Explain the connection in three to five sentences. Use relevant terms and justify your answer."
+      },
+      "text": {
+        "de": "Unterscheide Metall- und Lösungsleitung.",
+        "en": "Compare charge transport in a metal and in a salt solution."
+      }
+    },
+    {
+      "kind": "reflect",
+      "title": {
+        "de": "3. Deine Idee für den Alltag",
+        "en": "3. Your idea for everyday life"
+      },
+      "intro": {
+        "de": "Entwickle eine eigene Idee und begründe sie. Mehrere Antworten sind möglich; entscheidend ist deine nachvollziehbare Erklärung.",
+        "en": "Develop and justify your own idea. Several answers are possible; what matters is your reasoning."
+      },
+      "text": {
+        "de": "Ein Batterieplan zeigt nur den äußeren Draht und behauptet: „Innen braucht sich nichts zu bewegen.“ Ergänze den fehlenden Ladungsausgleich und erkläre seine Bedeutung.",
+        "en": "A battery diagram shows only the external wire and claims: “Nothing needs to move inside.” Add the missing charge balance and explain why it matters."
+      }
+    }
+  ]
+}

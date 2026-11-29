@@ -1,0 +1,60 @@
+{
+  "pathFile": "03-tinte-stab-und-maschine.json",
+  "title": "Tinte, Stab und Maschine",
+  "thinkingAfter": [
+    8,
+    18
+  ],
+  "coverage": {
+    "screens": [
+      "Unsichtbare Tinte",
+      "Der Stab der Spartaner",
+      "Die Scheibe",
+      "Die Maschine, die nie lügt – fast",
+      "Verstecken oder Verschlüsseln"
+    ],
+    "cloze": [
+      "Tinte",
+      "Text",
+      "Nachricht",
+      "Steganographie",
+      "Skytale",
+      "dicken",
+      "Schrift",
+      "Schlüssel",
+      "Enigma",
+      "Walzen",
+      "eingestellt",
+      "Rejewski",
+      "Turing",
+      "sich selbst"
+    ],
+    "compare": "Für Zettel in der Klasse gibt es zwei Schulen: unsichtbare Tinte oder Caesar-Verschlüsselung. Vergleiche beide – was schützt wovor, und was passiert jeweils, wenn der Zettel gefunden wird?",
+    "reflect": "Wo versteckst du Nachrichten im Alltag – Spitzname, Insider-Witz, Emoji-Code? Ist das schon Steganographie? Und wo wird aus Spaß Ernst?"
+  },
+  "editorialSources": [
+    "https://www.rfc-editor.org/rfc/rfc8446"
+  ],
+  "turns": [
+    "Eine verschlüsselte Nachricht sieht verdächtig aus, selbst wenn niemand sie lesen kann. Was wäre, wenn andere gar nicht bemerken, dass eine Nachricht vorhanden ist? Damit beginnt ein anderer Zweig der Geheimkommunikation.",
+    "Steganographie versteckt die Existenz einer Botschaft. Verschlüsselung verändert dagegen ihren lesbaren Inhalt. Das sind zwei unterschiedliche Ziele, die man auch miteinander verbinden kann.",
+    "Historische unsichtbare Tinte ist ein Beispiel fürs Verstecken. Bestimmte Stoffe auf Papier werden erst bei einer Behandlung sichtbar. Für diese Lerneinheit brauchst du dafür kein Feuerexperiment.",
+    "Halte Papier nicht über eine Kerze und erhitze nichts eigenständig. Eine Zeichnung oder ein ungefährlicher Papiercode reicht, um die Idee zu vergleichen. Die Sicherheit eines Unterrichtsversuchs geht vor Geheimagentenromantik.",
+    "Wird die versteckte Stelle gefunden, kann der Text unmittelbar lesbar sein. Das Versteck allein schützt dann nicht weiter. Eine zusätzliche Verschlüsselung würde eine andere Schutzschicht hinzufügen.",
+    "Die Skytale wird als historischer Stab mit einem darumgewickelten Streifen beschrieben. Darauf geschriebene Buchstaben erscheinen nach dem Abwickeln anders verteilt. Ein passender Stab bringt die Ordnung wieder zurück.",
+    "Dabei werden Zeichen vor allem umgeordnet. Der notwendige Umfang des Stabs ist Teil des Hilfsmittels. Für ernsthafte Geheimnisse wäre ein solcher einfacher Trick leicht zu untersuchen.",
+    "Was erfährt jemand beim Finden eines normalen verschlüsselten Zettels? Und was bei einem zuvor unsichtbaren, nun sichtbaren Text? Überlege getrennt, was entdeckt und was schon verstanden wurde.",
+    "Eine drehbare Chiffrierscheibe kannst du aus Papier nachbauen. Zwei Alphabete werden gegeneinander verschoben. So siehst du das Verhältnis zwischen Klartext, Geheimtext und gewählter Einstellung.",
+    "Sie ist ein Lernmodell für Ersetzung und Schlüsselwahl. Eine bequemere Maschine macht aus einer schwachen Regel nicht automatisch eine starke. Entscheidend bleibt, welche Muster und Möglichkeiten ein Angreifer ausnutzen kann.",
+    "Die Enigma verwendete rotierende Walzen und weitere Verbindungen. Beim Tippen veränderte sich die Ersetzung. Dieselbe Taste konnte deshalb an verschiedenen Stellen unterschiedliche verschlüsselte Zeichen erzeugen.",
+    "Die Anfangseinstellungen und die Bedienung waren wichtig. Auch wiederkehrende Formulierungen und menschliche Fehler halfen beim Entziffern. Sicherheit hängt nicht nur vom beeindruckenden Gehäuse einer Maschine ab.",
+    "Eine bekannte Eigenschaft vieler Enigma-Ausführungen war, dass kein Buchstabe in sich selbst verschlüsselt wurde. Auch eine scheinbar harmlose Besonderheit kann die Suche nach einer passenden Einstellung erleichtern.",
+    "Die Entzifferung war Teamarbeit über Ländergrenzen hinweg. Polnische Kryptologen um Marian Rejewski leisteten frühe entscheidende Beiträge. Später arbeiteten unter anderem Alan Turing und viele weitere Menschen in Bletchley Park daran.",
+    "Die Geschichte sollte deshalb nicht zu einem einzigen einsamen Genie verkürzt werden. Mathematische Ideen, Geräte, gewonnene Informationen und praktische Organisation wirkten zusammen.",
+    "Für deine Vergleichsaufgabe stellst du Steganographie und Caesar-Verschlüsselung gegenüber. Was sieht ein Finder? Was braucht er danach zum Lesen? Benenne für beide die Grenze.",
+    "Du kannst auch eine versteckte und zusätzlich verschlüsselte Nachricht betrachten. Dann musst du beide Fragen beantworten: Ist die Botschaft gefunden und ist ihr Inhalt bereits verstanden?",
+    "Ein Insiderwitz oder ein Emoji kann für Außenstehende unverständlich sein. Ist damit schon die Existenz einer Botschaft verborgen oder nur ihre Bedeutung? Überlege, welcher Vergleich wirklich passt.",
+    "Verwende für eigene Versuche nur harmlose erfundene Inhalte. Andere Menschen auszuschließen oder Bloßstellungen zu verstecken ist kein Lernziel. Gute Geheimkommunikation schützt Rechte, statt Verantwortung zu umgehen.",
+    "Die Geschichte liefert dir mehr als alte Maschinen. Sie zeigt unterschiedliche Schutzideen und ihre Grenzen. Wer Verstecken, Umordnen und Verschlüsseln auseinanderhält, kann heutige Sicherheitsversprechen deutlich besser hinterfragen."
+  ]
+}

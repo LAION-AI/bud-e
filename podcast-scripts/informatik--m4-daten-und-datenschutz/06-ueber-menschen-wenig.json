@@ -1,0 +1,58 @@
+{
+  "pathFile": "06-ueber-menschen-wenig.json",
+  "title": "Über Menschen wenig, über Macht viel",
+  "thinkingAfter": [
+    8,
+    18
+  ],
+  "coverage": {
+    "screens": [
+      "Zwei Richtungen, ein Ziel",
+      "Der häufigste Denkfehler",
+      "„Ich habe doch nichts zu verbergen“",
+      "Wen schützt das?"
+    ],
+    "cloze": [
+      "Informationsfreiheit",
+      "Staat",
+      "Personen",
+      "erlaubt",
+      "geheim",
+      "Transparenzgesetz",
+      "Transparenz",
+      "Macht",
+      "verbergen",
+      "Schuld",
+      "Fragen"
+    ],
+    "compare": "Nenne einen Fall, in dem Datenschutz und Informationsfreiheit in dieselbe Richtung ziehen, und einen, in dem sie sich widersprechen. Für den zweiten Fall: Beschreibe, wer jeweils etwas gewinnt und wer etwas verliert, und begründe, welcher Seite du den Vorrang geben würdest. Sieh dir außerdem das Hamburgische Transparenzportal an, such dir ein veröffentlichtes Dokument aus und beschreibe kurz, welche Angaben darin stehen und welche geschwärzt oder weggelassen wurden - und ob du das jeweils nachvollziehen kannst.",
+    "reflect": "Würdest du einem Fremden dein entsperrtes Handy für zehn Minuten überlassen? Wenn nein - was genau hättest du zu verbergen, und vor wem eigentlich? Fast nie geht es um etwas Verbotenes; es geht darum, dass Zusammenhänge verloren gehen, wenn Fremde mitlesen. Überlege außerdem: Wenn Datenschutz vor allem Menschen schützt, die unbequeme Fragen stellen, Kranke, Verschuldete oder Verliebte - was folgt daraus für jemanden, der selbst gerade nichts zu verbergen hat?"
+  },
+  "editorialSources": [
+    "https://commission.europa.eu/law/law-topic/data-protection/information-individuals_en",
+    "https://eur-lex.europa.eu/eli/reg/2016/679/oj",
+    "https://datenschutz-hamburg.de/informationsfreiheit/informationen-zum-hmbtg"
+  ],
+  "turns": [
+    "Du möchtest deine privaten Nachrichten nicht öffentlich zeigen. Gleichzeitig möchtest du wissen, wofür eine Behörde Geld ausgibt. Widerspricht sich das? Nein: Hier geht es um zwei verschiedene Blickrichtungen.",
+    "Datenschutz schützt personenbezogene Angaben und die Rechte der betroffenen Menschen. Informationsfreiheit eröffnet unter gesetzlichen Voraussetzungen Zugang zu amtlichen Informationen. Beide können helfen, Macht nachvollziehbar zu begrenzen.",
+    "Der Unterschied lautet nicht einfach geheim gegen öffentlich. Entscheidend ist auch, um wessen Informationen es geht, welcher Zweck verfolgt wird und welche Rechte betroffen sind.",
+    "In Hamburg gibt es ein Transparenzgesetz. Bestimmte amtliche Informationen werden im Transparenzportal veröffentlicht. Du kannst dort recherchieren, ohne erst jeden einzelnen Inhalt persönlich anfordern zu müssen.",
+    "Das heißt nicht, dass jedes Dokument mit jedem Detail veröffentlicht werden muss. Es gibt Ausnahmen und Schutzgründe, beispielsweise für personenbezogene Angaben. Solche Grenzen müssen sich auf nachvollziehbare Regeln stützen.",
+    "Ein veröffentlichter Vertrag kann deshalb geschwärzte Stellen enthalten. Eine Schwärzung ist nicht automatisch Vertuschung. Du kannst fragen, was geschützt werden soll und ob die Begründung zum Umfang passt.",
+    "Manchmal lassen sich beide Ziele zugleich erreichen: Die Kosten eines öffentlichen Vorhabens werden sichtbar, private Kontaktdaten bleiben verborgen. Öffentlichkeit braucht nicht zwingend die Preisgabe aller beteiligten Personen.",
+    "Welche Angaben würdest du bei einem öffentlichen Bauprojekt erfahren wollen? Welche privaten Angaben einzelner Beschäftigter brauchst du dafür nicht? Überlege, wie du Kontrolle und Schutz gleichzeitig ermöglichen könntest.",
+    "Für die Vergleichsaufgabe suchst du einen solchen gemeinsamen Fall. Danach einen möglichen Konflikt: Eine Information wäre aufschlussreich, könnte aber eine Person empfindlich treffen. Beschreibe beide Interessen fair.",
+    "Eine begründete Abwägung erklärt, wer etwas gewinnt, wer etwas verliert und welche mildere Lösung möglich wäre. Vielleicht reichen zusammengefasste Zahlen statt einzelner Namen. Vielleicht braucht es genaue Angaben für die Kontrollfrage.",
+    "Der Satz Ich habe nichts zu verbergen übersieht oft einen anderen Gedanken: Privates muss nicht verboten sein, um schützenswert zu sein. Ein Liebesbrief oder eine gesundheitliche Sorge ist kein Schuldeingeständnis.",
+    "Stell dir vor, ein Fremder liest zehn Minuten lang dein entsperrtes Handy. Das kann dir unangenehm sein, obwohl du nichts Unrechtes getan hast. Es fehlen Vertrauen und der passende Zusammenhang.",
+    "Außerdem stehen auf deinem Handy Nachrichten anderer Menschen. Die Entscheidung betrifft deshalb nicht nur dich. Wer Informationen teilt, kann gleichzeitig die Privatsphäre von Freunden oder Familie berühren.",
+    "Datenschutz schützt auch Menschen, die gerade besonders verletzlich sind oder unbequeme Fragen stellen. Dass du persönlich im Moment wenig Sorge hast, macht gemeinsame Schutzregeln nicht nutzlos.",
+    "Das bedeutet nicht, dass jede Veröffentlichung automatisch schädlich ist. Betroffene können bewusst Öffentlichkeit suchen. Wichtig sind Zusammenhang, Entscheidungsmöglichkeiten und die Rechte weiterer Personen.",
+    "Im Transparenzportal wählst du ein öffentliches Dokument, das dich interessiert. Notiere, welche Art von Informationen enthalten ist. Persönliche Daten musst du dafür weder suchen noch sammeln.",
+    "Prüfe anschließend, ob Angaben weggelassen oder geschwärzt sind und wie du das einschätzt. Wenn du den Grund nicht kennst, formuliere eine offene Frage statt eine sichere Behauptung.",
+    "Was würde sich ändern, wenn du heute nichts verbergen möchtest, morgen aber wegen einer Krankheit Hilfe suchst? Überlege, warum Schutzregeln auch für unbekannte zukünftige Lebenslagen sinnvoll sein können.",
+    "Du darfst beim Nachdenken widersprüchliche Interessen sehen. Gute Regeln machen solche Konflikte nicht unsichtbar, sondern verlangen nachvollziehbare Gründe. Genau deshalb gehören Transparenz und Datenschutz in dieselbe Diskussion.",
+    "Als Leitidee bleibt: Über persönliche Lebensdetails nicht mehr als nötig, über öffentliche Verantwortung möglichst nachvollziehbar. Du kannst beide Anliegen vertreten, ohne aus Privatsphäre ein Hindernis für jede öffentliche Kontrolle zu machen."
+  ]
+}

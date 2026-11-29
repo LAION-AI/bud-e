@@ -1,4 +1,5 @@
 import { useEffect, useState } from "preact/hooks";
+import ClassroomMaterialAdmin from "../components/ClassroomMaterialAdmin.tsx";
 import {
   keyAllowanceText,
   type OpenRouterBalance,
@@ -52,7 +53,7 @@ const features: Array<{ id: Feature; label: string; description: string }> = [
   {
     id: "chat",
     label: "Sprache & Bilder verstehen",
-    description: "Das Standardmodell für den Klassenchat.",
+    description: "Das Standardmodell für den Gruppenchat.",
   },
   {
     id: "tts",
@@ -358,7 +359,7 @@ export default function ClassroomAdmin({ brand }: { brand: string }) {
       }
       setMe(result.state);
       setFeedback({
-        title: "Klassenchat ist offen",
+        title: "Gruppenchat ist offen",
         message: `Der Schülerlink wurde geprüft. Freigegeben bis ${
           new Date(result.state.expiresAt).toLocaleString("de-DE")
         }.`,
@@ -519,7 +520,7 @@ export default function ClassroomAdmin({ brand }: { brand: string }) {
   if (!ready) {
     return (
       <div class="py-20 text-center text-slate-500">
-        Lade deinen Klassenraum …
+        Lade deinen Gruppenraum …
       </div>
     );
   }
@@ -535,14 +536,14 @@ export default function ClassroomAdmin({ brand }: { brand: string }) {
             class="mb-2 h-16 w-16"
           />
           <p class="text-sm font-bold uppercase tracking-widest text-indigo-600">
-            Dein Klassenraum
+            Dein Gruppenraum
           </p>
           <h1 class="mt-2 text-3xl font-bold text-slate-900">
             Ein Link für deine Stunde.
           </h1>
           <p class="mt-3 text-slate-600">
             Wähle ein Pseudonym, hinterlege deinen eigenen API-Key und
-            entscheide, wann die Klasse mit {brand} chatten darf.
+            entscheide, wann die Gruppe mit {brand} chatten darf.
           </p>
         </div>
         <div class="mb-5 flex gap-2" role="tablist">
@@ -644,7 +645,7 @@ export default function ClassroomAdmin({ brand }: { brand: string }) {
             {busy
               ? "Bitte warten …"
               : mode === "register"
-              ? "Klassenraum anlegen"
+              ? "Gruppenraum anlegen"
               : "Einloggen"}
           </button>
         </form>
@@ -662,7 +663,7 @@ export default function ClassroomAdmin({ brand }: { brand: string }) {
         <div class="flex flex-wrap items-start justify-between gap-4">
           <div>
             <p class="text-sm font-bold uppercase tracking-widest text-indigo-600">
-              Klassenraum · {me.provider}
+              Gruppenraum · {me.provider}
             </p>
             <h1 class="mt-1 text-3xl font-bold text-slate-900">{me.slug}</h1>
             <p class="mt-2 text-slate-600">
@@ -684,7 +685,7 @@ export default function ClassroomAdmin({ brand }: { brand: string }) {
           </button>
         </div>
         <div class="mt-6 rounded-2xl bg-indigo-50 p-5">
-          <p class="font-semibold text-indigo-900">Link für deine Klasse</p>
+          <p class="font-semibold text-indigo-900">Link für deine Gruppe</p>
           <a href={classroomUrl} class="break-all text-indigo-700 underline">
             {classroomUrl}
           </a>
@@ -703,6 +704,8 @@ export default function ClassroomAdmin({ brand }: { brand: string }) {
           </p>
         </div>
       </div>
+
+      <ClassroomMaterialAdmin key={me.slug} slug={me.slug} />
 
       <div class="grid gap-6 md:grid-cols-2">
         <section class="rounded-3xl bg-white/95 p-6 shadow-lg">
@@ -825,7 +828,7 @@ export default function ClassroomAdmin({ brand }: { brand: string }) {
                 run(async () => {
                   await api("deactivate");
                   await refresh();
-                  setNotice("Klassenchat geschlossen.");
+                  setNotice("Gruppenchat geschlossen.");
                 })}
             >
               Sofort schließen
@@ -865,7 +868,7 @@ export default function ClassroomAdmin({ brand }: { brand: string }) {
                 />
                 <span class="mt-1 block text-xs font-normal text-slate-600">
                   Wird nur für diese Abfrage übertragen, nicht gespeichert und
-                  nicht für den Klassenchat verwendet. Die Kontozugehörigkeit
+                  nicht für den Gruppenchat verwendet. Die Kontozugehörigkeit
                   zum Chat-Key wird nicht geprüft.
                 </span>
               </label>
@@ -938,7 +941,7 @@ export default function ClassroomAdmin({ brand }: { brand: string }) {
               run(async () => {
                 if (
                   !confirm(
-                    "Key wirklich ersetzen? Der Klassenchat wird geschlossen und die Modellauswahl zurückgesetzt.",
+                    "Key wirklich ersetzen? Der Gruppenchat wird geschlossen und die Modellauswahl zurückgesetzt.",
                   )
                 ) return;
                 await api("replace-key", {

@@ -11,6 +11,13 @@
   "icon": "⚡",
   "accent": "amber",
   "minutes": 12,
+  "podcast": {
+    "src": "/learning-audio/elektrizitaetslehre-energie-und-leistung-de.mp3",
+    "language": "de",
+    "filename": "energie-und-leistung.mp3",
+    "transcript": "/learning-audio/elektrizitaetslehre-energie-und-leistung-de.txt",
+    "durationSeconds": 274.032
+  },
   "screens": [
     {
       "key": "watt",

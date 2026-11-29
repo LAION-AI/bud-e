@@ -1,0 +1,27 @@
+{
+ "pathFile":"01-c1-r-01.json", "title":"Was ist anders, wenn etwas schmilzt oder verbrennt?",
+ "coverage":{"screens":["Ist jede sichtbare Veränderung eine Reaktion?","Was bedeuten Blasen und Farbänderung?","Kann eine Reaktion umgekehrt werden?","Was wird wirklich umgebaut?","Was kannst du jetzt erklären?"],"cloze":["Reaktion","Edukte","Gasentwicklung","Sieden","Umkehrbarkeit","Aufwand","Atome","Systemgrenzen"],"compare":"Eisschmelzen und Holzverbrennung bezüglich erhaltener Stoffidentität und neuer Stoffe vergleichen.","reflect":"Die Behauptung, jedes veränderte Aussehen sei eine Reaktion, mit Gegenbeispiel und Prüfkriterium beantworten."},
+ "thinkingAfter":[6,13,19],
+ "turns":[
+  "Eis schmilzt, Holz verbrennt. Beide Vorgänge verändern das Aussehen. Entstehen deshalb bei beiden automatisch neue Stoffe?",
+  "Nein. Bei einer chemischen Reaktion entstehen neue Stoffe mit anderen Eigenschaften. Die Ausgangsstoffe heißen Edukte, die entstandenen Stoffe Produkte.",
+  "Beim Schmelzen bleibt die Stoffidentität erhalten: Aus festem Wasser wird flüssiges Wasser. Eine sichtbare Veränderung allein entscheidet also nicht.",
+  "Bei der Verbrennung von Holz entstehen dagegen neue Stoffe. Wir vergleichen hier Beschreibungen, ohne selbst etwas anzuzünden.",
+  "Gasentwicklung oder Farbänderung können Hinweise auf eine Reaktion sein. Doch eine Beobachtung ist noch keine fertige Erklärung ihres Ursprungs.",
+  "Blasen entstehen zum Beispiel auch beim Sieden, ohne dass allein dadurch neue Stoffe gebildet werden. Welche weiteren Beobachtungen wären hilfreich?",
+  "Eine begründete Deutung berücksichtigt mehrere passende Beobachtungen und prüft, welche Stoffe vorher und nachher vorhanden sind.",
+  "Kann man eine Reaktion rückgängig machen? Umkehrbarkeit heißt, dass unter passenden Bedingungen ein Rückweg möglich ist.",
+  "Das geschieht nicht immer spontan oder ohne Aufwand. Geeignete weitere Reaktionen können aus Produkten wieder Ausgangsstoffe entstehen lassen.",
+  "Eine einfache Rückspultaste für jeden Alltagsvorgang folgt daraus nicht. Welche Bedingungen wären für eine behauptete Umkehrung zu prüfen?",
+  "Im Teilchenmodell werden bei einer gewöhnlichen chemischen Reaktion Atome neu angeordnet. Das ist eine Erklärungsebene, nicht unmittelbar sichtbares Zuschauen.",
+  "Stoffumwandlung bedeutet nicht, dass Masse aus dem Nichts entsteht. Für eine genaue Bilanz brauchen wir eine klare Systemgrenze.",
+  "Gas kann aus einem offenen Gefäß entweichen oder aus der Umgebung hinzukommen. Beobachtbarer Rückstand und gesamtes System sind nicht automatisch dasselbe.",
+  "Welche Beobachtung gehört zur Stoffwelt, und welche Aussage ist ein Teilchenmodell? Halte beide Ebenen beim Erklären auseinander.",
+  "Beantworte die Einstiegsfrage mit zwei Fachbegriffen. Ergänze ein gedankliches Beispiel oder eine offene Frage.",
+  "Im Lückentext helfen Reaktion, Edukte, Gasentwicklung und Sieden sowie Umkehrbarkeit, Aufwand, Atome und Systemgrenzen.",
+  "Vergleiche Eisschmelzen und Holzverbrennung: Wo bleibt die Stoffidentität erhalten, und wo entstehen neue Stoffe?",
+  "Jemand behauptet: Alles, was anders aussieht, ist eine chemische Reaktion. Welches Gegenbeispiel zeigt, dass die Aussage zu weit geht?",
+  "Nenne zusätzlich ein geeignetes Prüfkriterium. Ein einzelner optischer Effekt genügt nicht als sicherer Beweis neuer Stoffe.",
+  "So unterscheiden wir Beobachtung, Reaktion und Modell, ohne aus jeder Veränderung dieselbe Geschichte zu machen."
+ ]
+}

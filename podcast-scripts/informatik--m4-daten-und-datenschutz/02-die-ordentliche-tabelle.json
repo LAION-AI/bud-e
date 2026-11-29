@@ -1,0 +1,55 @@
+{
+  "pathFile": "02-die-ordentliche-tabelle.json",
+  "title": "Die sehr ordentliche Tabelle",
+  "thinkingAfter": [
+    8,
+    18
+  ],
+  "coverage": {
+    "screens": [
+      "Zeilen, Spalten und ein Versprechen",
+      "Wer alles eine Datenbank über dich führt",
+      "Zwei Tabellen, ein Mensch",
+      "Du bist die Zeile"
+    ],
+    "cloze": [
+      "Datenbank",
+      "Datensatz",
+      "Feld",
+      "Schlüssel",
+      "suchen",
+      "verbinden",
+      "Namen",
+      "pseudonymisiert"
+    ],
+    "compare": "Stell dir vor, eure Klasse sammelt für ein Projekt die Lieblingsbücher aller Mitschüler - einmal auf losen Zetteln, einmal in einer Tabelle mit den Spalten Name, Titel, Autor, Seitenzahl und Jahr. Beschreibe für beide Formen, wie du vorgehen würdest, um herauszufinden, welches Buch am häufigsten genannt wurde und welcher Autor mehrfach vorkommt. Erkläre daran, was die festen Spalten leisten und was sie kosten - und nenne eine Angabe, die im Zettelkasten Platz hätte, in der Tabelle aber nicht.",
+    "reflect": "Über dich existieren Dutzende Tabellen an Orten, die du nie betreten hast. In welche würdest du am liebsten einmal hineinsehen - in die deiner Schule, deines Handynetzes, eines Onlineshops? Überlege, was du dort zu finden erwartest und was dich überraschen würde. Und dann: Warum eigentlich hast du bisher nicht nachgesehen, obwohl du ein Recht darauf hast? Genau davon handelt ein späterer Pfad dieses Moduls."
+  },
+  "editorialSources": [
+    "https://commission.europa.eu/law/law-topic/data-protection/information-individuals_en",
+    "https://eur-lex.europa.eu/eli/reg/2016/679/oj",
+    "https://datenschutz-hamburg.de/informationsfreiheit/informationen-zum-hmbtg"
+  ],
+  "turns": [
+    "Du möchtest wissen, welches Buch in eurer Klasse besonders beliebt ist. Vor dir liegen dreißig unterschiedlich beschriebene Zettel. Wie könntest du dieselbe Frage beantworten, wenn alle Angaben ordentlich in einer Tabelle stünden?",
+    "Eine Tabelle besteht aus Zeilen und Spalten. In einer einfachen Datensammlung beschreibt jede Zeile einen Eintrag. Die Spalten geben vor, welche Angaben an derselben Stelle stehen sollen.",
+    "Eine Zeile heißt hier Datensatz. Eine einzelne Angabe liegt in einem Feld. Bei Lieblingsbüchern könnten die Spalten etwa Titel, Autor und Seitenzahl heißen.",
+    "Eine Datenbank verwaltet solche Daten geordnet und nach Regeln. Sie kann mehrere Tabellen und Verbindungen enthalten. Eine einzelne Tabelle ist also ein guter Einstieg, aber noch nicht das ganze Bild.",
+    "Damit du gleich aussehende Einträge unterscheiden kannst, erhält jeder einen eindeutigen Schlüssel. Das kann eine Nummer sein. Zwei Menschen mit demselben Namen brauchen trotzdem verschiedene Kennungen.",
+    "Die feste Struktur ist zugleich Einschränkung und Stärke. Du musst dich auf passende Felder einigen. Dafür kannst du anschließend verlässlich suchen, zählen und sortieren.",
+    "Wenn jede Person Erscheinungsjahre anders einträgt, wird der Vergleich schwierig. Einheitliche Datentypen und Schreibweisen helfen. Ein Feld mit Zahlen ist für eine andere Frage geeignet als ein freier Kommentar.",
+    "Welche Information geht verloren, wenn aus einem ganzen Leseerlebnis nur Titel und Seitenzahl werden? Und welche neue Frage lässt sich dadurch leichter beantworten? Überlege beide Seiten der Ordnung.",
+    "Der freie Zettel lässt Raum für Begeisterung und Zweifel. Die feste Tabelle erleichtert etwa das Zählen wiederkehrender Titel. Keine Form ist für jeden Zweck automatisch überlegen.",
+    "Viele Stellen brauchen Datensammlungen, etwa eine Bibliothek für Ausleihen. Daraus folgt aber nicht, dass jede zusätzliche Angabe nützlich oder jede mögliche spätere Verknüpfung erlaubt wäre.",
+    "Besonders interessant wird es, wenn zwei Tabellen zusammenpassen. In einer steht eine Kundennummer mit einer Adresse, in einer anderen dieselbe Nummer mit einem Einkauf. Die gemeinsame Kennung verbindet die Angaben.",
+    "Diese Verbindung liefert mehr Wissen als jede Tabelle allein. Dafür ist nicht immer ein Name notwendig. Auch eine gleichbleibende Gerätekennung kann Aktivitäten aus verschiedenen Zusammenhängen verknüpfen.",
+    "Wenn Namen durch Nummern ersetzt sind, spricht man häufig von Pseudonymisierung. Die Zuordnung bleibt unter Umständen mit Zusatzwissen möglich. Pseudonymisiert heißt deshalb nicht automatisch anonym.",
+    "Anonym wäre eine Angabe erst, wenn eine Person unter den maßgeblichen Umständen nicht mehr identifizierbar ist. Ob das gelungen ist, kannst du nicht allein an der fehlenden Namensspalte ablesen.",
+    "In einer Streaming-Liste könnten abgespielte und übersprungene Titel stehen. Eine Kantinenkarte erzeugt andere Einträge. Solche Beispiele zeigen, dass viele alltägliche Handlungen in eine tabellarische Form passen.",
+    "Für deine Vergleichsaufgabe beschreibst du das Vorgehen mit Zetteln und mit einer Tabelle. Wie findest du den häufigsten Buchtitel? Wie erkennst du einen mehrfach genannten Autor?",
+    "Nenne außerdem eine Zusatzbemerkung, die auf einem Zettel Platz hätte, in der gewählten Tabelle aber nicht. Damit zeigst du, dass jede Ordnung auch eine Auswahl trifft.",
+    "In welche Datensammlung würdest du gerne Einblick bekommen? Überlege, welche Felder du dort erwartest und welches dich überraschen würde. Du musst keine echten persönlichen Auszüge im Unterricht zeigen.",
+    "Ein nummerierter Eintrag ist immer nur ein Ausschnitt. Er enthält nicht die ganze Geschichte eines Menschen. Eine ordentliche Tabelle kann korrekt aussehen und trotzdem etwas Wichtiges nicht erfassen.",
+    "Du verstehst jetzt Zeile, Feld und Schlüssel sowie die Wirkung einer Verknüpfung. Damit kannst du nicht nur Tabellen bauen, sondern auch fragen: Welche Ordnung hilft hier, und welche Informationen sollten wir lieber gar nicht sammeln?"
+  ]
+}

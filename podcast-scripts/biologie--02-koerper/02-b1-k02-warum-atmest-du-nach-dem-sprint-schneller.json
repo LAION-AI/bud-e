@@ -1,0 +1,52 @@
+{
+  "pathFile": "02-b1-k-02.json",
+  "title": "Warum atmest du nach dem Sprint schneller?",
+  "thinkingAfter": [
+    6,
+    13,
+    19
+  ],
+  "coverage": {
+    "screens": [
+      "Was verändert sich beim Sprint?",
+      "Wie kommt Luft in Kontakt mit dem Blut?",
+      "Warum wechseln die Gase die Seite?",
+      "Ist Atmen dasselbe wie Zellatmung?",
+      "Was kannst du jetzt erklären?"
+    ],
+    "cloze": [
+      "Muskeln",
+      "Atemfrequenz",
+      "Lungenbläschen",
+      "Kapillaren",
+      "Sauerstoff",
+      "Diffusion",
+      "Zellatmung",
+      "Kreislauf"
+    ],
+    "compare": "Sprint, erhöhten Sauerstoffbedarf und Bluttransport verknüpfen und Atmung von Zellatmung unterscheiden.",
+    "reflect": "Die Behauptung, schnelleres Atmen ermögliche immer beliebig langes Sprinten, anhand von Gasaustausch und Transport begrenzt beurteilen."
+  },
+  "turns": [
+    "Nach einem Sprint kann die Atmung schneller werden. Wie hängen Muskeln, Lunge und Blut dabei zusammen?",
+    "Bei Belastung setzen Muskeln mehr Energie um. Ihre Versorgung verändert sich, und Atmung und Kreislauf können darauf gemeinsam reagieren.",
+    "Atemfrequenz bezeichnet die Anzahl der Atemzüge pro Zeit. Der Puls beschreibt die fühlbare Druckwelle der Herzschläge.",
+    "Beide Werte können steigen. Ein einzelner Messwert beweist aber weder Fitness noch Krankheit und ist keine Diagnose.",
+    "Für unsere Überlegung musst du keinen Sprint machen und keine persönlichen Werte messen oder weitergeben. Ein Gedankenmodell reicht.",
+    "Luft gelangt über die Atemwege zu den Lungenbläschen. Ihre große Oberfläche und dünnen Wände erleichtern den Gasaustausch.",
+    "Direkt daneben liegen Kapillaren, die feinsten Blutgefäße. Luft und Blut vermischen sich dort nicht einfach miteinander.",
+    "Gase passieren die trennenden Schichten. Sauerstoff gelangt aus den Lungenbläschen ins Blut; Kohlenstoffdioxid bewegt sich überwiegend in die Gegenrichtung.",
+    "Diese Nettobewegungen entlang von Unterschieden der jeweiligen Gasbedingungen heißen Diffusion. Das Blut transportiert die Gase weiter.",
+    "Zeichne zwei Pfeile an der Lunge. Welche Richtung gehört zum Sauerstoff und welche überwiegend zum Kohlenstoffdioxid?",
+    "Lungenbläschen sind Austauschflächen und keine Vorratssäcke für eine ganze Sportstunde. Atmen, Gasaustausch und Bluttransport sind verbundene, aber verschiedene Aufgaben.",
+    "Atmung bewegt Luft und ermöglicht den Gasaustausch. Zellatmung bezeichnet dagegen eine Folge chemischer Reaktionen in Zellen.",
+    "Dabei werden energiereiche Stoffe unter Sauerstoffnutzung umgesetzt. Eine schnellere Atmung ist daher nicht einfach dasselbe wie Zellatmung.",
+    "Warum können Atmung und Kreislauf bei Belastung zusammen reagieren? Verbinde die Versorgung der Muskeln mit Lunge und Bluttransport.",
+    "Ein Trainingsvideo behauptet, schneller atmen reiche immer aus, um beliebig lange zu sprinten. Welche Grenze dieser Aussage fällt dir auf?",
+    "Für die Versorgung müssen mehrere Vorgänge zusammenpassen: Gasaustausch, Transport durch das Blut und die Nutzung in Zellen. Schnelleres Atmen allein garantiert keine beliebige Leistung.",
+    "Für den Lückentext helfen Muskeln, Atemfrequenz, Lungenbläschen, Kapillaren, Sauerstoff, Diffusion, Zellatmung und Kreislauf.",
+    "Erkläre den Zusammenhang von Sprint, Sauerstoffbedarf und Bluttransport in eigenen Worten. Du kannst ein vollständig erfundenes Beispiel verwenden.",
+    "Welche zwei Fachbegriffe helfen dir bei der Einstiegsfrage? Unterscheide dabei das Bewegen der Luft von den chemischen Vorgängen in Zellen.",
+    "Eine offene Frage darf bleiben. Aus dieser Erklärung lässt sich keine persönliche Leistungsbewertung oder medizinische Diagnose ableiten."
+  ]
+}

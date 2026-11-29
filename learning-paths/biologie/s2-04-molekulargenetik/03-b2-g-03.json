@@ -1,0 +1,339 @@
+{
+  "key": "b2-g03-wann-veraendert-ein-kleiner-dna-fehler-die-wirkung-eines-proteins",
+  "title": {
+    "de": "Wann verändert ein kleiner DNA-Fehler die Wirkung eines Proteins?",
+    "en": "When can a small DNA change alter a protein?"
+  },
+  "summary": {
+    "de": "Ein einzelner Buchstabe kann in einem Text viel ändern – oder kaum etwas. Wovon hängt die Wirkung einer DNA-Änderung ab?",
+    "en": "One letter can change a text greatly or barely at all. What determines the effect of a DNA change?"
+  },
+  "icon": "🧬",
+  "accent": "indigo",
+  "minutes": 25,
+  "screens": [
+    {
+      "key": "entdecken-1",
+      "title": {
+        "de": "Sind alle Sequenzänderungen gleich?",
+        "en": "Are sequence changes equivalent?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Ein einzelner Buchstabe kann in einem Text viel ändern – oder kaum etwas. Wovon hängt die Wirkung einer DNA-Änderung ab? Eine Genmutation verändert einen DNA-Abschnitt. Ihre Wirkung hängt von Stelle und Art der Veränderung ab. Ein Basenaustausch ersetzt eine Base; Insertion und Deletion fügen Material ein oder entfernen es. Gleiche Länge einer Änderung bedeutet nicht gleiche biologische Folge.",
+            "en": "One letter can change a text greatly or barely at all. What determines the effect of a DNA change? A gene mutation changes a DNA region. Substitution, insertion and deletion alter it differently. Location and type matter; equal-sized changes need not have equal effects."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Was unterscheidet Austausch, Einfügung und Verlust von Basen? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "What distinguishes substitution, insertion and deletion of bases? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-2",
+      "title": {
+        "de": "Warum kann ein Austausch stumm bleiben?",
+        "en": "Why can a substitution be silent?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Der genetische Code ordnet mehrere Codons derselben Aminosäure zu. Eine stille Mutation kann deshalb die Aminosäurefolge unverändert lassen. Missense bedeutet einen anderen Aminosäurebaustein, Nonsense ein vorzeitiges Stoppsignal. Das sind Folgen im Übersetzungsmodell, noch keine vollständige Krankheitsdiagnose.",
+            "en": "The genetic code can assign several codons to one amino acid. Silent, missense and nonsense changes differ in translation outcome, not automatically in a predictable clinical diagnosis."
+          }
+        },
+        {
+          "kind": "table",
+          "caption": {
+            "de": "Fiktive mRNA-Beispiele: AUG = Met, GCU/GCC = Ala, GAA = Glu, GUA = Val, UAA = Stopp",
+            "en": "Fictional mRNA: AUG = Met, GCU/GCC = Ala, GAA = Glu, GUA = Val, UAA = stop"
+          },
+          "head": [
+            {
+              "de": "Probe",
+              "en": "Sample"
+            },
+            {
+              "de": "Sequenz, gruppiert",
+              "en": "Grouped sequence"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "de": "Ausgangsbeispiel",
+                "en": "Reference"
+              },
+              {
+                "de": "AUG GCU GAA UAA",
+                "en": "AUG GCU GAA UAA"
+              }
+            ],
+            [
+              {
+                "de": "Variante 1",
+                "en": "Variant 1"
+              },
+              {
+                "de": "AUG GCC GAA UAA",
+                "en": "AUG GCC GAA UAA"
+              }
+            ],
+            [
+              {
+                "de": "Variante 2",
+                "en": "Variant 2"
+              },
+              {
+                "de": "AUG GCU GUA UAA",
+                "en": "AUG GCU GUA UAA"
+              }
+            ],
+            [
+              {
+                "de": "Variante 3",
+                "en": "Variant 3"
+              },
+              {
+                "de": "AUG GCU UAA UAA",
+                "en": "AUG GCU UAA UAA"
+              }
+            ]
+          ],
+          "highlightFirst": true
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Warum kann ein verändertes Codon dieselbe Aminosäure bedeuten? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "Why can a changed codon still specify the same amino acid? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-3",
+      "title": {
+        "de": "Was verändert das Leseraster?",
+        "en": "What changes the reading frame?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Codons werden in Dreiergruppen gelesen. Eine geeignete Verschiebung des Leserasters kann viele nachfolgende Gruppen verändern. Nicht jede Einfügung erzeugt denselben Effekt: Anzahl und Stelle zählen. Ein Sequenzvergleich muss deshalb Richtung, Start und Gruppierung deutlich zeigen.",
+            "en": "Codons are read in groups of three. A frameshift can alter many downstream groups. Insert size and location matter; diagrams need direction, start and grouping."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Nutze die Beispielsequenzen: Warum kann eine Verschiebung mehr als ein Codon verändern? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "Use the example sequences: why can a frameshift alter more than one codon? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-4",
+      "title": {
+        "de": "Was fehlt für eine Funktionsaussage?",
+        "en": "What is missing from a functional prediction?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Proteinfaltung, Menge, Zellkontext und weitere Faktoren beeinflussen Folgen. Eine veränderte Aminosäure ist nicht automatisch schädlich. Für eine Aussage zur Krankheitsrelevanz braucht man zusätzliche Befunde. Mit fiktiven Sequenzen kannst du Prinzipien untersuchen, ohne echte Gesundheitsdaten zu verwenden.",
+            "en": "Protein folding, amount and cellular context affect consequences. An altered amino acid is not automatically harmful. Clinical relevance needs additional evidence. Use fictional sequences."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Welche zusätzliche Information bräuchtest du, bevor du eine veränderte Aminosäure als schädlich einstufst? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "What extra information would you need before calling an altered amino acid harmful? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "zusammenhaenge",
+      "title": {
+        "de": "Was kannst du jetzt erklären?",
+        "en": "What can you explain now?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Zurück zur Einstiegsfrage: „Wann verändert ein kleiner DNA-Fehler die Wirkung eines Proteins?“ Die Merktabelle verbindet die vier Erklärungen. Wähle zwei davon und zeige, wie sie dir beim Beantworten helfen.",
+            "en": "Return to the opening question: “When can a small DNA change alter a protein?” The memory table connects four explanations. Choose two and show how they help you answer it."
+          }
+        },
+        {
+          "kind": "table",
+          "caption": {
+            "de": "Vier Zusammenhänge zum Merken",
+            "en": "Four connections to remember"
+          },
+          "head": [
+            {
+              "de": "Deine Frage",
+              "en": "Your question"
+            },
+            {
+              "de": "Die wichtige Idee",
+              "en": "The important idea"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "de": "Sind alle Sequenzänderungen gleich?",
+                "en": "Are sequence changes equivalent?"
+              },
+              {
+                "de": "Eine Genmutation verändert einen DNA-Abschnitt.",
+                "en": "A gene mutation changes a DNA region."
+              }
+            ],
+            [
+              {
+                "de": "Warum kann ein Austausch stumm bleiben?",
+                "en": "Why can a substitution be silent?"
+              },
+              {
+                "de": "Der genetische Code ordnet mehrere Codons derselben Aminosäure zu.",
+                "en": "The genetic code can assign several codons to one amino acid."
+              }
+            ],
+            [
+              {
+                "de": "Was verändert das Leseraster?",
+                "en": "What changes the reading frame?"
+              },
+              {
+                "de": "Codons werden in Dreiergruppen gelesen.",
+                "en": "Codons are read in groups of three."
+              }
+            ],
+            [
+              {
+                "de": "Was fehlt für eine Funktionsaussage?",
+                "en": "What is missing from a functional prediction?"
+              },
+              {
+                "de": "Proteinfaltung, Menge, Zellkontext und weitere Faktoren beeinflussen Folgen.",
+                "en": "Protein folding, amount and cellular context affect consequences."
+              }
+            ]
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "🧩",
+          "title": {
+            "de": "Dein nächster Schritt",
+            "en": "Your next step"
+          },
+          "text": {
+            "de": "Beantworte die Einstiegsfrage mit zwei passenden Fachbegriffen. Ergänze ein eigenes Beispiel oder eine Frage, die noch offen ist. Danach kommen die drei Abschlussaufgaben.",
+            "en": "Answer the opening question using two relevant terms. Add your own example or an unresolved question. The three final activities follow next."
+          }
+        },
+        {
+          "kind": "sources",
+          "items": [
+            {
+              "label": {
+                "de": "Hamburg: Biologie, Studienstufe",
+                "en": "Hamburg: biology, upper secondary"
+              },
+              "url": "https://dokumente.hamburg.de/resource/blob/123038/52efc40f9172394cea670444018b89a3/biologie-gyo-2022-data.pdf#page=20"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "kind": "cloze",
+      "title": {
+        "de": "1. Lückentext",
+        "en": "1. Fill in the blanks"
+      },
+      "intro": {
+        "de": "Ergänze die acht Lücken mit passenden Begriffen aus den Erklärungen. Du darfst zurückblättern.",
+        "en": "Complete the eight gaps using terms from the explanations. You may look back."
+      },
+      "text": {
+        "de": "Zur Erinnerung: Eine ___ verändert einen DNA-Abschnitt. Ein Basenaustausch ersetzt eine Base; Insertion und ___ fügen Material ein oder entfernen es. Der genetische ___ ordnet mehrere ___ derselben ___ zu. Eine geeignete Verschiebung des ___ kann viele nachfolgende Gruppen verändern. ___, Menge, Zellkontext und weitere Faktoren beeinflussen Folgen. Für eine Aussage zur Krankheitsrelevanz braucht man zusätzliche ___.",
+        "en": "Remember: A ___ changes a DNA region. Substitution, insertion and ___ alter it differently. The genetic ___ can assign several ___ to one ___. A ___ can alter many downstream groups. ___, amount and cellular context affect consequences. Clinical relevance needs additional ___."
+      }
+    },
+    {
+      "kind": "compare",
+      "title": {
+        "de": "2. Erklären und vergleichen",
+        "en": "2. Explain and compare"
+      },
+      "intro": {
+        "de": "Erkläre den Zusammenhang in drei bis fünf Sätzen. Nutze passende Begriffe und begründe deine Antwort.",
+        "en": "Explain the connection in three to five sentences. Use relevant terms and justify your answer."
+      },
+      "text": {
+        "de": "Nutze die fiktiven mRNA-Beispiele und die angegebene Codonhilfe. Vergleiche Variante 1 und Variante 2 mit dem Ausgangsbeispiel: Was bleibt bei der Übersetzung gleich, was ändert sich?",
+        "en": "Use the fictional mRNA table and codon key to compare variants 1 and 2 with the reference. What translation outcome stays the same and what changes?"
+      }
+    },
+    {
+      "kind": "reflect",
+      "title": {
+        "de": "3. Deine Idee für den Alltag",
+        "en": "3. Your idea for everyday life"
+      },
+      "intro": {
+        "de": "Entwickle eine eigene Idee und begründe sie. Mehrere Antworten sind möglich; entscheidend ist deine nachvollziehbare Erklärung.",
+        "en": "Develop and justify your own idea. Several answers are possible; what matters is your reasoning."
+      },
+      "text": {
+        "de": "Welche Zusatzdaten wären nötig, um Krankheitsrelevanz zu beurteilen?",
+        "en": "Name additional evidence needed before calling a variant disease-causing."
+      }
+    }
+  ]
+}

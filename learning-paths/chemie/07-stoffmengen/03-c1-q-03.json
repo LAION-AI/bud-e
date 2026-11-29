@@ -1,0 +1,338 @@
+{
+  "key": "c1-q03-warum-kannst-du-eine-reaktionsgleichung-nicht-beliebig-veraendern",
+  "title": {
+    "de": "Warum kannst du eine Reaktionsgleichung nicht beliebig verändern?",
+    "en": "Why can you not alter an equation however you like?"
+  },
+  "summary": {
+    "de": "Ein fehlender Koeffizient kann eine ganze Reaktionsgleichung falsch machen. Wie kontrollierst du sie, ohne die Stoffe zu verändern?",
+    "en": "A missing coefficient can make an entire reaction equation wrong. How can you check it without changing the substances?"
+  },
+  "icon": "⚖️",
+  "accent": "indigo",
+  "minutes": 20,
+  "screens": [
+    {
+      "key": "entdecken-1",
+      "title": {
+        "de": "Was muss bei einer Gleichung erhalten bleiben?",
+        "en": "What must an equation conserve?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Ein fehlender Koeffizient kann eine ganze Reaktionsgleichung falsch machen. Wie kontrollierst du sie, ohne die Stoffe zu verändern? Eine Reaktionsgleichung muss für jedes Element dieselbe Atomzahl auf beiden Seiten besitzen. Bei geladenen Teilchen muss auch die Ladungsbilanz stimmen. Eine hübsch symmetrische Schreibweise allein garantiert das nicht. Prüfe die beschriebenen Stoffe und die Bilanz getrennt.",
+            "en": "A missing coefficient can make an entire reaction equation wrong. How can you check it without changing the substances? A reaction equation conserves atom numbers for each element and total charge. Visual symmetry alone does not establish balance. Check substance identity and conservation separately."
+          }
+        },
+        {
+          "kind": "table",
+          "caption": {
+            "de": "Prüfbeispiel: 2 H₂ + O₂ → H₂O ist noch NICHT ausgeglichen",
+            "en": "Check this example: 2 H₂ + O₂ → H₂O is NOT yet balanced"
+          },
+          "head": [
+            {
+              "de": "Element",
+              "en": "Element"
+            },
+            {
+              "de": "Atome links",
+              "en": "Atoms left"
+            },
+            {
+              "de": "Atome rechts",
+              "en": "Atoms right"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "de": "Wasserstoff H",
+                "en": "Hydrogen H"
+              },
+              {
+                "de": "4",
+                "en": "4"
+              },
+              {
+                "de": "2",
+                "en": "2"
+              }
+            ],
+            [
+              {
+                "de": "Sauerstoff O",
+                "en": "Oxygen O"
+              },
+              {
+                "de": "2",
+                "en": "2"
+              },
+              {
+                "de": "1",
+                "en": "1"
+              }
+            ]
+          ],
+          "highlightFirst": true
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Was muss außer den Atomen bei geladenen Teilchen ausgeglichen sein? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "Besides atoms, what must balance when particles are charged? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-2",
+      "title": {
+        "de": "Was unterscheidet Index und Koeffizient?",
+        "en": "How do subscripts and coefficients differ?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Ein Index gehört zur Stoffformel, ein Koeffizient zählt passende Einheiten dieser Formel. Zum Ausgleichen verändert man Koeffizienten, nicht beliebig die Stoffe. Bei 2 H₂ + O₂ → 2 H₂O sind je vier Wasserstoffatome und zwei Sauerstoffatome auf beiden Seiten enthalten.",
+            "en": "A subscript defines composition; a coefficient counts formula units. Balance coefficients, not substance identities. In 2 H₂ + O₂ → 2 H₂O both sides contain four hydrogen and two oxygen atoms."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Was unterscheidet 2 H₂O von H₂O₂? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "What distinguishes 2 H₂O from H₂O₂? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-3",
+      "title": {
+        "de": "Wie werden daraus Mengenverhältnisse?",
+        "en": "How does this give amount ratios?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Die Koeffizienten zeigen Stoffmengenverhältnisse. Massenverhältnisse ergeben sich erst mit den molaren Massen. Gleiche Molekülzahl bedeutet nicht gleiche Grammzahl. Eine Rechnung braucht daher zuerst eine passende Gleichung und dann die Umrechnung zur gesuchten Größe.",
+            "en": "Coefficients give mole ratios. Mass ratios require molar masses. Equal molecule counts do not imply equal grams. Begin with a balanced equation, then convert to the requested quantity."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Warum folgt aus gleichen Stoffmengen nicht dieselbe Masse? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "Why do equal amounts of substance not imply equal mass? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-4",
+      "title": {
+        "de": "Wie erkennst du einen unplausiblen Weg?",
+        "en": "How can you spot an implausible calculation?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Prüfe Ausgangsstoffe, Einheiten und Größenordnung. Das Gesetz der konstanten Massenverhältnisse betrifft eine bestimmte Verbindung, nicht beliebig zusammengeschüttete Portionen. Überschüsse verschwinden nicht automatisch. Ein begründeter Kontrollschritt ist wertvoller als eine allein hingeschriebene Zahl.",
+            "en": "Check reactants, units and magnitude. Definite proportions concern a particular compound, not arbitrary mixtures. Excess material does not disappear. Explain checks rather than giving only a number."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Warum verschwindet ein zu viel zugegebener Ausgangsstoff nicht einfach? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "Why does excess starting material not simply disappear? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "zusammenhaenge",
+      "title": {
+        "de": "Was kannst du jetzt erklären?",
+        "en": "What can you explain now?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Zurück zur Einstiegsfrage: „Warum kannst du eine Reaktionsgleichung nicht beliebig verändern?“ Die Merktabelle verbindet die vier Erklärungen. Wähle zwei davon und zeige, wie sie dir beim Beantworten helfen.",
+            "en": "Return to the opening question: “Why can you not alter an equation however you like?” The memory table connects four explanations. Choose two and show how they help you answer it."
+          }
+        },
+        {
+          "kind": "table",
+          "caption": {
+            "de": "Vier Zusammenhänge zum Merken",
+            "en": "Four connections to remember"
+          },
+          "head": [
+            {
+              "de": "Deine Frage",
+              "en": "Your question"
+            },
+            {
+              "de": "Die wichtige Idee",
+              "en": "The important idea"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "de": "Was muss bei einer Gleichung erhalten bleiben?",
+                "en": "What must an equation conserve?"
+              },
+              {
+                "de": "Eine Reaktionsgleichung muss für jedes Element dieselbe Atomzahl auf beiden Seiten besitzen.",
+                "en": "A reaction equation conserves atom numbers for each element and total charge."
+              }
+            ],
+            [
+              {
+                "de": "Was unterscheidet Index und Koeffizient?",
+                "en": "How do subscripts and coefficients differ?"
+              },
+              {
+                "de": "Ein Index gehört zur Stoffformel, ein Koeffizient zählt passende Einheiten dieser Formel.",
+                "en": "A subscript defines composition; a coefficient counts formula units."
+              }
+            ],
+            [
+              {
+                "de": "Wie werden daraus Mengenverhältnisse?",
+                "en": "How does this give amount ratios?"
+              },
+              {
+                "de": "Die Koeffizienten zeigen Stoffmengenverhältnisse.",
+                "en": "Coefficients give mole ratios."
+              }
+            ],
+            [
+              {
+                "de": "Wie erkennst du einen unplausiblen Weg?",
+                "en": "How can you spot an implausible calculation?"
+              },
+              {
+                "de": "Prüfe Ausgangsstoffe, Einheiten und Größenordnung.",
+                "en": "Check reactants, units and magnitude."
+              }
+            ]
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "🧩",
+          "title": {
+            "de": "Dein nächster Schritt",
+            "en": "Your next step"
+          },
+          "text": {
+            "de": "Beantworte die Einstiegsfrage mit zwei passenden Fachbegriffen. Ergänze ein eigenes Beispiel oder eine Frage, die noch offen ist. Danach kommen die drei Abschlussaufgaben.",
+            "en": "Answer the opening question using two relevant terms. Add your own example or an unresolved question. The three final activities follow next."
+          }
+        },
+        {
+          "kind": "sources",
+          "items": [
+            {
+              "label": {
+                "de": "Hamburg: Chemie, Gymnasium",
+                "en": "Hamburg: chemistry curriculum"
+              },
+              "url": "https://dokumente.hamburg.de/resource/blob/798504/525ea40e785e1788a07082bfd216a72d/chemie-data.pdf#page=26"
+            },
+            {
+              "label": {
+                "de": "Hamburg: Chemie, Stadtteilschule",
+                "en": "Hamburg: comprehensive school chemistry"
+              },
+              "url": "https://dokumente.hamburg.de/resource/blob/798370/d2ebe12ab087b60136959e18fc89074a/chemie-data.pdf#page=29"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "kind": "cloze",
+      "title": {
+        "de": "1. Lückentext",
+        "en": "1. Fill in the blanks"
+      },
+      "intro": {
+        "de": "Ergänze die acht Lücken mit passenden Begriffen aus den Erklärungen. Du darfst zurückblättern.",
+        "en": "Complete the eight gaps using terms from the explanations. You may look back."
+      },
+      "text": {
+        "de": "Zur Erinnerung: Eine ___ muss für jedes Element dieselbe Atomzahl auf beiden Seiten besitzen. Bei geladenen Teilchen muss auch die ___ stimmen. Ein ___ gehört zur Stoffformel, ein ___ zählt passende ___ dieser Formel. Die Koeffizienten zeigen ___. ___ ergeben sich erst mit den molaren Massen. ___ verschwinden nicht automatisch.",
+        "en": "Remember: A ___ conserves atom numbers for each element and total ___. A ___ defines composition; a ___ counts formula ___. Coefficients give ___. ___ require molar masses. ___ material does not disappear."
+      }
+    },
+    {
+      "kind": "compare",
+      "title": {
+        "de": "2. Erklären und vergleichen",
+        "en": "2. Explain and compare"
+      },
+      "intro": {
+        "de": "Erkläre den Zusammenhang in drei bis fünf Sätzen. Nutze passende Begriffe und begründe deine Antwort.",
+        "en": "Explain the connection in three to five sentences. Use relevant terms and justify your answer."
+      },
+      "text": {
+        "de": "Prüfe die absichtlich falsche Gleichung aus der Tabelle: 2 H₂ + O₂ → H₂O. Gleiche sie aus, ohne die Stoffformeln zu verändern, und begründe anhand der Atomzahlen.",
+        "en": "Balance the deliberately incorrect 2 H₂ + O₂ → H₂O example without changing the substances. Justify it using atom counts."
+      }
+    },
+    {
+      "kind": "reflect",
+      "title": {
+        "de": "3. Deine Idee für den Alltag",
+        "en": "3. Your idea for everyday life"
+      },
+      "intro": {
+        "de": "Entwickle eine eigene Idee und begründe sie. Mehrere Antworten sind möglich; entscheidend ist deine nachvollziehbare Erklärung.",
+        "en": "Develop and justify your own idea. Several answers are possible; what matters is your reasoning."
+      },
+      "text": {
+        "de": "Erstelle eine nachvollziehbare Prüfliste für eigene Rechenwege.",
+        "en": "Design a short checklist for checking your own reaction calculation."
+      }
+    }
+  ]
+}

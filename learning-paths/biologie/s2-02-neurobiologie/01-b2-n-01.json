@@ -1,0 +1,359 @@
+{
+  "key": "b2-n01-wie-entsteht-eine-elektrische-nachricht-in-einer-zelle",
+  "title": {
+    "de": "Wie entsteht eine elektrische Nachricht in einer Zelle?",
+    "en": "How does a cell create an electrical signal?"
+  },
+  "summary": {
+    "de": "Vom Fingerdruck auf dem Display bis zur Bewegung deiner Hand: Nervenzellen übertragen Informationen elektrisch. Was zeigt dabei eine Spannungskurve?",
+    "en": "From touching a screen to moving your hand, nerve cells transmit information electrically. What does a voltage trace show?"
+  },
+  "icon": "🧠",
+  "accent": "violet",
+  "minutes": 25,
+  "screens": [
+    {
+      "key": "entdecken-1",
+      "title": {
+        "de": "Was misst die Elektrode?",
+        "en": "What does the electrode measure?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Vom Fingerdruck auf dem Display bis zur Bewegung deiner Hand: Nervenzellen übertragen Informationen elektrisch. Was zeigt dabei eine Spannungskurve? Ein Membranpotenzial ist eine elektrische Spannungsdifferenz zwischen Zellinnerem und Umgebung. Eine Messung braucht einen Bezugspunkt. Der Graph zeigt Spannung über Zeit, nicht die Flugbahn eines Elektrons. Nervenzellen besitzen Dendriten, Zellkörper und häufig ein langes Axon mit unterschiedlichen Aufgaben.",
+            "en": "From touching a screen to moving your hand, nerve cells transmit information electrically. What does a voltage trace show? A membrane potential is a voltage difference between a cell’s interior and surroundings. Measurements need a reference. Voltage-time graphs are not electron trajectories. Neurons have specialised structures including an axon."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Was braucht eine Spannungsmessung als Vergleich, und warum ist der Graph keine Teilchenflugbahn? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "What reference does a voltage measurement need, and why is the graph not a particle trajectory? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-2",
+      "title": {
+        "de": "Wie entsteht das Ruhepotenzial?",
+        "en": "How does resting potential arise?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Ionen sind elektrisch geladene Teilchen. Außen und innen sind sie unterschiedlich verteilt: Bei einem typischen Axon gibt es außen mehr Natriumionen, innen mehr Kaliumionen. Die Membran lässt im Ruhezustand Kalium leichter hindurch. Zusammen mit elektrischen Anziehungskräften entsteht so das Ruhepotenzial. Pumpen halten die Verteilungen langfristig aufrecht. Ruhe bedeutet also nicht, dass alle Teilchen stillstehen.",
+            "en": "Ions are electrically charged particles. They are distributed differently inside and outside: a typical axon has more sodium outside and more potassium inside. At rest, its membrane lets potassium through more readily. Together with electrical forces, this creates the resting potential. Pumps maintain the distributions over time. Rest therefore does not mean all particles stop moving."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Warum bedeutet Ruhepotenzial nicht, dass alle Ionen stillstehen? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "Why does resting potential not mean all ions stop moving? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-3",
+      "title": {
+        "de": "Was verändert sich beim Aktionspotenzial?",
+        "en": "What changes during an action potential?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Wird das Innere weniger negativ, heißt das Depolarisation. Erreicht sie eine Schwelle, öffnen sich bei einem typischen Axon spannungsabhängige Natriumkanäle. Natriumionen strömen ein und verstärken die Änderung. Danach helfen veränderte Kanalzustände und Kaliumausstrom bei der Repolarisation, der Rückkehr zum negativen Potenzial. Während der Refraktärzeit ist eine erneute Auslösung erst nicht, dann nur erschwert möglich. Ein ausgelöstes Aktionspotenzial folgt dem Alles-oder-nichts-Prinzip.",
+            "en": "When the inside becomes less negative, this is depolarisation. If it reaches a threshold in a typical axon, voltage-gated sodium channels open. Sodium enters and reinforces the change. Changed channel states and potassium leaving then support repolarisation, the return to a negative potential. During the refractory period, retriggering is initially impossible and then more difficult. A triggered action potential follows the all-or-nothing principle."
+          }
+        },
+        {
+          "kind": "table",
+          "caption": {
+            "de": "Fiktive Modelldaten, keine medizinische Messung",
+            "en": "Fictional model data, not a medical measurement"
+          },
+          "head": [
+            {
+              "de": "Zeit in ms",
+              "en": "Time in ms"
+            },
+            {
+              "de": "Potenzial in mV",
+              "en": "Potential in mV"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "de": "0,0",
+                "en": "0.0"
+              },
+              {
+                "de": "−70",
+                "en": "−70"
+              }
+            ],
+            [
+              {
+                "de": "0,8",
+                "en": "0.8"
+              },
+              {
+                "de": "−55",
+                "en": "−55"
+              }
+            ],
+            [
+              {
+                "de": "1,3",
+                "en": "1.3"
+              },
+              {
+                "de": "+30",
+                "en": "+30"
+              }
+            ],
+            [
+              {
+                "de": "2,0",
+                "en": "2.0"
+              },
+              {
+                "de": "−70",
+                "en": "−70"
+              }
+            ],
+            [
+              {
+                "de": "2,6",
+                "en": "2.6"
+              },
+              {
+                "de": "−80",
+                "en": "−80"
+              }
+            ],
+            [
+              {
+                "de": "4,0",
+                "en": "4.0"
+              },
+              {
+                "de": "−70",
+                "en": "−70"
+              }
+            ]
+          ],
+          "highlightFirst": true
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Ordne die Begriffe: Depolarisation – Spannung wird weniger negativ; Repolarisation – Rückkehr; Refraktärzeit – begrenzte erneute Auslösbarkeit. Ein Satz oder eine kleine Skizze reicht.",
+            "en": "Connect depolarisation with becoming less negative, repolarisation with returning, and the refractory period with restricted retriggering. One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-4",
+      "title": {
+        "de": "Wie wird ein stärkerer Reiz codiert?",
+        "en": "How is a stronger stimulus encoded?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Ein stärkerer Reiz erzeugt nicht beliebig höhere einzelne Aktionspotenziale. Häufig verändert sich die Frequenz der Signale. Für die Deutung prüfst du Achsen, Schwelle und zeitliche Folge. Eine größere Spitze im unsauber skalierten Bild ist noch kein Beleg für eine stärkere Empfindung.",
+            "en": "Stronger stimuli do not simply produce taller action potentials. Signal frequency often changes. Check axes, threshold and timing before interpreting a graph."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Wie kann ein stärkerer Reiz durch mehr Signale pro Zeit dargestellt werden statt durch höhere Einzelspitzen? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "How can a stronger stimulus be represented by more signals per unit time rather than taller individual peaks? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "zusammenhaenge",
+      "title": {
+        "de": "Was kannst du jetzt erklären?",
+        "en": "What can you explain now?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Zurück zur Einstiegsfrage: „Wie entsteht eine elektrische Nachricht in einer Zelle?“ Die Merktabelle verbindet die vier Erklärungen. Wähle zwei davon und zeige, wie sie dir beim Beantworten helfen.",
+            "en": "Return to the opening question: “How does a cell create an electrical signal?” The memory table connects four explanations. Choose two and show how they help you answer it."
+          }
+        },
+        {
+          "kind": "table",
+          "caption": {
+            "de": "Vier Zusammenhänge zum Merken",
+            "en": "Four connections to remember"
+          },
+          "head": [
+            {
+              "de": "Deine Frage",
+              "en": "Your question"
+            },
+            {
+              "de": "Die wichtige Idee",
+              "en": "The important idea"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "de": "Was misst die Elektrode?",
+                "en": "What does the electrode measure?"
+              },
+              {
+                "de": "Ein Membranpotenzial ist eine elektrische Spannungsdifferenz zwischen Zellinnerem und Umgebung.",
+                "en": "A membrane potential is a voltage difference between a cell’s interior and surroundings."
+              }
+            ],
+            [
+              {
+                "de": "Wie entsteht das Ruhepotenzial?",
+                "en": "How does resting potential arise?"
+              },
+              {
+                "de": "Ungleiche Ionenverteilung und selektive Durchlässigkeit wirken zusammen.",
+                "en": "Ion distribution and selective permeability produce resting potential."
+              }
+            ],
+            [
+              {
+                "de": "Was verändert sich beim Aktionspotenzial?",
+                "en": "What changes during an action potential?"
+              },
+              {
+                "de": "Natriumeinstrom bewirkt die schnelle Depolarisation; veränderte Kanäle und Kaliumausstrom ermöglichen die Rückkehr.",
+                "en": "Sodium entry causes rapid depolarisation; altered channel states and potassium exit enable the return."
+              }
+            ],
+            [
+              {
+                "de": "Wie wird ein stärkerer Reiz codiert?",
+                "en": "How is a stronger stimulus encoded?"
+              },
+              {
+                "de": "Stärkere Reize können die Häufigkeit der Aktionspotenziale erhöhen, nicht beliebig deren Einzelhöhe.",
+                "en": "Stronger stimuli can increase action-potential frequency, not arbitrarily increase individual height."
+              }
+            ]
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "🧩",
+          "title": {
+            "de": "Dein nächster Schritt",
+            "en": "Your next step"
+          },
+          "text": {
+            "de": "Beantworte die Einstiegsfrage mit zwei passenden Fachbegriffen. Ergänze ein eigenes Beispiel oder eine Frage, die noch offen ist. Danach kommen die drei Abschlussaufgaben.",
+            "en": "Answer the opening question using two relevant terms. Add your own example or an unresolved question. The three final activities follow next."
+          }
+        },
+        {
+          "kind": "sources",
+          "items": [
+            {
+              "label": {
+                "de": "Hamburg: Biologie, Studienstufe",
+                "en": "Hamburg: biology, upper secondary"
+              },
+              "url": "https://dokumente.hamburg.de/resource/blob/123038/52efc40f9172394cea670444018b89a3/biologie-gyo-2022-data.pdf#page=20"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "kind": "cloze",
+      "title": {
+        "de": "1. Lückentext",
+        "en": "1. Fill in the blanks"
+      },
+      "intro": {
+        "de": "Ergänze die acht Lücken mit passenden Begriffen aus den Erklärungen. Du darfst zurückblättern.",
+        "en": "Complete the eight gaps using terms from the explanations. You may look back."
+      },
+      "text": {
+        "de": "Zur Erinnerung: Ein ___ ist eine elektrische Spannungsdifferenz zwischen Zellinnerem und Umgebung. Nervenzellen besitzen Dendriten, Zellkörper und häufig ein langes ___ mit unterschiedlichen Aufgaben. Ungleiche ___ und selektive Durchlässigkeit wirken zusammen. Das ___ bedeutet keinen Stillstand aller Teilchen. Nach ausreichender ___ öffnen spannungsabhängige Kanäle in einer zeitlichen Folge. Auf Depolarisation folgt Repolarisation; eine ___ begrenzt erneute Auslösung. Ein stärkerer ___ erzeugt nicht beliebig höhere einzelne Aktionspotenziale. Häufig verändert sich die ___ der Signale.",
+        "en": "Remember: A ___ is a voltage difference between a cell’s interior and surroundings. Neurons have specialised structures including an ___. ___ and selective permeability produce ___. Sufficient ___ triggers voltage-dependent channels, followed by repolarisation and a ___. Stronger ___ do not simply produce taller action potentials. Signal ___ often changes."
+      }
+    },
+    {
+      "kind": "compare",
+      "title": {
+        "de": "2. Erklären und vergleichen",
+        "en": "2. Explain and compare"
+      },
+      "intro": {
+        "de": "Erkläre den Zusammenhang in drei bis fünf Sätzen. Nutze passende Begriffe und begründe deine Antwort.",
+        "en": "Explain the connection in three to five sentences. Use relevant terms and justify your answer."
+      },
+      "text": {
+        "de": "Erkläre die Depolarisation eines typischen Axons: Warum kann das Öffnen von Natriumkanälen das Zellinnere weniger negativ machen? Nutze den beschriebenen Konzentrations- und Spannungsunterschied.",
+        "en": "Explain depolarisation in a typical axon: why can opening sodium channels make the inside less negative? Use the concentration and voltage differences described."
+      }
+    },
+    {
+      "kind": "reflect",
+      "title": {
+        "de": "3. Deine Idee für den Alltag",
+        "en": "3. Your idea for everyday life"
+      },
+      "intro": {
+        "de": "Entwickle eine eigene Idee und begründe sie. Mehrere Antworten sind möglich; entscheidend ist deine nachvollziehbare Erklärung.",
+        "en": "Develop and justify your own idea. Several answers are possible; what matters is your reasoning."
+      },
+      "text": {
+        "de": "Ein Erklärvideo zeichnet bei einem stärkeren Reiz einfach doppelt so hohe Aktionspotenziale. Entwirf eine bessere Darstellung mit gleicher Einzelhöhe und veränderter Signalhäufigkeit.",
+        "en": "An explainer doubles action-potential height for a stronger stimulus. Design a better representation with unchanged individual height and altered signal frequency."
+      }
+    }
+  ]
+}

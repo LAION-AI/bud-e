@@ -1,0 +1,49 @@
+{
+  "pathFile": "licht-und-schatten.json",
+  "title": "Warum wandert dein Schatten?",
+  "thinkingAfter": [
+    8,
+    18
+  ],
+  "coverage": {
+    "screens": [
+      "Deine Augen brauchen ankommendes Licht",
+      "Schatten ist kein schwarzer Stoff",
+      "Weißes Licht enthält viele Farben"
+    ],
+    "cloze": [
+      "Lichtquellen",
+      "reflektiert",
+      "hinein",
+      "Modell",
+      "Schatten",
+      "Mond",
+      "Farben",
+      "Prisma"
+    ],
+    "compare": "Vergleiche Lampe, Ball und Mond: Wer sendet selbst Licht aus, wer reflektiert es? Erkläre, wie dein Auge den Ball sehen kann.",
+    "reflect": "Du gestaltest ein Schattentheater. Wie kannst du mit Abstand und Anordnung eine große oder kleine Figur zeigen? Beschreibe deine Idee."
+  },
+  "turns": [
+    "Am Morgen ist dein Schatten lang, später zeigt er in eine andere Richtung. Läuft er heimlich um dich herum? Um das Rätsel zu lösen, folgst du dem Weg des Lichts.",
+    "Dein Auge braucht Licht, das hineinfällt. In einem völlig dunklen Zimmer kannst du einen roten Ball nicht allein deshalb sehen, weil du weißt, wo er liegt.",
+    "Lampen und Sonne senden selbst Licht aus. Sie heißen Lichtquellen. Der Ball sendet normalerweise nicht selbst sichtbares Licht aus, sondern wirft einen Teil des auftreffenden Lichts zurück.",
+    "Dieses Zurückwerfen heißt Reflexion. Auch der Mond reflektiert Sonnenlicht. Er ist keine zweite kleine Sonne, die auf dieselbe Weise selbst leuchtet.",
+    "Der Weg zum Ballsehen lautet: Lichtquelle, Ball, Auge. Zeichne die Pfeile in dieser Richtung. Dein Blick schickt nicht erst einen sichtbarmachenden Lichtstrahl zum Gegenstand hinaus.",
+    "In einer einfachen Zeichnung stellen gerade Linien Lichtstrahlen dar. Das ist ein Modell für den Lichtweg, kein Foto des Lichts. Es hilft bei vielen alltäglichen Erklärungen.",
+    "Ein undurchsichtiger Gegenstand hält Licht auf. Hinter ihm entsteht ein Bereich, den die betrachtete Lichtquelle nicht direkt erreicht: sein Schatten.",
+    "Wenn du bei einer kleinen Lampe die Figur näher an die Lampe rückst, was könnte auf der Wand passieren? Überlege mit den gezeichneten Lichtwegen, bevor du eine Vermutung formulierst.",
+    "Die Abstände zwischen Lampe, Figur und Wand beeinflussen die Schattengröße. Eine nähere Figur kann bei geeigneter Anordnung einen größeren Schatten auf der Wand erzeugen.",
+    "Bewegt sich die Lampe oder der Gegenstand, verändert sich der Schatten. Draußen ändert sich im Tagesverlauf die Richtung, aus der das Sonnenlicht ankommt. Dadurch wandert auch der Schatten.",
+    "Schatten ist also kein schwarzer Stoff, der sich am Boden festhält. Er beschreibt eine Beleuchtungssituation. Andere Lichtquellen können dort trotzdem Licht hinbringen.",
+    "Eine Sonnenfinsternis ist ein großes Schattenspiel. Der Mond steht zwischen Sonne und Erde und sein Schatten trifft Teile der Erde. Die Größen und Abstände bestimmen, wo das sichtbar ist.",
+    "Schau niemals direkt in die Sonne, auch nicht durch Lupe, Fernglas oder eine Kameraansicht ohne geprüften Schutz. Dieser Lernpfad braucht keinen eigenen Sonnenbeobachtungsversuch.",
+    "Noch eine Lichtfrage: Woher kommen die Regenbogenfarben? Weißes Sonnenlicht enthält mehrere Farben. Wassertröpfchen können es unterschiedlich umlenken und in Farben aufteilen.",
+    "Auch ein Prisma kann weißes Licht zerlegen. Ein Prisma ist ein durchsichtiger Körper mit passenden schrägen Flächen. Es erzeugt die Farben nicht erst aus dem Nichts.",
+    "Ein roter Ball wirft unter weißem Licht vor allem rötliches Licht zurück und nimmt andere Anteile stärker auf. Unter anderer Beleuchtung kann er deshalb anders erscheinen.",
+    "Vergleiche für die Aufgabe Lampe, Ball und Mond. Wer ist eine eigene Lichtquelle, wer reflektiert? Erkläre zusätzlich den ganzen Weg, durch den du den Ball tatsächlich siehst.",
+    "Wie könnte dein Schattentheater eine riesige und eine kleine Figur zeigen? Überlege eine Anordnung mit einer ungefährlichen Lampe und einer Wand. Zeichne zuerst die Abstände ein.",
+    "Das Mischen von Lichtfarben auf einem Display ist nicht dasselbe wie das Mischen von Wasserfarben. Farbe hängt von Licht, Gegenstand und Wahrnehmung ab. Der Zusammenhang erklärt manche überraschende Wirkung.",
+    "Dein Schatten läuft nicht von selbst. Lichtquelle, Hindernis und Abstände machen seine Form verständlich. Mit einer kleinen Zeichnung kannst du plötzlich Ballsehen, Schattentheater und ein Himmelsschauspiel miteinander verbinden."
+  ]
+}

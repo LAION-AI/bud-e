@@ -4,6 +4,10 @@ import {
   fromBase64,
   toBase64,
 } from "./personalCrypto.ts";
+import type { SpeechCasting, SpeechScene } from "./personalSpeechScene.ts";
+import type { ThinkingChoice } from "./personalThinking.ts";
+import type { AttachmentNote, PersonalCompaction } from "./personalMemory.ts";
+import type { PersonalTokenEstimate } from "./personalTokens.ts";
 export type PersonalProvider =
   | "openrouter"
   | "requesty"
@@ -18,6 +22,9 @@ export type PersonalSettings = {
   enabled: Record<PersonalRole, boolean>;
   voice: string;
   style: string;
+  autoScroll?: boolean;
+  speechScene?: boolean;
+  thinking?: Record<string, ThinkingChoice>;
 };
 export type PersonalMessage = {
   id: string;
@@ -25,8 +32,10 @@ export type PersonalMessage = {
   text: string;
   images: string[];
   createdAt: number;
-  generation?: "chat" | "image";
+  generation?: "chat" | "image" | "chat_image";
+  files?: string[];
   gradingReport?: boolean;
+  speechScene?: SpeechScene;
 };
 export type PersonalBranch = {
   chatId: string;
@@ -37,10 +46,14 @@ export type PersonalChat = {
   id: string;
   messages: PersonalMessage[];
   branch?: PersonalBranch;
+  attachments?: Record<string, AttachmentNote>;
+  compaction?: PersonalCompaction;
 };
 export type PersonalChatMeta = {
   id: string;
   title: string;
+  customTitle?: boolean;
+  tokens?: PersonalTokenEstimate;
   updatedAt: number;
   branch?: PersonalBranch;
 };
@@ -49,6 +62,7 @@ export type PersonalIndex = {
   settings: PersonalSettings;
   chats: PersonalChatMeta[];
   active: string;
+  speechCasting?: Record<string, SpeechCasting>;
 };
 export type PersonalManifest = {
   records: { id: string; revision: number; bytes: number; updatedAt: number }[];
@@ -63,6 +77,7 @@ export const personalDefaults = (): PersonalSettings => ({
   enabled: { chat: true, tts: false, asr: false, image: false },
   voice: "",
   style: "Sprich freundlich, klar und natürlich auf Deutsch.",
+  autoScroll: true,
 });
 export class PersonalApiError extends Error {
   constructor(message: string, public status: number) {
@@ -74,14 +89,18 @@ export async function personalApi(
   data?: unknown,
   method = "POST",
 ): Promise<Record<string, unknown>> {
+  const body = data === undefined ? undefined : JSON.stringify(data);
   const response = await fetch("/api/personal" + query, {
     method: data === undefined ? "GET" : method,
     credentials: "same-origin",
     cache: "no-store",
-    ...(data !== undefined
+    ...(body !== undefined
       ? {
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify(data),
+        body,
+        // Keepalive can finish a small encrypted write after navigation.
+        ...(method === "PUT" && new TextEncoder().encode(body).length <= 56_000
+          ? { keepalive: true } : {}),
       }
       : {}),
   });
@@ -113,21 +132,26 @@ export class PersonalVault {
     return this.manifest.records.find((record) => record.id === id)?.revision ??
       0;
   }
-  async read<T>(id: string, force = false): Promise<T> {
+  async read<T>(id: string, force = false, remember = true): Promise<T> {
     if (!force && this.cache.has(id)) return this.cache.get(id) as T;
     const record = await personalApi(
       "?slug=" + encodeURIComponent(this.slug) + "&id=" +
         encodeURIComponent(id),
     );
+    if (!remember && Number(record.revision) !== this.revision(id)) {
+      throw new PersonalApiError("Diese Unterhaltung wurde inzwischen geändert.", 409);
+    }
     const value = await decryptPersonal<T>(
       this.key,
       this.slug,
       id,
       fromBase64(String(record.value)),
     );
-    const entry = this.manifest.records.find((row) => row.id === id);
-    if (entry) entry.revision = Number(record.revision);
-    this.cache.set(id, value);
+    if (remember) {
+      const entry = this.manifest.records.find((row) => row.id === id);
+      if (entry) entry.revision = Number(record.revision);
+      this.cache.set(id, value);
+    }
     return value;
   }
   async save(values: { id: string; value: unknown }[], remove: string[] = []) {
@@ -146,7 +170,8 @@ export class PersonalVault {
         })),
       );
       const deletes = remove.map((id) => ({ id, revision: this.revision(id) }));
-      this.manifest = await personalApi("", {
+      const large = values.some(({ id }) => id.startsWith("file:"));
+      this.manifest = await personalApi(large ? "?upload=" + encodeURIComponent(this.slug) : "", {
         slug: this.slug,
         writes,
         deletes,

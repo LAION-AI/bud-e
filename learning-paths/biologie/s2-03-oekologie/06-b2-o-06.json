@@ -1,0 +1,279 @@
+{
+  "key": "b2-o06-wie-wird-aus-klimawissen-eine-gute-entscheidung-fuer-ein-oekosystem",
+  "title": {
+    "de": "Wie wird aus Klimawissen eine gute Entscheidung für ein Ökosystem?",
+    "en": "How can ecological knowledge support a good decision?"
+  },
+  "summary": {
+    "de": "Ein Teich soll widerstandsfähiger gegen Hitze werden. Wie verbindest du Klimawissen mit einer Maßnahme, deren Erfolg sich auch prüfen lässt?",
+    "en": "A pond needs to become more resilient to heat. How can climate knowledge guide a measure whose success can be checked?"
+  },
+  "icon": "🌍",
+  "accent": "teal",
+  "minutes": 25,
+  "screens": [
+    {
+      "key": "entdecken-1",
+      "title": {
+        "de": "Was verändert ein wärmeres Klima am Gewässer?",
+        "en": "How does warming affect a water ecosystem?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Ein Teich soll widerstandsfähiger gegen Hitze werden. Wie verbindest du Klimawissen mit einer Maßnahme, deren Erfolg sich auch prüfen lässt? Anthropogener Treibhauseffekt bedeutet zusätzliche Erwärmungswirkung durch menschlich verstärkte Treibhausgase. Temperaturänderungen beeinflussen Organismen und Wechselwirkungen. Eine lokale Beobachtung erklärt jedoch nicht allein das globale Klima. Trenne Ursache, mögliche Folge und den konkreten Nachweis am untersuchten Ort.",
+            "en": "A pond needs to become more resilient to heat. How can climate knowledge guide a measure whose success can be checked? The anthropogenic greenhouse effect concerns additional warming from human-enhanced greenhouse gases. Temperature affects organisms and interactions. Local observations alone do not establish global climate causation."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Warum ist eine warme Woche am Teich allein noch kein Nachweis des globalen Klimawandels? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "Why is one warm week at a pond not by itself evidence of global climate change? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-2",
+      "title": {
+        "de": "Was soll Renaturierung erreichen?",
+        "en": "What should restoration achieve?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Ökosystemmanagement verbindet Nutzung, Erhalt und Renaturierung. Biodiversität hat genetische, Arten- und Lebensraumebenen. Eine Maßnahme kann einer Ebene helfen und zugleich andere Interessen berühren. Ziele müssen deshalb sichtbar sein, bevor du Erfolg anhand einer beliebigen Zahl behauptest.",
+            "en": "Ecosystem management connects use, conservation and restoration. Biodiversity has genetic, species and habitat levels. Set explicit goals before judging success or trade-offs."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Was müsste vor einer Renaturierung klar sein, damit Erfolg später beurteilbar ist? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "What must be clear before restoration so success can later be judged? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-3",
+      "title": {
+        "de": "Was zeigt ein Fußabdruck nicht?",
+        "en": "What does a footprint leave out?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Ein ökologischer Fußabdruck fasst bestimmte Ansprüche an Ressourcen zusammen. Er ist ein Indikator mit Modellannahmen, kein Gesamturteil über Menschen. Hormonartig wirkende Umweltstoffe sind ein weiterer möglicher Einfluss auf Organismen. Wirkung hängt von Stoff, Exposition und Bedingungen ab, nicht allein von einem erschreckenden Namen.",
+            "en": "An ecological footprint is an indicator with assumptions, not a judgement of people. Endocrine-active substances are another influence; effects depend on substance, exposure and conditions."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Warum ist ein ökologischer Fußabdruck kein Gesamturteil über einen Menschen? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "Why is an ecological footprint not a complete judgement of a person? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-4",
+      "title": {
+        "de": "Wie würdest du entscheiden?",
+        "en": "How would you decide?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Vergleiche Maßnahmen nach Wirksamkeit, Kosten, Umsetzbarkeit und Nebenfolgen. Benenne Datenlücken und überprüfbare Erfolgskriterien. Ein begründetes Urteil kann Zielkonflikte anerkennen und trotzdem eine Handlung empfehlen. Für diesen Auftrag reichen fiktive Fallangaben; private Verbrauchsdaten werden nicht benötigt.",
+            "en": "Compare effectiveness, cost, feasibility and side effects. State missing data and success criteria. A reasoned recommendation can acknowledge trade-offs. Fictional data suffice."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Nenne zwei Kriterien, die bei einer Teichmaßnahme in Konflikt geraten könnten. Ein Satz oder eine kleine Skizze reicht.",
+            "en": "Name two criteria that could conflict in a pond management decision. One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "zusammenhaenge",
+      "title": {
+        "de": "Was kannst du jetzt erklären?",
+        "en": "What can you explain now?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Zurück zur Einstiegsfrage: „Wie wird aus Klimawissen eine gute Entscheidung für ein Ökosystem?“ Die Merktabelle verbindet die vier Erklärungen. Wähle zwei davon und zeige, wie sie dir beim Beantworten helfen.",
+            "en": "Return to the opening question: “How can ecological knowledge support a good decision?” The memory table connects four explanations. Choose two and show how they help you answer it."
+          }
+        },
+        {
+          "kind": "table",
+          "caption": {
+            "de": "Vier Zusammenhänge zum Merken",
+            "en": "Four connections to remember"
+          },
+          "head": [
+            {
+              "de": "Deine Frage",
+              "en": "Your question"
+            },
+            {
+              "de": "Die wichtige Idee",
+              "en": "The important idea"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "de": "Was verändert ein wärmeres Klima am Gewässer?",
+                "en": "How does warming affect a water ecosystem?"
+              },
+              {
+                "de": "Anthropogener Treibhauseffekt bedeutet zusätzliche Erwärmungswirkung durch menschlich verstärkte Treibhausgase.",
+                "en": "The anthropogenic greenhouse effect concerns additional warming from human-enhanced greenhouse gases."
+              }
+            ],
+            [
+              {
+                "de": "Was soll Renaturierung erreichen?",
+                "en": "What should restoration achieve?"
+              },
+              {
+                "de": "Ökosystemmanagement verbindet Nutzung, Erhalt und Renaturierung.",
+                "en": "Ecosystem management connects use, conservation and restoration."
+              }
+            ],
+            [
+              {
+                "de": "Was zeigt ein Fußabdruck nicht?",
+                "en": "What does a footprint leave out?"
+              },
+              {
+                "de": "Ein ökologischer Fußabdruck fasst bestimmte Ansprüche an Ressourcen zusammen.",
+                "en": "An ecological footprint is an indicator with assumptions, not a judgement of people."
+              }
+            ],
+            [
+              {
+                "de": "Wie würdest du entscheiden?",
+                "en": "How would you decide?"
+              },
+              {
+                "de": "Vergleiche Maßnahmen nach Wirksamkeit, Kosten, Umsetzbarkeit und Nebenfolgen.",
+                "en": "Compare effectiveness, cost, feasibility and side effects."
+              }
+            ]
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "🧩",
+          "title": {
+            "de": "Dein nächster Schritt",
+            "en": "Your next step"
+          },
+          "text": {
+            "de": "Beantworte die Einstiegsfrage mit zwei passenden Fachbegriffen. Ergänze ein eigenes Beispiel oder eine Frage, die noch offen ist. Danach kommen die drei Abschlussaufgaben.",
+            "en": "Answer the opening question using two relevant terms. Add your own example or an unresolved question. The three final activities follow next."
+          }
+        },
+        {
+          "kind": "sources",
+          "items": [
+            {
+              "label": {
+                "de": "Hamburg: Biologie, Studienstufe",
+                "en": "Hamburg: biology, upper secondary"
+              },
+              "url": "https://dokumente.hamburg.de/resource/blob/123038/52efc40f9172394cea670444018b89a3/biologie-gyo-2022-data.pdf#page=20"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "kind": "cloze",
+      "title": {
+        "de": "1. Lückentext",
+        "en": "1. Fill in the blanks"
+      },
+      "intro": {
+        "de": "Ergänze die acht Lücken mit passenden Begriffen aus den Erklärungen. Du darfst zurückblättern.",
+        "en": "Complete the eight gaps using terms from the explanations. You may look back."
+      },
+      "text": {
+        "de": "Zur Erinnerung: Anthropogener ___ bedeutet zusätzliche Erwärmungswirkung durch menschlich verstärkte Treibhausgase. ___ beeinflussen Organismen und Wechselwirkungen. ___ verbindet Nutzung, Erhalt und Renaturierung. ___ hat genetische, Arten- und Lebensraumebenen. Ein ökologischer ___ fasst bestimmte Ansprüche an Ressourcen zusammen. Wirkung hängt von Stoff, ___ und Bedingungen ab, nicht allein von einem erschreckenden Namen. Vergleiche Maßnahmen nach Wirksamkeit, ___, Umsetzbarkeit und Nebenfolgen. Ein begründetes Urteil kann ___ anerkennen und trotzdem eine Handlung empfehlen.",
+        "en": "Remember: The anthropogenic ___ concerns additional warming from human-enhanced greenhouse gases. ___ affects organisms and interactions. ___ connects use, conservation and restoration. ___ has genetic, species and habitat levels. Set explicit goals before judging success or ___. An ecological ___ is an indicator with assumptions, not a judgement of people. Endocrine-active substances are another influence; effects depend on substance, ___ and conditions. Compare effectiveness, ___, feasibility and side effects."
+      }
+    },
+    {
+      "kind": "compare",
+      "title": {
+        "de": "2. Erklären und vergleichen",
+        "en": "2. Explain and compare"
+      },
+      "intro": {
+        "de": "Erkläre den Zusammenhang in drei bis fünf Sätzen. Nutze passende Begriffe und begründe deine Antwort.",
+        "en": "Explain the connection in three to five sentences. Use relevant terms and justify your answer."
+      },
+      "text": {
+        "de": "Eine Beschattung senkt die Wassertemperatur eines fiktiven Teichs. Beschreibe eine direkte Wirkung auf die Bedingungen und eine mögliche indirekte Wirkung über veränderte Beziehungen zwischen Arten.",
+        "en": "Shading lowers the temperature of a fictional pond. Describe a direct effect on conditions and a possible indirect effect through changed relationships between species."
+      }
+    },
+    {
+      "kind": "reflect",
+      "title": {
+        "de": "3. Deine Idee für den Alltag",
+        "en": "3. Your idea for everyday life"
+      },
+      "intro": {
+        "de": "Entwickle eine eigene Idee und begründe sie. Mehrere Antworten sind möglich; entscheidend ist deine nachvollziehbare Erklärung.",
+        "en": "Develop and justify your own idea. Several answers are possible; what matters is your reasoning."
+      },
+      "text": {
+        "de": "Entwirf für diesen Teich ein kleines Maßnahmenpaket mit zwei Vorschlägen. Nenne ein überprüfbares Ziel und einen Zielkonflikt, etwa zwischen Nutzung und Schutz.",
+        "en": "Design a two-measure plan for this pond. Name a testable goal and a trade-off, such as use versus conservation."
+      }
+    }
+  ]
+}

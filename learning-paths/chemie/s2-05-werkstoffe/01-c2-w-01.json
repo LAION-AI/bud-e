@@ -1,0 +1,345 @@
+{
+  "key": "c2-w01-warum-wird-eine-pet-flasche-anders-weich-als-ein-gummiband",
+  "title": {
+    "de": "Warum wird eine PET-Flasche anders weich als ein Gummiband?",
+    "en": "Why does a plastic bottle soften differently from rubber?"
+  },
+  "summary": {
+    "de": "Eine PET-Flasche und ein Gummiband reagieren verschieden auf Wärme und Zug. Welche Rolle spielen ihre langen Molekülketten?",
+    "en": "A PET bottle and rubber band respond differently to heat and pulling. What role do their long molecular chains play?"
+  },
+  "icon": "♻️",
+  "accent": "sky",
+  "minutes": 25,
+  "screens": [
+    {
+      "key": "entdecken-1",
+      "title": {
+        "de": "Was unterscheidet Kunststoffarten?",
+        "en": "What distinguishes plastic types?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Eine PET-Flasche und ein Gummiband reagieren verschieden auf Wärme und Zug. Welche Rolle spielen ihre langen Molekülketten? Thermoplaste besitzen überwiegend nicht dauerhaft vernetzte Ketten. Duromere sind eng vernetzt, Elastomere lockerer vernetzt. Diese Modelle helfen, Wärme- und Verformungsverhalten zu erklären. Zusätze und Verarbeitung beeinflussen reale Produkte zusätzlich; ein Etikett liefert nicht die gesamte Materialgeschichte.",
+            "en": "A PET bottle and rubber band respond differently to heat and pulling. What role do their long molecular chains play? Thermoplastics have largely non-crosslinked chains; thermosets are tightly crosslinked, elastomers more loosely. Additives and processing also affect real behaviour."
+          }
+        },
+        {
+          "kind": "table",
+          "caption": {
+            "de": "Kunststoffgruppen im vereinfachten Strukturmodell",
+            "en": "Polymer groups in a simplified model"
+          },
+          "head": [
+            {
+              "de": "Gruppe",
+              "en": "Group"
+            },
+            {
+              "de": "Aufbau",
+              "en": "Structure"
+            },
+            {
+              "de": "Typisches Verhalten",
+              "en": "Typical behaviour"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "de": "Thermoplast",
+                "en": "Thermoplastic"
+              },
+              {
+                "de": "nicht dauerhaft vernetzte Ketten",
+                "en": "chains without permanent crosslinks"
+              },
+              {
+                "de": "kann bei geeigneter Erwärmung weich werden",
+                "en": "can soften with suitable heating"
+              }
+            ],
+            [
+              {
+                "de": "Duromer",
+                "en": "Thermoset"
+              },
+              {
+                "de": "engmaschig vernetzt",
+                "en": "dense crosslinking"
+              },
+              {
+                "de": "nicht einfach erneut schmelzbar",
+                "en": "not simply remeltable"
+              }
+            ],
+            [
+              {
+                "de": "Elastomer",
+                "en": "Elastomer"
+              },
+              {
+                "de": "weitmaschig vernetzt",
+                "en": "loose crosslinking"
+              },
+              {
+                "de": "elastisch innerhalb bestimmter Grenzen",
+                "en": "elastic within limits"
+              }
+            ]
+          ],
+          "highlightFirst": true
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Wie unterscheiden sich Thermoplaste, Duromere und Elastomere in ihrer Vernetzung? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "How do thermoplastics, thermosets and elastomers differ in cross-linking? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-2",
+      "title": {
+        "de": "Warum kann Wärme beweglicher machen?",
+        "en": "Why can heat increase flexibility?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Bei geeigneten Thermoplasten können sich Ketten mit steigender Temperatur leichter gegeneinander bewegen. Das ist nicht dasselbe wie vollständiges chemisches Zerlegen aller Moleküle. Unbekannte Kunststoffe werden deshalb nicht eigenständig erhitzt: Zersetzung und gefährliche Produkte können je nach Bedingungen auftreten.",
+            "en": "Thermoplastic chains can move more easily when heated, unlike completely breaking all molecules apart. Do not independently heat unknown plastics; decomposition may be hazardous."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Warum ist Weichwerden nicht automatisch das Zerlegen aller Moleküle? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "Why is softening not automatically the breakdown of all molecules? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-3",
+      "title": {
+        "de": "Warum geht ein Gummiband zurück?",
+        "en": "Why can rubber return to shape?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Vernetzung begrenzt dauerhaftes Gegeneinandergleiten. Geeignete flexible Strukturen können nach Zugbelastung weitgehend zurückgehen. Mechanische Beanspruchung ist nicht nur eine Frage gleicher Molekülzahl. Kettenaufbau, Wechselwirkungen und Bedingungen prägen das Materialverhalten gemeinsam.",
+            "en": "Crosslinking limits permanent sliding. Flexible structures can return after stretching. Mechanical behaviour depends on chain structure, interactions and conditions, not only molecule count."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Wie kann Vernetzung das Zurückgehen nach dem Dehnen unterstützen? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "How can cross-linking support returning to shape after stretching? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-4",
+      "title": {
+        "de": "Welches Material passt zum Produkt?",
+        "en": "Which material suits a product?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Temperaturbereich, Belastung und Lebensdauer legen Anforderungen fest. Eine flexible Dichtung braucht andere Eigenschaften als ein steifes Gehäuse. Vergleiche zusätzlich Reparatur und Entsorgung. Das beste Material hängt vom Zweck ab, nicht von einer allgemeinen Rangliste aller Kunststoffe.",
+            "en": "Choose by temperature, load and lifespan. Seals and housings need different properties. Consider repair and disposal; no universal material ranking fits every purpose."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Welche unterschiedlichen Anforderungen haben Dichtung und Gehäuse? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "What different requirements do a seal and a casing have? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "zusammenhaenge",
+      "title": {
+        "de": "Was kannst du jetzt erklären?",
+        "en": "What can you explain now?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Zurück zur Einstiegsfrage: „Warum wird eine PET-Flasche anders weich als ein Gummiband?“ Die Merktabelle verbindet die vier Erklärungen. Wähle zwei davon und zeige, wie sie dir beim Beantworten helfen.",
+            "en": "Return to the opening question: “Why does a plastic bottle soften differently from rubber?” The memory table connects four explanations. Choose two and show how they help you answer it."
+          }
+        },
+        {
+          "kind": "table",
+          "caption": {
+            "de": "Vier Zusammenhänge zum Merken",
+            "en": "Four connections to remember"
+          },
+          "head": [
+            {
+              "de": "Deine Frage",
+              "en": "Your question"
+            },
+            {
+              "de": "Die wichtige Idee",
+              "en": "The important idea"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "de": "Was unterscheidet Kunststoffarten?",
+                "en": "What distinguishes plastic types?"
+              },
+              {
+                "de": "Thermoplaste besitzen überwiegend nicht dauerhaft vernetzte Ketten.",
+                "en": "Thermoplastics have largely non-crosslinked chains; thermosets are tightly crosslinked, elastomers more loosely."
+              }
+            ],
+            [
+              {
+                "de": "Warum kann Wärme beweglicher machen?",
+                "en": "Why can heat increase flexibility?"
+              },
+              {
+                "de": "Bei geeigneten Thermoplasten können sich Ketten mit steigender Temperatur leichter gegeneinander bewegen.",
+                "en": "Thermoplastic chains can move more easily when heated, unlike completely breaking all molecules apart."
+              }
+            ],
+            [
+              {
+                "de": "Warum geht ein Gummiband zurück?",
+                "en": "Why can rubber return to shape?"
+              },
+              {
+                "de": "Vernetzung begrenzt dauerhaftes Gegeneinandergleiten.",
+                "en": "Crosslinking limits permanent sliding."
+              }
+            ],
+            [
+              {
+                "de": "Welches Material passt zum Produkt?",
+                "en": "Which material suits a product?"
+              },
+              {
+                "de": "Temperaturbereich, Belastung und Lebensdauer legen Anforderungen fest.",
+                "en": "Choose by temperature, load and lifespan."
+              }
+            ]
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "🧩",
+          "title": {
+            "de": "Dein nächster Schritt",
+            "en": "Your next step"
+          },
+          "text": {
+            "de": "Beantworte die Einstiegsfrage mit zwei passenden Fachbegriffen. Ergänze ein eigenes Beispiel oder eine Frage, die noch offen ist. Danach kommen die drei Abschlussaufgaben.",
+            "en": "Answer the opening question using two relevant terms. Add your own example or an unresolved question. The three final activities follow next."
+          }
+        },
+        {
+          "kind": "sources",
+          "items": [
+            {
+              "label": {
+                "de": "Hamburg: Chemie, Studienstufe",
+                "en": "Hamburg: chemistry, upper secondary"
+              },
+              "url": "https://dokumente.hamburg.de/resource/blob/123042/e19828c45238e198fc9cfc2a73777685/chemie-gyo-2022-data.pdf#page=22"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "kind": "cloze",
+      "title": {
+        "de": "1. Lückentext",
+        "en": "1. Fill in the blanks"
+      },
+      "intro": {
+        "de": "Ergänze die acht Lücken mit passenden Begriffen aus den Erklärungen. Du darfst zurückblättern.",
+        "en": "Complete the eight gaps using terms from the explanations. You may look back."
+      },
+      "text": {
+        "de": "Zur Erinnerung: ___ besitzen überwiegend nicht dauerhaft vernetzte ___. Duromere sind eng vernetzt, ___ lockerer vernetzt. Bei geeigneten Thermoplasten können sich Ketten mit steigender ___ leichter gegeneinander bewegen. ___ begrenzt dauerhaftes Gegeneinandergleiten. Kettenaufbau, ___ und Bedingungen prägen das Materialverhalten gemeinsam. Temperaturbereich, Belastung und ___ legen Anforderungen fest. Vergleiche zusätzlich Reparatur und ___.",
+        "en": "Remember: ___ have largely non-crosslinked ___; thermosets are tightly crosslinked, ___ more loosely. Thermoplastic chains can move more easily when ___, unlike completely breaking all molecules apart. ___ limits permanent sliding. Mechanical behaviour depends on chain structure, ___ and conditions, not only molecule count. Choose by temperature, load and ___. Consider repair and ___; no universal material ranking fits every purpose."
+      }
+    },
+    {
+      "kind": "compare",
+      "title": {
+        "de": "2. Erklären und vergleichen",
+        "en": "2. Explain and compare"
+      },
+      "intro": {
+        "de": "Erkläre den Zusammenhang in drei bis fünf Sätzen. Nutze passende Begriffe und begründe deine Antwort.",
+        "en": "Explain the connection in three to five sentences. Use relevant terms and justify your answer."
+      },
+      "text": {
+        "de": "Begründe zwei Materialreaktionen auf Wärme.",
+        "en": "Explain why two plastics respond differently to heat."
+      }
+    },
+    {
+      "kind": "reflect",
+      "title": {
+        "de": "3. Deine Idee für den Alltag",
+        "en": "3. Your idea for everyday life"
+      },
+      "intro": {
+        "de": "Entwickle eine eigene Idee und begründe sie. Mehrere Antworten sind möglich; entscheidend ist deine nachvollziehbare Erklärung.",
+        "en": "Develop and justify your own idea. Several answers are possible; what matters is your reasoning."
+      },
+      "text": {
+        "de": "Eine flexible Dichtung soll nach dem Zusammendrücken in ihre Form zurückgehen. Wähle begründet zwischen den drei Kunststoffmodellen aus dem Pfad. Nenne zusätzlich eine Anforderung, die vor einer echten Materialwahl geprüft werden müsste.",
+        "en": "A flexible seal should return to shape after compression. Choose between the three polymer models with reasons. Name an additional requirement that must be checked before real material selection."
+      }
+    }
+  ]
+}

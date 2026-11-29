@@ -1,0 +1,58 @@
+{
+  "pathFile": "05-dein-recht-auf-auskunft.json",
+  "title": "Dein Recht auf Auskunft",
+  "thinkingAfter": [
+    8,
+    18
+  ],
+  "coverage": {
+    "screens": [
+      "Ein Recht, das wirklich funktioniert",
+      "Was dann zurückkommt",
+      "Und wo die Grenzen liegen",
+      "Frag doch mal an"
+    ],
+    "cloze": [
+      "Auskunft",
+      "grundsätzlich kostenlos",
+      "Monats",
+      "Grund",
+      "Herkunft",
+      "Empfänger",
+      "Zweck",
+      "Berichtigung",
+      "Löschung",
+      "Aufsichtsbehörde",
+      "Aufbewahrungspflicht"
+    ],
+    "compare": "Schreib eine Auskunftsanfrage nach Artikel 15 an einen Dienst, den du benutzt. Notiere **vorher**, was du erwartest: Welche Angaben werden sie haben, woher stammen sie, an wen wurden sie weitergegeben? Vergleiche deine Erwartung mit der Antwort, sobald sie da ist. Beschreibe, was dich überrascht hat und was du unterschätzt hattest. Falls keine Antwort kommt: Halte fest, wie lange du gewartet hast, und beschreibe, welchen Schritt du als Nächstes gehen könntest. Zeig dein Ergebnis nur, wenn du möchtest.",
+    "reflect": "Millionen Menschen ärgern sich über Datensammelei, und ein winziger Bruchteil davon hat jemals eine Auskunft verlangt - obwohl es vier Sätze kostet. Überlege, woran das liegt: Ist es Aufwand, Scheu, das Gefühl, dass es nichts ändert, oder schlicht Nichtwissen? Und dann: Was wäre nötig, damit ein Recht nicht nur existiert, sondern auch benutzt wird? Wer müsste dafür etwas tun - der Gesetzgeber, die Schule, die Anbieter oder du?"
+  },
+  "editorialSources": [
+    "https://commission.europa.eu/law/law-topic/data-protection/information-individuals_en",
+    "https://eur-lex.europa.eu/eli/reg/2016/679/oj",
+    "https://datenschutz-hamburg.de/informationsfreiheit/informationen-zum-hmbtg"
+  ],
+  "turns": [
+    "Du weißt, dass ein Dienst etwas über dich speichert. Aber was genau? Du musst nicht raten oder auf einen zufälligen Screenshot hoffen. Du kannst nach deinen personenbezogenen Daten fragen.",
+    "Dieses Auskunftsrecht steht in Artikel fünfzehn der DSGVO. Es hilft dir, die Verarbeitung deiner eigenen Daten zu verstehen. Dafür musst du normalerweise nicht begründen, warum du neugierig geworden bist.",
+    "Eine solche Anfrage kann an eine Firma, eine Behörde oder eine andere verantwortliche Stelle gehen. Suche zuerst den offiziellen Kontakt zum Datenschutz oder das vorgesehene Auskunftsformular.",
+    "Schreibe klar, dass du Auskunft über deine personenbezogenen Daten möchtest. Bitte auch um eine Kopie der verarbeiteten Daten. Ein freundlicher kurzer Text ist oft hilfreicher als ein langer vorwurfsvoller Brief.",
+    "Die Auskunft und erste Kopie sind grundsätzlich kostenlos. Für offenkundig unbegründete oder übermäßige Anträge gelten Ausnahmen. Daraus sollte aber keine pauschale Gebühr für jede normale Anfrage gemacht werden.",
+    "Grundsätzlich muss die Stelle spätestens innerhalb eines Monats reagieren. Bei besonderer Komplexität kann sich die Frist verlängern; darüber muss sie rechtzeitig informieren und die Gründe nennen.",
+    "Zur Auskunft gehören Angaben wie Zwecke, Datenarten, Empfänger und Speicherdauer oder deren Kriterien. Wenn die Daten nicht von dir stammen, kann auch die verfügbare Information zur Herkunft wichtig sein.",
+    "Was erwartest du schon vor der Antwort? Denk an deine Anmeldung, Bestellungen und möglicherweise Nutzungsprotokolle. Schreibe Vermutungen auf, ohne sie schon für bewiesene gespeicherte Tatsachen zu halten.",
+    "Vergleiche diese Erwartungen später mit der tatsächlichen Antwort. Was wurde bestätigt, was war überraschend? Eine große Dateimenge ist nicht automatisch verdächtig, eine kurze Antwort nicht automatisch vollständig.",
+    "Die Stelle darf angemessen prüfen, ob die Anfrage wirklich von dir kommt. Gib aber nicht vorsorglich unnötige Ausweisdaten an irgendeine unbekannte Adresse weiter. Nutze überprüfte Kontaktwege und frage bei Unsicherheit nach.",
+    "Vielleicht erhältst du eine Datentabelle, vielleicht zusätzlich ein Archiv. Öffne nur Dateien aus einer nachvollziehbaren Quelle und sichere den persönlichen Auszug geschützt. Er kann sensible Informationen enthalten.",
+    "Du musst deine Antwort im Unterricht nicht zeigen. Eine allgemeine Beschreibung reicht für die Aufgabe. Wer über Privatsphäre lernt, sollte dabei nicht zur Preisgabe eigener privater Daten gedrängt werden.",
+    "Wenn Einträge falsch sind, kannst du Berichtigung verlangen. Beschreibe möglichst konkret, welche Angabe nicht stimmt. Eine nachvollziehbare Rückfrage hilft mehr als der pauschale Satz, alles sei falsch.",
+    "Auch Löschung ist unter bestimmten Voraussetzungen möglich. Aber gesetzliche Aufbewahrungspflichten, etwa für bestimmte Rechnungsunterlagen, können Grenzen setzen. Auskunft und sofortige Löschung sind unterschiedliche Rechte.",
+    "Wenn keine oder eine unverständliche Antwort kommt, prüfe zuerst Anfrage, Datum und mögliche Rückfragen. Bewahre deine Nachricht auf. So kannst du belegen, was du wann verlangt hast.",
+    "Bei einer möglichen Verletzung deiner Datenschutzrechte kannst du dich an eine zuständige Aufsichtsbehörde wenden. Lass dir bei Bedarf helfen, etwa von einer vertrauten erwachsenen Person.",
+    "Für den Vergleich notierst du vorher und nachher deine Beobachtungen. Falls die Antwort noch aussteht, beschreibe den bisherigen Verlauf und den nächsten sinnvollen Schritt. Du musst nichts erfinden, um die Aufgabe abzuschließen.",
+    "Warum nutzen Menschen ein vorhandenes Recht manchmal nicht? Zeitmangel, Unsicherheit oder schwer auffindbare Kontakte können Gründe sein. Welche verständliche Hilfe würde dir oder anderen den ersten Schritt erleichtern?",
+    "Auch Anbieter können Rechte leichter nutzbar machen: klare Kontakte, verständliche Antworten und einfache sichere Verfahren. Ein Recht hängt nicht nur vom gedruckten Satz ab, sondern auch davon, ob Menschen es praktisch wahrnehmen können.",
+    "Du musst nicht jeden gespeicherten Eintrag vorher kennen, um nachzufragen. Genau dafür gibt es Auskunft: aus einem diffusen Gefühl eine überprüfbare Frage machen und anschließend informiert entscheiden, was du tun möchtest."
+  ]
+}

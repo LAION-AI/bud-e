@@ -1,0 +1,56 @@
+{
+  "pathFile": "04-mondphasen-und-gezeiten.json",
+  "title": "Warum verändert der Mond sein Gesicht und das Meer?",
+  "thinkingAfter": [
+    6,
+    13,
+    22
+  ],
+  "coverage": {
+    "screens": [
+      "Warum fehlt manchmal ein Stück Mond?",
+      "Warum gibt es nicht jeden Monat eine Finsternis?",
+      "Warum bewegt der Mond das Meer?",
+      "Was hat Springflut mit Frühling zu tun?"
+    ],
+    "cloze": [
+      "Mondphasen",
+      "Sonne",
+      "Blickwinkel",
+      "Neigung",
+      "Mondfinsternis",
+      "Gezeiten",
+      "Tidenhub",
+      "Springtiden"
+    ],
+    "compare": "Halbmond und Mondfinsternis hinsichtlich beleuchteter Ansicht und Erdschatten vergleichen.",
+    "reflect": "Zwei Sätze für eine Strandtafel zum Mondrhythmus und zu den Grenzen für sichere Ausflüge verfassen."
+  },
+  "turns": [
+    "Warum sieht der Mond manchmal wie eine Sichel aus, obwohl er seine runde Form behält? Schauen wir auf Licht und Blickrichtung.",
+    "Die Sonne beleuchtet normalerweise eine Hälfte der Mondkugel. Während der Mond die Erde umkreist, sehen wir unterschiedlich viel dieser beleuchteten Hälfte.",
+    "Diese wechselnden Ansichten heißen Mondphasen. Der dunkle Teil ist nicht verschwunden und liegt meistens auch nicht im Schatten der Erde.",
+    "Bei Vollmond sehen wir die beleuchtete Seite nahezu vollständig; bei Neumond sehen wir überwiegend die unbeleuchtete Seite.",
+    "Dazwischen gibt es Sichel und Halbmond. Unser Blickwinkel entscheidet über die sichtbare Form, nicht ein regelmäßig davorstehender Gegenstand.",
+    "Vom Neumond bis zum nächsten vergehen ungefähr neunundzwanzig Komma fünf Tage. Zeichne zuerst die beleuchtete Mondhälfte und danach unseren Blick darauf.",
+    "Bei Vollmond steht die Erde ungefähr zwischen Sonne und Mond. Warum gibt es trotzdem nicht jeden Monat eine Mondfinsternis?",
+    "Die Mondbahn ist gegenüber der Erdbahnebene etwas geneigt. Der Mond zieht deshalb meist oberhalb oder unterhalb des Erdschattens vorbei.",
+    "Nur bei passender Ausrichtung kann er durch den Erdschatten laufen und eine Mondfinsternis entstehen. Eine Mondphase ist ein anderer Vorgang.",
+    "Ein flaches Bild kann die Bahnneigung verstecken. Wenn ein Modell Finsternisse erklären soll, muss es diese zusätzliche Information berücksichtigen.",
+    "Verwende dafür eine Zeichnung oder fertige Simulation. Direkt in die Sonne zu schauen ist kein geeigneter Modellversuch.",
+    "Die Sichtbarkeit des Mondes hängt auch von Phase und Uhrzeit ab. Was fehlt einer flachen Vollmondzeichnung, die jeden Monat eine Finsternis vorhersagt?",
+    "Nun zum Meer: Die Anziehung des Mondes wirkt auf der Erde nicht überall gleich stark. Die mondnahe Seite wird stärker angezogen als der Erdmittelpunkt.",
+    "Auf der mondfernen Seite ist die Anziehung schwächer als am Erdmittelpunkt. Diese Unterschiede verformen das System aus Erde und Wasser.",
+    "Sie tragen zu den Gezeiten bei, dem regelmäßigen Wechsel von Ebbe und Flut. Ein einfaches Modell zeigt zwei gegenüberliegende Wasserwölbungen.",
+    "Dieses Modell sagt nicht die genaue Hochwasserzeit jeder Küste voraus. Kontinente, Meerestiefe und Wasserbewegungen verändern Höhe und Zeitpunkt.",
+    "Der Mond steht deshalb bei Hochwasser nicht automatisch genau über dir. Die Gezeiten sind auch keine einfache Wasserwand, die einmal täglich um die Erde läuft.",
+    "Für einen Weg durchs Watt reichen Mondzeichnung und Blick zum Himmel nicht. Nutze örtliche Gezeitenvorhersagen und beachte örtliche Warnungen.",
+    "Auch die Sonne erzeugt Gezeitenkräfte. Bei Neu- und Vollmond verstärken sich ihre Wirkungen mit denen des Mondes besonders.",
+    "Das nennt man Springtiden, nicht weil gerade Frühling wäre. Bei Halbmond wirken die Beiträge teilweise gegeneinander; dann entstehen Nipptiden.",
+    "Bei Nipptiden ist der Unterschied zwischen Hoch- und Niedrigwasser meist geringer. Dieser Höhenunterschied heißt Tidenhub.",
+    "Eine Springtide ist nicht automatisch eine Sturmflut. Wind und Luftdruck können den Wasserstand zusätzlich verändern.",
+    "Eine gute Vorhersage berücksichtigt mehrere Einflüsse. Mondphasen erklären einen Rhythmus, ersetzen aber keine örtlichen Informationen für sichere Ausflüge.",
+    "Vergleiche Halbmond und Mondfinsternis: Woher kommt jeweils der dunkle Teil, und wann spielt der Erdschatten tatsächlich eine Rolle?",
+    "Plane zwei Sätze für eine Strandtafel. Einer erklärt den Mondrhythmus; der andere sagt, warum du für einen Ausflug örtliche Warnungen brauchst."
+  ]
+}

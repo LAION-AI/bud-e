@@ -56,7 +56,21 @@ export interface Paragraph {
   numbered?: boolean;
   /** Indent level, 0 = none. */
   level?: number;
+  /** Explicit DrawingML spacing, in CSS pixels after fitting the slide. */
+  spaceBefore?: number;
+  spaceAfter?: number;
+  lineSpacing?: { px: number } | { ratio: number };
 }
+
+export interface TextLayout {
+  /** Pixel insets in top/right/bottom/left order; explicit zero is meaningful. */
+  insets: [number, number, number, number];
+  wrap: boolean;
+}
+
+export type CellBorders = Partial<
+  Record<"left" | "right" | "top" | "bottom", { color: string; width: number }>
+>;
 
 interface BaseElement {
   id: string;
@@ -77,6 +91,7 @@ export interface TextElement extends BaseElement {
   stroke?: string;
   strokeWidth?: number;
   valign?: "top" | "middle" | "bottom";
+  textLayout?: TextLayout;
   /** Where it came from, so a title stays a title on the way back out. */
   placeholder?:
     | "title"
@@ -113,6 +128,9 @@ export interface ShapeElement extends BaseElement {
   strokeWidth?: number;
   paragraphs?: Paragraph[];
   valign?: "top" | "middle" | "bottom";
+  textLayout?: TextLayout;
+  /** Imported table cells are editable rectangles with independent edges. */
+  cellBorders?: CellBorders;
 }
 
 export type SlideElement = TextElement | ImageElement | ShapeElement;
@@ -294,15 +312,21 @@ const SCHEME_COLORS: Record<string, string> = {
 function colorOf(fill: XNode | undefined): string | undefined {
   if (!fill) return undefined;
   const srgb = child(fill, "a:srgbClr");
-  if (srgb) return "#" + srgb.attrs.val.toLowerCase();
+  if (srgb && /^[0-9a-f]{6}$/i.test(srgb.attrs.val ?? "")) {
+    return "#" + srgb.attrs.val.toLowerCase();
+  }
   const scheme = child(fill, "a:schemeClr");
   if (scheme) {
-    const base = SCHEME_COLORS[scheme.attrs.val];
+    const base = Object.hasOwn(SCHEME_COLORS, scheme.attrs.val)
+      ? SCHEME_COLORS[scheme.attrs.val]
+      : undefined;
     if (!base) return undefined;
     // lumMod/lumOff shade a theme colour; applied roughly.
     const mod = Number(child(scheme, "a:lumMod")?.attrs.val ?? 100000) / 100000;
     const off = Number(child(scheme, "a:lumOff")?.attrs.val ?? 0) / 100000;
-    if (mod === 1 && off === 0) return base;
+    if (
+      !Number.isFinite(mod) || !Number.isFinite(off) || (mod === 1 && off === 0)
+    ) return base;
     const [r, g, b] = [1, 3, 5].map((i) => parseInt(base.slice(i, i + 2), 16));
     const adj = (v: number) =>
       Math.max(0, Math.min(255, Math.round(v * mod + 255 * off)));
@@ -310,7 +334,9 @@ function colorOf(fill: XNode | undefined): string | undefined {
       [r, g, b].map((v) => adj(v).toString(16).padStart(2, "0")).join("");
   }
   const sys = child(fill, "a:sysClr");
-  if (sys?.attrs.lastClr) return "#" + sys.attrs.lastClr.toLowerCase();
+  if (sys && /^[0-9a-f]{6}$/i.test(sys.attrs.lastClr ?? "")) {
+    return "#" + sys.attrs.lastClr.toLowerCase();
+  }
   return undefined;
 }
 
@@ -371,9 +397,51 @@ const PH_SIZES: Record<string, number> = {
   body: 18,
 };
 
+const numeric = (raw: string | undefined, fallback: number) => {
+  const value = raw === undefined ? NaN : Number(raw);
+  return Number.isFinite(value) ? value : fallback;
+};
+const bounded = (value: number, min: number, max: number) =>
+  Math.min(max, Math.max(min, value));
+
+function readTextLayout(
+  props: XNode | undefined,
+  sx: number,
+  sy: number,
+  table = false,
+  wrap = true,
+): TextLayout {
+  const margins = table
+    ? ["marT", "marR", "marB", "marL"]
+    : ["tIns", "rIns", "bIns", "lIns"];
+  const inset = (i: number, scale: number, standard: number) =>
+    bounded(
+      numeric(props?.attrs[margins[i]], standard) / EMU_PER_PX * scale,
+      0,
+      400,
+    );
+  return {
+    insets: [
+      inset(0, sy, 45720),
+      inset(1, sx, 91440),
+      inset(2, sy, 45720),
+      inset(3, sx, 91440),
+    ],
+    wrap: table ? wrap : props?.attrs.wrap !== "none",
+  };
+}
+
+function spacing(n: XNode | undefined, scale: number) {
+  const points = child(n, "a:spcPts");
+  return points
+    ? bounded(numeric(points.attrs.val, 0) / 75 * scale, 0, 300)
+    : undefined;
+}
+
 function readParagraphs(
   txBody: XNode | undefined,
   phType?: string,
+  scale?: number,
 ): Paragraph[] {
   if (!txBody) return [];
   const out: Paragraph[] = [];
@@ -384,7 +452,7 @@ function readParagraphs(
     if (algn === "ctr") para.align = "center";
     else if (algn === "r") para.align = "right";
     else if (algn === "just") para.align = "justify";
-    const lvl = Number(pPr?.attrs.lvl ?? 0);
+    const lvl = bounded(numeric(pPr?.attrs.lvl, 0), 0, 8);
     if (lvl) para.level = lvl;
     if (child(pPr, "a:buChar")) para.bullet = true;
     if (child(pPr, "a:buAutoNum")) para.numbered = true;
@@ -394,39 +462,213 @@ function readParagraphs(
     if (phType === "body" && !child(pPr, "a:buNone") && !para.numbered) {
       para.bullet = true;
     }
+    const defaults = [
+      child(pPr, "a:defRPr"),
+      path(txBody, "a:lstStyle", `a:lvl${lvl + 1}pPr`, "a:defRPr"),
+      path(txBody, "a:lstStyle", "a:defPPr", "a:defRPr"),
+    ];
+    const fallback = (PH_SIZES[phType ?? ""] ?? 18) -
+      (phType === "body" ? Math.min(lvl, 3) * 2 : 0);
+    const fontScale = bounded(
+      numeric(
+        path(txBody, "a:bodyPr", "a:normAutofit")?.attrs.fontScale,
+        100000,
+      ) / 100000,
+      0.05,
+      1,
+    );
+    if (scale !== undefined) {
+      para.spaceBefore = spacing(child(pPr, "a:spcBef"), scale) ?? 0;
+      para.spaceAfter = spacing(child(pPr, "a:spcAft"), scale) ?? 0;
+      const leading = child(pPr, "a:lnSpc");
+      const ratio = child(leading, "a:spcPct");
+      const px = spacing(leading, scale);
+      para.lineSpacing = px && px > 0 ? { px } : {
+        ratio: ratio
+          ? bounded(numeric(ratio.attrs.val, 115000) / 100000, 0.6, 3)
+          : 1.15,
+      };
+    }
 
     for (const c of p.children) {
       if (c.name === "a:r" || c.name === "a:fld") {
-        const rPr = child(c, "a:rPr");
+        const props = [child(c, "a:rPr"), ...defaults];
+        const attr = (key: string) =>
+          props.find((prop) => prop?.attrs[key] !== undefined)?.attrs[key];
         const run: Run = { text: child(c, "a:t")?.text ?? "" };
-        if (rPr?.attrs.b === "1") run.bold = true;
-        if (rPr?.attrs.i === "1") run.italic = true;
-        if (rPr?.attrs.u && rPr.attrs.u !== "none") run.underline = true;
-        if (rPr?.attrs.strike && rPr.attrs.strike !== "noStrike") {
+        if (attr("b") === "1" || attr("b") === "true") run.bold = true;
+        else if (
+          attr("b") === undefined &&
+          (phType === "title" || phType === "ctrTitle")
+        ) run.bold = true;
+        if (attr("i") === "1" || attr("i") === "true") run.italic = true;
+        if (attr("u") && attr("u") !== "none") run.underline = true;
+        if (attr("strike") && attr("strike") !== "noStrike") {
           run.strike = true;
         }
-        if (rPr?.attrs.sz) run.size = Number(rPr.attrs.sz) / 100;
-        const color = colorOf(child(rPr, "a:solidFill"));
+        if (scale !== undefined || attr("sz") || phType) {
+          run.size = Math.round(
+            bounded(
+              numeric(attr("sz"), fallback * 100) / 100 * (scale ?? 1) *
+                fontScale,
+              1,
+              400,
+            ) * 100,
+          ) / 100;
+        }
+        const color = props.map((prop) => colorOf(child(prop, "a:solidFill")))
+          .find(Boolean);
         if (color) run.color = color;
-        const latin = child(rPr, "a:latin")?.attrs.typeface;
-        if (latin && !latin.startsWith("+")) run.font = latin;
+        const latin = props.map((prop) =>
+          child(prop, "a:latin")?.attrs.typeface
+        )
+          .find((font) => font && /^[\p{L}\p{N} ._-]{1,80}$/u.test(font));
+        if (latin) run.font = latin;
         para.runs.push(run);
       } else if (c.name === "a:br") {
         para.runs.push({ text: "\n" });
       }
     }
-    if (phType && PH_SIZES[phType]) {
-      const base = PH_SIZES[phType] -
-        (phType === "body" ? Math.min(lvl, 3) * 2 : 0);
-      for (const r of para.runs) if (!r.size) r.size = base;
-      if ((phType === "title" || phType === "ctrTitle") && para.runs.length) {
-        for (const r of para.runs) if (r.bold === undefined) r.bold = true;
-      }
+    if (para.runs.length === 0) {
+      const end = child(p, "a:endParaRPr");
+      para.runs.push({
+        text: "",
+        ...(scale !== undefined
+          ? {
+            size: Math.round(
+              bounded(
+                numeric(end?.attrs.sz, fallback * 100) / 100 * scale *
+                  fontScale,
+                1,
+                400,
+              ) * 100,
+            ) / 100,
+          }
+          : {}),
+      });
     }
-    if (para.runs.length === 0) para.runs.push({ text: "" });
     out.push(para);
   }
   return out;
+}
+
+/** Table geometry is relative to its graphicFrame. Keep each cell editable. */
+function readTableCells(
+  table: XNode,
+  box: { x: number; y: number; w: number; h: number },
+  sx: number,
+  sy: number,
+  nextId: () => string,
+): ShapeElement[] {
+  const rows = kids(table, "a:tr").slice(0, 100);
+  const widths = kids(child(table, "a:tblGrid"), "a:gridCol").slice(0, 64)
+    .map((col) => Math.max(1, numeric(col.attrs.w, 1)));
+  if (!rows.length || !widths.length) return [];
+  const heights = rows.map((row) => Math.max(1, numeric(row.attrs.h, 1)));
+  const offsets = (parts: number[], length: number) => {
+    const total = parts.reduce((sum, part) => sum + part, 0);
+    let current = 0;
+    return [0, ...parts.map((part) => (current += part) * length / total)];
+  };
+  const xs = offsets(widths, box.w);
+  const ys = offsets(heights, box.h);
+  const props = child(table, "a:tblPr");
+  const yes = (value?: string) => value === "1" || value === "true";
+  const result: ShapeElement[] = [];
+  const edgeTags = [["left", "a:lnL"], ["right", "a:lnR"], ["top", "a:lnT"], [
+    "bottom",
+    "a:lnB",
+  ]] as const;
+  for (const [r, row] of rows.entries()) {
+    const cells = kids(row, "a:tc");
+    let c = 0;
+    for (const cell of cells) {
+      if (c >= widths.length) break;
+      if (yes(cell.attrs.hMerge) || yes(cell.attrs.vMerge)) {
+        c++;
+        continue;
+      }
+      const across = bounded(
+        Math.trunc(numeric(cell.attrs.gridSpan, 1)),
+        1,
+        widths.length - c,
+      );
+      const down = bounded(
+        Math.trunc(numeric(cell.attrs.rowSpan, 1)),
+        1,
+        rows.length - r,
+      );
+      const tc = child(cell, "a:tcPr");
+      const body = child(cell, "a:txBody");
+      const explicitFill = colorOf(child(tc, "a:solidFill"));
+      const header = r === 0 && yes(props?.attrs.firstRow);
+      // A readable standard fallback for Office style references without
+      // explicit cell properties. Authored fills always take precedence.
+      const fill = explicitFill ??
+        (child(tc, "a:noFill")
+          ? undefined
+          : header
+          ? SCHEME_COLORS.accent1
+          : yes(props?.attrs.bandRow) && r % 2 === 1
+          ? "#eef3f9"
+          : undefined);
+      const paragraphs = readParagraphs(body, undefined, sy);
+      if (!explicitFill && header && fill) {
+        for (const paragraph of paragraphs) {
+          for (const run of paragraph.runs) {
+            if (!run.color) run.color = "#ffffff";
+          }
+        }
+      }
+      const cellBorders: CellBorders = {};
+      for (const [edge, tag] of edgeTags) {
+        const line = child(tc, tag);
+        if (child(line, "a:noFill")) continue;
+        const color = colorOf(child(line, "a:solidFill"));
+        if (color) {
+          cellBorders[edge] = {
+            color,
+            width: bounded(
+              numeric(line?.attrs.w, EMU_PER_PX) / EMU_PER_PX * sy,
+              0.1,
+              12,
+            ),
+          };
+        }
+      }
+      if (
+        !edgeTags.some(([, tag]) => child(tc, tag)) &&
+        !tc?.children.some((n) => n.name === "a:noFill")
+      ) {
+        for (const [edge] of edgeTags) {
+          cellBorders[edge] = { color: "#cbd5e1", width: 0.65 };
+        }
+      }
+      const anchor = tc?.attrs.anchor ?? child(body, "a:bodyPr")?.attrs.anchor;
+      result.push({
+        kind: "shape",
+        shape: "rect",
+        id: nextId(),
+        x: box.x + xs[c],
+        y: box.y + ys[r],
+        w: xs[c + across] - xs[c],
+        h: ys[r + down] - ys[r],
+        paragraphs,
+        fill,
+        cellBorders,
+        valign: anchor === "ctr" ? "middle" : anchor === "b" ? "bottom" : "top",
+        textLayout: readTextLayout(
+          tc,
+          sx,
+          sy,
+          true,
+          child(body, "a:bodyPr")?.attrs.wrap !== "none",
+        ),
+      });
+      c += cells.length === widths.length ? 1 : across;
+    }
+  }
+  return result;
 }
 
 /** Placeholder position from a layout or master, matched like PowerPoint. */
@@ -665,7 +907,17 @@ export async function pptxToDeck(bytes: Uint8Array): Promise<Deck> {
           }
           if (!xf) continue;
           const txBody = child(c, "p:txBody");
-          const paragraphs = readParagraphs(txBody, phType);
+          const bodyPr = child(txBody, "a:bodyPr");
+          const textLayout = readTextLayout(
+            bodyPr,
+            scale * (parent?.sx ?? 1),
+            scale * (parent?.sy ?? 1),
+          );
+          const paragraphs = readParagraphs(
+            txBody,
+            phType,
+            scale * (parent?.sy ?? 1),
+          );
           const hasText = paragraphs.some((p) =>
             p.runs.some((r) => r.text.trim())
           );
@@ -724,6 +976,7 @@ export async function pptxToDeck(bytes: Uint8Array): Promise<Deck> {
               ...(stroke ? { stroke } : {}),
               ...(strokeWidth ? { strokeWidth } : {}),
               ...(hasText ? { paragraphs } : {}),
+              ...(hasText ? { textLayout } : {}),
               ...(valign ? { valign } : {}),
             });
           } else if (hasText) {
@@ -745,6 +998,7 @@ export async function pptxToDeck(bytes: Uint8Array): Promise<Deck> {
               ...decor,
               ...(xf.rot ? { rotation: xf.rot } : {}),
               paragraphs,
+              textLayout,
               ...(fill ? { fill } : {}),
               ...(stroke ? { stroke, strokeWidth: strokeWidth ?? 1 } : {}),
               ...(valign ? { valign } : {}),
@@ -827,38 +1081,23 @@ export async function pptxToDeck(bytes: Uint8Array): Promise<Deck> {
           if (!xf) continue;
           const tbl = descendants(c, "a:tbl")[0];
           const box = fit(xf, parent);
-          const id = `e${++counter}_${slide.id}`;
           if (tbl) {
-            // Rows become lines, cells are separated by a tab and a bar -
-            // legible, and PowerPoint gets a text box it can show.
-            const rows = kids(tbl, "a:tr").map((tr) =>
-              kids(tr, "a:tc").map((tc) =>
-                readParagraphs(child(tc, "a:txBody")).map((p) =>
-                  p.runs.map((r) => r.text).join("")
-                ).join(" ")
-              ).join("  |  ")
+            slide.elements.push(
+              ...readTableCells(
+                tbl,
+                box,
+                scale * (parent?.sx ?? 1),
+                scale * (parent?.sy ?? 1),
+                () => `e${++counter}_${slide.id}`,
+              ),
             );
-            slide.elements.push({
-              kind: "text",
-              id,
-              ...box,
-              paragraphs: rows.map((r, i) => ({
-                runs: [{
-                  text: r,
-                  size: 14,
-                  ...(i === 0 ? { bold: true } : {}),
-                }],
-              })),
-              stroke: "#bfbfbf",
-              strokeWidth: 1,
-            });
           } else {
             const label = descendants(c, "c:chart").length
               ? "Diagramm"
               : "Objekt";
             slide.elements.push({
               kind: "shape",
-              id,
+              id: `e${++counter}_${slide.id}`,
               ...box,
               shape: "rect",
               fill: "#f2f2f2",
@@ -1009,8 +1248,21 @@ function paragraphXml(p: Paragraph, lang: string, first = false): string {
   } dirty="0"/>`;
   // Space before a paragraph, as the editor shows it: a little between
   // bullet points, more between paragraphs of running text.
-  const before = indent ? (level ? 200 : 600) : first ? 0 : 900;
-  const spc = before ? `<a:spcBef><a:spcPts val="${before}"/></a:spcBef>` : "";
+  const before = p.spaceBefore === undefined
+    ? indent ? (level ? 200 : 600) : first ? 0 : 900
+    : Math.round(p.spaceBefore * 75);
+  const after = Math.round((p.spaceAfter ?? 0) * 75);
+  const line = p.lineSpacing;
+  const leading = line
+    ? `<a:lnSpc>${
+      "px" in line
+        ? `<a:spcPts val="${Math.round(line.px * 75)}"/>`
+        : `<a:spcPct val="${Math.round(line.ratio * 100000)}"/>`
+    }</a:lnSpc>`
+    : "";
+  const spc = leading +
+    (before ? `<a:spcBef><a:spcPts val="${before}"/></a:spcBef>` : "") +
+    (after ? `<a:spcAft><a:spcPts val="${after}"/></a:spcAft>` : "");
   return `<a:p><a:pPr${pAttrs ? " " + pAttrs : ""}>${spc}${bu}</a:pPr>${
     p.runs.map((r) => runXml(r, lang)).join("")
   }${endPr}</a:p>`;
@@ -1020,10 +1272,18 @@ function txBodyXml(
   paragraphs: Paragraph[],
   valign: string | undefined,
   lang: string,
+  layout?: TextLayout,
 ): string {
   const anchor = valign === "middle" ? "ctr" : valign === "bottom" ? "b" : "t";
   const ps = paragraphs.length ? paragraphs : [{ runs: [{ text: "" }] }];
-  return `<p:txBody><a:bodyPr wrap="square" rtlCol="0" anchor="${anchor}"><a:normAutofit/></a:bodyPr><a:lstStyle/>${
+  const insets = layout
+    ? layout.insets.map((px, i) =>
+      ` ${["tIns", "rIns", "bIns", "lIns"][i]}="${emu(px)}"`
+    ).join("")
+    : "";
+  return `<p:txBody><a:bodyPr wrap="${
+    layout?.wrap === false ? "none" : "square"
+  }" rtlCol="0" anchor="${anchor}"${insets}><a:normAutofit/></a:bodyPr><a:lstStyle/>${
     ps.map((p, i) => paragraphXml(p, lang, i === 0)).join("")
   }</p:txBody>`;
 }
@@ -1083,7 +1343,7 @@ function elementXml(
       `<p:spPr>${xfrmXml(e)}<a:prstGeom prst="rect"><a:avLst/></a:prstGeom>${
         e.fill ? solidFill(e.fill) : "<a:noFill/>"
       }${lineXml(e.stroke, e.strokeWidth)}</p:spPr>${
-        txBodyXml(e.paragraphs, e.valign, lang)
+        txBodyXml(e.paragraphs, e.valign, lang, e.textLayout)
       }</p:sp>`;
   }
   // shape
@@ -1094,17 +1354,18 @@ function elementXml(
     : e.fill
     ? solidFill(e.fill)
     : "<a:noFill/>";
-  const stroke = isLine ? (e.stroke ?? "#000000") : e.stroke;
+  const cellEdge = e.cellBorders && Object.values(e.cellBorders)[0];
+  const stroke = isLine ? (e.stroke ?? "#000000") : e.stroke ?? cellEdge?.color;
   const body = isLine
     ? ""
-    : txBodyXml(e.paragraphs ?? [], e.valign ?? "middle", lang);
+    : txBodyXml(e.paragraphs ?? [], e.valign ?? "middle", lang, e.textLayout);
   return `<p:sp><p:nvSpPr><p:cNvPr id="${n}" name="${
     mark || "Form"
   } ${n}"/><p:cNvSpPr/><p:nvPr/></p:nvSpPr>` +
     `<p:spPr>${
       xfrmXml(e)
     }<a:prstGeom prst="${prst}"><a:avLst/></a:prstGeom>${fill}${
-      lineXml(stroke, e.strokeWidth ?? (isLine ? 2 : 1))
+      lineXml(stroke, e.strokeWidth ?? cellEdge?.width ?? (isLine ? 2 : 1))
     }</p:spPr>${body}</p:sp>`;
 }
 

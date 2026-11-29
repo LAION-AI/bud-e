@@ -1,0 +1,38 @@
+{
+  "pathFile": "herz-und-kreislauf.json",
+  "title": "Dein Herz: ein Lieferservice ohne Pause",
+  "coverage": {
+    "screens": ["Wer bringt den Sauerstoff zum Fuß?", "Zwei verbundene Runden", "Mehr Arbeit, mehr Transport"],
+    "cloze": ["Herz", "Blutgefäße", "Arterien", "Venen", "Kapillaren", "Sauerstoff", "Puls", "Wärme"],
+    "compare": "Das Zusammenspiel von Lunge, Herz und Muskeln und den häufig erhöhten Transportbedarf arbeitender Muskeln erklären.",
+    "reflect": "Eine freundliche Ausstellungstafel mit drei verbundenen Körperstationen entwerfen und Leistungs- oder Körpervergleiche vermeiden."
+  },
+  "thinkingAfter": [7, 15, 22],
+  "turns": [
+    "Deine Lunge liegt nicht direkt neben deinem Fuß. Trotzdem brauchen auch die Zellen dort Sauerstoff und Nährstoffe. Wie kommen diese Stoffe zum Fuß?",
+    "Das Blut transportiert Stoffe durch den Körper. Das Herz ist eine Muskelpumpe, die das Blut antreibt. Zusammen arbeiten sie wie Teile eines Liefersystems.",
+    "Das Bild vom Lieferservice ist ein Modell: Es hilft beim Denken, aber Blutgefäße sind keine Straßen und das Herz ist kein Lieferwagen.",
+    "Das Blut fließt durch Blutgefäße. Arterien führen vom Herzen weg, Venen zum Herzen hin. Die Richtung bezieht sich immer auf das Herz.",
+    "In sehr kleinen Gefäßen, den Kapillaren, können Stoffe zwischen Blut und Gewebe ausgetauscht werden. So können Zellen Sauerstoff und Nährstoffe erhalten.",
+    "Arterie bedeutet nicht immer sauerstoffreich. Bei den Gefäßen zur Lunge passt diese einfache Zuordnung nicht. Merke dir deshalb zuerst die Richtung des Blutflusses.",
+    "Wie könnte ein Weg aussehen, der Herz, Lunge und Körper verbindet? Du kannst ihn in Gedanken verfolgen oder als Pfeilfolge zeichnen.",
+    "Vom Herzen fließt Blut zur Lunge. Dort gibt es Kohlenstoffdioxid ab und nimmt Sauerstoff auf. Anschließend kehrt es zum Herzen zurück.",
+    "Das Herz pumpt sauerstoffreiches Blut in den Körper. An den Kapillaren können Sauerstoff und Nährstoffe zu den Zellen gelangen; Abfallstoffe werden mitgenommen.",
+    "Danach fließt das Blut wieder zum Herzen. Diese beiden verbundenen Wege heißen Lungenkreislauf und Körperkreislauf. Sie arbeiten nicht unabhängig voneinander.",
+    "Eine einfache Pfeilfolge lautet: Herz, Lunge, Herz, Körper und zurück zum Herz. Wo wird Sauerstoff aufgenommen, und wo gelangt er zu den Zellen?",
+    "Zur Aufnahme gehört die Lunge. Die Abgabe an die Zellen geschieht im Körper an den Kapillaren. Deine Zeichnung kann diese beiden Stellen kennzeichnen.",
+    "Blut transportiert nicht nur Stoffe. Es trägt auch Wärme und hilft, sie im Körper zu verteilen. Das ergänzt unser einfaches Transportmodell.",
+    "Bei Bewegung schlägt das Herz häufig schneller. Arbeitende Muskeln brauchen mehr Energie; dafür müssen unter anderem mehr Sauerstoff und Nährstoffe ankommen.",
+    "Herz und Atmung passen sich daran an. Wie stark sich etwas verändert, muss nicht bei jedem Menschen gleich sein; aus einem einzelnen Wert ziehen wir hier keine Diagnose.",
+    "Für eine Rechenübung nutzen wir ausschließlich erfundene Daten. Alex zählt in Ruhe achtzehn Schläge in fünfzehn Sekunden, nach lockerer Bewegung siebenundzwanzig.",
+    "Fünfzehn Sekunden passen viermal in eine Minute. Multiplizieren wir die beiden Übungswerte jeweils mit vier, erhalten wir zwei Zahlen pro Minute.",
+    "Aus achtzehn werden zweiundsiebzig, aus siebenundzwanzig werden einhundertacht. Das sind erfundene Übungswerte, kein Fitnessvergleich und keine medizinische Beurteilung.",
+    "Du musst für diese Aufgabe nichts an deinem Körper messen oder veröffentlichen. Vergleiche nur die Angaben von Alex und erkläre die Veränderung mit dem Bedarf arbeitender Muskeln.",
+    "Für die Vergleichsaufgabe verbindest du Lunge, Herz und Muskeln: Wo kommt Sauerstoff ins Blut, was treibt den Transport an und wofür brauchen ihn arbeitende Muskeln?",
+    "Den Herzschlag kannst du als Puls spüren. Das Wort beschreibt keine Bewertung deiner Leistung oder deiner Gesundheit.",
+    "Im Lückentext begegnen dir Herz, Blutgefäße, Arterien, Venen und Kapillaren. Denk auch an Sauerstoff, Puls und Wärme als Teil des Transports.",
+    "Zum Abschluss planst du eine freundliche Ausstellungstafel mit dem Titel Unser Körper arbeitet zusammen. Welche drei Stationen möchtest du miteinander verbinden?",
+    "Du könntest deine Wahl mit dem Weg des Sauerstoffs begründen. Wie gestaltest du die Tafel so, dass niemand nach Körper oder Leistung verglichen wird?",
+    "Das Herz arbeitet mit Lunge, Gefäßen und vielen weiteren Teilen zusammen. Unser Lieferservice-Vergleich hilft beim Erinnern, bleibt aber eine vereinfachte Vorstellung."
+  ]
+}

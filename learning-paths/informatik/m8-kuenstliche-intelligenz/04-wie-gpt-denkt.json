@@ -58,6 +58,13 @@
   "icon": "🔮",
   "key": "wie-gpt-denkt",
   "minutes": 21,
+  "podcast": {
+    "src": "/learning-audio/lernweg-98561bb9-wie-gpt-denkt-de-qe64cc4c375.mp3",
+    "language": "de",
+    "filename": "wie-gpt-denkt.mp3",
+    "transcript": "/learning-audio/lernweg-98561bb9-wie-gpt-denkt-de-qe64cc4c375.txt",
+    "durationSeconds": 254.4
+  },
   "screens": [
     {
       "blocks": [

@@ -1,0 +1,277 @@
+{
+  "version": 1,
+  "date": "2026-11-13",
+  "language": "de",
+  "publishedThisOrder": 16,
+  "totalPublished": 42,
+  "newAuthoredScripts": 50,
+  "scriptOrder": "docs/podcast-new50-de-20261113.json",
+  "verification": {
+    "independentASR": true,
+    "fullFileTranscriptionReviewed": true,
+    "ffmpegDecoded": true,
+    "actualBrowserPlaybackAndDownload": [
+      "https://school.bud-e.ai",
+      "https://bud-e.ai"
+    ],
+    "humanListeningReview": false
+  },
+  "releases": [
+    {
+      "scope": "informatik--m1-blockbasierte-programmierung",
+      "title": "Zehnmal dasselbe, einmal geschrieben",
+      "key": "zehnmal-dasselbe",
+      "pathFile": "03-zehnmal-dasselbe.json",
+      "podcast": {
+        "src": "/learning-audio/lernweg-002-zehnmal-dasselbe-de.mp3",
+        "language": "de",
+        "filename": "zehnmal-dasselbe.mp3",
+        "transcript": "/learning-audio/lernweg-002-zehnmal-dasselbe-de.txt",
+        "durationSeconds": 318.696
+      },
+      "sha256": "deac3ffa394d21cd375f46707b344349ce267fb8fc4811b89d82c04497002f0d",
+      "bytes": 5099613,
+      "bestOf": 8
+    },
+    {
+      "scope": "informatik--m1-blockbasierte-programmierung",
+      "title": "Wenn, dann, sonst",
+      "key": "wenn-dann-sonst",
+      "pathFile": "04-wenn-dann-sonst.json",
+      "podcast": {
+        "src": "/learning-audio/lernweg-002-wenn-dann-sonst-de.mp3",
+        "language": "de",
+        "filename": "wenn-dann-sonst.mp3",
+        "transcript": "/learning-audio/lernweg-002-wenn-dann-sonst-de.txt",
+        "durationSeconds": 318.072
+      },
+      "sha256": "609fcd2a2b407ec60d05da9a5131a5e139f7d893e5318bb47e88c2f7b3061f7d",
+      "bytes": 5089610,
+      "bestOf": 8
+    },
+    {
+      "scope": "informatik--m1-blockbasierte-programmierung",
+      "title": "Bau dir ein Spiel",
+      "key": "bau-dir-ein-spiel",
+      "pathFile": "05-bau-dir-ein-spiel.json",
+      "podcast": {
+        "src": "/learning-audio/lernweg-002-bau-dir-ein-spiel-de.mp3",
+        "language": "de",
+        "filename": "bau-dir-ein-spiel.mp3",
+        "transcript": "/learning-audio/lernweg-002-bau-dir-ein-spiel-de.txt",
+        "durationSeconds": 314.232
+      },
+      "sha256": "a99403a17559618d82f4d7c2980c1d9f489a69c77714a88dd1a41391441ec657",
+      "bytes": 5028170,
+      "bestOf": 8
+    },
+    {
+      "scope": "informatik--m1-blockbasierte-programmierung",
+      "title": "Was Computer besser können, und was nicht",
+      "key": "was-computer-koennen",
+      "pathFile": "06-was-computer-koennen.json",
+      "podcast": {
+        "src": "/learning-audio/lernweg-002-was-computer-koennen-de.mp3",
+        "language": "de",
+        "filename": "was-computer-koennen.mp3",
+        "transcript": "/learning-audio/lernweg-002-was-computer-koennen-de.txt",
+        "durationSeconds": 343.944
+      },
+      "sha256": "42b23a288857d1cf4ba46de65db6d31b1c32ffd358c776bbaaa719db9edf918a",
+      "bytes": 5503587,
+      "bestOf": 8
+    },
+    {
+      "scope": "informatik--m2-rechnernetze",
+      "title": "Woher kommen Webseiten?",
+      "key": "woher-kommen-webseiten",
+      "pathFile": "00-01-woher-kommen-webseiten.json",
+      "podcast": {
+        "src": "/learning-audio/lernweg-003-woher-kommen-webseiten-de.mp3",
+        "language": "de",
+        "filename": "woher-kommen-webseiten.mp3",
+        "transcript": "/learning-audio/lernweg-003-woher-kommen-webseiten-de.txt",
+        "durationSeconds": 369.864
+      },
+      "sha256": "30d5536108277b5c657cc6f3c0c6694863d62475e6dde9faa477e75d51e892b2",
+      "bytes": 5918288,
+      "bestOf": 8
+    },
+    {
+      "scope": "informatik--m2-rechnernetze",
+      "title": "Mein Computer wird zum Webserver",
+      "key": "mein-computer-wird-webserver",
+      "pathFile": "00-02-mein-computer-wird-webserver.json",
+      "podcast": {
+        "src": "/learning-audio/lernweg-003-mein-computer-wird-webserver-de.mp3",
+        "language": "de",
+        "filename": "mein-computer-wird-webserver.mp3",
+        "transcript": "/learning-audio/lernweg-003-mein-computer-wird-webserver-de.txt",
+        "durationSeconds": 428.184
+      },
+      "sha256": "48849e60083c24ec4d732b3285a69c27d03319dd3c9ce206b2701edb0c471bd4",
+      "bytes": 6851417,
+      "bestOf": 8
+    },
+    {
+      "scope": "informatik--m2-rechnernetze",
+      "title": "Eine Nachricht, die niemand ganz gesehen hat",
+      "key": "eine-nachricht-in-teilen",
+      "pathFile": "01-eine-nachricht.json",
+      "podcast": {
+        "src": "/learning-audio/lernweg-003-eine-nachricht-in-teilen-de.mp3",
+        "language": "de",
+        "filename": "eine-nachricht-in-teilen.mp3",
+        "transcript": "/learning-audio/lernweg-003-eine-nachricht-in-teilen-de.txt",
+        "durationSeconds": 313.128
+      },
+      "sha256": "9593fa5b93ca8dfef45d4e92ade0550c8863c33c0ae09ea83ead63d15cb512ba",
+      "bytes": 5010533,
+      "bestOf": 8
+    },
+    {
+      "scope": "informatik--m2-rechnernetze",
+      "title": "Jedes Gerät braucht eine Nummer",
+      "key": "jedes-geraet-eine-nummer",
+      "pathFile": "02-jedes-geraet-eine-nummer.json",
+      "podcast": {
+        "src": "/learning-audio/lernweg-003-jedes-geraet-eine-nummer-de.mp3",
+        "language": "de",
+        "filename": "jedes-geraet-eine-nummer.mp3",
+        "transcript": "/learning-audio/lernweg-003-jedes-geraet-eine-nummer-de.txt",
+        "durationSeconds": 322.248
+      },
+      "sha256": "a75da37d2c593abab5a8c39a38837dd495e179d2f550699f5f7f8836287f80ee",
+      "bytes": 5156441,
+      "bestOf": 8
+    },
+    {
+      "scope": "informatik--m2-rechnernetze",
+      "title": "Wege nach draußen",
+      "key": "wege-nach-draussen",
+      "pathFile": "03-wege-nach-draussen.json",
+      "podcast": {
+        "src": "/learning-audio/lernweg-003-wege-nach-draussen-de.mp3",
+        "language": "de",
+        "filename": "wege-nach-draussen.mp3",
+        "transcript": "/learning-audio/lernweg-003-wege-nach-draussen-de.txt",
+        "durationSeconds": 316.56
+      },
+      "sha256": "e2b9d89d3eee1c2ed4e203627ff41cf1994c96cd805a298fbfb6158401548298",
+      "bytes": 5065419,
+      "bestOf": 8
+    },
+    {
+      "scope": "informatik--m2-rechnernetze",
+      "title": "Von Namen zu Nummern",
+      "key": "von-namen-zu-nummern",
+      "pathFile": "04-von-namen-zu-nummern.json",
+      "podcast": {
+        "src": "/learning-audio/lernweg-003-von-namen-zu-nummern-de.mp3",
+        "language": "de",
+        "filename": "von-namen-zu-nummern.mp3",
+        "transcript": "/learning-audio/lernweg-003-von-namen-zu-nummern-de.txt",
+        "durationSeconds": 330.216
+      },
+      "sha256": "fc75af8959d057cbc8ad3e3f1cbb60d6554f70616f252de84c4f0bbb5a562f18",
+      "bytes": 5283917,
+      "bestOf": 8
+    },
+    {
+      "scope": "informatik--m2-rechnernetze",
+      "title": "Bau dir ein Netz",
+      "key": "bau-dir-ein-netz",
+      "pathFile": "05-bau-dir-ein-netz.json",
+      "podcast": {
+        "src": "/learning-audio/lernweg-003-bau-dir-ein-netz-de.mp3",
+        "language": "de",
+        "filename": "bau-dir-ein-netz.mp3",
+        "transcript": "/learning-audio/lernweg-003-bau-dir-ein-netz-de.txt",
+        "durationSeconds": 310.296
+      },
+      "sha256": "0bcedf800d85b386e992effd23d81aab0d4dacf28bfb8a92857702e67dd54921",
+      "bytes": 4965193,
+      "bestOf": 8
+    },
+    {
+      "scope": "physik--energieversorgung",
+      "title": "Wo steckt überall Energie?",
+      "key": "energieformen-im-alltag",
+      "pathFile": "01-energieformen-im-alltag.json",
+      "podcast": {
+        "src": "/learning-audio/lernweg-018-energieformen-im-alltag-de.mp3",
+        "language": "de",
+        "filename": "energieformen-im-alltag.mp3",
+        "transcript": "/learning-audio/lernweg-018-energieformen-im-alltag-de.txt",
+        "durationSeconds": 353.16
+      },
+      "sha256": "adf1d3be0f0b088f632fde3df5eb3f5198156d9e89a6e5048b3bcbacf1405349",
+      "bytes": 5651028,
+      "bestOf": 8
+    },
+    {
+      "scope": "physik--energieversorgung",
+      "title": "Wohin geht Energie, wenn etwas stoppt?",
+      "key": "energie-umwandeln-und-erhalten",
+      "pathFile": "02-energie-umwandeln-und-erhalten.json",
+      "podcast": {
+        "src": "/learning-audio/lernweg-018-energie-umwandeln-und-erhalten-de.mp3",
+        "language": "de",
+        "filename": "energie-umwandeln-und-erhalten.mp3",
+        "transcript": "/learning-audio/lernweg-018-energie-umwandeln-und-erhalten-de.txt",
+        "durationSeconds": 323.184
+      },
+      "sha256": "33a55b39542db06b3ea6c18afea0f327199d5b6227323fe6d0a648ddf5b57212",
+      "bytes": 5171423,
+      "bestOf": 8
+    },
+    {
+      "scope": "physik--energieversorgung",
+      "title": "Wie dein Viertel auch ohne Wind versorgt bleibt",
+      "key": "energie-fuer-dein-quartier",
+      "pathFile": "03-energie-fuer-dein-quartier.json",
+      "podcast": {
+        "src": "/learning-audio/lernweg-018-energie-fuer-dein-quartier-de.mp3",
+        "language": "de",
+        "filename": "energie-fuer-dein-quartier.mp3",
+        "transcript": "/learning-audio/lernweg-018-energie-fuer-dein-quartier-de.txt",
+        "durationSeconds": 326.256
+      },
+      "sha256": "8f72f439985146955773a69dd16e14896f545fade1b039006c90c4e81992d6a7",
+      "bytes": 5220584,
+      "bestOf": 8
+    },
+    {
+      "scope": "physik--energieversorgung",
+      "title": "Wie wird aus Wind, Sonne und Brennstoff Strom?",
+      "key": "kraftwerke-und-strommix",
+      "pathFile": "04-kraftwerke-und-strommix.json",
+      "podcast": {
+        "src": "/learning-audio/lernweg-018-kraftwerke-und-strommix-de.mp3",
+        "language": "de",
+        "filename": "kraftwerke-und-strommix.mp3",
+        "transcript": "/learning-audio/lernweg-018-kraftwerke-und-strommix-de.txt",
+        "durationSeconds": 363.336
+      },
+      "sha256": "b2c178b30e741960a453a52d441d12838fb5299883785695dbc69586573e832f",
+      "bytes": 5813863,
+      "bestOf": 8
+    },
+    {
+      "scope": "physik--energieversorgung",
+      "title": "Bremsen und dabei Energie zurückgewinnen?",
+      "key": "phys-rekuperation",
+      "pathFile": "05-bremsen-und-energie-zurueckgewinnen.json",
+      "podcast": {
+        "src": "/learning-audio/lernweg-018-phys-rekuperation-de.mp3",
+        "language": "de",
+        "filename": "phys-rekuperation.mp3",
+        "transcript": "/learning-audio/lernweg-018-phys-rekuperation-de.txt",
+        "durationSeconds": 309.192
+      },
+      "sha256": "d864a15f2883b1cfa53b38eda40ce5bea9a1f4726d771be8a95a2cc9859c8d2b",
+      "bytes": 4947555,
+      "bestOf": 8
+    }
+  ]
+}

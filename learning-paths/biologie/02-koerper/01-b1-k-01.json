@@ -1,0 +1,286 @@
+{
+  "key": "b1-k01-wohin-verschwindet-dein-pausenbrot",
+  "title": {
+    "de": "Wohin verschwindet dein Pausenbrot?",
+    "en": "Where does your lunch go?"
+  },
+  "summary": {
+    "de": "Dein Pausenbrot bleibt nicht einfach ein Brotstück: Folge seinen Bausteinen vom Mund bis in deine Zellen.",
+    "en": "Your lunch does not remain a sandwich: follow its building blocks from mouth to cells."
+  },
+  "icon": "🫀",
+  "accent": "rose",
+  "minutes": 20,
+  "screens": [
+    {
+      "key": "entdecken-1",
+      "title": {
+        "de": "Warum braucht dein Körper Nahrung?",
+        "en": "Why does your body need food?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Dein Pausenbrot bleibt nicht einfach ein Brotstück: Folge seinen Bausteinen vom Mund bis in deine Zellen. Nahrung liefert Energie und Baustoffe. Kohlenhydrate und Fette können zur Energieversorgung beitragen; Proteine liefern unter anderem Bausteine für körpereigene Proteine. Wasser, Vitamine und Mineralstoffe sind ebenfalls wichtig. Nicht jeder Nährstoff erfüllt dieselbe Aufgabe.",
+            "en": "Your lunch does not remain a sandwich: follow its building blocks from mouth to cells. Food supplies energy and building materials. Carbohydrates and fats support energy supply; proteins provide building blocks. Water, vitamins and minerals matter too. Nutrients have different roles."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Nenne eine Aufgabe von Nahrung außer Energieversorgung. Welche Bestandteile helfen dabei? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "Name a role for food besides energy supply. Which components support it? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-2",
+      "title": {
+        "de": "Was passiert mit einem Bissen?",
+        "en": "What happens to a mouthful?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Die Verdauung beginnt im Mund: Zähne zerkleinern, Speichel befeuchtet und enthält Enzyme. Das sind biologische Katalysatoren, die bestimmte Stoffumwandlungen beschleunigen. Die Speiseröhre transportiert den Bissen in den Magen. Zerkleinern und chemisches Zerlegen sind unterschiedliche Vorgänge.",
+            "en": "Digestion starts in the mouth. Teeth crush food, while saliva contains enzymes, biological catalysts accelerating reactions. The oesophagus carries food to the stomach. Crushing and chemical breakdown differ."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Was verändert sich beim Kauen anders als bei der Arbeit von Enzymen? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "How does chewing change food differently from enzymes? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-3",
+      "title": {
+        "de": "Wie kommen Nährstoffe ins Blut?",
+        "en": "How do nutrients reach the blood?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Im Dünndarm werden viele Nahrungsbestandteile weiter zerlegt. Kleine Bausteine werden über die Darmwand aufgenommen und weitertransportiert. Die große Oberfläche unterstützt diese Aufnahme. Im Dickdarm wird unter anderem Wasser zurückgewonnen. Verdauung bedeutet nicht, dass bereits im Magen die ganze Energie nutzbar wird.",
+            "en": "The small intestine breaks down and absorbs many nutrients through its large surface. The large intestine recovers water. Digestion does not make all energy usable inside the stomach."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Warum ist die große Darmoberfläche für die Aufnahme kleiner Bausteine hilfreich? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "Why does a large intestinal surface help absorb small building blocks? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-4",
+      "title": {
+        "de": "Was machen Zellen mit den Bausteinen?",
+        "en": "What do cells do with the building blocks?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Blut verteilt viele aufgenommene Stoffe. Zellen bauen daraus eigene Bestandteile oder nutzen sie bei der Zellatmung zur Energieumwandlung. Verdauung bereitet Stoffe vor, Zellatmung nutzt sie in anderen Vorgängen. Essen ist daher weder bloß Treibstoff noch einfach Material, das unverändert im Körper bleibt.",
+            "en": "Blood distributes absorbed substances. Cells build components or use nutrients in cellular respiration. Digestion prepares materials; respiration transforms energy. Food is neither merely fuel nor unchanged material."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Unterscheide Verdauung und Zellatmung am Weg eines Bausteins aus deinem Pausenbrot. Ein Satz oder eine kleine Skizze reicht.",
+            "en": "Distinguish digestion from cellular respiration along one nutrient's journey. One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "zusammenhaenge",
+      "title": {
+        "de": "Was kannst du jetzt erklären?",
+        "en": "What can you explain now?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Zurück zur Einstiegsfrage: „Wohin verschwindet dein Pausenbrot?“ Die Merktabelle verbindet die vier Erklärungen. Wähle zwei davon und zeige, wie sie dir beim Beantworten helfen.",
+            "en": "Return to the opening question: “Where does your lunch go?” The memory table connects four explanations. Choose two and show how they help you answer it."
+          }
+        },
+        {
+          "kind": "table",
+          "caption": {
+            "de": "Vier Zusammenhänge zum Merken",
+            "en": "Four connections to remember"
+          },
+          "head": [
+            {
+              "de": "Deine Frage",
+              "en": "Your question"
+            },
+            {
+              "de": "Die wichtige Idee",
+              "en": "The important idea"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "de": "Warum braucht dein Körper Nahrung?",
+                "en": "Why does your body need food?"
+              },
+              {
+                "de": "Nahrung liefert Energie und Baustoffe.",
+                "en": "Food supplies energy and building materials."
+              }
+            ],
+            [
+              {
+                "de": "Was passiert mit einem Bissen?",
+                "en": "What happens to a mouthful?"
+              },
+              {
+                "de": "Die Verdauung beginnt im Mund: Zähne zerkleinern, Speichel befeuchtet und enthält Enzyme.",
+                "en": "Digestion starts in the mouth."
+              }
+            ],
+            [
+              {
+                "de": "Wie kommen Nährstoffe ins Blut?",
+                "en": "How do nutrients reach the blood?"
+              },
+              {
+                "de": "Im Dünndarm werden viele Nahrungsbestandteile weiter zerlegt.",
+                "en": "The small intestine breaks down and absorbs many nutrients through its large surface."
+              }
+            ],
+            [
+              {
+                "de": "Was machen Zellen mit den Bausteinen?",
+                "en": "What do cells do with the building blocks?"
+              },
+              {
+                "de": "Blut verteilt viele aufgenommene Stoffe.",
+                "en": "Blood distributes absorbed substances."
+              }
+            ]
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "🧩",
+          "title": {
+            "de": "Dein nächster Schritt",
+            "en": "Your next step"
+          },
+          "text": {
+            "de": "Beantworte die Einstiegsfrage mit zwei passenden Fachbegriffen. Ergänze ein eigenes Beispiel oder eine Frage, die noch offen ist. Danach kommen die drei Abschlussaufgaben.",
+            "en": "Answer the opening question using two relevant terms. Add your own example or an unresolved question. The three final activities follow next."
+          }
+        },
+        {
+          "kind": "sources",
+          "items": [
+            {
+              "label": {
+                "de": "Hamburg: Biologie, Gymnasium",
+                "en": "Hamburg: biology curriculum"
+              },
+              "url": "https://dokumente.hamburg.de/resource/blob/798502/841e2c216f485a6f79d3e6705a65294d/biologie-data.pdf#page=23"
+            },
+            {
+              "label": {
+                "de": "Hamburg: Biologie, Stadtteilschule",
+                "en": "Hamburg: comprehensive school biology"
+              },
+              "url": "https://dokumente.hamburg.de/resource/blob/798368/4a4ae47a31b14fb40d06d07b4ebfe405/biologie-data.pdf#page=26"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "kind": "cloze",
+      "title": {
+        "de": "1. Lückentext",
+        "en": "1. Fill in the blanks"
+      },
+      "intro": {
+        "de": "Ergänze die acht Lücken mit passenden Begriffen aus den Erklärungen. Du darfst zurückblättern.",
+        "en": "Complete the eight gaps using terms from the explanations. You may look back."
+      },
+      "text": {
+        "de": "Zur Erinnerung: ___ liefert Energie und Baustoffe. ___ und Fette können zur Energieversorgung beitragen; Proteine liefern unter anderem Bausteine für körpereigene Proteine. Die ___ beginnt im Mund: Zähne zerkleinern, Speichel befeuchtet und enthält ___. Im ___ werden viele Nahrungsbestandteile weiter zerlegt. Die große ___ unterstützt diese Aufnahme. ___ verteilt viele aufgenommene Stoffe. Zellen bauen daraus eigene Bestandteile oder nutzen sie bei der ___ zur Energieumwandlung.",
+        "en": "Remember: ___ supplies energy and building materials. ___ and fats support energy supply; proteins provide building blocks. ___ starts in the mouth. Teeth crush food, while saliva contains ___, biological catalysts accelerating reactions. The ___ breaks down and absorbs many nutrients through its large ___. ___ distributes absorbed substances. Cells build components or use nutrients in ___."
+      }
+    },
+    {
+      "kind": "compare",
+      "title": {
+        "de": "2. Erklären und vergleichen",
+        "en": "2. Explain and compare"
+      },
+      "intro": {
+        "de": "Erkläre den Zusammenhang in drei bis fünf Sätzen. Nutze passende Begriffe und begründe deine Antwort.",
+        "en": "Explain the connection in three to five sentences. Use relevant terms and justify your answer."
+      },
+      "text": {
+        "de": "Erläutere den Weg eines Nährstoffbausteins.",
+        "en": "Explain how one nutrient moves from food into a body cell."
+      }
+    },
+    {
+      "kind": "reflect",
+      "title": {
+        "de": "3. Deine Idee für den Alltag",
+        "en": "3. Your idea for everyday life"
+      },
+      "intro": {
+        "de": "Entwickle eine eigene Idee und begründe sie. Mehrere Antworten sind möglich; entscheidend ist deine nachvollziehbare Erklärung.",
+        "en": "Develop and justify your own idea. Several answers are possible; what matters is your reasoning."
+      },
+      "text": {
+        "de": "Schreibe für ein jüngeres Kind eine Erklärung zu „Nahrung liefert Energie“. Nutze Verdauung und Zellatmung. Erkläre, warum Energie kein Stoff ist, der wie Zucker im Blut transportiert wird.",
+        "en": "Explain “Food supplies energy” for a younger child using digestion and cellular respiration. Explain why energy is not a substance transported in blood like sugar."
+      }
+    }
+  ]
+}

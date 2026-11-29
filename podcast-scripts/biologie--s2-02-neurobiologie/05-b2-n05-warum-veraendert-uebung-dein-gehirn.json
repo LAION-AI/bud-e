@@ -1,0 +1,27 @@
+{
+ "pathFile":"05-b2-n-05.json", "title":"Warum verändert Übung dein Gehirn?",
+ "coverage":{"screens":["Wie wirken mehrere Eingänge zusammen?","Was bedeutet Summation?","Was verändert sich beim Lernen?","Kann ein Gehirnbild Gedanken zeigen?","Was kannst du jetzt erklären?"],"cloze":["Synapsen","Verrechnung","Summation","EPSP","Plastizität","Lernen","Verfahren","Diagnose"],"compare":"Zwei zu schwache erregende Einflüsse bei kurzem und weitem zeitlichen Abstand vergleichen.","reflect":"Eine überzogene Gehirnscanner-Schlagzeile korrigieren und nötige Nachweise benennen."},
+ "thinkingAfter":[6,13,19],
+ "turns":[
+  "Eine neue Bewegung kann mit Übung leichter werden. Speichert das Gehirn dafür einfach eine fertige Datei wie ein Computer?",
+  "Das ist als Bild sehr begrenzt. Nervenzellen erhalten viele Einflüsse, die zusammen ihre mögliche Antwort beeinflussen.",
+  "Erregende und hemmende Synapsen können das postsynaptische Potenzial in unterschiedliche Richtungen verändern. Diese Einflüsse werden gemeinsam verrechnet.",
+  "Dabei zählen nicht nur Kontaktzahlen, sondern auch Stärke, Ort und Zeitpunkt. Ein einzelnes Signal sagt die Ausgabe nicht immer voraus.",
+  "Warum könnte dieselbe Anzahl an Eingängen je nach Zeitpunkt oder Stärke zu unterschiedlichen Ergebnissen führen?",
+  "Räumliche Summation verbindet Einflüsse von verschiedenen Stellen. Zeitliche Summation betrifft schnell aufeinanderfolgende Einflüsse.",
+  "Ein EPSP ist ein erregendes postsynaptisches Potenzial, ein IPSP ein hemmendes. Beide sind graduelle Änderungen des Potenzials.",
+  "Sie sind zu unterscheiden von Aktionspotenzialen, die unter geeigneten Bedingungen daraus ausgelöst werden können.",
+  "Stell dir zwei einzeln zu schwache erregende Einflüsse vor. Treffen sie kurz nacheinander ein, können ihre Wirkungen sich überlagern.",
+  "Liegen dieselben Einflüsse weit auseinander, ist der erste Beitrag möglicherweise schon weit abgeklungen. Das Ergebnis kann deshalb anders ausfallen.",
+  "Ob ein Aktionspotenzial entsteht, hängt von der gesamten Situation und der Schwelle ab. Es ist nicht bei jeder Überlagerung garantiert.",
+  "Nun zum Lernen: Neuronale Plastizität bedeutet, dass das Nervensystem veränderbar ist. Synaptische Verbindungen können ihre Wirksamkeit verändern.",
+  "Verschiedene Prozesse wirken zusammen. Eine einzelne Beobachtung an einer Zelle erklärt nicht vollständig, wie ein Mensch eine Sprache oder Bewegung lernt.",
+  "Und kann ein Gehirnscanner einen fertigen Gedanken direkt lesen? Neurophysiologische Verfahren messen zunächst bestimmte Signale.",
+  "Messung und Deutung sind verschieden. Eine auffällige Aufnahme ist ohne Kontext keine Diagnose, und Muster allein sind keine fertigen Gedanken.",
+  "Beantworte die Einstiegsfrage mit zwei Fachbegriffen und ergänze eine offene Frage oder ein eigenes Beispiel ohne persönliche Daten.",
+  "Für den Lückentext helfen Synapsen, Verrechnung, Summation, EPSP und Plastizität sowie Lernen, Verfahren und Diagnose.",
+  "Vergleiche die beiden zeitlichen Abstände der erregenden Einflüsse. Erkläre, warum ihre Überlagerung unterschiedliche Ergebnisse ermöglichen kann.",
+  "Ersetze die Schlagzeile vom Scanner, der jeden Gedanken direkt liest, durch eine sachliche Aussage über tatsächlich gemessene Signale.",
+  "Nenne auch, welche zusätzlichen Nachweise eine solche Deutung stützen müssten. Bleibe bei allgemeinen Beispielen statt echten Schülerdaten."
+ ]
+}

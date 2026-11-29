@@ -11,6 +11,13 @@
   "icon": "⚡",
   "accent": "amber",
   "minutes": 12,
+  "podcast": {
+    "src": "/learning-audio/elektrizitaetslehre-stromstaerke-de.mp3",
+    "language": "de",
+    "filename": "stromstaerke.mp3",
+    "transcript": "/learning-audio/elektrizitaetslehre-stromstaerke-de.txt",
+    "durationSeconds": 249.72
+  },
   "screens": [
     {
       "key": "tuer",

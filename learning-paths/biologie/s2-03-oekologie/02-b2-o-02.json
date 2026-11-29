@@ -1,0 +1,279 @@
+{
+  "key": "b2-o02-wann-hilft-ein-nachbar-und-wann-wird-er-zum-konkurrenten",
+  "title": {
+    "de": "Wann hilft ein Nachbar – und wann wird er zum Konkurrenten?",
+    "en": "When does a neighbour help or compete?"
+  },
+  "summary": {
+    "de": "Im Garten können Nachbarn helfen oder um Licht konkurrieren. Wie erkennst du die Beziehung – und welche Folgen hätte ein Eingriff?",
+    "en": "Garden neighbours can help or compete for light. How can you recognise the relationship and predict consequences of intervention?"
+  },
+  "icon": "🌍",
+  "accent": "teal",
+  "minutes": 25,
+  "screens": [
+    {
+      "key": "entdecken-1",
+      "title": {
+        "de": "Was macht aus Nachbarschaft Konkurrenz?",
+        "en": "What makes neighbours competitors?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Im Garten können Nachbarn helfen oder um Licht konkurrieren. Wie erkennst du die Beziehung – und welche Folgen hätte ein Eingriff? Intraspezifische Beziehungen bestehen innerhalb einer Art, interspezifische zwischen Arten. Konkurrenz entsteht bei gemeinsamer Nutzung begrenzter Ressourcen. Räumliche Nähe allein beweist sie nicht. Suche nach Wirkungen auf Ressourcenzugang, Überleben oder Fortpflanzung, statt bloß Arten nebeneinander aufzuzählen.",
+            "en": "Garden neighbours can help or compete for light. How can you recognise the relationship and predict consequences of intervention? Intraspecific relationships occur within species; interspecific ones between species. Competition involves limited shared resources. Proximity alone is not evidence; investigate consequences for access, survival or reproduction."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Warum beweist das Nebeneinander zweier Pflanzen noch keine Konkurrenz? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "Why do two plants growing side by side not prove competition? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-2",
+      "title": {
+        "de": "Wie unterscheiden sich Nutzen und Schaden?",
+        "en": "How do benefits and costs differ?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Symbiose kann beiden Partnern nutzen. Parasitismus nützt einem Partner auf Kosten des Wirts. Räuber-Beute-Beziehungen haben andere Abläufe. Diese Begriffe ordnen Wirkungen, aber gleiche Etiketten garantieren keine identischen Zeitverläufe. Bedingungen und beteiligte Arten bleiben wichtig.",
+            "en": "Symbiosis benefits both partners; parasitism benefits one at the host’s expense. Predator-prey interactions differ again. Labels describe effects, not identical timing in every system."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Vergleiche die Wirkung auf beide Partner bei Symbiose und Parasitismus. Ein Satz oder eine kleine Skizze reicht.",
+            "en": "Compare effects on both partners in symbiosis and parasitism. One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-3",
+      "title": {
+        "de": "Was zeigen Modellkurven?",
+        "en": "What do model curves show?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Lotka-Volterra-Modelle können versetzte Schwankungen von Räuber- und Beutepopulationen zeigen. Sie beruhen auf vereinfachten Annahmen, etwa über das betrachtete System. Reale Netze enthalten mehrere Arten und zusätzliche Faktoren. Eine passende Kurvenform beweist daher nicht automatisch diesen einen Mechanismus.",
+            "en": "Lotka-Volterra models can show offset predator-prey cycles. Their simplifying assumptions differ from real food webs with many species and factors. A similar curve does not prove one mechanism."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Warum können versetzte Räuber-Beute-Kurven ein Modell stützen, aber nicht allein beweisen? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "Why can offset predator–prey curves support a model without proving it? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-4",
+      "title": {
+        "de": "Warum sind Eingriffe schwer vorherzusagen?",
+        "en": "Why can interventions be difficult to predict?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Ein Nahrungsnetz enthält direkte und indirekte Verbindungen. Wird eine Art vermindert, ändern sich möglicherweise mehrere Beziehungen. Prüfe deshalb Alternativen und Nebenwirkungen. Eine begründete Empfehlung nennt Datenbedarf und Unsicherheit, statt jede Art vorschnell als Schädling oder Retter einzuordnen.",
+            "en": "A food web contains direct and indirect links. Reducing one species can affect several relationships. Recommendations should consider alternatives, side effects and uncertainty rather than simplistic good-or-bad labels."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Eine Art wird aus einem Nahrungsnetz entfernt. Warum könnten auch nicht direkt verbundene Arten betroffen sein? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "A species is removed from a food web. Why might species without a direct connection also be affected? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "zusammenhaenge",
+      "title": {
+        "de": "Was kannst du jetzt erklären?",
+        "en": "What can you explain now?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Zurück zur Einstiegsfrage: „Wann hilft ein Nachbar – und wann wird er zum Konkurrenten?“ Die Merktabelle verbindet die vier Erklärungen. Wähle zwei davon und zeige, wie sie dir beim Beantworten helfen.",
+            "en": "Return to the opening question: “When does a neighbour help or compete?” The memory table connects four explanations. Choose two and show how they help you answer it."
+          }
+        },
+        {
+          "kind": "table",
+          "caption": {
+            "de": "Vier Zusammenhänge zum Merken",
+            "en": "Four connections to remember"
+          },
+          "head": [
+            {
+              "de": "Deine Frage",
+              "en": "Your question"
+            },
+            {
+              "de": "Die wichtige Idee",
+              "en": "The important idea"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "de": "Was macht aus Nachbarschaft Konkurrenz?",
+                "en": "What makes neighbours competitors?"
+              },
+              {
+                "de": "Intraspezifische Beziehungen bestehen innerhalb einer Art, interspezifische zwischen Arten.",
+                "en": "Intraspecific relationships occur within species; interspecific ones between species."
+              }
+            ],
+            [
+              {
+                "de": "Wie unterscheiden sich Nutzen und Schaden?",
+                "en": "How do benefits and costs differ?"
+              },
+              {
+                "de": "Symbiose kann beiden Partnern nutzen.",
+                "en": "Symbiosis benefits both partners; parasitism benefits one at the host’s expense."
+              }
+            ],
+            [
+              {
+                "de": "Was zeigen Modellkurven?",
+                "en": "What do model curves show?"
+              },
+              {
+                "de": "Lotka-Volterra-Modelle können versetzte Schwankungen von Räuber- und Beutepopulationen zeigen.",
+                "en": "Lotka-Volterra models can show offset predator-prey cycles."
+              }
+            ],
+            [
+              {
+                "de": "Warum sind Eingriffe schwer vorherzusagen?",
+                "en": "Why can interventions be difficult to predict?"
+              },
+              {
+                "de": "Ein Nahrungsnetz enthält direkte und indirekte Verbindungen.",
+                "en": "A food web contains direct and indirect links."
+              }
+            ]
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "🧩",
+          "title": {
+            "de": "Dein nächster Schritt",
+            "en": "Your next step"
+          },
+          "text": {
+            "de": "Beantworte die Einstiegsfrage mit zwei passenden Fachbegriffen. Ergänze ein eigenes Beispiel oder eine Frage, die noch offen ist. Danach kommen die drei Abschlussaufgaben.",
+            "en": "Answer the opening question using two relevant terms. Add your own example or an unresolved question. The three final activities follow next."
+          }
+        },
+        {
+          "kind": "sources",
+          "items": [
+            {
+              "label": {
+                "de": "Hamburg: Biologie, Studienstufe",
+                "en": "Hamburg: biology, upper secondary"
+              },
+              "url": "https://dokumente.hamburg.de/resource/blob/123038/52efc40f9172394cea670444018b89a3/biologie-gyo-2022-data.pdf#page=20"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "kind": "cloze",
+      "title": {
+        "de": "1. Lückentext",
+        "en": "1. Fill in the blanks"
+      },
+      "intro": {
+        "de": "Ergänze die acht Lücken mit passenden Begriffen aus den Erklärungen. Du darfst zurückblättern.",
+        "en": "Complete the eight gaps using terms from the explanations. You may look back."
+      },
+      "text": {
+        "de": "Zur Erinnerung: ___ Beziehungen bestehen innerhalb einer Art, interspezifische zwischen Arten. ___ entsteht bei gemeinsamer Nutzung begrenzter Ressourcen. ___ kann beiden Partnern nutzen. ___ nützt einem Partner auf Kosten des Wirts. Lotka-Volterra-___ können versetzte Schwankungen von Räuber- und Beutepopulationen zeigen. Sie beruhen auf vereinfachten ___, etwa über das betrachtete System. Ein ___ enthält direkte und indirekte Verbindungen. Eine begründete Empfehlung nennt Datenbedarf und ___, statt jede Art vorschnell als Schädling oder Retter einzuordnen.",
+        "en": "Remember: ___ relationships occur within species; interspecific ones between species. ___ involves limited shared resources. ___ benefits both partners; ___ benefits one at the host’s expense. Lotka-Volterra ___ can show offset predator-prey cycles. Their simplifying ___ differ from real food webs with many species and factors. A ___ contains direct and indirect links. Recommendations should consider alternatives, side effects and ___ rather than simplistic good-or-bad labels."
+      }
+    },
+    {
+      "kind": "compare",
+      "title": {
+        "de": "2. Erklären und vergleichen",
+        "en": "2. Explain and compare"
+      },
+      "intro": {
+        "de": "Erkläre den Zusammenhang in drei bis fünf Sätzen. Nutze passende Begriffe und begründe deine Antwort.",
+        "en": "Explain the connection in three to five sentences. Use relevant terms and justify your answer."
+      },
+      "text": {
+        "de": "In einem fiktiven Teich nimmt eine Beuteart ab. Erkläre zwei mögliche Ursachen, zum Beispiel mehr Räuber und weniger Nahrung. Welche zusätzliche Beobachtung würde helfen, die Ursachen zu unterscheiden?",
+        "en": "A prey species declines in a fictional pond. Explain two possible causes, such as more predators and less food. What additional observation would help distinguish them?"
+      }
+    },
+    {
+      "kind": "reflect",
+      "title": {
+        "de": "3. Deine Idee für den Alltag",
+        "en": "3. Your idea for everyday life"
+      },
+      "intro": {
+        "de": "Entwickle eine eigene Idee und begründe sie. Mehrere Antworten sind möglich; entscheidend ist deine nachvollziehbare Erklärung.",
+        "en": "Develop and justify your own idea. Several answers are possible; what matters is your reasoning."
+      },
+      "text": {
+        "de": "Für denselben Teich wird vorgeschlagen, alle Räuber zu entfernen. Wäge die Idee anhand von Nahrungsnetz, möglichen Nebenfolgen und fehlenden Daten ab.",
+        "en": "For the same pond, someone proposes removing all predators. Weigh the proposal using the food web, possible side effects and missing evidence."
+      }
+    }
+  ]
+}

@@ -1,0 +1,279 @@
+{
+  "key": "b2-g01-warum-ist-ein-gen-nicht-einfach-ein-fertiges-merkmal",
+  "title": {
+    "de": "Warum ist ein Gen nicht einfach ein fertiges Merkmal?",
+    "en": "Why is a gene not a ready-made trait?"
+  },
+  "summary": {
+    "de": "Haut- und Muskelzellen besitzen weitgehend dieselbe DNA, leisten aber anderes. Warum entscheidet nicht nur der vorhandene Text, sondern auch seine Nutzung?",
+    "en": "Skin and muscle cells largely share DNA but do different jobs. Why does its use matter as much as its presence?"
+  },
+  "icon": "🧬",
+  "accent": "indigo",
+  "minutes": 25,
+  "screens": [
+    {
+      "key": "entdecken-1",
+      "title": {
+        "de": "Warum haben unterschiedliche Zellen ähnliche Information?",
+        "en": "Why do different cells share information?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Haut- und Muskelzellen besitzen weitgehend dieselbe DNA, leisten aber anderes. Warum entscheidet nicht nur der vorhandene Text, sondern auch seine Nutzung? Viele Körperzellen besitzen weitgehend dieselbe DNA, nutzen aber unterschiedliche Abschnitte. Genexpression bezeichnet diese Nutzung. Ein Genprodukt ist nicht automatisch ein sichtbares Merkmal. Zwischen Sequenz und Wirkung liegen Herstellung, räumliche Struktur und viele Wechselwirkungen.",
+            "en": "Skin and muscle cells largely share DNA but do different jobs. Why does its use matter as much as its presence? Many body cells share largely the same DNA but use different regions. Gene expression connects sequence to products. Structure and interactions lie between a gene and a visible trait."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Warum bedeuten gleiche DNA und gleiche Zellaufgabe nicht dasselbe? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "Why are having the same DNA and doing the same cellular job different? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-2",
+      "title": {
+        "de": "Was wird hergestellt?",
+        "en": "What is produced?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Transkription erzeugt RNA nach einer DNA-Vorlage. Translation nutzt geeignete RNA für die Bildung einer Aminosäurekette. Nicht jede RNA wird in ein Protein übersetzt. Replikation dagegen verdoppelt DNA. Diese unterschiedlichen Vorgänge dürfen trotz ähnlicher Informationsmetaphern nicht vertauscht werden.",
+            "en": "Transcription produces RNA; translation uses suitable RNA to form an amino-acid chain. Not all RNA becomes protein. Replication duplicates DNA, a different process."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Ordne DNA verdoppeln, RNA herstellen und Aminosäuren verknüpfen den drei Vorgängen zu. Ein Satz oder eine kleine Skizze reicht.",
+            "en": "Match copying DNA, making RNA and joining amino acids to the three processes. One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-3",
+      "title": {
+        "de": "Warum reicht die Sequenz nicht als ganze Erklärung?",
+        "en": "Why is sequence not the whole explanation?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Ein Protein kann als Enzym, Signal oder Strukturbaustein wirken. Seine Funktion hängt auch von Zellumgebung und weiteren Partnern ab. Eine Veränderung der Menge kann andere Folgen haben als eine veränderte Form. Das erklärt, warum ein einfacher Ein-Gen-ein-Merkmal-Pfeil häufig zu kurz greift.",
+            "en": "A protein can be an enzyme, signal or structural component. Function depends on surroundings and partners. Changing amount differs from changing shape, limiting simple one-gene-one-trait explanations."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Wie könnte sich weniger Enzym auf eine Reaktion auswirken, ohne die DNA-Sequenz zu verändern? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "How might less enzyme affect a reaction without changing the DNA sequence? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-4",
+      "title": {
+        "de": "Wie würdest du eine Schlagzeile prüfen?",
+        "en": "How would you assess a headline?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Ein Zusammenhang zwischen Genvariante und Merkmal ist noch keine sichere Vorhersage für eine Person. Frage nach Umwelt, Vergleichsgruppe und Belegstärke. Genetische Information ist kein Schicksalsspruch. Eine präzise Erklärung trennt Zusammenhang, Mechanismus und individuelle Entscheidung.",
+            "en": "Association between a variant and a trait does not establish an individual prediction. Check environmental influences and evidence. Distinguish association, mechanism and personal choice."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Was fehlt der Überschrift „Dieses Gen bestimmt deinen Erfolg“? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "What is missing from the headline “This gene determines your success”? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "zusammenhaenge",
+      "title": {
+        "de": "Was kannst du jetzt erklären?",
+        "en": "What can you explain now?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Zurück zur Einstiegsfrage: „Warum ist ein Gen nicht einfach ein fertiges Merkmal?“ Die Merktabelle verbindet die vier Erklärungen. Wähle zwei davon und zeige, wie sie dir beim Beantworten helfen.",
+            "en": "Return to the opening question: “Why is a gene not a ready-made trait?” The memory table connects four explanations. Choose two and show how they help you answer it."
+          }
+        },
+        {
+          "kind": "table",
+          "caption": {
+            "de": "Vier Zusammenhänge zum Merken",
+            "en": "Four connections to remember"
+          },
+          "head": [
+            {
+              "de": "Deine Frage",
+              "en": "Your question"
+            },
+            {
+              "de": "Die wichtige Idee",
+              "en": "The important idea"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "de": "Warum haben unterschiedliche Zellen ähnliche Information?",
+                "en": "Why do different cells share information?"
+              },
+              {
+                "de": "Viele Körperzellen besitzen weitgehend dieselbe DNA, nutzen aber unterschiedliche Abschnitte.",
+                "en": "Many body cells share largely the same DNA but use different regions."
+              }
+            ],
+            [
+              {
+                "de": "Was wird hergestellt?",
+                "en": "What is produced?"
+              },
+              {
+                "de": "Transkription erzeugt RNA nach einer DNA-Vorlage.",
+                "en": "Transcription produces RNA; translation uses suitable RNA to form an amino-acid chain."
+              }
+            ],
+            [
+              {
+                "de": "Warum reicht die Sequenz nicht als ganze Erklärung?",
+                "en": "Why is sequence not the whole explanation?"
+              },
+              {
+                "de": "Ein Protein kann als Enzym, Signal oder Strukturbaustein wirken.",
+                "en": "A protein can be an enzyme, signal or structural component."
+              }
+            ],
+            [
+              {
+                "de": "Wie würdest du eine Schlagzeile prüfen?",
+                "en": "How would you assess a headline?"
+              },
+              {
+                "de": "Ein Zusammenhang zwischen Genvariante und Merkmal ist noch keine sichere Vorhersage für eine Person.",
+                "en": "Association between a variant and a trait does not establish an individual prediction."
+              }
+            ]
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "🧩",
+          "title": {
+            "de": "Dein nächster Schritt",
+            "en": "Your next step"
+          },
+          "text": {
+            "de": "Beantworte die Einstiegsfrage mit zwei passenden Fachbegriffen. Ergänze ein eigenes Beispiel oder eine Frage, die noch offen ist. Danach kommen die drei Abschlussaufgaben.",
+            "en": "Answer the opening question using two relevant terms. Add your own example or an unresolved question. The three final activities follow next."
+          }
+        },
+        {
+          "kind": "sources",
+          "items": [
+            {
+              "label": {
+                "de": "Hamburg: Biologie, Studienstufe",
+                "en": "Hamburg: biology, upper secondary"
+              },
+              "url": "https://dokumente.hamburg.de/resource/blob/123038/52efc40f9172394cea670444018b89a3/biologie-gyo-2022-data.pdf#page=20"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "kind": "cloze",
+      "title": {
+        "de": "1. Lückentext",
+        "en": "1. Fill in the blanks"
+      },
+      "intro": {
+        "de": "Ergänze die acht Lücken mit passenden Begriffen aus den Erklärungen. Du darfst zurückblättern.",
+        "en": "Complete the eight gaps using terms from the explanations. You may look back."
+      },
+      "text": {
+        "de": "Zur Erinnerung: Viele Körperzellen besitzen weitgehend dieselbe ___, nutzen aber unterschiedliche Abschnitte. ___ bezeichnet diese Nutzung. ___ erzeugt RNA nach einer DNA-Vorlage. Nicht jede RNA wird in ein ___ übersetzt. ___ dagegen verdoppelt DNA. Ein Protein kann als Enzym, Signal oder Strukturbaustein wirken. Seine ___ hängt auch von Zellumgebung und weiteren Partnern ab. Ein ___ zwischen ___ und Merkmal ist noch keine sichere Vorhersage für eine Person.",
+        "en": "Remember: Many body cells share largely the same ___ but use different regions. ___ connects sequence to products. ___ produces RNA; translation uses suitable RNA to form an amino-acid chain. Not all RNA becomes ___. ___ duplicates DNA, a different process. ___ depends on surroundings and partners. ___ between a ___ and a trait does not establish an individual prediction."
+      }
+    },
+    {
+      "kind": "compare",
+      "title": {
+        "de": "2. Erklären und vergleichen",
+        "en": "2. Explain and compare"
+      },
+      "intro": {
+        "de": "Erkläre den Zusammenhang in drei bis fünf Sätzen. Nutze passende Begriffe und begründe deine Antwort.",
+        "en": "Explain the connection in three to five sentences. Use relevant terms and justify your answer."
+      },
+      "text": {
+        "de": "Erläutere die Wirkung einer verminderten Proteinbildung.",
+        "en": "Explain how reduced protein production might affect a trait through several intermediate steps."
+      }
+    },
+    {
+      "kind": "reflect",
+      "title": {
+        "de": "3. Deine Idee für den Alltag",
+        "en": "3. Your idea for everyday life"
+      },
+      "intro": {
+        "de": "Entwickle eine eigene Idee und begründe sie. Mehrere Antworten sind möglich; entscheidend ist deine nachvollziehbare Erklärung.",
+        "en": "Develop and justify your own idea. Several answers are possible; what matters is your reasoning."
+      },
+      "text": {
+        "de": "Eine Schlagzeile lautet: „Deine DNA bestimmt allein, wie du wirst.“ Entwirf eine präzisere Alternative und begründe sie mit Genaktivität, Zellumgebung und weiteren Einflüssen.",
+        "en": "A headline says: “DNA alone determines who you become.” Write a more precise alternative using gene activity, cellular context and other influences."
+      }
+    }
+  ]
+}

@@ -1,0 +1,286 @@
+{
+  "key": "b1-i03-wie-kann-eine-vorbereitung-schuetzen-bevor-etwas-passiert",
+  "title": {
+    "de": "Wie kann eine Vorbereitung schützen, bevor etwas passiert?",
+    "en": "How can preparation protect before infection?"
+  },
+  "summary": {
+    "de": "Vorbereitung kann eine spätere Abwehr verändern: Verstehe Impfprinzipien und lerne, Gesundheitszahlen fair zu vergleichen.",
+    "en": "Preparation can change a later immune response: understand vaccination principles and compare health figures fairly."
+  },
+  "icon": "🩸",
+  "accent": "rose",
+  "minutes": 20,
+  "screens": [
+    {
+      "key": "entdecken-1",
+      "title": {
+        "de": "Was bereitet eine Impfung vor?",
+        "en": "What does vaccination prepare?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Vorbereitung kann eine spätere Abwehr verändern: Verstehe Impfprinzipien und lerne, Gesundheitszahlen fair zu vergleichen. Eine Impfung macht dem Immunsystem geeignete Erregerinformationen zugänglich. Der Körper kann reagieren, ohne dieselbe Krankheit durchzumachen. Verschiedene Impfstoffe erreichen das auf unterschiedlichen Wegen. Schutz ist eine vorbereitete biologische Antwort, keine unsichtbare Wand.",
+            "en": "Preparation can change a later immune response: understand vaccination principles and compare health figures fairly. Vaccination gives the immune system suitable pathogen information without requiring the same disease. Different vaccines use different approaches. Protection is a prepared biological response, not an invisible wall."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Was wird durch eine Impfung vorbereitet, statt wie durch eine Wand abgeschirmt? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "What does vaccination prepare instead of forming a literal protective wall? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-2",
+      "title": {
+        "de": "Was bedeutet aktiv und passiv?",
+        "en": "What do active and passive mean?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Bei aktiver Immunisierung bildet der Körper eine eigene Antwort mit möglichem Gedächtnis. Bei passiver Immunisierung werden Antikörper zugeführt. Wirkungseintritt, Dauer und Gedächtnisbildung unterscheiden sich. Welche Maßnahme passt, gehört in fachkundige Beratung und nicht in einen Selbstversuch.",
+            "en": "Active immunisation stimulates a response and possible memory. Passive immunisation supplies antibodies. Timing, duration and memory differ. Medical suitability requires professional advice, not self-experimentation."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Wer bildet bei aktiver Immunisierung Antikörper, und was unterscheidet passive Immunisierung davon? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "Who produces antibodies in active immunisation, and how does passive immunisation differ? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-3",
+      "title": {
+        "de": "Wie werden Risiken fair verglichen?",
+        "en": "How can risks be compared fairly?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Eine Nebenwirkung ist nicht dasselbe wie die Erkrankung, vor der geschützt wird. Häufigkeiten brauchen dieselbe Bezugsgröße: Zehn unter tausend ist etwas anderes als zehn unter einer Million. Gute Information nennt Bedingungen und Unsicherheit statt nur dramatischer Geschichten.",
+            "en": "An adverse effect differs from the disease being prevented. Frequencies need comparable denominators: ten per thousand differs from ten per million. Good information states conditions and uncertainty."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Warum bedeuten zehn Fälle unter tausend etwas anderes als zehn unter einer Million? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "Why do ten cases per thousand differ from ten per million? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-4",
+      "title": {
+        "de": "Warum betrifft Schutz auch andere?",
+        "en": "Why can protection affect others?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Wenn Übertragungen vermindert werden, kann Gemeinschaftsschutz entstehen. Das hängt vom Erreger und von der Wirkung auf die Weitergabe ab. Nicht jede Impfung verhindert jede Infektion. Individueller Nutzen und gemeinsame Wirkung müssen getrennt betrachtet werden. Persönliche Impfentscheidungen werden hier nicht abgefragt.",
+            "en": "Reduced transmission can support community protection, depending on pathogen and vaccine effects. Not every vaccination prevents every infection. Individual benefit and collective effects differ; no personal vaccination information is requested."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Welche Bedingung muss erfüllt sein, damit eine Maßnahme auch die Weitergabe an andere beeinflusst? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "What must happen for a measure to affect transmission to other people? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "zusammenhaenge",
+      "title": {
+        "de": "Was kannst du jetzt erklären?",
+        "en": "What can you explain now?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Zurück zur Einstiegsfrage: „Wie kann eine Vorbereitung schützen, bevor etwas passiert?“ Die Merktabelle verbindet die vier Erklärungen. Wähle zwei davon und zeige, wie sie dir beim Beantworten helfen.",
+            "en": "Return to the opening question: “How can preparation protect before infection?” The memory table connects four explanations. Choose two and show how they help you answer it."
+          }
+        },
+        {
+          "kind": "table",
+          "caption": {
+            "de": "Vier Zusammenhänge zum Merken",
+            "en": "Four connections to remember"
+          },
+          "head": [
+            {
+              "de": "Deine Frage",
+              "en": "Your question"
+            },
+            {
+              "de": "Die wichtige Idee",
+              "en": "The important idea"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "de": "Was bereitet eine Impfung vor?",
+                "en": "What does vaccination prepare?"
+              },
+              {
+                "de": "Eine Impfung macht dem Immunsystem geeignete Erregerinformationen zugänglich.",
+                "en": "Vaccination gives the immune system suitable pathogen information without requiring the same disease."
+              }
+            ],
+            [
+              {
+                "de": "Was bedeutet aktiv und passiv?",
+                "en": "What do active and passive mean?"
+              },
+              {
+                "de": "Bei aktiver Immunisierung bildet der Körper eine eigene Antwort mit möglichem Gedächtnis.",
+                "en": "Active immunisation stimulates a response and possible memory."
+              }
+            ],
+            [
+              {
+                "de": "Wie werden Risiken fair verglichen?",
+                "en": "How can risks be compared fairly?"
+              },
+              {
+                "de": "Eine Nebenwirkung ist nicht dasselbe wie die Erkrankung, vor der geschützt wird.",
+                "en": "An adverse effect differs from the disease being prevented."
+              }
+            ],
+            [
+              {
+                "de": "Warum betrifft Schutz auch andere?",
+                "en": "Why can protection affect others?"
+              },
+              {
+                "de": "Wenn Übertragungen vermindert werden, kann Gemeinschaftsschutz entstehen.",
+                "en": "Reduced transmission can support community protection, depending on pathogen and vaccine effects."
+              }
+            ]
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "🧩",
+          "title": {
+            "de": "Dein nächster Schritt",
+            "en": "Your next step"
+          },
+          "text": {
+            "de": "Beantworte die Einstiegsfrage mit zwei passenden Fachbegriffen. Ergänze ein eigenes Beispiel oder eine Frage, die noch offen ist. Danach kommen die drei Abschlussaufgaben.",
+            "en": "Answer the opening question using two relevant terms. Add your own example or an unresolved question. The three final activities follow next."
+          }
+        },
+        {
+          "kind": "sources",
+          "items": [
+            {
+              "label": {
+                "de": "Hamburg: Biologie, Gymnasium",
+                "en": "Hamburg: biology curriculum"
+              },
+              "url": "https://dokumente.hamburg.de/resource/blob/798502/841e2c216f485a6f79d3e6705a65294d/biologie-data.pdf#page=23"
+            },
+            {
+              "label": {
+                "de": "Hamburg: Biologie, Stadtteilschule",
+                "en": "Hamburg: comprehensive school biology"
+              },
+              "url": "https://dokumente.hamburg.de/resource/blob/798368/4a4ae47a31b14fb40d06d07b4ebfe405/biologie-data.pdf#page=26"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "kind": "cloze",
+      "title": {
+        "de": "1. Lückentext",
+        "en": "1. Fill in the blanks"
+      },
+      "intro": {
+        "de": "Ergänze die acht Lücken mit passenden Begriffen aus den Erklärungen. Du darfst zurückblättern.",
+        "en": "Complete the eight gaps using terms from the explanations. You may look back."
+      },
+      "text": {
+        "de": "Zur Erinnerung: Eine ___ macht dem ___ geeignete Erregerinformationen zugänglich. Bei ___ Immunisierung bildet der Körper eine eigene Antwort mit möglichem Gedächtnis. Bei ___ Immunisierung werden ___ zugeführt. Eine ___ ist nicht dasselbe wie die Erkrankung, vor der geschützt wird. ___ brauchen dieselbe Bezugsgröße: Zehn unter tausend ist etwas anderes als zehn unter einer Million. Wenn Übertragungen vermindert werden, kann ___ entstehen.",
+        "en": "Remember: ___ gives the ___ suitable pathogen information without requiring the same disease. ___ immunisation stimulates a response and possible memory. ___ immunisation supplies ___. An ___ differs from the disease being prevented. ___ need comparable denominators: ten per thousand differs from ten per million. Reduced transmission can support ___, depending on pathogen and vaccine effects."
+      }
+    },
+    {
+      "kind": "compare",
+      "title": {
+        "de": "2. Erklären und vergleichen",
+        "en": "2. Explain and compare"
+      },
+      "intro": {
+        "de": "Erkläre den Zusammenhang in drei bis fünf Sätzen. Nutze passende Begriffe und begründe deine Antwort.",
+        "en": "Explain the connection in three to five sentences. Use relevant terms and justify your answer."
+      },
+      "text": {
+        "de": "Unterscheide den Aufbau eines Immungedächtnisses durch aktive Immunisierung von der akuten Gabe fertiger Antikörper. Nutze die beiden Prinzipien aus dem Pfad.",
+        "en": "Distinguish developing immune memory through active immunisation from receiving ready-made antibodies for immediate use. Use the two principles in the lesson."
+      }
+    },
+    {
+      "kind": "reflect",
+      "title": {
+        "de": "3. Deine Idee für den Alltag",
+        "en": "3. Your idea for everyday life"
+      },
+      "intro": {
+        "de": "Entwickle eine eigene Idee und begründe sie. Mehrere Antworten sind möglich; entscheidend ist deine nachvollziehbare Erklärung.",
+        "en": "Develop and justify your own idea. Several answers are possible; what matters is your reasoning."
+      },
+      "text": {
+        "de": "Formuliere eine faire, sachliche Informationskarte.",
+        "en": "Write a balanced information card about preparation, benefits and limits."
+      }
+    }
+  ]
+}

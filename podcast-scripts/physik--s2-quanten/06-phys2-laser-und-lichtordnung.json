@@ -1,0 +1,31 @@
+{
+ "pathFile":"06-laser-und-lichtordnung.json", "title":"Wie wird aus angeregten Atomen geordnetes Licht?",
+ "coverage":{"screens":["Warum liefert ein Laser anderes Licht als eine Lampe?","Ein passendes Photon regt weitere Abgabe an","Ordnung braucht einen Antrieb","Warum braucht eine Glasfaser nicht den stärksten Strahl?"],"cloze":["Kohärenz","Material","Emission","Besetzungsinversion","Pumpen","Resonator","Moden","Verluste"],"compare":"Lampe und Laser bei gleicher mittlerer Leistung hinsichtlich Bündelung und Eignung zur Interferenzmessung vergleichen.","reflect":"Drei Fragen zur Wahl einer Lichtquelle für Datenübertragung oder Messung formulieren."},
+ "thinkingAfter":[6,13,20],
+ "turns":[
+  "Ein Laser eignet sich oft für genaue Messungen. Liegt das einfach daran, dass er immer stärker als eine Lampe ist?",
+  "Nein. Laserlicht kann eine enge Frequenzverteilung und geordnete räumliche Ausbreitung besitzen. Leistung und Farbe sind davon zu unterscheiden.",
+  "Kohärenz bezeichnet einen über bestimmte Zeiten und Abstände stabilen Phasenbezug. Die Phase beschreibt den Stand einer Schwingung.",
+  "Eine gewöhnliche Lampe enthält meist viele unabhängig ausgesandte Beiträge mit rasch wechselnden Beziehungen. Unterschiedliche Aufgaben brauchen unterschiedliche Lichtquellen.",
+  "Reale Laser sind nicht vollkommen einfarbig oder unbegrenzt kohärent. Selbst ein gebündelter Strahl breitet sich durch Beugung allmählich aus.",
+  "Wir nutzen nur Zeichnungen und Messkurven, keinen eigenen Laseraufbau. Schau weder in Laserstrahlen noch in ihre spiegelnden Reflexionen.",
+  "Welche zwei Eigenschaften würdest du für einen Messlaser erfragen, statt nur seine Helligkeit zu vergleichen?",
+  "Ein geeignetes System kann in einem angeregten Zustand Energie speichern. Bei spontaner Emission gibt es ohne auslösendes Licht ein Photon ab.",
+  "Bei stimulierter Emission kann ein passendes einfallendes Lichtfeld zusätzliche Abgabe anregen. Der neue Beitrag verstärkt denselben Lichtmodus.",
+  "Ein Modus ist ein bestimmtes Muster des elektromagnetischen Feldes. Die zusätzliche Lichtenergie stammt aus dem angeregten Material.",
+  "Für den Übergang gilt: Energiedifferenz gleich Plancksches Wirkungsquantum mal Frequenz. Das ist keine Verdopplung ohne Energiequelle.",
+  "Das Material kann zugleich Licht absorbieren. Für Nettoverstärkung muss die stimulierte Abgabe die Absorption übertreffen.",
+  "Im einfachen Modell gleichartiger oberer und unterer Zustände benötigt man mehr geeignete Teilchen im oberen Zustand: eine Besetzungsinversion.",
+  "Diese Verteilung muss gezielt hergestellt werden; sie ist keine gewöhnliche thermische Gleichgewichtsverteilung. Woher kommt die nötige Energie?",
+  "Pumpen nennt man die Energiezufuhr, etwa elektrisch oder optisch. Mehrere Energieniveaus helfen, die Inversion aufzubauen und zu erhalten.",
+  "In einem verbreiteten Aufbau läuft Licht zwischen Spiegeln mehrfach durch das aktive Medium. Der Resonator liefert Rückkopplung und bevorzugt bestimmte Moden.",
+  "Ein teilweise durchlässiger Spiegel koppelt einen Anteil aus. Oberhalb einer Schwelle gleicht Verstärkung die Verluste eines Umlaufs aus.",
+  "Nicht jede Pumpenergie wird Nutzlicht: Ein Teil kann das Gerät erwärmen. Material und Kühlung begrenzen den Betrieb zusätzlich.",
+  "Für Datenübertragung steckt Information beispielsweise in zeitlichen Intensitätsänderungen. Ein Empfänger muss diese Änderungen zuverlässig unterscheiden.",
+  "Zu geringe Leistung erschwert den Nachweis; zu viel kann Bauteile belasten. Wellenlänge, Signalform und Empfänger gehören zur Entscheidung.",
+  "Bei einer interferometrischen Längenmessung zählt dagegen ausreichende Phasenstabilität. Für Materialbearbeitung sind unter anderem Leistung, Pulsdauer und Absorption wichtig.",
+  "Ein kurzer Puls kann große Spitzenleistung haben, ohne entsprechend große mittlere Leistung. Hell, präzise und leistungsstark sind nicht austauschbar.",
+  "Vergleiche Lampe und Laser bei gleicher mittlerer Leistung: Warum folgen daraus weder gleiche Bündelung noch gleiche Eignung für Interferenzmessungen?",
+  "Für den Lückentext helfen Kohärenz, Material, Emission, Besetzungsinversion, Pumpen, Resonator, Moden und Verluste. Welche drei Fragen leiten deine Quellenwahl?"
+ ]
+}

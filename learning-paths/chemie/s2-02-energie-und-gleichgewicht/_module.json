@@ -1,0 +1,14 @@
+{
+  "key": "s2-02-energie-und-gleichgewicht",
+  "title": {
+    "de": "Energie und Gleichgewicht",
+    "en": "Energy and equilibrium"
+  },
+  "description": {
+    "de": "Warum Reaktionen ablaufen, wie schnell sie sind und wo sie enden.",
+    "en": "Why reactions occur, how fast they proceed and where they settle."
+  },
+  "icon": "📈",
+  "accent": "amber",
+  "level": "sek2"
+}

@@ -11,6 +11,13 @@
   "icon": "⚡",
   "accent": "amber",
   "minutes": 12,
+  "podcast": {
+    "src": "/learning-audio/elektrizitaetslehre-leiter-und-isolatoren-de-q4196c92977-qd70288d8f3.mp3",
+    "language": "de",
+    "filename": "leiter-und-isolatoren.mp3",
+    "transcript": "/learning-audio/elektrizitaetslehre-leiter-und-isolatoren-de-q4196c92977-qd70288d8f3.txt",
+    "durationSeconds": 245.232
+  },
   "screens": [
     {
       "key": "kabel",

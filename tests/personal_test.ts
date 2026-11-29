@@ -31,6 +31,33 @@ function database() {
   db.exec("CREATE TABLE classrooms(slug TEXT PRIMARY KEY)");
   return db;
 }
+Deno.test("remembered personal sessions renew only for the same device and room and revoke on logout", () => {
+  const db = database(), store = new PersonalStore(db);
+  try {
+    store.create("privat", salt, auth, packed());
+    const normal = store.login("privat", auth);
+    const remembered = store.login("privat", auth, true);
+    store.authenticate(normal, "privat");
+    store.authenticate(remembered, "privat");
+    assertThrows(() => store.renewDevice(normal, "privat"), PersonalError);
+    assertThrows(() => store.renewDevice(remembered, "anders"), PersonalError);
+    db.exec("UPDATE personal_device_sessions SET expires_at = unixepoch()*1000+3600000");
+    store.renewDevice(remembered, "privat");
+    const row = db.prepare("SELECT expires_at FROM personal_device_sessions").get();
+    assert(Number(row?.expires_at) > Date.now() + 89 * 24 * 60 * 60 * 1000);
+    assert(personalCookie(remembered, true).includes("Max-Age=7776000; Secure; HttpOnly; SameSite=Strict"));
+    assert(personalCookie(normal).includes("Max-Age=43200;"));
+    store.logout(remembered);
+    assertThrows(() => store.authenticate(remembered, "privat"), PersonalError);
+    assertThrows(() => store.renewDevice(remembered, "privat"), PersonalError);
+    store.authenticate(normal, "privat");
+    const expired = store.login("privat", auth, true);
+    db.exec("UPDATE personal_device_sessions SET expires_at=1");
+    assertThrows(() => store.renewDevice(expired, "privat"), PersonalError);
+  } finally {
+    db.close();
+  }
+});
 Deno.test("personal encryption: password-derived nonextractable keys, independent login secret, fresh nonce and bound object identities", async () => {
   assertEquals(PERSONAL_KDF_ITERATIONS, 600000);
   assertEquals(PERSONAL_QUOTA, 100 * 1024 * 1024);

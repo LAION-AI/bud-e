@@ -1,0 +1,56 @@
+{
+  "pathFile": "03-brechung-und-himmelsbilder.json",
+  "title": "Warum Wasser täuscht und der Mond rot wird",
+  "thinkingAfter": [
+    7,
+    15,
+    22
+  ],
+  "coverage": {
+    "screens": [
+      "Was passiert an einer durchsichtigen Grenze?",
+      "Eine Münze taucht auf, ohne aufzusteigen",
+      "Warum sieht trockener Asphalt nass aus?",
+      "Warum bleibt der verfinsterte Mond oft sichtbar?"
+    ],
+    "cloze": [
+      "Brechung",
+      "Lot",
+      "Lot",
+      "Lichtwege",
+      "Luftspiegelung",
+      "Temperaturinversion",
+      "Erde",
+      "Kernschatten",
+      "Atmosphäre"
+    ],
+    "compare": "Scheinbare Münzlage und Pfütze über Asphalt durch ihre jeweiligen veränderten Lichtwege vergleichen.",
+    "reflect": "Eine sichere Museumsstation mit Beobachtung und beschrifteter Skizze zu einer Erscheinung planen."
+  },
+  "turns": [
+    "Ein Strohhalm scheint im Wasserglas geknickt, bleibt aber gerade. Was geschieht mit dem Licht an der Wasseroberfläche?",
+    "Beim schrägen Übergang zwischen Stoffen ändert das Licht meist seine Richtung. Diese Richtungsänderung heißt Brechung.",
+    "In Wasser und Glas breitet sich Licht langsamer aus als in Luft. Das Strahlenmodell beschreibt seinen Weg mit Pfeilen.",
+    "Das Lot ist eine gedachte Senkrechte auf der Grenzfläche. Von Luft in Wasser oder gewöhnliches Glas wird ein schräger Strahl zum Lot hin gebrochen.",
+    "Beim umgekehrten Übergang läuft der durchgelassene Strahl vom Lot weg. Bei lotrechtem Einfall ändert sich die Richtung nicht.",
+    "Gleichzeitig kann ein Teil des Lichts an der Grenze reflektiert werden. Zeichne einen schrägen und einen lotrechten Weg mit markiertem Lot.",
+    "Eine Münze in einer undurchsichtigen Schüssel kann vom Rand verdeckt sein. Vorsichtig eingefülltes Wasser kann sie aus unveränderter Blickposition sichtbar machen.",
+    "Dabei darf die Münze nicht verschoben werden. Halte elektrische Geräte fern und wische verschüttetes Wasser auf; eine Zeichnung oder Simulation reicht ebenfalls.",
+    "Licht von der Münze wird an der Wasseroberfläche gebrochen und kann über den Rand ins Auge gelangen.",
+    "Eine gedachte gerade Rückverlängerung der ankommenden Strahlen zeigt einen scheinbar höheren Ort. Das Wasser hebt die Münze nicht wirklich an.",
+    "Auch ein Becken kann flacher erscheinen, als es ist. Der bloße Blick ins Wasser ist daher kein zuverlässiger Tiefenmesser.",
+    "Über heißem Asphalt erscheint manchmal eine Pfütze in der Ferne. Tatsächlich ist es eine untere Luftspiegelung und keine echte Wasserfläche.",
+    "Die Luft direkt am Boden ist häufig heißer als darüber. Ihre optischen Eigenschaften ändern sich mit der Höhe, sodass Lichtwege gekrümmt werden können.",
+    "Licht vom Himmel erreicht das Auge dann aus einer Richtung, aus der man Bodenlicht erwartet. Die Luft ist hier nicht das gleichmäßige Medium des geradlinigen Modells.",
+    "Eine Fata Morgana im engeren Sinn ist eine komplexe Luftspiegelung bei Temperaturinversion: Wärmere Luft liegt über kälterer.",
+    "Ferne Gegenstände können dabei verzerrt, gestapelt oder angehoben erscheinen. Beide Erscheinungen verändern Lichtwege, entstehen aber nicht in derselben Wetterlage.",
+    "Vergleiche die scheinbar angehobene Münze und die scheinbare Pfütze. Wo wird der Lichtweg jeweils verändert? Beobachte Straßen nur von einem sicheren Ort, nie auf der Fahrbahn.",
+    "Bei einer Mondfinsternis stehen Sonne, Erde und Mond nahezu auf einer Linie, die Erde dazwischen. Der Vollmond wandert durch den Erdschatten.",
+    "Weil die Mondbahn gegen die Erdbahn geneigt ist, geschieht das nicht bei jedem Vollmond. Im Halbschatten verdeckt die Erde nur einen Teil der Sonnenscheibe.",
+    "Im Kernschatten blockiert sie das direkte Sonnenlicht vollständig. Trotzdem kann indirektes Licht den Mond erreichen.",
+    "Die Erdatmosphäre bricht Licht in den Schattenraum hinein. Auf dem langen Luftweg wird blaues Licht stärker aus der ursprünglichen Richtung gestreut als rotes.",
+    "Das verbleibende rötliche Licht kann den Mond kupferrot beleuchten. Staub und Wolken beeinflussen seine Helligkeit; er leuchtet dabei nicht selbst.",
+    "Warum heißt Kernschatten hier nicht automatisch gar kein Licht? Zeichne Sonne, Erde und Mond in dieser Reihenfolge und ergänze die Atmosphäre.",
+    "Plane eine Museumsstation mit einer sicheren Beobachtung oder Simulation und einer beschrifteten Skizze. Wie trennst du Erscheinung und Erklärung?"
+  ]
+}

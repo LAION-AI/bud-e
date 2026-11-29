@@ -1,0 +1,286 @@
+{
+  "key": "c1-f03-wie-weist-du-etwas-nach-das-du-nicht-sehen-kannst",
+  "title": {
+    "de": "Wie weist du etwas nach, das du nicht sehen kannst?",
+    "en": "How can something invisible be detected?"
+  },
+  "summary": {
+    "de": "Sauerstoff und Kohlenstoffdioxid sehen beide unsichtbar aus. Wie können betreute Schulversuche trotzdem Hinweise auf den Stoff liefern?",
+    "en": "Oxygen and carbon dioxide are both invisible. How can supervised classroom tests still provide evidence of their identity?"
+  },
+  "icon": "🥽",
+  "accent": "amber",
+  "minutes": 20,
+  "screens": [
+    {
+      "key": "entdecken-1",
+      "title": {
+        "de": "Ist ein klares Gas automatisch Luft?",
+        "en": "Is a transparent gas automatically air?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Sauerstoff und Kohlenstoffdioxid sehen beide unsichtbar aus. Wie können betreute Schulversuche trotzdem Hinweise auf den Stoff liefern? Ein Nachweis verbindet eine charakteristische Beobachtung mit einer bestimmten Stoffhypothese. Farbe allein reicht bei vielen Gasen nicht. Kontrollen helfen, das Signal einzuordnen. Ein positiver Befund gilt nur unter geeigneten Bedingungen und ist keine magische Antwort auf jede Frage zur Probe.",
+            "en": "Oxygen and carbon dioxide are both invisible. How can supervised classroom tests still provide evidence of their identity? A chemical test connects an observation with a substance hypothesis. Many gases are colourless. Controls help interpret signals; results apply under appropriate conditions, not to every sample question."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Warum reicht die Durchsichtigkeit eines Gases nicht zur Bestimmung? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "Why is a gas being transparent not enough to identify it? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-2",
+      "title": {
+        "de": "Welche Nachweise gibt es für Gase?",
+        "en": "Which gas tests exist?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Bei der Glimmspanprobe flammt ein glimmender Holzspan in Sauerstoff wieder auf. Bei der Kalkwasserprobe kann Kohlenstoffdioxid eine milchige Trübung hervorrufen. Wasserstoff kann bei der Knallgasprobe ein kurzes Geräusch erzeugen. Das sind Hinweise unter passenden Bedingungen, keine sicheren Tests für beliebige Gemische. Alle drei Verfahren gehören nur in freigegebene, betreute Schulversuche; probiere sie nicht selbstständig aus.",
+            "en": "In the glowing-splint test, a glowing wooden splint relights in oxygen. In the limewater test, carbon dioxide can cause a milky cloudiness. Hydrogen can produce a brief sound in the pop test. These are indicators under suitable conditions, not certain tests for arbitrary mixtures. All three belong only in authorised, supervised school experiments; do not try them independently."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Ordne die beschriebenen Signale den drei Gasen zu. Ein Satz oder eine kleine Skizze reicht.",
+            "en": "Match the described test signals to the three gases. One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-3",
+      "title": {
+        "de": "Kann man auch Wasser oder Ionen nachweisen?",
+        "en": "Can water or ions also be detected?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Wassernachweise nutzen bestimmte Indikatoren. Flammenfärbung kann Hinweise auf einige Metallionen liefern. Halogenidnachweise oder Ammoniumnachweise benötigen wiederum andere Bedingungen. Ein Reagenz wirkt nicht universell für alle Teilchen. Beachte Sicherheit und geeignete Vergleichsproben; führe solche Versuche nicht zu Hause aus.",
+            "en": "Water indicators, flame colours and tests for halide or ammonium ions use different chemistry. No reagent detects every particle. Appropriate comparisons and laboratory safety are essential."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Warum kann nicht dasselbe Nachweismittel alle Stoffe sicher erkennen? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "Why can one test reagent not identify every substance reliably? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-4",
+      "title": {
+        "de": "Warum genügt ein einzelnes Signal nicht immer?",
+        "en": "Why might one signal be insufficient?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Eine Negativkontrolle prüft mögliche Störsignale, eine Positivkontrolle die grundsätzliche Funktion. Verunreinigung kann Ergebnisse verfälschen. Eine gute Aussage nennt deshalb Test, Bedingungen und Grenze. Die Zuordnung einer unbekannten Probe kann mehrere Untersuchungen verlangen. Ein schönes Foto ersetzt diese Prüfung nicht.",
+            "en": "Negative and positive controls check interference and test function. Contamination can mislead. State conditions and limits; identifying an unknown sample may require multiple tests."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Wie helfen positive und negative Vergleichsproben, ein Signal zu prüfen? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "How do positive and negative comparison samples help check a signal? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "zusammenhaenge",
+      "title": {
+        "de": "Was kannst du jetzt erklären?",
+        "en": "What can you explain now?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Zurück zur Einstiegsfrage: „Wie weist du etwas nach, das du nicht sehen kannst?“ Die Merktabelle verbindet die vier Erklärungen. Wähle zwei davon und zeige, wie sie dir beim Beantworten helfen.",
+            "en": "Return to the opening question: “How can something invisible be detected?” The memory table connects four explanations. Choose two and show how they help you answer it."
+          }
+        },
+        {
+          "kind": "table",
+          "caption": {
+            "de": "Vier Zusammenhänge zum Merken",
+            "en": "Four connections to remember"
+          },
+          "head": [
+            {
+              "de": "Deine Frage",
+              "en": "Your question"
+            },
+            {
+              "de": "Die wichtige Idee",
+              "en": "The important idea"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "de": "Ist ein klares Gas automatisch Luft?",
+                "en": "Is a transparent gas automatically air?"
+              },
+              {
+                "de": "Ein Nachweis verbindet eine charakteristische Beobachtung mit einer bestimmten Stoffhypothese.",
+                "en": "A chemical test connects an observation with a substance hypothesis."
+              }
+            ],
+            [
+              {
+                "de": "Welche Nachweise gibt es für Gase?",
+                "en": "Which gas tests exist?"
+              },
+              {
+                "de": "Im betreuten Versuch: Sauerstoff lässt den Glimmspan aufflammen; CO₂ kann Kalkwasser trüben; Wasserstoff liefert ein Geräusch beim passenden Test.",
+                "en": "In supervised tests: oxygen relights a glowing splint; CO₂ can cloud limewater; hydrogen gives a sound in the appropriate test."
+              }
+            ],
+            [
+              {
+                "de": "Kann man auch Wasser oder Ionen nachweisen?",
+                "en": "Can water or ions also be detected?"
+              },
+              {
+                "de": "Wassernachweise nutzen bestimmte Indikatoren.",
+                "en": "Water indicators, flame colours and tests for halide or ammonium ions use different chemistry."
+              }
+            ],
+            [
+              {
+                "de": "Warum genügt ein einzelnes Signal nicht immer?",
+                "en": "Why might one signal be insufficient?"
+              },
+              {
+                "de": "Eine Negativkontrolle prüft mögliche Störsignale, eine Positivkontrolle die grundsätzliche Funktion.",
+                "en": "Negative and positive controls check interference and test function."
+              }
+            ]
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "🧩",
+          "title": {
+            "de": "Dein nächster Schritt",
+            "en": "Your next step"
+          },
+          "text": {
+            "de": "Beantworte die Einstiegsfrage mit zwei passenden Fachbegriffen. Ergänze ein eigenes Beispiel oder eine Frage, die noch offen ist. Danach kommen die drei Abschlussaufgaben.",
+            "en": "Answer the opening question using two relevant terms. Add your own example or an unresolved question. The three final activities follow next."
+          }
+        },
+        {
+          "kind": "sources",
+          "items": [
+            {
+              "label": {
+                "de": "Hamburg: Chemie, Gymnasium",
+                "en": "Hamburg: chemistry curriculum"
+              },
+              "url": "https://dokumente.hamburg.de/resource/blob/798504/525ea40e785e1788a07082bfd216a72d/chemie-data.pdf#page=26"
+            },
+            {
+              "label": {
+                "de": "Hamburg: Chemie, Stadtteilschule",
+                "en": "Hamburg: comprehensive school chemistry"
+              },
+              "url": "https://dokumente.hamburg.de/resource/blob/798370/d2ebe12ab087b60136959e18fc89074a/chemie-data.pdf#page=29"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "kind": "cloze",
+      "title": {
+        "de": "1. Lückentext",
+        "en": "1. Fill in the blanks"
+      },
+      "intro": {
+        "de": "Ergänze die acht Lücken mit passenden Begriffen aus den Erklärungen. Du darfst zurückblättern.",
+        "en": "Complete the eight gaps using terms from the explanations. You may look back."
+      },
+      "text": {
+        "de": "Zur Erinnerung: Ein ___ verbindet eine charakteristische Beobachtung mit einer bestimmten Stoffhypothese. ___ helfen, das Signal einzuordnen. ___, ___ und Knallgasprobe werden im Unterricht mit Sauerstoff, Kohlenstoffdioxid beziehungsweise Wasserstoff verknüpft. Wassernachweise nutzen bestimmte ___. ___ kann Hinweise auf einige Metallionen liefern. Eine ___ prüft mögliche Störsignale, eine ___ die grundsätzliche Funktion.",
+        "en": "Remember: A chemical ___ connects an observation with a substance hypothesis. ___ help interpret signals; results apply under appropriate conditions, not to every sample question. ___, ___ and hydrogen tests relate to oxygen, carbon dioxide and hydrogen. Water ___, ___ and tests for halide or ammonium ions use different chemistry. ___ and ___ controls check interference and test function."
+      }
+    },
+    {
+      "kind": "compare",
+      "title": {
+        "de": "2. Erklären und vergleichen",
+        "en": "2. Explain and compare"
+      },
+      "intro": {
+        "de": "Erkläre den Zusammenhang in drei bis fünf Sätzen. Nutze passende Begriffe und begründe deine Antwort.",
+        "en": "Explain the connection in three to five sentences. Use relevant terms and justify your answer."
+      },
+      "text": {
+        "de": "Erkläre, warum ein Nachweis einen Vergleich braucht.",
+        "en": "Explain why a chemical detection claim needs an appropriate comparison."
+      }
+    },
+    {
+      "kind": "reflect",
+      "title": {
+        "de": "3. Deine Idee für den Alltag",
+        "en": "3. Your idea for everyday life"
+      },
+      "intro": {
+        "de": "Entwickle eine eigene Idee und begründe sie. Mehrere Antworten sind möglich; entscheidend ist deine nachvollziehbare Erklärung.",
+        "en": "Develop and justify your own idea. Several answers are possible; what matters is your reasoning."
+      },
+      "text": {
+        "de": "In fiktiven Daten trüben unbekanntes Gas und eine bekannte CO₂-Probe Kalkwasser; eine Luft-Vergleichsprobe bleibt zunächst klar. Welche Aussage stützt das, und welche weitere Prüfung wäre vor einer sicheren Zuordnung nötig? Plane nur gedanklich.",
+        "en": "In fictional data, an unknown gas and a known CO₂ sample turn limewater cloudy; an air comparison initially remains clear. What does this support, and what further check is needed for a reliable identification? Plan only in thought."
+      }
+    }
+  ]
+}

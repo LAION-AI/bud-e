@@ -1,0 +1,286 @@
+{
+  "key": "b1-v03-wie-koennen-aus-verwandten-verschiedene-arten-werden",
+  "title": {
+    "de": "Wie können aus Verwandten verschiedene Arten werden?",
+    "en": "How can related populations become different species?"
+  },
+  "summary": {
+    "de": "Eine Insel trennt eine Tiergruppe von ihren Verwandten. Reicht der neue Wohnort schon für eine neue Art – oder muss mehr passieren?",
+    "en": "An island separates animals from their relatives. Is a new home enough to create a new species, or must more happen?"
+  },
+  "icon": "🦎",
+  "accent": "amber",
+  "minutes": 20,
+  "screens": [
+    {
+      "key": "entdecken-1",
+      "title": {
+        "de": "Was verändert eine Trennung?",
+        "en": "What does separation change?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Eine Insel trennt eine Tiergruppe von ihren Verwandten. Reicht der neue Wohnort schon für eine neue Art – oder muss mehr passieren? Isolation vermindert den Austausch zwischen Populationen. Unterschiedliche Bedingungen können ihre Entwicklung auseinanderführen. Eine getrennte Gruppe ist aber nicht sofort eine neue Art. Artbildung betrifft längerfristige Veränderungen und Fortpflanzungsbeziehungen, nicht nur einen anderen Wohnort.",
+            "en": "An island separates animals from their relatives. Is a new home enough to create a new species, or must more happen? Isolation reduces exchange between populations. Conditions may lead them apart, but separation alone does not instantly create a species. Speciation involves longer-term reproductive and genetic changes."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Warum macht räumliche Trennung aus einer Gruppe nicht sofort eine neue Art? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "Why does separation not instantly turn a group into a new species? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-2",
+      "title": {
+        "de": "Woher kommt neue Vielfalt?",
+        "en": "Where does new variation come from?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Mutation verändert genetische Information. Rekombination mischt vorhandene Varianten neu. Beide liefern Unterschiede, auf die weitere Prozesse wirken können. Sie entstehen nicht gezielt, weil eine Art einen besseren Körper braucht. Neue Kombinationen sind auch nicht automatisch nützlich.",
+            "en": "Mutation changes genetic information; recombination reshuffles variants. Neither occurs because a species needs improvement. New combinations are not automatically useful."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Was verändert Mutation, was mischt Rekombination neu? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "What does mutation change, and what does recombination reshuffle? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-3",
+      "title": {
+        "de": "Muss Veränderung immer einen Vorteil haben?",
+        "en": "Must every change be advantageous?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Drift verändert Häufigkeiten durch Zufall, besonders in kleinen Populationen. Selektion wirkt über unterschiedlichen Fortpflanzungserfolg. Beide können gleichzeitig auftreten. Ein Rückgang einer Variante beweist deshalb nicht allein, dass sie schlechter geeignet war. Du brauchst zusätzliche Daten.",
+            "en": "Drift changes frequencies through chance, especially in small populations. Selection involves reproductive success. Both can act together, so a declining variant was not necessarily inferior."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Eine Variante verschwindet zufällig aus einer kleinen Gruppe. Warum ist das nicht automatisch Selektion? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "A variant disappears by chance from a small group. Why is this not automatically selection? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-4",
+      "title": {
+        "de": "Was verbindet die synthetische Evolutionstheorie?",
+        "en": "What does the modern evolutionary synthesis connect?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Die synthetische Evolutionstheorie verbindet genetische Variation, Selektion, Drift und weitere Prozesse. Sie erklärt Veränderungen von Populationen und mögliche Artbildung. Ein Modell kann mehrere Verläufe zulassen. Gute Erklärungen nennen Annahmen und Beobachtungen, mit denen sich Alternativen prüfen lassen.",
+            "en": "The modern evolutionary synthesis connects genetic variation, selection, drift and other processes. It explains population change and possible speciation. Good models state assumptions and testable alternatives."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Nenne zwei Prozesse, die die Entwicklung einer getrennten Population gemeinsam beeinflussen könnten. Ein Satz oder eine kleine Skizze reicht.",
+            "en": "Name two processes that could jointly affect a separated population. One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "zusammenhaenge",
+      "title": {
+        "de": "Was kannst du jetzt erklären?",
+        "en": "What can you explain now?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Zurück zur Einstiegsfrage: „Wie können aus Verwandten verschiedene Arten werden?“ Die Merktabelle verbindet die vier Erklärungen. Wähle zwei davon und zeige, wie sie dir beim Beantworten helfen.",
+            "en": "Return to the opening question: “How can related populations become different species?” The memory table connects four explanations. Choose two and show how they help you answer it."
+          }
+        },
+        {
+          "kind": "table",
+          "caption": {
+            "de": "Vier Zusammenhänge zum Merken",
+            "en": "Four connections to remember"
+          },
+          "head": [
+            {
+              "de": "Deine Frage",
+              "en": "Your question"
+            },
+            {
+              "de": "Die wichtige Idee",
+              "en": "The important idea"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "de": "Was verändert eine Trennung?",
+                "en": "What does separation change?"
+              },
+              {
+                "de": "Isolation vermindert den Austausch zwischen Populationen.",
+                "en": "Isolation reduces exchange between populations."
+              }
+            ],
+            [
+              {
+                "de": "Woher kommt neue Vielfalt?",
+                "en": "Where does new variation come from?"
+              },
+              {
+                "de": "Mutation verändert genetische Information.",
+                "en": "Mutation changes genetic information; recombination reshuffles variants."
+              }
+            ],
+            [
+              {
+                "de": "Muss Veränderung immer einen Vorteil haben?",
+                "en": "Must every change be advantageous?"
+              },
+              {
+                "de": "Drift verändert Häufigkeiten durch Zufall, besonders in kleinen Populationen.",
+                "en": "Drift changes frequencies through chance, especially in small populations."
+              }
+            ],
+            [
+              {
+                "de": "Was verbindet die synthetische Evolutionstheorie?",
+                "en": "What does the modern evolutionary synthesis connect?"
+              },
+              {
+                "de": "Die synthetische Evolutionstheorie verbindet genetische Variation, Selektion, Drift und weitere Prozesse.",
+                "en": "The modern evolutionary synthesis connects genetic variation, selection, drift and other processes."
+              }
+            ]
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "🧩",
+          "title": {
+            "de": "Dein nächster Schritt",
+            "en": "Your next step"
+          },
+          "text": {
+            "de": "Beantworte die Einstiegsfrage mit zwei passenden Fachbegriffen. Ergänze ein eigenes Beispiel oder eine Frage, die noch offen ist. Danach kommen die drei Abschlussaufgaben.",
+            "en": "Answer the opening question using two relevant terms. Add your own example or an unresolved question. The three final activities follow next."
+          }
+        },
+        {
+          "kind": "sources",
+          "items": [
+            {
+              "label": {
+                "de": "Hamburg: Biologie, Gymnasium",
+                "en": "Hamburg: biology curriculum"
+              },
+              "url": "https://dokumente.hamburg.de/resource/blob/798502/841e2c216f485a6f79d3e6705a65294d/biologie-data.pdf#page=23"
+            },
+            {
+              "label": {
+                "de": "Hamburg: Biologie, Stadtteilschule",
+                "en": "Hamburg: comprehensive school biology"
+              },
+              "url": "https://dokumente.hamburg.de/resource/blob/798368/4a4ae47a31b14fb40d06d07b4ebfe405/biologie-data.pdf#page=26"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "kind": "cloze",
+      "title": {
+        "de": "1. Lückentext",
+        "en": "1. Fill in the blanks"
+      },
+      "intro": {
+        "de": "Ergänze die acht Lücken mit passenden Begriffen aus den Erklärungen. Du darfst zurückblättern.",
+        "en": "Complete the eight gaps using terms from the explanations. You may look back."
+      },
+      "text": {
+        "de": "Zur Erinnerung: ___ vermindert den Austausch zwischen Populationen. ___ betrifft längerfristige Veränderungen und Fortpflanzungsbeziehungen, nicht nur einen anderen Wohnort. ___ verändert genetische Information. ___ mischt vorhandene Varianten neu. ___ verändert Häufigkeiten durch Zufall, besonders in kleinen Populationen. ___ wirkt über unterschiedlichen Fortpflanzungserfolg. Die synthetische ___ verbindet genetische Variation, Selektion, Drift und weitere Prozesse. Gute Erklärungen nennen ___ und Beobachtungen, mit denen sich Alternativen prüfen lassen.",
+        "en": "Remember: ___ reduces exchange between populations. ___ involves longer-term reproductive and genetic changes. ___ changes genetic information; ___ reshuffles variants. ___ changes frequencies through chance, especially in small populations. ___ involves reproductive success. The modern ___ connects genetic variation, selection, drift and other processes. Good models state ___ and testable alternatives."
+      }
+    },
+    {
+      "kind": "compare",
+      "title": {
+        "de": "2. Erklären und vergleichen",
+        "en": "2. Explain and compare"
+      },
+      "intro": {
+        "de": "Erkläre den Zusammenhang in drei bis fünf Sätzen. Nutze passende Begriffe und begründe deine Antwort.",
+        "en": "Explain the connection in three to five sentences. Use relevant terms and justify your answer."
+      },
+      "text": {
+        "de": "Erkläre, warum Selektion allein nicht jede Veränderung erklärt.",
+        "en": "Explain why selection alone cannot account for every population change."
+      }
+    },
+    {
+      "kind": "reflect",
+      "title": {
+        "de": "3. Deine Idee für den Alltag",
+        "en": "3. Your idea for everyday life"
+      },
+      "intro": {
+        "de": "Entwickle eine eigene Idee und begründe sie. Mehrere Antworten sind möglich; entscheidend ist deine nachvollziehbare Erklärung.",
+        "en": "Develop and justify your own idea. Several answers are possible; what matters is your reasoning."
+      },
+      "text": {
+        "de": "Formuliere für ein fiktives Inselbeispiel zwei prüfbare Erklärungen.",
+        "en": "Propose two testable explanations for differences between fictional island populations."
+      }
+    }
+  ]
+}

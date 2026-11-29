@@ -1,0 +1,52 @@
+{
+  "pathFile": "01-nullen-und-einsen.json",
+  "title": "Nullen und Einsen",
+  "thinkingAfter": [
+    8,
+    18
+  ],
+  "coverage": {
+    "screens": [
+      "Nur zwei Zeichen",
+      "Bilder aus Kästchen",
+      "Alles aus Zahlen"
+    ],
+    "cloze": [
+      "null",
+      "eins",
+      "Byte",
+      "zweihundertsechsundfünfzig",
+      "Alphabet",
+      "Nummer",
+      "Codewert",
+      "Pixeln",
+      "feiner",
+      "Zahlen",
+      "Darstellungen"
+    ],
+    "compare": "Ein Foto und ein gemaltes Bild zeigen dieselbe Wiese. Vergleiche, wie beide die Wiese festhalten – und erkläre, was beim Vergrößern jeweils passiert und warum.",
+    "reflect": "Wenn alles nur Null und Eins ist – wo bleibt dann der Unterschied zwischen deinem Foto und dir? Was geht beim Umwandeln verloren, und was stört dich daran am meisten?"
+  },
+  "turns": [
+    "Ein Foto, ein Song und eine Nachricht wirken völlig verschieden. Trotzdem können sie auf demselben Gerät gespeichert werden. Wie werden daraus Daten, mit denen ein Computer arbeiten kann?",
+    "Digitale Technik verwendet unterscheidbare Zustände, die wir als null und eins beschreiben. Das sind Bits. In wirklichen Geräten können dafür etwa unterschiedliche elektrische Spannungsbereiche oder magnetische Zustände stehen.",
+    "Es ist also nicht immer wörtlich Strom an gegen Strom aus. Das Zweizustandsmodell vereinfacht viele technische Umsetzungen. Wichtig ist, dass die Zustände zuverlässig auseinandergehalten werden können.",
+    "Acht Bits bilden ein Byte. Mit acht Stellen sind zweihundertsechsundfünfzig verschiedene Muster möglich. Das folgt daraus, dass jede zusätzliche Stelle die Zahl möglicher Kombinationen verdoppelt.",
+    "Welches Muster welche Bedeutung hat, regelt eine Codierung. Ein Zahlenwert kann einen Buchstaben darstellen, aber ebenso einen Farbwert oder eine andere Information. Die Vereinbarung liefert die Bedeutung.",
+    "Das historische ASCII verwendet hundertachtundzwanzig Zeichencodes. Erweiterungen mit acht Bit haben mehr Plätze, und moderne Texte benutzen häufig Unicode mit passenden Speicherformaten. ASCII und sämtliche heutigen Schriftzeichen sind deshalb nicht dasselbe.",
+    "Ein großes A hat im ASCII den Wert fünfundsechzig. Du musst diesen Wert nicht auswendig lernen. Er zeigt, wie eine vereinbarte Zahl auf ein Zeichen verweist.",
+    "Wenn dieselben gespeicherten Bits anders interpretiert werden, könnte etwas anderes erscheinen. Was bräuchtest du also zusätzlich zu den Nullen und Einsen, um einen Text richtig zu lesen?",
+    "Du brauchst das passende Format und die Codierung. Deshalb kann eine falsch eingestellte Textdarstellung seltsame Zeichen zeigen, obwohl die Datei nicht unbedingt verändert wurde.",
+    "Ein digitales Rasterbild besteht aus Bildpunkten, den Pixeln. Für jeden werden Farbwerte beschrieben. Mehr Bildpunkte können feinere Einzelheiten ermöglichen, wenn die Aufnahme diese Informationen tatsächlich enthält.",
+    "Bei starker Vergrößerung können die einzelnen Bildpunkte oder geglättete Übergänge sichtbar werden. Ein nachträgliches Vergrößern allein zaubert nicht zuverlässig zuvor unbekannte echte Details herbei.",
+    "Farben werden häufig durch mehrere Zahlen beschrieben, etwa Anteile von Rot, Grün und Blau. Die genaue Speicherung hängt vom Bildformat ab. Eine Datei kann zusätzlich komprimiert sein.",
+    "Kompression spart Platz. Manche Verfahren bewahren die ursprünglichen Daten vollständig, andere lassen Information weg. Eine kleinere Datei muss daher nicht automatisch gleichbedeutend mit gleicher Bildinformation sein.",
+    "Für Ton wird ein veränderliches Signal in regelmäßigen Abständen abgetastet und durch Zahlen beschrieben. Diese Abtastwerte erlauben später eine Wiedergabe über einen Lautsprecher.",
+    "Auch dabei gibt es Grenzen der Auflösung. Ein Mikrofon und ein Speicherformat erfassen nicht jedes Detail der Wirklichkeit. Die Qualität hängt von mehreren aufeinander abgestimmten Schritten ab.",
+    "In der Vergleichsaufgabe stellst du Foto und gemaltes Bild gegenüber. Wie wurden Ausschnitte, Farben und Einzelheiten festgehalten? Was passiert bei einer Vergrößerung der jeweiligen Darstellung?",
+    "Ein Gemälde ist nicht automatisch unendlich genau. Pinselstriche und Material haben ebenfalls Grenzen. Beschreibe deshalb die tatsächlich betrachtete Darstellung, statt nur digital und echt gegeneinanderzustellen.",
+    "Was unterscheidet ein Bild von dir und dich selbst? Welche Zusammenhänge, Erlebnisse und Perspektiven fehlen? Überlege, warum eine brauchbare Darstellung trotzdem nicht mit dem dargestellten Menschen identisch ist.",
+    "Bits speichern eine vereinbarte Beschreibung. Das macht die Bedeutung nicht unwichtig: Menschen wählen, interpretieren und verwenden diese Beschreibungen. Eine Nachricht ist deshalb mehr als ihr technischer Speicheraufwand.",
+    "Du kannst jetzt den gemeinsamen Unterbau erkennen, ohne alles gleichzusetzen. Bitmuster, Codierung und Format machen Texte, Bilder und Töne nutzbar, während jede Darstellung nur bestimmte Informationen über die Welt festhält."
+  ]
+}

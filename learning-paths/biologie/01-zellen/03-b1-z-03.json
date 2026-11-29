@@ -1,0 +1,349 @@
+{
+  "key": "b1-z03-warum-kann-eine-pflanzenzelle-mehr-als-eine-hautzelle",
+  "title": {
+    "de": "Warum kann eine Pflanzenzelle mehr als eine Hautzelle?",
+    "en": "Why can a leaf cell do things a skin cell cannot?"
+  },
+  "summary": {
+    "de": "Ein Blatt kann Licht nutzen, deine Haut erfüllt andere Aufgaben: Vergleiche die Ausstattung ihrer Zellen.",
+    "en": "A leaf uses light while skin has other jobs: compare the equipment inside their cells."
+  },
+  "icon": "🔬",
+  "accent": "emerald",
+  "minutes": 20,
+  "screens": [
+    {
+      "key": "entdecken-1",
+      "title": {
+        "de": "Was haben unterschiedliche Zellen gemeinsam?",
+        "en": "What do different cells share?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Ein Blatt kann Licht nutzen, deine Haut erfüllt andere Aufgaben: Vergleiche die Ausstattung ihrer Zellen. Die Zellmembran grenzt eine Zelle ab und regelt den Austausch. Im Zellplasma laufen viele Vorgänge ab. Erbinformation hilft, Zellbestandteile herzustellen. Diese gemeinsamen Merkmale findest du bei Pflanzen, Tieren und Bakterien. Die Zellen sind trotzdem nicht gleich aufgebaut; gemeinsame Aufgaben können unterschiedlich organisiert sein.",
+            "en": "A leaf uses light while skin has other jobs: compare the equipment inside their cells. The cell membrane forms a boundary and regulates exchange. Many processes occur in the cytoplasm. Genetic information helps produce cell components. Plants, animals and bacteria share these features, but their cells organise activities differently."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Welche zwei Grundbestandteile findest du bei Pflanzen-, Tier- und Bakterienzellen? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "Identify two basic features shared by plant, animal and bacterial cells. One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-2",
+      "title": {
+        "de": "Warum kann ein Blatt Licht nutzen?",
+        "en": "Why can a leaf use light?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Typische grüne Pflanzenzellen besitzen Chloroplasten. Darin findet Fotosynthese statt: Lichtenergie hilft beim Aufbau energiereicher Stoffe. Eine feste Zellwand liegt außerhalb der Membran; die große Vakuole enthält Zellsaft und unterstützt den Innendruck. Nicht jede Pflanzenzelle enthält Chloroplasten: Eine unterirdische Wurzel muss nicht grün sein.",
+            "en": "Typical green plant cells contain chloroplasts for photosynthesis. A rigid cell wall surrounds the membrane, and a large vacuole supports internal pressure. Not every plant cell has chloroplasts: underground root cells need not be green."
+          }
+        },
+        {
+          "kind": "table",
+          "caption": {
+            "de": "Typische Zellen vergleichen",
+            "en": "Compare typical cells"
+          },
+          "head": [
+            {
+              "de": "Zelltyp",
+              "en": "Cell type"
+            },
+            {
+              "de": "Wichtige Merkmale im Vergleich",
+              "en": "Key distinguishing features"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "de": "Grüne Pflanzenzelle",
+                "en": "Green plant cell"
+              },
+              {
+                "de": "Membran, Zellkern, Zellwand, Chloroplasten und große Vakuole",
+                "en": "Membrane, nucleus, wall, chloroplasts and large vacuole"
+              }
+            ],
+            [
+              {
+                "de": "Typische Tierzelle",
+                "en": "Typical animal cell"
+              },
+              {
+                "de": "Membran und Zellkern; keine Zellwand oder Chloroplasten",
+                "en": "Membrane and nucleus; no wall or chloroplasts"
+              }
+            ],
+            [
+              {
+                "de": "Bakterium",
+                "en": "Bacterium"
+              },
+              {
+                "de": "Membran; kein membranumgrenzter Zellkern; viele Arten mit Zellwand",
+                "en": "Membrane; no membrane-bound nucleus; many species have a wall"
+              }
+            ]
+          ],
+          "highlightFirst": true
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Warum besitzt eine Wurzelzelle nicht unbedingt Chloroplasten? Nutze ihre Lage im Boden. Ein Satz oder eine kleine Skizze reicht.",
+            "en": "Why might a root cell lack chloroplasts? Consider its underground location. One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-3",
+      "title": {
+        "de": "Was unterscheidet deine Zellen davon?",
+        "en": "What makes your cells different?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Eine Tierzelle hat keine Zellwand und keine Chloroplasten. Ihr Zellkern enthält den größten Teil ihrer Erbinformation. Mitochondrien sind an der Umwandlung von Energie beteiligt; sie kommen auch in Pflanzenzellen vor. Pflanzen betreiben also nicht nur Fotosynthese, sondern ebenso Zellatmung. Ein Tierzellbild ist ein Modell, keine universelle Form.",
+            "en": "An animal cell has no cell wall or chloroplasts. Its nucleus contains most genetic information. Mitochondria participate in energy conversion and also occur in plant cells. Plants therefore perform cellular respiration as well as photosynthesis."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Warum benötigt auch eine Pflanzenzelle Mitochondrien? Verbinde deine Antwort mit Zellatmung. Ein Satz oder eine kleine Skizze reicht.",
+            "en": "Why does a plant cell need mitochondria too? Connect this with respiration. One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-4",
+      "title": {
+        "de": "Ist ein Bakterium einfach eine kleine Tierzelle?",
+        "en": "Is a bacterium just a tiny animal cell?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Bakterien besitzen keinen von einer Membran umgebenen Zellkern. Ihre DNA – das Molekül mit der Erbinformation – liegt im Zellplasma. Ribosomen sind kleine Werkstätten, die Proteine herstellen. Viele Bakterien besitzen eine Zellwand; sie ist anders aufgebaut als bei Pflanzen. Ordne Modellzelle X mithilfe mehrerer Merkmale zu: Größe oder Farbe allein reichen nicht.",
+            "en": "Bacteria lack a membrane-bound nucleus. Their DNA, the molecule carrying genetic information, lies in the cytoplasm. Ribosomes act as small protein-making structures. Many bacteria have a wall unlike a plant wall. Use several features to classify model cell X; size or colour alone is insufficient."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "note",
+          "icon": "🔎",
+          "title": {
+            "de": "Deine Modellzelle X",
+            "en": "Your model cell X"
+          },
+          "text": {
+            "de": "Gegeben sind Zellmembran, Zellwand, große Vakuole, Zellkern und Chloroplasten. Ordne diese fiktive Zelle anhand mehrerer Merkmale zu; begründe, was gegen eine typische Tierzelle und gegen ein Bakterium spricht.",
+            "en": "This fictional cell has a membrane, wall, large vacuole, nucleus and chloroplasts. Classify it using several features and explain why a typical animal cell or bacterium fits less well."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Ordne Modellzelle X mithilfe von zwei Merkmalen zu. Welches Merkmal allein wäre unsicher? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "Classify model cell X using two features. Which feature alone would be unreliable? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "zusammenhaenge",
+      "title": {
+        "de": "Was kannst du jetzt erklären?",
+        "en": "What can you explain now?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Zurück zur Einstiegsfrage: „Warum kann eine Pflanzenzelle mehr als eine Hautzelle?“ Die Merktabelle verbindet die vier Erklärungen. Wähle zwei davon und zeige, wie sie dir beim Beantworten helfen.",
+            "en": "Return to the opening question: “Why can a leaf cell do things a skin cell cannot?” The memory table connects four explanations. Choose two and show how they help you answer it."
+          }
+        },
+        {
+          "kind": "table",
+          "caption": {
+            "de": "Vier Zusammenhänge zum Merken",
+            "en": "Four connections to remember"
+          },
+          "head": [
+            {
+              "de": "Deine Frage",
+              "en": "Your question"
+            },
+            {
+              "de": "Die wichtige Idee",
+              "en": "The important idea"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "de": "Was haben unterschiedliche Zellen gemeinsam?",
+                "en": "What do different cells share?"
+              },
+              {
+                "de": "Die Zellmembran grenzt eine Zelle ab und regelt den Austausch.",
+                "en": "The cell membrane forms a boundary and regulates exchange."
+              }
+            ],
+            [
+              {
+                "de": "Warum kann ein Blatt Licht nutzen?",
+                "en": "Why can a leaf use light?"
+              },
+              {
+                "de": "Typische grüne Pflanzenzellen besitzen Chloroplasten.",
+                "en": "Typical green plant cells contain chloroplasts for photosynthesis."
+              }
+            ],
+            [
+              {
+                "de": "Was unterscheidet deine Zellen davon?",
+                "en": "What makes your cells different?"
+              },
+              {
+                "de": "Eine Tierzelle hat keine Zellwand und keine Chloroplasten.",
+                "en": "An animal cell has no cell wall or chloroplasts."
+              }
+            ],
+            [
+              {
+                "de": "Ist ein Bakterium einfach eine kleine Tierzelle?",
+                "en": "Is a bacterium just a tiny animal cell?"
+              },
+              {
+                "de": "Bakterien besitzen keinen von einer Membran umgebenen Zellkern.",
+                "en": "Bacteria lack a membrane-bound nucleus."
+              }
+            ]
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "🧩",
+          "title": {
+            "de": "Dein nächster Schritt",
+            "en": "Your next step"
+          },
+          "text": {
+            "de": "Beantworte die Einstiegsfrage mit zwei passenden Fachbegriffen. Ergänze ein eigenes Beispiel oder eine Frage, die noch offen ist. Danach kommen die drei Abschlussaufgaben.",
+            "en": "Answer the opening question using two relevant terms. Add your own example or an unresolved question. The three final activities follow next."
+          }
+        },
+        {
+          "kind": "sources",
+          "items": [
+            {
+              "label": {
+                "de": "Hamburg: Biologie, Gymnasium",
+                "en": "Hamburg: biology curriculum"
+              },
+              "url": "https://dokumente.hamburg.de/resource/blob/798502/841e2c216f485a6f79d3e6705a65294d/biologie-data.pdf#page=23"
+            },
+            {
+              "label": {
+                "de": "Hamburg: Biologie, Stadtteilschule",
+                "en": "Hamburg: comprehensive school biology"
+              },
+              "url": "https://dokumente.hamburg.de/resource/blob/798368/4a4ae47a31b14fb40d06d07b4ebfe405/biologie-data.pdf#page=26"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "kind": "cloze",
+      "title": {
+        "de": "1. Lückentext",
+        "en": "1. Fill in the blanks"
+      },
+      "intro": {
+        "de": "Ergänze die acht Lücken mit passenden Begriffen aus den Erklärungen. Du darfst zurückblättern.",
+        "en": "Complete the eight gaps using terms from the explanations. You may look back."
+      },
+      "text": {
+        "de": "Zur Erinnerung: Die ___ grenzt eine Zelle ab und regelt den Austausch. Im ___ laufen viele Vorgänge ab. Erbinformation hilft, Zellbestandteile herzustellen. Diese gemeinsamen Merkmale findest du bei Pflanzen, Tieren und ___. Typische grüne Pflanzenzellen besitzen ___. Eine feste Zellwand liegt außerhalb der Membran; die große ___ enthält Zellsaft und unterstützt den Innendruck. Eine ___ hat keine Zellwand und keine Chloroplasten. ___ sind an der Umwandlung von Energie beteiligt; sie kommen auch in Pflanzenzellen vor. Bakterien besitzen keinen von einer Membran umgebenen Zellkern. Ihre DNA liegt im Zellplasma; ___ stellen Proteine her.",
+        "en": "Remember: The ___ forms a boundary and regulates exchange. Many processes occur in the ___. Plants, animals and ___ share these features, but their cells organise activities differently. Typical green plant cells contain ___ for photosynthesis. A rigid cell wall surrounds the membrane, and a large ___ supports internal pressure. An ___ has no cell wall or chloroplasts. ___ participate in energy conversion and also occur in plant cells. Bacteria lack a membrane-bound nucleus. Their DNA lies in the cytoplasm, and ___ produce proteins."
+      }
+    },
+    {
+      "kind": "compare",
+      "title": {
+        "de": "2. Erklären und vergleichen",
+        "en": "2. Explain and compare"
+      },
+      "intro": {
+        "de": "Erkläre den Zusammenhang in drei bis fünf Sätzen. Nutze passende Begriffe und begründe deine Antwort.",
+        "en": "Explain the connection in three to five sentences. Use relevant terms and justify your answer."
+      },
+      "text": {
+        "de": "Ordne die Modellzelle X von Seite 4 zu. Nenne mindestens zwei Merkmale und erkläre, warum sie gegen eine typische Tierzelle und gegen ein Bakterium sprechen.",
+        "en": "Classify model cell X from page 4. Use at least two features to distinguish it from a typical animal cell and a bacterium."
+      }
+    },
+    {
+      "kind": "reflect",
+      "title": {
+        "de": "3. Deine Idee für den Alltag",
+        "en": "3. Your idea for everyday life"
+      },
+      "intro": {
+        "de": "Entwickle eine eigene Idee und begründe sie. Mehrere Antworten sind möglich; entscheidend ist deine nachvollziehbare Erklärung.",
+        "en": "Develop and justify your own idea. Several answers are possible; what matters is your reasoning."
+      },
+      "text": {
+        "de": "Entwickle drei Merkhilfen und nenne jeweils eine Grenze.",
+        "en": "Create three memory aids for comparing cells and explain a limitation of each."
+      }
+    }
+  ]
+}

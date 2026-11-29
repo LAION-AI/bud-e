@@ -1,0 +1,279 @@
+{
+  "key": "b2-e03-warum-sieht-ein-blatt-gruen-aus-obwohl-es-licht-braucht",
+  "title": {
+    "de": "Warum sieht ein Blatt grün aus, obwohl es Licht braucht?",
+    "en": "Why does a light-harvesting leaf look green?"
+  },
+  "summary": {
+    "de": "Pflanzenlampen leuchten oft anders als Zimmerlampen. Was verraten Lichtfarbe und Blattaufbau darüber, wie Pflanzen Licht nutzen?",
+    "en": "Plant lamps often look different from room lights. What do light colour and leaf structure reveal about how plants use light?"
+  },
+  "icon": "🌿",
+  "accent": "emerald",
+  "minutes": 25,
+  "screens": [
+    {
+      "key": "entdecken-1",
+      "title": {
+        "de": "Wird jede Lichtfarbe gleich genutzt?",
+        "en": "Is every light colour used equally?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Pflanzenlampen leuchten oft anders als Zimmerlampen. Was verraten Lichtfarbe und Blattaufbau darüber, wie Pflanzen Licht nutzen? Ein Absorptionsspektrum zeigt, welche Wellenlängen ein Stoff aufnimmt. Das Wirkungsspektrum zeigt, wie stark eine gemessene Fotosynthesewirkung bei verschiedenen Wellenlängen ausfällt. Die Kurven beschreiben verschiedene Messungen. Blattfarbe allein beweist deshalb nicht genau, welche Energieumwandlung wie stark abläuft.",
+            "en": "Plant lamps often look different from room lights. What do light colour and leaf structure reveal about how plants use light? An absorption spectrum shows absorbed wavelengths. An action spectrum shows measured photosynthetic effectiveness. These are different measurements, so leaf colour alone cannot establish exact photosynthetic performance."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Was misst ein Absorptionsspektrum, was ein Wirkungsspektrum? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "What does an absorption spectrum measure, and what does an action spectrum measure? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-2",
+      "title": {
+        "de": "Warum besitzt ein Blatt verschiedene Schichten?",
+        "en": "Why does a leaf have different layers?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Palisadengewebe und Schwammgewebe unterstützen Lichtnutzung und Gasaustausch. Spaltöffnungen regeln Austausch mit der Luft. Chloroplasten enthalten Thylakoide als Membransysteme. Struktur und Aufgabe hängen zusammen; eine schematische Zeichnung zeigt nicht jede Blattart und jede Umweltanpassung.",
+            "en": "Palisade and spongy tissues support light use and gas exchange. Stomata regulate exchange. Chloroplasts contain thylakoid membranes. A schematic leaf does not represent every species or adaptation."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Wie unterstützen Blattgewebe und Spaltöffnungen unterschiedliche Aufgaben der Fotosynthese? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "How do leaf tissues and stomata support different tasks in photosynthesis? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-3",
+      "title": {
+        "de": "Warum enthält ein Blatt mehrere Farbstoffe?",
+        "en": "Why does a leaf contain several pigments?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Chromatografie trennt Pigmente nach unterschiedlichen Wechselwirkungen mit Laufmittel und Untergrund. Mehrere Farbstoffe können unterschiedliche Lichtbereiche nutzen. Ein Farbstreifen ist aber nicht automatisch ein sicher bestimmtes Molekül. Zur Identifikation braucht man passende Vergleiche und bekannte Bedingungen.",
+            "en": "Chromatography separates pigments through interactions with mobile and stationary phases. Several pigments use different wavelengths. A coloured band alone does not identify a molecule without suitable comparisons."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Warum ist ein getrennter Farbstreifen noch keine sichere Bestimmung eines Pigments? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "Why does a separated colour band not identify a pigment with certainty? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-4",
+      "title": {
+        "de": "Hilft immer mehr Licht?",
+        "en": "Does more light always help?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Fotosynthese hängt von mehreren Umweltfaktoren ab. Bei wenig Kohlenstoffdioxid kann stärkeres Licht allein kaum weiterhelfen. Temperatur beeinflusst weitere Reaktionen. Ein begrenzender Faktor setzt unter bestimmten Bedingungen eine Grenze. Für eine Gewächshausidee musst du deshalb mehrere Angaben gemeinsam betrachten.",
+            "en": "Photosynthesis depends on several environmental factors. Limited carbon dioxide can restrict the benefit of additional light. Temperature affects reactions too. A limiting factor constrains performance under particular conditions."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Ein Gewächshaus bekommt mehr Licht, aber zu wenig CO₂. Warum steigt die Fotosynthese nicht beliebig? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "A greenhouse gets more light but too little CO₂. Why does photosynthesis not increase without limit? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "zusammenhaenge",
+      "title": {
+        "de": "Was kannst du jetzt erklären?",
+        "en": "What can you explain now?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Zurück zur Einstiegsfrage: „Warum sieht ein Blatt grün aus, obwohl es Licht braucht?“ Die Merktabelle verbindet die vier Erklärungen. Wähle zwei davon und zeige, wie sie dir beim Beantworten helfen.",
+            "en": "Return to the opening question: “Why does a light-harvesting leaf look green?” The memory table connects four explanations. Choose two and show how they help you answer it."
+          }
+        },
+        {
+          "kind": "table",
+          "caption": {
+            "de": "Vier Zusammenhänge zum Merken",
+            "en": "Four connections to remember"
+          },
+          "head": [
+            {
+              "de": "Deine Frage",
+              "en": "Your question"
+            },
+            {
+              "de": "Die wichtige Idee",
+              "en": "The important idea"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "de": "Wird jede Lichtfarbe gleich genutzt?",
+                "en": "Is every light colour used equally?"
+              },
+              {
+                "de": "Ein Absorptionsspektrum zeigt, welche Wellenlängen ein Stoff aufnimmt.",
+                "en": "An absorption spectrum shows absorbed wavelengths."
+              }
+            ],
+            [
+              {
+                "de": "Warum besitzt ein Blatt verschiedene Schichten?",
+                "en": "Why does a leaf have different layers?"
+              },
+              {
+                "de": "Palisadengewebe und Schwammgewebe unterstützen Lichtnutzung und Gasaustausch.",
+                "en": "Palisade and spongy tissues support light use and gas exchange."
+              }
+            ],
+            [
+              {
+                "de": "Warum enthält ein Blatt mehrere Farbstoffe?",
+                "en": "Why does a leaf contain several pigments?"
+              },
+              {
+                "de": "Chromatografie trennt Pigmente nach unterschiedlichen Wechselwirkungen mit Laufmittel und Untergrund.",
+                "en": "Chromatography separates pigments through interactions with mobile and stationary phases."
+              }
+            ],
+            [
+              {
+                "de": "Hilft immer mehr Licht?",
+                "en": "Does more light always help?"
+              },
+              {
+                "de": "Fotosynthese hängt von mehreren Umweltfaktoren ab.",
+                "en": "Photosynthesis depends on several environmental factors."
+              }
+            ]
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "🧩",
+          "title": {
+            "de": "Dein nächster Schritt",
+            "en": "Your next step"
+          },
+          "text": {
+            "de": "Beantworte die Einstiegsfrage mit zwei passenden Fachbegriffen. Ergänze ein eigenes Beispiel oder eine Frage, die noch offen ist. Danach kommen die drei Abschlussaufgaben.",
+            "en": "Answer the opening question using two relevant terms. Add your own example or an unresolved question. The three final activities follow next."
+          }
+        },
+        {
+          "kind": "sources",
+          "items": [
+            {
+              "label": {
+                "de": "Hamburg: Biologie, Studienstufe",
+                "en": "Hamburg: biology, upper secondary"
+              },
+              "url": "https://dokumente.hamburg.de/resource/blob/123038/52efc40f9172394cea670444018b89a3/biologie-gyo-2022-data.pdf#page=20"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "kind": "cloze",
+      "title": {
+        "de": "1. Lückentext",
+        "en": "1. Fill in the blanks"
+      },
+      "intro": {
+        "de": "Ergänze die acht Lücken mit passenden Begriffen aus den Erklärungen. Du darfst zurückblättern.",
+        "en": "Complete the eight gaps using terms from the explanations. You may look back."
+      },
+      "text": {
+        "de": "Zur Erinnerung: Ein ___ zeigt, welche Wellenlängen ein Stoff aufnimmt. Das ___ zeigt, wie stark eine gemessene Fotosynthesewirkung bei verschiedenen Wellenlängen ausfällt. ___ und Schwammgewebe unterstützen Lichtnutzung und Gasaustausch. Chloroplasten enthalten ___ als Membransysteme. ___ trennt ___ nach unterschiedlichen Wechselwirkungen mit Laufmittel und Untergrund. ___ hängt von mehreren Umweltfaktoren ab. Ein ___ setzt unter bestimmten Bedingungen eine Grenze.",
+        "en": "Remember: An ___ shows absorbed wavelengths. An ___ shows measured photosynthetic effectiveness. ___ and spongy tissues support light use and gas exchange. Chloroplasts contain ___ membranes. ___ separates ___ through interactions with mobile and stationary phases. ___ depends on several environmental factors. A ___ constrains performance under particular conditions."
+      }
+    },
+    {
+      "kind": "compare",
+      "title": {
+        "de": "2. Erklären und vergleichen",
+        "en": "2. Explain and compare"
+      },
+      "intro": {
+        "de": "Erkläre den Zusammenhang in drei bis fünf Sätzen. Nutze passende Begriffe und begründe deine Antwort.",
+        "en": "Explain the connection in three to five sentences. Use relevant terms and justify your answer."
+      },
+      "text": {
+        "de": "Erkläre den Unterschied zwischen Absorption und Wirkung.",
+        "en": "Explain the difference between an absorption spectrum and an action spectrum."
+      }
+    },
+    {
+      "kind": "reflect",
+      "title": {
+        "de": "3. Deine Idee für den Alltag",
+        "en": "3. Your idea for everyday life"
+      },
+      "intro": {
+        "de": "Entwickle eine eigene Idee und begründe sie. Mehrere Antworten sind möglich; entscheidend ist deine nachvollziehbare Erklärung.",
+        "en": "Develop and justify your own idea. Several answers are possible; what matters is your reasoning."
+      },
+      "text": {
+        "de": "Ein Gewächshaus bekommt mehr Licht, aber wenig CO₂. Entwirf eine begründete Empfehlung: Was würdest du zuerst messen, und warum reicht „noch heller“ nicht als Lösung?",
+        "en": "A greenhouse receives more light but little CO₂. Recommend what to measure first and explain why “even brighter” is not a sufficient solution."
+      }
+    }
+  ]
+}

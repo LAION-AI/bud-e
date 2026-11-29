@@ -1,0 +1,279 @@
+{
+  "key": "b2-g04-was-kann-ein-gentest-sagen-und-was-kann-er-nicht-entscheiden",
+  "title": {
+    "de": "Was kann ein Gentest sagen – und was kann er nicht entscheiden?",
+    "en": "What can a genetic test tell you?"
+  },
+  "summary": {
+    "de": "Ein Gentest verspricht einen Blick in die Zukunft. Welche Frage kann er tatsächlich beantworten – und welche Entscheidung bleibt beim Menschen?",
+    "en": "A genetic test promises a glimpse of the future. What can it actually answer, and which decisions remain personal?"
+  },
+  "icon": "🧬",
+  "accent": "indigo",
+  "minutes": 25,
+  "screens": [
+    {
+      "key": "entdecken-1",
+      "title": {
+        "de": "Ist ein Risiko eine sichere Zukunft?",
+        "en": "Is risk a certain future?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Ein Gentest verspricht einen Blick in die Zukunft. Welche Frage kann er tatsächlich beantworten – und welche Entscheidung bleibt beim Menschen? Ein Gentest untersucht bestimmte genetische Merkmale, nicht die ganze Zukunft eines Menschen. Aussagekraft hängt von Testziel und Wissensstand ab. Wahrscheinlichkeit und sichere Vorhersage sind verschieden. Beratung hilft, Befund und persönliche Fragen auseinanderzuhalten, statt aus einer Zahl ein Schicksal zu machen.",
+            "en": "A genetic test promises a glimpse of the future. What can it actually answer, and which decisions remain personal? A genetic test examines particular features, not a person’s entire future. Probability differs from certainty. Counselling separates findings from personal questions."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Warum ist ein erhöhtes Risiko nicht dasselbe wie eine sichere Erkrankung? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "Why is increased risk not the same as certain disease? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-2",
+      "title": {
+        "de": "Was zeigt ein Familienstammbaum?",
+        "en": "What does a pedigree show?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Ein Stammbaum ordnet beobachtete Merkmale in einer Familie. Autosomal bedeutet auf Nicht-Geschlechtschromosomen bezogen, gonosomal auf Geschlechtschromosomen. Mehrere Erbgänge können zu kleinen Stammbäumen passen. Fiktive Angaben schützen die Privatsphäre und erlauben trotzdem, Hypothesen zu vergleichen.",
+            "en": "A pedigree organises family observations. Autosomal and sex-linked inheritance concern different chromosomes. Small pedigrees may fit several patterns. Fictional data protect privacy."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Warum können zu einem kleinen Familienstammbaum mehrere Erklärungen passen? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "Why might several explanations fit a small family pedigree? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-3",
+      "title": {
+        "de": "Was verändert eine Gentherapie?",
+        "en": "What does gene therapy change?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Gentherapie versucht, Erkrankungen durch genetische oder genbezogene Eingriffe zu beeinflussen. Das ist nicht dasselbe wie eine bloße Untersuchung. Nutzen, Grenzen und mögliche Nebenfolgen müssen für das konkrete Verfahren geprüft werden. Ein Grundprinzip ist noch kein Wirksamkeitsbeleg bei jeder Krankheit.",
+            "en": "Gene therapy aims to affect disease through genetic interventions. It differs from testing. Benefits and limits depend on the particular method and require evidence."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Was unterscheidet einen Gentest von einer Gentherapie? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "How does genetic testing differ from gene therapy? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-4",
+      "title": {
+        "de": "Wer darf über genetische Daten verfügen?",
+        "en": "Who controls genetic data?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Genetische Daten betreffen oft auch Angehörige. Datenschutz und freiwillige Entscheidung sind deshalb wichtig. Eine Entscheidungshilfe benennt Fakten, offene Fragen und Werte, statt eine Antwort vorzuschreiben. Für deine Aufgabe reichen erfundene Fälle; reale Familiendaten werden nicht benötigt.",
+            "en": "Genetic data may also concern relatives. Privacy and voluntary decisions matter. A decision aid separates facts, questions and values; fictional cases suffice."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Warum können genetische Daten auch Angehörige betreffen? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "Why might genetic data also concern relatives? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "zusammenhaenge",
+      "title": {
+        "de": "Was kannst du jetzt erklären?",
+        "en": "What can you explain now?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Zurück zur Einstiegsfrage: „Was kann ein Gentest sagen – und was kann er nicht entscheiden?“ Die Merktabelle verbindet die vier Erklärungen. Wähle zwei davon und zeige, wie sie dir beim Beantworten helfen.",
+            "en": "Return to the opening question: “What can a genetic test tell you?” The memory table connects four explanations. Choose two and show how they help you answer it."
+          }
+        },
+        {
+          "kind": "table",
+          "caption": {
+            "de": "Vier Zusammenhänge zum Merken",
+            "en": "Four connections to remember"
+          },
+          "head": [
+            {
+              "de": "Deine Frage",
+              "en": "Your question"
+            },
+            {
+              "de": "Die wichtige Idee",
+              "en": "The important idea"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "de": "Ist ein Risiko eine sichere Zukunft?",
+                "en": "Is risk a certain future?"
+              },
+              {
+                "de": "Ein Gentest untersucht bestimmte genetische Merkmale, nicht die ganze Zukunft eines Menschen.",
+                "en": "A genetic test examines particular features, not a person’s entire future."
+              }
+            ],
+            [
+              {
+                "de": "Was zeigt ein Familienstammbaum?",
+                "en": "What does a pedigree show?"
+              },
+              {
+                "de": "Ein Stammbaum ordnet beobachtete Merkmale in einer Familie.",
+                "en": "A pedigree organises family observations."
+              }
+            ],
+            [
+              {
+                "de": "Was verändert eine Gentherapie?",
+                "en": "What does gene therapy change?"
+              },
+              {
+                "de": "Gentherapie versucht, Erkrankungen durch genetische oder genbezogene Eingriffe zu beeinflussen.",
+                "en": "Gene therapy aims to affect disease through genetic interventions."
+              }
+            ],
+            [
+              {
+                "de": "Wer darf über genetische Daten verfügen?",
+                "en": "Who controls genetic data?"
+              },
+              {
+                "de": "Genetische Daten betreffen oft auch Angehörige.",
+                "en": "Genetic data may also concern relatives."
+              }
+            ]
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "🧩",
+          "title": {
+            "de": "Dein nächster Schritt",
+            "en": "Your next step"
+          },
+          "text": {
+            "de": "Beantworte die Einstiegsfrage mit zwei passenden Fachbegriffen. Ergänze ein eigenes Beispiel oder eine Frage, die noch offen ist. Danach kommen die drei Abschlussaufgaben.",
+            "en": "Answer the opening question using two relevant terms. Add your own example or an unresolved question. The three final activities follow next."
+          }
+        },
+        {
+          "kind": "sources",
+          "items": [
+            {
+              "label": {
+                "de": "Hamburg: Biologie, Studienstufe",
+                "en": "Hamburg: biology, upper secondary"
+              },
+              "url": "https://dokumente.hamburg.de/resource/blob/123038/52efc40f9172394cea670444018b89a3/biologie-gyo-2022-data.pdf#page=20"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "kind": "cloze",
+      "title": {
+        "de": "1. Lückentext",
+        "en": "1. Fill in the blanks"
+      },
+      "intro": {
+        "de": "Ergänze die acht Lücken mit passenden Begriffen aus den Erklärungen. Du darfst zurückblättern.",
+        "en": "Complete the eight gaps using terms from the explanations. You may look back."
+      },
+      "text": {
+        "de": "Zur Erinnerung: Ein ___ untersucht bestimmte genetische Merkmale, nicht die ganze Zukunft eines Menschen. ___ und sichere Vorhersage sind verschieden. Ein ___ ordnet beobachtete Merkmale in einer Familie. ___ bedeutet auf Nicht-Geschlechtschromosomen bezogen, gonosomal auf Geschlechtschromosomen. ___ versucht, Erkrankungen durch genetische oder genbezogene Eingriffe zu beeinflussen. ___, Grenzen und mögliche Nebenfolgen müssen für das konkrete Verfahren geprüft werden. ___ und freiwillige Entscheidung sind deshalb wichtig. Eine Entscheidungshilfe benennt Fakten, offene Fragen und ___, statt eine Antwort vorzuschreiben.",
+        "en": "Remember: A ___ examines particular features, not a person’s entire future. ___ differs from certainty. A ___ organises family observations. ___ and sex-linked inheritance concern different chromosomes. Fictional data protect ___. ___ aims to affect disease through genetic interventions. ___ and limits depend on the particular method and require evidence. A decision aid separates facts, questions and ___; fictional cases suffice."
+      }
+    },
+    {
+      "kind": "compare",
+      "title": {
+        "de": "2. Erklären und vergleichen",
+        "en": "2. Explain and compare"
+      },
+      "intro": {
+        "de": "Erkläre den Zusammenhang in drei bis fünf Sätzen. Nutze passende Begriffe und begründe deine Antwort.",
+        "en": "Explain the connection in three to five sentences. Use relevant terms and justify your answer."
+      },
+      "text": {
+        "de": "Eine erfundene Familie hat zwei äußerlich unauffällige Eltern und zwei Kinder mit demselben seltenen Merkmal. Erkläre, warum ein einfacher rezessiver Erbgang dazu passen kann. Warum ist das ohne weitere Angaben noch kein Beweis?",
+        "en": "Two unaffected fictional parents have two children sharing a rare trait. Explain how recessive inheritance could fit and why this is not proof without further information."
+      }
+    },
+    {
+      "kind": "reflect",
+      "title": {
+        "de": "3. Deine Idee für den Alltag",
+        "en": "3. Your idea for everyday life"
+      },
+      "intro": {
+        "de": "Entwickle eine eigene Idee und begründe sie. Mehrere Antworten sind möglich; entscheidend ist deine nachvollziehbare Erklärung.",
+        "en": "Develop and justify your own idea. Several answers are possible; what matters is your reasoning."
+      },
+      "text": {
+        "de": "Entwirf eine Entscheidungshilfe für eine erfundene Person, die einen freiwilligen Gentest erwägt. Formuliere drei Fragen zu Nutzen, Grenzen und Datenschutz, ohne die persönliche Entscheidung vorwegzunehmen.",
+        "en": "Design a decision aid for a fictional person considering a voluntary genetic test. Write three questions about benefits, limits and privacy without deciding for them."
+      }
+    }
+  ]
+}

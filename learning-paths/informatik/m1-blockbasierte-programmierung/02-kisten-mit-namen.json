@@ -11,6 +11,13 @@
   "icon": "📦",
   "accent": "emerald",
   "minutes": 14,
+  "podcast": {
+    "src": "/learning-audio/lernweg-002-kisten-mit-namen-de.mp3",
+    "language": "de",
+    "filename": "kisten-mit-namen.mp3",
+    "transcript": "/learning-audio/lernweg-002-kisten-mit-namen-de.txt",
+    "durationSeconds": 322.536
+  },
   "screens": [
     {
       "key": "was-sich-ein-programm-merkt",

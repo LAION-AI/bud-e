@@ -1,0 +1,279 @@
+{
+  "key": "b2-n05-warum-veraendert-uebung-dein-gehirn",
+  "title": {
+    "de": "Warum verändert Übung dein Gehirn?",
+    "en": "Why can practice change the brain?"
+  },
+  "summary": {
+    "de": "Eine neue Bewegung wird mit Übung leichter. Was verändert sich an Nervenzellen – und warum ist Lernen nicht einfach das Speichern einer Datei?",
+    "en": "A new movement becomes easier with practice. What changes in nerve cells, and why is learning not simply saving a file?"
+  },
+  "icon": "🧠",
+  "accent": "violet",
+  "minutes": 25,
+  "screens": [
+    {
+      "key": "entdecken-1",
+      "title": {
+        "de": "Wie wirken mehrere Eingänge zusammen?",
+        "en": "How do several inputs combine?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Eine neue Bewegung wird mit Übung leichter. Was verändert sich an Nervenzellen – und warum ist Lernen nicht einfach das Speichern einer Datei? Nervenzellen erhalten viele Einflüsse. Erregende und hemmende Synapsen können das postsynaptische Potenzial gegensinnig verändern. Die Verrechnung betrifft nicht bloß die Anzahl der Kontakte, sondern auch Stärke, Ort und Zeitpunkt. Einzelne Signale reichen deshalb nicht immer zur Vorhersage einer Ausgabe.",
+            "en": "A new movement becomes easier with practice. What changes in nerve cells, and why is learning not simply saving a file? Neurons receive excitatory and inhibitory inputs. Integration depends on strength, location and timing, not simply the number of contacts. One signal may not predict the output."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Warum reicht es nicht, nur die Zahl erregender und hemmender Kontakte zu zählen? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "Why is simply counting excitatory and inhibitory contacts not enough? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-2",
+      "title": {
+        "de": "Was bedeutet Summation?",
+        "en": "What is summation?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Räumliche Summation verbindet Einflüsse verschiedener Stellen. Zeitliche Summation entsteht durch schnell aufeinanderfolgende Einflüsse. EPSP bezeichnet ein erregendes, IPSP ein hemmendes postsynaptisches Potenzial. Diese graduellen Änderungen sind von den daraus möglicherweise ausgelösten Aktionspotenzialen zu unterscheiden.",
+            "en": "Spatial summation combines inputs from different sites; temporal summation combines closely timed inputs. EPSP and IPSP are graded excitatory and inhibitory potentials, distinct from possible resulting action potentials."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Was unterscheidet räumliche von zeitlicher Summation? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "What distinguishes spatial from temporal summation? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-3",
+      "title": {
+        "de": "Was verändert sich beim Lernen?",
+        "en": "What changes during learning?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Neuronale Plastizität bezeichnet Veränderbarkeit des Nervensystems. Synaptische Verbindungen können ihre Wirksamkeit verändern; Lernen ist nicht nur das Ablegen fertiger Dateien. Verschiedene Prozesse wirken zusammen. Eine einzelne Zellbeobachtung erklärt deshalb nicht vollständig, wie ein Mensch eine Sprache oder Bewegung erlernt.",
+            "en": "Neural plasticity means the nervous system can change. Synaptic effectiveness can change, but learning is not merely storing files. A cellular observation cannot fully explain learning a language or movement."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Was kann sich an einer Verbindung zwischen Nervenzellen beim Lernen verändern? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "What can change at a connection between nerve cells during learning? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-4",
+      "title": {
+        "de": "Kann ein Gehirnbild Gedanken zeigen?",
+        "en": "Can a brain image reveal thoughts?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Neurophysiologische Verfahren messen bestimmte Signale, nicht unmittelbar fertige Gedanken. Störungen und gesunde Vorgänge können verschiedene Muster ergeben. Messung und Deutung bleiben getrennt. Eine auffällige Aufnahme ist ohne Kontext keine Diagnose. Prüfe, was ein Verfahren wirklich erfasst und welche Schlussfolgerung zusätzlich behauptet wird.",
+            "en": "Neurophysiological methods measure signals rather than finished thoughts. Disorders and healthy processes can produce patterns. Measurement is not diagnosis; interpretation needs context and justified limits."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Welche Zusatzinformation würdest du bei der Schlagzeile „Scanner liest Gedanken“ verlangen? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "What additional information would you ask for about the headline “Scanner reads thoughts”? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "zusammenhaenge",
+      "title": {
+        "de": "Was kannst du jetzt erklären?",
+        "en": "What can you explain now?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Zurück zur Einstiegsfrage: „Warum verändert Übung dein Gehirn?“ Die Merktabelle verbindet die vier Erklärungen. Wähle zwei davon und zeige, wie sie dir beim Beantworten helfen.",
+            "en": "Return to the opening question: “Why can practice change the brain?” The memory table connects four explanations. Choose two and show how they help you answer it."
+          }
+        },
+        {
+          "kind": "table",
+          "caption": {
+            "de": "Vier Zusammenhänge zum Merken",
+            "en": "Four connections to remember"
+          },
+          "head": [
+            {
+              "de": "Deine Frage",
+              "en": "Your question"
+            },
+            {
+              "de": "Die wichtige Idee",
+              "en": "The important idea"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "de": "Wie wirken mehrere Eingänge zusammen?",
+                "en": "How do several inputs combine?"
+              },
+              {
+                "de": "Nervenzellen erhalten viele Einflüsse.",
+                "en": "Neurons receive excitatory and inhibitory inputs."
+              }
+            ],
+            [
+              {
+                "de": "Was bedeutet Summation?",
+                "en": "What is summation?"
+              },
+              {
+                "de": "Räumliche Summation verbindet Einflüsse verschiedener Stellen.",
+                "en": "Spatial summation combines inputs from different sites; temporal summation combines closely timed inputs."
+              }
+            ],
+            [
+              {
+                "de": "Was verändert sich beim Lernen?",
+                "en": "What changes during learning?"
+              },
+              {
+                "de": "Neuronale Plastizität bezeichnet Veränderbarkeit des Nervensystems.",
+                "en": "Neural plasticity means the nervous system can change."
+              }
+            ],
+            [
+              {
+                "de": "Kann ein Gehirnbild Gedanken zeigen?",
+                "en": "Can a brain image reveal thoughts?"
+              },
+              {
+                "de": "Neurophysiologische Verfahren messen bestimmte Signale, nicht unmittelbar fertige Gedanken.",
+                "en": "Neurophysiological methods measure signals rather than finished thoughts."
+              }
+            ]
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "🧩",
+          "title": {
+            "de": "Dein nächster Schritt",
+            "en": "Your next step"
+          },
+          "text": {
+            "de": "Beantworte die Einstiegsfrage mit zwei passenden Fachbegriffen. Ergänze ein eigenes Beispiel oder eine Frage, die noch offen ist. Danach kommen die drei Abschlussaufgaben.",
+            "en": "Answer the opening question using two relevant terms. Add your own example or an unresolved question. The three final activities follow next."
+          }
+        },
+        {
+          "kind": "sources",
+          "items": [
+            {
+              "label": {
+                "de": "Hamburg: Biologie, Studienstufe",
+                "en": "Hamburg: biology, upper secondary"
+              },
+              "url": "https://dokumente.hamburg.de/resource/blob/123038/52efc40f9172394cea670444018b89a3/biologie-gyo-2022-data.pdf#page=20"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "kind": "cloze",
+      "title": {
+        "de": "1. Lückentext",
+        "en": "1. Fill in the blanks"
+      },
+      "intro": {
+        "de": "Ergänze die acht Lücken mit passenden Begriffen aus den Erklärungen. Du darfst zurückblättern.",
+        "en": "Complete the eight gaps using terms from the explanations. You may look back."
+      },
+      "text": {
+        "de": "Zur Erinnerung: Erregende und hemmende ___ können das postsynaptische Potenzial gegensinnig verändern. Die ___ betrifft nicht bloß die Anzahl der Kontakte, sondern auch Stärke, Ort und Zeitpunkt. Räumliche ___ verbindet Einflüsse verschiedener Stellen. ___ bezeichnet ein erregendes, IPSP ein hemmendes postsynaptisches Potenzial. Neuronale ___ bezeichnet Veränderbarkeit des Nervensystems. Synaptische Verbindungen können ihre Wirksamkeit verändern; ___ ist nicht nur das Ablegen fertiger Dateien. Neurophysiologische ___ messen bestimmte Signale, nicht unmittelbar fertige Gedanken. Eine auffällige Aufnahme ist ohne Kontext keine ___.",
+        "en": "Remember: Neurons receive excitatory and inhibitory ___. ___ depends on strength, location and timing, not simply the number of contacts. Spatial ___ combines inputs from different sites; temporal summation combines closely timed inputs. ___ and IPSP are graded excitatory and inhibitory potentials, distinct from possible resulting action potentials. Neural ___ means the nervous system can change. Synaptic effectiveness can change, but ___ is not merely storing files. Neurophysiological ___ measure signals rather than finished thoughts. Measurement is not ___; interpretation needs context and justified limits."
+      }
+    },
+    {
+      "kind": "compare",
+      "title": {
+        "de": "2. Erklären und vergleichen",
+        "en": "2. Explain and compare"
+      },
+      "intro": {
+        "de": "Erkläre den Zusammenhang in drei bis fünf Sätzen. Nutze passende Begriffe und begründe deine Antwort.",
+        "en": "Explain the connection in three to five sentences. Use relevant terms and justify your answer."
+      },
+      "text": {
+        "de": "Zwei einzeln zu schwache erregende Einflüsse treffen kurz nacheinander ein. In einem zweiten Modell liegen sie weit auseinander. Erkläre, warum zeitliche Summation zu verschiedenen Ergebnissen führen kann.",
+        "en": "Compare two individually subthreshold excitatory inputs arriving closely together or far apart. Explain how temporal summation can change the outcome."
+      }
+    },
+    {
+      "kind": "reflect",
+      "title": {
+        "de": "3. Deine Idee für den Alltag",
+        "en": "3. Your idea for everyday life"
+      },
+      "intro": {
+        "de": "Entwickle eine eigene Idee und begründe sie. Mehrere Antworten sind möglich; entscheidend ist deine nachvollziehbare Erklärung.",
+        "en": "Develop and justify your own idea. Several answers are possible; what matters is your reasoning."
+      },
+      "text": {
+        "de": "Die Schlagzeile lautet: „Ein Gehirnscanner liest jeden Gedanken direkt.“ Schreibe eine sachliche Alternative und nenne, was ein Messverfahren zeigen müsste, um eine solche Deutung zu stützen.",
+        "en": "The headline says: “A brain scanner reads every thought directly.” Write a factual alternative and state what evidence a measurement would need to support such an interpretation."
+      }
+    }
+  ]
+}

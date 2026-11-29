@@ -1,0 +1,33 @@
+{
+  "pathFile": "03-wege-nach-draussen.json",
+  "title": "Wege nach draußen",
+  "thinkingAfter": [7, 15],
+  "coverage": {
+    "screens": ["Switch verteilt lokal, Router verbindet Netze, Standardgateway als Rolle und nächster Schritt", "Mehrere Funktionen im Heimgerät; Modem, Access Point, Kabel/Funk und erlaubte Beobachtung", "DHCP vergibt zeitweise Adressen und weitere Einstellungen; Konflikte und Reservierungen", "Streaming, Puffer, Kapazität und verantwortliche Routerpflege ohne Leistungs- oder Sicherheitsgarantien"],
+    "cloze": ["Switch", "Router", "Richtung", "Gateway", "DHCP", "vergibt", "geliehen", "Störungen"],
+    "compare": "Funk, lokale Verteilung und Internetanbindung an einem Kombigerät unterscheiden; Fehlerbilder nicht als eindeutigen Beweis behandeln",
+    "reflect": "Bewusst vernetzte Alltagsgeräte und Folgen eines Ausfalls untersuchen"
+  },
+  "turns": [
+    "Du kannst zu Hause drucken, aber eine Webseite lädt nicht. Oder dein Handy verliert WLAN, während der Computer am Kabel weiter funktioniert. Ein Kasten an der Wand kann mehrere Aufgaben übernehmen. Wenn du sie unterscheidest, wirkt ein Fehler nicht mehr wie ein einziges großes Rätsel.",
+    "Ein Switch verteilt Daten innerhalb eines lokalen Netzes. Er lernt, über welche seiner Anschlüsse bestimmte Geräte erreichbar sind, und leitet passende Datenrahmen weiter. Dahinter können auch weitere Netzwerkgeräte hängen. Er ist also nicht einfach eine Liste nur der unmittelbar eingesteckten Computer.",
+    "Ein Router verbindet unterschiedliche Netze. Er entscheidet anhand seiner Informationen, wohin ein Paket als Nächstes weitergeschickt werden soll. Dafür muss er normalerweise nicht jede einzelne Station der gesamten Reise kennen. Die nächste zuständige Station setzt die Weiterleitung fort.",
+    "Das Standardgateway ist eine Rolle, keine zusätzliche geheimnisvolle Geräteart. In deinem einfachen Heimnetz ist es meist die erreichbare Router-Adresse. An sie gibt dein Gerät Daten für Ziele weiter, die es nicht direkt im eigenen Subnetz erreichen soll.",
+    "Stell dir einen Brief vor, den du zur zuständigen Poststelle bringst. Du kennst nicht jede Sortieranlage bis zum Ziel. Das Bild hilft beim nächsten Schritt. Es bedeutet aber nicht, dass im Internet jedes Paket immer denselben festen Weg nehmen muss.",
+    "In einem Heimgerät können Router, Switch und ein WLAN-Zugangspunkt zusammen eingebaut sein. Manchmal gehört auch ein Modem dazu; bei anderen Anschlüssen sind Funktionen auf getrennte Geräte verteilt. Nicht jede Box besitzt automatisch dieselben Teile oder gleich viele Buchsen.",
+    "Beobachte mit Erlaubnis ein solches Gerät: Welche Anschlüsse sind für lokale Geräte da? Wie verbinden sich Handys ohne Kabel? Und welche Verbindung führt zum Anbieter? Ordne erst die sichtbaren Dinge den Aufgaben zu, statt aus dem Gehäuse auf genau eine Funktion zu schließen.",
+    "Der WLAN-Zugangspunkt verbindet Funkgeräte mit dem lokalen Netz. Ein Modem oder ein passendes Anschlussgerät stellt die Verbindung zur Technik des Anbieters her. Ein Switch verteilt lokal, der Router verbindet Netze. Mehrere Aufgaben können also funktionieren, obwohl eine andere gestört ist.",
+    "Darum kann ein lokaler Drucker erreichbar bleiben, während die Internetanbindung ausfällt. Umgekehrt kann ein einzelner Drucker unzugänglich sein, obwohl Webseiten laden. Das ist noch keine eindeutige Diagnose: Auch Gerätezustand, Einstellungen und Zugriffsregeln müssen berücksichtigt werden.",
+    "Woher hat dein Handy überhaupt seine Adresse? Häufig hilft der Dienst DHCP. Die Abkürzung bezeichnet ein Verfahren zur automatischen Konfiguration. Dein Gerät fragt nach passenden Angaben, und ein zuständiger Dienst bietet eine verfügbare Adresse mit weiteren benötigten Einstellungen an.",
+    "Dazu können Subnetzmaske, Gateway und die Adresse eines DNS-Dienstes gehören. Im Heimnetz übernimmt der Router diese Aufgabe oft zusätzlich. In der Schule kann ein anderer Server dafür zuständig sein. Router und Adressvergabe sind also unterscheidbare Funktionen, auch wenn sie zusammen betrieben werden.",
+    "Eine automatisch vergebene Adresse gilt für eine bestimmte Zeit. Du kannst sie dir als geliehen vorstellen. Das Gerät kann die Zuteilung verlängern. Verlässt es das Netz dauerhaft, kann die Adresse später wieder für andere Geräte verfügbar werden.",
+    "Zwei Geräte mit derselben Adresse im selben Netz können sich gegenseitig stören. Antworten sind dann möglicherweise nicht zuverlässig zuzuordnen. Ein korrekt eingerichteter Adressdienst hilft, solche Konflikte zu vermeiden. Falsche manuelle Angaben oder mehrere unpassend konfigurierte Dienste können trotzdem Probleme verursachen.",
+    "Für einen Drucker oder Server kann eine feste Zuordnung sinnvoll sein. Fachleute können dafür beispielsweise eine Reservierung einrichten. Ändere dafür nicht selbst die Schulkonfiguration. Dass eine automatische Einstellung bequem ist, bedeutet nicht, dass jede mögliche Fehlkonfiguration ausgeschlossen wäre.",
+    "Stell dir vor, dein Gerät erhält eine Adresse, aber kein passendes Gateway. Was könnte im lokalen Netz noch funktionieren, und welcher Weg könnte fehlen? Erkläre das mit den Aufgaben von Switch und Router. Du brauchst dafür noch keine unbekannte Zahl zu erraten.",
+    "Beim Streaming kommen laufend neue Daten an. Ein Puffer hält einen kleinen Vorrat bereit und kann kurze Schwankungen ausgleichen. Ist die Verbindung länger zu langsam oder unterbrochen, reicht der Vorrat irgendwann nicht mehr. Dann muss die Wiedergabe warten oder die Qualität verändern.",
+    "Mehrere Geräte teilen sich verfügbare Kapazität. Wie stark sie sich beeinflussen, hängt von ihren tatsächlichen Datenmengen und den Verbindungen ab. Ein Spiel braucht nicht automatisch mehr Daten als ein Video. Auch Antwortzeit, Funkqualität und Auslastung können wichtig sein.",
+    "Für deine Vergleichsaufgabe trennst du deshalb Beobachtung und Vermutung. Beschreibe, ob Funk, Kabel, lokaler Druck oder Webseiten funktionieren. Sage anschließend, welche der Funktionen du als Nächstes prüfen würdest. Nenne bei Bedarf mehr als eine plausible Ursache.",
+    "Die Verwaltungsoberfläche eines Routers ist kein Spielplatz. Sie kann private Gerätedaten und wichtige Einstellungen enthalten. Sieh nur mit ausdrücklicher Erlaubnis hinein und verändere nichts. Updates, Zugangsschutz und Gastnetz gehören in die Hände der zuständigen erwachsenen oder fachkundigen Person.",
+    "Welche Geräte in deinem Alltag sind bewusst vernetzt, welche sind einfach dazugekommen? Überlege an drei unpersönlichen Beispielen, was ohne Verbindung ausfallen würde. Vielleicht vermisst du eine Funktion sofort. Vielleicht fällt dir auf, dass eine andere Verbindung gar nicht dauernd nötig wäre."
+  ]
+}

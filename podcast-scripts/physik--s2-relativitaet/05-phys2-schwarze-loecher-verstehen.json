@@ -1,0 +1,31 @@
+{
+ "pathFile":"05-schwarze-loecher-verstehen.json", "title":"Was wäre an einem Schwarzen Loch wirklich seltsam?",
+ "coverage":{"screens":["Gleiche Masse, andere Nähe","Eine Grenze für zukünftige Nachrichten","Warum leuchtet die Umgebung eines dunklen Objekts?","Mehrere Spuren ergeben ein starkes Bild"],"cloze":["Masse","Ereignishorizont","Schwarzschildradius","Eigenzeit","Akkretionsscheibe","Gezeiten","Singularität","Gravitationswellen"],"compare":"Mitfallende Uhr und fern empfangene Signale beim Horizontübertritt vergleichen und äußere Ringstrahlung einordnen.","reflect":"Ein seriöses Videotitelbild mit Beobachtung und offener Frage ohne Staubsauger- oder Portalbehauptung entwerfen."},
+ "thinkingAfter":[6,13,20],
+ "turns":[
+  "Würde ein Schwarzes Loch anstelle der Sonne sofort alle Planeten verschlucken? Betrachten wir ausschließlich ein Gedankenexperiment.",
+  "Bei gleicher Masse bliebe die gravitative Fernwirkung nahezu dieselbe. Die Erde würde nicht plötzlich hineingesaugt, aber Licht und Wärme der Sonne fehlten.",
+  "Die wirkliche Sonne kann wegen ihrer geringen Masse nicht einfach zu einem stellaren Schwarzen Loch werden. Entscheidend sind Masse und Bewegung für Bahnen.",
+  "Ein einfaches nichtrotierendes Schwarzes Loch besitzt den Schwarzschildradius: zwei mal Gravitationskonstante mal Masse, das gesamte Produkt geteilt durch Lichtgeschwindigkeit zum Quadrat.",
+  "Mehr Masse bedeutet in diesem Modell einen größeren Horizont. Dieser ist keine feste Kugelschale, gegen die man stößt.",
+  "Außerhalb sind geeignete Umlaufbahnen möglich. Warum beschreibt bloße Nähe noch nicht vollständig, ob ein Körper hineinfällt?",
+  "Der Ereignishorizont begrenzt einen Bereich, aus dessen Innerem zukünftige Lichtsignale keine fernen Beobachter mehr erreichen können.",
+  "Licht wird dabei lokal nicht langsamer als die Vakuumlichtgeschwindigkeit. Auch ein stärkerer Raketenmotor hebt die Grenze nicht auf.",
+  "Eine mitfallende Uhr kann den Horizont nach endlicher Eigenzeit überqueren. Bei einem ausreichend großen Loch müssen die Gezeiten dort nicht sofort gewaltig sein.",
+  "Ein ferner Beobachter erhält aus der Annäherung zunehmend verzögerte und zu längeren Wellenlängen verschobene Signale. Das Bild wird schwächer.",
+  "Es bleibt nicht als gut sichtbare Person ewig eingefroren. Vom Übertritt selbst kommt kein späteres Bestätigungssignal nach außen.",
+  "Die Aussagen über mitfallende Uhr und fernen Empfang beantworten verschiedene Fragen. Wie würdest du beide Bildunterschriften formulieren?",
+  "Gas außerhalb des Horizonts kann eine kreisende Akkretionsscheibe bilden. Wechselwirkungen erhitzen es, sodass seine Umgebung stark strahlen kann.",
+  "Dieses Licht kommt nicht aus dem Inneren des Horizonts. Lichtablenkung verändert das Bild zusätzlich; der dunkle Bereich ist keine feste schwarze Oberfläche.",
+  "Gezeiten entstehen durch unterschiedliche Fallbeschleunigungen verschiedener Teile eines Körpers. Sie können ihn längs strecken und quer zusammendrücken.",
+  "Am Horizont können diese Unterschiede bei größeren Schwarzen Löchern kleiner sein als bei kleineren. Das populäre Nudelbild erklärt nicht alle Bedingungen.",
+  "Die klassische Theorie sagt im Inneren eine Singularität voraus, an der ihre Beschreibung an Grenzen gerät. Das ist kein Foto unendlicher Dichte.",
+  "Für Schwarze Löcher sprechen mehrere Befunde: Sterne umkreisen sehr kompakte unsichtbare Massen, und heißes Gas sendet Strahlung aus.",
+  "Das Event Horizon Telescope verbindet Radioteleskope; seine Ringbilder entstehen aus Messdaten und Rekonstruktion, nicht als gewöhnliches Handyfoto.",
+  "LIGO und andere Detektoren messen Gravitationswellen, deren Signalformen zu verschmelzenden kompakten Objekten passen. Warum stärken verschiedene Spuren zusammen die Erklärung?",
+  "Hawking-Strahlung ist eine theoretische Vorhersage und wurde bei astrophysikalischen Schwarzen Löchern bislang nicht direkt nachgewiesen.",
+  "Vergleiche für die Aufgabe die mitfallende Uhr und fern empfangene Signale. Erkläre auch, warum ein heller Ring von außen stammen kann.",
+  "Im Lückentext helfen Masse, Ereignishorizont, Schwarzschildradius, Eigenzeit, Akkretionsscheibe, Gezeiten, Singularität und Gravitationswellen.",
+  "Entwirf ein seriöses Videotitelbild mit einer Beobachtung und einer offenen Frage, ohne Staubsauger oder bewiesenes Portal zu behaupten."
+ ]
+}

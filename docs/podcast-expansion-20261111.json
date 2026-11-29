@@ -1,0 +1,40 @@
+{
+  "date": "2026-11-11",
+  "request": "Alle 293 noch fehlenden Lernpfade auf Deutsch vertonen; neue Aufnahmen Best-of-8.",
+  "publishedAtStart": 20,
+  "publishedAtCheckpoint": 26,
+  "missingAtCheckpoint": 287,
+  "scriptsReadyAtCheckpoint": 16,
+  "scriptsStillMissingAtCheckpoint": 271,
+  "newPublishedBasics": ["Was ist ein Computer?", "Von Bits und Bytes", "Wie eine E-Mail funktioniert", "Exponentielles Wachstum"],
+  "newPublishedScratch": ["Der dümmste Mitarbeiter der Welt", "Kisten mit Namen"],
+  "authored": [
+    {"scope":"informatik--m1-blockbasierte-programmierung","scripts":6,"speechTurns":132,"words":5097},
+    {"scope":"informatik--m2-rechnernetze","scripts":7,"speechTurns":152,"words":6003,"purpose":"Alle sieben Rechnernetz-Pfade, einschließlich der aktuellen IDLE-/IPv4-Anleitung."}
+  ],
+  "queue": {
+    "runner":"scripts/run-podcast-backlog.py",
+    "privateProgress":"/mnt/md3/spirit/bude-podcast-production/rollout-de-20261111/progress.json",
+    "durationHours":168,
+    "maxQueuedOrRunningBatches":2,
+    "maxLocalReviewWorkers":1,
+    "behavior":"Geschriebene Skripte aus der vollständigen Registry entdecken, validieren, begrenzt beauftragen, fertiggestellte Dateien herunterladen und unabhängig transkribieren. Nie automatisch veröffentlichen.",
+    "recovery":"Private Receipts, ursprüngliche Sitzung und Idempotenzschlüssel erhalten. Netzwerkprobleme und HTTP429 später erneut prüfen. Gleiche Aufnahme nicht doppelt beauftragen. Lokale ASR höchstens dreimal versuchen; ungelöste Fälle sichtbar zurückhalten.",
+    "scope":"Die Queue erstellt keine fehlenden Skripte. needs-script ist eine offene Schreibaufgabe, kein laufender GPU-Job. Bei Statusfragen immer den aktuellen privaten Fortschritt und den Live-Katalog prüfen."
+  },
+  "scriptClarifications": [
+    "Scratch: lokales Speichern ohne Konto, Syntaxfehler gegenüber Logikfehlern, kein Semikolon-Erfordernis für Python.",
+    "Variablen: Flaggenstart mit setze0 und ändere1 endet jedes Mal bei1; Scratch verbinde statt Plus für Text; Überschreiben ist keine Garantie physischer Datenlöschung.",
+    "Schleifen: erreichbare Bedingung statt zwingend interne Änderung, äußere Drehwinkel, Vieleck nur Kreisannäherung, keine Garantie bestimmter Sternmuster.",
+    "KI: keine absoluten Behauptungen über niemals automatisierbare Tätigkeiten; Daten, Zielvorgaben, Fehlerfolgen und menschliche Verantwortung unterscheiden.",
+    "Webserver: H-Laufwerk/Server-Ordner, einzeilige IDLE-Shell, lokaleIPv4 als Hauptweg, localhost als Alternative. Kein verpflichtender Partner-Test. Sicherheitsregeln nicht umgehen.",
+    "Pakete: TCP/Übertragungsverfahren von IP trennen; Paketaufteilung allein verschlüsselt nichts; Ausweichwege müssen existieren.",
+    "Adressen: Subnetzmaske bestimmt die Grenze, nicht immer erste3Zahlen. macOS nicht mit ip addr anleiten. Fehlender Ping beweist keinen Ausfall. Gemeinsame IP ist keine Anonymitätsgarantie.",
+    "Netzgeräte: Switch kann weitere Geräte hinter Anschlüssen erreichen; Modem/Router/Switch/WLAN sind Aufgaben, nicht stets vier Teile in jeder Box. DHCP kann separat laufen.",
+    "DNS: Auskunft statt Webinhalt, Caching nicht alleiniger Grund schnellerer Seiten. HTTPS garantiert keinen ehrlichen Betreiber; registrierte Domain ist nicht immer exakt letzte2Namensbestandteile.",
+    "Simulation: nur erlaubte Filius-Installation, Fehler nur im Modell. Keine Null-Latenz-, Bandbreiten- oder Mobilfunk-Verfügbarkeitsgarantien."
+  ],
+  "quality":"Jede Folge gegen Lernseiten und alle drei Aufgaben abgleichen; kurze Beiträge und Denkpausen. Zahlen, Einheiten und Verneinungen prüfen. Nur nachgewiesene Zusätze hinter vollständigem Text entfernen; unsichere Aussagen neu aufnehmen oder zurückhalten. Text-/ASR-Prüfung ist keine menschliche Hörprüfung.",
+  "publication":"Beide Repos pflegen, öffentliche MP3/TXT außerhalbGit. Metadaten erst nach Freigabe und echte Browserprüfung beider Domains. Keine Schülerdaten oder API-/Job-Tokens in Skripten, Repo oder Player.",
+  "remainingWork":"Restliche Fächer und Module bleiben in docs/podcast-rollout-de.json erfasst. Nicht als vollständig produziert oder ohne weitere Schreibarbeit automatisch abgeschlossen melden."
+}

@@ -1,0 +1,14 @@
+{
+  "key": "04-lebensraeume",
+  "title": {
+    "de": "Leben vor deiner Schultür",
+    "en": "Life outside your door"
+  },
+  "description": {
+    "de": "Insekten, Nahrungsnetze und überraschende Verbindungen auf dem Schulhof.",
+    "en": "Insects, food webs and surprising connections in the school grounds."
+  },
+  "icon": "🐝",
+  "accent": "teal",
+  "level": "sek1"
+}

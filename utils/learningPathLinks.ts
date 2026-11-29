@@ -26,3 +26,12 @@ export function learningPathQuery(target: LearningPathTarget): string {
   }
   return `?lernpfad=${parts.join("/")}`;
 }
+
+/** Keep the current chat/room, without sharing other query parameters or hashes. */
+export function learningPathShareUrl(
+  target: LearningPathTarget,
+  currentPage: string,
+): string {
+  const page = new URL(currentPage);
+  return `${page.origin}${page.pathname}${learningPathQuery(target)}`;
+}

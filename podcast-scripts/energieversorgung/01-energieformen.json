@@ -1,0 +1,37 @@
+{
+  "pathFile": "01-energieformen-im-alltag.json",
+  "title": "Wo steckt überall Energie?",
+  "thinkingAfter": [10, 20],
+  "coverage": {
+    "screens": ["Alle elf Einträge der Merktabelle, überlappende Einteilungen und Energiequelle unterscheiden", "Bewegungsenergie, Lageenergie, System Ball und Erde sowie Joule", "Spannenergie und chemische Speicherung in Feder, Nahrung und Akku", "Elektrische und innere Energie, Temperatur, Wärmemenge und Wasserkocher", "Strahlungsenergie, magnetische Energie, Kernenergie sowie Dreh- und Schallenergie"],
+    "cloze": ["Bewegungsenergie", "Lageenergie", "Spannenergie", "chemische Energie", "Wasserkocher", "innere Energie", "Strahlungsenergie", "Kernenergie", "Energiequelle", "Joule"],
+    "compare": "Feder und Akku können Energie speichern, aber als elastische beziehungsweise chemische Energie",
+    "reflect": "Drei Bildkarten mit eigenen Beispielen und erkennbaren Merkmalen der Energieformen begründen"
+  },
+  "turns": [
+    "Dein Fahrrad rollt, ein Akku lädt, die Sonne wärmt dein Gesicht. Was verbindet diese ganz unterschiedlichen Dinge? Überall spielt Energie eine Rolle. Mit Energie kannst du erklären, wodurch Bewegung, Erwärmung oder andere Veränderungen möglich werden.",
+    "Energie ist aber kein unsichtbarer Stoff, den du irgendwo ausschüttest. Wir beschreiben damit eine messbare physikalische Größe. Ihre Einheit heißt Joule. Im Lernpfad findest du eine Tabelle, die dir beim Wiedererkennen verschiedener Energieformen hilft.",
+    "Ein rollender Ball besitzt Bewegungsenergie, auch kinetische Energie genannt. Bei gleicher Masse hat der schnellere Ball mehr davon. Auch ein drehendes Rad besitzt Bewegungsenergie: Für diesen besonderen Fall sagen wir Drehenergie.",
+    "Ein Ball auf einem hohen Regal kann beim Herunterfallen etwas bewirken. Dazu passt Lageenergie, genauer potenzielle Energie im Schwerefeld. Sie gehört zum Zusammenspiel von Ball und Erde. Wir vergleichen seine Höhe hier mit dem Boden.",
+    "Nicht nur die Höhe zählt. Bei gleicher Höhe kann ein schwererer Gegenstand mehr Lageenergie besitzen. Der Ball muss dafür gerade nicht rollen. Ein ruhender Gegenstand kann also trotzdem Energie gespeichert haben.",
+    "Eine verformte Feder speichert Spannenergie. Du kennst das vom aufgezogenen Spielzeug. Wird die Feder losgelassen, kann sie Bewegung auslösen. Spannenergie ist elastische potenzielle Energie; auch sie gehört zur großen Familie der gespeicherten Energie.",
+    "Ein geladener Akku speichert dagegen überwiegend chemische Energie. Die steckt auch in Nahrung, Holz und Brennstoffen. Chemische Reaktionen können daraus andere Energieformen verfügbar machen. Im Akku wartet nicht einfach ein fertiger Vorrat fließenden Stroms.",
+    "Feder und Akku haben etwas gemeinsam: Beide können später eine Veränderung ermöglichen. Ihre Speicherung funktioniert aber verschieden. Eine Feder wird verformt; beim Laden eines Akkus werden chemische Vorgänge angetrieben. Die Gemeinsamkeit ersetzt nicht diesen Unterschied.",
+    "Beim Wasserkocher wird elektrische Energie in innere Energie des Wassers und anderer Teile umgewandelt. Elektrische Energie hängt mit Ladungen und elektrischen Feldern zusammen. Sie ist nicht einfach die schnelle Bewegung einzelner Elektronen durch das Kabel.",
+    "Stell dir eine Tasse warmes Wasser und einen großen Topf mit derselben Temperatur vor. Bedeutet gleiche Temperatur automatisch dieselbe innere Energie? Überlege, welche Rolle die Menge des Wassers spielen könnte.",
+    "Die Temperatur allein reicht nicht. Bei gleicher Temperatur und gleichem Stoff enthält der große Topf mehr Wasserteilchen. Ihre ungeordnete Bewegung trägt zur inneren Energie bei. Im Alltag nennen wir diesen Zusammenhang oft thermische Energie.",
+    "Wärme ist dabei nicht ein weiterer Stoff im Wasser. In der Physik bezeichnet Wärme eine Energieübertragung wegen eines Temperaturunterschieds. Vom heißen Tee wird Energie auf die kühlere Umgebung übertragen. Temperatur, Energie und Wärme meinen also nicht dasselbe.",
+    "Sonnenlicht bringt Strahlungsenergie zur Erde. Dazu zählt sichtbares Licht, aber auch unsichtbare Strahlung wie Infrarot. Ein beleuchteter dunkler Stein kann sich dadurch erwärmen. Die Sonne ist die Energiequelle; Strahlungsenergie beschreibt hier die Energieform.",
+    "Sonnenenergie bezeichnet somit meistens die Herkunft. Es ist keine zusätzliche Grundform neben Strahlungsenergie. Auch bei Wind lohnt die Frage: Woher kommt die Energie, und in welcher Form begegnet sie mir gerade? Quelle und Form sind zwei unterschiedliche Fragen.",
+    "In einem Magnetfeld kann ebenfalls Energie gespeichert sein, etwa beim Aufbau des Feldes einer stromdurchflossenen Spule. Dafür steht magnetische Energie. Eine Spule besteht aus aufgewickeltem Draht. Elektrische und magnetische Vorgänge hängen häufig zusammen.",
+    "Kernenergie hängt mit Veränderungen von Atomkernen zusammen. In der Sonne verschmelzen leichte Kerne; das heißt Kernfusion. In einem Kernkraftwerk werden schwere Kerne gespalten. Das heißt Kernspaltung. Beides ist etwas anderes als gewöhnliches Verbrennen.",
+    "Bei chemischen Reaktionen werden Atome neu miteinander verbunden. Bei Kernreaktionen verändern sich dagegen Atomkerne. Du musst die Einzelheiten noch nicht berechnen. Wichtig ist erst einmal, diese zwei Ebenen nicht miteinander zu verwechseln.",
+    "Schallenergie gehört auch in deine Tabelle. Schall entsteht durch Schwingungen und breitet sich beispielsweise in Luft aus. Er ist ein besonderer Fall mechanischer Energie, keine eigene Wunderquelle. Beim Klatschen wird nur ein Teil deiner Energie zu Schall.",
+    "Damit hast du elf Einträge kennengelernt: Bewegung, Lage, Spannung, chemische, thermische, elektrische, magnetische und Strahlungsenergie; außerdem Kernenergie, Drehenergie und Schallenergie. Die Gruppen überschneiden sich. Drehen ist Bewegung, Schall ist mechanisch, und thermische Energie gehört zur inneren Energie.",
+    "Ein Akku treibt einen kleinen Ventilator an. Sein Rotor dreht sich, das Gerät klingt leise, manche Teile werden wärmer. Welche Energieformen erkennst du? Suche mehrere passende Bezeichnungen, ohne sie doppelt als zusätzliche Energie zu zählen.",
+    "Du kannst chemische Speicherung im Akku, elektrische Übertragung, Bewegung des Rotors, Schall und zunehmende innere Energie unterscheiden. Drehenergie beschreibt dabei die Bewegung des Rotors genauer. Dieselbe Energie darf in einer Bilanz nicht zweimal gezählt werden.",
+    "Schau jetzt auf deine Merktabelle. Suche für drei Formen eigene Beispiele. Ein Bild mit einem kurzen Erkennungssatz genügt: Das verformte Gummiband speichert Spannenergie. Entscheidend ist dein begründetes Merkmal, nicht nur ein schönes Foto.",
+    "Vergleiche anschließend Feder und Akku in eigenen Worten. Beide können Energie speichern; die eine durch Verformung, der andere chemisch. Erkläre auch, was beim Nutzen daraus werden kann. So verbindest du die Namen mit einer wirklichen Beobachtung.",
+    "Du musst Energie nicht sehen können, um über sie nachzudenken. Achte darauf, was sich bewegen, verformen oder erwärmen kann. Mit dieser Frage werden Fahrrad, Wasserkocher und Sonnenstrahl zu Spuren derselben großen Idee: Energie macht Veränderungen beschreibbar."
+  ]
+}

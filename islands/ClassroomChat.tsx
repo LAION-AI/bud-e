@@ -2,6 +2,12 @@ import { useEffect, useRef, useState } from "preact/hooks";
 import ChatAgreement, { hasAgreed } from "./ChatAgreement.tsx";
 import ClassroomRecorder from "./ClassroomRecorder.tsx";
 import ClassroomCodeContent from "../components/ClassroomCodeContent.tsx";
+import SpeechPlayerControls from "../components/SpeechPlayerControls.tsx";
+import { classroomSpeechJob, useSpeechPlayback } from "../utils/speechPlayback.ts";
+import { speechBlocks } from "../utils/speechQueue.ts";
+import SpeechNotesToggle from "../components/SpeechNotesToggle.tsx";
+import { spokenText } from "../utils/speechNotes.ts";
+import { useSpeechNotesPreference } from "../utils/speechNotesPreference.ts";
 import ImageUploadButton, {
   type ImageWithMetadata,
 } from "../components/ImageUploadButton.tsx";
@@ -15,6 +21,7 @@ import {
   parseLearningPathTarget,
 } from "../utils/learningPathLinks.ts";
 import NotebookModal from "../components/NotebookModal.tsx";
+import { prepareImagePrompt } from "../utils/imagePrompt.ts";
 import ScratchModal from "../components/ScratchModal.tsx";
 import { handleScratchReply, preloadScratch, scratchContext, scratchProjectData, scratchRequest } from "../utils/scratchSession.ts";
 import { inspectScratchReply, isScratchEditRequest, isScratchTurn, scratchRepairMessages } from "../utils/scratchTools.ts";
@@ -106,6 +113,7 @@ export default function ClassroomChat(
     { audio: string; mime: string; lyrics: string } | null
   >(null);
   const [error, setError] = useState("");
+  const speech = useSpeechPlayback(setError);
   const [gradingSources, setGradingSources] = useState<SourceDoc[] | null>(null);
   const [gradingBusy, setGradingBusy] = useState(false);
   function openGrading(refs = gallery.filter((item) => pendingIds.includes(item.id))) {
@@ -115,6 +123,7 @@ export default function ClassroomChat(
     setGradingSources(sources);
   }
   const [showLearning, setShowLearning] = useState(false);
+  const [skipCurlyBraces, setSkipCurlyBraces] = useSpeechNotesPreference();
   const [sharedPath, setSharedPath] = useState<LearningPathTarget | null>(null);
   const [invalidSharedPath, setInvalidSharedPath] = useState(false);
   useEffect(() => {
@@ -223,7 +232,7 @@ export default function ClassroomChat(
     const text = question ||
       "Bitte beschreibe die angehängte Datei oder die Bilder.";
     const content = `${text}${
-      document ? `\n\n${document.text.slice(0, 7_000)}` : ""
+      document ? `\n\n${document.text}` : ""
     }`;
     const message: ClassroomMessage = {
       role: "user",
@@ -259,6 +268,7 @@ export default function ClassroomChat(
             action: "chat",
             slug,
             toolContinuation: step > 0,
+            speechNotes: skipCurlyBraces,
             // Scratch snapshots are ephemeral: never stored or exported with chat history.
             messages: history.slice(-12).map(({ role, content }) => ({
               role,
@@ -484,7 +494,7 @@ export default function ClassroomChat(
       if (!transcript) {
         throw new Error("Es wurde kein gesprochener Text erkannt.");
       }
-      const combined = `${draft.trim()} ${transcript}`.trim().slice(0, 4000);
+      const combined = `${draft.trim()} ${transcript}`.trim();
       if (submit) await sendMessage(combined);
       else setDraft(combined);
     } catch (cause) {
@@ -501,6 +511,12 @@ export default function ClassroomChat(
   async function media(kind: "tts" | "image" | "music", text?: string) {
     if (mediaBusy || !state?.active) return;
     const prompt = (text ?? mediaPrompt).trim();
+    if (kind === "tts") {
+      // A little more text per paid classroom request preserves the room's
+      // fixed per-call budget allowance while the next two parts preload.
+      speech.start(speechBlocks(spokenText(prompt, skipCurlyBraces), 22).map((part) => classroomSpeechJob(slug, part)));
+      return;
+    }
     let refs: ClassroomImage[] = [];
     try {
       if (kind === "image") refs = selectedImages(prompt, pendingIds, gallery);
@@ -511,13 +527,26 @@ export default function ClassroomChat(
     setMediaBusy(kind);
     setError("");
     try {
+      const imageTask = kind === "image" ? await prepareImagePrompt(
+        prompt,
+        messages.filter((m) => !m.internal).map(({ role, content }) => ({ role, content })),
+        async (history) => {
+          const response = await fetch("/api/classroom", {
+            method: "POST", headers: { "Content-Type": "application/json" },
+            body: JSON.stringify({ action: "chat", slug, imagePrompt: true, messages: history }),
+          });
+          const data = await response.json();
+          if (!response.ok || data.truncated) throw new Error(data.error || "Der Bildauftrag wurde nicht vollständig vorbereitet. Bitte erneut versuchen.");
+          return data.reply;
+        },
+      ) : null;
       const response = await fetch("/api/classroom-media", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({
           kind,
           slug,
-          text: prompt,
+          text: imageTask?.prompt ?? prompt,
           ...(refs.length ? { images: refs.map((item) => item.src) } : {}),
         }),
       });
@@ -527,13 +556,7 @@ export default function ClassroomChat(
           result.error || "Diese Funktion ist gerade nicht verfügbar.",
         );
       }
-      if (kind === "tts") {
-        const url = URL.createObjectURL(await response.blob());
-        const audio = new Audio(url);
-        audio.onended = () => URL.revokeObjectURL(url);
-        audio.onerror = () => URL.revokeObjectURL(url);
-        await audio.play();
-      } else if (kind === "image") {
+      if (kind === "image") {
         const result = await response.json();
         const outputs = Array.isArray(result.images) ? result.images : [];
         const added = await addImages(
@@ -547,7 +570,7 @@ export default function ClassroomChat(
             role: "assistant",
             content: `Bild erzeugt: ${
               added.map((item) => item.id).join(", ")
-            }. Du kannst mich später zu diesen Bild-IDs befragen oder sie als Referenz verwenden.`,
+            }. Du kannst mich später zu diesen Bild-IDs befragen oder sie als Referenz verwenden.${imageTask?.prepared ? `\n\nBildauftrag aus unserem Gespräch:\n${imageTask.prompt}` : ""}`,
           }]);
         }
       } else {
@@ -715,6 +738,9 @@ export default function ClassroomChat(
           >
             ⬆ JSON importieren
           </button>
+          {state?.enabled?.tts && (
+            <SpeechNotesToggle enabled={skipCurlyBraces} onToggle={() => setSkipCurlyBraces(!skipCurlyBraces)} />
+          )}
           <input
             ref={importRef}
             type="file"
@@ -843,7 +869,7 @@ export default function ClassroomChat(
                     class="mt-3 block rounded-lg border border-gray-300 bg-white px-3 py-2 text-xs font-semibold text-gray-700 hover:bg-gray-50 disabled:opacity-50"
                     disabled={!!mediaBusy}
                     onClick={() =>
-                      void media("tts", message.content.slice(0, 1500))}
+                      void media("tts", message.content)}
                   >
                     🔊 {mediaBusy === "tts" ? "Erzeuge Sprache …" : "Vorlesen"}
                   </button>
@@ -891,6 +917,7 @@ export default function ClassroomChat(
               <p class="mt-2 whitespace-pre-wrap text-sm">{song.lyrics}</p>
             </div>
           )}
+          <SpeechPlayerControls state={speech.state} toggle={speech.toggle} close={speech.close} />
           {error && (
             <p
               role="alert"
@@ -911,7 +938,6 @@ export default function ClassroomChat(
             <textarea
               id="classroom-question"
               rows={6}
-              maxLength={4000}
               class="h-52 w-full resize-none rounded-lg border border-gray-300 py-4 pl-4 pr-4 text-base font-medium shadow-sm outline-none placeholder-gray-400 focus:border-orange-200 focus:ring-1 focus:ring-orange-300"
               placeholder="Schreib deine Frage … oder nenne eine Bild-ID"
               value={draft}
@@ -1063,7 +1089,6 @@ export default function ClassroomChat(
                   class="min-w-0 flex-1 rounded-xl border border-slate-300 px-3 py-2 text-sm"
                   value={mediaPrompt}
                   onInput={(event) => setMediaPrompt(event.currentTarget.value)}
-                  maxLength={2000}
                   placeholder="Beschreibe ein Bild oder Lied; für Referenzen eine Bild-ID nennen …"
                 />
                 {state.enabled?.image && (
@@ -1151,6 +1176,7 @@ export default function ClassroomChat(
       {showDocs && (
         <DocsModal
           lang="de"
+          classroomSlug={slug}
           onClose={() => setShowDocs(false)}
           revision={docsRevision}
           openId={openDocId}
@@ -1162,6 +1188,7 @@ export default function ClassroomChat(
       {showSlides && (
         <SlidesModal
           lang="de"
+          classroomSlug={slug}
           onClose={() => setShowSlides(false)}
           revision={slidesRevision}
           openId={openDeckId}

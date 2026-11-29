@@ -11,6 +11,13 @@
   "icon": "🎮",
   "accent": "emerald",
   "minutes": 19,
+  "podcast": {
+    "src": "/learning-audio/lernweg-002-bau-dir-ein-spiel-de-qe35c310cfa.mp3",
+    "language": "de",
+    "filename": "bau-dir-ein-spiel.mp3",
+    "transcript": "/learning-audio/lernweg-002-bau-dir-ein-spiel-de-qe35c310cfa.txt",
+    "durationSeconds": 314.328
+  },
   "screens": [
     {
       "key": "fuenf-schritte",

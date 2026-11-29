@@ -1,0 +1,279 @@
+{
+  "key": "b2-e05-wie-wird-aus-kohlenstoffdioxid-pflanzliche-biomasse",
+  "title": {
+    "de": "Wie wird aus Kohlenstoffdioxid pflanzliche Biomasse?",
+    "en": "How does carbon dioxide become plant material?"
+  },
+  "summary": {
+    "de": "Ein Baum wird schwerer, obwohl er nur einen Teil seiner Stoffe aus dem Boden bezieht. Wie wird Kohlenstoff aus der Luft zu Pflanzenmaterial?",
+    "en": "A tree gains mass although only some of its materials come from soil. How does carbon from air become plant material?"
+  },
+  "icon": "🌿",
+  "accent": "emerald",
+  "minutes": 25,
+  "screens": [
+    {
+      "key": "entdecken-1",
+      "title": {
+        "de": "Was wird im Calvin-Zyklus aufgebaut?",
+        "en": "What does the Calvin cycle build?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Ein Baum wird schwerer, obwohl er nur einen Teil seiner Stoffe aus dem Boden bezieht. Wie wird Kohlenstoff aus der Luft zu Pflanzenmaterial? Der Calvin-Zyklus verbindet Kohlenstofffixierung mit weiteren Umwandlungen. ATP und Reduktionsäquivalente aus der Fotoreaktion unterstützen den Aufbau. Das Wort lichtunabhängig bedeutet nicht, dass der gesamte Prozess langfristig ohne geeignete Energieversorgung weiterläuft. Materialquelle und Energiequelle bleiben verschiedene Dinge.",
+            "en": "A tree gains mass although only some of its materials come from soil. How does carbon from air become plant material? The Calvin cycle connects carbon fixation with further reactions using ATP and reducing equivalents. Light-independent does not mean indefinitely independent of an energy supply. Material and energy sources differ."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Was ist die Kohlenstoffquelle, und woher kommt die nutzbare Energie für den Calvin-Zyklus? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "What supplies carbon, and where does usable energy for the Calvin cycle come from? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-2",
+      "title": {
+        "de": "Warum ist das ein Kreislauf?",
+        "en": "Why is it a cycle?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Ein Akzeptor ist hier ein Molekül, das Kohlenstoffdioxid aufnimmt. Diese Aufnahme heißt Fixierung. In weiteren Schritten wird das gebundene Material mit Energie und Elektronen umgebaut: Das heißt Reduktion. Ein Teil dient zum Aufbau organischer Stoffe. Aus dem übrigen Material entsteht der Akzeptor erneut – die Regeneration. Deshalb ist es ein Zyklus: Ohne die Wiederherstellung könnte kein weiteres CO₂ auf diesem Weg aufgenommen werden.",
+            "en": "An acceptor here is a molecule that takes up carbon dioxide. This uptake is fixation. The bound material is then transformed using energy and electrons: reduction. Some supports organic synthesis. The remaining material regenerates the acceptor. This makes a cycle: without regeneration, no further CO₂ could be taken up through this pathway."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Warum muss der Akzeptor im Zyklus wiederhergestellt werden? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "Why must the carbon acceptor be regenerated within the cycle? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-3",
+      "title": {
+        "de": "Wie lässt sich ein Stoffweg nachweisen?",
+        "en": "How can a material pathway be traced?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Die Tracer-Methode verwendet unterscheidbare Markierungen, um einen Stoffweg zu verfolgen. Sie beantwortet, wo markierte Atome später auftauchen. Eine Markierung ist kein eigener neuer Stoffwechselweg. Solche Untersuchungen werden fachlich kontrolliert durchgeführt; dies ist kein Auftrag zum Umgang mit radioaktiven Materialien.",
+            "en": "The tracer method follows distinguishable markers through a pathway. It reveals where labelled atoms appear, not a separate metabolic route. Such research is controlled, not a home experiment."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Was kann eine Markierung über den Weg von Atomen zeigen – und was nicht automatisch? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "What can a tracer reveal about the path of atoms, and what does it not automatically show? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-4",
+      "title": {
+        "de": "Sind C4-Pflanzen immer überlegen?",
+        "en": "Are C4 plants always superior?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "C4-Pflanzen konzentrieren Kohlenstoffdioxid durch zusätzliche Schritte und räumliche Organisation. Das kann unter bestimmten Bedingungen Vorteile haben, benötigt aber zusätzlichen Aufwand. Anpassung bedeutet hier keinen universellen Sieg. Vergleiche Temperatur, Wasserangebot und weitere Bedingungen, bevor du eine Ertragsbehauptung beurteilst.",
+            "en": "C4 plants concentrate carbon dioxide through extra reactions and spatial organisation. Advantages depend on conditions and involve additional costs. Assess temperature and water conditions before assuming universal superiority."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Warum ist „C4-Pflanzen wachsen immer besser“ eine zu pauschale Aussage? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "Why is “C4 plants always grow better” too broad a claim? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "zusammenhaenge",
+      "title": {
+        "de": "Was kannst du jetzt erklären?",
+        "en": "What can you explain now?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Zurück zur Einstiegsfrage: „Wie wird aus Kohlenstoffdioxid pflanzliche Biomasse?“ Die Merktabelle verbindet die vier Erklärungen. Wähle zwei davon und zeige, wie sie dir beim Beantworten helfen.",
+            "en": "Return to the opening question: “How does carbon dioxide become plant material?” The memory table connects four explanations. Choose two and show how they help you answer it."
+          }
+        },
+        {
+          "kind": "table",
+          "caption": {
+            "de": "Vier Zusammenhänge zum Merken",
+            "en": "Four connections to remember"
+          },
+          "head": [
+            {
+              "de": "Deine Frage",
+              "en": "Your question"
+            },
+            {
+              "de": "Die wichtige Idee",
+              "en": "The important idea"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "de": "Was wird im Calvin-Zyklus aufgebaut?",
+                "en": "What does the Calvin cycle build?"
+              },
+              {
+                "de": "Der Calvin-Zyklus verbindet Kohlenstofffixierung mit weiteren Umwandlungen.",
+                "en": "The Calvin cycle connects carbon fixation with further reactions using ATP and reducing equivalents."
+              }
+            ],
+            [
+              {
+                "de": "Warum ist das ein Kreislauf?",
+                "en": "Why is it a cycle?"
+              },
+              {
+                "de": "Fixierung bindet CO₂, Reduktion baut um, Regeneration stellt den Akzeptor wieder her.",
+                "en": "Fixation binds CO₂, reduction transforms the material, and regeneration restores the acceptor."
+              }
+            ],
+            [
+              {
+                "de": "Wie lässt sich ein Stoffweg nachweisen?",
+                "en": "How can a material pathway be traced?"
+              },
+              {
+                "de": "Die Tracer-Methode verwendet unterscheidbare Markierungen, um einen Stoffweg zu verfolgen.",
+                "en": "The tracer method follows distinguishable markers through a pathway."
+              }
+            ],
+            [
+              {
+                "de": "Sind C4-Pflanzen immer überlegen?",
+                "en": "Are C4 plants always superior?"
+              },
+              {
+                "de": "C4-Pflanzen konzentrieren Kohlenstoffdioxid durch zusätzliche Schritte und räumliche Organisation.",
+                "en": "C4 plants concentrate carbon dioxide through extra reactions and spatial organisation."
+              }
+            ]
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "🧩",
+          "title": {
+            "de": "Dein nächster Schritt",
+            "en": "Your next step"
+          },
+          "text": {
+            "de": "Beantworte die Einstiegsfrage mit zwei passenden Fachbegriffen. Ergänze ein eigenes Beispiel oder eine Frage, die noch offen ist. Danach kommen die drei Abschlussaufgaben.",
+            "en": "Answer the opening question using two relevant terms. Add your own example or an unresolved question. The three final activities follow next."
+          }
+        },
+        {
+          "kind": "sources",
+          "items": [
+            {
+              "label": {
+                "de": "Hamburg: Biologie, Studienstufe",
+                "en": "Hamburg: biology, upper secondary"
+              },
+              "url": "https://dokumente.hamburg.de/resource/blob/123038/52efc40f9172394cea670444018b89a3/biologie-gyo-2022-data.pdf#page=20"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "kind": "cloze",
+      "title": {
+        "de": "1. Lückentext",
+        "en": "1. Fill in the blanks"
+      },
+      "intro": {
+        "de": "Ergänze die acht Lücken mit passenden Begriffen aus den Erklärungen. Du darfst zurückblättern.",
+        "en": "Complete the eight gaps using terms from the explanations. You may look back."
+      },
+      "text": {
+        "de": "Zur Erinnerung: Der ___ verbindet ___ mit weiteren Umwandlungen. Auf Fixierung folgen ___ und ___ des Akzeptors. Die ___ verwendet unterscheidbare Markierungen, um einen Stoffweg zu verfolgen. Sie beantwortet, wo markierte ___ später auftauchen. ___ konzentrieren Kohlenstoffdioxid durch zusätzliche Schritte und räumliche Organisation. ___ bedeutet hier keinen universellen Sieg.",
+        "en": "Remember: The ___ connects ___ with further reactions using ATP and reducing equivalents. Fixation is followed by ___ and ___ of the acceptor. The ___ follows distinguishable markers through a pathway. It reveals where labelled ___ appear, not a separate metabolic route. ___ concentrate carbon dioxide through extra reactions and spatial organisation. ___ depend on conditions and involve additional costs."
+      }
+    },
+    {
+      "kind": "compare",
+      "title": {
+        "de": "2. Erklären und vergleichen",
+        "en": "2. Explain and compare"
+      },
+      "intro": {
+        "de": "Erkläre den Zusammenhang in drei bis fünf Sätzen. Nutze passende Begriffe und begründe deine Antwort.",
+        "en": "Explain the connection in three to five sentences. Use relevant terms and justify your answer."
+      },
+      "text": {
+        "de": "Erkläre, warum Primär- und Sekundärreaktionen zusammengehören.",
+        "en": "Explain how the light reaction and Calvin cycle depend on one another."
+      }
+    },
+    {
+      "kind": "reflect",
+      "title": {
+        "de": "3. Deine Idee für den Alltag",
+        "en": "3. Your idea for everyday life"
+      },
+      "intro": {
+        "de": "Entwickle eine eigene Idee und begründe sie. Mehrere Antworten sind möglich; entscheidend ist deine nachvollziehbare Erklärung.",
+        "en": "Develop and justify your own idea. Several answers are possible; what matters is your reasoning."
+      },
+      "text": {
+        "de": "Ein Anbieter verspricht: „C4-Pflanzen liefern an jedem Ort immer mehr Ertrag als C3-Pflanzen.“ Prüfe die Aussage anhand von CO₂-Konzentrierung, zusätzlichem Aufwand und Umweltbedingungen.",
+        "en": "A seller promises: “C4 plants always yield more than C3 plants everywhere.” Assess the claim using CO₂ concentration, additional costs and environmental conditions."
+      }
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "pathFile": "01-b1-i-01.json",
+  "title": "Warum ist nicht jeder Schnupfen derselbe Gegner?",
+  "thinkingAfter": [
+    6,
+    13,
+    19
+  ],
+  "coverage": {
+    "screens": [
+      "Sind unsichtbare Erreger alle gleich?",
+      "Wie verläuft eine Infektionskette?",
+      "Welche Schutzmaßnahme passt?",
+      "Warum hilft nicht jedes Medikament?",
+      "Was kannst du jetzt erklären?"
+    ],
+    "cloze": [
+      "Bakterien",
+      "Viren",
+      "Übertragung",
+      "Inkubationszeit",
+      "Hygiene",
+      "Lüften",
+      "Antibiotikum",
+      "Behandlung"
+    ],
+    "compare": "Eine Schutzmaßnahme einem passenden Übertragungsweg zuordnen und die Grenzen erläutern.",
+    "reflect": "Eine falsche Behauptung über Antibiotika und Viren sachlich berichtigen und eine seriöse Stelle für individuelle Fragen nennen."
+  },
+  "turns": [
+    "Zwei Menschen haben ähnliche Beschwerden. Bedeutet das, dass immer derselbe Erreger und derselbe Übertragungsweg dahinterstecken?",
+    "Nein. Bakterien sind Zellen mit eigenem Stoffwechsel. Viren sind keine Zellen und brauchen Wirtszellen, um sich zu vermehren.",
+    "Unter passenden Bedingungen können Bakterien sich durch Zellteilung vermehren. Viren besitzen keinen eigenen vollständigen Stoffwechsel.",
+    "Nicht jedes Bakterium macht krank. Unsichtbar bedeutet weder automatisch gefährlich noch automatisch harmlos.",
+    "Eine Infektion hängt unter anderem vom Erreger, seinem Übertragungsweg und der Abwehr ab. Größe allein erklärt diese Unterschiede nicht.",
+    "Was unterscheidet ein Bakterium von einem Virus außer seiner Größe? Nenne einen Unterschied beim Aufbau oder bei der Vermehrung.",
+    "Übertragung bringt Erreger zu einem möglichen neuen Wirt. Kontakt mit einem Erreger ist aber nicht dasselbe wie eine sichtbare Erkrankung.",
+    "Ob und wie sich Erreger vermehren und wie die Abwehr reagiert, beeinflusst den Verlauf.",
+    "Die Inkubationszeit reicht von der Infektion bis zu ersten Krankheitszeichen. Nach demselben Kontakt müssen nicht bei allen Menschen dieselben Beschwerden entstehen.",
+    "Warum kannst du aus ähnlichen Beschwerden nicht sicher auf einen einzigen Erreger oder eine bestimmte Ansteckungsstelle schließen?",
+    "Hygiene soll bestimmte Übertragungswege unterbrechen. Händewaschen und Lüften setzen an unterschiedlichen Wegen an.",
+    "Maßnahmen müssen zur jeweiligen Situation passen; sie sind nicht einfach austauschbare Etiketten. Welche Übertragungswege könntest du jeweils betrachten?",
+    "Die Erkrankung einer Person beweist nicht, wo die Ansteckung geschah. Vorschnelle Schuldzuweisungen helfen beim Verstehen nicht.",
+    "Ein Antibiotikum wirkt gegen bestimmte bakterielle Vorgänge. Es ist kein Mittel gegen Viren selbst und nicht gegen beliebige Erreger wirksam.",
+    "Auch bei Bakterien passen nur bestimmte Mittel in geeigneten Fällen. Medizinische Fachleute wählen die Behandlung.",
+    "Hier geht es um Wirkprinzipien, nicht um eigene Diagnosen oder Entscheidungen über Medikamente. Du musst keine persönlichen Gesundheitsdaten nennen.",
+    "Für den Lückentext helfen Bakterien, Viren, Übertragung, Inkubationszeit, Hygiene, Lüften, Antibiotikum und Behandlung.",
+    "Ordne eine Schutzmaßnahme einem Übertragungsweg zu. Erkläre anschließend, warum eine zweite Maßnahme einen anderen Angriffspunkt haben kann.",
+    "Eine erfundene Nachricht behauptet, Antibiotika beseitigten jede Infektion, auch Viren. Formuliere eine kurze sachliche Richtigstellung.",
+    "Nenne außerdem für individuelle Gesundheitsfragen eine seriöse Stelle, zum Beispiel medizinisches Fachpersonal. Welche offene Frage zum Wirkprinzip bleibt noch?"
+  ]
+}

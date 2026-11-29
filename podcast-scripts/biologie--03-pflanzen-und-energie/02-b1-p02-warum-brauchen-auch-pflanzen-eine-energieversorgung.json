@@ -1,0 +1,52 @@
+{
+  "pathFile": "02-b1-p-02.json",
+  "title": "Warum brauchen auch Pflanzen eine Energieversorgung?",
+  "thinkingAfter": [
+    6,
+    13,
+    19
+  ],
+  "coverage": {
+    "screens": [
+      "Was macht eine Pflanze in der Nacht?",
+      "Wie unterscheiden sich die Stoffwege?",
+      "Warum braucht dieselbe Zelle verschiedene Strukturen?",
+      "Kreisen Energie und Stoffe gleich?",
+      "Was kannst du jetzt erklären?"
+    ],
+    "cloze": [
+      "Zellatmung",
+      "Sauerstoff",
+      "Licht",
+      "Fotosynthese",
+      "Chloroplasten",
+      "Mitochondrien",
+      "Kreislauf",
+      "Wärme"
+    ],
+    "compare": "Die Aussage Pflanzen atmen nicht anhand von Zellatmung und Stoffwegen begründet widerlegen.",
+    "reflect": "Einen sachlich stimmigen Tagesablauf einer Blattzelle als Comic skizzieren."
+  },
+  "turns": [
+    "Was macht eine Pflanze nachts? Ist sie ohne Licht einfach ausgeschaltet, bis am Morgen die Fotosynthese wieder möglich ist?",
+    "Nein. Pflanzen betreiben auch Zellatmung. Dabei werden energiereiche Stoffe mit Sauerstoff umgesetzt und nutzbare Energie für Zellvorgänge verfügbar.",
+    "Diese Vorgänge können auch ohne Licht ablaufen. Fotosynthese benötigt dagegen geeignete Lichtbedingungen.",
+    "Welcher der beiden Vorgänge kann nachts weiterlaufen, und welcher braucht passende Lichtbedingungen? Erkläre den Unterschied ohne einen persönlichen Versuch.",
+    "Bei der Fotosynthese entstehen aus Kohlenstoffdioxid und Wasser energiereiche Stoffe und Sauerstoff. Dafür wird Lichtenergie genutzt.",
+    "Bei der Zellatmung werden energiereiche Stoffe mit Sauerstoff abgebaut. Dabei entstehen unter anderem Kohlenstoffdioxid und Wasser.",
+    "Die Wortgleichungen zeigen zusammengehörige Stoffwege. Die wirklichen Prozesse bestehen aber aus vielen Schritten und sind nicht einfach dieselbe Maschine rückwärts.",
+    "Welche Ausgangsstoffe und Produkte der beiden Vorgänge erkennst du wieder? Sortiere sie in einer kleinen Skizze.",
+    "Chloroplasten ermöglichen Fotosynthese. Mitochondrien übernehmen wichtige Schritte der Zellatmung.",
+    "Nicht jede Pflanzenzelle besitzt beide Strukturen in derselben Ausstattung. Eine Wurzelzelle kann Zucker aus anderen Pflanzenteilen erhalten.",
+    "Zusammenarbeit zwischen Organen ergänzt also die Vorgänge innerhalb einzelner Zellen. Warum muss eine Wurzelzelle nicht selbst grün sein?",
+    "Stoffe können in Kreisläufen wiederverwendet werden. Energie fließt dagegen durch das System und wird bei Umwandlungen teilweise als Wärme weniger nutzbar.",
+    "Diese Energieentwertung bedeutet nicht Energievernichtung. Trotzdem brauchen Pflanzen weiterhin eine Energiezufuhr.",
+    "Ein geschlossener Stoffkreislauf ist keine Maschine, die ohne Energiequelle unbegrenzt arbeitet. Warum reichen kreisende Stoffe allein dafür nicht aus?",
+    "Die Behauptung Pflanzen atmen nicht übersieht die Zellatmung. Erkläre mit eigenen Worten, warum sie auch bei Pflanzen wichtig ist.",
+    "Für den Lückentext helfen Zellatmung, Sauerstoff, Licht, Fotosynthese, Chloroplasten, Mitochondrien, Kreislauf und Wärme.",
+    "Stell dir einen Tagesablauf einer Blattzelle als Comic vor. Wie könntest du passende Lichtbedingungen und Zellatmung im Tagesverlauf darstellen?",
+    "Achte darauf, Stoffe und Energie nicht als dasselbe zu zeichnen. Ein Comic ist ein Modell und kann die vielen einzelnen Schritte vereinfachen.",
+    "Beantworte die Einstiegsfrage mit zwei Fachbegriffen und einem Beispiel. Welche Frage zu den Stoffwegen möchtest du noch untersuchen?",
+    "Wir haben gesehen: Auch ohne Licht laufen nicht einfach alle Vorgänge in einer Pflanze still. Zellatmung und Fotosynthese bleiben unterschiedliche Prozesse."
+  ]
+}

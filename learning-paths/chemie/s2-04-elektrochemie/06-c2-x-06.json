@@ -1,0 +1,279 @@
+{
+  "key": "c2-x06-warum-schuetzt-ein-unedleres-metall-manchmal-ein-wertvolleres",
+  "title": {
+    "de": "Warum schützt ein unedleres Metall manchmal ein wertvolleres?",
+    "en": "Why can a less noble metal protect a valuable one?"
+  },
+  "summary": {
+    "de": "An Schiffen werden Metallstücke absichtlich geopfert, damit andere Teile länger halten. Wie kann gezielte Korrosion vor Korrosion schützen?",
+    "en": "Ships use deliberately sacrificed metal pieces to make other parts last longer. How can controlled corrosion protect against corrosion?"
+  },
+  "icon": "🔋",
+  "accent": "teal",
+  "minutes": 25,
+  "screens": [
+    {
+      "key": "entdecken-1",
+      "title": {
+        "de": "Was macht feuchte Umgebung bedeutsam?",
+        "en": "Why does moisture matter?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "An Schiffen werden Metallstücke absichtlich geopfert, damit andere Teile länger halten. Wie kann gezielte Korrosion vor Korrosion schützen? Korrosion kann als gekoppelter elektrochemischer Prozess ablaufen. Feuchtigkeit ermöglicht einen Elektrolyten; verschiedene Bereiche übernehmen Teilreaktionen. Sauerstoffkorrosion umfasst Oxidation des Metalls und eine passende Reduktion. Rost ist daher nicht einfach Schmutz, den Wasser auf Eisen ablegt.",
+            "en": "Ships use deliberately sacrificed metal pieces to make other parts last longer. How can controlled corrosion protect against corrosion? Corrosion can be an electrochemical process with moisture supporting an electrolyte. Oxygen corrosion couples metal oxidation and reduction. Rust is not merely dirt deposited by water."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Welche Rolle spielt Feuchtigkeit als Elektrolyt? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "What role does moisture play as an electrolyte? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-2",
+      "title": {
+        "de": "Warum kann Metallkontakt etwas verändern?",
+        "en": "Why can contact between metals matter?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Kontaktkorrosion kann bei geeigneten verbundenen Metallen und Elektrolyt auftreten. Unterschiedliche Reaktionsneigungen beeinflussen, welcher Bereich bevorzugt oxidiert wird. Die Verbindung allein reicht nicht als vollständige Erklärung: Bedingungen und Oberflächen müssen berücksichtigt werden. Eine beschädigte Schicht kann deshalb unerwartete Folgen haben.",
+            "en": "Contact corrosion can occur with connected metals and an electrolyte. Relative tendencies and surface conditions matter. A damaged coating can therefore have unexpected consequences."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Warum kann Kontakt zweier Metalle bei Feuchtigkeit Korrosion verändern? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "Why can contact between metals change corrosion in moisture? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-3",
+      "title": {
+        "de": "Was leistet eine Opferanode?",
+        "en": "What does a sacrificial anode do?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Eine Opferanode wird unter geeigneten Bedingungen bevorzugt oxidiert. So kann der geschützte Bereich kathodisch gehalten werden. Der Schutz braucht passende Anordnung und Wartung. Eine einfache Zeichnung ist keine Anleitung zum Umbau einer realen Anlage.",
+            "en": "A sacrificial anode preferentially oxidises and helps protect another surface cathodically. Correct design and maintenance matter. A diagram is not an installation guide."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Was wird an einer Opferanode bevorzugt oxidiert? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "What is preferentially oxidised at a sacrificial anode? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-4",
+      "title": {
+        "de": "Wie wählst du ein Schutzkonzept?",
+        "en": "How do you choose protection?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Beschichtung, Materialwahl und kathodischer Schutz haben verschiedene Vor- und Nachteile. Kosten, Lebensdauer und Umweltfolgen gehören zum Vergleich. Eine Hafenanlage bietet einen anschaulichen Fall, aber reale Entscheidungen brauchen Fachplanung. Begründe eine fiktive Auswahl und benenne ihre Grenzen.",
+            "en": "Coatings, materials and cathodic protection have trade-offs in cost, durability and environmental effects. Real harbour systems need expertise; justify a fictional choice and its limits."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Welche Vor- und Nachteile würdest du bei Beschichtung und Opferanode vergleichen? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "Which benefits and drawbacks would you compare for coatings and sacrificial anodes? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "zusammenhaenge",
+      "title": {
+        "de": "Was kannst du jetzt erklären?",
+        "en": "What can you explain now?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Zurück zur Einstiegsfrage: „Warum schützt ein unedleres Metall manchmal ein wertvolleres?“ Die Merktabelle verbindet die vier Erklärungen. Wähle zwei davon und zeige, wie sie dir beim Beantworten helfen.",
+            "en": "Return to the opening question: “Why can a less noble metal protect a valuable one?” The memory table connects four explanations. Choose two and show how they help you answer it."
+          }
+        },
+        {
+          "kind": "table",
+          "caption": {
+            "de": "Vier Zusammenhänge zum Merken",
+            "en": "Four connections to remember"
+          },
+          "head": [
+            {
+              "de": "Deine Frage",
+              "en": "Your question"
+            },
+            {
+              "de": "Die wichtige Idee",
+              "en": "The important idea"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "de": "Was macht feuchte Umgebung bedeutsam?",
+                "en": "Why does moisture matter?"
+              },
+              {
+                "de": "Korrosion kann als gekoppelter elektrochemischer Prozess ablaufen.",
+                "en": "Corrosion can be an electrochemical process with moisture supporting an electrolyte."
+              }
+            ],
+            [
+              {
+                "de": "Warum kann Metallkontakt etwas verändern?",
+                "en": "Why can contact between metals matter?"
+              },
+              {
+                "de": "Kontaktkorrosion kann bei geeigneten verbundenen Metallen und Elektrolyt auftreten.",
+                "en": "Contact corrosion can occur with connected metals and an electrolyte."
+              }
+            ],
+            [
+              {
+                "de": "Was leistet eine Opferanode?",
+                "en": "What does a sacrificial anode do?"
+              },
+              {
+                "de": "Eine Opferanode wird unter geeigneten Bedingungen bevorzugt oxidiert.",
+                "en": "A sacrificial anode preferentially oxidises and helps protect another surface cathodically."
+              }
+            ],
+            [
+              {
+                "de": "Wie wählst du ein Schutzkonzept?",
+                "en": "How do you choose protection?"
+              },
+              {
+                "de": "Beschichtung, Materialwahl und kathodischer Schutz haben verschiedene Vor- und Nachteile.",
+                "en": "Coatings, materials and cathodic protection have trade-offs in cost, durability and environmental effects."
+              }
+            ]
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "🧩",
+          "title": {
+            "de": "Dein nächster Schritt",
+            "en": "Your next step"
+          },
+          "text": {
+            "de": "Beantworte die Einstiegsfrage mit zwei passenden Fachbegriffen. Ergänze ein eigenes Beispiel oder eine Frage, die noch offen ist. Danach kommen die drei Abschlussaufgaben.",
+            "en": "Answer the opening question using two relevant terms. Add your own example or an unresolved question. The three final activities follow next."
+          }
+        },
+        {
+          "kind": "sources",
+          "items": [
+            {
+              "label": {
+                "de": "Hamburg: Chemie, Studienstufe",
+                "en": "Hamburg: chemistry, upper secondary"
+              },
+              "url": "https://dokumente.hamburg.de/resource/blob/123042/e19828c45238e198fc9cfc2a73777685/chemie-gyo-2022-data.pdf#page=22"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "kind": "cloze",
+      "title": {
+        "de": "1. Lückentext",
+        "en": "1. Fill in the blanks"
+      },
+      "intro": {
+        "de": "Ergänze die acht Lücken mit passenden Begriffen aus den Erklärungen. Du darfst zurückblättern.",
+        "en": "Complete the eight gaps using terms from the explanations. You may look back."
+      },
+      "text": {
+        "de": "Zur Erinnerung: ___ kann als gekoppelter elektrochemischer Prozess ablaufen. Feuchtigkeit ermöglicht einen ___; verschiedene Bereiche übernehmen Teilreaktionen. ___ kann bei geeigneten verbundenen Metallen und Elektrolyt auftreten. Die Verbindung allein reicht nicht als vollständige Erklärung: Bedingungen und ___ müssen berücksichtigt werden. Eine ___ wird unter geeigneten Bedingungen bevorzugt oxidiert. Der Schutz braucht passende Anordnung und ___. ___, Materialwahl und kathodischer Schutz haben verschiedene Vor- und Nachteile. ___, Lebensdauer und Umweltfolgen gehören zum Vergleich.",
+        "en": "Remember: ___ can be an electrochemical process with moisture supporting an ___. ___ can occur with connected metals and an electrolyte. Relative tendencies and ___ conditions matter. A ___ preferentially oxidises and helps protect another surface cathodically. Correct design and ___ matter. ___, materials and cathodic protection have trade-offs in ___, durability and environmental effects."
+      }
+    },
+    {
+      "kind": "compare",
+      "title": {
+        "de": "2. Erklären und vergleichen",
+        "en": "2. Explain and compare"
+      },
+      "intro": {
+        "de": "Erkläre den Zusammenhang in drei bis fünf Sätzen. Nutze passende Begriffe und begründe deine Antwort.",
+        "en": "Explain the connection in three to five sentences. Use relevant terms and justify your answer."
+      },
+      "text": {
+        "de": "Vergleiche einen beschädigten Zinküberzug und einen beschädigten Kupferüberzug auf Eisen bei passenden feuchten Bedingungen. Nutze die Idee von edler/unedler und gekoppelten Teilreaktionen; warum ist nicht jeder Überzug gleich schützend?",
+        "en": "Compare damaged zinc and copper coatings on iron under suitable moist conditions. Explain why coatings do not protect equally using relative nobility and coupled reactions."
+      }
+    },
+    {
+      "kind": "reflect",
+      "title": {
+        "de": "3. Deine Idee für den Alltag",
+        "en": "3. Your idea for everyday life"
+      },
+      "intro": {
+        "de": "Entwickle eine eigene Idee und begründe sie. Mehrere Antworten sind möglich; entscheidend ist deine nachvollziehbare Erklärung.",
+        "en": "Develop and justify your own idea. Several answers are possible; what matters is your reasoning."
+      },
+      "text": {
+        "de": "Für eine erfundene Hafenanlage werden Beschichtung und Opferanode vorgeschlagen. Begründe eine bedingte Auswahl und nenne zwei Informationen, die Fachleute vor der Planung brauchen, etwa Materialkontakt und Wartung.",
+        "en": "Coating and a sacrificial anode are proposed for a fictional harbour installation. Make a conditional choice and name two details specialists need before design, such as material contact and maintenance."
+      }
+    }
+  ]
+}

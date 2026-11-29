@@ -58,6 +58,13 @@
   "icon": "🧭",
   "key": "algorithmen-die-nichts-lernen",
   "minutes": 18,
+  "podcast": {
+    "src": "/learning-audio/lernweg-a52fda65-algorithmen-die-nichts-lernen-de-q5a721ac6bb.mp3",
+    "language": "de",
+    "filename": "algorithmen-die-nichts-lernen.mp3",
+    "transcript": "/learning-audio/lernweg-a52fda65-algorithmen-die-nichts-lernen-de-q5a721ac6bb.txt",
+    "durationSeconds": 254.256
+  },
   "screens": [
     {
       "blocks": [

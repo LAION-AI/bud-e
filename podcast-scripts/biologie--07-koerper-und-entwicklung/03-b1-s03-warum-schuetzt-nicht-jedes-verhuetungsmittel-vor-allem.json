@@ -1,0 +1,35 @@
+{
+  "pathFile": "03-b1-s-03.json",
+  "title": "Warum schützt nicht jedes Verhütungsmittel vor allem?",
+  "coverage": {
+    "screens": ["Welche zwei Schutzziele gibt es?", "Wie unterscheiden sich Wirkprinzipien?", "Was bedeutet STI?", "Was gehört zu verantwortlicher Information?", "Was kannst du jetzt erklären?"],
+    "cloze": ["Schwangerschaftsverhütung", "Infektionen", "Beratung", "Barrieren", "Wirkprinzip", "STI", "HIV", "Verantwortung"],
+    "compare": "Erklären, warum eine Maßnahme nicht alle Risiken in gleicher Weise beeinflusst.",
+    "reflect": "Eine neutrale Informationskarte für eine fiktive Beratungsstelle entwerfen."
+  },
+  "thinkingAfter": [6, 13, 20],
+  "turns": [
+    "Ein Schutzschild hilft nicht gegen jede Gefahr. Was könnte das bedeuten, wenn Menschen über Verhütung und Schutz sprechen?",
+    "Zuerst fragen wir: Schutz wovor? Schwangerschaftsverhütung und Schutz vor sexuell übertragbaren Infektionen sind unterschiedliche Ziele.",
+    "Eine Methode kann das eine Ziel unterstützen, ohne das andere in gleicher Weise zu erfüllen. Das Wort sicher allein erklärt noch nicht genug.",
+    "Welche beiden Ziele sollte eine Informationskarte also getrennt benennen, statt sie einfach unter einem einzigen Versprechen zusammenzufassen?",
+    "Individuelle Fragen gehören in qualifizierte Beratung. Hier betrachten wir allgemeine Wirkprinzipien, keine persönliche Methodenempfehlung.",
+    "Bei Schutzmaßnahmen unterscheiden sich Wirkprinzip, Anwendung und Grenzen. Eine verständliche Übersicht sollte auch Unsicherheit und mögliche Fehlerquellen nennen.",
+    "Eine Barriere kann bestimmte Kontakte erschweren. Andere Methoden beeinflussen beispielsweise hormonelle Vorgänge im Körper.",
+    "Ein Kondom wirkt als Barriere, die Pille hormonell. Warum lässt sich daraus nicht derselbe Schutz vor Infektionen ableiten?",
+    "Kondome können bei korrekter Anwendung das Risiko vieler sexuell übertragbarer Infektionen verringern. Ein vollständiger Schutz vor jeder Infektion ist damit nicht garantiert.",
+    "Eine hormonelle Pille schützt nicht vor sexuell übertragbaren Infektionen. Keine dieser Aussagen ersetzt eine persönliche fachkundige Beratung.",
+    "STI ist die Abkürzung für sexuell übertragbare Infektion. Was verrät uns ein Aussehen über eine solche Infektion?",
+    "Nicht zuverlässig genug. Beschwerden können fehlen; aus dem Aussehen eines Menschen lässt sich eine Infektion nicht sicher erkennen oder ausschließen.",
+    "HIV und HPV sind unterschiedliche Viren. Sie können unterschiedliche Folgen haben, und auch Schutzmöglichkeiten unterscheiden sich.",
+    "Ansteckungswege sind biologische Sachverhalte. Sie sind kein Anlass, jemanden zu beschämen oder eine Person vorschnell zu beurteilen.",
+    "Eine Werbung verspricht, eine einzige Maßnahme schütze immer vor allem. Welche konkrete Frage würdest du zuerst stellen?",
+    "Zum Beispiel: Welches Risiko ist gemeint, und welche Bedingungen und Grenzen nennt die Quelle? Ein pauschales Versprechen genügt nicht.",
+    "Verantwortliche Information umfasst Kommunikation, geeigneten Schutz und Zugang zu Beratung. Beratungsstellen und Testangebote können bei Fragen helfen.",
+    "Für unsere Aufgabe reichen öffentliche Informationen und eine fiktive Situation. Niemand muss eigene Erfahrungen oder persönliche Gesundheitsdaten erzählen.",
+    "Für den Lückentext helfen Schwangerschaftsverhütung, Infektionen, Beratung, Barrieren, Wirkprinzip, STI, HIV und Verantwortung.",
+    "Erkläre, warum dieselbe Maßnahme nicht alle Risiken gleich beeinflusst. Trenne dabei das Schutzziel von der Frage nach dem Wirkprinzip.",
+    "Entwirf eine neutrale Informationskarte für eine erfundene Beratungsstelle. Welche Frage und welcher Hinweis auf fachkundige Beratung gehören darauf?",
+    "Beantworte die Einstiegsfrage mit zwei Fachbegriffen. Welche Grenze eines allgemeinen Modells würdest du auf deiner Karte ausdrücklich nennen?"
+  ]
+}

@@ -11,6 +11,13 @@
   "icon": "🌱",
   "accent": "emerald",
   "minutes": 12,
+  "podcast": {
+    "src": "/learning-audio/lernweg-1557c9de-nwt-wirbeltiere-entdecken-de-qdc10a5d799.mp3",
+    "language": "de",
+    "filename": "nwt-wirbeltiere-entdecken.mp3",
+    "transcript": "/learning-audio/lernweg-1557c9de-nwt-wirbeltiere-entdecken-de-qdc10a5d799.txt",
+    "durationSeconds": 207.768
+  },
   "screens": [
     {
       "key": "entdecken-1",

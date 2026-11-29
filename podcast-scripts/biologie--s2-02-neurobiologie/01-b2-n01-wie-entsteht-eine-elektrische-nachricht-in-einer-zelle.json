@@ -1,0 +1,22 @@
+{"pathFile":"01-b2-n-01.json","title":"Wie entsteht eine elektrische Nachricht in einer Zelle?","coverage":{"screens":["Was misst die Elektrode?","Wie entsteht das Ruhepotenzial?","Was verändert sich beim Aktionspotenzial?","Wie wird ein stärkerer Reiz codiert?","Was kannst du jetzt erklären?"],"cloze":["Membranpotenzial","Axon","Ionenverteilung","Ruhepotenzial","Depolarisation","Refraktärzeit","Reiz","Frequenz"],"compare":"Depolarisation eines typischen Axons mit Natriumeinstrom und Konzentrations- und Spannungsunterschieden erklären.","reflect":"Falsche doppelte Aktionspotenzialhöhe durch gleiche Einzelhöhe und veränderte Frequenz ersetzen."},"thinkingAfter":[5,12,18],"turns":[
+"Wie entsteht eine elektrische Nachricht in einer Nervenzelle? Eine Spannungskurve gibt Hinweise, wenn wir sie sorgfältig lesen.",
+"Das Membranpotenzial ist die Spannungsdifferenz zwischen Zellinnerem und Umgebung. Jede Spannungsmessung braucht einen Bezugspunkt zum Vergleichen.",
+"Der Graph zeigt Spannung über Zeit, nicht die Flugbahn eines Elektrons. Dendriten, Zellkörper und häufig ein langes Axon übernehmen unterschiedliche Aufgaben.",
+"Ionen sind elektrisch geladene Teilchen. Bei einem typischen Axon sind außen mehr Natriumionen und innen mehr Kaliumionen vorhanden.",
+"Im Ruhezustand ist die Membran für Kalium leichter durchlässig. Ionenverteilung und elektrische Kräfte wirken bei der Entstehung des Ruhepotenzials zusammen.",
+"Pumpen erhalten die Verteilungen langfristig. Warum heißt Ruhepotenzial also nicht, dass alle Ionen stillstehen?",
+"Wird das Zellinnere weniger negativ, nennen wir das Depolarisation. Erreicht sie die Schwelle, öffnen spannungsabhängige Natriumkanäle.",
+"Natrium strömt aufgrund des elektrochemischen Unterschieds ein. Positive Ladung im Zellinneren verstärkt die Depolarisation eines typischen Axons.",
+"Danach ermöglichen veränderte Kanalzustände und Kaliumausstrom die Repolarisation, also die Rückkehr zu einem negativen Potenzial.",
+"Während der Refraktärzeit ist erneute Auslösung zunächst nicht und anschließend nur erschwert möglich. Ein ausgelöstes Aktionspotenzial folgt dem Alles-oder-nichts-Prinzip.",
+"Betrachten wir fiktive Modelldaten, keine medizinische Messung. Nach null Millisekunden liegt das Potenzial bei minus siebzig Millivolt.",
+"Nach null Komma acht Millisekunden sind es minus fünfundfünfzig, nach eins Komma drei Millisekunden plus dreißig Millivolt.",
+"Nach zwei Millisekunden sind es minus siebzig, nach zwei Komma sechs minus achtzig und nach vier wieder minus siebzig Millivolt.",
+"Welche Abschnitte zeigen die Depolarisation und die Rückkehr? Die Zahlen beschreiben ein Modell und nicht jede Nervenzelle exakt.",
+"Ein stärkerer Reiz erzeugt nicht beliebig höhere einzelne Aktionspotenziale. Häufig ändert sich stattdessen ihre Frequenz, also die Anzahl pro Zeit.",
+"Eine größere Spitze in einem anders skalierten Bild beweist deshalb nicht einfach eine stärkere Empfindung. Achte auf Achsen und Schwelle.",
+"Ein Video verdoppelt bei stärkerem Reiz jede Spitze. Wie könntest du es mit gleicher Einzelhöhe und veränderter Signalhäufigkeit verbessern?",
+"Erkläre außerdem, warum geöffnete Natriumkanäle das Zellinnere weniger negativ machen. Beziehe Konzentration und Spannung in deine Begründung ein.",
+"Kehre zur Eingangsfrage zurück und verwende zwei Fachbegriffe. Ergänze ein Beispiel oder eine offene Frage.",
+"Für den Lückentext helfen Membranpotenzial, Axon, Ionenverteilung, Ruhepotenzial, Depolarisation, Refraktärzeit, Reiz und Frequenz."
+]}

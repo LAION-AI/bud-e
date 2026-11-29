@@ -1,0 +1,286 @@
+{
+  "key": "b1-k03-wie-kommt-sauerstoff-bis-in-deinen-kleinen-zeh",
+  "title": {
+    "de": "Wie kommt Sauerstoff bis in deinen kleinen Zeh?",
+    "en": "How does oxygen reach your little toe?"
+  },
+  "summary": {
+    "de": "Ob du sitzt oder rennst: Dein Herz versorgt auch die entlegensten Zellen über einen gemeinsamen Kreislauf.",
+    "en": "Sitting or sprinting, your heart supplies distant cells through a connected circulation."
+  },
+  "icon": "🫀",
+  "accent": "rose",
+  "minutes": 20,
+  "screens": [
+    {
+      "key": "entdecken-1",
+      "title": {
+        "de": "Warum braucht Blut einen Rückweg?",
+        "en": "Why does blood need a return route?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Ob du sitzt oder rennst: Dein Herz versorgt auch die entlegensten Zellen über einen gemeinsamen Kreislauf. Das Herz treibt Blut durch einen geschlossenen Kreislauf. Blut wird nicht nur einmal zum Fuß geschickt und dort verbraucht. Es kehrt zurück. Diese ständige Bewegung verteilt Stoffe und Wärme. Ein Kreislauf ist also ein zusammenhängender Weg mit Hin- und Rückverbindungen.",
+            "en": "Sitting or sprinting, your heart supplies distant cells through a connected circulation. The heart drives blood around a closed circulation. Blood is not sent once to a foot and used up. It returns, continually distributing substances and heat."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Was würde im Modell fehlen, wenn Blut nur zum Fuß hinflösse, aber nicht zurück? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "What would be missing if blood travelled to the foot but never returned? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-2",
+      "title": {
+        "de": "Warum gibt es zwei Kreislaufabschnitte?",
+        "en": "Why are there two connected circuits?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Im Lungenkreislauf gelangt Blut zur Lunge und nimmt Sauerstoff auf. Im Körperkreislauf versorgt es andere Organe. Rechte und linke Herzhälfte arbeiten dabei zusammen. Sauerstoffarmes und sauerstoffreiches Blut bleiben beim gesunden menschlichen Herzen weitgehend getrennt. Die Kreisläufe sind miteinander verbunden, nicht unabhängige Ringe.",
+            "en": "Pulmonary circulation takes blood to the lungs for oxygen. Systemic circulation supplies other organs. The heart’s two sides cooperate. The circuits connect rather than forming independent rings."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Verbinde Lunge, Herz und Körper in einer Pfeilskizze. Wo wird Sauerstoff aufgenommen? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "Connect lungs, heart and body with arrows. Where does blood take up oxygen? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-3",
+      "title": {
+        "de": "Sind Arterien immer sauerstoffreich?",
+        "en": "Are arteries always oxygen-rich?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Arterien führen vom Herzen weg, Venen führen zum Herzen hin. Die Namen beschreiben die Flussrichtung, nicht den Sauerstoffgehalt. Kapillaren verbinden beide Seiten und ermöglichen Stoffaustausch. Deshalb ist die Lungenarterie trotz ihres Namens mit sauerstoffarmem Blut unterwegs. Blau in einer Zeichnung ist nur eine Farbkonvention.",
+            "en": "Arteries carry blood away from the heart; veins carry it toward the heart. Names describe direction, not oxygen content. Capillaries enable exchange. Blue in diagrams is a convention, not actual blood colour."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Warum ist die Lungenarterie trotz ihres Namens nicht sauerstoffreich? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "Why is the pulmonary artery not oxygen-rich despite being an artery? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-4",
+      "title": {
+        "de": "Was verrät dir dein Puls?",
+        "en": "What can pulse tell you?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Die Herzfrequenz zählt Herzschläge pro Zeit. Belastung, Aufregung und weitere Bedingungen beeinflussen sie. Für einen fairen Vergleich brauchst du ähnliche Messbedingungen und mehrere Beobachtungen. Ein Einzelwert ist keine Diagnose. Der Kreislauf reagiert auf Anforderungen; er ist kein immer gleich schnell laufendes Rohrsystem.",
+            "en": "Heart rate counts beats per time. Exercise, excitement and other conditions affect it. Fair comparisons need similar conditions and repeated observations. A single value is not a diagnosis."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Welche Bedingung müsstest du bei einem fairen Pulsvergleich gleich halten? Begründe. Ein Satz oder eine kleine Skizze reicht.",
+            "en": "Which condition should stay comparable in a fair pulse comparison? Explain. One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "zusammenhaenge",
+      "title": {
+        "de": "Was kannst du jetzt erklären?",
+        "en": "What can you explain now?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Zurück zur Einstiegsfrage: „Wie kommt Sauerstoff bis in deinen kleinen Zeh?“ Die Merktabelle verbindet die vier Erklärungen. Wähle zwei davon und zeige, wie sie dir beim Beantworten helfen.",
+            "en": "Return to the opening question: “How does oxygen reach your little toe?” The memory table connects four explanations. Choose two and show how they help you answer it."
+          }
+        },
+        {
+          "kind": "table",
+          "caption": {
+            "de": "Vier Zusammenhänge zum Merken",
+            "en": "Four connections to remember"
+          },
+          "head": [
+            {
+              "de": "Deine Frage",
+              "en": "Your question"
+            },
+            {
+              "de": "Die wichtige Idee",
+              "en": "The important idea"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "de": "Warum braucht Blut einen Rückweg?",
+                "en": "Why does blood need a return route?"
+              },
+              {
+                "de": "Das Herz treibt Blut durch einen geschlossenen Kreislauf.",
+                "en": "The heart drives blood around a closed circulation."
+              }
+            ],
+            [
+              {
+                "de": "Warum gibt es zwei Kreislaufabschnitte?",
+                "en": "Why are there two connected circuits?"
+              },
+              {
+                "de": "Im Lungenkreislauf gelangt Blut zur Lunge und nimmt Sauerstoff auf.",
+                "en": "Pulmonary circulation takes blood to the lungs for oxygen."
+              }
+            ],
+            [
+              {
+                "de": "Sind Arterien immer sauerstoffreich?",
+                "en": "Are arteries always oxygen-rich?"
+              },
+              {
+                "de": "Arterien führen vom Herzen weg, Venen führen zum Herzen hin.",
+                "en": "Arteries carry blood away from the heart; veins carry it toward the heart."
+              }
+            ],
+            [
+              {
+                "de": "Was verrät dir dein Puls?",
+                "en": "What can pulse tell you?"
+              },
+              {
+                "de": "Die Herzfrequenz zählt Herzschläge pro Zeit.",
+                "en": "Heart rate counts beats per time."
+              }
+            ]
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "🧩",
+          "title": {
+            "de": "Dein nächster Schritt",
+            "en": "Your next step"
+          },
+          "text": {
+            "de": "Beantworte die Einstiegsfrage mit zwei passenden Fachbegriffen. Ergänze ein eigenes Beispiel oder eine Frage, die noch offen ist. Danach kommen die drei Abschlussaufgaben.",
+            "en": "Answer the opening question using two relevant terms. Add your own example or an unresolved question. The three final activities follow next."
+          }
+        },
+        {
+          "kind": "sources",
+          "items": [
+            {
+              "label": {
+                "de": "Hamburg: Biologie, Gymnasium",
+                "en": "Hamburg: biology curriculum"
+              },
+              "url": "https://dokumente.hamburg.de/resource/blob/798502/841e2c216f485a6f79d3e6705a65294d/biologie-data.pdf#page=23"
+            },
+            {
+              "label": {
+                "de": "Hamburg: Biologie, Stadtteilschule",
+                "en": "Hamburg: comprehensive school biology"
+              },
+              "url": "https://dokumente.hamburg.de/resource/blob/798368/4a4ae47a31b14fb40d06d07b4ebfe405/biologie-data.pdf#page=26"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "kind": "cloze",
+      "title": {
+        "de": "1. Lückentext",
+        "en": "1. Fill in the blanks"
+      },
+      "intro": {
+        "de": "Ergänze die acht Lücken mit passenden Begriffen aus den Erklärungen. Du darfst zurückblättern.",
+        "en": "Complete the eight gaps using terms from the explanations. You may look back."
+      },
+      "text": {
+        "de": "Zur Erinnerung: Das ___ treibt Blut durch einen geschlossenen ___. Im ___ gelangt Blut zur Lunge und nimmt Sauerstoff auf. Im ___ versorgt es andere Organe. ___ führen vom Herzen weg, ___ führen zum Herzen hin. ___ verbinden beide Seiten und ermöglichen Stoffaustausch. Die ___ zählt Herzschläge pro Zeit.",
+        "en": "Remember: The ___ drives blood around a closed ___. ___ takes blood to the lungs for oxygen. ___ supplies other organs. ___ carry blood away from the heart; ___ carry it toward the heart. ___ enable exchange. ___ counts beats per time."
+      }
+    },
+    {
+      "kind": "compare",
+      "title": {
+        "de": "2. Erklären und vergleichen",
+        "en": "2. Explain and compare"
+      },
+      "intro": {
+        "de": "Erkläre den Zusammenhang in drei bis fünf Sätzen. Nutze passende Begriffe und begründe deine Antwort.",
+        "en": "Explain the connection in three to five sentences. Use relevant terms and justify your answer."
+      },
+      "text": {
+        "de": "Beschreibe den Weg eines roten Blutkörperchens.",
+        "en": "Describe the route taken by a red blood cell through the connected circuits."
+      }
+    },
+    {
+      "kind": "reflect",
+      "title": {
+        "de": "3. Deine Idee für den Alltag",
+        "en": "3. Your idea for everyday life"
+      },
+      "intro": {
+        "de": "Entwickle eine eigene Idee und begründe sie. Mehrere Antworten sind möglich; entscheidend ist deine nachvollziehbare Erklärung.",
+        "en": "Develop and justify your own idea. Several answers are possible; what matters is your reasoning."
+      },
+      "text": {
+        "de": "Ein erfundener Plan zeigt: Körper → linke Herzhälfte → Lunge → rechte Herzhälfte → Körper. Korrigiere die Reihenfolge. Erkläre, warum zwei verbundene Kreisläufe nötig sind.",
+        "en": "A fictional plan shows: body → left heart → lungs → right heart → body. Correct the sequence and explain why two connected circuits are needed."
+      }
+    }
+  ]
+}

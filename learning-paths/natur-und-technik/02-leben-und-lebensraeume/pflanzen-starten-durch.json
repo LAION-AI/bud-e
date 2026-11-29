@@ -11,6 +11,13 @@
   "icon": "🌱",
   "accent": "emerald",
   "minutes": 12,
+  "podcast": {
+    "src": "/learning-audio/lernweg-ee4def9b-nwt-pflanzen-starten-durch-de-qea13eb8584.mp3",
+    "language": "de",
+    "filename": "nwt-pflanzen-starten-durch.mp3",
+    "transcript": "/learning-audio/lernweg-ee4def9b-nwt-pflanzen-starten-durch-de-qea13eb8584.txt",
+    "durationSeconds": 212.808
+  },
   "screens": [
     {
       "key": "entdecken-1",

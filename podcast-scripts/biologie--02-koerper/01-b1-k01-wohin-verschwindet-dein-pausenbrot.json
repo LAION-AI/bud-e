@@ -1,0 +1,52 @@
+{
+  "pathFile": "01-b1-k-01.json",
+  "title": "Wohin verschwindet dein Pausenbrot?",
+  "thinkingAfter": [
+    6,
+    13,
+    19
+  ],
+  "coverage": {
+    "screens": [
+      "Warum braucht dein Körper Nahrung?",
+      "Was passiert mit einem Bissen?",
+      "Wie kommen Nährstoffe ins Blut?",
+      "Was machen Zellen mit den Bausteinen?",
+      "Was kannst du jetzt erklären?"
+    ],
+    "cloze": [
+      "Nahrung",
+      "Kohlenhydrate",
+      "Verdauung",
+      "Enzyme",
+      "Dünndarm",
+      "Darmoberfläche",
+      "Blut",
+      "Zellatmung"
+    ],
+    "compare": "Den Weg eines Nährstoffbausteins durch Verdauung, Aufnahme, Bluttransport und Nutzung in Zellen erklären.",
+    "reflect": "Für ein jüngeres Kind erklären, warum Nahrung Energie liefert, ohne Energie als transportierten Stoff zu beschreiben."
+  },
+  "turns": [
+    "Ein Bissen Pausenbrot bleibt nicht einfach ein Brotstück. Was passiert mit seinen Bestandteilen, nachdem er im Mund angekommen ist?",
+    "Nahrung liefert Energie und Baustoffe. Verschiedene Nährstoffe erfüllen dabei unterschiedliche Aufgaben.",
+    "Kohlenhydrate und Fette können zur Energieversorgung beitragen. Proteine liefern unter anderem Bausteine für körpereigene Proteine.",
+    "Auch Wasser, Vitamine und Mineralstoffe sind wichtig. Nahrung ist also nicht bloß ein einziger Treibstoff für den Körper.",
+    "Nenne eine Aufgabe von Nahrung außer der Energieversorgung. Welche Bestandteile könnten dabei helfen?",
+    "Die Verdauung beginnt im Mund. Zähne zerkleinern den Bissen, während Speichel ihn befeuchtet und Enzyme enthält.",
+    "Enzyme sind biologische Katalysatoren: Sie beschleunigen bestimmte Stoffumwandlungen. Mechanisches Zerkleinern und chemisches Zerlegen sind unterschiedliche Vorgänge.",
+    "Die Speiseröhre transportiert den Bissen in den Magen. Von dort geht die Reise im Verdauungssystem weiter.",
+    "Im Dünndarm werden viele Nahrungsbestandteile weiter zerlegt. Kleine Bausteine können über die Darmwand aufgenommen und weitertransportiert werden.",
+    "Die große Oberfläche des Dünndarms unterstützt die Aufnahme. Warum ist viel Austauschfläche für die Aufnahme kleiner Bausteine hilfreich?",
+    "Im Dickdarm wird unter anderem Wasser zurückgewonnen. Nicht schon im Magen wird die gesamte Energie der Nahrung unmittelbar nutzbar.",
+    "Das Blut verteilt viele aufgenommene Stoffe. So können Bausteine verschiedene Zellen im Körper erreichen.",
+    "Zellen bauen daraus eigene Bestandteile oder nutzen Stoffe bei der Zellatmung zur Energieumwandlung.",
+    "Verdauung bereitet Stoffe vor; Zellatmung umfasst andere Vorgänge in den Zellen. Nahrung bleibt also nicht einfach unverändert im Körper.",
+    "Verfolge einen Nährstoffbaustein vom Mund über den Dünndarm ins Blut. Was könnte eine Zelle anschließend damit tun?",
+    "Energie ist dabei kein Stoff, der wie Zucker im Blut transportiert wird. Sie beschreibt vielmehr eine Größe bei Übertragung und Umwandlung.",
+    "Für den Lückentext helfen Nahrung, Kohlenhydrate, Verdauung, Enzyme, Dünndarm, Darmoberfläche, Blut und Zellatmung.",
+    "Erkläre für ein jüngeres Kind, wie Nahrung zur Energieversorgung beiträgt. Verbinde die Vorbereitung durch Verdauung mit Vorgängen in den Zellen.",
+    "Du musst dafür keine persönlichen Mahlzeiten nennen oder vergleichen. Nutze ein frei erfundenes Beispiel für deinen Weg durch den Körper.",
+    "Beantworte die Einstiegsfrage mit zwei passenden Fachbegriffen. Welche eigene Frage zur Reise der Nahrungsbestandteile bleibt noch offen?"
+  ]
+}

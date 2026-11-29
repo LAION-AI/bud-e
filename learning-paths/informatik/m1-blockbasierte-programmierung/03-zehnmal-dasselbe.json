@@ -11,6 +11,13 @@
   "icon": "🔁",
   "accent": "emerald",
   "minutes": 18,
+  "podcast": {
+    "src": "/learning-audio/lernweg-002-zehnmal-dasselbe-de.mp3",
+    "language": "de",
+    "filename": "zehnmal-dasselbe.mp3",
+    "transcript": "/learning-audio/lernweg-002-zehnmal-dasselbe-de.txt",
+    "durationSeconds": 318.696
+  },
   "screens": [
     {
       "key": "der-turm",

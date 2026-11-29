@@ -1,0 +1,286 @@
+{
+  "key": "c1-f02-woran-merkst-du-ob-eine-erklaerung-wirklich-geprueft-wurde",
+  "title": {
+    "de": "Woran merkst du, ob eine Erklärung wirklich geprüft wurde?",
+    "en": "How can you tell whether an explanation was tested?"
+  },
+  "summary": {
+    "de": "Ein Video zeigt einen tollen Effekt. Aber wurde seine Erklärung wirklich getestet? Lerne, einen fairen Vergleich zu erkennen.",
+    "en": "A video shows an amazing effect. But was its explanation actually tested? Learn to recognise a fair comparison."
+  },
+  "icon": "🥽",
+  "accent": "amber",
+  "minutes": 20,
+  "screens": [
+    {
+      "key": "entdecken-1",
+      "title": {
+        "de": "Ist eine Vermutung schon ein Ergebnis?",
+        "en": "Is a guess already a result?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Ein Video zeigt einen tollen Effekt. Aber wurde seine Erklärung wirklich getestet? Eine Hypothese ist eine überprüfbare Vermutung. Statt nur „Warum ist die Lösung anders?“ kannst du fragen: „Verändert sich ihre Farbe, wenn nur die Temperatur geändert wird?“ So wird deutlich, was verglichen und beobachtet werden soll. Erst Ergebnisse können die Vermutung stützen oder gegen sie sprechen.",
+            "en": "A video shows an amazing effect. But was its explanation actually tested? A hypothesis is a testable idea. Instead of just “Why is the solution different?”, ask “Does its colour change when only temperature changes?” This makes the comparison and observation clear. Results can then support or challenge the idea."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Formuliere eine prüfbare Frage statt „Warum ist alles anders?“. Ein Satz oder eine kleine Skizze reicht.",
+            "en": "Write a testable question instead of “Why is everything different?”. One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-2",
+      "title": {
+        "de": "Wie wird ein Vergleich fair?",
+        "en": "How can a comparison be fair?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Verändere möglichst eine Variable und halte andere Bedingungen vergleichbar. Eine Kontrolle zeigt, was ohne den untersuchten Einfluss passiert. Wiederholung hilft bei zufälligen Schwankungen. Die Zahl der Versuche allein macht ein schlechtes Verfahren aber noch nicht sinnvoll.",
+            "en": "Change one variable where possible and keep other conditions comparable. A control tests the situation without that influence. Repetition reveals variation but cannot rescue a fundamentally poor method."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Warum sollte man beim Vergleich möglichst nur eine Bedingung verändern? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "Why should a comparison change just one condition where possible? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-3",
+      "title": {
+        "de": "Was hast du gesehen und was erklärst du?",
+        "en": "What did you observe and what do you infer?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Beobachtung nennt zum Beispiel eine Farbänderung oder Temperaturänderung. Deutung verbindet diese mit einem möglichen Prozess. Ich sehe neue Teilchen ist ohne geeignetes Verfahren keine direkte Beobachtung. Beide Ebenen müssen getrennt sein, damit andere deine Schlussfolgerung nachvollziehen können.",
+            "en": "Observation records changes such as colour or temperature. Interpretation proposes a process. Without suitable methods, new particles are not directly seen. Separate evidence from explanation."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Ordne zu: „Es wird blau“ und „Ein neuer Stoff ist entstanden“ – Beobachtung oder Deutung? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "Classify “It turns blue” and “A new substance formed” as observation or interpretation. One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-4",
+      "title": {
+        "de": "Was gehört in ein Protokoll?",
+        "en": "What belongs in a report?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Ein Protokoll enthält Frage, Bedingungen, Vorgehen, Beobachtungen und Auswertung. Messwerte brauchen Einheiten. Abweichungen werden nicht versteckt, sondern eingeordnet. Ein Ergebnis kann eine Hypothese stützen, begrenzen oder gegen sie sprechen. Auch ein unerwarteter Befund kann gute Forschung voranbringen.",
+            "en": "A report records the question, conditions, method, observations and analysis. Measurements need units. Do not hide discrepancies. Findings can support or challenge a hypothesis; surprises can advance research."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Warum gehört auch ein unerwartetes Ergebnis ins Protokoll? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "Why does an unexpected result belong in the report too? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "zusammenhaenge",
+      "title": {
+        "de": "Was kannst du jetzt erklären?",
+        "en": "What can you explain now?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Zurück zur Einstiegsfrage: „Woran merkst du, ob eine Erklärung wirklich geprüft wurde?“ Die Merktabelle verbindet die vier Erklärungen. Wähle zwei davon und zeige, wie sie dir beim Beantworten helfen.",
+            "en": "Return to the opening question: “How can you tell whether an explanation was tested?” The memory table connects four explanations. Choose two and show how they help you answer it."
+          }
+        },
+        {
+          "kind": "table",
+          "caption": {
+            "de": "Vier Zusammenhänge zum Merken",
+            "en": "Four connections to remember"
+          },
+          "head": [
+            {
+              "de": "Deine Frage",
+              "en": "Your question"
+            },
+            {
+              "de": "Die wichtige Idee",
+              "en": "The important idea"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "de": "Ist eine Vermutung schon ein Ergebnis?",
+                "en": "Is a guess already a result?"
+              },
+              {
+                "de": "Eine Hypothese ist eine überprüfbare Vermutung, kein schon feststehendes Ergebnis.",
+                "en": "A hypothesis is a testable idea, not an already established result."
+              }
+            ],
+            [
+              {
+                "de": "Wie wird ein Vergleich fair?",
+                "en": "How can a comparison be fair?"
+              },
+              {
+                "de": "Verändere möglichst eine Variable und halte andere Bedingungen vergleichbar.",
+                "en": "Change one variable where possible and keep other conditions comparable."
+              }
+            ],
+            [
+              {
+                "de": "Was hast du gesehen und was erklärst du?",
+                "en": "What did you observe and what do you infer?"
+              },
+              {
+                "de": "Beobachtung nennt zum Beispiel eine Farbänderung oder Temperaturänderung.",
+                "en": "Observation records changes such as colour or temperature."
+              }
+            ],
+            [
+              {
+                "de": "Was gehört in ein Protokoll?",
+                "en": "What belongs in a report?"
+              },
+              {
+                "de": "Ein Protokoll enthält Frage, Bedingungen, Vorgehen, Beobachtungen und Auswertung.",
+                "en": "A report records the question, conditions, method, observations and analysis."
+              }
+            ]
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "🧩",
+          "title": {
+            "de": "Dein nächster Schritt",
+            "en": "Your next step"
+          },
+          "text": {
+            "de": "Beantworte die Einstiegsfrage mit zwei passenden Fachbegriffen. Ergänze ein eigenes Beispiel oder eine Frage, die noch offen ist. Danach kommen die drei Abschlussaufgaben.",
+            "en": "Answer the opening question using two relevant terms. Add your own example or an unresolved question. The three final activities follow next."
+          }
+        },
+        {
+          "kind": "sources",
+          "items": [
+            {
+              "label": {
+                "de": "Hamburg: Chemie, Gymnasium",
+                "en": "Hamburg: chemistry curriculum"
+              },
+              "url": "https://dokumente.hamburg.de/resource/blob/798504/525ea40e785e1788a07082bfd216a72d/chemie-data.pdf#page=26"
+            },
+            {
+              "label": {
+                "de": "Hamburg: Chemie, Stadtteilschule",
+                "en": "Hamburg: comprehensive school chemistry"
+              },
+              "url": "https://dokumente.hamburg.de/resource/blob/798370/d2ebe12ab087b60136959e18fc89074a/chemie-data.pdf#page=29"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "kind": "cloze",
+      "title": {
+        "de": "1. Lückentext",
+        "en": "1. Fill in the blanks"
+      },
+      "intro": {
+        "de": "Ergänze die acht Lücken mit passenden Begriffen aus den Erklärungen. Du darfst zurückblättern.",
+        "en": "Complete the eight gaps using terms from the explanations. You may look back."
+      },
+      "text": {
+        "de": "Zur Erinnerung: Eine ___ ist eine überprüfbare Vermutung. Eine ___ muss so konkret sein, dass eine ___ sie beantworten kann. Verändere möglichst eine ___ und halte andere Bedingungen vergleichbar. Eine ___ zeigt, was ohne den untersuchten Einfluss passiert. ___ verbindet diese mit einem möglichen Prozess. Ein ___ enthält Frage, Bedingungen, Vorgehen, Beobachtungen und Auswertung. Messwerte brauchen ___.",
+        "en": "Remember: A ___ is a testable explanation. A research ___ needs conditions clear enough for observations to address it. Change one ___ where possible and keep other conditions comparable. A ___ tests the situation without that influence. ___ records changes such as colour or temperature. ___ proposes a process. A ___ records the question, conditions, method, observations and analysis. Measurements need ___."
+      }
+    },
+    {
+      "kind": "compare",
+      "title": {
+        "de": "2. Erklären und vergleichen",
+        "en": "2. Explain and compare"
+      },
+      "intro": {
+        "de": "Erkläre den Zusammenhang in drei bis fünf Sätzen. Nutze passende Begriffe und begründe deine Antwort.",
+        "en": "Explain the connection in three to five sentences. Use relevant terms and justify your answer."
+      },
+      "text": {
+        "de": "Trenne Beobachtung und Deutung: „Die Lösung wird blau“ und „Dabei ist ein neuer Stoff entstanden“. Warum braucht die zweite Aussage eine Begründung?",
+        "en": "Separate observation and interpretation: “The solution turns blue” and “A new substance formed.” Why does the second claim need justification?"
+      }
+    },
+    {
+      "kind": "reflect",
+      "title": {
+        "de": "3. Deine Idee für den Alltag",
+        "en": "3. Your idea for everyday life"
+      },
+      "intro": {
+        "de": "Entwickle eine eigene Idee und begründe sie. Mehrere Antworten sind möglich; entscheidend ist deine nachvollziehbare Erklärung.",
+        "en": "Develop and justify your own idea. Several answers are possible; what matters is your reasoning."
+      },
+      "text": {
+        "de": "Ein Team verändert gleichzeitig Temperatur und Stoffmenge und erklärt das Ergebnis nur mit Wärme. Entwirf einen faireren Vergleich mit einer geeigneten Kontrolle.",
+        "en": "A team changes both temperature and amount, then attributes the result only to heat. Design a fairer comparison with a suitable control."
+      }
+    }
+  ]
+}

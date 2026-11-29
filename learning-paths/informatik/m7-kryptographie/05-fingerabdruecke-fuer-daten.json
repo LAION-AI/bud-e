@@ -58,6 +58,13 @@
   "icon": "🫆",
   "key": "fingerabdruecke-fuer-daten",
   "minutes": 19,
+  "podcast": {
+    "src": "/learning-audio/lernweg-52219910-fingerabdruecke-fuer-daten-de-q719ffff0cd.mp3",
+    "language": "de",
+    "filename": "fingerabdruecke-fuer-daten.mp3",
+    "transcript": "/learning-audio/lernweg-52219910-fingerabdruecke-fuer-daten-de-q719ffff0cd.txt",
+    "durationSeconds": 236.568
+  },
   "screens": [
     {
       "blocks": [

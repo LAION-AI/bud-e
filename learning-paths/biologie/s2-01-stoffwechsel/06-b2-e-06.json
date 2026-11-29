@@ -1,0 +1,334 @@
+{
+  "key": "b2-e06-wie-wird-energie-aus-nahrung-fuer-zellen-nutzbar",
+  "title": {
+    "de": "Wie wird Energie aus Nahrung für Zellen nutzbar?",
+    "en": "How does food energy become useful inside cells?"
+  },
+  "summary": {
+    "de": "Du atmest Sauerstoff ein und nutzt Energie aus Nahrung. Wie hängen beides und die winzigen Kraftwerke deiner Zellen zusammen?",
+    "en": "You breathe oxygen and use energy from food. How are these connected to the tiny powerhouses inside your cells?"
+  },
+  "icon": "🌿",
+  "accent": "emerald",
+  "minutes": 25,
+  "screens": [
+    {
+      "key": "entdecken-1",
+      "title": {
+        "de": "Warum ist der Ort wichtig?",
+        "en": "Why does location matter?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Du atmest Sauerstoff ein und nutzt Energie aus Nahrung. Wie hängen beides und die winzigen Kraftwerke deiner Zellen zusammen? Mitochondrien besitzen eine äußere und eine gefaltete innere Membran. Matrix und Membranzwischenraum bilden verschiedene Kompartimente. Teile der Zellatmung finden dort statt, andere im Cytoplasma. Ein Gesamtbild muss deshalb Reaktionsschritte und Orte zuordnen, nicht alles in eine einzige Zellblase zeichnen.",
+            "en": "You breathe oxygen and use energy from food. How are these connected to the tiny powerhouses inside your cells? Mitochondria have outer and inner membranes, matrix and intermembrane space. Respiration spans these compartments and the cytoplasm. A useful overview assigns processes to locations."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Warum braucht eine Zeichnung der Zellatmung mehr als nur eine einzige „Zellblase“? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "Why does a cellular respiration diagram need more than one undivided cell space? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-2",
+      "title": {
+        "de": "Was geschieht vor dem Citratzyklus?",
+        "en": "What happens before the citric acid cycle?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Die Glykolyse zerlegt Glucose, einen Zucker, im Zellplasma in kleinere Moleküle namens Pyruvat. Dabei entstehen etwas ATP und beladene Elektronenträger. Anschließend wird Pyruvat für den Citratzyklus vorbereitet. Dabei wird CO₂ abgespalten und werden Elektronen übertragen. Der Fachname lautet oxidative Decarboxylierung: „oxidativ“ verweist auf Elektronenabgabe, „Decarboxylierung“ auf die CO₂-Abspaltung. Es sind kontrollierte Reaktionsschritte, keine kleine Flamme in der Zelle.",
+            "en": "Glycolysis splits glucose, a sugar, into smaller molecules called pyruvate in the cytoplasm. It produces some ATP and loaded electron carriers. Pyruvate is then prepared for the citric acid cycle, releasing CO₂ and transferring electrons. This is oxidative decarboxylation: “oxidative” refers to losing electrons and “decarboxylation” to releasing CO₂. These are controlled reactions, not a tiny flame in the cell."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Was geschieht mit Glucose, bevor ihre Abbauprodukte in den Citratzyklus gelangen? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "What happens to glucose before its breakdown products enter the citric acid cycle? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-3",
+      "title": {
+        "de": "Was liefert der weitere Abbau?",
+        "en": "What does further breakdown provide?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Im Citratzyklus wird Kohlenstoff weiter umgesetzt. Elektronenträger nehmen übertragene Elektronen auf. Der Zyklus dient damit nicht nur einer einfachen direkten ATP-Ausbeute. Für eine Stoffbilanz verfolgst du Kohlenstoff; für die Energieübertragung zusätzlich Elektronenträger und gekoppelte Vorgänge.",
+            "en": "The citric acid cycle processes carbon and supplies reduced electron carriers. It does more than make ATP directly. Trace carbon for material balances and electron carriers for energy transfer."
+          }
+        },
+        {
+          "kind": "steps",
+          "items": [
+            {
+              "title": {
+                "de": "Glykolyse: Cytoplasma",
+                "en": "Glycolysis: cytoplasm"
+              },
+              "text": {
+                "de": "Glucose wird in kleinere Produkte überführt; Träger werden umgesetzt.",
+                "en": "Glucose becomes smaller products and carriers change."
+              }
+            },
+            {
+              "title": {
+                "de": "Oxidative Decarboxylierung: Matrix",
+                "en": "Oxidative decarboxylation: matrix"
+              },
+              "text": {
+                "de": "Der Anschluss an den Citratzyklus wird vorbereitet.",
+                "en": "Entry into the citric acid cycle is prepared."
+              }
+            },
+            {
+              "title": {
+                "de": "Citratzyklus: Matrix",
+                "en": "Citric acid cycle: matrix"
+              },
+              "text": {
+                "de": "Kohlenstoff wird weiter umgesetzt und Elektronenträger werden beladen.",
+                "en": "Carbon is processed further and electron carriers are reduced."
+              }
+            },
+            {
+              "title": {
+                "de": "Atmungskette: innere Membran",
+                "en": "Respiratory chain: inner membrane"
+              },
+              "text": {
+                "de": "Elektronenübertragung unterstützt den Protonengradienten.",
+                "en": "Electron transfer supports the proton gradient."
+              }
+            },
+            {
+              "title": {
+                "de": "ATP-Synthese: gekoppelt an die Membran",
+                "en": "ATP synthesis: membrane-coupled"
+              },
+              "text": {
+                "de": "Protonenfluss und ATP-Bildung sind über ATP-Synthase verbunden.",
+                "en": "Proton flow and ATP formation are coupled through ATP synthase."
+              }
+            }
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Was musst du verfolgen, wenn du den Kohlenstoffweg erklärst – und was beim Elektronenweg? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "What must you track to explain the carbon pathway, and what for the electron pathway? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-4",
+      "title": {
+        "de": "Warum wird Sauerstoff am Ende wichtig?",
+        "en": "Why is oxygen important near the end?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Die Atmungskette überträgt Elektronen und unterstützt einen Protonengradienten. Sauerstoff nimmt am Ende Elektronen auf; Wasser entsteht. Chemiosmose koppelt den Gradienten an ATP-Bildung. Der ATP-Ertrag hängt von Modellannahmen ab. Kohlenstoffweg, Elektronenweg und Energieübertragung sind verbunden, aber nicht identisch.",
+            "en": "The respiratory chain transfers electrons and builds a proton gradient. Oxygen accepts electrons, producing water. Chemiosmosis supports ATP synthesis. Yield depends on assumptions; carbon, electrons and energy follow connected but distinct pathways."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Warum ist Sauerstoff für die Atmungskette wichtig, ohne direkt in der Glykolyse gebraucht zu werden? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "Why is oxygen important for the electron transport chain without being directly required in glycolysis? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "zusammenhaenge",
+      "title": {
+        "de": "Was kannst du jetzt erklären?",
+        "en": "What can you explain now?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Zurück zur Einstiegsfrage: „Wie wird Energie aus Nahrung für Zellen nutzbar?“ Die Merktabelle verbindet die vier Erklärungen. Wähle zwei davon und zeige, wie sie dir beim Beantworten helfen.",
+            "en": "Return to the opening question: “How does food energy become useful inside cells?” The memory table connects four explanations. Choose two and show how they help you answer it."
+          }
+        },
+        {
+          "kind": "table",
+          "caption": {
+            "de": "Vier Zusammenhänge zum Merken",
+            "en": "Four connections to remember"
+          },
+          "head": [
+            {
+              "de": "Deine Frage",
+              "en": "Your question"
+            },
+            {
+              "de": "Die wichtige Idee",
+              "en": "The important idea"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "de": "Warum ist der Ort wichtig?",
+                "en": "Why does location matter?"
+              },
+              {
+                "de": "Mitochondrien besitzen eine äußere und eine gefaltete innere Membran.",
+                "en": "Mitochondria have outer and inner membranes, matrix and intermembrane space."
+              }
+            ],
+            [
+              {
+                "de": "Was geschieht vor dem Citratzyklus?",
+                "en": "What happens before the citric acid cycle?"
+              },
+              {
+                "de": "Glykolyse zerlegt Glucose in kleinere Produkte und überträgt Energie auf Träger.",
+                "en": "Glycolysis breaks glucose into smaller products."
+              }
+            ],
+            [
+              {
+                "de": "Was liefert der weitere Abbau?",
+                "en": "What does further breakdown provide?"
+              },
+              {
+                "de": "Im Citratzyklus wird Kohlenstoff weiter umgesetzt.",
+                "en": "The citric acid cycle processes carbon and supplies reduced electron carriers."
+              }
+            ],
+            [
+              {
+                "de": "Warum wird Sauerstoff am Ende wichtig?",
+                "en": "Why is oxygen important near the end?"
+              },
+              {
+                "de": "Die Atmungskette überträgt Elektronen und unterstützt einen Protonengradienten.",
+                "en": "The respiratory chain transfers electrons and builds a proton gradient."
+              }
+            ]
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "🧩",
+          "title": {
+            "de": "Dein nächster Schritt",
+            "en": "Your next step"
+          },
+          "text": {
+            "de": "Beantworte die Einstiegsfrage mit zwei passenden Fachbegriffen. Ergänze ein eigenes Beispiel oder eine Frage, die noch offen ist. Danach kommen die drei Abschlussaufgaben.",
+            "en": "Answer the opening question using two relevant terms. Add your own example or an unresolved question. The three final activities follow next."
+          }
+        },
+        {
+          "kind": "sources",
+          "items": [
+            {
+              "label": {
+                "de": "Hamburg: Biologie, Studienstufe",
+                "en": "Hamburg: biology, upper secondary"
+              },
+              "url": "https://dokumente.hamburg.de/resource/blob/123038/52efc40f9172394cea670444018b89a3/biologie-gyo-2022-data.pdf#page=20"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "kind": "cloze",
+      "title": {
+        "de": "1. Lückentext",
+        "en": "1. Fill in the blanks"
+      },
+      "intro": {
+        "de": "Ergänze die acht Lücken mit passenden Begriffen aus den Erklärungen. Du darfst zurückblättern.",
+        "en": "Complete the eight gaps using terms from the explanations. You may look back."
+      },
+      "text": {
+        "de": "Zur Erinnerung: ___ besitzen eine äußere und eine gefaltete innere Membran. ___ und Membranzwischenraum bilden verschiedene Kompartimente. ___ zerlegt Glucose in kleinere Produkte und überträgt Energie auf Träger. Die oxidative ___ bereitet den Anschluss an den ___ vor. ___ nehmen übertragene Elektronen auf. Die ___ überträgt Elektronen und unterstützt einen Protonengradienten. ___ koppelt den Gradienten an ATP-Bildung.",
+        "en": "Remember: ___ have outer and inner membranes, ___ and intermembrane space. ___ breaks glucose into smaller products. Oxidative ___ prepares entry into the ___ and releases carbon dioxide. The citric acid cycle processes carbon and supplies reduced ___. The ___ transfers electrons and builds a proton gradient. ___ supports ATP synthesis."
+      }
+    },
+    {
+      "kind": "compare",
+      "title": {
+        "de": "2. Erklären und vergleichen",
+        "en": "2. Explain and compare"
+      },
+      "intro": {
+        "de": "Erkläre den Zusammenhang in drei bis fünf Sätzen. Nutze passende Begriffe und begründe deine Antwort.",
+        "en": "Explain the connection in three to five sentences. Use relevant terms and justify your answer."
+      },
+      "text": {
+        "de": "Unterscheide den Weg von Kohlenstoff und Elektronen.",
+        "en": "Distinguish the routes of carbon and electrons through cellular respiration."
+      }
+    },
+    {
+      "kind": "reflect",
+      "title": {
+        "de": "3. Deine Idee für den Alltag",
+        "en": "3. Your idea for everyday life"
+      },
+      "intro": {
+        "de": "Entwickle eine eigene Idee und begründe sie. Mehrere Antworten sind möglich; entscheidend ist deine nachvollziehbare Erklärung.",
+        "en": "Develop and justify your own idea. Several answers are possible; what matters is your reasoning."
+      },
+      "text": {
+        "de": "Widerlege eine falsche Behauptung über „Sauerstoff wird in der Glykolyse verbraucht“.",
+        "en": "Refute the claim that oxygen is consumed directly in glycolysis."
+      }
+    }
+  ]
+}

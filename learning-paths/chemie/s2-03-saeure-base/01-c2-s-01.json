@@ -1,0 +1,279 @@
+{
+  "key": "c2-s01-warum-ist-der-ph-wert-mehr-als-eine-bunte-skala",
+  "title": {
+    "de": "Warum ist der pH-Wert mehr als eine bunte Skala?",
+    "en": "Why is pH more than a coloured scale?"
+  },
+  "summary": {
+    "de": "Eine pH-Stufe ist mehr als ein anderes Farbkästchen. Wie hängen Protonenübertragung, Konzentration und Messbedingungen zusammen?",
+    "en": "One pH step is more than a different colour box. How do proton transfer, concentration and measurement conditions connect?"
+  },
+  "icon": "🧪",
+  "accent": "rose",
+  "minutes": 25,
+  "screens": [
+    {
+      "key": "entdecken-1",
+      "title": {
+        "de": "Was wird bei einer Protolyse übertragen?",
+        "en": "What does protolysis transfer?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Eine pH-Stufe ist mehr als ein anderes Farbkästchen. Wie hängen Protonenübertragung, Konzentration und Messbedingungen zusammen? Das Brønsted-Modell beschreibt Protonendonator und Protonenakzeptor. Korrespondierende Paare unterscheiden sich um ein Proton. Eine Säure ist daher nur im Zusammenhang mit einem Partner vollständig beschrieben. Verwechsle diese Rollen nicht mit Elektronenübertragung bei Redoxreaktionen.",
+            "en": "One pH step is more than a different colour box. How do proton transfer, concentration and measurement conditions connect? Brønsted theory describes proton donors and acceptors. Conjugate partners differ by one proton. These roles differ from electron transfer in redox reactions."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Worin unterscheiden sich korrespondierende Säure-Base-Partner? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "How do conjugate acid–base partners differ? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-2",
+      "title": {
+        "de": "Reagiert Wasser auch mit sich selbst?",
+        "en": "Can water react with itself?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Autoprotolyse verbindet Wassermoleküle mit Oxonium- und Hydroxidionen. Das Ionenprodukt Kw beschreibt passende Gleichgewichtsgrößen und ist temperaturabhängig. Neutral bedeutet gleiche relevante Beiträge der beiden Ionenarten, nicht unter jeder Temperatur denselben pH-Wert. Standardannahmen müssen sichtbar bleiben.",
+            "en": "Water autoionisation produces hydronium and hydroxide. Kw depends on temperature. Neutrality does not mean the same pH at every temperature. State assumptions."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Warum muss neutral bei anderer Temperatur nicht denselben pH bedeuten? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "Why need neutral not have the same pH at another temperature? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-3",
+      "title": {
+        "de": "Wie wird pH berechnet?",
+        "en": "How is pH calculated?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "pH und pOH beruhen auf logarithmischen Größen. In einfachen verdünnten Modellen nutzt man geeignete Konzentrationsnäherungen. Bei vollständiger Protolyse lässt sich die Ionenkonzentration unter passenden Bedingungen aus der Anfangsmenge bestimmen. Sehr starke Verdünnung und andere Grenzen dürfen nicht stillschweigend ignoriert werden.",
+            "en": "pH and pOH are logarithmic quantities. Dilute models use concentration approximations. Complete proton transfer can simplify calculations, but extreme dilution and model limits still matter."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Warum ist eine Konzentrationsnäherung keine für jede Lösung exakte Definition? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "Why is a concentration approximation not an exact definition for every solution? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-4",
+      "title": {
+        "de": "Was sagt Säurestärke zusätzlich?",
+        "en": "What does acid strength add?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Säure- und Basekonstanten beschreiben Gleichgewichtsneigungen. Gleiche Anfangskonzentration garantiert nicht gleiche Protolyse. Säurestärke ist daher nicht einfach der pH einer einzelnen Probe. Unterscheide Konzentration, Reaktionsmodell und Messbedingungen vor einer Sicherheitsbehauptung.",
+            "en": "Acid and base constants concern equilibrium tendencies. Equal starting concentrations need not imply equal proton transfer. A pH alone does not fully describe acid strength or safety."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Warum sind Säurestärke und pH einer Probe verschiedene Aussagen? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "Why are acid strength and a sample's pH different statements? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "zusammenhaenge",
+      "title": {
+        "de": "Was kannst du jetzt erklären?",
+        "en": "What can you explain now?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Zurück zur Einstiegsfrage: „Warum ist der pH-Wert mehr als eine bunte Skala?“ Die Merktabelle verbindet die vier Erklärungen. Wähle zwei davon und zeige, wie sie dir beim Beantworten helfen.",
+            "en": "Return to the opening question: “Why is pH more than a coloured scale?” The memory table connects four explanations. Choose two and show how they help you answer it."
+          }
+        },
+        {
+          "kind": "table",
+          "caption": {
+            "de": "Vier Zusammenhänge zum Merken",
+            "en": "Four connections to remember"
+          },
+          "head": [
+            {
+              "de": "Deine Frage",
+              "en": "Your question"
+            },
+            {
+              "de": "Die wichtige Idee",
+              "en": "The important idea"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "de": "Was wird bei einer Protolyse übertragen?",
+                "en": "What does protolysis transfer?"
+              },
+              {
+                "de": "Das Brønsted-Modell beschreibt Protonendonator und Protonenakzeptor.",
+                "en": "Brønsted theory describes proton donors and acceptors."
+              }
+            ],
+            [
+              {
+                "de": "Reagiert Wasser auch mit sich selbst?",
+                "en": "Can water react with itself?"
+              },
+              {
+                "de": "Autoprotolyse verbindet Wassermoleküle mit Oxonium- und Hydroxidionen.",
+                "en": "Water autoionisation produces hydronium and hydroxide."
+              }
+            ],
+            [
+              {
+                "de": "Wie wird pH berechnet?",
+                "en": "How is pH calculated?"
+              },
+              {
+                "de": "pH und pOH beruhen auf logarithmischen Größen.",
+                "en": "pH and pOH are logarithmic quantities."
+              }
+            ],
+            [
+              {
+                "de": "Was sagt Säurestärke zusätzlich?",
+                "en": "What does acid strength add?"
+              },
+              {
+                "de": "Säure- und Basekonstanten beschreiben Gleichgewichtsneigungen.",
+                "en": "Acid and base constants concern equilibrium tendencies."
+              }
+            ]
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "🧩",
+          "title": {
+            "de": "Dein nächster Schritt",
+            "en": "Your next step"
+          },
+          "text": {
+            "de": "Beantworte die Einstiegsfrage mit zwei passenden Fachbegriffen. Ergänze ein eigenes Beispiel oder eine Frage, die noch offen ist. Danach kommen die drei Abschlussaufgaben.",
+            "en": "Answer the opening question using two relevant terms. Add your own example or an unresolved question. The three final activities follow next."
+          }
+        },
+        {
+          "kind": "sources",
+          "items": [
+            {
+              "label": {
+                "de": "Hamburg: Chemie, Studienstufe",
+                "en": "Hamburg: chemistry, upper secondary"
+              },
+              "url": "https://dokumente.hamburg.de/resource/blob/123042/e19828c45238e198fc9cfc2a73777685/chemie-gyo-2022-data.pdf#page=22"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "kind": "cloze",
+      "title": {
+        "de": "1. Lückentext",
+        "en": "1. Fill in the blanks"
+      },
+      "intro": {
+        "de": "Ergänze die acht Lücken mit passenden Begriffen aus den Erklärungen. Du darfst zurückblättern.",
+        "en": "Complete the eight gaps using terms from the explanations. You may look back."
+      },
+      "text": {
+        "de": "Zur Erinnerung: Das Brønsted-Modell beschreibt ___ und ___. ___ verbindet Wassermoleküle mit Oxonium- und Hydroxidionen. Das Ionenprodukt ___ beschreibt passende Gleichgewichtsgrößen und ist temperaturabhängig. Neutral bedeutet gleiche relevante Beiträge der beiden Ionenarten, nicht unter jeder Temperatur denselben ___-Wert. pH und ___ beruhen auf logarithmischen Größen. Gleiche ___ garantiert nicht gleiche Protolyse. ___ ist daher nicht einfach der pH einer einzelnen Probe.",
+        "en": "Remember: Brønsted theory describes proton ___ and ___. Water ___ produces hydronium and hydroxide. ___ depends on temperature. Neutrality does not mean the same ___ at every temperature. pH and ___ are logarithmic quantities. Equal ___ need not imply equal proton transfer. A pH alone does not fully describe ___ or safety."
+      }
+    },
+    {
+      "kind": "compare",
+      "title": {
+        "de": "2. Erklären und vergleichen",
+        "en": "2. Explain and compare"
+      },
+      "intro": {
+        "de": "Erkläre den Zusammenhang in drei bis fünf Sätzen. Nutze passende Begriffe und begründe deine Antwort.",
+        "en": "Explain the connection in three to five sentences. Use relevant terms and justify your answer."
+      },
+      "text": {
+        "de": "Unterscheide Konzentration und Säurestärke.",
+        "en": "Distinguish acid strength from concentration using the explained model."
+      }
+    },
+    {
+      "kind": "reflect",
+      "title": {
+        "de": "3. Deine Idee für den Alltag",
+        "en": "3. Your idea for everyday life"
+      },
+      "intro": {
+        "de": "Entwickle eine eigene Idee und begründe sie. Mehrere Antworten sind möglich; entscheidend ist deine nachvollziehbare Erklärung.",
+        "en": "Develop and justify your own idea. Several answers are possible; what matters is your reasoning."
+      },
+      "text": {
+        "de": "Eine Rechnung setzt die Oxoniumkonzentration einfach mit der zugegebenen Säurekonzentration gleich. Erkläre, warum bei extrem verdünnten Lösungen die Autoprotolyse des Wassers mitgeprüft werden muss.",
+        "en": "A calculation simply equates oxonium concentration with added acid concentration. Explain why water's self-ionisation must also be checked for extremely dilute solutions."
+      }
+    }
+  ]
+}

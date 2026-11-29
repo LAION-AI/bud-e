@@ -1,9 +1,11 @@
 import { CODE_DOWNLOAD_INSTRUCTIONS } from "../../utils/codeDownload.ts";
+import { speechNotesInstruction } from "../../utils/speechNotes.ts";
 import { Handlers } from "$fresh/server.ts";
 import { readOpenRouterBalance } from "../../utils/openrouterBalance.ts";
 import { gradingFailureCode } from "../../utils/gradingFeedback.ts";
 import { PDFDocument } from "npm:pdf-lib@1.17.1";
 import { pagesToParts, pdfToPages } from "../../utils/pdfFallback.ts";
+import { IMAGE_PROMPT_SYSTEM } from "../../utils/imagePrompt.ts";
 import {
   type ClassroomConfig,
   classroomRateRetryAfter,
@@ -54,6 +56,7 @@ import {
   researchWithReport,
 } from "../../utils/classroomResearch.ts";
 import { classroomEditorPrompt } from "../../utils/classroomEditorTools.ts";
+import { classroomMaterialsApi } from "../../utils/classroomMaterialsApi.ts";
 import {
   GRADING_MODEL_SYSTEM,
   GRADING_OUTPUT_TOKENS,
@@ -610,6 +613,9 @@ export const handler: Handlers = {
   async GET(req) {
     const url = new URL(req.url);
     const action = url.searchParams.get("action");
+    if (action === "materials" || action === "material") {
+      return await classroomMaterialsApi(req, action);
+    }
     if (action === "public") {
       const slug = (url.searchParams.get("slug") ?? "").toLowerCase();
       if (!validSlug(slug)) return json({ exists: false, active: false });
@@ -681,6 +687,10 @@ export const handler: Handlers = {
       return json({
         error: "Diese Anfrage muss von derselben sicheren Website kommen.",
       }, 403);
+    }
+    const routeAction = new URL(req.url).searchParams.get("action");
+    if (routeAction === "material-upload" || routeAction === "material-delete") {
+      return await classroomMaterialsApi(req, routeAction);
     }
     let body: Record<string, unknown>;
     try {
@@ -776,8 +786,8 @@ export const handler: Handlers = {
         );
       }
       const input = body.messages;
-      if (!Array.isArray(input) || input.length < 1 || input.length > 12) {
-        return json({ error: "Bitte eine kurze Nachricht senden." }, 400);
+      if (!Array.isArray(input) || input.length < 1 || input.length > (body.imagePrompt === true ? 100 : 12)) {
+        return json({ error: "Ungültiger Gesprächsverlauf." }, 400);
       }
       const messages: Array<{ role: "user" | "assistant"; content: string }> =
         [];
@@ -785,8 +795,7 @@ export const handler: Handlers = {
         if (
           !item || typeof item !== "object" ||
           !["user", "assistant"].includes(item.role) ||
-          typeof item.content !== "string" || !item.content.trim() ||
-          item.content.length > 1_000_000
+          typeof item.content !== "string" || !item.content.trim()
         ) {
           return json({ error: "Ungültige Nachricht." }, 400);
         }
@@ -832,9 +841,12 @@ export const handler: Handlers = {
             "Das ausgewählte Chatmodell kann diese Bilder oder PDFs nicht verstehen. Bitte die Lehrkraft fragen.",
         }, 400);
       }
-      const taskSystem = body.grading === true
+      const taskSystem = body.imagePrompt === true
+        ? IMAGE_PROMPT_SYSTEM
+        : body.grading === true
         ? GRADING_MODEL_SYSTEM
-        : classroomEditorPrompt(body.tools);
+        : classroomEditorPrompt(body.tools) +
+          (body.speechNotes === true ? "\n\n" + speechNotesInstruction() : "");
       if (
         body.grading === true && body.gradingFormat !== undefined &&
         !["transcript", "groups"].includes(String(body.gradingFormat))
@@ -878,7 +890,7 @@ export const handler: Handlers = {
         row,
         bytes,
         !!(images.length || pdf),
-        body.grading === true ? gradingLimit : MAX_OUTPUT_TOKENS,
+        body.imagePrompt === true ? 2048 : body.grading === true ? gradingLimit : MAX_OUTPUT_TOKENS,
         gradingMediaUnits,
       );
       if (

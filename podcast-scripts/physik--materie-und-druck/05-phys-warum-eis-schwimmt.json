@@ -1,0 +1,53 @@
+{
+  "pathFile": "05-warum-eis-schwimmt.json",
+  "title": "Warum schwimmt Eis oben?",
+  "thinkingAfter": [
+    7,
+    14,
+    21
+  ],
+  "coverage": {
+    "screens": [
+      "Gleicher Stoff, anderer Platzbedarf",
+      "Warum nur ein kleiner Teil herausragt",
+      "Wasser macht kurz vor dem Frieren etwas Besonderes",
+      "Mehr Platz kann zum Problem werden"
+    ],
+    "cloze": [
+      "Dichte",
+      "Wassermolekülen",
+      "Gerüst",
+      "Raum",
+      "Auftriebskraft",
+      "Gewichtskraft",
+      "vier",
+      "Energie"
+    ],
+    "compare": "Gleich schwere Portionen flüssigen Wassers und Eis hinsichtlich Teilchenzahl, Volumen und Dichte vergleichen.",
+    "reflect": "Eine Wintersee-Bildunterschrift formulieren, die flüssiges Wasser unter Eis erklärt, aber keine Begehbarkeit verspricht."
+  },
+  "turns": [
+    "Warum schwimmt ein Eiswürfel im Wasser, obwohl beide aus demselben Stoff bestehen? Entscheidend ist die Dichte.",
+    "Dichte ist Masse pro Volumen. Eis hat unter Alltagsbedingungen eine geringere Dichte als flüssiges Wasser.",
+    "Eine gleich große Portion Eis enthält deshalb weniger Masse. Beim Gefrieren ordnen sich Wassermoleküle zu einem vergleichsweise offenen Gerüst.",
+    "Ein Wassermolekül besteht aus zwei Wasserstoffatomen und einem Sauerstoffatom. Beim Gefrieren kommen keine neuen Teilchen hinzu.",
+    "Die einzelnen Moleküle werden nicht plötzlich riesig. Ihre Anordnung und Abstände verändern den Platzbedarf der gesamten Portion.",
+    "Skizziere dieselbe Anzahl Punkte einmal dicht und einmal als offenes Gerüst. Was zeigt dieses vereinfachte Modell, und was zeigt es nicht?",
+    "Wasser übt eine Auftriebskraft nach oben aus. Sie entspricht der Gewichtskraft des verdrängten Wassers.",
+    "Schwimmendes Eis taucht so weit ein, bis der Auftrieb seine eigene Gewichtskraft ausgleicht. Der eingetauchte Anteil hängt vom Dichteverhältnis ab.",
+    "Für reines Eis in Süßwasser liegen grob neun Zehntel des Volumens unter Wasser. Salzgehalt und eingeschlossene Luft können den genauen Anteil verändern.",
+    "Bei gleichem Dichteverhältnis bleibt der eingetauchte Volumenanteil gleich, auch bei einem kleinen und einem großen Eiswürfel.",
+    "Die Form beeinflusst dagegen, wie das Eis liegt und welcher Teil sichtbar ist. Aus dem sichtbaren Gipfel folgt nicht einfach die genaue Unterwasserform.",
+    "Warum bleibt in einem Wintersee oft Wasser unter einer Eisdecke flüssig? Süßwasser ist bei ungefähr vier Grad Celsius am dichtesten.",
+    "Kühlt wärmeres Wasser bis zu dieser Temperatur ab, wird es dichter und kann absinken. Kühlt es weiter Richtung null Grad ab, wird es wieder weniger dicht.",
+    "Sehr kaltes Wasser kann deshalb oben bleiben und dort gefrieren. Die Eisdecke bremst anschließend den Energieaustausch mit der kalten Luft.",
+    "Ein See friert dadurch nicht zwangsläufig vollständig zu. Tiefe, Wind und Wetter spielen ebenfalls eine Rolle; das Modell ist keine Temperaturgarantie für jeden See.",
+    "Zeichne eine typische Schichtung im Wintersee. Was könnte oben gefrieren, und welche Temperatur ist für die höchste Dichte des Süßwassers wichtig?",
+    "Eine randvolle fest verschlossene Wasserflasche gehört nicht als Versuch ins Gefrierfach. Gefrierendes Wasser braucht mehr Raum und kann die Hülle beschädigen.",
+    "In Felsspalten kann gefrierendes Wasser ebenfalls zur Verwitterung beitragen. Wiederholte Vorgänge können das Gestein verändern und zerlegen.",
+    "Zum Beobachten des Schwimmens genügt ein Eiswürfel im offenen Glas. Eine Eisdecke auf einem See ist kein geeigneter Untersuchungsort.",
+    "Aus Eis schwimmt folgt nichts über die Tragfähigkeit einer Eisdecke. Dünnes und dickes Eis können beide schwimmen; Menschen sicher tragen ist eine andere Frage.",
+    "Vergleiche gleich schwere Portionen flüssigen Wassers und Eis. Was bleibt an der Teilchenzahl gleich, und was ändert sich an Volumen und Dichte?",
+    "Formuliere eine Bildunterschrift für einen Wintersee. Erkläre das flüssige Wasser unter dem Eis, ohne eine sichere Begehbarkeit zu versprechen."
+  ]
+}

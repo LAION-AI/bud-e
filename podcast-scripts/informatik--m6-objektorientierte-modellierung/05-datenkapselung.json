@@ -1,0 +1,61 @@
+{
+  "pathFile": "05-datenkapselung.json",
+  "title": "Datenkapselung",
+  "thinkingAfter": [
+    8,
+    18
+  ],
+  "coverage": {
+    "screens": [
+      "Das Geheimnis",
+      "Schnittstelle statt Innenleben",
+      "Teams und Verträge",
+      "Zuviel des Guten?",
+      "Das Haus"
+    ],
+    "cloze": [
+      "Tempo",
+      "zu",
+      "Schnittstellen",
+      "verborgen",
+      "Datenkapselung",
+      "Zustand",
+      "Methoden",
+      "direkt",
+      "eins",
+      "parallel",
+      "Schnittstelle",
+      "ändern",
+      "Detailwissen",
+      "Fehler",
+      "erlaubt",
+      "kontrolliert",
+      "Protokollen",
+      "liest"
+    ],
+    "compare": "Deine Bank zeigt dir den Kontostand in der App, lässt dich aber nicht direkt daran drehen. Vergleiche Schaufenster und Lager: Was darfst du jeweils – und erkläre, wovor dich diese Trennung schützt.",
+    "reflect": "Wo in deinem Leben gibt es gelungene Kapselung – Schaufenster hier, Lager dort? Und wo fehlt sie, sodass jeder an allem drehen kann? Sammle je ein Beispiel."
+  },
+  "turns": [
+    "Deine Bank-App zeigt einen Kontostand. Du kannst aber nicht einfach die Zahl antippen und beliebig erhöhen. Warum ist genau diese Einschränkung wichtig, damit das ganze System sinnvoll funktioniert?",
+    "Datenkapselung trennt Innenleben und benutzbare Schnittstelle. Ein Objekt verwaltet seinen Zustand über vorgesehene Zugänge. Andere Programmteile sollen nicht unkontrolliert jede innere Zahl verändern.",
+    "Die Schnittstelle ist das, was andere benutzen dürfen. Dazu gehören etwa Methoden für eine Einzahlung oder eine Abfrage. Das Innenleben beschreibt, wie die Daten dabei gespeichert und verarbeitet werden.",
+    "Eine Methode kann passende Regeln prüfen. Ein vereinfachtes Altersmodell soll beispielsweise keine negativen Jahre speichern. Werden Änderungen über einen kontrollierten Zugang gemacht, kann die Prüfung an einer Stelle stehen.",
+    "Wenn jeder Programmteil direkt hineinschreibt, wird die Regel leicht umgangen. Dann ist unklar, wer einen unpassenden Wert erzeugt hat. Kapselung reduziert solche unerwarteten Eingriffe.",
+    "Das heißt nicht, dass niemand etwas lesen darf. Man kann einen Wert sichtbar machen und Änderungen trotzdem kontrollieren. Lesen und Schreiben sind zwei verschiedene Berechtigungen.",
+    "Der Vergleich mit Schaufenster und Lager hilft. Im Schaufenster siehst du das Angebot, im Lager darf nicht jede fremde Person beliebig umräumen. Sichtbarkeit ersetzt nicht automatisch Änderungsrecht.",
+    "Welche Informationen brauchst du, um ein Fahrrad auszuleihen? Musst du dazu das ganze Innenleben der Verleihsoftware kennen? Überlege, welches klare Versprechen eine gute Schnittstelle stattdessen machen könnte.",
+    "Vielleicht lautet es: ausleihen meldet Erfolg nur, wenn das Rad verfügbar ist. Wie die Software das intern speichert, kann sich später ändern, solange die vereinbarte Wirkung erhalten bleibt.",
+    "Das hilft besonders im Team. Ein Teammitglied baut Gegnerfiguren, ein anderes die Spielwelt. Beide vereinbaren die nötigen Aufrufe und Rückgaben, statt jederzeit gegenseitig alle Einzelheiten verändern zu müssen.",
+    "So können sie unabhängiger arbeiten. Vollständig automatisch passt deshalb noch nicht alles zusammen. Gemeinsame Tests müssen zeigen, ob beide dieselbe Bedeutung der Schnittstelle verstanden haben.",
+    "Eine gute Schnittstelle ist klein genug, um übersichtlich zu bleiben, und vollständig genug für ihre Aufgabe. Ein winziger Zugang, der wichtige nötige Informationen versteckt, wäre ebenfalls schlecht benutzbar.",
+    "Kapselung ist keine sichere Verschlüsselung. Sie strukturiert Programmzugriffe. Ob fremde Personen Daten lesen können, hängt zusätzlich von Sicherheitsmaßnahmen, Berechtigungen und der technischen Umgebung ab.",
+    "Auch je nach Programmiersprache wird der Zugang unterschiedlich streng erzwungen. Manchmal unterstützen nur Namenskonventionen die Trennung. Ein Unterstrich allein macht eine Information nicht geheim.",
+    "Zum Fehlersuchen können kontrollierte Protokolle helfen: Welche Methode hat den Zustand zuletzt verändert? Dabei sollten keine unnötigen persönlichen Daten oder Geheimnisse in einer Protokolldatei landen.",
+    "In der Vergleichsaufgabe erklärst du, warum die Kontostandsanzeige sinnvoll ist, direkte Zahlenänderung aber nicht. Beschreibe, welche Prüfungen ein vorgesehener Änderungsschritt übernehmen könnte.",
+    "Für ein eigenes Spiel kannst du Punkteänderungen über eine passende Methode führen. Sie könnte unzulässige Werte verhindern und die Anzeige aktualisieren. So bleiben zusammengehörige Aufgaben an einer nachvollziehbaren Stelle.",
+    "Wo funktioniert die Trennung zwischen öffentlichem Angebot und geschütztem Innenleben in deinem Alltag gut? Wo dürfen zu viele Menschen unkoordiniert Änderungen machen? Begründe je ein konkretes Beispiel.",
+    "Vererbung bündelt Gemeinsames, Polymorphie erlaubt passende unterschiedliche Ausführungen und Kapselung ordnet den Zugang zum Zustand. Diese Ideen ergänzen sich, lösen aber nicht jedes Entwurfsproblem allein.",
+    "Du musst nicht jedes Innere offenlegen, damit ein Programm benutzbar ist. Es braucht klare verlässliche Übergänge. Gute Kapselung verbirgt nicht den Zweck, sondern macht ihn leichter und sicherer nutzbar."
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "key": "s2-01-stoffwechsel",
+  "title": {
+    "de": "Leben und Energie",
+    "en": "Life and energy"
+  },
+  "description": {
+    "de": "Enzyme, Licht und Zellatmung: Verfolge Stoffe und nutzbare Energie.",
+    "en": "Enzymes, light and respiration: trace matter and usable energy."
+  },
+  "icon": "🌿",
+  "accent": "emerald",
+  "level": "sek2"
+}

@@ -110,3 +110,9 @@ Deno.test("PowerPoint slide text is available as a document attachment", async (
   );
   assert(result.text.includes("Rechnernetze"), "slide text missing");
 });
+
+Deno.test("long pasted classroom messages survive archive export and import without a 4000-character cap", () => {
+  const long = "Langer Text mit Umlauten äöü und Inhalt.\n".repeat(9000);
+  const result = parseClassroomArchive({ version: 1, slug: "schuhmann", messages: [{ role: "user", content: long, display: long }], gallery: [] }, "schuhmann");
+  assert(result.messages[0].content === long && result.messages[0].display === long, "long pasted message was clipped or rejected");
+});

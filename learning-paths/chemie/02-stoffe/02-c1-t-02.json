@@ -1,0 +1,286 @@
+{
+  "key": "c1-t02-wohin-ist-das-wasser-in-der-pfuetze-verschwunden",
+  "title": {
+    "de": "Wohin ist das Wasser in der Pfütze verschwunden?",
+    "en": "Where does puddle water go?"
+  },
+  "summary": {
+    "de": "Nach dem Regen trocknet der Schulhof. Das Wasser ist nicht vernichtet – aber wo ist es jetzt, und was machen seine Teilchen?",
+    "en": "After rain, the schoolyard dries. The water has not been destroyed—but where is it, and what are its particles doing?"
+  },
+  "icon": "🧪",
+  "accent": "sky",
+  "minutes": 20,
+  "screens": [
+    {
+      "key": "entdecken-1",
+      "title": {
+        "de": "Verschwindet Wasser beim Verdunsten?",
+        "en": "Does evaporation destroy water?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Nach dem Regen trocknet der Schulhof. Das Wasser ist nicht vernichtet – aber wo ist es jetzt, und was machen seine Teilchen? Beim Verdunsten geht Wasser in den gasförmigen Zustand über. Der Stoff bleibt Wasser. Eine Zustandsänderung ist deshalb nicht automatisch eine chemische Reaktion. Unsichtbarer Wasserdampf ist von sichtbaren kleinen Tröpfchen in Nebel zu unterscheiden.",
+            "en": "After rain, the schoolyard dries. The water has not been destroyed—but where is it, and what are its particles doing? Evaporation changes liquid water into gas without changing the substance. A state change is not automatically a chemical reaction. Invisible water vapour differs from visible mist droplets."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Was unterscheidet unsichtbaren Wasserdampf von sichtbarem Nebel? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "What distinguishes invisible water vapour from visible mist? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-2",
+      "title": {
+        "de": "Was zeigt das Teilchenmodell?",
+        "en": "What does the particle model show?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Im Teilchenmodell bestehen Stoffe aus sehr kleinen Teilchen. Fest, flüssig und gasförmig unterscheiden sich in Anordnung, Abständen und Bewegung. Teilchen sind keine winzigen nassen Tropfen mit allen Stoffeigenschaften. Das Modell erklärt ausgewählte Beziehungen und hat Grenzen.",
+            "en": "The particle model describes small particles with different arrangements, distances and motion in solids, liquids and gases. Particles are not tiny wet droplets possessing every bulk property."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Warum sind Wasserteilchen keine winzigen nassen Tropfen? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "Why are water particles not tiny wet droplets? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-3",
+      "title": {
+        "de": "Warum verändert Erwärmen den Zustand?",
+        "en": "Why can heating change the state?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Temperatur hängt mit ungeordneter Teilchenbewegung zusammen. Beim Schmelzen oder Sieden verändern sich auch Wechselwirkungen und Anordnung. Dass ein Stoff Wärme aufnimmt, bedeutet nicht in jedem Abschnitt eine steigende Temperatur. Ein Phasenübergang braucht eine eigene Erklärung.",
+            "en": "Temperature relates to random motion. Melting and boiling also change interactions and arrangement. Heat input does not guarantee a temperature rise during every stage of a phase change."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Warum kann zugeführte Wärme beim Schmelzen aufgenommen werden, ohne sofort die Temperatur zu erhöhen? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "Why can heat be absorbed during melting without immediately raising temperature? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-4",
+      "title": {
+        "de": "Warum verteilt sich ein gelöster Stoff?",
+        "en": "Why does a dissolved substance spread?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Diffusion entsteht aus ungeordneter Bewegung. Insgesamt können Konzentrationsunterschiede abnehmen, obwohl einzelne Teilchen in beide Richtungen wandern. Die Teilchen planen keinen Ausgleich. Für eine Erklärung brauchst du viele Bewegungen gemeinsam, nicht einen zielstrebigen Weg eines einzelnen Teilchens.",
+            "en": "Diffusion results from random movement. Concentration differences may decrease even while particles travel both ways. It is a collective statistical process, not purposeful motion."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Warum bedeutet Ausbreitung durch Diffusion nicht, dass einzelne Teilchen ein Ziel verfolgen? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "Why does spreading by diffusion not mean individual particles follow a goal? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "zusammenhaenge",
+      "title": {
+        "de": "Was kannst du jetzt erklären?",
+        "en": "What can you explain now?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Zurück zur Einstiegsfrage: „Wohin ist das Wasser in der Pfütze verschwunden?“ Die Merktabelle verbindet die vier Erklärungen. Wähle zwei davon und zeige, wie sie dir beim Beantworten helfen.",
+            "en": "Return to the opening question: “Where does puddle water go?” The memory table connects four explanations. Choose two and show how they help you answer it."
+          }
+        },
+        {
+          "kind": "table",
+          "caption": {
+            "de": "Vier Zusammenhänge zum Merken",
+            "en": "Four connections to remember"
+          },
+          "head": [
+            {
+              "de": "Deine Frage",
+              "en": "Your question"
+            },
+            {
+              "de": "Die wichtige Idee",
+              "en": "The important idea"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "de": "Verschwindet Wasser beim Verdunsten?",
+                "en": "Does evaporation destroy water?"
+              },
+              {
+                "de": "Beim Verdunsten geht Wasser in den gasförmigen Zustand über.",
+                "en": "Evaporation changes liquid water into gas without changing the substance."
+              }
+            ],
+            [
+              {
+                "de": "Was zeigt das Teilchenmodell?",
+                "en": "What does the particle model show?"
+              },
+              {
+                "de": "Im Teilchenmodell bestehen Stoffe aus sehr kleinen Teilchen.",
+                "en": "The particle model describes small particles with different arrangements, distances and motion in solids, liquids and gases."
+              }
+            ],
+            [
+              {
+                "de": "Warum verändert Erwärmen den Zustand?",
+                "en": "Why can heating change the state?"
+              },
+              {
+                "de": "Temperatur hängt mit ungeordneter Teilchenbewegung zusammen.",
+                "en": "Temperature relates to random motion."
+              }
+            ],
+            [
+              {
+                "de": "Warum verteilt sich ein gelöster Stoff?",
+                "en": "Why does a dissolved substance spread?"
+              },
+              {
+                "de": "Diffusion entsteht aus ungeordneter Bewegung.",
+                "en": "Diffusion results from random movement."
+              }
+            ]
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "🧩",
+          "title": {
+            "de": "Dein nächster Schritt",
+            "en": "Your next step"
+          },
+          "text": {
+            "de": "Beantworte die Einstiegsfrage mit zwei passenden Fachbegriffen. Ergänze ein eigenes Beispiel oder eine Frage, die noch offen ist. Danach kommen die drei Abschlussaufgaben.",
+            "en": "Answer the opening question using two relevant terms. Add your own example or an unresolved question. The three final activities follow next."
+          }
+        },
+        {
+          "kind": "sources",
+          "items": [
+            {
+              "label": {
+                "de": "Hamburg: Chemie, Gymnasium",
+                "en": "Hamburg: chemistry curriculum"
+              },
+              "url": "https://dokumente.hamburg.de/resource/blob/798504/525ea40e785e1788a07082bfd216a72d/chemie-data.pdf#page=26"
+            },
+            {
+              "label": {
+                "de": "Hamburg: Chemie, Stadtteilschule",
+                "en": "Hamburg: comprehensive school chemistry"
+              },
+              "url": "https://dokumente.hamburg.de/resource/blob/798370/d2ebe12ab087b60136959e18fc89074a/chemie-data.pdf#page=29"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "kind": "cloze",
+      "title": {
+        "de": "1. Lückentext",
+        "en": "1. Fill in the blanks"
+      },
+      "intro": {
+        "de": "Ergänze die acht Lücken mit passenden Begriffen aus den Erklärungen. Du darfst zurückblättern.",
+        "en": "Complete the eight gaps using terms from the explanations. You may look back."
+      },
+      "text": {
+        "de": "Zur Erinnerung: Beim ___ geht Wasser in den gasförmigen Zustand über. Unsichtbarer ___ ist von sichtbaren kleinen Tröpfchen in Nebel zu unterscheiden. Im ___ bestehen Stoffe aus sehr kleinen Teilchen. Fest, flüssig und gasförmig unterscheiden sich in ___, Abständen und Bewegung. ___ hängt mit ungeordneter Teilchenbewegung zusammen. Beim Schmelzen oder Sieden verändern sich auch ___ und Anordnung. ___ entsteht aus ungeordneter Bewegung. Insgesamt können ___ abnehmen, obwohl einzelne Teilchen in beide Richtungen wandern.",
+        "en": "Remember: ___ changes liquid water into gas without changing the substance. Invisible ___ differs from visible mist droplets. The ___ describes small particles with different ___, distances and motion in solids, liquids and gases. ___ relates to random motion. Melting and boiling also change ___ and arrangement. ___ results from random movement. ___ may decrease even while particles travel both ways."
+      }
+    },
+    {
+      "kind": "compare",
+      "title": {
+        "de": "2. Erklären und vergleichen",
+        "en": "2. Explain and compare"
+      },
+      "intro": {
+        "de": "Erkläre den Zusammenhang in drei bis fünf Sätzen. Nutze passende Begriffe und begründe deine Antwort.",
+        "en": "Explain the connection in three to five sentences. Use relevant terms and justify your answer."
+      },
+      "text": {
+        "de": "Unterscheide Verdunsten und chemische Reaktion.",
+        "en": "Distinguish evaporation from a chemical reaction using substance identity."
+      }
+    },
+    {
+      "kind": "reflect",
+      "title": {
+        "de": "3. Deine Idee für den Alltag",
+        "en": "3. Your idea for everyday life"
+      },
+      "intro": {
+        "de": "Entwickle eine eigene Idee und begründe sie. Mehrere Antworten sind möglich; entscheidend ist deine nachvollziehbare Erklärung.",
+        "en": "Develop and justify your own idea. Several answers are possible; what matters is your reasoning."
+      },
+      "text": {
+        "de": "Eine Animation zeigt Wasserteilchen beim Verdunsten verschwinden. Entwirf drei bessere Bilder: flüssiges Wasser, Übergang und gasförmiges Wasser. Was muss an den Teilchen gleich bleiben?",
+        "en": "An animation makes water particles vanish during evaporation. Design three better pictures: liquid water, transition and gaseous water. What must remain unchanged about the particles?"
+      }
+    }
+  ]
+}

@@ -1,0 +1,329 @@
+{
+  "key": "b2-v01-wie-rekonstruierst-du-verwandtschaft-aus-molekuelen",
+  "title": {
+    "de": "Wie rekonstruierst du Verwandtschaft aus Molekülen?",
+    "en": "How can molecules reveal relationships?"
+  },
+  "summary": {
+    "de": "Verwandtschaft ist nicht immer sichtbar. Wie lassen sich DNA-Ausschnitte wie zusätzliche Spuren einer gemeinsamen Geschichte nutzen?",
+    "en": "Relatedness is not always visible. How can DNA sections offer additional traces of a shared history?"
+  },
+  "icon": "🦴",
+  "accent": "amber",
+  "minutes": 25,
+  "screens": [
+    {
+      "key": "entdecken-1",
+      "title": {
+        "de": "Ist ähnliche Form immer gemeinsame Herkunft?",
+        "en": "Does similar shape always mean common ancestry?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Verwandtschaft ist nicht immer sichtbar. Wie lassen sich DNA-Ausschnitte wie zusätzliche Spuren einer gemeinsamen Geschichte nutzen? Homologie beruht auf gemeinsamer Abstammung, Analogie auf ähnlicher Funktion oder ähnlichen Bedingungen ohne denselben Ursprung des Merkmals. Die Unterscheidung braucht geeignete Vergleiche. Ein hübsches Ähnlichkeitsbild ist deshalb noch kein vollständiger Stammbaumbeleg.",
+            "en": "Relatedness is not always visible. How can DNA sections offer additional traces of a shared history? Homology involves shared ancestry; analogy concerns similar function without the same trait origin. Distinguishing them requires appropriate comparisons, not merely similar-looking images."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Warum ist ähnliche Funktion allein kein Beleg für gemeinsame Herkunft eines Merkmals? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "Why is similar function alone not evidence of shared ancestry of a trait? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-2",
+      "title": {
+        "de": "Was wird in Sequenzen verglichen?",
+        "en": "What is compared in sequences?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Molekulare Daten können entsprechende DNA- oder Proteinabschnitte vergleichen. Übereinstimmungen müssen an geeigneten homologen Stellen betrachtet werden. Zufällig ausgewählte ähnliche Wörter in unterschiedlichen Genen reichen nicht. Die Auswahl des Datensatzes gehört zur Begründung.",
+            "en": "Molecular data compare corresponding DNA or protein regions. Similarities must concern suitable homologous sites. Arbitrary matching sequences do not establish ancestry; dataset selection needs justification."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Warum müssen die verglichenen Sequenzstellen einander entsprechen? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "Why must the compared sequence positions correspond? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-3",
+      "title": {
+        "de": "Wie entsteht daraus ein Stammbaum?",
+        "en": "How can this support a tree?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Ein Stammbaum ist eine Hypothese über Verzweigungen von Abstammung. Gemeinsam abgeleitete Merkmale unterstützen bestimmte Gruppen. Drehen von Zweigen verändert die Aussage nicht. Unterschiedliche Datensätze können scheinbare Konflikte liefern; dann prüft man Methode, Vergleichbarkeit und weitere Befunde.",
+            "en": "A phylogenetic tree is a hypothesis about branching ancestry. Shared derived features support groups. Rotating branches preserves meaning; conflicting datasets require methodological examination and further evidence."
+          }
+        },
+        {
+          "kind": "table",
+          "caption": {
+            "de": "Fiktive homologe Sequenzabschnitte; gleicher Ausschnitt, keine Datierung daraus ableiten",
+            "en": "Fictional homologous sequences; same region, not a dating method"
+          },
+          "head": [
+            {
+              "de": "Art",
+              "en": "Species"
+            },
+            {
+              "de": "Abschnitt",
+              "en": "Sequence"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "de": "A",
+                "en": "A"
+              },
+              {
+                "de": "ACGTAC",
+                "en": "ACGTAC"
+              }
+            ],
+            [
+              {
+                "de": "B",
+                "en": "B"
+              },
+              {
+                "de": "ACGTAT",
+                "en": "ACGTAT"
+              }
+            ],
+            [
+              {
+                "de": "C",
+                "en": "C"
+              },
+              {
+                "de": "TCGGAT",
+                "en": "TCGGAT"
+              }
+            ]
+          ],
+          "highlightFirst": true
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Was bleibt beim Drehen von Stammbaumzweigen gleich? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "What stays the same when tree branches are rotated? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-4",
+      "title": {
+        "de": "Was würde eine Erklärung stärker machen?",
+        "en": "What would strengthen an explanation?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Unabhängige Belege können eine Hypothese stützen. Zusätzliche Sequenzen, Fossilien und andere Merkmale liefern verschiedene Prüfungen. Eine einzelne Prozentzahl reicht nicht automatisch zur sicheren Datierung. Gute Wissenschaft nennt Unsicherheit und sucht Beobachtungen, die zwischen Alternativen unterscheiden.",
+            "en": "Independent evidence can support a hypothesis through sequences, fossils and other traits. One percentage does not automatically provide a date. State uncertainty and seek observations distinguishing alternatives."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Welchen unabhängigen Befund könntest du zu einem DNA-Vergleich ergänzen? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "What independent evidence could you add to a DNA comparison? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "zusammenhaenge",
+      "title": {
+        "de": "Was kannst du jetzt erklären?",
+        "en": "What can you explain now?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Zurück zur Einstiegsfrage: „Wie rekonstruierst du Verwandtschaft aus Molekülen?“ Die Merktabelle verbindet die vier Erklärungen. Wähle zwei davon und zeige, wie sie dir beim Beantworten helfen.",
+            "en": "Return to the opening question: “How can molecules reveal relationships?” The memory table connects four explanations. Choose two and show how they help you answer it."
+          }
+        },
+        {
+          "kind": "table",
+          "caption": {
+            "de": "Vier Zusammenhänge zum Merken",
+            "en": "Four connections to remember"
+          },
+          "head": [
+            {
+              "de": "Deine Frage",
+              "en": "Your question"
+            },
+            {
+              "de": "Die wichtige Idee",
+              "en": "The important idea"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "de": "Ist ähnliche Form immer gemeinsame Herkunft?",
+                "en": "Does similar shape always mean common ancestry?"
+              },
+              {
+                "de": "Homologie beruht auf gemeinsamer Abstammung, Analogie auf ähnlicher Funktion oder ähnlichen Bedingungen ohne denselben Ursprung des Merkmals.",
+                "en": "Homology involves shared ancestry; analogy concerns similar function without the same trait origin."
+              }
+            ],
+            [
+              {
+                "de": "Was wird in Sequenzen verglichen?",
+                "en": "What is compared in sequences?"
+              },
+              {
+                "de": "Molekulare Daten können entsprechende DNA- oder Proteinabschnitte vergleichen.",
+                "en": "Molecular data compare corresponding DNA or protein regions."
+              }
+            ],
+            [
+              {
+                "de": "Wie entsteht daraus ein Stammbaum?",
+                "en": "How can this support a tree?"
+              },
+              {
+                "de": "Ein Stammbaum ist eine Hypothese über Verzweigungen von Abstammung.",
+                "en": "A phylogenetic tree is a hypothesis about branching ancestry."
+              }
+            ],
+            [
+              {
+                "de": "Was würde eine Erklärung stärker machen?",
+                "en": "What would strengthen an explanation?"
+              },
+              {
+                "de": "Unabhängige Belege können eine Hypothese stützen.",
+                "en": "Independent evidence can support a hypothesis through sequences, fossils and other traits."
+              }
+            ]
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "🧩",
+          "title": {
+            "de": "Dein nächster Schritt",
+            "en": "Your next step"
+          },
+          "text": {
+            "de": "Beantworte die Einstiegsfrage mit zwei passenden Fachbegriffen. Ergänze ein eigenes Beispiel oder eine Frage, die noch offen ist. Danach kommen die drei Abschlussaufgaben.",
+            "en": "Answer the opening question using two relevant terms. Add your own example or an unresolved question. The three final activities follow next."
+          }
+        },
+        {
+          "kind": "sources",
+          "items": [
+            {
+              "label": {
+                "de": "Hamburg: Biologie, Studienstufe",
+                "en": "Hamburg: biology, upper secondary"
+              },
+              "url": "https://dokumente.hamburg.de/resource/blob/123038/52efc40f9172394cea670444018b89a3/biologie-gyo-2022-data.pdf#page=20"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "kind": "cloze",
+      "title": {
+        "de": "1. Lückentext",
+        "en": "1. Fill in the blanks"
+      },
+      "intro": {
+        "de": "Ergänze die acht Lücken mit passenden Begriffen aus den Erklärungen. Du darfst zurückblättern.",
+        "en": "Complete the eight gaps using terms from the explanations. You may look back."
+      },
+      "text": {
+        "de": "Zur Erinnerung: ___ beruht auf gemeinsamer Abstammung, ___ auf ähnlicher Funktion oder ähnlichen Bedingungen ohne denselben Ursprung des Merkmals. Molekulare ___ können entsprechende DNA- oder Proteinabschnitte vergleichen. Die Auswahl des ___ gehört zur Begründung. Ein ___ ist eine ___ über Verzweigungen von Abstammung. Zusätzliche Sequenzen, ___ und andere Merkmale liefern verschiedene Prüfungen. Gute Wissenschaft nennt ___ und sucht Beobachtungen, die zwischen Alternativen unterscheiden.",
+        "en": "Remember: ___ involves shared ancestry; ___ concerns similar function without the same trait origin. Molecular ___ compare corresponding DNA or protein regions. Arbitrary matching sequences do not establish ancestry; ___ selection needs justification. A ___ is a ___ about branching ancestry. Independent evidence can support a hypothesis through sequences, ___ and other traits. State ___ and seek observations distinguishing alternatives."
+      }
+    },
+    {
+      "kind": "compare",
+      "title": {
+        "de": "2. Erklären und vergleichen",
+        "en": "2. Explain and compare"
+      },
+      "intro": {
+        "de": "Erkläre den Zusammenhang in drei bis fünf Sätzen. Nutze passende Begriffe und begründe deine Antwort.",
+        "en": "Explain the connection in three to five sentences. Use relevant terms and justify your answer."
+      },
+      "text": {
+        "de": "Vergleiche die drei fiktiven homologen Sequenzen in der Tabelle. Welche beiden sind in diesem Ausschnitt ähnlicher? Begründe eine vorsichtige Verwandtschaftshypothese und nenne eine Grenze.",
+        "en": "Compare the three fictional homologous sequences. Which two are more similar in this region? Propose a cautious relationship and state one limitation."
+      }
+    },
+    {
+      "kind": "reflect",
+      "title": {
+        "de": "3. Deine Idee für den Alltag",
+        "en": "3. Your idea for everyday life"
+      },
+      "intro": {
+        "de": "Entwickle eine eigene Idee und begründe sie. Mehrere Antworten sind möglich; entscheidend ist deine nachvollziehbare Erklärung.",
+        "en": "Develop and justify your own idea. Several answers are possible; what matters is your reasoning."
+      },
+      "text": {
+        "de": "Ergänze zu deiner Verwandtschaftshypothese eine unabhängige Prüfmöglichkeit. Begründe, ob zusätzliche DNA-Abschnitte, Fossilien oder Körpermerkmale geeignet wären.",
+        "en": "Add an independent way to test your relatedness hypothesis. Explain whether additional DNA sections, fossils or body traits would be suitable."
+      }
+    }
+  ]
+}

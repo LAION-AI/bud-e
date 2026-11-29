@@ -1,0 +1,61 @@
+{
+  "pathFile": "02-was-ist-simulation.json",
+  "title": "Was ist Simulation?",
+  "thinkingAfter": [
+    8,
+    18
+  ],
+  "coverage": {
+    "screens": [
+      "Modelle zum Laufen bringen",
+      "Die drei Zutaten",
+      "Vom Tamagotchi zu den Planeten",
+      "Wer rechnet heute für dich?",
+      "Täuschend echt – und trotzdem falsch?"
+    ],
+    "cloze": [
+      "Simulation",
+      "Modell",
+      "Regeln",
+      "Zustand",
+      "Zustand",
+      "Hunger",
+      "Laune",
+      "senkt",
+      "zwanzig",
+      "Zeitschritten",
+      "aufwendiger",
+      "Gravitation",
+      "Position",
+      "Geschwindigkeit",
+      "Modell",
+      "Simulation",
+      "Sims",
+      "Regeln"
+    ],
+    "compare": "Ein Tamagotchi und eine Planeten-Simulation bestehen aus denselben drei Zutaten. Benenne für beide Zustand, Regel und Zeitschritt – und erkläre, was bei der Planeten-Simulation passiert, wenn der Zeitschritt einen Monat statt einer Stunde beträgt.",
+    "reflect": "Plane eine Simulation für die Mensa-Schlange: Was ist der Zustand, was sind zwei Regeln, wie lang ist ein Zeitschritt – und was lässt du bewusst weg?"
+  },
+  "turns": [
+    "Wie würde sich die Schlange in der Mensa verändern, wenn eine zweite Ausgabe öffnet? Du musst nicht sofort den ganzen Mittag umbauen. Du kannst einen vereinfachten Ablauf erst gedanklich oder im Computer durchspielen.",
+    "Eine Simulation ist ein Modell, das sich nach Regeln verändert. Du beschreibst nicht nur einen Zustand, sondern lässt daraus Schritt für Schritt den nächsten entstehen. So untersuchst du Entwicklungen.",
+    "Dafür brauchst du drei Zutaten: einen Ausgangszustand, Veränderungsregeln und eine zeitliche Abfolge. Im einfachen Modell wird dafür oft in gleich langen Zeitschritten gerechnet.",
+    "Der Zustand enthält die gerade wichtigen Werte. Bei einem virtuellen Haustier könnten das Hunger und Laune sein. Bei einem Planeten Position und Geschwindigkeit. Unterschiedliche Aufgaben benötigen unterschiedliche Angaben.",
+    "Eine Regel sagt, was sich wodurch ändert. Beim Haustier könnte Füttern den Hunger um zwanzig Einheiten senken. Das ist eine gewählte Spielregel, keine naturwissenschaftliche Maßeinheit für echten Hunger.",
+    "Bei einer Planetensimulation beschreibt die Gravitation, wie sich die Bewegung verändert. Die aktuellen Positionen und Geschwindigkeiten bestimmen mit, was im nächsten Schritt passiert.",
+    "Der Zeitschritt legt fest, wie weit das Modell jeweils voranschreitet. Eine Sekunde, eine Minute oder eine Stunde können je nach Aufgabe sinnvoll sein. Die Wahl ist Teil des Modells.",
+    "Was könnte passieren, wenn eine Planetensimulation nur einmal im Monat neu rechnet statt stündlich? Überlege, welche Veränderungen innerhalb dieses großen Sprungs übersehen oder nur grob angenähert würden.",
+    "Bei vielen einfachen Rechenverfahren können große Schritte die Genauigkeit deutlich verschlechtern. Kleinere Schritte brauchen dafür meist mehr Rechnungen. Wie klein sie sein müssen, hängt auch vom verwendeten Verfahren ab.",
+    "Kleinere Schritte machen aber kein ungeeignetes Modell automatisch richtig. Wenn eine wichtige Kraft oder eine entscheidende Mensaregel fehlt, kann ein sehr sorgfältig berechnetes Ergebnis trotzdem am wirklichen Ablauf vorbeigehen.",
+    "Du kannst Simulationen mit beobachteten Daten vergleichen. Passt die Entwicklung ungefähr? Wo weicht sie ab? Solche Vergleiche helfen zu erkennen, welche Annahmen verbessert werden müssen.",
+    "Auch Spiele nutzen simulierte Zustände und Regeln. Eine Spielfigur kann Hunger haben oder auf Hindernisse reagieren. Ein lebensechtes Bild beweist nicht, dass die dahinterliegenden Abläufe die Wirklichkeit genau nachbilden.",
+    "Wettermodelle beschreiben zum Beispiel viele miteinander verknüpfte Größen. Ihre Ergebnisse sind Vorhersagen unter Unsicherheit. Dass eine Simulation beeindruckend aussieht, beseitigt diese Unsicherheit nicht.",
+    "Eine Stärke ist das Ausprobieren verschiedener Bedingungen. Du kannst dieselbe Mensa einmal mit vielen und einmal mit wenigen ankommenden Personen durchspielen. Verändere zunächst nur eine Sache.",
+    "So erkennst du eher, welche Annahme für den Unterschied verantwortlich ist. Änderst du gleichzeitig Ausgabezeit, Ankunftsrate und Öffnungsdauer, ist die Ursache schwerer zuzuordnen.",
+    "Für die Vergleichsaufgabe benennst du Zustand, Regel und Zeitschritt beim Haustier und bei den Planeten. Zeige damit, dass die gleiche Grundstruktur sehr unterschiedliche Welten beschreiben kann.",
+    "Erkläre anschließend die Wirkung eines vergrößerten Zeitschritts. Sage nicht einfach schneller oder schlechter, sondern benenne, was übersprungen oder ungenauer berechnet wird und welche Abwägung dahintersteckt.",
+    "Plane nun deine Mensasimulation: Welche Werte gehören in den Zustand? Wie kommen Personen hinzu, wie werden sie bedient? Welche Einzelheiten könntest du weglassen, ohne deine Frage zu verlieren?",
+    "Vielleicht reichen Wartende, Ankünfte pro Minute und Bedienzeiten. Lieblingsgerichte oder Jackenfarben wären für die erste Warteschlangenfrage unnötig. Für andere Fragen könnte die Auswahl wieder anders aussehen.",
+    "Eine Simulation ist kein Blick in eine sichere Zukunft. Sie ist ein Werkzeug, mit dem du Folgen von Annahmen untersuchst. Gerade wenn du die Regeln offenlegst, kannst du damit klügere Fragen stellen."
+  ]
+}

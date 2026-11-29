@@ -1,0 +1,52 @@
+{
+  "pathFile": "04-der-spiegel-nicht-der-richter.json",
+  "title": "Der Spiegel, nicht der Richter",
+  "thinkingAfter": [
+    8,
+    18
+  ],
+  "coverage": {
+    "screens": [
+      "Wie eine Schieflage entsteht",
+      "„Die KI hat entschieden“",
+      "Flüssig und falsch",
+      "Drei Sätze, die alles ändern"
+    ],
+    "cloze": [
+      "Trainingsdaten",
+      "Bias",
+      "Rückkopplung",
+      "Spiegel",
+      "Verantwortung",
+      "bewertet",
+      "Schwelle",
+      "Token",
+      "Halluzination",
+      "geprüft"
+    ],
+    "compare": "Ein Taschenrechner ist bei `7 mal 8` zuverlässiger als jeder Mensch. Ein Sprachmodell ist bei der Frage, wie viele Buchstaben in einem Wort stehen, unzuverlässiger als jedes Kind. Beides sind Computer. Erkläre, woran dieser Unterschied liegt - denk daran, wer die Regeln aufgestellt hat und ob am Ende ein berechnetes Ergebnis steht oder eine Wahrscheinlichkeit. Stell danach einem Sprachmodell zwei Fragen: eine, deren Antwort du sicher kennst, und eine über etwas sehr Seltenes, das du danach nachschlagen kannst. Vergleiche, wie sicher beide Antworten klingen, und leite daraus eine eigene Regel ab, wann du nachprüfst.",
+    "reflect": "Wann hast du zuletzt etwas geglaubt, weil es gut formuliert war? Ein sicher klingender Satz, eine Zahl mit Nachkommastelle, ein Wort, das nach Fachsprache klang. Menschen halten Flüssigkeit für ein Zeichen von Wissen - bei anderen Menschen ist das oft berechtigt, bei einem Sprachmodell nie. Überlege, woran du künftig festmachen willst, ob du etwas glaubst. Und dann die unangenehme Frage: Wo hast du selbst schon einmal sicherer geklungen, als du warst?"
+  },
+  "turns": [
+    "Eine Antwort klingt sicher, freundlich und ausgesprochen klug. Reicht das, um ihr zu glauben? Bei KI-Systemen musst du zwischen überzeugender Formulierung, tatsächlicher Richtigkeit und verantwortlicher Entscheidung unterscheiden.",
+    "Ein lernendes Modell orientiert sich an Beispielen und Trainingszielen. Sind bestimmte Situationen schlecht vertreten, kann es dort häufiger scheitern. Eine solche systematische Schieflage wird Bias genannt.",
+    "Stell dir vor, historische Bewerbungsdaten enthalten ungleiche Chancen. Ein Modell kann diese Muster übernehmen, ohne dass jemand die Ungleichheit ausdrücklich als Regel aufgeschrieben hat. Die Vergangenheit wird dann nicht automatisch gerechter.",
+    "Das Bild vom Spiegel hilft: Daten können vorhandene Verzerrungen sichtbar oder wirksam machen. Aber ein Modell ist kein unveränderter Spiegel; Trainingsverfahren und Auswahl verändern zusätzlich, was daraus entsteht.",
+    "Menschen wählen Daten, Zielgrößen und Einsatzbedingungen. Oft setzen sie auch eine Schwelle, ab der eine Ausgabe Folgen hat. Verantwortung verschwindet deshalb nicht hinter dem Satz, die KI habe entschieden.",
+    "Eine Rückkopplung entsteht, wenn Modellentscheidungen neue Daten beeinflussen, aus denen später wieder gelernt wird. Wer häufiger kontrolliert wird, erscheint möglicherweise auch häufiger in Kontrollstatistiken. Die Schleife kann eine Schieflage verstärken.",
+    "Darum reicht eine schöne durchschnittliche Trefferquote nicht. Frage, für welche Gruppen Fehler auftreten und was sie auslösen. Ein kleiner Fehler bei einer Empfehlung ist etwas anderes als bei einer wichtigen Lebensentscheidung.",
+    "Ein Rechner multipliziert sieben mal acht. Ein Sprachmodell beantwortet eine Frage über ein seltenes Ereignis. Warum erwartest du unterschiedliche Fehlerarten, obwohl beides auf Computern läuft?",
+    "Der Taschenrechner führt eine dafür festgelegte Rechenregel aus. Ein Sprachmodell erzeugt dagegen wahrscheinliche Fortsetzungen anhand seines Modells und des Kontexts. Das erklärt, warum flüssiger Text auch sachlich falsch sein kann.",
+    "Sprachmodelle arbeiten mit Textstücken, sogenannten Tokens. Ein Token muss kein ganzes Wort sein. Das System sagt wiederholt nächste Textstücke voraus und kann dadurch längere Antworten erzeugen.",
+    "Manche Systeme dürfen zusätzlich Rechenwerkzeuge oder Quellenabfragen benutzen. Das kann helfen, ist aber keine Garantie. Entscheidend bleibt, ob das passende Werkzeug tatsächlich verwendet und sein Ergebnis richtig eingeordnet wurde.",
+    "Eine erfundene Behauptung oder Quelle wird häufig Halluzination genannt. Das Wort soll nicht bedeuten, dass die Maschine etwas erlebt. Es beschreibt hier eine Ausgabe, die nicht zuverlässig durch passende Tatsachen gedeckt ist.",
+    "Auch eine genaue Zahl oder ein wissenschaftlich klingender Name kann erfunden sein. Der Ton verrät dir das nicht sicher. Bitte bei wichtigen Fakten um überprüfbare Belege und kontrolliere sie selbst.",
+    "Für Formulierungen, Ideen oder erste Erklärungen kann ein Sprachmodell hilfreich sein. Bei persönlichen, fachlich wichtigen oder folgenreichen Aussagen brauchst du zusätzliche Prüfung. Vertrauen sollte von Aufgabe und Nachweis abhängen.",
+    "In der Vergleichsaufgabe stellst du eine Frage mit sicher bekannter Antwort und eine seltenere, nachprüfbare. Halte fest, wie beide Antworten klingen und welche Belege tatsächlich tragen.",
+    "Du suchst dabei nicht bloß einen peinlichen Fehler. Du untersuchst, ob die sprachliche Sicherheit zur nachweisbaren Richtigkeit passt. Aus dieser Beobachtung kannst du eine eigene Prüfregel ableiten.",
+    "Bei Entscheidungen über Menschen sollte eine erreichbare zuständige Stelle erklären und korrigieren können. Ein technisches Ergebnis allein beantwortet nicht die Frage, ob das Verfahren angemessen und fair ist.",
+    "Wann hast du selbst schon sicherer geklungen, als du warst? Was hätte deinem Gegenüber geholfen, die Unsicherheit zu erkennen? Überlege, welche ehrlichen Formulierungen du künftig auch von digitalen Assistenten erwartest.",
+    "Du darfst eine hilfreiche Antwort nutzen und sie trotzdem prüfen. Kritisches Fragen ist kein Misstrauen gegen jede Technik, sondern Teil eines verantwortlichen Umgangs mit nützlichen und fehleranfälligen Werkzeugen.",
+    "Nimm drei Fragen mit: Welche Daten und Ziele stecken dahinter? Wie wurde die Aussage überprüft? Und wer trägt die Verantwortung für ihre Folgen? Damit schaust du hinter die glänzende Oberfläche einer Antwort."
+  ]
+}

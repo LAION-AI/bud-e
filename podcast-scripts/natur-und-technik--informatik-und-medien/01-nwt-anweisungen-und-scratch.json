@@ -1,0 +1,38 @@
+{
+  "pathFile": "anweisungen-und-scratch.json",
+  "title": "Versteht ein Computer „Mach mal schön“?",
+  "thinkingAfter": [6, 16],
+  "coverage": {
+    "screens": ["Deine Spielfigur braucht klare Schritte", "Nicht alles zehnmal aufschreiben", "Eine Entscheidung im Programm"],
+    "cloze": ["Algorithmus", "Reihenfolge", "Programm", "Blöcke", "Schleife", "vier Vierteldrehungen", "Bedingung", "Debugging"],
+    "compare": "Vier einzelne Anweisungen zum Gehen von jeweils 60 Schritten mit einer Schleife vergleichen, die dieselbe Anweisung viermal ausführt; gleichbleibende Wirkung und übersichtlichere Darstellung erklären.",
+    "reflect": "Ein eigenes kleines Spiel oder eine Alltagshilfe mit Start, Wiederholung und Wenn-dann-Entscheidung erfinden und begründet beschreiben."
+  },
+  "turns": [
+    "Stell dir eine Spielfigur vor, die genau deinen Anweisungen folgt. Du sagst: Geh ein bisschen nach dort. Wo soll sie denn nun wirklich hin?",
+    "Für einen Menschen wäre vielleicht die Richtung sichtbar. Die Figur braucht dagegen Anweisungen, die im Programm eindeutig genug beschrieben sind.",
+    "Eine klare Folge von Schritten, die eine Aufgabe löst, heißt Algorithmus. Auch ein Kochrezept oder eine Bauanleitung kann ähnlich aufgebaut sein.",
+    "Dabei zählt die Reihenfolge. Erst legst du einen Samen in die Erde, danach gießt du. Vertauschte Schritte können ein anderes Ergebnis liefern.",
+    "Ein Computerprogramm formuliert solche Anweisungen so, dass ein Computer sie ausführen kann. Er errät nicht zuverlässig, was du eigentlich gemeint hast.",
+    "Zeichne ein Kästchenfeld und beschreibe einen Weg mit vier bis sechs eindeutigen Schritten. Eine andere Person bewegt ihren Finger nur nach deinen Angaben.",
+    "Wenn ihr verschieden ankommt, schaut gemeinsam nach der unklaren Stelle. Welche Richtung und welche Anzahl von Schritten wären genauer gewesen?",
+    "Nun soll die Figur einen Quadratweg laufen. Für jede Seite geht sie gleich weit und dreht sich danach um eine Vierteldrehung.",
+    "Diese Abfolge wiederholt sie viermal. Eine Wiederholung spart gleichartige Anweisungen; beim Programmieren heißt so eine Wiederholung Schleife.",
+    "In Scratch kannst du farbige Befehlsblöcke verbinden. Ein Startblock reagiert zum Beispiel darauf, dass du die grüne Flagge anklickst.",
+    "Darunter setzt du eine Wiederholung mit vier Durchläufen. In diese Schleife kommen die beiden Anweisungen: sechzig Schritte gehen und neunzig Grad drehen.",
+    "Neunzig Grad sind eine Vierteldrehung. Nach vier gleich langen Seiten und vier solchen Drehungen ist die Figur auf dem Quadratweg zurück.",
+    "Aber zeichnet sie dabei automatisch eine sichtbare Linie? Nein. Ohne Stift läuft die Figur den Weg, hinterlässt aber keine gezeichnete Linie.",
+    "Wenn du Scratch zur Verfügung hast, kannst du den Weg dort bauen. Sonst zeichne die Blockfolge auf Papier und erkläre die vier Wiederholungen.",
+    "Vergleiche nun viermal hintereinander den Befehl, sechzig Schritte zu gehen, mit einer Schleife, die genau diesen Befehl viermal ausführt.",
+    "Was bleibt dabei gleich, und was wird übersichtlicher? Antworte in zwei bis drei Sätzen und nimm ein Beispiel aus dem Lernpfad dazu.",
+    "Eine Schleife fasst wiederholte Anweisungen zusammen. Achte beim Quadrat zusätzlich darauf, dass sowohl das Gehen als auch das Drehen innerhalb der Schleife stehen.",
+    "Was passiert, wenn die Figur den Rand berührt? Eine Bedingung ist eine prüfbare Frage, die hier mit Ja oder Nein beantwortet werden kann.",
+    "Falls die Figur den Rand berührt, dann soll sie sich umdrehen. So wird die überprüfte Bedingung mit einer Handlung verbunden.",
+    "Und wenn die Figur beim Quadrat nur dreimal abbiegt? Überlege zuerst selbst, wo du im Ablauf nach dem Fehler suchen würdest.",
+    "Bei der Fehlersuche, auch Debugging genannt, prüfst du Reihenfolge, Wiederholung und Bedingung Schritt für Schritt. Kontrolliere etwa, wie oft das Drehen ausgeführt wird.",
+    "Ein Fehler ist eine Gelegenheit, die Anweisungen zu verbessern, kein Beweis gegen deine Fähigkeiten. Du kannst eine Änderung ausprobieren und das Ergebnis erneut beobachten.",
+    "Für die Lücken helfen dir Begriffe wie Algorithmus, Programm, Blöcke, Schleife und Bedingung. Denk auch an die Reihenfolge und an die vier Vierteldrehungen.",
+    "Zum Schluss erfindest du ein kleines Spiel oder eine Alltagshilfe. Beschreibe einen Start, eine Wiederholung und eine eigene Wenn-dann-Entscheidung.",
+    "Deine begründete Idee zählt; es gibt hier nicht nur eine bestimmte Musterantwort. Und vielleicht wird aus deinem genauen Ablauf sogar ein kleines Programm."
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "pathFile": "deine-daten-deine-entscheidung.json",
+  "title": "Muss das Internet alles über dich wissen?",
+  "coverage": {
+    "screens": ["Ein Profil ist nicht dein ganzes Leben", "Der Schlüssel bleibt bei dir", "Klingt sicher – ist es auch belegt?"],
+    "cloze": ["personenbezogene Daten", "Pseudonym", "Erlaubnis", "Passwort", "erraten", "einzigartiges Passwort je Konto", "Belege", "Hilfe"],
+    "compare": "Eine selbstsicher klingende KI-Antwort mit einem Fachtext mit überprüfbaren Belegen vergleichen und eine für eine Nachfrage unnötige private Angabe benennen.",
+    "reflect": "Drei freundliche Klassenchat-Regeln zu persönlichen Daten, Nachrichtenprüfung und respektvollem Umgang gestalten."
+  },
+  "thinkingAfter": [8, 17, 24],
+  "turns": [
+    "Ein Spiel fragt nach deinem Namen. Muss dort unbedingt dein echter Name stehen, und welche Angaben sind für das Spiel überhaupt nötig?",
+    "Ein Name, eine Adresse, ein Foto oder ein Standort können personenbezogene Daten sein. Das sind Angaben, die zu einer Person gehören oder sie erkennbar machen können.",
+    "Ein Pseudonym ist ein erfundener Anzeigename. Es kann helfen, weniger preiszugeben, macht eine Person aber nicht automatisch unerkennbar.",
+    "Auch andere Hinweise können zusammen etwas über jemanden verraten. Überlege deshalb bei jeder Anfrage, welche Angaben wirklich nötig sind und wer sie sehen kann.",
+    "Für diese Übung erfindest du ein Profil für eine Fantasiefigur. Welche zwei Angaben wären unnötig privat? Verwende dafür bitte keine echten Daten.",
+    "Teile keine privaten Daten in öffentlichen Chats oder mit einer KI. Für eine allgemeine Frage über ein Spiel reichen meist erfundene oder allgemeine Angaben.",
+    "Bevor du Fotos anderer Menschen teilst, frage sie um Erlaubnis. Einmal Geteiltes kann weiterkopiert werden, auch wenn du es später selbst entfernst.",
+    "Im Klassenchat muss niemand persönliche Geschichten oder Bilder preisgeben, um dazuzugehören. Respekt heißt auch, ein Nein anzunehmen und Grenzen zu beachten.",
+    "Nun stell dir eine Nachricht vor: Du sollst etwas gewonnen haben und dafür dein Passwort eingeben. Welche zwei sicheren Reaktionen fallen dir ein?",
+    "Gib dein Passwort dort nicht ein und prüfe die Nachricht mit einer vertrauten erwachsenen Person, bevor du Daten eingibst. Einen echten Gewinn behaupten wir hier nicht.",
+    "Auch unerwartete Links können täuschen. Frage bei Unsicherheit nach, statt dich von einer dringenden Nachricht unter Druck setzen zu lassen.",
+    "Ein Passwort schützt den Zugang zu einem Konto. Es sollte lang und schwer zu erraten sein und nur für dieses eine Konto verwendet werden.",
+    "Der Name eines Haustiers ist kein gutes Geheimnis, wenn andere ihn kennen oder erraten können. Teile ein Passwort nicht im Klassenchat.",
+    "Ein Passwortmanager kann verschiedene Passwörter verwalten. Sprich mit einer vertrauten erwachsenen Person ab, wie du ein solches Werkzeug nutzen kannst.",
+    "Hilfe zu holen ist klug und nicht peinlich. Schreibe für unsere Übung kein echtes Passwort auf und sage auch uns keines.",
+    "Jetzt zu einer anderen Nachricht: Ein kurzes Video behauptet, ein bestimmtes Tier brauche nie Wasser. Die Aussage ist hier erfunden und soll geprüft werden.",
+    "Frage dich, wer das Video veröffentlicht hat und wie alt die Information ist. Suche außerdem eine passende verlässliche Fachquelle, die die Behauptung prüfbar macht.",
+    "Welche Quelle und welche zwei Prüffragen würdest du für diese Tierbehauptung auswählen? Du musst nicht sofort entscheiden, ob die Aussage stimmt.",
+    "Werbung möchte etwas verkaufen. Das macht nicht automatisch jede Aussage falsch, ist aber ein guter Grund, nach Absicht und überprüfbaren Belegen zu fragen.",
+    "Eine KI kann sehr sicher klingen und trotzdem Fehler machen. Selbstsicheres Auftreten ist kein Beweis; vergleiche wichtige Aussagen mit einer passenden Fachquelle.",
+    "Ein Foto zeigt ebenfalls nur einen Ausschnitt. Was außerhalb des Bildes liegt oder wann es entstand, lässt sich daraus nicht immer erkennen.",
+    "In der Vergleichsaufgabe stehen eine selbstsichere KI-Antwort und ein Fachtext mit überprüfbaren Belegen nebeneinander. Warum ist der Tonfall allein kein Nachweis?",
+    "Nenne dabei auch eine Angabe, die du für eine Nachfrage nicht teilen solltest. Du kannst eine erfundene Angabe verwenden und musst nichts Persönliches erzählen.",
+    "Überlege zum Schluss drei freundliche Regeln für euren Klassenchat: eine zu persönlichen Daten, eine zur Prüfung von Nachrichten und eine zum respektvollen Umgang.",
+    "Du kannst deine Ideen begründen, ohne private Beispiele aus deiner Klasse zu nennen. Für die Lücken helfen Pseudonym, Erlaubnis, Passwort, Belege und Hilfe."
+  ]
+}

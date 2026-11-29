@@ -1,0 +1,293 @@
+{
+  "key": "c1-r01-was-ist-anders-wenn-etwas-schmilzt-oder-verbrennt",
+  "title": {
+    "de": "Was ist anders, wenn etwas schmilzt oder verbrennt?",
+    "en": "What differs between melting and burning?"
+  },
+  "summary": {
+    "de": "Eis schmilzt, Holz verbrennt: Beides verändert sich sichtbar. Aber nur bei einem Vorgang entstehen neue Stoffe. Woran erkennst du den Unterschied?",
+    "en": "Ice melts and wood burns: both visibly change, but only one produces new substances. How can you distinguish them?"
+  },
+  "icon": "✨",
+  "accent": "amber",
+  "minutes": 20,
+  "podcast": {
+    "src": "/learning-audio/sha256-c7592b2ff96ae5d0b43d0c8dd824cb9b57badc658113cc634b6cba45f20c1bf8.mp3",
+    "language": "de",
+    "filename": "c1-r01-was-ist-anders-wenn-etwas-schmilzt-oder-verbrennt.mp3",
+    "transcript": "/learning-audio/sha256-677e4ea7b42bab9c9bc8819a26d1dd3cbab167fc26873b1cd7ee051d94c015e6.txt",
+    "durationSeconds": 170.49
+  },
+  "screens": [
+    {
+      "key": "entdecken-1",
+      "title": {
+        "de": "Ist jede sichtbare Veränderung eine Reaktion?",
+        "en": "Is every visible change a reaction?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Eis schmilzt, Holz verbrennt: Beides verändert sich sichtbar. Aber nur bei einem Vorgang entstehen neue Stoffe. Woran erkennst du den Unterschied? Eine chemische Reaktion bildet neue Stoffe mit anderen Eigenschaften. Edukte sind Ausgangsstoffe, Produkte die entstandenen Stoffe. Beim Schmelzen bleibt dagegen die Stoffidentität erhalten. Eine sichtbare Veränderung allein reicht deshalb nicht für eine sichere Zuordnung.",
+            "en": "Ice melts and wood burns: both visibly change, but only one produces new substances. How can you distinguish them? A chemical reaction forms new substances. Reactants become products. Melting preserves substance identity. Visible change alone does not establish a reaction."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Warum bleibt geschmolzenes Eis derselbe Stoff? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "Why does melted ice remain the same substance? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-2",
+      "title": {
+        "de": "Was bedeuten Blasen und Farbänderung?",
+        "en": "What do bubbles and colour changes mean?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Gasentwicklung oder Farbänderung können Hinweise liefern. Blasen entstehen aber auch beim Sieden ohne neue Stoffbildung. Du brauchst mehrere passende Beobachtungen und eine begründete Deutung. Ein Effekt ist keine fertige Erklärung für seinen eigenen Ursprung.",
+            "en": "Gas evolution or colour change can provide clues. Boiling also creates bubbles without forming a new substance. Multiple observations and justified interpretation are needed."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Warum beweisen Blasen allein keine chemische Reaktion? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "Why do bubbles alone not prove a chemical reaction? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-3",
+      "title": {
+        "de": "Kann eine Reaktion umgekehrt werden?",
+        "en": "Can a reaction be reversed?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Umkehrbarkeit bedeutet, dass unter passenden Bedingungen ein Rückweg möglich ist. Das geschieht nicht immer spontan oder ohne Aufwand. Aus Produkten können durch geeignete weitere Reaktionen wieder Ausgangsstoffe entstehen. Daraus folgt keine einfache Rückspultaste für jeden Alltagsvorgang.",
+            "en": "Reversibility means a reverse pathway is possible under appropriate conditions, not necessarily spontaneously or without effort. It does not provide a universal rewind button."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Warum ist Umkehrbarkeit keine einfache Rückspultaste? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "Why is reversibility not a simple rewind button? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-4",
+      "title": {
+        "de": "Was wird wirklich umgebaut?",
+        "en": "What is actually rearranged?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Im Teilchenmodell werden Atome neu angeordnet. Stoffumwandlung bedeutet nicht, dass Masse aus dem Nichts entsteht. Für eine genaue Erklärung musst du Systemgrenzen beachten: Gas kann zu- oder abströmen. Beobachtbare Stoffwelt und erklärendes Modell sind verschiedene Ebenen.",
+            "en": "In a particle model, atoms are rearranged. Chemical change does not create mass from nothing. System boundaries matter because gases can enter or leave."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Was wird bei einer gewöhnlichen chemischen Reaktion neu angeordnet? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "What is rearranged in an ordinary chemical reaction? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "zusammenhaenge",
+      "title": {
+        "de": "Was kannst du jetzt erklären?",
+        "en": "What can you explain now?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Zurück zur Einstiegsfrage: „Was ist anders, wenn etwas schmilzt oder verbrennt?“ Die Merktabelle verbindet die vier Erklärungen. Wähle zwei davon und zeige, wie sie dir beim Beantworten helfen.",
+            "en": "Return to the opening question: “What differs between melting and burning?” The memory table connects four explanations. Choose two and show how they help you answer it."
+          }
+        },
+        {
+          "kind": "table",
+          "caption": {
+            "de": "Vier Zusammenhänge zum Merken",
+            "en": "Four connections to remember"
+          },
+          "head": [
+            {
+              "de": "Deine Frage",
+              "en": "Your question"
+            },
+            {
+              "de": "Die wichtige Idee",
+              "en": "The important idea"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "de": "Ist jede sichtbare Veränderung eine Reaktion?",
+                "en": "Is every visible change a reaction?"
+              },
+              {
+                "de": "Eine chemische Reaktion bildet neue Stoffe mit anderen Eigenschaften.",
+                "en": "A chemical reaction forms new substances."
+              }
+            ],
+            [
+              {
+                "de": "Was bedeuten Blasen und Farbänderung?",
+                "en": "What do bubbles and colour changes mean?"
+              },
+              {
+                "de": "Gasentwicklung oder Farbänderung können Hinweise liefern.",
+                "en": "Gas evolution or colour change can provide clues."
+              }
+            ],
+            [
+              {
+                "de": "Kann eine Reaktion umgekehrt werden?",
+                "en": "Can a reaction be reversed?"
+              },
+              {
+                "de": "Umkehrbarkeit bedeutet, dass unter passenden Bedingungen ein Rückweg möglich ist.",
+                "en": "Reversibility means a reverse pathway is possible under appropriate conditions, not necessarily spontaneously or without effort."
+              }
+            ],
+            [
+              {
+                "de": "Was wird wirklich umgebaut?",
+                "en": "What is actually rearranged?"
+              },
+              {
+                "de": "Im Teilchenmodell werden Atome neu angeordnet.",
+                "en": "In a particle model, atoms are rearranged."
+              }
+            ]
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "🧩",
+          "title": {
+            "de": "Dein nächster Schritt",
+            "en": "Your next step"
+          },
+          "text": {
+            "de": "Beantworte die Einstiegsfrage mit zwei passenden Fachbegriffen. Ergänze ein eigenes Beispiel oder eine Frage, die noch offen ist. Danach kommen die drei Abschlussaufgaben.",
+            "en": "Answer the opening question using two relevant terms. Add your own example or an unresolved question. The three final activities follow next."
+          }
+        },
+        {
+          "kind": "sources",
+          "items": [
+            {
+              "label": {
+                "de": "Hamburg: Chemie, Gymnasium",
+                "en": "Hamburg: chemistry curriculum"
+              },
+              "url": "https://dokumente.hamburg.de/resource/blob/798504/525ea40e785e1788a07082bfd216a72d/chemie-data.pdf#page=26"
+            },
+            {
+              "label": {
+                "de": "Hamburg: Chemie, Stadtteilschule",
+                "en": "Hamburg: comprehensive school chemistry"
+              },
+              "url": "https://dokumente.hamburg.de/resource/blob/798370/d2ebe12ab087b60136959e18fc89074a/chemie-data.pdf#page=29"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "kind": "cloze",
+      "title": {
+        "de": "1. Lückentext",
+        "en": "1. Fill in the blanks"
+      },
+      "intro": {
+        "de": "Ergänze die acht Lücken mit passenden Begriffen aus den Erklärungen. Du darfst zurückblättern.",
+        "en": "Complete the eight gaps using terms from the explanations. You may look back."
+      },
+      "text": {
+        "de": "Zur Erinnerung: Eine chemische ___ bildet neue Stoffe mit anderen Eigenschaften. ___ sind Ausgangsstoffe, Produkte die entstandenen Stoffe. ___ oder Farbänderung können Hinweise liefern. Blasen entstehen aber auch beim ___ ohne neue Stoffbildung. ___ bedeutet, dass unter passenden Bedingungen ein Rückweg möglich ist. Das geschieht nicht immer spontan oder ohne ___. Im Teilchenmodell werden ___ neu angeordnet. Für eine genaue Erklärung musst du ___ beachten: Gas kann zu- oder abströmen.",
+        "en": "Remember: A chemical ___ forms new substances. ___ become products. ___ or colour change can provide clues. ___ also creates bubbles without forming a new substance. ___ means a reverse pathway is possible under appropriate conditions, not necessarily spontaneously or without ___. In a particle model, ___ are rearranged. ___ matter because gases can enter or leave."
+      }
+    },
+    {
+      "kind": "compare",
+      "title": {
+        "de": "2. Erklären und vergleichen",
+        "en": "2. Explain and compare"
+      },
+      "intro": {
+        "de": "Erkläre den Zusammenhang in drei bis fünf Sätzen. Nutze passende Begriffe und begründe deine Antwort.",
+        "en": "Explain the connection in three to five sentences. Use relevant terms and justify your answer."
+      },
+      "text": {
+        "de": "Vergleiche Eisschmelzen und Holzverbrennung. Begründe jeweils, ob die Stoffidentität erhalten bleibt oder neue Stoffe entstehen.",
+        "en": "Compare melting ice and burning wood. Explain whether substance identity remains or new substances form."
+      }
+    },
+    {
+      "kind": "reflect",
+      "title": {
+        "de": "3. Deine Idee für den Alltag",
+        "en": "3. Your idea for everyday life"
+      },
+      "intro": {
+        "de": "Entwickle eine eigene Idee und begründe sie. Mehrere Antworten sind möglich; entscheidend ist deine nachvollziehbare Erklärung.",
+        "en": "Develop and justify your own idea. Several answers are possible; what matters is your reasoning."
+      },
+      "text": {
+        "de": "Ein Kommentar sagt: „Alles, was anders aussieht, ist eine chemische Reaktion.“ Entwirf eine kurze Antwort mit einem Gegenbeispiel und einem passenden Prüfkriterium.",
+        "en": "A comment says: “Anything that looks different is a chemical reaction.” Reply with a counterexample and a suitable criterion."
+      }
+    }
+  ]
+}

@@ -11,6 +11,13 @@
   "icon": "🌱",
   "accent": "emerald",
   "minutes": 12,
+  "podcast": {
+    "src": "/learning-audio/lernweg-4c05766f-nwt-natur-vor-der-schultuer-de-q4ffa76accb.mp3",
+    "language": "de",
+    "filename": "nwt-natur-vor-der-schultuer.mp3",
+    "transcript": "/learning-audio/lernweg-4c05766f-nwt-natur-vor-der-schultuer-de-q4ffa76accb.txt",
+    "durationSeconds": 219.264
+  },
   "screens": [
     {
       "key": "entdecken-1",

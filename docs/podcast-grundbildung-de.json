@@ -1,0 +1,85 @@
+{
+  "date": "2026-11-10",
+  "scope": "informatik/grundbildung",
+  "language": "de",
+  "bestOf": 8,
+  "scriptDirectory": "podcast-scripts/grundbildung",
+  "scriptCount": 6,
+  "speechTurns": 138,
+  "spokenWords": 5098,
+  "acceptedProductionBatches": 3,
+  "expectedCandidates": 1104,
+  "status": "Alle sechs Grundbildungs-Podcasts auf beiden Domains und im Schumann-Raum freigeschaltet und im echten Browser getestet. Vier Beiträge ausdrücklich neu aufgenommen und geprüft eingesetzt; bisherige JPEG-Neuaufnahme erhalten. Keine weiteren offenen Grundbildungsfolgen.",
+  "publishedKeys": [
+    "what-is-a-computer",
+    "bits-and-bytes",
+    "pixels-and-resolution",
+    "pixels-and-megapixels",
+    "how-email-works",
+    "exponential-growth"
+  ],
+  "publications": [
+    {
+      "key": "what-is-a-computer",
+      "durationSeconds": 365.088,
+      "sha256": "e1d751fd912368fa6d9daa5ddeb9ac405242405ee8112e43b14fd5d4eb449fd8",
+      "bestOf": 8
+    },
+    {
+      "key": "bits-and-bytes",
+      "durationSeconds": 326.376,
+      "sha256": "74375fb278e0585180e87a4dedae877239046adc9c64b5bd267f4842c9ca2274",
+      "bestOf": 8
+    },
+    {
+      "key": "pixels-and-resolution",
+      "durationSeconds": 330.936,
+      "sha256": "48f9a4fa2c6dd5ba45c6faff4ab566aec52be7343890c302b748e9bb6fc4b119",
+      "bestOf": 8
+    },
+    {
+      "key": "pixels-and-megapixels",
+      "durationSeconds": 342.744,
+      "sha256": "ee3c32830540fdabde2e0b3cc17d109259cdc68b82cede918926ba84c6eb70b9",
+      "bestOf": 8
+    },
+    {
+      "key": "how-email-works",
+      "durationSeconds": 371.376,
+      "sha256": "f0a523745683b6dd7e5bd89692b073295e8cdebea7c76d93d151b9fe87380016",
+      "bestOf": 8
+    },
+    {
+      "key": "exponential-growth",
+      "durationSeconds": 378.408,
+      "sha256": "a1a129972ca1da671b3faad5dc65cdc436d96085255a0231bc2e352ebe0a0cfd",
+      "bestOf": 8
+    }
+  ],
+  "topics": [
+    "Was ist ein Computer?",
+    "Von Bits und Bytes",
+    "Pixel und Auflösung",
+    "Von Pixeln und Megapixeln",
+    "Wie eine E-Mail funktioniert",
+    "Exponentielles Wachstum"
+  ],
+  "production": "Best-of-8, Temperatur 1, CFG 2,5; bestehende Referenzstimmen unverändert. Keine Verringerung von N und kein Beenden anderer GPU-Dienste. Bekannte Sitzung und Idempotenzschlüssel verhindern Doppelaufträge; Rate-Limits werden eingehalten.",
+  "review": "Nach Fertigstellung automatischer Download und unabhängige lokale Beitrags-/Ganzfolgen-ASR. Warnungen separat redaktionell prüfen; keine automatische Veröffentlichung und keine menschliche Hörprüfung behaupten.",
+  "preservedContent": "Die sechs bisher eingebauten Grundbildungs-Pfade sind zusätzlich identisch als JSON-Dateien exportiert, damit Audio-Metadaten ohne erneuten App-Build ergänzt werden können. Beide Sprachen, Lernseiten und Aufgaben inhaltlich unverändert; Gleichheit automatisch geprüft. Kein weiterer englischer Podcast erzeugt.",
+  "clarifications": [
+    "Computerhistorie als Teamgeschichte; Bombe/Enigma von Colossus/Lorenz trennen.",
+    "Zwei elektrische Zustände sind ein Modell; Byte ist nicht immer genau ein Textzeichen.",
+    "Ältere 1024er-Bezeichnungen in der Aufgabe von den genauen binären KiB/MiB-Namen unterscheiden.",
+    "Pixelraster von Farbtiefe, Sensorqualität und komprimierter Dateigröße unterscheiden.",
+    "Zwei-Byte-Kürzel und halbe Bytes ausdrücklich als Modellrechnung kennzeichnen; echte Formatkosten mitzählen.",
+    "Verlust entsteht bei erneuter verlustbehafteter Kodierung, nicht durch jedes Öffnen oder unveränderte Kopieren.",
+    "Lokale Mailkopien sind möglich; nicht jeder verschlüsselte Anbieter verwendet IMAP in seinen eigenen Apps.",
+    "Transportverschlüsselung ist nicht Ende-zu-Ende-Verschlüsselung. Serverland allein bestimmt weder vollständigen Schutz noch die gesamte Rechtslage.",
+    "Schüler nur mit freigegebenem Testkonto arbeiten lassen, keine unbeaufsichtigte Registrierung oder echten persönlichen Daten verlangen.",
+    "Hersteller-Spitzenwerte und Erdenvergleich als idealisiertes Modell erklären. Investitionsprognosen und Apollo-Vergleich mit Datum und Umrechnung begrenzen."
+  ],
+  "rollout": "Stand11.11.:26 von313 deutschen Lernpodcasts veröffentlicht,287 fehlen. Alle6Grundbildungsfolgen und die ersten2Scratchfolgen live.16weitereSkripte bereit,271weitereFolgen benötigen nochSkripte. Die begrenzte Produktionswarteschlange wird nachgefüllt; fehlendeSkripte sind keineGPU-Aufträge.",
+  "storage": "Neue private Audiodaten auf dem großen Datenlaufwerk außerhalb der Git-Repos; öffentliche freigegebene MP3 und Hörskripte weiterhin über /learning-audio/. Private Receipts, Tokens und Sitzungen nicht veröffentlichen.",
+  "ui": "Player, MP3-Download und Suchtreffer-Kennzeichnung nur bei passender Seitensprache. Auf beiden Domains für Desktop und Mobil live getestet; Teilen aus /schuhmann und die BM25-Suche bleiben funktionsfähig."
+}

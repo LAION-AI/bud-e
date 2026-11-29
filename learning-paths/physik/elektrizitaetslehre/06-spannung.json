@@ -11,6 +11,13 @@
   "icon": "⚡",
   "accent": "amber",
   "minutes": 12,
+  "podcast": {
+    "src": "/learning-audio/elektrizitaetslehre-spannung-de.mp3",
+    "language": "de",
+    "filename": "spannung.mp3",
+    "transcript": "/learning-audio/elektrizitaetslehre-spannung-de.txt",
+    "durationSeconds": 246.912
+  },
   "screens": [
     {
       "key": "antrieb",

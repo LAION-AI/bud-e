@@ -1,0 +1,35 @@
+{
+  "pathFile": "03-zehnmal-dasselbe.json",
+  "title": "Zehnmal dasselbe, einmal geschrieben",
+  "thinkingAfter": [8, 18],
+  "coverage": {
+    "screens": ["Wiederholung statt Blockturm, Quadrat und äußere Drehwinkel", "Zählschleife, bedingte Schleife, fortlaufend; erreichbares Ende und Stoppknopf", "Alltagsbeispiele und zwei ineinanderliegende Schleifen", "Rotierte Quadrate, veränderliche Schrittweite und Muster ohne falsche Stern-Garantie"],
+    "cloze": ["Schleife", "Zählschleife", "Bedingung", "fortlaufend", "Endlosschleife", "360", "90", "verschachtelte"],
+    "compare": "Genau zwanzig einzelne Schritte und Laufen bis zum Rand bauen; Zähl- und Bedingungswissen unterscheiden",
+    "reflect": "Wiederkehrende Alltagsarbeit von freiwilligem Üben unterscheiden und gewünschte Automatisierung begründen"
+  },
+  "turns": [
+    "Du willst ein Muster zeichnen. Einmal laufen, drehen, wieder laufen, wieder drehen. Nach wenigen Seiten stapeln sich die Bausteine. Wie wäre es, wenn du die wiederkehrende Idee nur einmal hinschreiben müsstest? Genau dafür gibt es Schleifen.",
+    "Eine Schleife wiederholt die Anweisungen in ihrem Inneren. Du gibst also nicht jeden einzelnen Durchgang neu an. Das spart Schreibarbeit und hilft beim Ändern: Soll die Seite länger werden, änderst du den einen Bewegungsblock statt vieler kopierter Blöcke.",
+    "Für ein Quadrat brauchst du vier gleich lange Seiten und nach jeder Seite eine Drehung um neunzig Grad. Ziehe in Scratch wiederhole viermal in den Ablauf. In die Schleife gehören gehe hundert Schritte und drehe dich um neunzig Grad.",
+    "Damit du die Spur sehen kannst, ergänze bei Bedarf die Malstift-Erweiterung und schalte den Stift ein. Beginne an einer geeigneten Stelle auf der Bühne. Lösche alte Zeichnungen vor dem Vergleich, sonst vermischen sich mehrere Versuche zu einem scheinbar falschen Muster.",
+    "Warum ausgerechnet neunzig Grad? Viermal neunzig ergibt eine volle Drehung von dreihundertsechzig Grad. Beim regelmäßigen Dreieck drehst du nach jeder Seite um hundertzwanzig Grad. Das ist der äußere Drehwinkel, nicht der innere Winkel des Dreiecks.",
+    "Mit acht gleichen Seiten und fünfundvierzig Grad pro Drehung erhältst du ein regelmäßiges Achteck. Viele kurze Seiten können annähernd wie ein Kreis aussehen. Ein Vieleck mit sehr vielen Ecken bleibt in diesem Modell trotzdem ein Vieleck, kein mathematisch exakter Kreis.",
+    "Für vier Seiten passt eine Zählschleife: Die Anzahl steht schon vorher fest. In Scratch steht diese Anzahl im Block für die Wiederholung. Nach allen Durchgängen geht es mit dem nächsten Block weiter.",
+    "Und wenn die Katze bis zum Bühnenrand laufen soll? Weißt du vorher, wie viele kleine Schritte sie von jeder möglichen Startposition aus braucht? Überlege, welche Frage du während des Laufens wiederholt prüfen könntest, statt eine feste Zahl zu raten.",
+    "Dafür passt wiederhole bis mit einer Bedingung: zum Beispiel bis der Rand berührt wird. Solange die Bedingung noch falsch ist, läuft die Wiederholung weiter. Ist sie schon am Anfang wahr, kann es sein, dass der Inhalt gar nicht mehr ausgeführt wird.",
+    "Damit eine bedingte Schleife endet, muss ihre Stopp-Bedingung irgendwann erreichbar werden. Die Katze muss sich beispielsweise wirklich zum Rand bewegen. Die nötige Änderung kann im Schleifeninhalt oder durch andere Ereignisse entstehen. Entscheidend ist, dass das Ende überhaupt eintreten kann.",
+    "Wenn nichts dafür sorgt, dass die Bedingung wahr wird, kann eine unbeabsichtigte Endlosschleife entstehen. In Scratch kannst du mit dem roten Stoppknopf anhalten. Untersuche dann die Stopp-Bedingung und die Werte, von denen sie abhängt, statt einfach immer wieder neu zu starten.",
+    "Manche Wiederholung ist ausdrücklich dauerhaft gewollt. Wiederhole fortlaufend prüft zum Beispiel immer wieder die Steuerung in einem Spiel. Es gibt dann kein Ende durch einen eingebauten Zähler. Das Spiel braucht stattdessen einen anderen vorgesehenen Weg zum Anhalten.",
+    "Du kennst solche Ideen bereits: Eine Musik-App arbeitet eine Wiedergabeliste ab. Eine Anzeige wird immer wieder aktualisiert. Ein Spiel fragt ständig nach Eingaben. Welche konkrete Technik dahintersteckt, kann verschieden sein; das Modell der Wiederholung hilft dir, den Ablauf zu verstehen.",
+    "Jetzt darf eine Schleife sogar eine andere enthalten. Die innere Schleife zeichnet ein Quadrat. Die äußere wiederholt dieses ganze Quadrat und dreht danach die Blickrichtung weiter. Verschachtelt heißt hier schlicht: Eine Wiederholung steckt im Inhalt einer anderen Wiederholung.",
+    "Probiere außen zwölf Wiederholungen und nach jedem vollständigen Quadrat eine Drehung um dreißig Grad. Die Quadrate liegen gegeneinander verdreht. Achte auf den Ort des Drehblocks: Er gehört noch in die äußere Schleife, aber hinter das fertige innere Quadrat.",
+    "Du kannst Anzahl und Drehwinkel verändern und beobachten, wie dicht die Muster werden. Nicht jede Kombination ergibt automatisch einen bestimmten Stern. Gerade das ist spannend: Du formulierst eine Vermutung und prüfst sie am tatsächlichen Weg der Figur.",
+    "Mit einer zusätzlichen Variablen kann sogar die Schrittweite wachsen. Beginne klein und ändere die Länge nach jedem Durchgang. Dann wird nicht immer dieselbe Form wiederholt. Du beschreibst eine Regel dafür, wie sich die Form während des Zeichnens verändert.",
+    "Denk an zwei Aufträge: genau zwanzig kleine Schritte machen oder so lange laufen, bis der Rand berührt wird. Bei welchem Auftrag kennst du die Anzahl schon? Bei welchem kennst du zunächst nur das gewünschte Ende? Erkläre dir den Unterschied kurz selbst.",
+    "Für die Vergleichsaufgabe baust du beide Varianten und wechselst anschließend absichtlich die Schleifenart. Eine bedingte Schleife kann mit einem eigenen Zähler auch genau zählen. Das braucht aber zusätzliche Arbeit. Umgekehrt passt eine geratene feste Anzahl nicht zuverlässig zu wechselnden Startpositionen.",
+    "Beschreibe deshalb nicht nur, was irgendwie möglich ist, sondern welche Lösung den Auftrag am klarsten ausdrückt. Gute Programme sollen für andere Menschen lesbar sein. Die passende Schleife zeigt schon beim Anschauen, ob du eine Anzahl oder eine Stopp-Bedingung meinst.",
+    "Welche Wiederholung aus deinem Alltag würdest du gern abgeben? Und welche machst du freiwillig immer wieder, etwa eine Melodie üben oder einen Trick trainieren? Ähnlich aussehende Wiederholung kann unterschiedliche Bedeutung haben. Begründe, warum dir gerade dieser Unterschied wichtig ist.",
+    "Schleifen machen aus einer kurzen Beschreibung viele Handlungen. Wenn du Inhalt, Anzahl und Ende auseinanderhalten kannst, verstehst du nicht nur deine gezeichnete Blume besser. Du hast ein Werkzeug, mit dem Programme kleine Regeln auf sehr viele Fälle anwenden."
+  ]
+}

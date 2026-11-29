@@ -1,0 +1,22 @@
+{"pathFile":"01-b2-g-01.json","title":"Warum ist ein Gen nicht einfach ein fertiges Merkmal?","coverage":{"screens":["Warum haben unterschiedliche Zellen ähnliche Information?","Was wird hergestellt?","Warum reicht die Sequenz nicht als ganze Erklärung?","Wie würdest du eine Schlagzeile prüfen?","Was kannst du jetzt erklären?"],"cloze":["DNA","Genexpression","Transkription","Protein","Replikation","Funktion","Zusammenhang","Genvariante"],"compare":"Mögliche Wirkung verminderter Proteinbildung auf eine Reaktion erläutern, ohne eine feste Folge zu behaupten.","reflect":"Eine deterministische DNA-Schlagzeile mit Genaktivität, Zellumgebung und weiteren Einflüssen berichtigen."},"thinkingAfter":[5,12,18],"turns":[
+"Hautzellen und Muskelzellen haben unterschiedliche Aufgaben. Besitzen sie deswegen zwangsläufig völlig verschiedene Erbinformation?",
+"Nein. Viele Körperzellen enthalten weitgehend dieselbe DNA, nutzen aber unterschiedliche Abschnitte. Diese Nutzung nennt man Genexpression.",
+"Ein Genprodukt ist nicht automatisch ein sichtbares Merkmal. Zwischen Sequenz und Wirkung liegen Herstellung, räumliche Struktur und Wechselwirkungen.",
+"Ein Textvergleich kann das verdeutlichen: Ähnliche Informationen liegen vor, aber nicht jeder Abschnitt wird überall gleich genutzt.",
+"Welche Einschränkung braucht dieses Bild? Eine Zelle liest keinen fertigen Charakterzug wie eine Person eine fertige Geschichte.",
+"Bei der Transkription entsteht RNA nach einer DNA-Vorlage. Die Translation nutzt geeignete RNA für eine Aminosäurekette.",
+"Nicht jede RNA wird in ein Protein übersetzt. Replikation bezeichnet dagegen die Verdopplung der DNA und ist ein anderer Vorgang.",
+"Ordne selbst zu: DNA verdoppeln, RNA herstellen und Aminosäuren verknüpfen. Welcher der drei Vorgänge passt jeweils?",
+"Proteine können unter anderem als Enzym, Signal oder Strukturbaustein wirken. Ihre Funktion hängt auch von Zellumgebung und Partnern ab.",
+"Eine veränderte Menge kann andere Folgen haben als eine veränderte Form. Ein Pfeil von einem Gen direkt zu einem Merkmal greift häufig zu kurz.",
+"Angenommen, eine Zelle bildet weniger von einem Enzym. Eine von ihm beeinflusste Reaktion könnte unter passenden Bedingungen langsamer ablaufen.",
+"Das ist eine mögliche Folge, keine Garantie für jeden Fall. Andere Bedingungen und beteiligte Stoffe müssen ebenfalls betrachtet werden.",
+"Die DNA-Sequenz muss für eine veränderte Enzymmenge nicht selbst verändert sein. Wie könnte die Nutzung eines Abschnitts dabei eine Rolle spielen?",
+"Prüfen wir eine Schlagzeile: Dieses Gen bestimmt deinen Erfolg. Was fehlt für eine solche sichere Aussage?",
+"Ein Zusammenhang zwischen einer Genvariante und einem Merkmal ist keine sichere Vorhersage für eine einzelne Person.",
+"Frage nach Vergleichsgruppe, Umwelt und Belegstärke. Zusammenhang, möglicher Mechanismus und persönliche Entscheidung sind verschiedene Ebenen.",
+"Formuliere die Behauptung, DNA bestimme allein die Entwicklung eines Menschen, genauer. Berücksichtige Genaktivität, Zellumgebung und weitere Einflüsse.",
+"Wir brauchen dafür keine echten genetischen Schülerdaten. Kehre zur Einstiegsfrage zurück und ergänze ein Beispiel oder eine offene Frage.",
+"Für den Lückentext helfen DNA, Genexpression, Transkription, Protein, Replikation und Funktion sowie Zusammenhang und Genvariante.",
+"Ein Gen ist also kein fertiges Merkmal. Seine Nutzung und die Bedingungen der Zelle gehören zur Erklärung dazu."
+]}

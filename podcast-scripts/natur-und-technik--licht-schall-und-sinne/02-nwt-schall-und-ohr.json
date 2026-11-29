@@ -1,0 +1,38 @@
+{
+  "pathFile": "schall-und-ohr.json",
+  "title": "Wie kommt Musik in dein Ohr?",
+  "coverage": {
+    "screens": ["Musik beginnt mit Bewegung", "Hoch ist nicht dasselbe wie laut", "Deine Ohren haben keine Ersatzteile"],
+    "cloze": ["Schwingung", "Schallquelle", "Stoff", "höher", "Frequenz", "Hertz", "Trommelfell", "Pausen oder Gehörschutz"],
+    "compare": "Eine höhere, nicht lautere Tonhöhe mit schnellerer Schwingung erklären und Tonhöhe von Lautstärke unterscheiden.",
+    "reflect": "Ruhe- und Musikwünsche verschiedener Menschen betrachten und eine faire, gehörschützende Lösung begründen."
+  },
+  "thinkingAfter": [6, 15, 21],
+  "turns": [
+    "Stell dir vor, jemand zupft eine Gitarrensaite und kurz darauf hörst du einen Ton. Was verbindet die Bewegung der Saite mit deinem Ohr?",
+    "Die Saite bewegt sich schnell hin und her. Eine solche wiederholte Bewegung nennt man Schwingung. Auch andere Gegenstände können schwingen und Schall erzeugen.",
+    "Die Saite ist also eine Schallquelle. Sie versetzt die Luft in Bewegung, und benachbarte Luftteilchen geben diese Bewegung aneinander weiter.",
+    "Dabei müssen die Luftteilchen nicht vom Instrument bis zu deinem Ohr reisen. Weitergegeben wird die Bewegung, während die einzelnen Teilchen um ihre Lage schwingen.",
+    "Schall braucht für seine Ausbreitung einen Stoff, zum Beispiel Luft, Wasser oder einen festen Körper. Im Vakuum, also im luftleeren Raum, kann er sich nicht ausbreiten.",
+    "Du kannst eine ganz leise Beobachtung machen: Lege beim Summen vorsichtig eine Hand an deinen Hals. Was spürst du dort vielleicht?",
+    "Das leichte Vibrieren passt zur Schwingung: Beim Summen sind Teile im Kehlkopf in Bewegung. Du musst dafür weder laut singen noch kräftig auf den Hals drücken.",
+    "Jetzt zur Musik: Eine Flöte kann hoch und leise klingen, eine Trommel tief und laut. Hoch und laut meinen also nicht dasselbe.",
+    "Die Tonhöhe hängt davon ab, wie schnell eine Schallquelle schwingt. Bei mehr Schwingungen pro Sekunde ist der Ton höher, bei weniger tiefer.",
+    "Diese Anzahl pro Sekunde nennen wir Frequenz. Ihre Einheit heißt Hertz. Wenn jemand Hertz sagt, geht es also um Schwingungen pro Sekunde.",
+    "Die Lautstärke ist eine andere Eigenschaft. Stärkere Schwingungen können lauter klingen; ein höherer Ton muss deswegen aber nicht automatisch lauter sein.",
+    "Eine höhere Frequenz allein sagt uns nicht, dass der Ton stärker geworden ist. Du kannst einen Ton höher spielen, ohne ihn lauter zu spielen.",
+    "Wie kommt diese Bewegung nun ins Ohr? Der Schall erreicht das Trommelfell und bringt es zum Schwingen. Kleine Knochen leiten die Bewegung weiter.",
+    "Im Innenohr entstehen daraus Signale. Sie gelangen über Nerven zum Gehirn, wo das Gehörte verarbeitet wird. Das ist der Weg in einer vereinfachten Übersicht.",
+    "In der Vergleichsaufgabe wird ein Ton höher, aber nicht lauter. Welche Eigenschaft der Schwingung ändert sich dann, und welche Frage musst du davon unterscheiden?",
+    "Erkläre deine Überlegung in eigenen Worten. Vielleicht hilft dir die Flöte als Beispiel: Ihre Tonhöhe beschreibt nicht automatisch, wie laut sie zu hören ist.",
+    "Auch bei Kopfhörern ist dieser Unterschied wichtig. Andere Menschen hören deine Musik vielleicht kaum, während direkt an deinem Ohr trotzdem sehr lauter Schall ankommt.",
+    "Entscheidend sind unter anderem die Lautstärke am Ohr und die Dauer. Sehr lauter Schall kann das Gehör schädigen; deshalb sind Rücksicht und Pausen wichtig.",
+    "Dreh nicht unnötig laut auf und gönne deinen Ohren Ruhe. Bei Konzerten können Abstand zur Schallquelle und geeigneter Gehörschutz zusätzlich helfen.",
+    "Eine Mess-App kann Werte anzeigen, ersetzt aber kein geprüftes Messgerät. Ihre Anzeige garantiert nicht, dass eine Lautstärke für deine Ohren ungefährlich ist.",
+    "Für diesen Lernpfad brauchst du keinen Lautstärketest und keinen Wettbewerb im Schreien. Sicherheit geht vor: Eine leise Beobachtung reicht völlig aus.",
+    "Überlege nun an die Klasse: Manche möchten Musik hören, andere brauchen Ruhe. Wie könnte eine gemeinsame Regel beide Bedürfnisse und den Schutz der Ohren berücksichtigen?",
+    "Vielleicht vereinbart ihr Zeiten oder einen ruhigen Platz. Das ist nur ein Beispiel; wichtig ist, dass du deine eigene faire Lösung begründen kannst.",
+    "Für den Lückentext kannst du die Reise noch einmal verfolgen: Schallquelle, Schwingung und Stoff, dann Frequenz und ihre Einheit, schließlich Trommelfell und Schutz.",
+    "Wenn du etwas vergessen hast, schau ruhig auf den Lernseiten nach. Musik und Ruhe dürfen zusammen gedacht werden, und deine Ohren verdienen beides."
+  ]
+}

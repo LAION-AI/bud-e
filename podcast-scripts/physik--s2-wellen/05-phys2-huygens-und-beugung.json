@@ -1,0 +1,31 @@
+{
+ "pathFile":"05-huygens-und-beugung.json", "title":"Warum kommen Wellen um die Ecke?",
+ "coverage":{"screens":["Warum hörst du hinter der Tür weiter?","Die Öffnung zählt relativ zur Wellenlänge","Warum ist hinter einem Spalt nicht alles hell?","Ein Strahl ist manchmal die passende Abkürzung"],"cloze":["Wellenfront","Elementarwellen","Einhüllende","Beugung","Wellenlänge","Phase","Interferenz","Minima"],"compare":"Dieselbe Türöffnung für Schall und sichtbares Licht anhand des Verhältnisses von Öffnungsbreite und Wellenlänge vergleichen.","reflect":"Eine Simulation planen, die geringeren Durchlass und stärkere seitliche Beugung getrennt beobachtet."},
+ "thinkingAfter":[6,13,20],
+ "turns":[
+  "Warum hörst du Schall hinter einer Türöffnung, obwohl ein gerader Strahl vom Lautsprecher dorthin nicht frei verläuft?",
+  "Eine Wellenfront verbindet Punkte im gleichen Schwingungszustand, etwa gleichzeitig ankommende Wellenberge. Das Wellenmodell ergänzt die reine Strahlenzeichnung.",
+  "Nach dem Huygens-Prinzip lässt sich jeder Punkt einer Front als Ausgangspunkt einer Elementarwelle denken. Das ist kein zusätzlich eingebauter Lautsprecher.",
+  "Nach kurzer Zeit berühren diese gedachten Elementarwellen gemeinsam die neue Front. Ihre Einhüllende liefert die geometrische Konstruktion.",
+  "Eine ebene ungestörte Wellenfront bleibt eben; ihre Ausbreitungsrichtung steht senkrecht darauf. An einer Öffnung fehlen Beiträge aus verdeckten Bereichen.",
+  "Die übrigen Beiträge können sich auch seitlich ausbreiten. Dabei entsteht keine Energie aus zusätzlichen Quellen: Sie beschreiben dieselbe vorhandene Welle.",
+  "Stell dir drei gleich große Elementarwellen auf einer geraden Front vor. Wo liegt ihre gemeinsame neue Einhüllende?",
+  "Beugung bezeichnet die Ausbreitung in Bereiche, die eine reine Strahlenzeichnung als Schatten behandeln würde. Entscheidend ist das Größenverhältnis zur Wellenlänge.",
+  "Ist die Öffnung vergleichbar klein wie die Wellenlänge, wird die seitliche Ausbreitung besonders deutlich. Bei viel größerer Öffnung bleibt der Hauptanteil stärker vorwärts gerichtet.",
+  "Deshalb kann dieselbe Türöffnung für Schall und sichtbares Licht sehr unterschiedliche Beobachtungen ergeben, obwohl beide durch ein Wellenmodell beschrieben werden.",
+  "Eine engere Öffnung lässt meist auch weniger Energie hindurch. Ein breiteres Muster bedeutet nicht automatisch mehr Lautstärke oder Helligkeit an jedem Ort.",
+  "In einer Simulation könntest du zuerst die Öffnungsbreite und dann die Wellenlänge ändern, während die jeweils andere Größe konstant bleibt.",
+  "Gezeichnete Wasserwellenfronten sind keine Bahnen einzelner Wasserteilchen. Diese bewegen sich lokal statt mit jedem Kreisbogen durch den ganzen Raum zu reisen.",
+  "Warum gibt es hinter einem einzelnen Spalt auch dunkle Richtungen? Dafür müssen Beiträge mit ihren Phasen überlagert werden.",
+  "Im Huygens-Fresnel-Modell können sich Beiträge aus verschiedenen Spaltteilen je nach Richtung verstärken oder abschwächen. Das ist Interferenz.",
+  "Für einen gleichmäßig beleuchteten Spalt im Fernfeld gilt für Minima: Spaltbreite mal Sinus des Winkels gleich einer positiven ganzen Zahl mal Wellenlänge.",
+  "Der Winkel wird zur Vorwärtsrichtung gemessen. Das zentrale Maximum liegt zwischen den ersten Minima; ein engerer Spalt macht es breiter.",
+  "Das gilt unter den genannten Modellbedingungen. An einer dunklen Stelle ist Energie nicht verschwunden, sondern anders auf Richtungen verteilt.",
+  "Was erwartest du bei halbierter Spaltbreite und gleicher Wellenlänge? Welche Bedingungen müssen für diesen Vergleich gleich bleiben?",
+  "Sind Öffnungen und Hindernisse sehr groß gegenüber der Wellenlänge, ist geometrische Optik für viele Fragen eine hilfreiche Näherung.",
+  "Für ein Spiegelbild genügt oft eine Strahlenkonstruktion; hinter einer Tür kann das Wellenmodell hilfreicher sein. Quelle und Randbedingungen bleiben wichtig.",
+  "Nutze für diesen Vergleich fertige Messbilder oder Simulationen. Ein eigener Laseraufbau ist nicht nötig.",
+  "Im Lückentext helfen Wellenfront, Elementarwellen, Einhüllende und Beugung sowie Wellenlänge, Phase, Interferenz und Minima.",
+  "Plane eine Simulation, die durchgelassene Energie und seitliche Breite getrennt beobachtet. Warum sind weniger Durchlass und stärkere Beugung kein Widerspruch?"
+ ]
+}

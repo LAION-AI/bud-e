@@ -1,0 +1,33 @@
+{
+  "pathFile": "03-b1-v-03.json",
+  "title": "Wie können aus Verwandten verschiedene Arten werden?",
+  "coverage": {
+    "screens": ["Was verändert eine Trennung?", "Woher kommt neue Vielfalt?", "Muss Veränderung immer einen Vorteil haben?", "Was verbindet die synthetische Evolutionstheorie?", "Was kannst du jetzt erklären?"],
+    "cloze": ["Isolation", "Artbildung", "Mutation", "Rekombination", "Drift", "Selektion", "Evolutionstheorie", "Annahmen"],
+    "compare": "Erklären, warum Selektion allein nicht jede Veränderung in Populationen erklärt.",
+    "reflect": "Für eine fiktive Inselpopulation zwei prüfbare Erklärungen formulieren."
+  },
+  "thinkingAfter": [6, 13, 19],
+  "turns": [
+    "Stell dir eine Tiergruppe vor, die auf einer Insel von ihren Verwandten getrennt wird. Ist sie sofort eine neue Art?",
+    "Nein. Ein anderer Wohnort allein genügt nicht. Isolation vermindert zunächst den Austausch zwischen den getrennten Populationen.",
+    "Unterschiedliche Bedingungen können ihre Entwicklung auseinanderführen. Artbildung betrifft längerfristige Veränderungen und auch die Fortpflanzungsbeziehungen zwischen den Gruppen.",
+    "Warum wäre es also zu schnell, unmittelbar nach der Trennung von zwei neuen Arten zu sprechen? Denk kurz darüber nach.",
+    "Für Veränderungen braucht es Unterschiede. Mutation verändert genetische Information, während Rekombination vorhandene Varianten neu miteinander mischt.",
+    "Beide liefern Vielfalt, auf die weitere Prozesse wirken können. Neue Varianten entstehen nicht gezielt, weil eine Art einen besseren Körper braucht.",
+    "Und neue Kombinationen sind nicht automatisch nützlich. Wie würdest du Mutation und Rekombination in einem Satz unterscheiden?",
+    "Nun zur Drift: Durch Zufall können sich Häufigkeiten von Varianten verändern, besonders auffällig in kleinen Populationen.",
+    "Eine Variante kann dort zufällig selten werden oder verschwinden. Daraus allein folgt nicht, dass sie schlechter geeignet war.",
+    "Selektion wirkt dagegen über Unterschiede im Fortpflanzungserfolg. Welche Varianten häufiger weitergegeben werden, hängt von Bedingungen und Merkmalen ab.",
+    "Drift und Selektion können gleichzeitig auftreten. Um einen bestimmten Verlauf zu erklären, brauchen wir zusätzliche Beobachtungen und Daten.",
+    "Die synthetische Evolutionstheorie verbindet genetische Variation, Selektion, Drift und weitere Prozesse zur Erklärung von Veränderungen in Populationen.",
+    "Sie kann auch mögliche Artbildung erklären. Ein Modell lässt dabei mehrere Verläufe zu, statt ein einziges Ziel vorzugeben.",
+    "Welche zwei Prozesse könnten eine getrennte Inselpopulation gemeinsam beeinflussen? Notiere deine Idee und prüfe ihre Annahmen.",
+    "Eine gute Erklärung nennt Beobachtungen, mit denen wir Alternativen unterscheiden könnten. Eine spannende Geschichte allein reicht dafür nicht.",
+    "Beantworte die Einstiegsfrage mit zwei passenden Fachbegriffen. Ergänze ein eigenes fiktives Beispiel oder eine offene Frage.",
+    "Für den Lückentext helfen Isolation, Artbildung, Mutation, Rekombination, Drift und Selektion sowie Evolutionstheorie und Annahmen.",
+    "Beim Vergleich erkläre, warum nicht jede Veränderung auf Selektion zurückgehen muss. Denke dabei an Zufall in kleinen Gruppen.",
+    "Für die letzte Aufgabe entwirf zwei prüfbare Erklärungen für eine fiktive Inselgruppe. Welche Beobachtungen könnten zwischen ihnen unterscheiden?",
+    "Vielleicht lässt sich eine Häufigkeitsänderung durch Zufall erklären, vielleicht durch unterschiedlichen Fortpflanzungserfolg. Ohne passende Daten entscheiden wir das nicht vorschnell."
+  ]
+}

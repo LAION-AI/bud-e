@@ -1,0 +1,53 @@
+{
+  "pathFile": "05-wer-entscheidet.json",
+  "title": "Wer entscheidet, wenn niemand entscheidet",
+  "thinkingAfter": [
+    8,
+    18
+  ],
+  "coverage": {
+    "screens": [
+      "Monate vorher, am Schreibtisch",
+      "Vier Fragen, die noch offen sind",
+      "Und die andere Seite",
+      "Deine Stimme zählt"
+    ],
+    "cloze": [
+      "maschinellen Lernen",
+      "Neuron",
+      "Gewichtungen",
+      "Wahrscheinlichkeit",
+      "Bias",
+      "Spiegel",
+      "Verantwortung",
+      "lange",
+      "Personenschaden",
+      "bestreiten",
+      "entscheiden"
+    ],
+    "compare": "Nimm ein System zur Gesichtserkennung. Beschreibe einen Einsatz, den du befürwortest, und einen, den du ablehnst - beide mit demselben technischen Kern. Arbeite heraus, was genau den Unterschied macht: Ist es der Ort, der Zweck, die Freiwilligkeit, die Möglichkeit zu widersprechen, oder wer nachsehen darf? Formuliere daraus zwei Bedingungen, die aus deiner Sicht erfüllt sein müssten, damit ein solcher Einsatz in Ordnung ist. Prüfe zum Schluss deine eigenen Bedingungen an einem dritten Fall, der dir zuerst schwer zuzuordnen war.",
+    "reflect": "Ein Modell lernt aus dem, was war. Wenn in den Daten der letzten zwanzig Jahre bestimmte Menschen seltener eingestellt, seltener befördert oder häufiger kontrolliert wurden, dann steht genau das in den Beispielen - und ein Modell, das daraus lernt, macht aus der Vergangenheit eine Vorhersage für die Zukunft. Überlege, was das für jemanden bedeutet, der davon betroffen ist, obwohl er persönlich nie etwas getan hat. Und zweitens: Wen würdest du fragen wollen, warum die Entscheidung so ausgefallen ist - wenn niemand die Regel benennen kann?"
+  },
+  "turns": [
+    "Eine Gesichtserkennung findet eine vermisste Person oder verfolgt Menschen ohne deren Wissen. Der technische Kern kann ähnlich sein. Warum beurteilen wir die beiden Einsätze trotzdem nicht gleich?",
+    "Die Leistung eines Systems ist nur eine Frage. Ebenso wichtig sind Zweck, betroffene Menschen, Freiwilligkeit und Kontrolle. Ein technisch funktionierendes Verfahren kann in einem bestimmten Zusammenhang trotzdem unangebracht sein.",
+    "Beim maschinellen Lernen liefern Menschen Beispiele, wählen Verfahren und legen Ziele fest. Das Modell erzeugt daraus Ergebnisse. Seine Gewichtungen sind keine unabhängige moralische Instanz.",
+    "Auch ein einzelnes künstliches Neuron und seine Rechenregel können Teil eines großen Modells sein. Viele Zahlen gemeinsam machen Muster nutzbar. Daraus folgt aber nicht automatisch die richtige Entscheidung über einen Menschen.",
+    "Bei selbstfahrenden Fahrzeugen werden Ziele und Reaktionsregeln lange vor einer konkreten Situation festgelegt. Im Betrieb kommen Messungen und aktuelle Berechnungen hinzu. Es wird also nicht jede einzelne spätere Bewegung Monate vorher ausgeschrieben.",
+    "Ein wichtiger ethischer Gedanke ist, Personenschäden zu vermeiden und Menschen nicht nach ihrem vermeintlichen Wert zu sortieren. Ein einfaches Gedankenrätsel ersetzt allerdings keine umfassende Sicherheitsprüfung realer Fahrzeuge.",
+    "Wer darf ein System einsetzen? Wer kann widersprechen? Wer kontrolliert seine Wirkung? Solche Fragen gehören nicht erst nach einem Schaden dazu, sondern schon in Planung und Entscheidung.",
+    "Welche Gesichtserkennung würdest du befürworten, welche ablehnen? Überlege zunächst zwei konkrete Fälle. Ist der entscheidende Unterschied der Ort, der Zweck, die Freiwilligkeit oder die Möglichkeit, sich zu wehren?",
+    "Für die Vergleichsaufgabe formulierst du daraus zwei Bedingungen. Prüfe sie anschließend an einem dritten, schwierigeren Fall. Vielleicht merkst du, dass eine zunächst klare Regel ergänzt werden muss.",
+    "Eine gute Begründung nennt auch Gegenargumente. Ein möglicher Nutzen macht Risiken nicht unsichtbar. Umgekehrt bedeutet ein Risiko nicht, dass jede denkbare Anwendung nutzlos ist.",
+    "KI kann etwa beim Erkennen auffälliger Messdaten oder beim barriereärmeren Zugang zu Texten helfen. Ob das im Einzelfall zuverlässig gelingt, muss geprüft werden. Möglichkeiten und nachgewiesene Wirkung sind verschieden.",
+    "Einseitige Daten können Bias erzeugen. Historische Ungleichheit wird dann möglicherweise in neue Vorschläge übertragen. Wer betroffen ist, sollte nicht bloß eine unverständliche Zahl statt einer nachvollziehbaren Erklärung bekommen.",
+    "Auch veränderte Arbeitsaufgaben und die Herkunft von Trainingsmaterial werfen Fragen auf. Es sind nicht nur technische Fragen, sondern solche nach Rechten, Mitbestimmung und einer fairen Verteilung von Nutzen.",
+    "Gefälschte Bilder und Videos machen das besonders sichtbar. Sie können einen falschen Eindruck erzeugen. Außerdem können echte Belege pauschal als künstlich erzeugt abgetan werden.",
+    "Deshalb ist nicht jeder verdächtige Clip schon eine Fälschung. Suche nach Herkunft, unabhängigen Bestätigungen und dem ursprünglichen Zusammenhang. Ein einzelnes automatisches Erkennungswerkzeug kann sich ebenfalls irren.",
+    "Die Sprache der Verantwortung hilft dabei. Statt niemand hat entschieden kannst du fragen, welche Stelle das System ausgewählt hat und wer seine Ergebnisse verwendet. So werden zuständige Menschen wieder sichtbar.",
+    "Für deine eigene Position brauchst du nicht jede mathematische Einzelheit zu beherrschen. Du kannst trotzdem Rechte, Risiken und überprüfbare Bedingungen benennen. Informierte Mitbestimmung ist mehr als Programmierenkönnen.",
+    "Stell dir vor, du bekommst eine wichtige Absage aufgrund eines Modells. Wen würdest du fragen wollen? Welche Erklärung und welche echte Möglichkeit zur Korrektur müsste es geben?",
+    "Ein sinnvolles System braucht Wege für Fehler und Sonderfälle. Manche Fälle lassen sich nur mit zusätzlicher menschlicher Prüfung angemessen behandeln. Das muss im Ablauf vorgesehen sein, nicht erst ausnahmsweise erkämpft werden.",
+    "Die Zukunft solcher Systeme ist nicht einfach etwas, das über dich hereinbricht. Menschen gestalten Regeln, Einsatz und Grenzen. Je genauer du fragst, desto eher kannst du mitentscheiden, welche Technik wem wirklich helfen soll."
+  ]
+}

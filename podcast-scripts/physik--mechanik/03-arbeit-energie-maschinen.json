@@ -1,0 +1,62 @@
+{
+  "pathFile": "03-arbeit-energie-maschinen.json",
+  "title": "Die Rampe nimmt dir Arbeit ab – oder doch nicht?",
+  "thinkingAfter": [
+    7,
+    16,
+    25
+  ],
+  "coverage": {
+    "screens": [
+      "Energie ist eine Bilanz, kein Zauberstoff",
+      "Kraft mal Weg – mit einer Bedingung",
+      "Weniger Kraft bedeutet oft mehr Weg",
+      "Doppeltes Tempo ist mehr als doppelte Energie",
+      "Gleiche Energie, andere Zeit"
+    ],
+    "cloze": [
+      "Joule",
+      "Arbeit",
+      "Lageenergie",
+      "Drehpunkt",
+      "Weg",
+      "Bewegungsenergie",
+      "Leistung",
+      "Watt",
+      "Wirkungsgrad"
+    ],
+    "compare": "Senkrechtes Heben und ideale Rampe gleicher Höhe hinsichtlich Kraft, Weg und Energie vergleichen und reale Reibung berücksichtigen.",
+    "reflect": "Eine praktische Hilfe für eine Last mit Kraft, Weg, Energie und einem Zielkonflikt entwerfen."
+  },
+  "turns": [
+    "Eine Rampe macht das Hochschieben leichter. Spart sie damit auch Energie, oder tauschen wir etwas anderes ein?",
+    "Zuerst zur Energie: Ein Ball oben auf einer Bahn besitzt Lageenergie. Beim Herabrollen entsteht Bewegungsenergie; Reibung erwärmt Ball, Bahn und Umgebung.",
+    "Energie ist kein zusätzlicher Stoff im Ball. Sie beschreibt, wie viel bei Veränderungen übertragen oder umgewandelt wird, und wird in Joule gemessen.",
+    "Ein System ist der betrachtete Teil der Welt, etwa der Ball allein oder auch die Bahn und ihre Umgebung.",
+    "Energie kann über die Systemgrenze gelangen, zum Beispiel durch Arbeit, Wärme oder Strahlung. In einem abgeschlossenen System bleibt die Gesamtenergie erhalten.",
+    "Was wir im Alltag Verbrauch nennen, ist oft die Umwandlung gut nutzbarer Energie in schwerer nutzbare Formen. Energie verschwindet dabei nicht.",
+    "Wo ist die frühere Bewegungsenergie einer Kugel nach dem Stillstand geblieben? Denke bei deiner Bilanz auch an die Umgebung.",
+    "Hebst du einen Gegenstand an, überträgst du mechanisch Energie. Bei konstanter Kraft entlang des Weges ist die mechanische Arbeit Kraft mal Weg.",
+    "Zwanzig Newton über einen halben Meter ergeben zehn Joule. Bei seitlicher oder veränderlicher Kraft gilt diese einfache Rechnung nicht ohne weitere Betrachtung.",
+    "Ein Gegenstand von zwei Kilogramm gewinnt beim Anheben um einen halben Meter ungefähr zehn Joule Lageenergie, mit zehn Newton pro Kilogramm als Ortsfaktor.",
+    "Ob das Heben schnell oder langsam geschieht, ändert diese Energiedifferenz nicht. Der Körper kann sich dabei trotzdem unterschiedlich anstrengen.",
+    "Hältst du einen Rucksack still, ist sein mechanischer Weg null. Dein Körper setzt dennoch Energie um; Anstrengung und Arbeit am Rucksack sind verschiedene Fragen.",
+    "Auf einer idealen Rampe erreichst du dieselbe Höhe mit geringerer Kraft entlang eines längeren Weges. Die nötige Energie bleibt gleich.",
+    "Für hundert Joule übertragen fünfzig Newton auf zwei Metern ebenso viel wie fünfundzwanzig Newton auf vier Metern, wenn Reibung weggelassen wird.",
+    "Ein idealer Flaschenzug verringert mit mehreren tragenden Seilabschnitten die Zugkraft. Dafür musst du mehr Seil ziehen.",
+    "Ein Hebel dreht sich um einen Drehpunkt. Im Gleichgewicht sind bei senkrechten Kräften die Produkte aus Kraft und jeweiligem Hebelarm gleich.",
+    "Ein doppelt so langer Kraftarm erlaubt die halbe Kraft am kurzen Lastarm. Der Angriffspunkt am langen Arm legt dafür einen größeren Weg zurück.",
+    "Diese goldene Regel gilt für ideale Maschinen: Was du an Kraft sparst, musst du an Weg zusetzen. Reibung und Verformung benötigen in Wirklichkeit zusätzliche Energie.",
+    "Bewegungsenergie hängt bei gegebener Masse vom Quadrat des Tempos ab. Doppeltes Tempo bedeutet deshalb vierfache Bewegungsenergie.",
+    "Ein Modellwagen von zwei Kilogramm besitzt bei drei Metern pro Sekunde neun Joule Bewegungsenergie, bei sechs Metern pro Sekunde sechsunddreißig Joule.",
+    "Beim Abbremsen wird diese Energie anderswohin übertragen. Das erklärt einen Teil der starken Tempoabhängigkeit von Bremswegen.",
+    "Auf einer idealen reibungsfreien Bahn erreicht ein gleitender Punktkörper bei gleicher Starthöhe dieselbe Endgeschwindigkeit, unabhängig von seiner Masse.",
+    "Ein rollender Gegenstand besitzt zusätzlich Rotationsenergie, und Luftwiderstand kann bremsen. Eine reale Kugel kann daher langsamer sein, ohne die Energieerhaltung zu verletzen.",
+    "Zwei Aufzüge heben dieselbe Last gleich hoch. Braucht einer zehn und der andere zwanzig Sekunden, übertragen sie ideal dieselbe Energie.",
+    "Der schnellere benötigt dabei die doppelte mittlere Leistung. Leistung ist Energie pro Zeit; ein Watt entspricht einem Joule pro Sekunde.",
+    "Ein Gerät nimmt zweihundert Joule auf und gibt hundertfünfzig Joule als gewünschte mechanische Energie ab. Sein Wirkungsgrad beträgt fünfundsiebzig Prozent.",
+    "Die übrigen fünfzig Joule verschwinden nicht, sondern gelangen etwa als innere Energie in die Umgebung. Was nützlich ist, hängt vom Ziel ab.",
+    "Vergleiche senkrechtes Heben und eine ideale lange Rampe gleicher Höhe. Wie unterscheiden sich Kraft und Weg, und was ändert reale Reibung?",
+    "Entwirf eine Hilfe zum Bewegen einer Last. Begründe Kraft, Weg und Energie und nenne einen Zielkonflikt wie Platz, Oberfläche oder selbstständige Nutzung."
+  ]
+}

@@ -11,6 +11,13 @@
   "icon": "📸",
   "accent": "violet",
   "minutes": 20,
+  "podcast": {
+    "src": "/learning-audio/lernweg-2d068b83-trainier-dir-ein-modell-de-q7aa85c6c0e.mp3",
+    "language": "de",
+    "filename": "trainier-dir-ein-modell.mp3",
+    "transcript": "/learning-audio/lernweg-2d068b83-trainier-dir-ein-modell-de-q7aa85c6c0e.txt",
+    "durationSeconds": 239.832
+  },
   "screens": [
     {
       "key": "in-zehn-minuten",

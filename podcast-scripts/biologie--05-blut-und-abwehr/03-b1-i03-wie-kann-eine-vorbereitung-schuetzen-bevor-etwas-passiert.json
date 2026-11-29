@@ -1,0 +1,52 @@
+{
+  "pathFile": "03-b1-i-03.json",
+  "title": "Wie kann eine Vorbereitung schützen, bevor etwas passiert?",
+  "thinkingAfter": [
+    6,
+    13,
+    19
+  ],
+  "coverage": {
+    "screens": [
+      "Was bereitet eine Impfung vor?",
+      "Was bedeutet aktiv und passiv?",
+      "Wie werden Risiken fair verglichen?",
+      "Warum betrifft Schutz auch andere?",
+      "Was kannst du jetzt erklären?"
+    ],
+    "cloze": [
+      "Impfung",
+      "Immunsystem",
+      "aktiver",
+      "passiver",
+      "Antikörper",
+      "Nebenwirkung",
+      "Häufigkeiten",
+      "Gemeinschaftsschutz"
+    ],
+    "compare": "Eigene Immunantwort und mögliches Gedächtnis bei aktiver Immunisierung mit der Gabe fertiger Antikörper bei passiver Immunisierung vergleichen.",
+    "reflect": "Eine sachliche Informationskarte mit Bezugsgrößen, Unsicherheiten und Grenzen formulieren."
+  },
+  "turns": [
+    "Wie kann eine Vorbereitung eine spätere Abwehr verändern? Wir betrachten Impfprinzipien, ohne persönliche Entscheidungen abzufragen.",
+    "Eine Impfung macht dem Immunsystem geeignete Erregerinformationen zugänglich. Der Körper kann darauf reagieren, ohne dieselbe Krankheit durchzumachen.",
+    "Verschiedene Impfstoffe erreichen das auf unterschiedlichen Wegen. Schutz ist eine vorbereitete biologische Antwort und keine unsichtbare Wand.",
+    "Bei aktiver Immunisierung bildet der Körper eine eigene Antwort; dabei kann ein immunologisches Gedächtnis entstehen.",
+    "Bei passiver Immunisierung werden fertige Antikörper zugeführt. Wirkungseintritt, Dauer und Gedächtnisbildung unterscheiden sich von der aktiven Immunisierung.",
+    "Welche Maßnahme zu einer bestimmten Person passt, gehört in fachkundige Beratung und nicht in einen Selbstversuch.",
+    "Vergleiche die eigene Antwort mit der Gabe fertiger Antikörper. Wer bildet die Antwort, und was wird jeweils zugeführt?",
+    "Eine Nebenwirkung ist nicht dasselbe wie die Erkrankung, vor der geschützt werden soll. Für einen fairen Vergleich müssen Häufigkeiten eingeordnet werden.",
+    "Die Bezugsgröße ist dabei wichtig: Zehn Fälle unter tausend sind etwas anderes als zehn Fälle unter einer Million.",
+    "Warum reicht die gemeinsame Zahl zehn nicht aus? Nenne auch die jeweiligen Gesamtzahlen, bevor du die Häufigkeiten vergleichst.",
+    "Gute Information nennt Bedingungen und Unsicherheit statt nur dramatischer Einzelgeschichten. Ein Zahlenbeispiel ersetzt keine persönliche Risikoabschätzung.",
+    "Wenn Übertragungen vermindert werden, kann auch Gemeinschaftsschutz entstehen. Das hängt vom Erreger und der Wirkung auf die Weitergabe ab.",
+    "Nicht jede Impfung verhindert jede Infektion. Individueller Nutzen und mögliche gemeinsame Wirkung müssen getrennt betrachtet werden.",
+    "Welche Bedingung muss erfüllt sein, damit eine Maßnahme auch die Weitergabe an andere beeinflusst?",
+    "Für diese Aufgabe brauchst du weder persönliche Impfentscheidungen noch Gesundheitsdaten offenzulegen. Wir bleiben bei allgemeinen Prinzipien.",
+    "Für den Lückentext helfen Impfung, Immunsystem, aktive und passive Immunisierung, Antikörper, Nebenwirkung, Häufigkeiten und Gemeinschaftsschutz.",
+    "Formuliere eine faire Informationskarte. Wie kannst du eine Aussage mit ihrer Bezugsgröße und einer wichtigen Grenze darstellen?",
+    "Vergleiche den Aufbau einer eigenen Immunantwort mit der Gabe fertiger Antikörper. Warum sind Wirkungseintritt und Gedächtnis nicht einfach gleichzusetzen?",
+    "Beantworte die Einstiegsfrage mit zwei Fachbegriffen und einem Beispiel. Welche sachliche Frage bleibt für eine fachkundige Beratung offen?",
+    "Unser Modell erklärt eine Vorbereitung der Abwehr. Es trifft keine individuelle Impfentscheidung und verspricht keinen unfehlbaren Schutz."
+  ]
+}

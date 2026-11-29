@@ -14,8 +14,10 @@ import * as $api_classroom_media from "./routes/api/classroom-media.ts";
 import * as $api_classroom from "./routes/api/classroom.ts";
 import * as $api_debug from "./routes/api/debug.ts";
 import * as $api_download_buddy from "./routes/api/download-buddy.ts";
+import * as $api_download_vibe from "./routes/api/download-vibe.ts";
 import * as $api_grading from "./routes/api/grading.ts";
 import * as $api_imagegen from "./routes/api/imagegen.ts";
+import * as $api_inkling_test from "./routes/api/inkling-test.ts";
 import * as $api_learning_paths from "./routes/api/learning-paths.ts";
 import * as $api_mail from "./routes/api/mail.ts";
 import * as $api_mailsync from "./routes/api/mailsync.ts";
@@ -28,8 +30,11 @@ import * as $api_stt from "./routes/api/stt.ts";
 import * as $api_tts from "./routes/api/tts.ts";
 import * as $api_wikipedia from "./routes/api/wikipedia.ts";
 import * as $index from "./routes/index.tsx";
+import * as $learning_audio_file_ from "./routes/learning-audio/[file].ts";
+import * as $learning_audio_bundle_file_ from "./routes/learning-audio/[bundle]/[file].ts";
 import * as $my from "./routes/my.tsx";
 import * as $scratch_editor from "./routes/scratch-editor.ts";
+import * as $test from "./routes/test.tsx";
 import * as $ChatAgreement from "./islands/ChatAgreement.tsx";
 import * as $ChatAgreementOrIsland from "./islands/ChatAgreementOrIsland.tsx";
 import * as $ChatIsland from "./islands/ChatIsland.tsx";
@@ -48,6 +53,7 @@ import * as $ClassroomAdmin from "./islands/ClassroomAdmin.tsx";
 import * as $ClassroomChat from "./islands/ClassroomChat.tsx";
 import * as $ClassroomRecorder from "./islands/ClassroomRecorder.tsx";
 import * as $Header from "./islands/Header.tsx";
+import * as $InklingTestChat from "./islands/InklingTestChat.tsx";
 import * as $Menu from "./islands/Menu.tsx";
 import * as $MyRooms from "./islands/MyRooms.tsx";
 import * as $PersonalRoom from "./islands/PersonalRoom.tsx";
@@ -67,8 +73,10 @@ const manifest = {
     "./routes/api/classroom.ts": $api_classroom,
     "./routes/api/debug.ts": $api_debug,
     "./routes/api/download-buddy.ts": $api_download_buddy,
+    "./routes/api/download-vibe.ts": $api_download_vibe,
     "./routes/api/grading.ts": $api_grading,
     "./routes/api/imagegen.ts": $api_imagegen,
+    "./routes/api/inkling-test.ts": $api_inkling_test,
     "./routes/api/learning-paths.ts": $api_learning_paths,
     "./routes/api/mail.ts": $api_mail,
     "./routes/api/mailsync.ts": $api_mailsync,
@@ -81,8 +89,11 @@ const manifest = {
     "./routes/api/tts.ts": $api_tts,
     "./routes/api/wikipedia.ts": $api_wikipedia,
     "./routes/index.tsx": $index,
+    "./routes/learning-audio/[file].ts": $learning_audio_file_,
+    "./routes/learning-audio/[bundle]/[file].ts": $learning_audio_bundle_file_,
     "./routes/my.tsx": $my,
     "./routes/scratch-editor.ts": $scratch_editor,
+    "./routes/test.tsx": $test,
   },
   islands: {
     "./islands/ChatAgreement.tsx": $ChatAgreement,
@@ -112,6 +123,7 @@ const manifest = {
     "./islands/ClassroomChat.tsx": $ClassroomChat,
     "./islands/ClassroomRecorder.tsx": $ClassroomRecorder,
     "./islands/Header.tsx": $Header,
+    "./islands/InklingTestChat.tsx": $InklingTestChat,
     "./islands/Menu.tsx": $Menu,
     "./islands/MyRooms.tsx": $MyRooms,
     "./islands/PersonalRoom.tsx": $PersonalRoom,

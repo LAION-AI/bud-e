@@ -1,0 +1,27 @@
+{
+ "pathFile":"02-c1-a-02.json", "title":"Was verrät dir die Adresse eines Elements im Periodensystem?",
+ "coverage":{"screens":["Wodurch wird ein Element festgelegt?","Warum sind nicht alle Atome eines Elements gleich schwer?","Was zeigen Perioden und Hauptgruppen?","Wollen Atome glücklich werden?","Was kannst du jetzt erklären?"],"cloze":["Protonen","Elektronen","Isotope","Ordnungszahl","Schalenmodell","Außenelektronen","Edelgaskonfiguration","Oktettregel"],"compare":"Natrium und Kalium anhand ihrer Außenelektronen im einfachen Hauptgruppenmodell vergleichen.","reflect":"Die Behauptung gleicher Masse aller Atome eines Elements mit Isotopen und Protonenzahl berichtigen."},
+ "thinkingAfter":[6,13,19],
+ "turns":[
+  "Das Periodensystem sieht wie eine große Adressliste aus. Welche Information verrät die Position eines Elements?",
+  "Protonen tragen positive Ladung, Elektronen eine gleich große negative Ladung. Neutronen sind elektrisch ungeladen.",
+  "Die Protonenzahl legt das Element fest. Ein neutrales Atom besitzt ebenso viele Elektronen wie Protonen.",
+  "Ladung und Masse sind verschiedene Eigenschaften. Ein Proton ist viel massereicher als ein Elektron.",
+  "Ein Beispiel ist Helium mit zwei Protonen, zwei Neutronen und zwei Elektronen. Eine Zeichnung vergrößert den Kern gewöhnlich stark.",
+  "Die Elektronen laufen darin nicht als fotografierte feste Kreisbahnen. Wie viele Elektronen hätte ein neutrales Atom mit sechs Protonen?",
+  "Isotope eines Elements unterscheiden sich in der Neutronenzahl, nicht in der Protonenzahl. Daher können sie unterschiedliche Massen haben.",
+  "Das Elementsymbol bezeichnet das Element. Massenangaben im Periodensystem beziehen häufig die natürliche Isotopenmischung ein.",
+  "Verwechsle die Ordnungszahl deshalb nicht mit jeder sichtbaren Massezahl. Welche gemeinsame Zahl macht zwei Isotope zum selben Element?",
+  "Die Zeilen im Periodensystem heißen Perioden, die entsprechenden Spalten Hauptgruppen. Im einfachen Schalenmodell ordnen wir Elektronen verschiedenen Energiebereichen zu.",
+  "Bei vielen Hauptgruppenelementen zeigt die Periode die Anzahl besetzter Schalen. Die Hauptgruppe zeigt im einfachen Modell die Zahl der Außenelektronen.",
+  "Diese Außenelektronen sind für viele Reaktionen wichtig. Elemente derselben Hauptgruppe können deshalb ähnliche Reaktionsmuster zeigen.",
+  "Natrium und Kalium stehen in der ersten Hauptgruppe. Beide besitzen im einfachen Modell je ein Außenelektron; wie könnte das ähnliches Verhalten mit erklären?",
+  "Das Modell hilft beim Ordnen, zeigt aber keine direkt fotografierten Elektronenbahnen. Ähnlich bedeutet nicht in jeder Situation identisch.",
+  "Edelgaskonfiguration und Oktettregel beschreiben häufig günstige Zustände im einfachen Modell. Sie besitzen Ausnahmen und ersetzen keine Energiebeschreibung.",
+  "Atome verfolgen kein Ziel und wollen nicht glücklich werden. Unter passenden Bedingungen können bestimmte Verbindungen stabiler sein als andere.",
+  "Beantworte die Eingangsfrage mit zwei Fachbegriffen und ergänze ein Beispiel oder eine offene Frage.",
+  "Im Lückentext helfen Protonen, Elektronen, Isotope und Ordnungszahl sowie Schalenmodell, Außenelektronen, Edelgaskonfiguration und Oktettregel.",
+  "Vergleiche Natrium und Kalium im einfachen Modell. Erkläre die gemeinsame Außenelektronenzahl, ohne gleich starke Reaktion zu behaupten.",
+  "Verbessere zum Schluss den Satz, alle Atome eines Elements hätten dieselbe Masse. Nutze dabei Isotop und Protonenzahl."
+ ]
+}

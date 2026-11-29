@@ -1,0 +1,35 @@
+{
+  "pathFile": "05-b1-o-05.json",
+  "title": "Warum wächst dieselbe Pflanze nicht überall gleich gut?",
+  "coverage": {
+    "screens": ["Welche Bedingungen unterscheiden zwei Plätze?", "Was zeigt eine Toleranzkurve?", "Wie prüfst du einen vermuteten Einfluss?", "Warum erklärt ein Faktor nicht alles?", "Was kannst du jetzt erklären?"],
+    "cloze": ["Wasser", "Umweltfaktoren", "Toleranzkurve", "Optimum", "Kontrolle", "Wiederholungen", "Konkurrenz", "Modell"],
+    "compare": "Erklären, warum gleichzeitig verschiedene Licht- und Wasserbedingungen keine eindeutige Ursache zeigen, und einen faireren Vergleich planen.",
+    "reflect": "Einen fairen, für Lebewesen unschädlichen Vergleich zweier Pflanzenstandorte entwerfen."
+  },
+  "thinkingAfter": [6, 13, 19],
+  "turns": [
+    "Zwei Pflanzen derselben Art stehen an verschiedenen Orten. Eine wächst anders als die andere. Kennen wir damit schon die Ursache?",
+    "Noch nicht. Licht, Temperatur und Wasser sind Umweltfaktoren. Sie verändern Lebensbedingungen, ohne selbst Lebewesen zu sein.",
+    "Ein sonniger trockener Platz unterscheidet sich von einem schattigen feuchten gleich in mehreren Bedingungen. Welche fallen dir auf?",
+    "Wenn sich Licht und Wasser gleichzeitig ändern, lässt eine einzelne Beobachtung nicht erkennen, welcher Einfluss den Unterschied verursacht hat.",
+    "Eine Toleranzkurve kann für einen Umweltfaktor zeigen, wie eine beobachtete Leistung unter bestimmten Bedingungen ausfällt.",
+    "Zwischen Minimum und Maximum ist Leben unter diesen Bedingungen möglich. Das Optimum liegt im günstigeren Bereich der betrachteten Leistung.",
+    "Die Kurve gilt nicht automatisch für alle Pflanzen. Sie hängt von Art, Messgröße und weiteren Bedingungen ab.",
+    "Was unterscheidet das Optimum von einer Bedingung, die gerade noch ertragen wird? Überlege, welche Leistung überhaupt gemessen wurde.",
+    "Wie könntest du einen vermuteten Einfluss prüfen, ohne zwei Veränderungen gleichzeitig miteinander zu vermischen?",
+    "In einem geeigneten betreuten Versuch veränderst du möglichst nur einen Faktor. Andere wichtige Ausgangsbedingungen hältst du vergleichbar.",
+    "Willst du den Einfluss von Wasser untersuchen, solltest du zum Beispiel nicht gleichzeitig die Lichtbedingungen verändern.",
+    "Eine Kontrolle und Wiederholungen machen den Vergleich aussagekräftiger. Notiere Messwerte, statt nur das schönste Ergebnis auszuwählen.",
+    "Vergleichbar bedeutet nicht, dass Lebewesen vollkommen identisch sein müssen. Wichtig ist, erkennbare Unterschiede beim Planen und Deuten zu beachten.",
+    "Was würdest du beobachten, und welche Bedingungen müssten gleich bleiben? Eine Planung auf Papier reicht für unsere Aufgabe.",
+    "In der Natur wirken mehrere Einflüsse gleichzeitig. Konkurrenz mit anderen Pflanzen und Bodenbedingungen können eine erwartete Wirkung verändern.",
+    "Ein Modell hebt einen Zusammenhang hervor und lässt anderes weg. Es ist hilfreich, solange wir diese Grenze mitdenken.",
+    "Formuliere deshalb vorsichtig: Dieses Ergebnis gilt für diese Stichprobe unter diesen Bedingungen. Eine einzelne Untersuchung erklärt nicht jede Art und jeden Standort.",
+    "Vergleiche noch einmal einen hellen trockenen und einen schattigen feuchten Platz. Warum kann ein Unterschied nicht allein die Wirkung des Lichts beweisen?",
+    "Für den Lückentext helfen Wasser, Umweltfaktoren, Toleranzkurve, Optimum, Kontrolle, Wiederholungen, Konkurrenz und Modell.",
+    "Plane einen fairen Vergleich zweier Standorte. Lege fest, was du beobachtest, was du verändern möchtest und was möglichst gleich bleibt.",
+    "Schließe Versuche aus, die Lebewesen schädigen. Ein tatsächlicher Versuch braucht geeignete Bedingungen und Betreuung.",
+    "Beantworte die Einstiegsfrage mit zwei Fachbegriffen. Welche Unsicherheit oder welche offene Frage bleibt trotz deines Vergleichs bestehen?"
+  ]
+}

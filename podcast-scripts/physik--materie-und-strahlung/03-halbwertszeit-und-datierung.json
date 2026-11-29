@@ -1,0 +1,22 @@
+{"pathFile":"03-halbwertszeit-und-datierung.json","title":"Wie verrät ein alter Holzrest sein Alter?","coverage":{"screens":["Einzelne Kerne haben keinen sichtbaren Countdown","Es halbiert sich der Rest, nicht die Anfangsmenge","Eine Uhr im ehemaligen Lebewesen","Ein Ergebnis braucht einen Unsicherheitsbereich"],"cloze":["Zufall","Aktivität","Becquerel","Halbwertszeit","Rest","Isotop","Radiokarbondatierung","Kalibrierung","Unsicherheit"],"compare":"Frisch verbranntes Holz und wiederverwendeten alten Balken hinsichtlich Ende des Kohlenstoffaustauschs und Fundkontext vergleichen.","reflect":"Drei Fragen zur Einordnung einer Altersangabe ohne eigene Laboranalyse formulieren."},"thinkingAfter":[5,12,18],"turns":[
+"Ein alter Holzrest hat keinen sichtbaren Kalender. Wie kann radioaktiver Zerfall dennoch eine begründete Altersschätzung ermöglichen?",
+"Der genaue Zeitpunkt der Umwandlung eines einzelnen instabilen Kerns ist nicht vorhersagbar. Viele gleichartige Kerne lassen sich statistisch beschreiben.",
+"Aktivität gibt die Zahl der Kernumwandlungen pro Sekunde an; die Einheit heißt Becquerel. Tausend Becquerel bedeuten im Mittel tausend Umwandlungen pro Sekunde.",
+"Ein Gerät registriert nur einen Teil, abhängig von Geometrie und Empfindlichkeit. Aktivität allein bestimmt nicht die persönliche Dosis.",
+"Die Halbwertszeit ist die Zeit, nach der im Mittel die Hälfte der vorhandenen Kerne eines bestimmten Isotops umgewandelt ist.",
+"In einer Modellprobe mit achttausend instabilen Kernen bleiben nach einer Halbwertszeit etwa viertausend, nach zwei etwa zweitausend.",
+"Nach drei Halbwertszeiten bleiben etwa eintausend. Es halbiert sich jeweils der aktuelle Rest, nicht immer die ursprüngliche Menge.",
+"Eine kleine echte Stichprobe streut stärker. Zerfallsprodukte können zudem selbst radioaktiv sein; eine Halbwertszeit allein beschreibt nicht jede Gefahr.",
+"Lebewesen tauschen Kohlenstoff mit der Umgebung aus, darunter eine kleine Menge Kohlenstoff vierzehn. Nach dem Tod endet dieser regelmäßige Austausch.",
+"Das vorhandene Kohlenstoff vierzehn zerfällt weiter. Seine Halbwertszeit beträgt ungefähr fünftausendsiebenhundertdreißig Jahre.",
+"Ein Labor bestimmt das Verhältnis zu anderem Kohlenstoff. Mit einem passenden Anfangsverhältnis lässt sich die vergangene Zeit schätzen.",
+"Diese Radiokarbondatierung bestimmt das Ende des Kohlenstoffaustauschs, nicht automatisch den Zeitpunkt eines späteren Hausbaus.",
+"Ein alter Balken kann wiederverwendet worden sein. Vergleiche ihn mit frisch verbranntem Holz und denke an den Fundzusammenhang.",
+"Nicht jedes Material liefert diese Uhr: Ein Metallnagel eignet sich nicht wie kohlenstoffhaltiges Holz. Für Millionen Jahre alte Dinosaurierreste passt das Verfahren nicht.",
+"Nach vielen Halbwertszeiten werden Hintergrund und Verunreinigung besonders wichtig. Andere Isotope können für andere Zeiträume geeigneter sein.",
+"Der ursprüngliche Anteil war nicht immer gleich. Kalibrierung gleicht Messungen mit bekannten Zeitreihen ab, etwa aus Baumringen.",
+"Ein Ergebnis braucht einen Unsicherheitsbereich statt eines scheinbar perfekten Geburtstags. Material und Vorgeschichte gehören zur Einordnung.",
+"Welche drei Fragen würdest du zu einem Fundbeitrag stellen? Denke an Material, Kalibrierung oder Unsicherheit und den Fundkontext.",
+"Wir nutzen nur Modelle und veröffentlichte Daten, keine realen Strahlungsquellen. Einzelne Zerfälle bleiben trotz statistischer Regeln zufällig.",
+"Im Lückentext helfen Zufall, Aktivität, Becquerel, Halbwertszeit, Rest, Isotop, Radiokarbondatierung, Kalibrierung und Unsicherheit."
+]}

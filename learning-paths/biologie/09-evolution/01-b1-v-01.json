@@ -1,0 +1,286 @@
+{
+  "key": "b1-v01-woher-wissen-wir-dass-arten-nicht-immer-gleich-waren",
+  "title": {
+    "de": "Woher wissen wir, dass Arten nicht immer gleich waren?",
+    "en": "How do we know species have changed?"
+  },
+  "summary": {
+    "de": "Ein Fossil ist wie eine Spur aus einer anderen Welt. Wie lassen sich solche Funde mit heutigen Körperbauplänen und DNA vergleichen?",
+    "en": "A fossil is like a trace from another world. How can such finds be connected to body structures and DNA today?"
+  },
+  "icon": "🦎",
+  "accent": "amber",
+  "minutes": 20,
+  "screens": [
+    {
+      "key": "entdecken-1",
+      "title": {
+        "de": "Was kann ein Fossil verraten?",
+        "en": "What can a fossil reveal?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Ein Fossil ist wie eine Spur aus einer anderen Welt. Wie lassen sich solche Funde mit heutigen Körperbauplänen und DNA vergleichen? Fossilien sind erhaltene Reste oder Spuren früheren Lebens. Sie zeigen andere Lebewesen und Kombinationen von Merkmalen. Die Überlieferung ist lückenhaft: Nicht alles wird erhalten. Ein Fossil ist ein Befund, dessen Alter und Zusammenhang zusätzlich untersucht werden müssen.",
+            "en": "A fossil is like a trace from another world. How can such finds be connected to body structures and DNA today? Fossils preserve remains or traces of past life. Preservation is incomplete. A fossil provides evidence whose age and context must also be investigated."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Warum bedeutet „kein Fossil gefunden“ nicht automatisch „hat nie existiert“? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "Why does finding no fossil not automatically mean something never existed? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-2",
+      "title": {
+        "de": "Warum zählen ähnliche Baupläne?",
+        "en": "Why do shared structures matter?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Homologie bezeichnet Ähnlichkeit durch gemeinsame Abstammung. Ähnliche Grundstrukturen können heute unterschiedliche Aufgaben erfüllen. Analogie entsteht dagegen bei ähnlicher Funktion ohne dieselbe nahe Herkunft des Merkmals. Ein einzelnes ähnliches Aussehen reicht deshalb nicht als sicherer Verwandtschaftsbeleg.",
+            "en": "Homology means similarity through shared ancestry. Analogy involves similar functions with different evolutionary origins. Superficial resemblance alone does not establish relatedness."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Ähnliche Funktion oder gemeinsame Abstammung: Was unterscheidet Analogie und Homologie? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "Similar function or shared ancestry: what distinguishes analogy from homology? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-3",
+      "title": {
+        "de": "Können Moleküle Geschichte zeigen?",
+        "en": "Can molecules reveal history?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "DNA und Proteine liefern weitere Vergleichsmöglichkeiten. Bestimmte molekulare Gemeinsamkeiten unterstützen Hypothesen über Verwandtschaft. Entscheidend sind geeignete Vergleichsstellen und mehrere Befunde. Eine Ähnlichkeit darf nicht einfach ungeprüft in eine sichere Zeitangabe umgerechnet werden.",
+            "en": "DNA and proteins supply molecular comparisons supporting hypotheses about relatedness. Suitable comparisons and multiple findings matter. Similarity alone cannot automatically provide a precise date."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Warum sind mehrere passende DNA-Vergleichsstellen hilfreicher als eine zufällige Ähnlichkeit? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "Why are several suitable DNA comparisons more useful than one coincidental similarity? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-4",
+      "title": {
+        "de": "Ist eine wissenschaftliche Theorie nur geraten?",
+        "en": "Is a scientific theory merely a guess?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Eine Theorie verbindet viele überprüfte Erklärungen und Befunde. Evolution wird durch unterschiedliche Belegarten gestützt. Wissenschaftliche Aussagen bleiben überprüfbar und können präzisiert werden. Das ist kein Eingeständnis beliebiger Unsicherheit, sondern eine Stärke gegenüber Behauptungen, die keine mögliche Prüfung zulassen.",
+            "en": "A theory connects tested explanations and evidence. Evolution is supported by several evidence types. Scientific claims remain testable and revisable, unlike claims allowing no possible test."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Was würdest du auf „Evolution ist doch nur eine Theorie“ antworten? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "How would you respond to “Evolution is only a theory”? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "zusammenhaenge",
+      "title": {
+        "de": "Was kannst du jetzt erklären?",
+        "en": "What can you explain now?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Zurück zur Einstiegsfrage: „Woher wissen wir, dass Arten nicht immer gleich waren?“ Die Merktabelle verbindet die vier Erklärungen. Wähle zwei davon und zeige, wie sie dir beim Beantworten helfen.",
+            "en": "Return to the opening question: “How do we know species have changed?” The memory table connects four explanations. Choose two and show how they help you answer it."
+          }
+        },
+        {
+          "kind": "table",
+          "caption": {
+            "de": "Vier Zusammenhänge zum Merken",
+            "en": "Four connections to remember"
+          },
+          "head": [
+            {
+              "de": "Deine Frage",
+              "en": "Your question"
+            },
+            {
+              "de": "Die wichtige Idee",
+              "en": "The important idea"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "de": "Was kann ein Fossil verraten?",
+                "en": "What can a fossil reveal?"
+              },
+              {
+                "de": "Fossilien sind erhaltene Reste oder Spuren früheren Lebens.",
+                "en": "Fossils preserve remains or traces of past life."
+              }
+            ],
+            [
+              {
+                "de": "Warum zählen ähnliche Baupläne?",
+                "en": "Why do shared structures matter?"
+              },
+              {
+                "de": "Homologie bezeichnet Ähnlichkeit durch gemeinsame Abstammung.",
+                "en": "Homology means similarity through shared ancestry."
+              }
+            ],
+            [
+              {
+                "de": "Können Moleküle Geschichte zeigen?",
+                "en": "Can molecules reveal history?"
+              },
+              {
+                "de": "DNA und Proteine liefern weitere Vergleichsmöglichkeiten.",
+                "en": "DNA and proteins supply molecular comparisons supporting hypotheses about relatedness."
+              }
+            ],
+            [
+              {
+                "de": "Ist eine wissenschaftliche Theorie nur geraten?",
+                "en": "Is a scientific theory merely a guess?"
+              },
+              {
+                "de": "Eine Theorie verbindet viele überprüfte Erklärungen und Befunde.",
+                "en": "A theory connects tested explanations and evidence."
+              }
+            ]
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "🧩",
+          "title": {
+            "de": "Dein nächster Schritt",
+            "en": "Your next step"
+          },
+          "text": {
+            "de": "Beantworte die Einstiegsfrage mit zwei passenden Fachbegriffen. Ergänze ein eigenes Beispiel oder eine Frage, die noch offen ist. Danach kommen die drei Abschlussaufgaben.",
+            "en": "Answer the opening question using two relevant terms. Add your own example or an unresolved question. The three final activities follow next."
+          }
+        },
+        {
+          "kind": "sources",
+          "items": [
+            {
+              "label": {
+                "de": "Hamburg: Biologie, Gymnasium",
+                "en": "Hamburg: biology curriculum"
+              },
+              "url": "https://dokumente.hamburg.de/resource/blob/798502/841e2c216f485a6f79d3e6705a65294d/biologie-data.pdf#page=23"
+            },
+            {
+              "label": {
+                "de": "Hamburg: Biologie, Stadtteilschule",
+                "en": "Hamburg: comprehensive school biology"
+              },
+              "url": "https://dokumente.hamburg.de/resource/blob/798368/4a4ae47a31b14fb40d06d07b4ebfe405/biologie-data.pdf#page=26"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "kind": "cloze",
+      "title": {
+        "de": "1. Lückentext",
+        "en": "1. Fill in the blanks"
+      },
+      "intro": {
+        "de": "Ergänze die acht Lücken mit passenden Begriffen aus den Erklärungen. Du darfst zurückblättern.",
+        "en": "Complete the eight gaps using terms from the explanations. You may look back."
+      },
+      "text": {
+        "de": "Zur Erinnerung: ___ sind erhaltene Reste oder ___ früheren Lebens. ___ bezeichnet Ähnlichkeit durch gemeinsame Abstammung. ___ entsteht dagegen bei ähnlicher Funktion ohne dieselbe nahe Herkunft des Merkmals. ___ und Proteine liefern weitere Vergleichsmöglichkeiten. Bestimmte molekulare Gemeinsamkeiten unterstützen Hypothesen über ___. Eine ___ verbindet viele überprüfte Erklärungen und Befunde. ___ wird durch unterschiedliche Belegarten gestützt.",
+        "en": "Remember: ___ preserve remains or ___ of past life. ___ means similarity through shared ancestry. ___ involves similar functions with different evolutionary origins. Superficial resemblance alone does not establish ___. ___ and proteins supply molecular comparisons supporting hypotheses about relatedness. A ___ connects tested explanations and evidence. ___ is supported by several evidence types."
+      }
+    },
+    {
+      "kind": "compare",
+      "title": {
+        "de": "2. Erklären und vergleichen",
+        "en": "2. Explain and compare"
+      },
+      "intro": {
+        "de": "Erkläre den Zusammenhang in drei bis fünf Sätzen. Nutze passende Begriffe und begründe deine Antwort.",
+        "en": "Explain the connection in three to five sentences. Use relevant terms and justify your answer."
+      },
+      "text": {
+        "de": "Verknüpfe zwei verschiedene Belege.",
+        "en": "Connect two independent kinds of evolutionary evidence."
+      }
+    },
+    {
+      "kind": "reflect",
+      "title": {
+        "de": "3. Deine Idee für den Alltag",
+        "en": "3. Your idea for everyday life"
+      },
+      "intro": {
+        "de": "Entwickle eine eigene Idee und begründe sie. Mehrere Antworten sind möglich; entscheidend ist deine nachvollziehbare Erklärung.",
+        "en": "Develop and justify your own idea. Several answers are possible; what matters is your reasoning."
+      },
+      "text": {
+        "de": "Verfasse eine verständliche Antwort auf „Niemand war dabei“.",
+        "en": "Answer the claim that historical processes cannot be studied because nobody witnessed them."
+      }
+    }
+  ]
+}

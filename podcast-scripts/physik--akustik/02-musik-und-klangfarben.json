@@ -1,0 +1,43 @@
+{
+  "pathFile": "03-musik-und-klangfarben.json",
+  "title": "Warum klingt dieselbe Note auf jedem Instrument anders?",
+  "thinkingAfter": [7, 15, 24],
+  "coverage": {
+    "screens": ["Was ein Ton über seine Schwingung verrät", "Eine Note ist noch keine Klangfarbe", "Die Saite spielt nicht allein", "Deine Stimme ist ein veränderliches Instrument"],
+    "cloze": ["Frequenz", "Grundton", "Obertöne", "Klangfarbe", "Hüllkurve", "Resonanz", "Dämpfung", "Formanten"],
+    "compare": "Zwei gleich laute Instrumente mit demselben Grundton anhand ihrer unterschiedlich starken Frequenzanteile und ihres zeitlichen Verlaufs vergleichen.",
+    "reflect": "Den Klang einer kurzen Nachricht für ein Spiel oder eine Hörgeschichte entwerfen, seine Wirkung und zwei veränderliche physikalische Eigenschaften begründen."
+  },
+  "turns": [
+    "Eine Flöte und eine Gitarre spielen dieselbe Note. Warum erkennst du trotzdem oft, welches Instrument gerade klingt?",
+    "Dafür trennen wir erst einige Eigenschaften. Die Frequenz zählt vollständige Schwingungen pro Sekunde; ihre Einheit heißt Hertz.",
+    "Eine höhere Frequenz hängt gewöhnlich mit einer höheren wahrgenommenen Tonhöhe zusammen. Ein Ton kann aber hoch und leise oder tief und laut sein.",
+    "Die Amplitude beschreibt dagegen die Größe der Auslenkung im gewählten Modell. Sie ist nicht dasselbe wie die Frequenz.",
+    "Bei einer Kurve über der Zeit zeigt ein größerer Ausschlag deshalb nicht automatisch einen höheren Ton. Schau zuerst genau auf die Achsen.",
+    "Die Zeitachse zeigt, wie lange ein Schwingungsdurchlauf dauert. Eine Momentaufnahme entlang des Raums zeigt dagegen den Abstand wiederkehrender Stellen: die Wellenlänge.",
+    "Im gleichen Medium mit gleicher Schallgeschwindigkeit gehört zu höherer Frequenz eine kürzere Wellenlänge. Eine Druckänderung breitet sich aus; die Luft wandert nicht als Ganzes zum Ohr.",
+    "Skizziere zwei Töne mit gleicher Frequenz und verschiedener Amplitude. Ergänze einen dritten mit höherer Frequenz und beschrifte die Zeitachse.",
+    "Für diese Überlegungen reichen Zeichnungen. Du brauchst weder laute Töne noch einen Hörtest, um die Unterschiede zu untersuchen.",
+    "Ein nahezu reiner Ton hat im idealisierten Modell eine annähernd sinusförmige Schwingung. Musikalische Klänge enthalten dagegen meist mehrere Frequenzanteile zugleich.",
+    "Der Grundton ist der tiefste gemeinsame Bezug; weitere Anteile heißen Obertöne. Ihre Mischung trägt dazu bei, dass Instrumente verschiedene Klangfarben haben.",
+    "Bei vielen Saiteninstrumenten liegen wichtige Obertöne ungefähr bei ganzzahligen Vielfachen der Grundfrequenz. Bei Glocken können diese Verhältnisse deutlich anders sein.",
+    "Deshalb wäre es falsch zu behaupten, jeder Klang bilde eine perfekte Obertonreihe. Auch der zeitliche Verlauf beeinflusst, was wir hören.",
+    "Ein gezupfter Ton setzt anders ein als ein gestrichener und kann unterschiedlich schnell abklingen. Den zeitlichen Lautstärkeverlauf nennt man Hüllkurve.",
+    "Ein Frequenzspektrum zeigt, wie stark einzelne Frequenzanteile vertreten sind. Eine Wellenform zeigt dagegen den zeitlichen Verlauf der Schwingung.",
+    "Ein hoher Ausschlag im Spektrum bezeichnet einen starken Anteil, nicht automatisch einen hohen Ton. Für die Tonhöhe beachtest du seine Lage auf der Frequenzachse.",
+    "Vergleiche zwei gleich laute Instrumente mit gleichem Grundton. Wie könnten unterschiedliche Obertonstärken und ein anderer zeitlicher Verlauf das Erkennen ermöglichen?",
+    "Bei einer akustischen Gitarre spielt die Saite nicht allein. Über den Steg regt sie Teile des Instruments zum Mitschwingen an.",
+    "Die Decke und die Luft im Korpus schwingen mit, sodass mehr Schall in den Raum gelangen kann. Die Energie stammt dabei zunächst von deiner Hand.",
+    "Der Gitarrenkorpus erzeugt also keine zusätzliche Energie aus dem Nichts. Er beeinflusst, wie die zugeführte Energie übertragen und abgestrahlt wird.",
+    "Resonanzen und Schwingungsformen lassen ein Instrument auf manche Frequenzen stärker reagieren. Bei einer Flöte ist vor allem eine schwingende Luftsäule wichtig.",
+    "Öffnungen beeinflussen dort die möglichen Schwingungsmuster. Die Luft läuft nicht einfach nur im Kreis durch einen geschlossenen Behälter.",
+    "Dämpfung bedeutet, dass Energie die Schwingung verlässt, etwa als Wärme oder abgestrahlter Schall. Stärkere Dämpfung kann einen Ton verkürzen.",
+    "Du kannst bereitgestellte Tonkurven vergleichen, ohne selbst laute Geräusche zu erzeugen. Welche Kurve zeigt, dass eine Schwingung schneller abklingt?",
+    "Auch deine Stimme verändert ihre Klangfarbe. Beim stimmhaften Sprechen schwingen die Stimmlippen; Mundraum, Zunge und Lippen verändern hervortretende Frequenzbereiche.",
+    "Solche hervorgehobenen Bereiche heißen Formanten und helfen beim Unterscheiden von Vokalen. Die Grundfrequenz kann dabei ungefähr gleich bleiben.",
+    "Nicht jeder Sprachlaut entsteht gleich: Bei einem gesprochenen S spielt zum Beispiel turbulente Luftströmung eine wichtige Rolle.",
+    "Ein Mikrofon wandelt Druckschwankungen in ein elektrisches Signal um. Raum, Mikrofon und Verarbeitung beeinflussen eine Aufnahme, und Störgeräusche erschweren die Worterkennung.",
+    "Untertitel ergänzen Gesprochenes. Überlege für eine kurze Hörgeschichte, wie Tonhöhe, Klangfarbe, Pausen und Raum ihre Wirkung verändern könnten.",
+    "Für deine eigene Nachricht in einem Spiel oder einer Hörgeschichte wählst du eine gewünschte Wirkung. Welche zwei physikalischen Eigenschaften würdest du dafür verändern und warum?"
+  ]
+}

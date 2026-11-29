@@ -1,0 +1,27 @@
+{
+ "pathFile":"01-c1-m-01.json", "title":"Wie können Atome Elektronen gemeinsam nutzen?",
+ "coverage":{"screens":["Ist jede Verbindung ein Ionengitter?","Was zeigt eine Lewisformel?","Warum gibt es mehrere Formelarten?","Warum ist Wasser nicht linear?","Was kannst du jetzt erklären?"],"cloze":["Elektronenpaarbindung","Moleküle","Lewisformel","Doppelbindung","Summenformel","Strukturformel","EPA-Modell","gewinkelt"],"compare":"Summenformel H₂O und Darstellung mit zwei O–H-Bindungen und zwei freien Elektronenpaaren am Sauerstoff vergleichen.","reflect":"Eine gerade Wasser-Stange durch eine Legende zu gewinkelter Form, freien Elektronenpaaren und Modellgrenze verbessern."},
+ "thinkingAfter":[6,13,19],
+ "turns":[
+  "Nicht jede Verbindung ist ein Salz. Wie können Atome Elektronen gemeinsam nutzen, statt sie nur vollständig zu übertragen?",
+  "Bei einer Elektronenpaarbindung sind Elektronen zwischen Atomen gemeinsam beteiligt; dadurch können Moleküle entstehen. Das unterscheidet sich vom einfachen Ionenbindungsmodell.",
+  "Gemeinsame Nutzung bedeutet nicht, dass kleine Kugeln bewusst einen Vertrag schließen. Ein Modell beschreibt Wechselwirkungen, keine Absichten.",
+  "Eine Lewisformel ordnet bindende und freie Elektronenpaare. Ein Bindungsstrich steht im Modell für ein gemeinsames Elektronenpaar.",
+  "Einfach-, Doppel- und Dreifachbindungen unterscheiden sich durch die Zahl gemeinsamer Paare. Freie Elektronenpaare gehören zur Darstellung ebenfalls dazu.",
+  "Die Zeichnung zeigt weder maßstäbliche Teilchen noch automatisch die wirkliche räumliche Form. Welche Information fehlt einer flachen Skizze?",
+  "Eine Summenformel nennt die Anzahl der jeweiligen Atome. Eine Strukturformel zeigt zusätzlich, wie Atome miteinander verknüpft sind.",
+  "Die Lewisdarstellung ergänzt Elektronenpaare. Gleiche Summenformeln garantieren dabei nicht dieselbe Struktur.",
+  "Nehmen wir Wasser: H zwei O sagt, dass ein Molekül zwei Wasserstoffatome und ein Sauerstoffatom enthält.",
+  "Eine genauere Darstellung zeigt zwei Sauerstoff-Wasserstoff-Bindungen und zwei freie Elektronenpaare am Sauerstoff. Welche Information liefert welche Formel?",
+  "Die Zahl der Bindungsstriche allein erklärt noch nicht die räumliche Form. Das EPA-Modell betrachtet auch freie Elektronenpaarbereiche.",
+  "EPA steht für Elektronenpaar-Abstoßung. Die Bereiche ordnen sich im Modell möglichst weit voneinander entfernt an.",
+  "Bei Wasser ergibt sich eine gewinkelte Molekülform, nicht eine gerade Linie. Andere Moleküle können im Modell linear oder tetraedrisch sein.",
+  "Das EPA-Modell hilft beim Vorhersagen solcher Formen. Es ist keine Aufnahme völlig feststehender Teilchen.",
+  "Warum müssen die beiden freien Paare am Sauerstoff berücksichtigt werden, wenn du die Wasserform erklären möchtest?",
+  "Beantworte die Eingangsfrage mit zwei Fachbegriffen und ergänze ein Beispiel oder eine offene Frage.",
+  "Für den Lückentext helfen Elektronenpaarbindung, Moleküle, Lewisformel und Doppelbindung sowie Summenformel, Strukturformel, EPA-Modell und gewinkelt.",
+  "Vergleiche H zwei O mit der Beschreibung der zwei Bindungen und zwei freien Paare. Welche Darstellung beantwortet welche Frage?",
+  "Eine Zeichnung behauptet, Wasser sei immer eine starre gerade Stange. Entwirf eine bessere Legende zur gewinkelten Form.",
+  "Nenne darin auch die freien Elektronenpaare und eine Grenze des Modells. Eine nützliche Skizze ist keine maßstäbliche Momentaufnahme."
+ ]
+}

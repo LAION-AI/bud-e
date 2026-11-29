@@ -1,0 +1,52 @@
+{
+  "pathFile": "02-b1-i-02.json",
+  "title": "Woher weiß dein Körper, was nicht zu ihm gehört?",
+  "thinkingAfter": [
+    6,
+    13,
+    19
+  ],
+  "coverage": {
+    "screens": [
+      "Warum macht nicht jeder Kontakt krank?",
+      "Was geschieht nach dem Eindringen?",
+      "Was erkennt ein Antikörper?",
+      "Warum kann der zweite Kontakt anders verlaufen?",
+      "Was kannst du jetzt erklären?"
+    ],
+    "cloze": [
+      "Haut",
+      "Barrieren",
+      "Zellen",
+      "Entzündung",
+      "Antigen",
+      "Antikörper",
+      "Gedächtniszellen",
+      "humorale"
+    ],
+    "compare": "Eine äußere Barriere und eine spezifische Reaktion hinsichtlich Aufgabe und Grenze vergleichen.",
+    "reflect": "Einen Comic mit Abwehrzellen als Polizisten verbessern und Nutzen sowie Grenzen des Vergleichs erläutern."
+  },
+  "turns": [
+    "Ein kleiner Kratzer bedeutet nicht, dass der Körper einer möglichen Infektion schutzlos gegenübersteht. Welche verschiedenen Abwehrwege gibt es?",
+    "Haut und Schleimhäute bilden Barrieren gegen viele Erreger. Eine Verletzung oder ein anderer Eintrittsweg kann diesen Schutz verändern.",
+    "Keine einzelne Barriere ist eine perfekte Wand gegen jede Infektion. Der Körper besitzt mehrere zusammenwirkende Abwehrmechanismen.",
+    "Welche Schutzwirkung hat unversehrte Haut, und warum können weitere Mechanismen trotzdem wichtig sein?",
+    "Zellen der angeborenen Abwehr erkennen typische Gefahrenzeichen. Einige nehmen fremdes Material auf und bauen es ab.",
+    "Eine Entzündung gehört zu möglichen Abwehrreaktionen. Der Vergleich mit kleinen Polizisten kann eine Aufgabe veranschaulichen, ist aber nicht wörtlich zu nehmen.",
+    "Abwehrzellen denken nicht wie Menschen. Warum wäre es irreführend, ihnen sichere Entscheidungen und Absichten zuzuschreiben?",
+    "Ein Antigen ist eine erkennbare Struktur, an die ein passender Antikörper binden kann.",
+    "Antikörper sind Proteine, also bestimmte Eiweißmoleküle. Ihre Bindung kann weitere Abwehrvorgänge unterstützen.",
+    "Die Passung ist spezifisch, aber kein starres Metallschloss. Der Vergleich hilft beim Denken und hat zugleich Grenzen.",
+    "Abwehrzellen und gelöste Abwehrstoffe wirken zusammen. Sie sind nicht verschiedene Namen für exakt dieselbe Aufgabe.",
+    "Gedächtniszellen können bei einer späteren Begegnung eine schnellere passende Reaktion ermöglichen.",
+    "Das ist kein unfehlbarer Schutz gegen jeden ähnlichen Erreger. Was könnte beim zweiten Kontakt schneller geschehen, und welche Grenze bleibt?",
+    "Zelluläre Abwehr betrifft beteiligte Zellen. Humorale Abwehr betrifft gelöste Faktoren wie Antikörper.",
+    "Beide Bereiche arbeiten zusammen. Vergleiche eine äußere Barriere mit einer spezifischen Reaktion und beschreibe ihre unterschiedlichen Aufgaben.",
+    "Ein Comic zeigt Polizisten, die jeden Fremdstoff sofort sicher erkennen. Wie würdest du die Bildunterschrift verbessern?",
+    "Erkläre, was an dem Vergleich hilfreich ist und wo er in die Irre führt. Behaupte keine unfehlbare oder bewusst entscheidende Abwehr.",
+    "Für den Lückentext helfen Haut, Barrieren, Zellen, Entzündung, Antigen, Antikörper, Gedächtniszellen und humorale Abwehr.",
+    "Beantworte die Einstiegsfrage mit zwei passenden Fachbegriffen. Ein erfundenes Beispiel genügt; persönliche Gesundheitsdaten sind nicht nötig.",
+    "Welche offene Frage zur Zusammenarbeit der Abwehrmechanismen bleibt für dich? Unsere Erklärung ersetzt keine individuelle Diagnose."
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "pathFile": "06-zufall-und-bibliotheken.json",
+  "title": "Zufall und fertige Bausteine",
+  "thinkingAfter": [
+    8,
+    18
+  ],
+  "coverage": {
+    "screens": [
+      "Was andere schon gebaut haben",
+      "Zufall, den man ausrechnen kann",
+      "Noch mehr holen, aus dem Internet",
+      "Spielideen mit Zufall"
+    ],
+    "cloze": [
+      "Bibliothek",
+      "import",
+      "Punkt",
+      "random",
+      "randint",
+      "math",
+      "Schummeln",
+      "install",
+      "Python",
+      "Browser"
+    ],
+    "compare": "Schreib ein Programm, das mit `random.randint(1, 6)` würfelt und mitzählt, wie oft die Sechs kommt. Lass es erst zehnmal würfeln, dann hundertmal, dann tausendmal, und notiere jedes Mal den Anteil der Sechsen. Vergleiche die drei Ergebnisse mit dem, was du erwartet hättest, und erkläre, warum die Abweichung bei wenigen Würfen so groß ist und bei vielen so klein. Führ dieselbe Zelle danach ein zweites Mal aus und beschreibe, was sich ändert und was gleich bleibt.",
+    "reflect": "Du benutzt `print` und `random`, ohne zu wissen, wie sie innen arbeiten - und das ist völlig in Ordnung, sonst käme man nie voran. Genauso benutzt du einen Aufzug, ein Medikament, eine Suchmaschine. Überlege, wo du dieses Vertrauen bewusst gibst und wo es dir unwohl dabei ist. Woran machst du fest, ob etwas vertrauenswürdig ist, das du nicht durchschaust - und ändert sich dein Maßstab, je nachdem wie viel auf dem Spiel steht?"
+  },
+  "turns": [
+    "Wenn du ein Fahrrad reparierst, schmiedest du nicht zuerst alle Werkzeuge selbst. Beim Programmieren ist das ähnlich. Viele gut brauchbare Bausteine gibt es schon, und du darfst sie bewusst verwenden.",
+    "Eine Bibliothek ist eine Sammlung solcher Bausteine. In Python heißen zusammengehörige Programmteile auch Module. Mit import holst du ein benötigtes Modul in dein Programm.",
+    "Der Punkt zwischen Modulname und Funktionsname zeigt dann, wo der Baustein zu finden ist. Die genaue Schreibweise siehst du im Code. Du musst solche Zeichenfolgen nicht aus einem Hörtext nachbauen.",
+    "Random liefert Verfahren für Zufallsentscheidungen. Für einen Spielwürfel lässt du mit randint eine ganze Zahl zwischen eins und sechs auswählen. Bei dieser Funktion zählen beide Grenzen mit.",
+    "Math enthält mathematische Werkzeuge, etwa für Quadratwurzeln und Winkel. Statistics hilft bei Datenreihen, zum Beispiel beim Mittelwert. Time enthält Werkzeuge rund um Zeit und Warten.",
+    "Du musst nicht alles gleichzeitig importieren. Frage zuerst, was dein Programm leisten soll, und wähle den passenden Baustein. Eine kleine übersichtliche Werkzeugkiste ist zum Lernen besser als eine unverständliche Sammlung.",
+    "Der übliche Computerzufall wird durch Regeln berechnet. Pseudozufall nennt man das: Eine Folge sieht zufällig aus, obwohl ein Verfahren dahintersteckt. Für viele Lernspiele ist das völlig ausreichend.",
+    "Wenn du zehnmal würfelst, muss nicht ungefähr jede sechste Zahl eine Sechs sein. Welche Schwankungen würdest du bei so wenigen Würfen erwarten? Und was könnte sich bei tausend Würfen verändern?",
+    "Langfristig liegt der Anteil bei einem fairen Modell häufig näher an einem Sechstel. Das ist keine Garantie für jeden Versuch. Auch ungewöhnliche Ergebnisse sind nicht automatisch ein Programmfehler.",
+    "Zähle für deinen Vergleich die Sechsen und teile durch die Anzahl aller Würfe. Notiere die Anteile für zehn, hundert und tausend Versuche. So vergleichst du fair trotz unterschiedlicher Gesamtzahlen.",
+    "Starte dieselbe Zelle danach erneut. Die einzelnen Werte ändern sich meist, das gewählte Verfahren bleibt gleich. Wiederholte Versuche helfen dir, zufällige Schwankungen von einem immer gleichen Denkfehler zu unterscheiden.",
+    "Für sichere Passwörter oder geheime Schlüssel reicht das normale random-Modul nicht. Dafür gibt es besondere Sicherheitswerkzeuge. Ein Würfelspiel und der Schutz eines Kontos stellen unterschiedliche Anforderungen.",
+    "Manche Bibliotheken gehören schon zu Python. Weitere Pakete können aus dem Internet kommen. Der Lernpfad zeigt dafür einen Installationsbefehl mit pip und dem Zusatz install.",
+    "Im Notizbuch markiert das Ausrufezeichen dort einen Umgebungsbefehl statt einer gewöhnlichen Python-Zeile. Unsere Browserumgebung unterstützt nur geeignete Pakete. Ein fehlgeschlagener Import bedeutet nicht automatisch, dass dein eigener Gedanke falsch war.",
+    "Beim Beispiel cowsay erzeugt ein Paket eine kleine Textfigur mit einem Spruch. Das wirkt verspielt, zeigt aber ein ernstes Prinzip: Ein wiederverwendbarer Baustein erweitert dein Programm ohne vollständigen Neubau.",
+    "Lies vor der Installation fremder Pakete nach, was sie tun und ob die Quelle vertrauenswürdig ist. Verwende keine unbekannten Programme leichtfertig für persönliche Daten. Fertig verfügbar bedeutet nicht automatisch sicher.",
+    "Ein Würfelduell verbindet Eingabe, Zufall, Schleife und Bedingung. Baue erst eine Runde, dann mehrere. So weißt du bei einer falschen Punktzahl, welchen Teil du zuletzt ergänzt hast.",
+    "Wann vertraust du einem Werkzeug, dessen Inneres du nicht vollständig kennst? Denk an einen Aufzug oder eine App. Welche Nachweise erwartest du, wenn ein Fehler ernsthafte Folgen hätte?",
+    "Bibliotheken zu benutzen ist kein Schummeln. Verantwortlich bleibst du trotzdem für die Auswahl und das Ergebnis. Du solltest erklären können, was hineingeht, was herauskommt und wie du es geprüft hast.",
+    "Heute wächst dein Programm nicht nur durch eigene Zeilen. Es wächst durch passende, verstandene Bausteine anderer Menschen. Diese Zusammenarbeit macht viele nützliche Projekte überhaupt erst möglich."
+  ]
+}

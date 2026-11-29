@@ -1,0 +1,279 @@
+{
+  "key": "b2-o04-warum-waechst-keine-population-fuer-immer-exponentiell",
+  "title": {
+    "de": "Warum wächst keine Population für immer exponentiell?",
+    "en": "Why can no population grow exponentially forever?"
+  },
+  "summary": {
+    "de": "Ein viraler Trend wächst schnell – ein Tierbestand kann das nicht unbegrenzt. Welche Annahmen stecken hinter Wachstumsmodellen?",
+    "en": "A viral trend grows quickly, but an animal population cannot grow forever. What assumptions are behind growth models?"
+  },
+  "icon": "🌍",
+  "accent": "teal",
+  "minutes": 25,
+  "screens": [
+    {
+      "key": "entdecken-1",
+      "title": {
+        "de": "Welche Annahme steckt hinter exponentiellem Wachstum?",
+        "en": "What assumption underlies exponential growth?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Ein viraler Trend wächst schnell – ein Tierbestand kann das nicht unbegrenzt. Welche Annahmen stecken hinter Wachstumsmodellen? Exponentielles Wachstum nimmt vereinfacht eine konstante relative Zuwachsrate an. Mit wachsender Population wächst dann auch der absolute Zuwachs. Das Modell ist keine Garantie für die Zukunft. Begrenzte Ressourcen und veränderte Bedingungen können den Verlauf deutlich verändern.",
+            "en": "A viral trend grows quickly, but an animal population cannot grow forever. What assumptions are behind growth models? Exponential growth assumes a constant relative growth rate. Absolute increases grow with population size. Limited resources and changing conditions prevent treating the model as a permanent prediction."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Was bleibt beim exponentiellen Modell konstant: absoluter Zuwachs oder relativer Zuwachs? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "What stays constant in exponential growth: absolute or relative increase? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-2",
+      "title": {
+        "de": "Was ergänzt das logistische Modell?",
+        "en": "What does a logistic model add?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Logistisches Wachstum berücksichtigt eine Umweltkapazität. Je näher die Population daran liegt, desto stärker wird ihr Wachstum im Modell begrenzt. Eine glatte S-Kurve ist eine Idealisierung. Reale Bestände können schwanken; auch die Kapazität ist keine unveränderliche Naturkonstante.",
+            "en": "Logistic growth includes carrying capacity and slowing growth near it. The smooth S-curve is idealised. Real populations and carrying capacity can fluctuate."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Warum ist die Umweltkapazität kein für immer fester Deckel? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "Why is carrying capacity not a permanently fixed ceiling? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-3",
+      "title": {
+        "de": "Warum wirken Einflüsse unterschiedlich?",
+        "en": "Why do influences differ?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Dichteabhängige Faktoren werden mit der Populationsdichte anders wirksam, etwa bestimmte Konkurrenzsituationen. Dichteunabhängige Einflüsse können unabhängig davon auftreten, etwa ein Wetterereignis. Diese Trennung hilft beim Ordnen, erklärt aber noch nicht jede konkrete Schwankung ohne zusätzliche Daten.",
+            "en": "Density-dependent effects vary with density, as in competition. Density-independent influences include some weather events. Classification alone does not explain every fluctuation without data."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Ordne Konkurrenz um Nahrung und einen Kälteeinbruch den beiden Faktortypen zu. Ein Satz oder eine kleine Skizze reicht.",
+            "en": "Classify competition for food and a cold spell by the two factor types. One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-4",
+      "title": {
+        "de": "Sind Arten eindeutig r oder K?",
+        "en": "Are species strictly r or K?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "r- und K-Strategien sind vereinfachte Vergleichsmodelle für Fortpflanzung und Lebensgeschichte. Viele Nachkommen mit geringer Investition und wenige mit hoher Investition markieren mögliche Gegensätze. Wirkliche Arten passen nicht immer in starre Schubladen. Nutze Modelle zum Vergleichen, nicht zum Wegerklären von Ausnahmen.",
+            "en": "r and K strategies simplify reproductive and life-history comparisons. Many low-investment offspring versus few high-investment offspring illustrate contrasts. Real species need not fit rigid categories."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Warum sind r- und K-Strategien Vergleichsmodelle und keine starren Schubladen? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "Why are r and K strategies comparative models rather than rigid categories? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "zusammenhaenge",
+      "title": {
+        "de": "Was kannst du jetzt erklären?",
+        "en": "What can you explain now?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Zurück zur Einstiegsfrage: „Warum wächst keine Population für immer exponentiell?“ Die Merktabelle verbindet die vier Erklärungen. Wähle zwei davon und zeige, wie sie dir beim Beantworten helfen.",
+            "en": "Return to the opening question: “Why can no population grow exponentially forever?” The memory table connects four explanations. Choose two and show how they help you answer it."
+          }
+        },
+        {
+          "kind": "table",
+          "caption": {
+            "de": "Vier Zusammenhänge zum Merken",
+            "en": "Four connections to remember"
+          },
+          "head": [
+            {
+              "de": "Deine Frage",
+              "en": "Your question"
+            },
+            {
+              "de": "Die wichtige Idee",
+              "en": "The important idea"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "de": "Welche Annahme steckt hinter exponentiellem Wachstum?",
+                "en": "What assumption underlies exponential growth?"
+              },
+              {
+                "de": "Exponentielles Wachstum nimmt vereinfacht eine konstante relative Zuwachsrate an.",
+                "en": "Exponential growth assumes a constant relative growth rate."
+              }
+            ],
+            [
+              {
+                "de": "Was ergänzt das logistische Modell?",
+                "en": "What does a logistic model add?"
+              },
+              {
+                "de": "Logistisches Wachstum berücksichtigt eine Umweltkapazität.",
+                "en": "Logistic growth includes carrying capacity and slowing growth near it."
+              }
+            ],
+            [
+              {
+                "de": "Warum wirken Einflüsse unterschiedlich?",
+                "en": "Why do influences differ?"
+              },
+              {
+                "de": "Dichteabhängige Faktoren werden mit der Populationsdichte anders wirksam, etwa bestimmte Konkurrenzsituationen.",
+                "en": "Density-dependent effects vary with density, as in competition."
+              }
+            ],
+            [
+              {
+                "de": "Sind Arten eindeutig r oder K?",
+                "en": "Are species strictly r or K?"
+              },
+              {
+                "de": "r- und K-Strategien sind vereinfachte Vergleichsmodelle für Fortpflanzung und Lebensgeschichte.",
+                "en": "r and K strategies simplify reproductive and life-history comparisons."
+              }
+            ]
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "🧩",
+          "title": {
+            "de": "Dein nächster Schritt",
+            "en": "Your next step"
+          },
+          "text": {
+            "de": "Beantworte die Einstiegsfrage mit zwei passenden Fachbegriffen. Ergänze ein eigenes Beispiel oder eine Frage, die noch offen ist. Danach kommen die drei Abschlussaufgaben.",
+            "en": "Answer the opening question using two relevant terms. Add your own example or an unresolved question. The three final activities follow next."
+          }
+        },
+        {
+          "kind": "sources",
+          "items": [
+            {
+              "label": {
+                "de": "Hamburg: Biologie, Studienstufe",
+                "en": "Hamburg: biology, upper secondary"
+              },
+              "url": "https://dokumente.hamburg.de/resource/blob/123038/52efc40f9172394cea670444018b89a3/biologie-gyo-2022-data.pdf#page=20"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "kind": "cloze",
+      "title": {
+        "de": "1. Lückentext",
+        "en": "1. Fill in the blanks"
+      },
+      "intro": {
+        "de": "Ergänze die acht Lücken mit passenden Begriffen aus den Erklärungen. Du darfst zurückblättern.",
+        "en": "Complete the eight gaps using terms from the explanations. You may look back."
+      },
+      "text": {
+        "de": "Zur Erinnerung: ___ nimmt vereinfacht eine konstante relative Zuwachsrate an. Mit wachsender ___ wächst dann auch der absolute Zuwachs. ___ berücksichtigt eine ___. ___ Faktoren werden mit der Populationsdichte anders wirksam, etwa bestimmte Konkurrenzsituationen. ___ Einflüsse können unabhängig davon auftreten, etwa ein Wetterereignis. r- und K-___ sind vereinfachte Vergleichsmodelle für Fortpflanzung und Lebensgeschichte. Viele ___ mit geringer Investition und wenige mit hoher Investition markieren mögliche Gegensätze.",
+        "en": "Remember: ___ assumes a constant relative growth rate. Absolute increases grow with ___ size. ___ includes ___ and slowing growth near it. ___ effects vary with density, as in competition. ___ influences include some weather events. r and K ___ simplify reproductive and life-history comparisons. Many low-investment ___ versus few high-investment offspring illustrate contrasts."
+      }
+    },
+    {
+      "kind": "compare",
+      "title": {
+        "de": "2. Erklären und vergleichen",
+        "en": "2. Explain and compare"
+      },
+      "intro": {
+        "de": "Erkläre den Zusammenhang in drei bis fünf Sätzen. Nutze passende Begriffe und begründe deine Antwort.",
+        "en": "Explain the connection in three to five sentences. Use relevant terms and justify your answer."
+      },
+      "text": {
+        "de": "Beschreibe zunächst schnelles Wachstum bei reichlichen Ressourcen und danach verlangsamtes Wachstum bei zunehmender Begrenzung. Erkläre die Unterschiede mit exponentiellem und logistischem Modell.",
+        "en": "Describe rapid growth with plentiful resources and slower growth as limits increase. Explain the difference using exponential and logistic models."
+      }
+    },
+    {
+      "kind": "reflect",
+      "title": {
+        "de": "3. Deine Idee für den Alltag",
+        "en": "3. Your idea for everyday life"
+      },
+      "intro": {
+        "de": "Entwickle eine eigene Idee und begründe sie. Mehrere Antworten sind möglich; entscheidend ist deine nachvollziehbare Erklärung.",
+        "en": "Develop and justify your own idea. Several answers are possible; what matters is your reasoning."
+      },
+      "text": {
+        "de": "Jemand behauptet: „Der Bestand hat sich dieses Jahr verdoppelt, also verdoppelt er sich nun jedes Jahr.“ Entwirf eine begründete Antwort und nenne Daten, die eine Prognose verbessern würden.",
+        "en": "Someone claims: “The population doubled this year, so it will double every year.” Write a reasoned reply and identify data that would improve a forecast."
+      }
+    }
+  ]
+}

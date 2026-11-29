@@ -1,0 +1,22 @@
+{"pathFile":"02-b2-v-02.json","title":"Warum gewinnt nicht immer die stärkste Variante?","coverage":{"screens":["Was verändert sich bei Evolution?","Woher kommen Varianten?","Wie kann Zufall Häufigkeiten verändern?","Wie unterscheidest du Erklärungen?","Was kannst du jetzt erklären?"],"cloze":["Population","Allelhäufigkeiten","Mutation","Fitness","Drift","Flaschenhals","Populationsgröße","Befunde"],"compare":"Nach einem merkmalsunabhängigen Ereignis in einer kleinen fiktiven Population Drift und Selektion als Erklärungen vergleichen.","reflect":"Eine deterministische Behauptung über angeblich beste Varianten fachlich korrigieren."},"thinkingAfter":[5,12,18],"turns":[
+"Nach einem Sturm fehlt eine seltene Variante in einer kleinen Tiergruppe. Hat sie verloren, weil sie schlechter angepasst war?",
+"Das lässt sich daraus allein nicht schließen. Eine Population besteht aus miteinander verbundenen Individuen, deren Zusammensetzung sich ändern kann.",
+"Evolution kann sich in veränderten Allelhäufigkeiten über Generationen zeigen. Das ist etwas anderes als Lernen oder Wachstum eines einzelnen Tieres.",
+"Unterschiedliche Prozesse können ähnliche Häufigkeitsänderungen erzeugen. Wir brauchen zusätzliche Daten, bevor wir eine Ursache behaupten.",
+"Mutation erzeugt neue genetische Varianten; Rekombination mischt vorhandene Varianten zu neuen Kombinationen. Beide folgen keinem Bedarf nach Verbesserung.",
+"Selektion wirkt über unterschiedlichen Fortpflanzungserfolg unter bestimmten Bedingungen. Was bedeutet dabei der Fachbegriff Fitness?",
+"Er bezeichnet den relativen Beitrag zu Nachkommen unter diesen Bedingungen, nicht Muskelkraft und nicht den moralischen Wert eines Lebewesens.",
+"Drift beschreibt zufallsbedingte Änderungen von Variantenhäufigkeiten und kann besonders in kleinen Populationen deutlich werden.",
+"Bei einem Flaschenhals bleibt nur ein zufällig beeinflusster Teil des bisherigen Genpools erhalten. Auch eine seltene Variante kann dadurch verschwinden.",
+"Das beweist nicht, dass die verschwundene Variante schlechter geeignet war. Häufigkeit allein ist kein Beleg für Überlegenheit.",
+"Betrachten wir eine fiktive kleine Population: Ein Ereignis wirkt unabhängig vom betrachteten Merkmal, und nur eine zufällige Teilgruppe überlebt.",
+"Danach fehlt eine seltene Variante. Wie erklärt Drift diesen Befund, und was müsste man für eine Selektionsaussage zusätzlich prüfen?",
+"Die zufällige Auswahl bietet hier eine Drift-Erklärung. Ein unterschiedlicher Fortpflanzungserfolg aufgrund der Variante müsste durch passende Befunde belegt werden.",
+"Populationsgröße, Umweltbedingungen und Fortpflanzungsdaten helfen beim Vergleich. In anderen Fällen können Selektion und Drift gemeinsam wirken.",
+"Eine bloße Geschichte über die angeblich stärkste Variante unterscheidet diese Möglichkeiten noch nicht. Welche Beobachtung würdest du zusätzlich suchen?",
+"Korrigiere den Satz: Immer setzen sich die Besten durch. Formuliere stattdessen eine Erklärung mit Bedingungen und möglichem Zufall.",
+"Evolution hat in diesem Modell kein vorgegebenes Ziel und ordnet Lebewesen nicht nach ihrem Wert. Unterschiede betreffen konkrete Zusammenhänge.",
+"Beantworte die Einstiegsfrage mit zwei Fachbegriffen und ergänze ein fiktives Beispiel oder eine offene Frage.",
+"Im Lückentext helfen Population, Allelhäufigkeiten, Mutation, Fitness, Drift, Flaschenhals, Populationsgröße und Befunde.",
+"So können wir eine plausible Erklärung entwickeln und zugleich offenlegen, welche Daten sie noch prüfen müssen."
+]}

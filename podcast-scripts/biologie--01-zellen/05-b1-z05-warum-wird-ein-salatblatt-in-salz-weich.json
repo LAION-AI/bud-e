@@ -1,0 +1,55 @@
+{
+  "pathFile": "05-b1-z-05.json",
+  "title": "Warum wird ein Salatblatt in Salz weich?",
+  "thinkingAfter": [
+    7,
+    14,
+    21
+  ],
+  "coverage": {
+    "screens": [
+      "Was bewegt sich, wenn Salz Wasser anzieht?",
+      "Warum verteilen sich Teilchen von selbst?",
+      "Warum wird das Blatt weich?",
+      "Kann die Zelle auch gegen ein Gefälle transportieren?",
+      "Was kannst du jetzt erklären?"
+    ],
+    "cloze": [
+      "Zellmembran",
+      "Lipiddoppelschicht",
+      "Diffusion",
+      "Konzentrationsunterschiede",
+      "Osmose",
+      "Plasmolyse",
+      "Passiver Transport",
+      "Aktiver Transport"
+    ],
+    "compare": "Osmose als passive Nettowasserbewegung mit aktivem Ionentransport gegen ein elektrochemisches Gefälle vergleichen.",
+    "reflect": "Eine Werbung widerlegen, die für jeden Wassertransport durch Zellmembranen Energieverbrauch behauptet, und ein eigenes Beispiel nennen."
+  },
+  "turns": [
+    "Warum wird ein Salatblatt in Salz weich? Schauen wir zunächst auf die Grenze seiner Zellen und die Bewegung von Wasser.",
+    "Die Zellmembran ist selektiv durchlässig: Manche Teilchen passieren leichter als andere. Sie ist keine starre Mauer mit beliebigen Löchern.",
+    "Ihre Lipiddoppelschicht besteht aus zwei Lagen fettähnlicher Moleküle. Wasserzugewandte Teile heißen hydrophil, wassermeidende Teile hydrophob.",
+    "Eingebaute Proteine helfen beim Austausch. Das Flüssig-Mosaik-Modell zeigt die bewegliche Mischung aus Lipiden und Proteinen.",
+    "Warum kann eine bewegliche Grenze trotzdem beeinflussen, welche Stoffe passieren? Nutze die Idee unterschiedlicher Durchlässigkeit.",
+    "Diffusion entsteht durch ungeordnete Bewegung von Teilchen. Insgesamt gleichen sich Konzentrationsunterschiede häufig aus, obwohl einzelne Teilchen in beide Richtungen wandern.",
+    "Die Teilchen verfolgen dabei keinen Plan. Entscheidend ist die statistische Verteilung vieler Bewegungen, auch ohne sichtbares Rühren.",
+    "Osmose ist die gerichtete Nettobewegung von Wasser durch eine selektiv durchlässige Membran.",
+    "Für unser Modell ist die Membran für Wasser durchlässig, für die verglichenen gelösten Teilchen aber nicht.",
+    "Befinden sich außen mehr wirksam gelöste Teilchen als innen, kann Wasser die Pflanzenzelle netto verlassen. Ihr Innendruck sinkt.",
+    "Bei starker Wasserabgabe kann sich der Zellinhalt teilweise von der Zellwand lösen. Diese Plasmolyse erklärt, warum ein Blatt Festigkeit verliert.",
+    "Bei gleicher wirksamer Konzentration gibt es keinen bevorzugten Nettofluss. Einzelne Wassermoleküle bewegen sich dennoch weiterhin in beide Richtungen.",
+    "Sind außen weniger wirksam gelöste Teilchen, kann Wasser netto in die Zelle gelangen. Die Zellwand begrenzt dabei die Ausdehnung.",
+    "Unter welcher Außenbedingung verliert eine Pflanzenzelle in unserem Modell netto Wasser? Begründe mit Konzentration und Membran.",
+    "Passiver Transport folgt einem Gefälle und benötigt dafür keine unmittelbar eingesetzte Stoffwechselenergie.",
+    "Ein Gefälle kann einen Unterschied in Konzentration oder elektrischer Ladungsverteilung betreffen. Wasserbewegung ist nicht mit jeder anderen Transportart gleichzusetzen.",
+    "Aktiver Transport kann Teilchen gegen ihr elektrochemisches Gefälle bewegen und benötigt eine Energiequelle.",
+    "Kanäle lassen passende Teilchen passieren; Pumpen können Unterschiede aufbauen oder erhalten. Vergleiche einen offenen Kanal mit einer Pumpe.",
+    "Eine Werbung behauptet, Wasser könne nur mit Energieverbrauch durch Zellmembranen gelangen. Warum ist das angesichts der Osmose falsch?",
+    "Erkläre an einem eigenen Beispiel, warum der Unterschied zwischen passivem und aktivem Transport wichtig ist. Welche Energie wird unmittelbar benötigt?",
+    "Vergleiche die Nettobewegung von Wasser bei Osmose mit aktivem Ionentransport. Beachte Richtung, Membran und die jeweilige Energiequelle.",
+    "Für den Lückentext helfen Zellmembran, Lipiddoppelschicht, Diffusion, Konzentrationsunterschiede, Osmose, Plasmolyse und passiver sowie aktiver Transport.",
+    "Beantworte die Salatfrage mit zwei Fachbegriffen und einer offenen Frage. Bleibe beim Modell und erfinde keine zusätzlichen Versuchsergebnisse."
+  ]
+}

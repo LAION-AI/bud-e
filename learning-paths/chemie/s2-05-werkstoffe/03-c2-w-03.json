@@ -1,0 +1,279 @@
+{
+  "key": "c2-w03-warum-entstehen-kunststoffe-auf-unterschiedlichen-reaktionswegen",
+  "title": {
+    "de": "Warum entstehen Kunststoffe auf unterschiedlichen Reaktionswegen?",
+    "en": "Why are polymers made through different reaction types?"
+  },
+  "summary": {
+    "de": "Lange Kunststoffketten können auf unterschiedlichen Wegen entstehen. Was verrät die Stoffbilanz über den Reaktionsweg?",
+    "en": "Long polymer chains can form by different routes. What does the material balance reveal about the reaction pathway?"
+  },
+  "icon": "♻️",
+  "accent": "sky",
+  "minutes": 25,
+  "screens": [
+    {
+      "key": "entdecken-1",
+      "title": {
+        "de": "Braucht jede Kette eine Doppelbindung?",
+        "en": "Does every polymer need a double bond?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Lange Kunststoffketten können auf unterschiedlichen Wegen entstehen. Was verrät die Stoffbilanz über den Reaktionsweg? Polyaddition und Polykondensation können geeignete funktionelle Gruppen miteinander verknüpfen. Ihr Aufbau unterscheidet sich vom einfachen Kettenwachstum eines Alkenmodells. Die Ausgangsbausteine müssen zueinander passen. Die bloße Länge des Produkts beweist deshalb keinen bestimmten Syntheseweg.",
+            "en": "Long polymer chains can form by different routes. What does the material balance reveal about the reaction pathway? Polyaddition and polycondensation link suitable functional groups rather than simply following an alkene chain model. Starting units must match; product length alone does not identify the route."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Warum beweist eine lange Kette allein keine Polymerisation aus Alkenen? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "Why does a long chain alone not establish polymerisation from alkenes? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-2",
+      "title": {
+        "de": "Was kennzeichnet Polyaddition?",
+        "en": "What characterises polyaddition?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Bei der Polyaddition reagieren passende Bausteine ohne die für Polykondensation typische Abspaltung kleiner Moleküle. Gruppen und Bindungsänderungen müssen im konkreten Beispiel erkannt werden. Der Name allein verrät noch nicht jedes Produktdetail. Eine Bilanz prüft, welche Atome im Polymer verbleiben.",
+            "en": "Polyaddition links suitable units without the small-molecule elimination typical of polycondensation. Identify actual groups and changes; atom balances reveal what remains in the polymer."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Was bleibt bei Polyaddition von den Ausgangsatomen im Produkt? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "What happens to the starting atoms in polyaddition? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-3",
+      "title": {
+        "de": "Was wird bei Polykondensation mitbetrachtet?",
+        "en": "What matters in polycondensation?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Polykondensation bildet Verknüpfungen unter Abspaltung kleiner Moleküle, je nach Beispiel etwa Wasser. Reaktionsbedingungen und Abfuhrmöglichkeiten können wichtig sein. Die Wasserabspaltung ist kein allgemeines Merkmal jeder denkbaren Kunststoffsynthese. Vergleiche gezielt die Stoffbilanz.",
+            "en": "Polycondensation eliminates small molecules, sometimes water. Conditions and removal matter. Water elimination is not universal to every polymer synthesis; compare material balances."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Was unterscheidet Polykondensation anhand kleiner Nebenprodukte? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "How do small by-products distinguish polycondensation? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-4",
+      "title": {
+        "de": "Wie hilft ein Vergleich?",
+        "en": "How does comparison help?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Ordne Ausgangsgruppen, Verknüpfung und mögliche Nebenprodukte nebeneinander. Vernetzung kann zusätzliche Eigenschaften erklären. Eine Kunststoffbeschreibung sollte Struktur und Verfahren nicht verwechseln. Ein fachlich begründeter Überblick ist keine Anleitung zur eigenständigen Synthese mit reaktiven Chemikalien.",
+            "en": "Compare starting groups, links and by-products. Crosslinking helps explain properties. Distinguish structure from procedure; this is not an independent synthesis protocol."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Welche drei Angaben würdest du in einer Vergleichstabelle nebeneinanderstellen? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "Which three pieces of information would you put side by side in a comparison table? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "zusammenhaenge",
+      "title": {
+        "de": "Was kannst du jetzt erklären?",
+        "en": "What can you explain now?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Zurück zur Einstiegsfrage: „Warum entstehen Kunststoffe auf unterschiedlichen Reaktionswegen?“ Die Merktabelle verbindet die vier Erklärungen. Wähle zwei davon und zeige, wie sie dir beim Beantworten helfen.",
+            "en": "Return to the opening question: “Why are polymers made through different reaction types?” The memory table connects four explanations. Choose two and show how they help you answer it."
+          }
+        },
+        {
+          "kind": "table",
+          "caption": {
+            "de": "Vier Zusammenhänge zum Merken",
+            "en": "Four connections to remember"
+          },
+          "head": [
+            {
+              "de": "Deine Frage",
+              "en": "Your question"
+            },
+            {
+              "de": "Die wichtige Idee",
+              "en": "The important idea"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "de": "Braucht jede Kette eine Doppelbindung?",
+                "en": "Does every polymer need a double bond?"
+              },
+              {
+                "de": "Polyaddition und Polykondensation können geeignete funktionelle Gruppen miteinander verknüpfen.",
+                "en": "Polyaddition and polycondensation link suitable functional groups rather than simply following an alkene chain model."
+              }
+            ],
+            [
+              {
+                "de": "Was kennzeichnet Polyaddition?",
+                "en": "What characterises polyaddition?"
+              },
+              {
+                "de": "Bei der Polyaddition reagieren passende Bausteine ohne die für Polykondensation typische Abspaltung kleiner Moleküle.",
+                "en": "Polyaddition links suitable units without the small-molecule elimination typical of polycondensation."
+              }
+            ],
+            [
+              {
+                "de": "Was wird bei Polykondensation mitbetrachtet?",
+                "en": "What matters in polycondensation?"
+              },
+              {
+                "de": "Polykondensation bildet Verknüpfungen unter Abspaltung kleiner Moleküle, je nach Beispiel etwa Wasser.",
+                "en": "Polycondensation eliminates small molecules, sometimes water."
+              }
+            ],
+            [
+              {
+                "de": "Wie hilft ein Vergleich?",
+                "en": "How does comparison help?"
+              },
+              {
+                "de": "Zum Vergleich gehören Ausgangsgruppen, neue Verknüpfung und mögliche kleine Nebenprodukte.",
+                "en": "Compare starting functional groups, new linkages and possible small by-products."
+              }
+            ]
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "🧩",
+          "title": {
+            "de": "Dein nächster Schritt",
+            "en": "Your next step"
+          },
+          "text": {
+            "de": "Beantworte die Einstiegsfrage mit zwei passenden Fachbegriffen. Ergänze ein eigenes Beispiel oder eine Frage, die noch offen ist. Danach kommen die drei Abschlussaufgaben.",
+            "en": "Answer the opening question using two relevant terms. Add your own example or an unresolved question. The three final activities follow next."
+          }
+        },
+        {
+          "kind": "sources",
+          "items": [
+            {
+              "label": {
+                "de": "Hamburg: Chemie, Studienstufe",
+                "en": "Hamburg: chemistry, upper secondary"
+              },
+              "url": "https://dokumente.hamburg.de/resource/blob/123042/e19828c45238e198fc9cfc2a73777685/chemie-gyo-2022-data.pdf#page=22"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "kind": "cloze",
+      "title": {
+        "de": "1. Lückentext",
+        "en": "1. Fill in the blanks"
+      },
+      "intro": {
+        "de": "Ergänze die acht Lücken mit passenden Begriffen aus den Erklärungen. Du darfst zurückblättern.",
+        "en": "Complete the eight gaps using terms from the explanations. You may look back."
+      },
+      "text": {
+        "de": "Zur Erinnerung: ___ und ___ können geeignete funktionelle Gruppen miteinander verknüpfen. Bei der Polyaddition reagieren passende ___ ohne die für Polykondensation typische Abspaltung kleiner Moleküle. Eine Bilanz prüft, welche ___ im Polymer verbleiben. Polykondensation bildet Verknüpfungen unter Abspaltung kleiner Moleküle, je nach Beispiel etwa ___. Vergleiche gezielt die ___. Ordne Ausgangsgruppen, Verknüpfung und mögliche ___ nebeneinander. ___ kann zusätzliche Eigenschaften erklären.",
+        "en": "Remember: ___ and ___ link suitable functional groups rather than simply following an alkene chain model. Starting ___ must match; product length alone does not identify the route. Identify actual groups and changes; ___ balances reveal what remains in the polymer. Polycondensation eliminates small molecules, sometimes ___. Water elimination is not universal to every polymer synthesis; compare ___. Compare starting groups, links and ___. ___ helps explain properties."
+      }
+    },
+    {
+      "kind": "compare",
+      "title": {
+        "de": "2. Erklären und vergleichen",
+        "en": "2. Explain and compare"
+      },
+      "intro": {
+        "de": "Erkläre den Zusammenhang in drei bis fünf Sätzen. Nutze passende Begriffe und begründe deine Antwort.",
+        "en": "Explain the connection in three to five sentences. Use relevant terms and justify your answer."
+      },
+      "text": {
+        "de": "Vergleiche Polyaddition und Polykondensation. Welche Rolle spielen funktionelle Gruppen und kleine abgespaltene Moleküle? Erkläre, warum die Länge einer Kette allein den Syntheseweg nicht verrät.",
+        "en": "Compare polyaddition and polycondensation by functional groups and eliminated molecules. Why does chain length alone not establish the synthesis route?"
+      }
+    },
+    {
+      "kind": "reflect",
+      "title": {
+        "de": "3. Deine Idee für den Alltag",
+        "en": "3. Your idea for everyday life"
+      },
+      "intro": {
+        "de": "Entwickle eine eigene Idee und begründe sie. Mehrere Antworten sind möglich; entscheidend ist deine nachvollziehbare Erklärung.",
+        "en": "Develop and justify your own idea. Several answers are possible; what matters is your reasoning."
+      },
+      "text": {
+        "de": "Eine Materialbeschreibung behauptet: „Bei jeder Herstellung einer langen Kunststoffkette wird Wasser abgespalten.“ Verbessere die Aussage. Welche Angaben zu Ausgangsgruppen und Reaktionsweg fehlen?",
+        "en": "A material description claims: “Every formation of a long polymer chain releases water.” Improve the statement. What information about starting groups and reaction pathways is missing?"
+      }
+    }
+  ]
+}

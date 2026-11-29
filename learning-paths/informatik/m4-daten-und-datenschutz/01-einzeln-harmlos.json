@@ -11,6 +11,13 @@
   "icon": "🧩",
   "accent": "rose",
   "minutes": 20,
+  "podcast": {
+    "src": "/learning-audio/lernweg-76fa3b42-einzeln-harmlos-de-q73dd078e79.mp3",
+    "language": "de",
+    "filename": "einzeln-harmlos.mp3",
+    "transcript": "/learning-audio/lernweg-76fa3b42-einzeln-harmlos-de-q73dd078e79.txt",
+    "durationSeconds": 236.76
+  },
   "screens": [
     {
       "key": "drei-angaben",

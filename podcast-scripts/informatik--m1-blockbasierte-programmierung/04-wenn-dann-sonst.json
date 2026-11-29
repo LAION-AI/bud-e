@@ -1,0 +1,35 @@
+{
+  "pathFile": "04-wenn-dann-sonst.json",
+  "title": "Wenn, dann, sonst",
+  "thinkingAfter": [8, 18],
+  "coverage": {
+    "screens": ["Bedingte Anweisung, Verzweigung und Scratch-Sechseck", "Wahrheitswert, Vergleiche, und, oder, nicht; vier Kombinationen testen", "Schwellenwerte als gestaltete Regeln, Grenzen und Widerspruch", "Quiz aus fragen, prüfen, zählen; Level und einmaliger Joker"],
+    "cloze": ["bedingte Anweisung", "Verzweigung", "ein", "Wahrheitswert", "sechseckige", "und", "oder", "nicht", "Mensch"],
+    "compare": "Alle vier Kombinationen von punkte größer zehn und leben größer null unter UND und ODER prüfen",
+    "reflect": "Feste Schwellenwerte gegen begründetes menschliches Urteil abwägen, ohne automatische Wertentscheidungen zu verschleiern"
+  },
+  "turns": [
+    "Wenn es regnet, nimmst du eine Jacke. Wenn der Bus weg ist, gehst du vielleicht zu Fuß. Auch ein Spiel muss unterschiedlich reagieren können: War die Antwort richtig? Hat die Figur ein Hindernis berührt? Dafür braucht es Bedingungen.",
+    "Eine Bedingung liefert für die konkrete Prüfung einen Wahrheitswert: wahr oder falsch. In Scratch passen die sechseckigen Bausteine an solche Stellen. Ein Vergleich kann zum Beispiel prüfen, ob die Zahl der Leben gerade null ist.",
+    "Der Block falls dann führt seinen Inhalt nur aus, wenn die Bedingung wahr ist. Sonst überspringt er diesen Inhalt. Danach kann das Programm unterhalb des Blocks weiterlaufen. Eine solche Anweisung nennen wir bedingte Anweisung.",
+    "Mit falls dann sonst entstehen zwei Zweige. Bei dieser einen Prüfung wird entweder der Dann-Zweig oder der Sonst-Zweig ausgeführt. Beide Zweige können natürlich mehrere Anweisungen enthalten. Welche davon gebraucht werden, hängt vom Ergebnis der Bedingung ab.",
+    "Ist größer als dasselbe wie mindestens? Nein. Bei punkte größer als zehn genügt genau zehn noch nicht. Bei einer Altersgrenze macht dieser Unterschied vielleicht einen ganzen Jahrgang aus. Vergleiche verdienen deshalb genauso viel Aufmerksamkeit wie die sichtbare Spielgrafik.",
+    "Gleich, kleiner als und größer als sind drei häufige Vergleiche. Auch eine Berührung lässt sich prüfen. Du beschreibst damit keine Gefühle der Figur, sondern einen Programmzustand, der in diesem Augenblick als wahr oder falsch ausgewertet werden kann.",
+    "Mehrere Bedingungen kannst du verknüpfen. Und verlangt, dass beide Teilbedingungen wahr sind. Oder genügt bereits eine wahre Teilbedingung. Dabei darf auch beides gleichzeitig wahr sein. Dieses logische Oder ist also nicht automatisch ein ausschließliches Entweder-oder.",
+    "Stell dir zwei Anzeigen vor: genug Punkte und noch Leben. Beide leuchten, nur die erste leuchtet, nur die zweite leuchtet oder keine leuchtet. In welchen Fällen wäre die Und-Bedingung erfüllt? Und wann die Oder-Bedingung? Geh die vier Möglichkeiten bewusst durch.",
+    "Nicht kehrt einen Wahrheitswert um. Aus wahr wird falsch und aus falsch wird wahr. Ein Spiel könnte zum Beispiel prüfen, ob die Figur den Rand gerade nicht berührt. Achte darauf, welchen ganzen Ausdruck du mit diesem Nicht umdrehst.",
+    "Für deinen Test legst du die Variablen punkte und leben an. Prüfe einmal punkte größer als zehn und leben größer als null. Teste danach dieselben Vergleiche mit Oder. Ändere die Werte mit passenden Setze-Blöcken und beobachte die Ausgabe.",
+    "Schreib vorher eine Tabelle mit vier Zeilen: beide erfüllt, nur Punkte erfüllt, nur Leben erfüllt, keine erfüllt. Notiere erst deine Vermutung, dann das Ergebnis. Das macht den Versuch überprüfbar, statt nur zufällig auf einen passenden Zustand zu warten.",
+    "Für eine Bonusrunde könnten zwei Voraussetzungen gleichzeitig nötig sein. Für eine Warnung reicht vielleicht eines von mehreren Problemen. Entscheidend sind die konkret formulierten Teilbedingungen. Übernimm nicht einfach dieselben Vergleiche, wenn du eigentlich vor wenig Punkten oder fehlenden Leben warnen möchtest.",
+    "Wer entscheidet eigentlich, ab welcher Punktzahl du gewonnen hast? Menschen, die das Spiel gestalten. Eine Zahl im Programm sieht sachlich aus, ist aber oft eine gesetzte Grenze. Dass der Vergleich korrekt ausgeführt wird, macht die gewählte Grenze noch nicht automatisch gerecht.",
+    "Das begegnet dir auch außerhalb von Spielen. Ein Automat kann eine Altersgrenze prüfen. Eine App kann Inhalte nach bestimmten Vorgaben auswählen. Bei lernenden Systemen spielen außerdem Trainingsdaten und Zielvorgaben mit. Verantwortung verschwindet nicht dadurch, dass ein Programm das Ergebnis ausgibt.",
+    "Frage deshalb bei wichtigen Entscheidungen: Welche Angaben wurden benutzt? Welche Grenze gilt? Was passiert bei einem Sonderfall? Und gibt es einen verständlichen Weg, nachzufragen oder zu widersprechen? Diese Fragen sind Teil von Informatik, nicht etwas völlig anderes.",
+    "Aus Bedingungen wird jetzt ein kleines Quiz. Die Figur stellt eine Frage und wartet auf die Antwort. Danach wird geprüft. Bei einer passenden Antwort steigt der Punktestand; bei einer anderen Antwort kann ein hilfreicher Tipp erscheinen.",
+    "Setze die Punkte einmal am Anfang zurück. Danach folgen mehrere Fragen. Ein Level kann bei einer festgelegten Punktzahl neue Fragen freigeben. Ein Joker braucht zusätzlich einen gespeicherten Zustand, damit er nicht unbegrenzt oft benutzt werden kann.",
+    "Denk dir eine eigene Quizfrage aus. Was soll bei einer richtigen Antwort passieren, was bei einer falschen? Gibt es unterschiedliche Schreibweisen, die du trotzdem akzeptieren möchtest? Beschreibe zuerst das gewünschte Verhalten, bevor du den Vergleich zusammensteckst.",
+    "Für die Vergleichsaufgabe erklärst du die vier getesteten Fälle mit eigenen Worten. Zeige, an welcher Stelle Und strenger ist als Oder. Benutze ein Beispiel mit konkreten Werten, damit eine andere Person deine Beobachtung nachvollziehen kann.",
+    "Und jetzt eine schwierigere Frage: Kann eine feste Zahl zuverlässig zeigen, ob sich jemand angestrengt hat? Ein Programm kann eine gewählte Grenze prüfen. Ob diese Grenze zu der menschlichen Frage passt, musst du aber extra begründen und gegebenenfalls kritisch hinterfragen.",
+    "Vielleicht fällt dir eine Alltagsregel ein, bei der gleiche Behandlung hilfreich ist. Vielleicht auch eine, bei der Ausnahmen wichtig sind. Beschreibe beide Seiten, statt Computer grundsätzlich gut oder grundsätzlich schlecht zu nennen. Welche Information müsste jemand für ein faires Urteil noch wissen?",
+    "Wenn, dann, sonst sind kleine Wörter mit großer Wirkung. Du kannst damit Spiele reagieren lassen und automatische Regeln untersuchen. Wenn du beim nächsten seltsamen Ergebnis nach der geprüften Bedingung fragst, suchst du bereits wie jemand, der Programme verstehen will."
+  ]
+}

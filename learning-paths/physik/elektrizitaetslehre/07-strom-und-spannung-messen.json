@@ -11,6 +11,13 @@
   "icon": "⚡",
   "accent": "amber",
   "minutes": 12,
+  "podcast": {
+    "src": "/learning-audio/elektrizitaetslehre-strom-und-spannung-messen-de.mp3",
+    "language": "de",
+    "filename": "strom-und-spannung-messen.mp3",
+    "transcript": "/learning-audio/elektrizitaetslehre-strom-und-spannung-messen-de.txt",
+    "durationSeconds": 257.52
+  },
   "screens": [
     {
       "key": "frage",

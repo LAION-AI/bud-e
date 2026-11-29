@@ -1,0 +1,49 @@
+{
+  "pathFile": "pflanzen-starten-durch.json",
+  "title": "Wie wird aus einem Samen eine Pflanze?",
+  "thinkingAfter": [
+    8,
+    18
+  ],
+  "coverage": {
+    "screens": [
+      "Ein Vorrat für den Start",
+      "Blätter sind keine Erdfresser",
+      "Von der Blüte zur nächsten Generation"
+    ],
+    "cloze": [
+      "Samenschale",
+      "Sauerstoff",
+      "Wurzel",
+      "Fotosynthese",
+      "Zucker",
+      "Bestäubung",
+      "Samen",
+      "Frucht"
+    ],
+    "compare": "Ein Kind sagt: „Pflanzen fressen Erde und brauchen deshalb keine Luft.“ Verbessere diese Erklärung mit Wasser, Kohlenstoffdioxid und Fotosynthese.",
+    "reflect": "Plane einen kleinen Pflanzenplatz am Fenster oder auf dem Schulhof. Was braucht die Pflanze, und wie könnten Blütenbesucher profitieren?"
+  },
+  "turns": [
+    "Eine Bohne wirkt klein und still. Trotzdem kann daraus eine Pflanze mit Wurzeln und Blättern werden. Woher kommt der erste Vorrat, bevor überhaupt ein Blatt Licht auffangen kann?",
+    "Im Samen liegen ein Pflanzenembryo und gespeicherte Nährstoffe. Embryo bedeutet hier die junge Anlage der Pflanze. Eine Samenschale schützt sie und ihren Startvorrat.",
+    "Für das Keimen braucht eine Bohne Wasser, Sauerstoff und eine passende Temperatur. Ein trockener Samen kann zunächst ruhen, statt sofort sichtbar zu wachsen.",
+    "Nicht jede Pflanzenart hat genau dieselben Keimbedingungen. Deshalb solltest du nicht aus einem einzigen Bohnensamen eine feste Regel für alle Pflanzen ableiten.",
+    "Zuerst wächst bei der Bohne eine Wurzel. Sie nimmt später Wasser und Mineralstoffe auf. Der Spross wächst nach oben und trägt die Blätter.",
+    "Für einen fairen Vergleich mit und ohne Wasser bleiben Samenart, Platz und Temperatur möglichst gleich. Beobachte über mehrere Tage. Schreibe auf, was sich tatsächlich verändert hat.",
+    "Eine große Pflanze besteht nicht hauptsächlich aus aufgefressener Erde. Grüne Pflanzenteile stellen mit Licht aus Wasser und Kohlenstoffdioxid Zucker her. Dieser Vorgang heißt Fotosynthese.",
+    "Wenn eine Pflanze keine Luft bekommt: Könnte genug Erde allein das ausgleichen? Überlege, welche Zutat der Fotosynthese aus der Luft kommen muss.",
+    "Kohlenstoffdioxid gelangt aus der Luft in die Blätter. Wasser kommt über die Wurzeln. Licht liefert Energie für den Aufbau des Zuckers. Dabei wird Sauerstoff frei.",
+    "Zucker kann als Ausgangsstoff zum Aufbau der Pflanze dienen und Energie für Lebensvorgänge verfügbar machen. Mineralstoffe sind ebenfalls wichtig, aber sie ersetzen nicht alle anderen Zutaten.",
+    "Eine Zeichnung hilft: Pfeile für Wasser, Kohlenstoffdioxid und Licht führen hinein. Ein Pfeil für Sauerstoff zeigt hinaus. Beschrifte, dass du hier gerade Fotosynthese darstellst.",
+    "Pflanzen betreiben außerdem Zellatmung. Dabei wird mit Sauerstoff Energie aus Nährstoffen verfügbar gemacht. Das geschieht auch im Dunkeln, während Fotosynthese Licht braucht.",
+    "Die beiden Vorgänge widersprechen sich nicht. Eine Pflanze kann Stoffe aufbauen und sie für ihre Lebensvorgänge wieder nutzen. Das einfache Bild Pflanzen machen nur Sauerstoff wäre deshalb unvollständig.",
+    "Später bildet die Pflanze vielleicht Blüten. Eine Hummel besucht sie wegen ihrer Nahrung und kann dabei Pollen übertragen. Passender Pollen an der Narbe einer Blüte bedeutet Bestäubung.",
+    "Befruchtung ist ein weiterer Schritt: Besondere Fortpflanzungszellen vereinigen sich. Danach können Samen entstehen. Bestäubung und Befruchtung solltest du deshalb nicht als dasselbe Wort verwenden.",
+    "Aus Teilen der Blüte entwickelt sich eine Frucht. Sie kann Samen schützen oder bei ihrer Verbreitung helfen. Im Apfel stecken die Kerne als mögliche neue Anfänge.",
+    "Für den Vergleich verbesserst du den Satz Pflanzen fressen Erde. Erkläre stattdessen die Rollen von Wasser, Luft und Licht. Die Wurzel bleibt wichtig, aber nicht als Mund für Erde.",
+    "Wie könnte ein guter kleiner Pflanzenplatz aussehen? Welche Pflanze passt dorthin, woher bekommt sie Wasser und Licht, und könnten Blütenbesucher etwas finden? Überlege zuerst auf Papier.",
+    "Sprich eine praktische Umsetzung mit der Schule oder den zuständigen Erwachsenen ab. Nicht jede Pflanze passt zu jedem Standort, und unbekannte Pflanzen werden nicht gegessen.",
+    "Du kannst jetzt die Reise vom Startvorrat bis zu neuen Samen erklären. Ein unscheinbarer Kern verbindet Wachstum, Luft, Licht und andere Lebewesen. Genau deshalb lohnt sich ein zweiter Blick."
+  ]
+}

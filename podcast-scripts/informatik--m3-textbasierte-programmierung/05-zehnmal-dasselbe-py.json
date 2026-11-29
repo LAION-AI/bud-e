@@ -1,0 +1,52 @@
+{
+  "pathFile": "05-zehnmal-dasselbe.json",
+  "title": "Zehnmal dasselbe, einmal geschrieben",
+  "thinkingAfter": [
+    8,
+    18
+  ],
+  "coverage": {
+    "screens": [
+      "Wie oft? Die Zählschleife",
+      "Solange was? Die zweite Sorte Schleife",
+      "Durch alles laufen, was da ist",
+      "Fleißarbeit abgeben"
+    ],
+    "cloze": [
+      "for",
+      "null",
+      "enthalten",
+      "Doppelpunkt",
+      "eingerückt",
+      "while",
+      "Endlosschleife",
+      "Liste",
+      "eckigen",
+      "len"
+    ],
+    "compare": "Schreib zwei Programme, die dasselbe liefern: die Zahlen von 1 bis 10 untereinander. Einmal mit `for`, einmal mit `while`. Zähl bei beiden, wie viele Zeilen du brauchst und an wie vielen Stellen du etwas ändern müsstest, um stattdessen bis 20 zu zählen. Erkläre danach, welche Fassung klarer ist und woran das liegt. Nenne zum Schluss eine Aufgabe, bei der `while` die einzig mögliche Wahl wäre, und begründe, warum `for` dort nicht funktioniert.",
+    "reflect": "Es gibt einen Moment beim Programmierenlernen, in dem man aufhört, stumpfe Wiederholungen hinzunehmen. Man sitzt vor fünfzig Zeilen einer Tabelle und denkt zum ersten Mal: Das könnte auch die Maschine machen. Überleg, welche wiederkehrende Arbeit dir in der Schule oder zu Hause am meisten auf die Nerven geht. Ließe sie sich in klare Schritte fassen? Und wenn nein - woran genau liegt das?"
+  },
+  "turns": [
+    "Stell dir vor, du müsstest hundertmal denselben Satz abtippen. Ein Computer kann solche Wiederholungen übernehmen. Du beschreibst einmal die Regel und sagst, worüber oder wie lange sie laufen soll.",
+    "Eine Schleife wiederholt einen eingerückten Anweisungsblock. In Python begegnen dir hier zwei wichtige Formen: for und while. Beide helfen beim Wiederholen, zeigen aber unterschiedliche Gedanken besonders klar.",
+    "For geht nacheinander durch vorhandene Elemente. Mit range kannst du dafür eine Zahlenfolge beschreiben. Das ist praktisch, wenn du eine festgelegte Anzahl von Durchgängen möchtest.",
+    "Bei range mit der Zahl fünf kommen die Zahlen null bis vier vor. Die fünf ist nicht mehr enthalten. Es sind trotzdem genau fünf Zahlen, weil die Null mitzählt.",
+    "Wenn du eins bis zehn ausgeben möchtest, brauchst du deshalb einen Startwert eins und eine Endgrenze elf. Die konkrete Schreibweise steht kopierbar im Lernpfad. Probiere die Grenze bewusst aus.",
+    "Auch hier gehören ein Doppelpunkt ans Ende der Kopfzeile und eine Einrückung vor die wiederholten Zeilen. Was ganz links hinter dem Block steht, wird nicht bei jedem Durchgang wiederholt.",
+    "Die Schleifenvariable bekommt pro Durchgang den nächsten Wert. Du kannst ihn ausgeben oder in einer Rechnung verwenden. So entsteht aus einer einzigen Ausgabeanweisung eine ganze Zahlenreihe.",
+    "Beim Zahlenraten weißt du oft nicht vorher, nach wie vielen Versuchen jemand richtig liegt. Wie könntest du trotzdem ein sinnvolles Ende beschreiben? Denk an eine überprüfbare Bedingung statt an eine geratene Anzahl.",
+    "Dafür bietet sich while an: Wiederhole, solange eine Bedingung wahr ist. Vor jedem Durchgang wird sie erneut geprüft. Ist sie schon am Anfang falsch, läuft der Block gar nicht.",
+    "Für einen Countdown kannst du einen Zähler verringern, bis die Bedingung nicht mehr zutrifft. Wenn du die Veränderung vergisst, kann eine Endlosschleife entstehen. Dann fehlt der erreichbare Ausgang.",
+    "Nutze bei einem festhängenden Versuch den Stoppknopf der Umgebung. Prüfe danach Bedingung und Veränderung. Immer wieder unverändert neu zu starten erklärt den Fehler nicht.",
+    "For ist nicht auf Zahlen beschränkt. Eine Liste kann Lieblingslieder, Tiere oder Fächer enthalten. Im Code stehen ihre Einträge zwischen eckigen Klammern, voneinander durch Kommas getrennt.",
+    "Die Schleife betrachtet dann einen Eintrag nach dem anderen. Du kannst jeden Namen ausgeben oder Längen vergleichen. Len sagt dir, wie viele Elemente eine Liste oder wie viele Zeichen ein Text hat.",
+    "Für einen längsten Eintrag musst du dir zusätzlich den bisher längsten merken. Vergleiche beim Durchlaufen jeden neuen Eintrag damit. Ein einzelner guter Merkwert macht aus der Wiederholung eine Auswertung.",
+    "Die Vergleichsaufgabe lässt dich eins bis zehn mit beiden Schleifenformen erzeugen. Zähle die benötigten Zeilen und verändere anschließend die Grenze. Wo steht deine Absicht besonders übersichtlich?",
+    "Bei while legst du den Zähler oft vorher an und änderst ihn im Block. Bei for über range übernimmt die beschriebene Folge diese Aufgabe. Das ist ein Unterschied in der Klarheit, nicht grundsätzlich in der Rechenmacht.",
+    "Eine Aufgabe ist nicht allein deshalb unmöglich mit for, weil ihre Durchgangszahl unbekannt ist. Auch for kann über nachgelieferte Elemente laufen. Für unsere einfachen Beispiele drückt while ein offenes Ende meist verständlicher aus.",
+    "Welche nervige Wiederholung würdest du gerne abgeben? Liste sortieren, Werte ausrechnen oder Namen prüfen? Überlege, welche eindeutigen Schritte ein Programm dafür brauchen würde und wo menschliches Urteil nötig bleibt.",
+    "Ein Sparplan zeigt den Nutzen ohne große Technik. Bei jedem Wochenschritt kommt ein Betrag hinzu. Du veränderst den Betrag einmal und kannst viele Wochen neu berechnen lassen.",
+    "Schleifen sind mehr als schnelles Kopieren. Du lernst, den gemeinsamen Ablauf vieler einzelner Handlungen zu erkennen. Genau darin steckt die Idee: einmal verständlich beschreiben und kontrolliert oft anwenden."
+  ]
+}

@@ -7,11 +7,16 @@ import type {
 } from "../utils/personalClient.ts";
 import { personalDefaults } from "../utils/personalClient.ts";
 import {
+  editPersonalMessage,
   personalBranch,
+  personalBranchOutline,
+  personalChatGroups,
   personalChatIndex,
   personalChatTree,
+  personalChatTrail,
   personalGeneration,
   personalUnusedImages,
+  renamePersonalChat,
 } from "../utils/personalConversation.ts";
 import {
   personalModelChoices,
@@ -56,6 +61,109 @@ Deno.test("personal branches preserve original, exclude future, and edit only th
   assertThrows(() => personalBranch(source, "a1", "edit", "nein"));
   assertThrows(() => personalBranch(source, "q1", "edit", " "));
   assertThrows(() => personalBranch(source, "missing", "branch"));
+});
+
+Deno.test("renaming a root and its branch updates only titles and survives continuation", () => {
+  const index = {
+    version: 1 as const,
+    settings: personalDefaults(),
+    active: source.id,
+    chats: [],
+  };
+  const fork = personalBranch(source, "a1", "branch");
+  const withFork = personalChatIndex(personalChatIndex(index, source), fork);
+  const renamed = renamePersonalChat(
+    renamePersonalChat(withFork, fork.id, "  Sturm  im Hafen "),
+    source.id,
+    "Logbuch",
+  );
+  const after = personalChatIndex(renamed, {
+    ...fork,
+    messages: [...fork.messages, message("later", "user")],
+  });
+  assertEquals(after.chats.map(({ title }) => title), [
+    "Sturm im Hafen",
+    "Logbuch",
+  ]);
+  assertEquals(after.chats[0].branch, fork.branch);
+  assertEquals(renamed.active, withFork.active);
+  assertThrows(() => renamePersonalChat(renamed, fork.id, "   "));
+});
+
+Deno.test("in-place edits keep IDs and attachments, invalidate only the affected compaction", () => {
+  const compact: PersonalChat = {
+    ...source,
+    compaction: {
+      through: "a2", summary: "", keep: 1000,
+      entries: [{ source: 3, text: "Alte Zusammenfassung." }],
+    },
+  };
+  const current = editPersonalMessage(compact, "q3", "  Geänderter Prompt  ");
+  assert(!current.invalidated);
+  assertEquals(current.chat.compaction, compact.compaction);
+  assertEquals(current.chat.messages[4].text, "  Geänderter Prompt  ");
+  const changed = editPersonalMessage(current.chat, "a2", "Abgeänderter Buddy-Text");
+  assert(changed.invalidated);
+  assertEquals(changed.chat.compaction, undefined);
+  assertEquals(changed.chat.id, source.id);
+  assertEquals(changed.chat.branch, undefined);
+  assertEquals(changed.chat.messages.map(({ id }) => id), source.messages.map(({ id }) => id));
+  assertEquals(changed.chat.messages[3].images, ["img:shared"]);
+  assertEquals(source.messages[3].text, "Bild");
+});
+
+Deno.test("branch outline shows where a sibling continues and the breadcrumb follows actual parents", () => {
+  const root: PersonalChatMeta = { id: "r", title: "Original", updatedAt: 1 };
+  const node = (id: string, parent: string): PersonalChatMeta => ({
+    id, title: id, updatedAt: 1, branch: { chatId: parent, messageId: "m", kind: "branch" },
+  });
+  const nodes = [root, node("a", "r"), node("b", "a"), node("c", "r")];
+  const group = personalChatGroups(nodes)[0];
+  assertEquals(personalBranchOutline(group.variants).map(({ chat, upper, continues }) => ({
+    id: chat.id, upper, continues,
+  })), [
+    { id: "a", upper: [], continues: true },
+    { id: "b", upper: [true], continues: false },
+    { id: "c", upper: [], continues: false },
+  ]);
+  assertEquals(personalChatTrail(nodes, "b").map(({ id }) => id), ["r", "a", "b"]);
+  assertEquals(personalChatTrail([node("a", "b"), node("b", "a")], "b").length, 2);
+});
+Deno.test("continuations and nested variants count as one conversation without dropping records", () => {
+  const fork = personalBranch(source, "a2", "branch");
+  const nested = personalBranch(fork, "a1", "branch");
+  const index: PersonalIndex = {
+    version: 1,
+    settings: personalDefaults(),
+    active: source.id,
+    chats: [
+      { id: source.id, title: "Original", updatedAt: 1 },
+      { id: "chat:unrelated", title: "Unrelated", updatedAt: 2 },
+    ],
+  };
+  const withBranches = personalChatIndex(
+    personalChatIndex(index, fork),
+    nested,
+  );
+  const continued = personalChatIndex(withBranches, {
+    ...nested,
+    messages: [...nested.messages, message("another-question", "user")],
+  });
+  const groups = personalChatGroups(continued.chats);
+  assertEquals(groups.map(({ root }) => root.id), [
+    source.id,
+    "chat:unrelated",
+  ]);
+  assertEquals(groups[0].variants.map(({ chat, depth }) => [chat.id, depth]), [
+    [fork.id, 1],
+    [nested.id, 2],
+  ]);
+  assertEquals(continued.chats.length, 4);
+  assertEquals(
+    personalChatGroups(continued.chats.filter((r) => r.id !== source.id))[0]
+      .root.id,
+    fork.id,
+  );
 });
 Deno.test("personal regeneration excludes old response without duplicating prompt and retains image action", () => {
   const regenerated = personalBranch(source, "a2", "regenerate");

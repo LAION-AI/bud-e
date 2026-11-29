@@ -1,0 +1,35 @@
+{
+  "pathFile": "05-b1-i-05.json",
+  "title": "Wie wird aus vielen Informationen eine faire Gesundheitsentscheidung?",
+  "coverage": {
+    "screens": ["Sind Fakten und Werte dasselbe?", "Ist jede Erkrankung ansteckend?", "Welche Quellen verdienen Vertrauen?", "Wie sieht eine faire Entscheidungshilfe aus?", "Was kannst du jetzt erklären?"],
+    "cloze": ["Fakt", "Wert", "Infektion", "Allergie", "Quelle", "Belege", "Entscheidungshilfe", "Privatsphäre"],
+    "compare": "Eine überprüfbare Aussage zum Sauerstofftransport von einem persönlichen Wert zur Freiwilligkeit unterscheiden.",
+    "reflect": "Eine neutrale Entscheidungshilfe für eine erfundene Person entwerfen."
+  },
+  "thinkingAfter": [6, 13, 20],
+  "turns": [
+    "Eine eindrucksvolle Gesundheitsgeschichte wird oft weitererzählt. Woran erkennst du, welche Informationen und Fragen für eine Entscheidung wichtig sind?",
+    "Zuerst trennen wir Fakten und Werte. Ein Fakt beschreibt einen überprüfbaren Sachverhalt; ein Wert betrifft, was Menschen wichtig finden.",
+    "Freiwilligkeit und Selbstbestimmung können zum Beispiel persönliche Werte sein. Biologische Information allein entscheidet nicht, welcher persönliche Grund am meisten wiegt.",
+    "Vergleiche zwei Aussagen: Rote Blutkörperchen transportieren Sauerstoff. Und: Freiwilligkeit ist mir besonders wichtig. Welche Art von Aussage ist jeweils gemeint?",
+    "Eine faire Erklärung kann Fakten und unterschiedliche Werte ernst nehmen, ohne einer erfundenen Person ihre Entscheidung vorzuschreiben.",
+    "Nun eine andere Frage: Wenn zwei Menschen ähnliche Beschwerden haben, beweist das dieselbe ansteckende Ursache?",
+    "Nein. Eine Infektion entsteht durch Erreger. Eine Allergie ist eine unangemessene Abwehrreaktion gegen normalerweise harmlose Stoffe.",
+    "Ähnliche Beschwerden können unterschiedliche Ursachen haben. Diese Unterscheidung dient dem Verstehen und nicht dazu, andere Menschen zu diagnostizieren.",
+    "Du musst für diese Aufgabe keine eigenen Beschwerden oder Gesundheitsdaten mitteilen. Wir bleiben bei einem erfundenen Beispiel.",
+    "Welche Angaben würdest du prüfen, bevor du eine Gesundheitsmeldung als verlässliche Information weitergibst?",
+    "Eine Quelle sollte ihre Urheberschaft, ihre Belege und ihre Grenzen nennen. Frage auch, welche Befunde eine Behauptung tatsächlich stützen.",
+    "Eine wahre Geschichte über eine einzelne Person zeigt noch nicht, wie häufig etwas bei anderen vorkommt.",
+    "Werbung und persönliche Erfahrungsberichte ersetzen keine wissenschaftliche Untersuchung. Das bedeutet nicht, dass persönliche Erfahrungen unwichtig wären.",
+    "Welche zwei Fragen würdest du zu einer besonders eindrucksvollen Meldung stellen, ohne ihren Inhalt vorschnell zu übernehmen?",
+    "Jetzt entwerfen wir eine Entscheidungshilfe für eine erfundene Person. Wie kann sie informieren, ohne ein Ergebnis zu erzwingen?",
+    "Sie kann bekannte Informationen, offene Fragen und persönliche Abwägungen getrennt darstellen. Sie kann auch fachkundige Ansprechpersonen nennen.",
+    "Respekt umfasst Privatsphäre. Verlange keine persönlichen Gesundheitsdaten und lass Raum für eine freiwillige Entscheidung.",
+    "Ein übersichtlicher Text macht erkennbar, was belegt ist und was noch unklar bleibt. Er ersetzt keine persönliche fachliche Beratung.",
+    "Für den Lückentext helfen Fakt, Wert, Infektion, Allergie, Quelle, Belege, Entscheidungshilfe und Privatsphäre.",
+    "Entwirf eine neutrale Entscheidungshilfe. Welche überprüfbare Information, welche offene Frage und welcher persönliche Wert könnten darin stehen?",
+    "Kehre zu den beiden Aussagen über Sauerstofftransport und Freiwilligkeit zurück. Begründe, warum eine überprüfbar ist und die andere einen Wert beschreibt.",
+    "Beantworte die Einstiegsfrage mit zwei Fachbegriffen. Welche zusätzliche Information würdest du vor einer echten Entscheidung bei Fachleuten erfragen?"
+  ]
+}

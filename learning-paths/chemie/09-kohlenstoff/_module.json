@@ -1,0 +1,14 @@
+{
+  "key": "09-kohlenstoff",
+  "title": {
+    "de": "Kohlenstoff im Alltag",
+    "en": "Carbon in everyday life"
+  },
+  "description": {
+    "de": "Von Nahrung und Treibstoff bis zur Regenjacke: Entdecke Molekülarchitektur.",
+    "en": "From food and fuel to raincoats: discover molecular architecture."
+  },
+  "icon": "🧩",
+  "accent": "emerald",
+  "level": "sek1"
+}

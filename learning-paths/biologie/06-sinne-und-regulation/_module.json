@@ -1,0 +1,14 @@
+{
+  "key": "06-sinne-und-regulation",
+  "title": {
+    "de": "Wahrnehmen, reagieren, regeln",
+    "en": "Sensing, responding, regulating"
+  },
+  "description": {
+    "de": "Von der Tafel bis zum Nervensignal: Wie Informationen deinen Körper steuern.",
+    "en": "From the classroom board to nerve signals: information inside your body."
+  },
+  "icon": "👁️",
+  "accent": "violet",
+  "level": "sek1"
+}

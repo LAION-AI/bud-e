@@ -1,0 +1,293 @@
+{
+  "key": "nt-l01-von-der-bluete-zum-samen-und-warum-menschen-sorten-zuechten",
+  "title": {
+    "de": "Von der Blüte zum Samen – und warum Menschen Sorten züchten",
+    "en": "From flower to seed: why people breed varieties"
+  },
+  "summary": {
+    "de": "Im Apfel stecken Kerne. Wie wurden sie aus einer Blüte – und warum wächst daraus nicht unbedingt derselbe Lieblingsapfel?",
+    "en": "Apples contain seeds. How did they develop from a flower, and why might they not grow into the same favourite apple?"
+  },
+  "icon": "🌸",
+  "accent": "emerald",
+  "minutes": 20,
+  "podcast": {
+    "src": "/learning-audio/lernweg-37943edf-nt-l01-von-der-bluete-zum-samen-und-warum-menschen-sorten-zu-de-q5541afbd9f.mp3",
+    "language": "de",
+    "filename": "nt-l01-von-der-bluete-zum-samen-und-warum-menschen-sorten-zuechten.mp3",
+    "transcript": "/learning-audio/lernweg-37943edf-nt-l01-von-der-bluete-zum-samen-und-warum-menschen-sorten-zu-de-q5541afbd9f.txt",
+    "durationSeconds": 206.376
+  },
+  "screens": [
+    {
+      "key": "entdecken-1",
+      "title": {
+        "de": "Wie wird aus einer Blüte eine Frucht?",
+        "en": "How can a flower become a fruit?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Im Apfel stecken Kerne. Sie sind Samen: Aus ihnen können neue Pflanzen wachsen. Vorher gelangt Pollen, der feine Blütenstaub, auf die passende Stelle einer Blüte. Das heißt Bestäubung. Insekten oder Wind können ihn dorthin tragen. Damit ist aber noch kein Samen fertig. Ein weiterer Schritt folgt erst danach.",
+            "en": "Apples contain pips: seeds from which new plants can grow. First, pollen—the fine dust from flowers—reaches the matching part of a flower. This is pollination. Insects or wind can carry it there. But a seed is not yet complete: another step follows."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Wer kann Pollen von einer Blüte zu einer anderen bringen? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "What can carry pollen from one flower to another? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-2",
+      "title": {
+        "de": "Ist Bestäubung schon Befruchtung?",
+        "en": "Is pollination already fertilisation?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Bei der Befruchtung vereinigen sich zwei Keimzellen. Das sind besondere Zellen für die Fortpflanzung: Eine stammt aus dem Pollen, die andere liegt in der Samenanlage im Inneren der Blüte. Danach kann sich ein Samen entwickeln. Eine Frucht schützt oft die Samen oder hilft bei ihrer Verbreitung. Beim Apfel sind die Kerne also nicht dasselbe wie das Fruchtfleisch.",
+            "en": "At fertilisation, two reproductive cells join. These are special cells for reproduction: one comes from the pollen, the other is in an ovule inside the flower. A seed can then develop. A fruit often protects seeds or helps spread them. In an apple, the pips are therefore not the same as the flesh."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Was ist der Unterschied zwischen Bestäubung und Befruchtung? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "What is the difference between pollination and fertilisation? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-3",
+      "title": {
+        "de": "Was braucht ein Samen zum Starten?",
+        "en": "What does a seed need to start?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Keimung beginnt unter passenden Bedingungen. Wasser, geeignete Temperatur und Sauerstoff sind für viele Samen wichtig. Lichtbedarf kann unterschiedlich sein. Ein fairer Vergleich ändert möglichst nur eine Bedingung. Beschädige keine Pflanzen, nur um möglichst schnell einen sichtbaren Unterschied zu erhalten.",
+            "en": "Germination needs suitable conditions. Water, temperature and oxygen matter to many seeds; light requirements vary. Compare one condition where possible without deliberately harming plants."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Du vergleichst Samen mit und ohne Wasser. Was sollte dabei gleich bleiben? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "You compare seeds with and without water. What should stay the same? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-4",
+      "title": {
+        "de": "Warum gibt es verschiedene Apfelsorten?",
+        "en": "Why are there different apple varieties?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Züchtung bedeutet, dass Menschen bestimmte Merkmale auswählen und über Generationen weiterverfolgen. Nicht jeder Apfelkern ergibt genau dieselbe Sorte wie der gegessene Apfel. Bei Tierzucht zählt auch Tierwohl: Ein gewünschtes Aussehen rechtfertigt keine vermeidbaren Leiden.",
+            "en": "Breeding selects traits over generations. An apple seed need not reproduce its parent variety exactly. Animal breeding must also respect welfare; appearance does not justify avoidable suffering."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Welche Eigenschaft wäre bei einer neuen Apfelsorte nützlich – und warum? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "Which trait would be useful in a new apple variety, and why? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "zusammenhaenge",
+      "title": {
+        "de": "Was kannst du jetzt erklären?",
+        "en": "What can you explain now?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Zurück zur Einstiegsfrage: „Von der Blüte zum Samen – und warum Menschen Sorten züchten“ Die Merktabelle verbindet die vier Erklärungen. Wähle zwei davon und zeige, wie sie dir beim Beantworten helfen.",
+            "en": "Return to the opening question: “From flower to seed: why people breed varieties” The memory table connects four explanations. Choose two and show how they help you answer it."
+          }
+        },
+        {
+          "kind": "table",
+          "caption": {
+            "de": "Vier Zusammenhänge zum Merken",
+            "en": "Four connections to remember"
+          },
+          "head": [
+            {
+              "de": "Deine Frage",
+              "en": "Your question"
+            },
+            {
+              "de": "Die wichtige Idee",
+              "en": "The important idea"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "de": "Wie wird aus einer Blüte eine Frucht?",
+                "en": "How can a flower become a fruit?"
+              },
+              {
+                "de": "Bestäubung ist der Transport von Pollen an die passende Stelle einer Blüte.",
+                "en": "Pollination is pollen transfer to the matching part of a flower."
+              }
+            ],
+            [
+              {
+                "de": "Ist Bestäubung schon Befruchtung?",
+                "en": "Is pollination already fertilisation?"
+              },
+              {
+                "de": "Befruchtung verbindet Keimzellen; danach kann aus der Samenanlage ein Samen werden.",
+                "en": "Fertilisation joins reproductive cells; a seed can then develop from the ovule."
+              }
+            ],
+            [
+              {
+                "de": "Was braucht ein Samen zum Starten?",
+                "en": "What does a seed need to start?"
+              },
+              {
+                "de": "Keimung beginnt unter passenden Bedingungen.",
+                "en": "Germination needs suitable conditions."
+              }
+            ],
+            [
+              {
+                "de": "Warum gibt es verschiedene Apfelsorten?",
+                "en": "Why are there different apple varieties?"
+              },
+              {
+                "de": "Züchtung bedeutet, dass Menschen bestimmte Merkmale auswählen und über Generationen weiterverfolgen.",
+                "en": "Breeding selects traits over generations."
+              }
+            ]
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "🧩",
+          "title": {
+            "de": "Dein nächster Schritt",
+            "en": "Your next step"
+          },
+          "text": {
+            "de": "Beantworte die Einstiegsfrage mit zwei passenden Fachbegriffen. Ergänze ein eigenes Beispiel oder eine Frage, die noch offen ist. Danach kommen die drei Abschlussaufgaben.",
+            "en": "Answer the opening question using two relevant terms. Add your own example or an unresolved question. The three final activities follow next."
+          }
+        },
+        {
+          "kind": "sources",
+          "items": [
+            {
+              "label": {
+                "de": "Hamburg: Naturwissenschaften/Technik 5–6",
+                "en": "Hamburg: science and technology, years 5–6"
+              },
+              "url": "https://dokumente.hamburg.de/resource/blob/798520/700d66232c2d07bad97d72b6e107e083/naturwissenschaften-technik-data.pdf"
+            },
+            {
+              "label": {
+                "de": "Hamburg: Sexualerziehung und Gesundheitsförderung",
+                "en": "Hamburg: development and health education"
+              },
+              "url": "https://dokumente.hamburg.de/resource/blob/798498/3db5aa5a0f94b1d0512cdb83882c1b57/aufgabengebiete-data.pdf"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "kind": "cloze",
+      "title": {
+        "de": "1. Lückentext",
+        "en": "1. Fill in the blanks"
+      },
+      "intro": {
+        "de": "Ergänze die acht Lücken mit passenden Begriffen aus den Erklärungen. Du darfst zurückblättern.",
+        "en": "Complete the eight gaps using terms from the explanations. You may look back."
+      },
+      "text": {
+        "de": "Zur Erinnerung: Viele Blütenpflanzen bilden ___ nach ___ und ___. Bestäubung bringt ___ an eine passende Stelle der Blüte. ___ beginnt unter passenden Bedingungen. ___, geeignete Temperatur und Sauerstoff sind für viele Samen wichtig. ___ bedeutet, dass Menschen bestimmte Merkmale auswählen und über Generationen weiterverfolgen. Bei ___ zählt auch Tierwohl: Ein gewünschtes Aussehen rechtfertigt keine vermeidbaren Leiden.",
+        "en": "Remember: Many flowering plants form seeds after ___ and ___. Pollination moves ___ to a suitable place. Fertilisation joins suitable reproductive cells; a ___ can then develop. ___ needs suitable conditions. ___, temperature and oxygen matter to many seeds; light requirements vary. ___ selects traits over generations. ___ must also respect welfare; appearance does not justify avoidable suffering."
+      }
+    },
+    {
+      "kind": "compare",
+      "title": {
+        "de": "2. Erklären und vergleichen",
+        "en": "2. Explain and compare"
+      },
+      "intro": {
+        "de": "Erkläre den Zusammenhang in drei bis fünf Sätzen. Nutze passende Begriffe und begründe deine Antwort.",
+        "en": "Explain the connection in three to five sentences. Use relevant terms and justify your answer."
+      },
+      "text": {
+        "de": "Unterscheide Bestäubung und Samenverbreitung.",
+        "en": "Explain the difference between moving pollen and dispersing seeds."
+      }
+    },
+    {
+      "kind": "reflect",
+      "title": {
+        "de": "3. Deine Idee für den Alltag",
+        "en": "3. Your idea for everyday life"
+      },
+      "intro": {
+        "de": "Entwickle eine eigene Idee und begründe sie. Mehrere Antworten sind möglich; entscheidend ist deine nachvollziehbare Erklärung.",
+        "en": "Develop and justify your own idea. Several answers are possible; what matters is your reasoning."
+      },
+      "text": {
+        "de": "Schlage eine sinnvolle Eigenschaft einer neuen Apfelsorte begründet vor.",
+        "en": "Propose and justify a useful trait for an apple variety; consider welfare when discussing animals."
+      }
+    }
+  ]
+}

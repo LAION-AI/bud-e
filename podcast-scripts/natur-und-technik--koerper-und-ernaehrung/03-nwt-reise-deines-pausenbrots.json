@@ -1,0 +1,38 @@
+{
+  "pathFile": "reise-deines-pausenbrots.json",
+  "title": "Was wird aus deinem Pausenbrot?",
+  "coverage": {
+    "screens": ["Dein Körper braucht mehr als Treibstoff", "Eine Reise mit mehreren Stationen", "Mit Essen und Umwelt achtsam umgehen"],
+    "cloze": ["Baustoffe", "Proteine", "Mund", "Speiseröhre", "Magen", "Dünndarm", "Enzyme", "Ressourcen"],
+    "compare": "Erklären, warum Verdauung und Aufnahme nicht schon im Mund abgeschlossen sind, und mindestens zwei weitere Stationen mit Aufgaben nennen.",
+    "reflect": "Eine umsetzbare Schulidee entwickeln, die Lebensmittel und die Menschen hinter ihrer Herstellung wertschätzt, ohne Körper oder Mahlzeiten zu vergleichen."
+  },
+  "thinkingAfter": [7, 16, 23],
+  "turns": [
+    "Ein Bissen vom Pausenbrot verschwindet nicht einfach im Bauch. Was passiert mit ihm, und welche Stoffe braucht dein Körper überhaupt?",
+    "Nahrung liefert unter anderem Energie und Baustoffe. Zu ihren Bestandteilen gehören Kohlenhydrate, Fette und Proteine; Proteine nennt man auch Eiweiße.",
+    "Kohlenhydrate und Fette können Energie liefern. Proteine werden unter anderem gebraucht, um Körperbestandteile aufzubauen und zu erneuern.",
+    "Auch Wasser, Vitamine, Mineralstoffe und Ballaststoffe sind wichtig. Ballaststoffe unterstützen die Verdauung. Ein einzelnes Lebensmittel liefert nicht alles, was der Körper braucht.",
+    "Menschen essen Unterschiedliches, und das ist kein Anlass, Körper oder Pausenbrote zu bewerten. Wir sprechen heute über Zusammenhänge, nicht über Diätregeln.",
+    "Für eine erfundene Figur kannst du eine abwechslungsreiche Pausenmahlzeit planen. Welche zwei Zutaten würdest du auswählen und wie würdest du deine Wahl erklären?",
+    "Du musst dafür keine Kalorien zählen und niemanden aus deiner Klasse vergleichen. Auch Fotos von echtem Essen oder Gesundheitsdaten sind nicht nötig.",
+    "Nun begleiten wir einen Bissen. Im Mund zerkleinern ihn die Zähne. Speichel befeuchtet das Essen und beginnt bereits, Stärke abzubauen.",
+    "Stärke gehört zu den Kohlenhydraten und kommt zum Beispiel in Brot vor. Doch schon im Mund wird daraus nicht einfach fertige Energie im Blut.",
+    "Der Bissen gelangt durch die Speiseröhre in den Magen. Dort wird er weiter durchmischt, bevor seine Reise in den Darm weitergeht.",
+    "Im Dünndarm werden Nährstoffe weiter zerlegt. Viele ihrer Bausteine werden dort ins Blut aufgenommen und können anschließend im Körper weitertransportiert werden.",
+    "Enzyme helfen bei der Verdauung: Sie zerlegen bestimmte Stoffe. Verschiedene Schritte und Orte arbeiten zusammen; nicht alles geschieht auf einmal.",
+    "Der Dickdarm nimmt unter anderem Wasser zurück auf. Nicht verwertbare Reste werden ausgeschieden. So hat jede Station eine andere Aufgabe.",
+    "Wenn du möchtest, zeichne die Reihenfolge: Mund, Speiseröhre, Magen, Dünndarm und Dickdarm. Schreibe zu zwei Stationen jeweils ihre Aufgabe dazu.",
+    "Die Vergleichsaufgabe fragt nach dem Weg über den Mund hinaus. Welche zwei weiteren Stationen helfen dir zu erklären, warum der Bissen nicht sofort im Blut ist?",
+    "Du könntest etwa beschreiben, was im Magen passiert und was im Dünndarm aufgenommen wird. Formuliere den Zusammenhang anschließend in eigenen Worten.",
+    "Essen hat noch eine andere Geschichte: Für seine Herstellung werden Wasser, Fläche, Arbeit und Energie gebraucht. Weggeworfene Lebensmittel stehen auch für eingesetzte Ressourcen.",
+    "Passend einzukaufen und geeignete Reste sinnvoll zu nutzen kann helfen, weniger zu verschwenden. Was wäre eine kleine umsetzbare Idee für eure Schule?",
+    "Eine Möglichkeit wäre, gemeinsam zu überlegen, welche Mengen tatsächlich gebraucht werden. Besprich die Idee so, dass niemandes Essen bewertet wird.",
+    "Regional bedeutet aus der näheren Umgebung. Saisonal bedeutet zur passenden Erntezeit. Beides kann eine Entscheidung unterstützen, beantwortet aber nicht jede Umweltfrage allein.",
+    "Lebensmittel sollten nach ihren Hinweisen gelagert werden. Wenn etwas verdorben wirkt, frage eine erwachsene Person. Für diese Idee probierst du keine unbekannten oder verdorbenen Speisen.",
+    "Wie könntet ihr nicht nur Lebensmittel, sondern auch die Menschen wertschätzen, die sie herstellen? Überlege eine faire und praktisch umsetzbare Schulidee.",
+    "Deine Antwort braucht weder Körpervergleiche noch Informationen über persönliche Mahlzeiten. Du kannst sie mit einer erfundenen Situation beschreiben und begründen.",
+    "Für die Lücken helfen dir Baustoffe und Proteine, dann Mund, Speiseröhre, Magen und Dünndarm. Denk außerdem an Enzyme und geschonte Ressourcen.",
+    "Unser Pausenbrot ist also ein Beispiel für mehrere Wege zugleich: Nährstoffe werden verarbeitet, und hinter Lebensmitteln stehen Arbeit und begrenzte Ressourcen."
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "pathFile": "05-exoplaneten-finden.json",
+  "title": "Wie findet man Welten ohne ein Foto?",
+  "thinkingAfter": [
+    6,
+    13,
+    21
+  ],
+  "coverage": {
+    "screens": [
+      "Ein Planet verrät sich durch fehlendes Licht",
+      "Warum bleibt mancher Planet unsichtbar?",
+      "Ein verdächtiger Punkt braucht Gegenproben",
+      "Eine neue Welt ist noch kein Lebensnachweis"
+    ],
+    "cloze": [
+      "Exoplanet",
+      "Transit",
+      "Lichtkurve",
+      "Umlaufzeit",
+      "Auswahleffekt",
+      "Schwerpunkt",
+      "Dopplereffekt",
+      "Illustration"
+    ],
+    "compare": "Transitmessung und künstlerische Darstellung hinsichtlich Beobachtung und zusätzlicher Messungen vergleichen.",
+    "reflect": "Eine Nachricht mit Beobachtung, begründeter Schlussfolgerung und offener Frage gestalten."
+  },
+  "turns": [
+    "Wie entdeckt man einen Planeten, wenn er auf einem Foto gar nicht zu erkennen ist? Manchmal verrät fehlendes Licht etwas.",
+    "Ein Planet außerhalb unseres Sonnensystems heißt Exoplanet. Zieht er aus unserer Sicht vor seinem Stern vorbei, verdeckt er einen kleinen Teil des Sternlichts.",
+    "Dieser Vorübergang heißt Transit. Ein Teleskop kann dabei eine vorübergehende Abnahme der gemessenen Sternhelligkeit feststellen.",
+    "Eine Lichtkurve trägt Helligkeit gegen die Zeit auf. Sie ist kein Foto der Planetenoberfläche, sondern eine Darstellung von Messwerten.",
+    "Wiederkehrende ähnliche Einbrüche können auf einen Umlauf hinweisen. Die Zeitabstände liefern Hinweise auf die Umlaufzeit.",
+    "In einem einfachen Modell verursacht ein größerer Planet vor demselben Stern einen tieferen Einbruch. Die Sterngröße muss bekannt sein, bevor man daraus eine Planetengröße ableitet.",
+    "Zeichne gedanklich drei ähnliche Einbrüche. Welche Achse hilft dir dabei, ihre Zeitabstände zu vergleichen?",
+    "Bedeutet eine Kurve ohne Einbruch, dass es keinen Planeten gibt? Nein, vielleicht führt seine Bahn aus unserer Sicht oberhalb oder unterhalb des Sterns vorbei.",
+    "Dann sehen wir keinen Transit. Ein weit außen kreisender Planet kann außerdem länger für einen Umlauf brauchen, als die Beobachtungsreihe dauert.",
+    "Große, häufig vorbeiziehende Planeten sind leichter zu bemerken als kleine mit seltenen Vorübergängen. Die Methode bevorzugt bestimmte Fälle.",
+    "Das heißt Auswahleffekt: Die Entdeckungsliste wird durch die Messmethode mitgeprägt. Häufig entdeckte Planeten sind nicht automatisch die häufigsten überhaupt.",
+    "Vergleiche zwei gleich große Planeten: Einer umrundet seinen Stern in Tagen, der andere in vielen Jahren. Welcher zeigt sich eher in einer kurzen Messreihe?",
+    "Ein Einbruch braucht außerdem Gegenproben. Sternflecken, ein zweiter Stern oder Messfehler können ähnliche Auffälligkeiten erzeugen.",
+    "Forschende vergleichen Wiederholungen, verschiedene Geräte und weitere Eigenschaften des Signals. Erst nach sorgfältiger Prüfung wird eine Erklärung überzeugender.",
+    "Eine andere Methode untersucht die Bewegung des Sterns. Stern und Planet bewegen sich um einen gemeinsamen Schwerpunkt.",
+    "Dabei können bekannte Linien im Sternlicht durch Bewegung in ihrer Wellenlänge verschoben erscheinen. Dieser Zusammenhang heißt Dopplereffekt.",
+    "Verschiedene Methoden liefern unterschiedliche Hinweise und können beispielsweise Größen- und Masseninformationen zusammenbringen. Warum ist das stärker als dieselbe Überschrift zu wiederholen?",
+    "Nachrichten zeigen oft bunte Planetenbilder, obwohl nur Messkurven vorliegen. Eine künstlerische Illustration ist keine automatisch beobachtete Landschaft.",
+    "Messungen können Größe, Umlaufzeit und manchmal Hinweise auf eine Atmosphäre liefern. Farbe, Wolken und Landschaft im Bild sind dadurch nicht automatisch nachgewiesen.",
+    "Prüfe deshalb die Beschriftung: Handelt es sich um eine Aufnahme, ein Modell oder eine Illustration? Formuliere dazu eine spannende und zugleich ehrliche Bildunterschrift.",
+    "Auch die bewohnbare Zone ist kein Lebensnachweis. Sie beschreibt Abstände, bei denen unter passenden Atmosphärenbedingungen flüssiges Wasser an der Oberfläche möglich sein könnte.",
+    "Sie verspricht weder vorhandenes Wasser noch Leben. Atmosphäre, Temperaturverteilung und weitere Bedingungen müssen ebenfalls betrachtet werden.",
+    "Ein interessantes Gas im Lichtsignal kann verschiedene Erklärungen haben. Gute Forschung trennt Beobachtung, begründete Schlussfolgerung und offene Frage.",
+    "Vergleiche den Transitnachweis mit einer künstlerischen Darstellung. Was kannst du jeweils wirklich ablesen, und wo brauchst du zusätzliche Messungen?",
+    "Gestalte zum Schluss eine Nachricht über einen Planetenfund: Nenne eine Beobachtung, eine begründete Schlussfolgerung und eine Frage, die offen bleibt."
+  ]
+}

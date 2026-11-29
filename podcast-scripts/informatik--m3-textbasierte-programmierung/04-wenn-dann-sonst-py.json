@@ -1,0 +1,53 @@
+{
+  "pathFile": "04-wenn-dann-sonst.json",
+  "title": "Wenn, dann, sonst",
+  "thinkingAfter": [
+    8,
+    18
+  ],
+  "coverage": {
+    "screens": [
+      "Der Weg teilt sich",
+      "Warum die Leerzeichen zählen",
+      "Was in der Bedingung stehen darf",
+      "Der Türsteher"
+    ],
+    "cloze": [
+      "if",
+      "Doppelpunkt",
+      "eingerückt",
+      "Leerzeichen",
+      "else",
+      "elif",
+      "==",
+      "and",
+      "or",
+      "lower",
+      "IndentationError"
+    ],
+    "compare": "Bau ein kleines Programm, das nach dem Wetter fragt und bei „regen“ etwas anderes sagt als sonst. Häng darunter eine Zeile `print(\"Bis morgen!\")` an - einmal eingerückt unter dem `if`, einmal ganz links. Lass beide Fassungen je zweimal laufen: einmal mit „regen“, einmal mit „sonne“. Notiere alle vier Ausgaben und erkläre daran, was die Einrückung genau bewirkt. Beschreibe zum Schluss, welche der beiden Fassungen du für einen Abschiedsgruß haben möchtest und warum.",
+    "reflect": "Eine Bedingung kennt nur wahr und falsch. „Bist du erwachsen?“ lässt sich damit beantworten, sobald jemand ein Alter festlegt. „Hast du dich angestrengt?“ nicht. „Ist dieser Kommentar verletzend?“ auch nicht - und trotzdem entscheiden Programme genau darüber, millionenfach am Tag. Denk an eine Regel aus deinem Alltag, bei der ein Mensch anders urteilt als jede feste Grenze es könnte. Was ginge verloren, wenn man sie in ein `if` pressen müsste?"
+  },
+  "turns": [
+    "Du schaust aus dem Fenster und entscheidest: Bei Regen kommt die Jacke mit, sonst nicht. Ein Programm braucht für solche Weggabelungen eine ausdrücklich formulierte Regel. In Python beginnt sie mit if.",
+    "If bedeutet wenn. Dahinter steht eine Bedingung, die wahr oder falsch sein kann. Am Ende dieser Kopfzeile steht ein Doppelpunkt. Darunter folgen die Anweisungen für den passenden Fall.",
+    "Diese Anweisungen sind eingerückt. Üblich sind vier Leerzeichen. In Python zeigt die Einrückung, welche Zeilen zusammengehören. Sie ist deshalb nicht bloß Schmuck für einen ordentlich aussehenden Text.",
+    "Mit else beschreibst du den anderen Weg: Was soll passieren, wenn die vorangegangene Bedingung nicht zutrifft? Else braucht keine eigene Bedingung, denn es übernimmt die übrigen Fälle.",
+    "Für weitere Prüfungen dazwischen gibt es elif. Die Bedingungen einer solchen Kette werden von oben geprüft. Der erste passende Zweig läuft; die späteren Zweige derselben Kette werden übersprungen.",
+    "Im Lernpfad fragst du nach einer Stimmung oder nach dem Wetter. Lies zuerst die vorhandenen Beispiele. Dann ändere eine Antwort und starte erneut, damit du beide Wege wirklich beobachtest.",
+    "Ein einzelnes Gleichheitszeichen speichert einen Wert. Zwei Gleichheitszeichen vergleichen, ob zwei Werte gleich sind. Diese Unterscheidung spart dir viel Verwirrung beim Lesen einer Bedingung.",
+    "Ein Abschiedsgruß steht einmal eingerückt unter if und einmal ganz links. Welche Fassung verabschiedet sich auch bei Sonnenschein? Stelle dir die beiden Wege kurz vor, bevor du sie testest.",
+    "Die ganz links stehende Ausgabe gehört nicht mehr zum eingerückten Zweig. Sie läuft nach der Verzweigung weiter. Die eingerückte Ausgabe läuft dagegen nur, wenn genau dieser Zweig ausgewählt wurde.",
+    "Für Vergleiche gibt es außerdem kleiner, größer und ungleich. Die Zeichen dafür findest du in der Tabelle. Prüfe an einer selbst gewählten Zahl, ob deine formulierte Bedingung zutrifft.",
+    "Mit and müssen beide Teilbedingungen wahr sein. Zum Beispiel genügend Punkte und noch mindestens ein Leben. Mit or reicht mindestens eine wahre Teilbedingung, wobei auch beide gleichzeitig wahr sein dürfen.",
+    "Not kehrt den Wahrheitswert einer Bedingung um. Aus wahr wird falsch und aus falsch wird wahr. Sprich die vollständige Bedingung einmal als deutschen Satz aus, um sie zu prüfen.",
+    "Groß- und Kleinschreibung kann bei Textvergleichen einen Unterschied machen. Die Methode lower wandelt einen vorhandenen Text in Kleinbuchstaben um. So kannst du passende Antworten einheitlicher vergleichen.",
+    "In unserer Browserumgebung speicherst du die Eingabe zuerst in einer Variable. Die Umwandlung des Textes folgt danach als eigener Schritt. Kopiere die funktionierende Struktur aus dem Beispiel, statt alles ineinanderzuschachteln.",
+    "Stimmt die Einrückung nicht, kann Python einen IndentationError melden. Prüfe, welche Zeilen zum Zweig gehören sollen. Verändere nicht wahllos Leerzeichen, sondern suche die gedankliche Gruppierung.",
+    "Für die Vergleichsaufgabe brauchst du vier Testläufe: beide Fassungen jeweils mit Regen und Sonne. Notiere die Ausgaben. Damit belegst du deine Erklärung der Einrückung durch eigene Beobachtungen.",
+    "Ein eigener einfacher Punkte-Rechner ist eine Übung mit selbst gewählten Grenzen. Diese Grenzen sind keine allgemeingültige Schulbewertung. Programme entscheiden nach den Regeln, die du ihnen vorgibst.",
+    "Welche menschliche Situation passt schlecht in eine starre Grenze? Vielleicht Anstrengung, Fairness oder die Wirkung eines Kommentars. Was müsste ein Mensch zusätzlich wissen, bevor er darüber urteilt?",
+    "Auch eine klare Ja-Nein-Ausgabe macht die zugrunde liegende Regel nicht automatisch gerecht. Frage immer, wer die Grenze festgelegt hat und welche Fälle dabei übersehen werden könnten.",
+    "Du kannst jetzt Entscheidungen im Code lesen und ausprobieren. Das Entscheidende ist nicht das englische Wort, sondern die Struktur: prüfen, einen Weg wählen und anschließend an der richtigen Stelle gemeinsam weitergehen."
+  ]
+}

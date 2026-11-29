@@ -1,0 +1,55 @@
+{
+  "pathFile": "01-enge-und-breite-ki.json",
+  "title": "Enge und breite KI",
+  "thinkingAfter": [
+    8,
+    18
+  ],
+  "coverage": {
+    "screens": [
+      "Der Meister einer Sache",
+      "Wie viele Intelligenzen?",
+      "Breit statt tief",
+      "Der ehrliche Test"
+    ],
+    "cloze": [
+      "Schach",
+      "Menschen",
+      "Zweck",
+      "Go",
+      "Chollet",
+      "Intelligenz",
+      "handwerkliche",
+      "Generalisierung",
+      "trainiert",
+      "breit",
+      "neuen",
+      "kann",
+      "Neues"
+    ],
+    "compare": "Ein Schachprogramm und ein Kind lernen dasselbe neue Brettspiel. Vergleiche, was beide dafür brauchen – und erkläre, woran man erkennt, wer enge und wer breite Intelligenz hat.",
+    "reflect": "Welche deiner Intelligenzen – Sprache, Mathe, Raum, Gefühl, Handwerk – wäre für einen Computer am schwersten? Und was sagt deine Antwort über dich?"
+  },
+  "turns": [
+    "Ein Schachprogramm schlägt einen Weltmeister. Kann es deshalb auch ein neues Gesellschaftsspiel erklären oder einen Streit schlichten? Eine Spitzenleistung in einer Aufgabe erzählt noch nicht, wie breit die Fähigkeiten eines Systems reichen.",
+    "Enge KI ist auf einen begrenzten Aufgabenbereich ausgerichtet. Ein klassisches Schachprogramm kennt passende Regeln, bewertet Stellungen und sucht mögliche Zugfolgen. Das macht es innerhalb dieser Aufgabe leistungsfähig.",
+    "Ohne neue passende Bausteine wird es daraus aber nicht automatisch zum Wetterberater. Nicht jede Fähigkeit lässt sich auf eine ganz andere Aufgabe übertragen, nur weil derselbe Rechner verwendet wird.",
+    "Menschen können ebenfalls in einer Sache außergewöhnlich gut und in einer anderen unerfahren sein. Sprache, räumliches Denken und handwerkliches Geschick stellen unterschiedliche Anforderungen. Eine einzelne Punktzahl kann das kaum vollständig abbilden.",
+    "Der Forscher François Chollet betont beim Untersuchen von Intelligenz besonders die Fähigkeit, neue Fertigkeiten effizient zu erwerben. Das ist eine wichtige Perspektive, nicht die einzige mögliche Definition.",
+    "Generalisierung bedeutet Übertragen auf neue Fälle. Wie weit dieser Transfer reicht, ist entscheidend: neue Schachstellung, neue Spielregeln oder eine völlig andere Lebenssituation sind unterschiedliche Abstände.",
+    "Große Modelle werden oft mit vielfältigen Daten trainiert. Dadurch können sie in vielen Bereichen nützlich sein. Viele beantwortete Aufgaben beweisen aber nicht automatisch unbegrenzte allgemeine Problemlösefähigkeit.",
+    "Du zeigst einem Kind und einem reinen Schachprogramm ein neues Brettspiel. Was brauchen beide, um anfangen zu können? Überlege, welches Vorwissen jeweils hilft und welcher Umbau nötig wäre.",
+    "Das Kind kann Sprache, Alltagserfahrung und frühere Spiele einbringen. Das spezialisierte Programm braucht möglicherweise neue Regeln und Verfahren. Der Vergleich untersucht Transfer, nicht bloß Geschwindigkeit beim vertrauten Spiel.",
+    "Ein modernes allgemeineres Modell könnte die Regeln als Text verarbeiten. Trotzdem müsste geprüft werden, ob es sie bei neuen Situationen zuverlässig anwendet. Eine richtige Erklärung und eine fehlerfreie Partie sind nicht dasselbe.",
+    "Darum braucht ein fairer Test wirklich neue Aufgaben. Wenn ein Modell die Testbeispiele schon aus dem Training kennt, kann Wiedererkennen wie neue Problemlösefähigkeit aussehen.",
+    "Auch die erlaubten Hilfen zählen. Darf das System üben, Werkzeuge benutzen oder viele Versuche machen? Ergebnisse sind nur sinnvoll vergleichbar, wenn diese Bedingungen nachvollziehbar beschrieben werden.",
+    "Testreihen wie ARC untersuchen bestimmte Formen des Übertragens und Musterlösens. Ein einzelner Test kann aber nicht jede menschliche Fähigkeit abdecken. Gute Forschung benennt den untersuchten Ausschnitt.",
+    "Bei einem schwierigen Rätsel zählt zudem, wie viel Zeit und Rechenaufwand gebraucht wird. Derselbe richtige Endsatz kann nach einem oder nach tausend Versuchen entstehen. Beides erzählt eine andere Leistungsgeschichte.",
+    "Es wäre ebenso ungenau, pauschal jede neue Modellfähigkeit abzutun. Prüfe konkrete Belege und Grenzen. Die Begriffe eng und breit helfen nur, wenn du sagst, worauf sie sich beziehen.",
+    "Für deine Vergleichsaufgabe beschreibst du die Ausgangsfähigkeiten und die neue Aufgabe. Was kann übertragen werden? Was muss neu gelernt oder programmiert werden? Begründe daran deine Einordnung.",
+    "Erfinde anschließend eine weitere kleine neue Regel für das Spiel. Würde das Gegenüber sie verstehen und auf neue Situationen anwenden? Eine solche Änderung macht die Frage nach Flexibilität anschaulich.",
+    "Welche deiner Fähigkeiten wäre besonders schwer durch einen einfachen Computertest zu erfassen? Vielleicht handwerkliches Improvisieren oder einfühlsames Reagieren. Erkläre, welche beobachtbare Leistung du dafür überhaupt prüfen würdest.",
+    "Eine Einschätzung über Technik sagt dabei auch etwas über deine Vorstellungen von Können aus. Suche deshalb nicht nur eine spannende Antwort, sondern eine überprüfbare Begründung.",
+    "Der wichtigste Unterschied bleibt: sehr gut im Vertrauten oder anpassungsfähig im Neuen. Mit dieser Frage kannst du beeindruckende Vorführungen würdigen und trotzdem genauer untersuchen, was sie wirklich zeigen."
+  ]
+}

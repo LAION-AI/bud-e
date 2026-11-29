@@ -1,0 +1,27 @@
+{
+ "pathFile":"05-b2-e-05.json", "title":"Wie wird aus Kohlenstoffdioxid pflanzliche Biomasse?",
+ "coverage":{"screens":["Was wird im Calvin-Zyklus aufgebaut?","Warum ist das ein Kreislauf?","Wie lässt sich ein Stoffweg nachweisen?","Sind C4-Pflanzen immer überlegen?","Was kannst du jetzt erklären?"],"cloze":["Calvin-Zyklus","Kohlenstofffixierung","Reduktion","Regeneration","Tracer-Methode","Atome","C4-Pflanzen","Anpassung"],"compare":"Primär- und Sekundärreaktionen über ATP, Reduktionsäquivalente und Kohlenstoffaufbau verbinden.","reflect":"Eine pauschale C4-Ertragsbehauptung anhand von CO₂-Konzentrierung, Aufwand und Umweltbedingungen prüfen."},
+ "thinkingAfter":[6,13,19],
+ "turns":[
+  "Ein Baum wird mit der Zeit schwerer. Woher kommt der Kohlenstoff für sein Pflanzenmaterial, wenn nicht vor allem aus dem Boden?",
+  "Eine wichtige Kohlenstoffquelle ist Kohlenstoffdioxid aus der Luft. Der Calvin-Zyklus verbindet seine Fixierung mit weiteren Umwandlungen.",
+  "ATP und Reduktionsäquivalente aus der Fotoreaktion unterstützen den Aufbau. Materialquelle und Energiequelle sind also nicht dasselbe.",
+  "Lichtunabhängig bedeutet hier nicht, dass der Prozess langfristig ohne geeignete Energieversorgung weiterläuft. Die beiden Reaktionsbereiche gehören zusammen.",
+  "Welche Quelle liefert Kohlenstoff, und welche Reaktion stellt die benötigten Überträger bereit? Halt kurz inne.",
+  "Im Zyklus nimmt ein Akzeptormolekül Kohlenstoffdioxid auf. Diese Aufnahme nennen wir Kohlenstofffixierung.",
+  "Danach wird gebundenes Material mit Energie und Elektronen umgebaut. Diesen Teil bezeichnet das Modell als Reduktion.",
+  "Ein Teil des entstandenen Materials dient zum Aufbau organischer Stoffe. Aus dem übrigen Material wird der Akzeptor regeneriert.",
+  "Ohne diese Wiederherstellung könnte auf diesem Weg kein weiteres Kohlenstoffdioxid aufgenommen werden. Deshalb sprechen wir von einem Zyklus.",
+  "Wie könnte man herausfinden, welchen Weg Kohlenstoffatome dabei nehmen? Eine Möglichkeit ist die Tracer-Methode.",
+  "Dabei verfolgen Forschende unterscheidbare Markierungen und untersuchen, in welchen Stoffen markierte Atome später auftauchen.",
+  "Die Markierung ist kein zusätzlicher Stoffwechselweg. Solche Untersuchungen sind fachlich kontrolliert und keine Aufforderung, radioaktives Material zu verwenden.",
+  "Welche Aussage über einen Atomweg kann eine Markierung stützen, und was beweist sie nicht automatisch?",
+  "Auch Pflanzen unterscheiden sich in ihrer Organisation. C4-Pflanzen konzentrieren Kohlenstoffdioxid durch zusätzliche Schritte und räumliche Organisation.",
+  "Das kann unter bestimmten Bedingungen vorteilhaft sein, braucht aber zusätzlichen Aufwand. Es bedeutet keinen universellen Sieg gegenüber C3-Pflanzen.",
+  "Für einen Ertragsvergleich zählen unter anderem Temperatur und Wasserangebot. Eine Aussage über jeden Ort und alle Bedingungen ist zu pauschal.",
+  "Beantworte die Einstiegsfrage mit zwei Fachbegriffen. Ergänze ein eigenes Beispiel oder eine offene Frage.",
+  "Für den Lückentext helfen Calvin-Zyklus, Kohlenstofffixierung, Reduktion, Regeneration, Tracer-Methode und Atome sowie C4-Pflanzen und Anpassung.",
+  "Erkläre beim Vergleich, warum Fotoreaktion und Calvin-Zyklus zusammengehören: Welche Träger liefert die eine für die andere?",
+  "Prüfe schließlich ein Werbeversprechen über immer höhere C4-Erträge. Berücksichtige Konzentrierung, zusätzlichen Aufwand und die jeweiligen Umweltbedingungen."
+ ]
+}

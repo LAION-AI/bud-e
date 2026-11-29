@@ -1,0 +1,57 @@
+{
+  "pathFile": "05-hall-sensoren.json",
+  "title": "Wie misst ein Sensor ein unsichtbares Magnetfeld?",
+  "thinkingAfter": [
+    8,
+    16,
+    24
+  ],
+  "coverage": {
+    "screens": [
+      "Ein Ladungsstau quer zum Strom",
+      "Vom Kräftegleichgewicht zur Spannung",
+      "Ein Signal ist noch kein verlässlicher Messwert",
+      "Von einem Magneten zu einer Drehzahl"
+    ],
+    "cloze": [
+      "Ladungsträger",
+      "Querfeld",
+      "Kräftegleichgewicht",
+      "Hall-Spannung",
+      "Driftgeschwindigkeit",
+      "Kennlinie",
+      "Empfindlichkeit",
+      "Nullpunktversatz",
+      "Schwelle"
+    ],
+    "compare": "Linearen Hall-Sensor und Hall-Schaltsensor hinsichtlich Ausgangsinformation und Nutzen vergleichen.",
+    "reflect": "Eine papierbasierte Drehzahlmessungsprüfung mit Magnetzahl, Ereigniszählung und Sensorlage planen."
+  },
+  "turns": [
+    "Wie erkennt eine Maschine einen vorbeilaufenden Magneten ohne Berührung? Ein Hall-Sensor nutzt die magnetische Kraft auf bewegte Ladungsträger.",
+    "Stell dir ein dünnes leitendes Plättchen mit Längsstrom vor. Ein Magnetfeld steht senkrecht zur Plättchenfläche.",
+    "Die Ladungsträger bewegen sich im Mittel längs und erfahren zusätzlich eine seitliche magnetische Kraft. Dadurch entsteht eine Ladungstrennung.",
+    "Diese Trennung erzeugt ein elektrisches Querfeld. Seine Kraft wirkt weiterer seitlicher Trennung entgegen.",
+    "Im stationären Zustand gleichen sich elektrische und magnetische Kraft quer zum Strom aus. Stationär bedeutet hier, dass sich die betrachteten Größen zeitlich nicht mehr ändern.",
+    "Der Längsstrom kann trotzdem weiterfließen. Zwischen seitlichen Kontakten liegt die Hall-Spannung, nicht dieselbe Spannung wie die antreibende Längsspannung.",
+    "Zeichne Längsstrom und seitliche Messkontakte. Warum stoppt das Kräftegleichgewicht quer zum Strom nicht den gesamten Strom?",
+    "Für das einfache Modell nehmen wir eine Sorte Ladungsträger an. Die mittlere Bewegungsgeschwindigkeit heißt Driftgeschwindigkeit v.",
+    "Bei senkrechtem Magnetfeld beträgt die magnetische Querkraft im Betrag Ladungsbetrag mal v mal B. Das Querfeld E Hall übt die entgegengesetzte Kraft aus.",
+    "Aus dem Kräftegleichgewicht folgt für die Beträge: E Hall gleich v mal B. Bei gleichmäßigem Querfeld über Breite w ist der Spannungsbetrag E Hall mal w.",
+    "Mit Strom I, Trägerzahl pro Volumen n und Dicke d gilt: Betrag der Hall-Spannung gleich I mal B geteilt durch das Produkt aus n, Ladungsbetrag und d.",
+    "Die Dicke liegt in Magnetfeldrichtung, die Breite zwischen den Messkontakten. Bei festem Material, Strom und Geometrie verdoppelt doppeltes B den Signalbetrag.",
+    "Die Hall-Spannung wird in Volt angegeben, die magnetische Flussdichte B in Tesla. Das Vorzeichen hängt von Ladungsträgerart, Feldrichtung, Stromrichtung und Reihenfolge der Messkontakte ab.",
+    "Ein echter Sensor zeigt ohne angelegtes Feld nicht unbedingt null. Ein Nullpunktversatz der Elektronik und das weiterhin vorhandene Erdmagnetfeld können beitragen.",
+    "Eine Kennlinie verbindet bekannte Feldwerte mit Anzeigen. Kalibrieren bestimmt diesen Zusammenhang anhand geeigneter Referenzen.",
+    "Im annähernd linearen Bereich beschreibt die Steigung die Empfindlichkeit, also die Signaländerung pro Feldänderung.",
+    "Temperatur und Ausrichtung können das Ergebnis beeinflussen. Ein einzelnes Hall-Plättchen erfasst vor allem die Feldkomponente senkrecht zu seiner Fläche.",
+    "Eine Drehung kann den Messwert ändern, obwohl das äußere Feld unverändert ist. Außerhalb des vorgesehenen Messbereichs darf die Gerade nicht beliebig verlängert werden.",
+    "Wie wird daraus eine Drehzahl? Im Modell passiert ein Magnet am Rad pro Umdrehung einmal einen feststehenden Sensor.",
+    "Die Auswertung erkennt ein Signalereignis und zählt Impulse pro Zeit. Sie muss wissen, wie viele Ereignisse zu einer Umdrehung gehören.",
+    "Ein zweiter Magnet kann bei gleicher Drehzahl mehr Impulse erzeugen. Eine ungeprüfte Auswertung könnte deshalb eine zu hohe Drehzahl anzeigen.",
+    "Ein linearer Sensor liefert einen veränderlichen Messwert; ein Schaltsensor reagiert etwa auf das Überschreiten einer Schwelle.",
+    "Kontaktlos bedeutet nicht energielos. Sensor und Auswertung brauchen Versorgung; für unsere Untersuchung genügt ein gezeichneter Signalverlauf.",
+    "An echten Fahrzeugen montieren wir nichts. Welche Information liefern linearer Sensor und Schaltsensor jeweils, und wofür wäre sie hilfreich?",
+    "Plane auf Papier eine Prüfung des Drehzahlmessers. Welche Angaben zu Magnetzahl, Ereigniszählung und Sensorlage brauchst du?"
+  ]
+}

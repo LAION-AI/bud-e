@@ -26,6 +26,8 @@ export type ArchiveEntry = { name: string; data: Uint8Array };
 export async function readGradingZip(
   bytes: Uint8Array,
   signal?: AbortSignal,
+  /** Classroom archives must validate even entries the grading importer ignores. */
+  validateAllEntries = false,
 ): Promise<ArchiveEntry[]> {
   if (bytes.length > MAX_GRADING_TOTAL_BYTES) {
     throw new Error("ZIP ist größer als 40 MB.");
@@ -67,17 +69,18 @@ export async function readGradingZip(
     if (at + 46 + nameLength + extra + comment > end) {
       throw new Error("Beschädigtes ZIP-Verzeichnis.");
     }
-    const name = new TextDecoder().decode(
+    const rawName = new TextDecoder().decode(
       bytes.subarray(at + 46, at + 46 + nameLength),
-    ).replace(/\\/g, "/");
+    );
+    const name = rawName.replace(/\\/g, "/");
     at += 46 + nameLength + extra + comment;
     if (
-      name.endsWith("/") || name.startsWith("__MACOSX/") ||
-      /(?:^|\/)\._/.test(name)
+      !validateAllEntries && (name.endsWith("/") || name.startsWith("__MACOSX/") ||
+      /(?:^|\/)\._/.test(name))
     ) continue;
     if (
       name.startsWith("/") || /(?:^|\/)\.\.(?:\/|$)|\0|^[A-Za-z]:/.test(name) ||
-      names.has(name)
+      names.has(name) || (validateAllEntries && name !== rawName)
     ) throw new Error("Unsicherer oder doppelter ZIP-Dateiname.");
     names.add(name);
     if (flags & 1 || ![0, 8].includes(method)) {

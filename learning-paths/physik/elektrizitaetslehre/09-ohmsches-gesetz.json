@@ -11,6 +11,13 @@
   "icon": "⚡",
   "accent": "amber",
   "minutes": 12,
+  "podcast": {
+    "src": "/learning-audio/elektrizitaetslehre-ohmsches-gesetz-de-q66204bca28.mp3",
+    "language": "de",
+    "filename": "ohmsches-gesetz.mp3",
+    "transcript": "/learning-audio/elektrizitaetslehre-ohmsches-gesetz-de-q66204bca28.txt",
+    "durationSeconds": 254.544
+  },
   "screens": [
     {
       "key": "widerstand",

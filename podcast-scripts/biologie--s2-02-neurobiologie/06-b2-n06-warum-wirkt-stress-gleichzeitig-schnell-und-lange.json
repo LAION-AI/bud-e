@@ -1,0 +1,27 @@
+{
+ "pathFile":"06-b2-n-06.json", "title":"Warum wirkt Stress gleichzeitig schnell und lange?",
+ "coverage":{"screens":["Warum gibt es verschiedene Zeitskalen?","Woran erkennt eine Zelle das Hormon?","Warum endet eine Reaktion wieder?","Ist jede Belastung grundsätzlich schlecht?","Was kannst du jetzt erklären?"],"cloze":["Neuronale","Hormone","Rezeptoren","Konzentration","Rückkopplung","Regelkreis","Anpassung","Therapie"],"compare":"Schnelle neuronale und länger anhaltende hormonelle Wirkung als vereinfachtes Modell vergleichen und Grenzen nennen.","reflect":"Eine sachliche Informationskarte für einen Lernraum mit verlässlichen Abläufen und Respekt für Unterschiede entwerfen."},
+ "thinkingAfter":[6,13,19],
+ "turns":[
+  "Vor einem Auftritt kann das Herz schneller schlagen, während Anspannung länger anhält. Wie hängen Nervensystem und Hormone dabei zusammen?",
+  "Neuronale Signale können schnell und gezielt weitergeleitet werden. Hormone wirken als Botenstoffe auf Zellen mit passenden Rezeptoren.",
+  "Beide Systeme sind verbunden. Eine Stressreaktion ist nicht einfach entweder elektrisch oder chemisch, und ihre Schritte haben unterschiedliche Zeitverläufe.",
+  "In einem vereinfachten Modell beginnt eine neuronale Reaktion sofort und klingt rasch ab; eine hormonelle Wirkung setzt später ein und hält länger an.",
+  "Das ist kein Zeitplan für jede einzelne Stressreaktion. Welche unterschiedlichen Wege und Voraussetzungen könnte das Modell hervorheben?",
+  "Rezeptoren ermöglichen die spezifische Bindung eines Hormons und weitere Signalverarbeitung in einer passenden Zielzelle.",
+  "Die Wirkung hängt unter anderem von Konzentration, Rezeptoren und Zustand der Zelle ab. Nicht jede Zelle reagiert auf denselben Stoff gleich.",
+  "Dass ein Hormon im Blut vorkommt, genügt deshalb nicht als Erklärung für identische Wirkungen überall im Körper.",
+  "Wie wird eine Reaktion wieder begrenzt? Rückkopplung verbindet die Wirkung eines Vorgangs mit weiterer Ausschüttung.",
+  "Ein Regelkreis kann die Stärke einer Reaktion begrenzen oder anpassen. Organe reagieren auf Signale, nicht auf bewusste Befehle einer inneren Person.",
+  "Zeichne einen beschrifteten Pfeil für die Wirkung und einen weiteren für die Rückmeldung. Welche Verbindung kann weitere Ausschüttung begrenzen?",
+  "Ist jede Belastung grundsätzlich schlecht? Eine Anpassung kann kurzfristig hilfreich sein; Dauer und Bedingungen verändern mögliche Folgen.",
+  "Pauschale Urteile über alle Menschen übersehen unterschiedliche Erfahrungen. Ein allgemeines Beispiel ersetzt keine individuelle Diagnose oder Therapie.",
+  "Ein Lernraum kann etwa verlässliche Abläufe unterstützen. Begründe eine solche Idee, ohne persönliche Erlebnisse oder Gesundheitsdaten anderer zu verlangen.",
+  "Welche Rolle spielen Bedingungen und Dauer, wenn du eine allgemeine Idee für einen Lernraum beurteilst?",
+  "Beantworte die Einstiegsfrage mit zwei Fachbegriffen und ergänze ein allgemeines Beispiel oder eine offene Frage.",
+  "Im Lückentext helfen neuronale Signale, Hormone, Rezeptoren und Konzentration sowie Rückkopplung, Regelkreis, Anpassung und Therapie.",
+  "Vergleiche die schnellen und längeren Anteile des vereinfachten Modells. Erkläre, warum es nicht jede individuelle Reaktion zeitlich festlegt.",
+  "Entwirf zum Schluss eine sachliche Informationskarte für einen Lernraum. Berücksichtige verlässliche Abläufe und unterschiedliche Erfahrungen.",
+  "Unsere Erklärung beschreibt allgemeine biologische Zusammenhänge. Sie bewertet keine Person und gibt keine individualisierte medizinische Empfehlung."
+ ]
+}

@@ -58,6 +58,13 @@
   "icon": "🕵️‍♂️",
   "key": "der-mann-in-der-mitte",
   "minutes": 18,
+  "podcast": {
+    "src": "/learning-audio/lernweg-d0d44b5e-der-mann-in-der-mitte-de-qb12723a2c1.mp3",
+    "language": "de",
+    "filename": "der-mann-in-der-mitte.mp3",
+    "transcript": "/learning-audio/lernweg-d0d44b5e-der-mann-in-der-mitte-de-qb12723a2c1.txt",
+    "durationSeconds": 237.504
+  },
   "screens": [
     {
       "blocks": [

@@ -1,0 +1,13 @@
+{
+  "key": "biologie",
+  "title": {
+    "de": "Biologie",
+    "en": "Biology"
+  },
+  "description": {
+    "de": "Entdecke Leben: von winzigen Zellen bis zu Ökosystemen, Genen und deinem Körper.",
+    "en": "Explore life: from tiny cells to ecosystems, genes and your body."
+  },
+  "icon": "🌱",
+  "accent": "emerald"
+}

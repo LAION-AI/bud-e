@@ -1,0 +1,279 @@
+{
+  "key": "b2-g07-warum-ist-krebs-mehr-als-eine-zelle-teilt-sich-zu-schnell",
+  "title": {
+    "de": "Warum ist Krebs mehr als „eine Zelle teilt sich zu schnell“?",
+    "en": "Why is cancer more than cells dividing quickly?"
+  },
+  "summary": {
+    "de": "Zellen müssen sich teilen können – und rechtzeitig wieder stoppen. Was passiert, wenn mehrere Kontrollmechanismen nicht mehr zusammenarbeiten?",
+    "en": "Cells must divide and also stop at the right time. What happens when several control mechanisms no longer work together?"
+  },
+  "icon": "🧬",
+  "accent": "indigo",
+  "minutes": 25,
+  "screens": [
+    {
+      "key": "entdecken-1",
+      "title": {
+        "de": "Warum brauchen Zellen Kontrollsignale?",
+        "en": "Why do cells need control signals?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Zellen müssen sich teilen können – und rechtzeitig wieder stoppen. Was passiert, wenn mehrere Kontrollmechanismen nicht mehr zusammenarbeiten? Zellzyklus und Gewebebedarf müssen aufeinander abgestimmt sein. Signale fördern oder bremsen Teilung; geschädigte Zellen können weitere Schutzmechanismen auslösen. Krebs entsteht nicht durch eine einzige universelle Störung. Unterschiedliche Veränderungen können zusammenwirken.",
+            "en": "Cells must divide and also stop at the right time. What happens when several control mechanisms no longer work together? Cell-cycle control matches tissue needs. Signals promote or inhibit division, alongside other safeguards. Cancer does not have one universal defect; multiple changes can interact."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Warum reicht „zu schnelle Zellteilung“ als vollständige Erklärung für Krebs nicht aus? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "Why is “cells divide too quickly” not a complete explanation of cancer? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-2",
+      "title": {
+        "de": "Was bedeuten Onkogen und Antionkogen?",
+        "en": "What do oncogene and tumour-suppressor gene mean?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Onkogene können bei entsprechender Veränderung Wachstum fördern. Antionkogene beziehungsweise Tumorsuppressorgene wirken an begrenzenden Mechanismen mit. Funktionsgewinn und Funktionsverlust haben verschiedene Folgen. Ein vereinfachtes Gas-und-Bremse-Modell hilft, darf aber die Vielzahl von Prozessen nicht verschwinden lassen.",
+            "en": "Oncogenes can promote growth; tumour-suppressor genes support restraints. Gain and loss of function differ. An accelerator-and-brake analogy is helpful but incomplete."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Was erklärt das Gas-und-Bremse-Modell für Onkogene und Tumorsuppressorgene? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "What does the accelerator-and-brake model explain about oncogenes and tumour suppressor genes? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-3",
+      "title": {
+        "de": "Warum bleiben nicht alle geschädigten Zellen bestehen?",
+        "en": "Why do not all damaged cells persist?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Apoptose ist ein geregelter Prozess des Zellabbaus. Auch Reparatur und weitere Abwehrmechanismen können Schäden begrenzen. Tumorzellen unterscheiden sich in mehreren Eigenschaften und können sich weiter verändern. Ein einzelner Marker ist daher nicht automatisch eine vollständige Beschreibung jeder Erkrankung.",
+            "en": "Apoptosis is regulated cell death. Repair and other safeguards also limit damage. Tumour cells differ and change; a single marker cannot fully describe every disease."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Welche Schutzfunktion kann der geregelte Abbau geschädigter Zellen erfüllen? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "What protective role can controlled removal of damaged cells play? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-4",
+      "title": {
+        "de": "Was bedeutet personalisierte Medizin?",
+        "en": "What does personalised medicine mean?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Molekulare Befunde können helfen, Behandlungsansätze gezielter auszuwählen. Das bedeutet keine Erfolgsgarantie für jeden Menschen. Evidenz, individuelle Situation und fachkundige Entscheidung bleiben nötig. Prüfe Werbeversprechen auf diese Grenzen. Der Lernpfad erklärt Prinzipien und gibt keine Diagnose oder Therapieempfehlung.",
+            "en": "Molecular findings can guide treatment selection but do not guarantee individual success. Evidence and professional assessment remain necessary. This lesson explains principles, not diagnoses or treatment recommendations."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Warum bedeutet eine gezieltere Behandlung nicht automatisch eine Erfolgsgarantie? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "Why does a more targeted treatment not automatically guarantee success? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "zusammenhaenge",
+      "title": {
+        "de": "Was kannst du jetzt erklären?",
+        "en": "What can you explain now?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Zurück zur Einstiegsfrage: „Warum ist Krebs mehr als „eine Zelle teilt sich zu schnell“?“ Die Merktabelle verbindet die vier Erklärungen. Wähle zwei davon und zeige, wie sie dir beim Beantworten helfen.",
+            "en": "Return to the opening question: “Why is cancer more than cells dividing quickly?” The memory table connects four explanations. Choose two and show how they help you answer it."
+          }
+        },
+        {
+          "kind": "table",
+          "caption": {
+            "de": "Vier Zusammenhänge zum Merken",
+            "en": "Four connections to remember"
+          },
+          "head": [
+            {
+              "de": "Deine Frage",
+              "en": "Your question"
+            },
+            {
+              "de": "Die wichtige Idee",
+              "en": "The important idea"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "de": "Warum brauchen Zellen Kontrollsignale?",
+                "en": "Why do cells need control signals?"
+              },
+              {
+                "de": "Zellzyklus und Gewebebedarf müssen aufeinander abgestimmt sein.",
+                "en": "Cell-cycle control matches tissue needs."
+              }
+            ],
+            [
+              {
+                "de": "Was bedeuten Onkogen und Antionkogen?",
+                "en": "What do oncogene and tumour-suppressor gene mean?"
+              },
+              {
+                "de": "Onkogene können bei entsprechender Veränderung Wachstum fördern.",
+                "en": "Oncogenes can promote growth; tumour-suppressor genes support restraints."
+              }
+            ],
+            [
+              {
+                "de": "Warum bleiben nicht alle geschädigten Zellen bestehen?",
+                "en": "Why do not all damaged cells persist?"
+              },
+              {
+                "de": "Apoptose ist ein geregelter Prozess des Zellabbaus.",
+                "en": "Apoptosis is regulated cell death."
+              }
+            ],
+            [
+              {
+                "de": "Was bedeutet personalisierte Medizin?",
+                "en": "What does personalised medicine mean?"
+              },
+              {
+                "de": "Molekulare Befunde können helfen, Behandlungsansätze gezielter auszuwählen.",
+                "en": "Molecular findings can guide treatment selection but do not guarantee individual success."
+              }
+            ]
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "🧩",
+          "title": {
+            "de": "Dein nächster Schritt",
+            "en": "Your next step"
+          },
+          "text": {
+            "de": "Beantworte die Einstiegsfrage mit zwei passenden Fachbegriffen. Ergänze ein eigenes Beispiel oder eine Frage, die noch offen ist. Danach kommen die drei Abschlussaufgaben.",
+            "en": "Answer the opening question using two relevant terms. Add your own example or an unresolved question. The three final activities follow next."
+          }
+        },
+        {
+          "kind": "sources",
+          "items": [
+            {
+              "label": {
+                "de": "Hamburg: Biologie, Studienstufe",
+                "en": "Hamburg: biology, upper secondary"
+              },
+              "url": "https://dokumente.hamburg.de/resource/blob/123038/52efc40f9172394cea670444018b89a3/biologie-gyo-2022-data.pdf#page=20"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "kind": "cloze",
+      "title": {
+        "de": "1. Lückentext",
+        "en": "1. Fill in the blanks"
+      },
+      "intro": {
+        "de": "Ergänze die acht Lücken mit passenden Begriffen aus den Erklärungen. Du darfst zurückblättern.",
+        "en": "Complete the eight gaps using terms from the explanations. You may look back."
+      },
+      "text": {
+        "de": "Zur Erinnerung: ___ und Gewebebedarf müssen aufeinander abgestimmt sein. ___ entsteht nicht durch eine einzige universelle Störung. ___ können bei entsprechender Veränderung Wachstum fördern. Antionkogene beziehungsweise ___ wirken an begrenzenden Mechanismen mit. ___ ist ein geregelter Prozess des Zellabbaus. Ein einzelner ___ ist daher nicht automatisch eine vollständige Beschreibung jeder Erkrankung. Molekulare ___ können helfen, Behandlungsansätze gezielter auszuwählen. ___, individuelle Situation und fachkundige Entscheidung bleiben nötig.",
+        "en": "Remember: ___ control matches tissue needs. ___ does not have one universal defect; multiple changes can interact. ___ can promote growth; ___ support restraints. ___ is regulated cell death. Tumour cells differ and change; a single ___ cannot fully describe every disease. Molecular ___ can guide treatment selection but do not guarantee individual success. ___ and professional assessment remain necessary."
+      }
+    },
+    {
+      "kind": "compare",
+      "title": {
+        "de": "2. Erklären und vergleichen",
+        "en": "2. Explain and compare"
+      },
+      "intro": {
+        "de": "Erkläre den Zusammenhang in drei bis fünf Sätzen. Nutze passende Begriffe und begründe deine Antwort.",
+        "en": "Explain the connection in three to five sentences. Use relevant terms and justify your answer."
+      },
+      "text": {
+        "de": "Erkläre, warum mehrere Veränderungen zusammenwirken können.",
+        "en": "Explain why several changes can contribute to tumour development."
+      }
+    },
+    {
+      "kind": "reflect",
+      "title": {
+        "de": "3. Deine Idee für den Alltag",
+        "en": "3. Your idea for everyday life"
+      },
+      "intro": {
+        "de": "Entwickle eine eigene Idee und begründe sie. Mehrere Antworten sind möglich; entscheidend ist deine nachvollziehbare Erklärung.",
+        "en": "Develop and justify your own idea. Several answers are possible; what matters is your reasoning."
+      },
+      "text": {
+        "de": "Eine Meldung verspricht: „Ein einziger Marker erkennt jeden Krebs sicher und bestimmt sofort die Behandlung.“ Prüfe das mit verschiedenen Veränderungen, Zellkontext und Grenzen von Messungen.",
+        "en": "A report promises: “One marker identifies every cancer with certainty and immediately determines treatment.” Assess this using multiple changes, cellular context and measurement limits."
+      }
+    }
+  ]
+}

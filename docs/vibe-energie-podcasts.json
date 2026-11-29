@@ -1,0 +1,48 @@
+{
+  "requestedOrder": ["elektrizitaetslehre", "vibe-coding", "energieversorgung"],
+  "languages": ["de"],
+  "style": "Zwei Stimmen, lebensnaher Einstieg, neue Wörter direkt erklärt, kurze Beiträge, mindestens zwei Denkpausen. Nicht bloß Menüs vorlesen: Bedeutung und Handlung verbinden.",
+  "vibeCoding": {
+    "subject": "informatik",
+    "module": "m3-vibe-coding",
+    "scripts": "podcast-scripts/vibe-coding",
+    "count": 5,
+    "spokenWords": 3515,
+    "speechTurns": 116,
+    "topics": ["Erstes Python-Browserspiel", "KI-Aufträge und Kommentare", "Code verstehen und gezielt ändern", "Notebook, Zellen und Ausführungszustand", "Python-Dateien, IDLE und Terminal"],
+    "technicalReview": [
+      "HTML führt Python nicht allein aus; PyScript und Browser-Laufzeit nötig.",
+      "Eine Projektdatei ist nicht automatisch offline verfügbar; Laufzeit wird aus dem Internet geladen.",
+      "Spracheingabe und Vorlesen unterscheiden; erkannten Text vor Absenden prüfen.",
+      "Kommentare erklären, führen aber nicht die Spielhandlung aus; # im String kann Text sein.",
+      "Einheiten aus tatsächlicher Verwendung ableiten; CSS-Pixel nicht stets Displaypunkte.",
+      "Notebook-Text und lebender Kernelzustand unterscheiden; Import führt Code nicht automatisch aus.",
+      "Interpreter, Bytecode und Compiler ohne falsche Direktübersetzung jeder Textzeile erklären.",
+      "IDLE-Editor von interaktiver Shell unterscheiden; keine ungefragten Installationen oder Umgehung von Schulsperren."
+    ],
+    "status": "Abgeschlossen: alle fünf Folgen live. Vollständige reale MP3-Browsertests auf beiden Domains bestanden: Wiedergabe, Seitenwechsel, Download, Range-Antwort, Mobilansicht und Stoppen beim Schließen. Schwer verständliche Einzelbeiträge explizit redaktionell überarbeitet und neu aufgenommen; Hörskript entspricht der freigegebenen Fassung."
+  },
+  "energie": {
+    "subject": "physik",
+    "module": "energieversorgung",
+    "moduleTitle": "Energieformen und Versorgung",
+    "count": 5,
+    "scripts": "podcast-scripts/energieversorgung",
+    "spokenWords": 3929,
+    "speechTurns": 112,
+    "topics": ["Alle Energieformen der Merktabelle", "Umwandlung, Erhaltung und Nutzbarkeit", "Energieversorgung im Quartier", "Kraftwerke und Strommix", "Rekuperation"],
+    "status": "Originalpfade und Aufgaben abgeglichen; alle fünf Skripte fertig. Nach vollständigem Vibe-Browsertest zwei Produktionspakete erfolgreich eingereicht. Aufnahme und anschließende unabhängige Text-/Audioprüfung laufen; noch keine Energie-Folge freigeschaltet."
+  },
+  "synthesis": {"best_of":4,"temperature":1,"cfg":2.5,"speakers":["reference_s1","reference_s2"]},
+  "safety": "Keine Schülerdaten, Zugangsschlüssel oder privaten Job-Tokens im Skript/Repo/Player. Nur ausdrücklich freigegebene MP3 und Hörskripte werden öffentlich.",
+  "quality": "Jeden Beitrag und jede komplette Datei unabhängig transkribieren. Zahlen und Verneinungen schützen. Zusätze nur nach nachgewiesen vollständig gesprochenem Textende abschneiden; bei unsicherem Inhalt neu aufnehmen. Redaktionelle Textprüfung ist keine menschliche Hörabnahme.",
+  "publication": "Metadaten in Buddy und SchoolBuddy erst nach Freigabe aktivieren. Dauerhafter Player und MP3-Download wie bei Elektrizität. Öffentliche Assets außerhalb Git unter /var/lib/bude-learning-audio separat sichern.",
+  "browserTests": "PODCAST_SERIES=vibe-coding bzw. energieversorgung mit tests/electricityPodcastBrowser_test.py auf beiden echten Domains. Prüft reale Wiedergabe und Datei, nicht synthetische Testtöne.",
+  "published": [
+    {"subject":"informatik","module":"m3-vibe-coding","key":"deine-idee-wird-ein-python-browserspiel","durationSeconds":269.904,"sha256":"8754fb02c2f3e6ea3b52b9a901b22f588310aca1c28ba3fdb85dc97f10f47c18"},
+    {"subject":"informatik","module":"m3-vibe-coding","key":"so-versteht-die-ki-deine-spielidee","durationSeconds":290.544,"sha256":"2574e636e0c6465807c2d50b4a15dec420cf6bac021289469d7617789bd2ecaa"},
+    {"subject":"informatik","module":"m3-vibe-coding","key":"dein-ki-spiel-verstehen-und-gezielt-aendern","durationSeconds":292.416,"sha256":"7d9e1e686d5eb63f61451575d772aaa57423a6e11b04973e5f78052561db982c"},
+    {"subject":"informatik","module":"m3-vibe-coding","key":"jupyter-dein-python-experimentierheft","durationSeconds":299.16,"sha256":"6228ce7e286e72c7d809f01a4cbf1f2554b3481fc01a8276c1fdacff3010fda2"},
+    {"subject":"informatik","module":"m3-vibe-coding","key":"python-dateien-und-terminal-als-zusatzweg","durationSeconds":289.272,"sha256":"bc7aef54af45c8d1da69550ff9d9498a600a0bf24b6fb91aca391cff0fe6381f"}
+  ]
+}

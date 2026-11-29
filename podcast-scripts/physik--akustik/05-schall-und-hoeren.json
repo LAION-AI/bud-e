@@ -1,0 +1,43 @@
+{
+  "pathFile": "schall.json",
+  "title": "Warum Blitz und Donner nicht zusammen ankommen",
+  "thinkingAfter": [7, 17, 26],
+  "coverage": {
+    "screens": ["Die Lücke zwischen Sehen und Hören", "Was da eigentlich durch die Luft läuft", "Wozu man Schall benutzt, der zurückkommt", "Ein hoher Ton ist nicht automatisch lauter", "Weniger Lärm, mehr Zugang"],
+    "cloze": ["Medium oder Stoff", "Druckänderung", "Donner", "Entfernung", "Weg", "Medium", "Frequenz", "Amplitude", "Skalierung"],
+    "compare": "An bereitgestellten Daten Schall in Stahl und Luft vergleichen, das Zusammenspiel von Steifigkeit und Dichte erklären und Echo-Hin-und-Rückweg vom direkten Weg unterscheiden.",
+    "reflect": "Eine verständliche Schallumgebung oder ein zugängliches Schulsignal mit einer begründeten akustischen Maßnahme und einem sichtbaren Informationsweg entwerfen."
+  },
+  "turns": [
+    "Du siehst einen Blitz und hörst den Donner erst danach. Entsteht der Donner deshalb erst viel später als das Licht?",
+    "Nein, vor allem braucht der Schall länger bis zu dir. Licht legt ungefähr dreihunderttausend Kilometer pro Sekunde zurück.",
+    "In Luft bei zwanzig Grad Celsius beträgt die Schallgeschwindigkeit ungefähr dreihundertdreiundvierzig Meter pro Sekunde. Über wenige Kilometer ist die Lichtlaufzeit dagegen kaum bemerkbar.",
+    "Als grobe Entfernungsregel teilst du die gezählten Sekunden durch drei und erhältst ungefähr Kilometer. Sechs Sekunden entsprechen damit etwa zwei Kilometern.",
+    "Aber Achtung: Diese Rechnung ist keine Sicherheitsregel. Wenn du Donner hörst, suche sofort geeigneten Schutz in einem festen Gebäude oder geschlossenen Fahrzeug mit Metallkarosserie.",
+    "Warte nicht auf einen bestimmten Sekundenabstand. Bleibe nach dem letzten Donner mindestens dreißig Minuten geschützt, bevor du den Schutz verlässt.",
+    "Für unsere Aufgabe reichen vorgegebene Zeiten oder eine Aufnahme. Gehe niemals für eine Gewittermessung hinaus; Sicherheit kommt vor jeder Rechnung.",
+    "Was läuft nun eigentlich durch die Luft? Die schwingende Lautsprechermembran erzeugt abwechselnd Verdichtungen und Verdünnungen, also Bereiche höheren und niedrigeren Drucks.",
+    "Dieses Druckmuster breitet sich als Schallwelle aus. Die gesamte Luftmenge fliegt dabei nicht als Paket vom Lautsprecher bis zum Ohr.",
+    "Im vereinfachten Modell schwingen kleine Luftbereiche hin und her. Einzelne Gasteilchen bewegen sich zusätzlich ungeordnet durch Wärme und sind nicht an feste Plätze gebunden.",
+    "Schall kann Energie und Information weitergeben, braucht dafür aber einen Stoff, auch Medium genannt. Im Vakuum fehlt dieses Medium für die Schallausbreitung.",
+    "In Wasser und Stahl breitet sich Schall anders aus als in Luft. Dabei wirken Steifigkeit und Dichte zusammen; dichter allein erklärt die Geschwindigkeit nicht.",
+    "Wenn bereitgestellte Daten für dieselbe Strecke Stahl und Luft vergleichen, frage also nach den Eigenschaften beider Stoffe statt nur nach dem Teilchenabstand.",
+    "Eine Fledermaus sendet Rufe aus und empfängt zurückgeworfenen Schall. Aus der Laufzeit des Echos gewinnt sie Hinweise auf Entfernungen.",
+    "Beim Echo reist der Schall hin und zurück. Der direkte Weg vom Gewitter zu dir ist dagegen ein einfacher Weg und wird anders ausgewertet.",
+    "Ein Echolot auf einem Schiff nutzt ebenfalls Hin- und Rückweg. Weshalb musst du für die Entfernung aus der gesamten Laufstrecke den Rückweg berücksichtigen?",
+    "Für Wasser liegt die Schallgeschwindigkeit ungefähr bei eintausendvierhundertachtzig Metern pro Sekunde. Sie hängt unter anderem von Temperatur, Salzgehalt und Druck ab.",
+    "Die dreihundertdreiundvierzig Meter pro Sekunde für Luft bei zwanzig Grad darfst du deshalb nicht einfach für Wasser übernehmen.",
+    "Medizinischer Ultraschall liegt oberhalb des üblichen menschlichen Hörbereichs, ungefähr über zwanzig Kilohertz. Ein Kilohertz bedeutet tausend Schwingungen pro Sekunde.",
+    "Ultraschall nutzt mechanische Wellen, keine Röntgenstrahlung. Aus vielen zurückkehrenden Echos kann ein Gerät ein Bild rekonstruieren.",
+    "Eine hohe Tonhöhe ist übrigens nicht automatisch große Lautstärke. Die Frequenz beschreibt Schwingungen pro Sekunde und beeinflusst wesentlich die wahrgenommene Tonhöhe.",
+    "Die Amplitude hängt dagegen mit der Stärke der Druckschwankung zusammen und beeinflusst die Lautstärkewahrnehmung. Ein hoher Ton kann also leise sein.",
+    "Eine Mikrofonkurve zeigt ein Messsignal über der Zeit. Engere Wiederholungen bedeuten höhere Frequenz; größere Ausschläge stehen für größere Amplitude.",
+    "Vergleiche Kurven nur, nachdem du Zeit- und Signalskalen geprüft hast. Automatisch unterschiedlich skalierte Kurven können sonst einen falschen Eindruck vermitteln.",
+    "Eine bereitgestellte Kurve oder eine Simulation mit leiser oder ausgeschalteter Tonausgabe reicht aus. Niemand muss dafür laut hören oder experimentieren.",
+    "Wie kann eine Ansage verständlich sein, ohne immer lauter zu werden? Bei Lärmbelastung zählen unter anderem Dauer, Abstand und Erholung.",
+    "Dezibel verwenden eine logarithmische Skala. Eine doppelte Zahl bedeutet nicht einfach eine doppelt empfundene Lautstärke.",
+    "Geeignete absorbierende Materialien können Reflexionen verringern. Sichtbare Hinweise ergänzen gesprochene Ansagen und helfen Menschen mit unterschiedlichen Hörbedürfnissen.",
+    "Entwirf ein zugängliches Schulsignal oder eine verständlichere Schallumgebung. Begründe eine akustische Maßnahme und ergänze einen sichtbaren Informationsweg.",
+    "So verbinden wir Schallphysik mit Rücksicht: Der richtige Schutz bei Gewitter und ein verständlicher Raum sind wichtiger als ein möglichst lautes Signal."
+  ]
+}

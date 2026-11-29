@@ -32,6 +32,7 @@ import type {
 } from "./learningPaths.ts";
 import { EXAMPLES } from "./notebookExamples.ts";
 import { isLearningDiagramId } from "./learningDiagrams.ts";
+import { isLearningAudioFilename, isLearningAudioUrl, type LearningPodcast } from "./learningAudio.ts";
 
 /**
  * The example notebooks a "notebook" block may point at.
@@ -512,6 +513,27 @@ export function parseLearningPath(raw: unknown, file: string): ParseResult {
   const title = localized(raw.title, "title", p);
   const summary = localized(raw.summary, "summary", p);
 
+  let podcast: LearningPodcast | undefined;
+  if (raw.podcast !== undefined) {
+    const audio = raw.podcast;
+    if (!isObject(audio)) p.fail("podcast", "must describe a published MP3 recording");
+    else {
+      if (!isLearningAudioUrl(audio.src, "mp3")) p.fail("podcast.src", "must be a same-origin /learning-audio/name.mp3 path");
+      if (audio.language !== "de" && audio.language !== "en") p.fail("podcast.language", "must be de or en");
+      if (!isLearningAudioFilename(audio.filename)) p.fail("podcast.filename", "must be a safe .mp3 download filename");
+      if (audio.transcript !== undefined && !isLearningAudioUrl(audio.transcript, "txt")) p.fail("podcast.transcript", "must be a same-origin /learning-audio/name.txt path");
+      if (audio.durationSeconds !== undefined && (typeof audio.durationSeconds !== "number" || !Number.isFinite(audio.durationSeconds) || audio.durationSeconds < 1 || audio.durationSeconds > 7200)) p.fail("podcast.durationSeconds", "must be between 1 and 7200 seconds");
+      // Copy only public metadata. A pasted synthesis receipt must never leak a job token.
+      podcast = {
+        src: audio.src as string,
+        language: audio.language as "de" | "en",
+        filename: audio.filename as string,
+        ...(audio.transcript !== undefined ? { transcript: audio.transcript as string } : {}),
+        ...(audio.durationSeconds !== undefined ? { durationSeconds: audio.durationSeconds as number } : {}),
+      };
+    }
+  }
+
   const accent = str(raw.accent, "indigo") as Accent;
   if (!ACCENTS.includes(accent)) {
     p.fail("accent", `unknown colour "${accent}" - allowed: ${ACCENTS.join(", ")}`);
@@ -578,6 +600,7 @@ export function parseLearningPath(raw: unknown, file: string): ParseResult {
       accent: ACCENTS.includes(accent) ? accent : "indigo",
       minutes: Number.isFinite(minutes) && minutes > 0 ? Math.round(minutes) : 10,
       screens,
+      ...(podcast ? { podcast } : {}),
       ...(exercises && exercises.length ? { exercises } : {}),
     },
     errors: p.errors,

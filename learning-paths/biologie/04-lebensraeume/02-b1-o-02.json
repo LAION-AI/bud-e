@@ -1,0 +1,286 @@
+{
+  "key": "b1-o02-warum-sind-insekten-mehr-als-nervige-krabbeltiere",
+  "title": {
+    "de": "Warum sind Insekten mehr als nervige Krabbeltiere?",
+    "en": "Why are insects more than annoying creepy-crawlies?"
+  },
+  "summary": {
+    "de": "Eine Welt ohne Insekten wäre anders: Entdecke ihre Körper, ihre Verwandlung und ihre Bedeutung für deinen Alltag.",
+    "en": "A world without insects would be different: explore their bodies, transformations and everyday importance."
+  },
+  "icon": "🐝",
+  "accent": "teal",
+  "minutes": 20,
+  "screens": [
+    {
+      "key": "entdecken-1",
+      "title": {
+        "de": "Was würde ohne Insekten fehlen?",
+        "en": "What would be missing without insects?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Eine Welt ohne Insekten wäre anders: Entdecke ihre Körper, ihre Verwandlung und ihre Bedeutung für deinen Alltag. Insekten übernehmen sehr verschiedene Aufgaben. Manche bestäuben Blüten, andere fressen Blätter, sind Nahrung oder helfen beim Abbau organischer Stoffe. Nicht jede Art erfüllt jede Aufgabe. Wer nur an Mücken denkt, übersieht einen großen Teil ihrer Vielfalt und Bedeutung.",
+            "en": "A world without insects would be different: explore their bodies, transformations and everyday importance. Insects perform diverse roles: pollination, feeding, providing food and decomposition. No single species performs every role. Thinking only about mosquitoes misses their diversity."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Wähle ein Lebensmittel: Wie könnten Insekten an seiner Entstehung beteiligt sein? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "Choose a food: how might insects contribute to its production? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-2",
+      "title": {
+        "de": "Woran erkennst du ein Insekt?",
+        "en": "How do you recognise an insect?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Zum typischen Körperbau gehören Kopf, Brust und Hinterleib. An der Brust sitzen sechs Beine. Spinnen haben dagegen acht Beine und einen anderen gegliederten Körper. Die Zahl der Flügel allein ist kein sicheres Merkmal, denn nicht jedes Insekt besitzt sichtbare Flügel.",
+            "en": "A typical insect has a head, thorax and abdomen, with six legs on the thorax. Spiders have eight legs. Wings alone are unreliable because some insects lack visible wings."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Eine Spinne hat acht Beine. Warum passt sie nicht zum beschriebenen Insektenbauplan? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "A spider has eight legs. Why does it not fit the insect body plan? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-3",
+      "title": {
+        "de": "Warum sieht eine Raupe anders aus als ein Schmetterling?",
+        "en": "Why does a caterpillar differ from a butterfly?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Bei vollständiger Verwandlung folgen auf Ei und Larve eine Puppe und das erwachsene Tier. Andere Insekten entwickeln sich ohne Puppenstadium über Jugendstadien. Metamorphose bezeichnet diese Entwicklung und Umgestaltung. Larven und erwachsene Tiere können unterschiedliche Nahrung und Lebensräume nutzen.",
+            "en": "Complete metamorphosis includes egg, larva, pupa and adult. Other insects develop through juvenile stages without a pupa. Different stages may use different food and habitats."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Ordne Ei, Larve, Puppe und erwachsenes Tier. Warum können ihre Nahrung und Lebensräume verschieden sein? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "Order egg, larva, pupa and adult. Why might they need different food and habitats? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-4",
+      "title": {
+        "de": "Hilft jedes Insektenhotel gleich gut?",
+        "en": "Does every insect hotel help equally?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Ein Schutzangebot muss zu den Bedürfnissen der Arten passen. Nahrung, Nistplätze und geeignete Bedingungen müssen zusammenkommen. Eine einzelne künstliche Nisthilfe ersetzt keine vielfältige Umgebung. Begründe Maßnahmen deshalb mit dem Lebenszyklus, statt nur ein hübsches Objekt aufzustellen.",
+            "en": "Conservation must fit species’ needs: food, nesting places and suitable conditions. An artificial nest cannot replace a diverse environment. Use the life cycle to justify a measure."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Was müsste außer einer Nisthilfe vorhanden sein, damit eine Insektenart tatsächlich profitieren kann? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "What besides a nesting aid would an insect species need to benefit? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "zusammenhaenge",
+      "title": {
+        "de": "Was kannst du jetzt erklären?",
+        "en": "What can you explain now?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Zurück zur Einstiegsfrage: „Warum sind Insekten mehr als nervige Krabbeltiere?“ Die Merktabelle verbindet die vier Erklärungen. Wähle zwei davon und zeige, wie sie dir beim Beantworten helfen.",
+            "en": "Return to the opening question: “Why are insects more than annoying creepy-crawlies?” The memory table connects four explanations. Choose two and show how they help you answer it."
+          }
+        },
+        {
+          "kind": "table",
+          "caption": {
+            "de": "Vier Zusammenhänge zum Merken",
+            "en": "Four connections to remember"
+          },
+          "head": [
+            {
+              "de": "Deine Frage",
+              "en": "Your question"
+            },
+            {
+              "de": "Die wichtige Idee",
+              "en": "The important idea"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "de": "Was würde ohne Insekten fehlen?",
+                "en": "What would be missing without insects?"
+              },
+              {
+                "de": "Insekten übernehmen sehr verschiedene Aufgaben.",
+                "en": "Insects perform diverse roles: pollination, feeding, providing food and decomposition."
+              }
+            ],
+            [
+              {
+                "de": "Woran erkennst du ein Insekt?",
+                "en": "How do you recognise an insect?"
+              },
+              {
+                "de": "Zum typischen Körperbau gehören Kopf, Brust und Hinterleib.",
+                "en": "A typical insect has a head, thorax and abdomen, with six legs on the thorax."
+              }
+            ],
+            [
+              {
+                "de": "Warum sieht eine Raupe anders aus als ein Schmetterling?",
+                "en": "Why does a caterpillar differ from a butterfly?"
+              },
+              {
+                "de": "Bei vollständiger Verwandlung folgen auf Ei und Larve eine Puppe und das erwachsene Tier.",
+                "en": "Complete metamorphosis includes egg, larva, pupa and adult."
+              }
+            ],
+            [
+              {
+                "de": "Hilft jedes Insektenhotel gleich gut?",
+                "en": "Does every insect hotel help equally?"
+              },
+              {
+                "de": "Ein Schutzangebot muss zu den Bedürfnissen der Arten passen.",
+                "en": "Conservation must fit species’ needs: food, nesting places and suitable conditions."
+              }
+            ]
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "🧩",
+          "title": {
+            "de": "Dein nächster Schritt",
+            "en": "Your next step"
+          },
+          "text": {
+            "de": "Beantworte die Einstiegsfrage mit zwei passenden Fachbegriffen. Ergänze ein eigenes Beispiel oder eine Frage, die noch offen ist. Danach kommen die drei Abschlussaufgaben.",
+            "en": "Answer the opening question using two relevant terms. Add your own example or an unresolved question. The three final activities follow next."
+          }
+        },
+        {
+          "kind": "sources",
+          "items": [
+            {
+              "label": {
+                "de": "Hamburg: Biologie, Gymnasium",
+                "en": "Hamburg: biology curriculum"
+              },
+              "url": "https://dokumente.hamburg.de/resource/blob/798502/841e2c216f485a6f79d3e6705a65294d/biologie-data.pdf#page=23"
+            },
+            {
+              "label": {
+                "de": "Hamburg: Biologie, Stadtteilschule",
+                "en": "Hamburg: comprehensive school biology"
+              },
+              "url": "https://dokumente.hamburg.de/resource/blob/798368/4a4ae47a31b14fb40d06d07b4ebfe405/biologie-data.pdf#page=26"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "kind": "cloze",
+      "title": {
+        "de": "1. Lückentext",
+        "en": "1. Fill in the blanks"
+      },
+      "intro": {
+        "de": "Ergänze die acht Lücken mit passenden Begriffen aus den Erklärungen. Du darfst zurückblättern.",
+        "en": "Complete the eight gaps using terms from the explanations. You may look back."
+      },
+      "text": {
+        "de": "Zur Erinnerung: ___ übernehmen sehr verschiedene Aufgaben. Manche bestäuben Blüten, andere fressen Blätter, sind ___ oder helfen beim Abbau organischer Stoffe. Zum typischen Körperbau gehören Kopf, ___ und Hinterleib. An der Brust sitzen sechs ___. Bei vollständiger Verwandlung folgen auf Ei und ___ eine ___ und das erwachsene Tier. Ein Schutzangebot muss zu den ___ der Arten passen. Begründe Maßnahmen deshalb mit dem ___, statt nur ein hübsches Objekt aufzustellen.",
+        "en": "Remember: ___ perform diverse roles: pollination, feeding, providing ___ and decomposition. A typical insect has a head, ___ and abdomen, with six ___ on the thorax. Complete metamorphosis includes egg, ___, ___ and adult. Conservation must fit species’ ___: food, nesting places and suitable conditions. Use the ___ to justify a measure."
+      }
+    },
+    {
+      "kind": "compare",
+      "title": {
+        "de": "2. Erklären und vergleichen",
+        "en": "2. Explain and compare"
+      },
+      "intro": {
+        "de": "Erkläre den Zusammenhang in drei bis fünf Sätzen. Nutze passende Begriffe und begründe deine Antwort.",
+        "en": "Explain the connection in three to five sentences. Use relevant terms and justify your answer."
+      },
+      "text": {
+        "de": "Vergleiche eine Spinne und einen Käfer anhand von Merkmalen.",
+        "en": "Compare a spider and a beetle using visible structural features."
+      }
+    },
+    {
+      "kind": "reflect",
+      "title": {
+        "de": "3. Deine Idee für den Alltag",
+        "en": "3. Your idea for everyday life"
+      },
+      "intro": {
+        "de": "Entwickle eine eigene Idee und begründe sie. Mehrere Antworten sind möglich; entscheidend ist deine nachvollziehbare Erklärung.",
+        "en": "Develop and justify your own idea. Several answers are possible; what matters is your reasoning."
+      },
+      "text": {
+        "de": "Entwirf eine konkrete Schulhofmaßnahme für Insekten. Begründe sie mit Nahrung, Entwicklungsbedingungen oder Lebensraum. Nenne auch eine Grenze: Warum bedeutet ein Insektenhotel allein nicht „alle gerettet“?",
+        "en": "Design a concrete schoolyard measure for insects. Justify it using food, developmental conditions or habitat. State a limit: why does an insect hotel alone not mean “all saved”?"
+      }
+    }
+  ]
+}

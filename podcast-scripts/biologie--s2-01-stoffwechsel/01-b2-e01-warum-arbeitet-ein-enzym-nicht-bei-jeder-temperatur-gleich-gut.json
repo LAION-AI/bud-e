@@ -1,0 +1,22 @@
+{"pathFile":"01-b2-e-01.json","title":"Warum arbeitet ein Enzym nicht bei jeder Temperatur gleich gut?","coverage":{"screens":["Was macht ein Enzym besonders?","Warum passt nicht jedes Molekül?","Warum gibt es ein Optimum?","Wie wird die Aktivität geregelt?","Was kannst du jetzt erklären?"],"cloze":["Enzym","Aktivierungsenergie","Substrat","Substratspezifität","Denaturierung","pH","Endprodukthemmung","reversibel"],"compare":"Geringe Enzymaktivität nach starker Erhitzung und bei ungeeignetem pH anhand verschiedener möglicher Ursachen vergleichen.","reflect":"Einen gedanklichen Vergleich mit Modelldaten planen: veränderte und gemessene Größen sowie Konstanten benennen."},"thinkingAfter":[5,12,18],"turns":[
+"Warum wirkt ein enzymhaltiges Waschmittel nicht bei jeder Temperatur gleich gut? Schauen wir uns dafür zuerst Enzyme genauer an.",
+"Ein Enzym ist ein biologischer Katalysator. Es beschleunigt eine Reaktion, indem es einen anderen Reaktionsweg ermöglicht.",
+"Dabei wird die Aktivierungsenergie geringer. Die Energiebilanz der gesamten Reaktion bleibt gleich, und das Enzym wird nicht wie ein Ausgangsstoff verbraucht.",
+"Was ändert ein Katalysator also am Reaktionsweg, und welche Aussage über die Energiebilanz bleibt unverändert?",
+"Das aktive Zentrum bietet einem passenden Substrat eine geeignete räumliche und chemische Umgebung. Nicht jedes Molekül bindet dort gleichermaßen.",
+"Substratspezifität beschreibt die Auswahl des Substrats, Wirkungsspezifität die beschleunigte Reaktion. Diese Begriffe beantworten also unterschiedliche Fragen.",
+"Beim Induced-fit-Modell verändert sich die Enzymform bei der Bindung. Ein völlig starres Schloss bildet diese Beweglichkeit nur unvollständig ab.",
+"Warum könnte ein bewegliches Schloss als Vergleich hilfreicher sein? Auch dieses Bild ersetzt natürlich keine vollständige molekulare Beschreibung.",
+"Temperatur beeinflusst sowohl die Bewegung der Moleküle als auch die Proteinstruktur. Deshalb verändert sich die Aktivität mit den Bedingungen.",
+"Bei ungünstigen Bedingungen kann Denaturierung die funktionsfähige Form zerstören. Auch der pH-Wert und das Substratangebot beeinflussen die Aktivität.",
+"Eine niedrige Aktivität allein beweist darum nicht, dass immer dieselbe Ursache vorliegt. Welche zwei Erklärungen fallen dir ein?",
+"Bei kompetitiver Hemmung konkurrieren Stoffe um passende Bindung. Allosterische Regulation beeinflusst die Aktivität über andere Bindungsstellen.",
+"Endprodukthemmung kann einen Stoffwechselweg bremsen, wenn sein Produkt vorhanden ist. Weshalb könnte das für die Zelle sinnvoll sein?",
+"Reversibel heißt rückgängig machbar; irreversibel heißt unter den betrachteten Bedingungen nicht rückgängig machbar. Der Mechanismus muss zum Befund passen.",
+"Vergleiche zwei gedachte Proben: Eine wurde stark erhitzt, die andere arbeitet bei ungeeignetem pH langsam. Welche unterschiedlichen Ursachen sind möglich?",
+"Plane nur mit Modelldaten einen Vergleich. Überlege, welche Bedingung du veränderst, welche Aktivität du misst und was gleich bleiben soll.",
+"Ein solcher Plan kann helfen, Erklärungen zu unterscheiden. Ohne passende Vergleichsdaten wäre eine sichere Ursachenzuschreibung vorschnell.",
+"Kehre zur Einstiegsfrage zurück und benutze zwei Fachbegriffe. Ergänze ein eigenes Beispiel oder eine offene Frage.",
+"Für den Lückentext helfen Enzym, Aktivierungsenergie, Substrat und Substratspezifität sowie Denaturierung, pH, Endprodukthemmung und reversibel.",
+"Unsere Waschmittelgeschichte verbindet also Struktur und Bedingungen. Sie erklärt nicht automatisch, welcher Mechanismus in einer unbekannten Probe tatsächlich vorliegt."
+]}

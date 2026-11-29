@@ -11,6 +11,13 @@
   "icon": "⚡",
   "accent": "amber",
   "minutes": 12,
+  "podcast": {
+    "src": "/learning-audio/elektrizitaetslehre-sicherheit-und-blitz-de.mp3",
+    "language": "de",
+    "filename": "sicherheit-und-blitz.mp3",
+    "transcript": "/learning-audio/elektrizitaetslehre-sicherheit-und-blitz-de.txt",
+    "durationSeconds": 302.616
+  },
   "screens": [
     {
       "key": "gefahr",

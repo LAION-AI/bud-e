@@ -1,0 +1,31 @@
+{
+ "pathFile":"02-waerme-und-daemmung.json", "title":"Warum deine Jacke keine Wärme erzeugt",
+ "coverage":{"screens":["Ein kalter Griff kann nur gut leiten","Wenn das Material selbst unterwegs ist","Energie braucht nicht immer einen Stoff dazwischen","Eine Jacke verlangsamt Austausch","Ein Wärmebild ist keine Zauberröntgenkamera"],"cloze":["Wärmeleitung","Konvektion","Strahlung","Wärmeleitfähigkeit","Emission","Bilanz","Energieaustausch","Dämmung","Farbskala"],"compare":"Jacke um einen warmen Körper und Hülle um Eis als verlangsamten Temperaturausgleich vergleichen.","reflect":"Eine angenehme Schulecke mit zwei Übertragungswegen und einer fairen Messangabe entwerfen."},
+ "thinkingAfter":[6,13,20],
+ "turns":[
+  "Warum fühlt sich ein Metalllöffel im selben Zimmer oft kälter an als ein Holzlöffel? Ihre Temperaturen können trotzdem gleich sein.",
+  "Metall leitet Energie von der wärmeren Haut oft schneller weiter. Wärmeleitung geschieht durch Wechselwirkungen im Material ohne Strömung des ganzen Stoffes.",
+  "In Metallen tragen auch bewegliche Elektronen dazu bei. Material, Dicke und Fläche beeinflussen den Energiefluss bei gleicher Temperaturdifferenz.",
+  "Kälte ist kein Stoff, der in die Hand fließt. Netto wird Energie vom wärmeren zum kälteren Bereich übertragen.",
+  "Wenn erwärmte Luft bei ähnlichem Druck weniger dicht ist, kann sie im Schwerefeld aufsteigen. Kältere Luft strömt nach.",
+  "Der bewegte Stoff transportiert Energie: Das heißt Konvektion oder Wärmeströmung und kommt in Gasen und Flüssigkeiten vor.",
+  "Wärme steigt nicht immer nach oben. Leitung und Strahlung können Energie auch nach unten übertragen; ein Ventilator erzeugt erzwungene Strömung.",
+  "Wie erreicht Sonnenenergie den Boden, ohne dass warme Luft durch den Weltraum nach unten strömt?",
+  "Elektromagnetische Strahlung kann ein Vakuum durchqueren. Leitung und Konvektion benötigen dagegen Materie.",
+  "Warme und kalte Oberflächen senden Strahlung aus und nehmen sie auf. Bei Alltagsgegenständen liegt viel davon im Infrarotbereich.",
+  "Für Erwärmung oder Abkühlung zählt die Bilanz aus Aufnahme und Abgabe. Ein Körper kann abkühlen, obwohl er weiterhin Strahlung empfängt.",
+  "Dunkel im sichtbaren Licht bedeutet nicht automatisch dieselben Eigenschaften im Infraroten. Vergleiche Oberflächen im jeweils betrachteten Wellenlängenbereich.",
+  "Eine Jacke verlangsamt den Energieaustausch zwischen warmem Körper und kühlerer Umgebung. Sie erzeugt im gewöhnlichen Fall nicht selbst die Wärme.",
+  "Eingeschlossene Luft leitet schlecht, und kleine Zwischenräume begrenzen ihre Bewegung. Wind oder Nässe können die Bedingungen verändern.",
+  "Eine Isolierflasche kombiniert geringe Leitung, wenig Stoffströmung und geeignete Oberflächen gegen Strahlungsaustausch. Vollkommen isoliert sie nicht.",
+  "Dämmung verlangsamt den Temperaturausgleich in beide Richtungen. Deshalb kann eine Hülle unter passenden Bedingungen auch Eis länger kühl halten.",
+  "Vergleiche heiße und kalte Inhalte im selben Raum. Welche Richtung hat die Nettoübertragung jeweils, und was verändert die Hülle?",
+  "Eine Wärmebildkamera registriert Infrarotstrahlung und stellt Signale als Farben dar. Eine rote Farbe ist ohne lesbare Skala keine feste Temperaturangabe.",
+  "Automatisch unterschiedlich skalierte Bilder können täuschen. Glänzende Oberflächen reflektieren außerdem Strahlung aus ihrer Umgebung.",
+  "Die Kamera zeigt normalerweise die infrarotwirksame Oberfläche, nicht beliebig durch Wände oder Kleidung. Ein auffälliger Farbpunkt beweist keinen Baumangel.",
+  "Für einen fairen Vergleich zählen gleiche Skala, Messbedingungen und zusätzliche Angaben wie Material und Innen- sowie Außentemperatur.",
+  "Im Lückentext helfen Wärmeleitung, Konvektion, Strahlung und Wärmeleitfähigkeit sowie Emission, Bilanz, Energieaustausch, Dämmung und Farbskala.",
+  "Vergleiche eine Jacke am warmen Körper mit einer Hülle um Eis. Warum erzeugt Dämmung in keinem dieser Fälle selbst Wärme?",
+  "Entwirf auf Papier eine angenehmere Schulecke. Nenne zwei Übertragungswege und eine Messangabe, die eine faire Prüfung ermöglicht."
+ ]
+}

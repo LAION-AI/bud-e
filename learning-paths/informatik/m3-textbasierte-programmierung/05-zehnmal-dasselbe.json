@@ -11,6 +11,13 @@
   "icon": "🔁",
   "accent": "indigo",
   "minutes": 19,
+  "podcast": {
+    "src": "/learning-audio/lernweg-30819e4b-zehnmal-dasselbe-py-de-qebf44ac879.mp3",
+    "language": "de",
+    "filename": "zehnmal-dasselbe-py.mp3",
+    "transcript": "/learning-audio/lernweg-30819e4b-zehnmal-dasselbe-py-de-qebf44ac879.txt",
+    "durationSeconds": 224.52
+  },
   "screens": [
     {
       "key": "wie-oft",

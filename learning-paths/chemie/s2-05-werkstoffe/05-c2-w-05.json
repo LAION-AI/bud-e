@@ -1,0 +1,361 @@
+{
+  "key": "c2-w05-warum-kann-dieselbe-substanz-winzig-klein-anders-wirken",
+  "title": {
+    "de": "Warum kann dieselbe Substanz winzig klein anders wirken?",
+    "en": "Why can the same substance behave differently at tiny scales?"
+  },
+  "summary": {
+    "de": "Eine Beschichtung lässt Wasser abperlen und wirbt mit „Nano“. Was kann eine sehr kleine Struktur bewirken, und welche Fragen bleiben?",
+    "en": "A coating repels water and advertises “nano”. What can a tiny structure do, and what questions remain?"
+  },
+  "icon": "♻️",
+  "accent": "sky",
+  "minutes": 25,
+  "screens": [
+    {
+      "key": "entdecken-1",
+      "title": {
+        "de": "Was bedeutet Nano?",
+        "en": "What does nano mean?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Eine Beschichtung lässt Wasser abperlen und wirbt mit „Nano“. Ein Nanometer ist ein milliardstel Meter. Bei Nanomaterialien interessieren neben dem Stoff auch Größe und Form: etwa winzige Teilchen, dünne Fasern oder dünne Plättchen. Eine kleine Struktur kann Eigenschaften verändern. „Sehr klein“ sagt aber noch nicht, welche Wirkung sie in einem Produkt hat oder wie Menschen damit in Kontakt kommen.",
+            "en": "A coating repels water and advertises “nano”. A nanometre is one billionth of a metre. Nanomaterials are described by composition, size and shape: tiny particles, thin fibres or thin plates, for example. A small structure can change properties. But “very small” does not establish a product's effects or how people come into contact with it."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Ein Nanometer ist ein milliardstel Meter. Warum gehört zur Beschreibung trotzdem mehr als „klein“? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "A nanometre is one billionth of a metre. Why does a description still need more than “small”? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-2",
+      "title": {
+        "de": "Warum wird die Oberfläche wichtig?",
+        "en": "Why does surface area matter?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Mit kleiner werdenden ähnlichen Körpern wächst die Oberfläche im Verhältnis zum Volumen. Mehr Oberfläche kann Wechselwirkungen verändern. Ein Würfelvergleich macht das anschaulich, erklärt aber nicht jede Quanteneigenschaft oder chemische Besonderheit. Die Substanz und konkrete Anwendung bleiben wichtig.",
+            "en": "Smaller similar objects have more surface per volume, potentially changing interactions. A cube comparison explains this ratio, not every quantum or chemical effect."
+          }
+        },
+        {
+          "kind": "table",
+          "caption": {
+            "de": "Reines Größenmodell: Würfel in denselben beliebigen Längeneinheiten",
+            "en": "Size model only: cubes in the same arbitrary length units"
+          },
+          "head": [
+            {
+              "de": "Kantenlänge a",
+              "en": "Edge a"
+            },
+            {
+              "de": "Oberfläche 6a²",
+              "en": "Surface 6a²"
+            },
+            {
+              "de": "Volumen a³",
+              "en": "Volume a³"
+            },
+            {
+              "de": "Oberfläche/Volumen",
+              "en": "Surface/volume"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "de": "2",
+                "en": "2"
+              },
+              {
+                "de": "24",
+                "en": "24"
+              },
+              {
+                "de": "8",
+                "en": "8"
+              },
+              {
+                "de": "3",
+                "en": "3"
+              }
+            ],
+            [
+              {
+                "de": "1",
+                "en": "1"
+              },
+              {
+                "de": "6",
+                "en": "6"
+              },
+              {
+                "de": "1",
+                "en": "1"
+              },
+              {
+                "de": "6",
+                "en": "6"
+              }
+            ],
+            [
+              {
+                "de": "0,5",
+                "en": "0.5"
+              },
+              {
+                "de": "1,5",
+                "en": "1.5"
+              },
+              {
+                "de": "0,125",
+                "en": "0.125"
+              },
+              {
+                "de": "12",
+                "en": "12"
+              }
+            ]
+          ],
+          "highlightFirst": true
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Warum haben viele kleine Würfel zusammen mehr Oberfläche als ein gleich schwerer großer Würfel? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "Why do many small cubes have more total surface area than one large cube of the same mass? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-3",
+      "title": {
+        "de": "Was kann eine Nanostruktur leisten?",
+        "en": "What can a nanostructure do?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Nanostrukturen können Benetzung und weitere Oberflächeneigenschaften beeinflussen. Ein Beschichtungsbeispiel verbindet Aufbau, Beobachtung und Verwendung. Die beobachtete Wirkung muss belegt werden. Ein spektakuläres Video allein beweist weder dauerhafte Wirksamkeit noch Sicherheit unter allen Bedingungen.",
+            "en": "Nanostructures can alter wetting and other surface properties. Connect structure to measured effects. A spectacular video does not establish lasting effectiveness or universal safety."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Was müsste ein Test außer einem einmaligen Abperleffekt prüfen? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "What should a test check besides one demonstration of water repellency? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-4",
+      "title": {
+        "de": "Wie werden Nutzen und Risiken beurteilt?",
+        "en": "How are benefits and risks assessed?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Exposition beschreibt, wie Menschen oder Umwelt mit einem Material in Kontakt kommen. Zusammensetzung, Menge und Weg beeinflussen die Bewertung. Unbekannt bedeutet weder sicher noch automatisch gefährlich. Keine Nanopulver selbst herstellen, versprühen oder einatmen; hier geht es um begründete Produktfragen.",
+            "en": "Exposure concerns how organisms encounter a material. Composition, amount and route matter. Uncertainty means neither safety nor certain danger. Do not make, spray or inhale nanopowders."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Was musst du über Kontaktweg und Menge wissen, bevor du ein Risiko einschätzt? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "What must you know about exposure route and amount before assessing risk? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "zusammenhaenge",
+      "title": {
+        "de": "Was kannst du jetzt erklären?",
+        "en": "What can you explain now?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Zurück zur Einstiegsfrage: „Warum kann dieselbe Substanz winzig klein anders wirken?“ Die Merktabelle verbindet die vier Erklärungen. Wähle zwei davon und zeige, wie sie dir beim Beantworten helfen.",
+            "en": "Return to the opening question: “Why can the same substance behave differently at tiny scales?” The memory table connects four explanations. Choose two and show how they help you answer it."
+          }
+        },
+        {
+          "kind": "table",
+          "caption": {
+            "de": "Vier Zusammenhänge zum Merken",
+            "en": "Four connections to remember"
+          },
+          "head": [
+            {
+              "de": "Deine Frage",
+              "en": "Your question"
+            },
+            {
+              "de": "Die wichtige Idee",
+              "en": "The important idea"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "de": "Was bedeutet Nano?",
+                "en": "What does nano mean?"
+              },
+              {
+                "de": "Ein Nanometer ist ein milliardstel Meter. Material, Größe und Form bestimmen Eigenschaften gemeinsam.",
+                "en": "A nanometre is one billionth of a metre. Material, size and shape jointly affect properties."
+              }
+            ],
+            [
+              {
+                "de": "Warum wird die Oberfläche wichtig?",
+                "en": "Why does surface area matter?"
+              },
+              {
+                "de": "Mit kleiner werdenden ähnlichen Körpern wächst die Oberfläche im Verhältnis zum Volumen.",
+                "en": "Smaller similar objects have more surface per volume, potentially changing interactions."
+              }
+            ],
+            [
+              {
+                "de": "Was kann eine Nanostruktur leisten?",
+                "en": "What can a nanostructure do?"
+              },
+              {
+                "de": "Nanostrukturen können Benetzung und weitere Oberflächeneigenschaften beeinflussen.",
+                "en": "Nanostructures can alter wetting and other surface properties."
+              }
+            ],
+            [
+              {
+                "de": "Wie werden Nutzen und Risiken beurteilt?",
+                "en": "How are benefits and risks assessed?"
+              },
+              {
+                "de": "Exposition beschreibt, wie Menschen oder Umwelt mit einem Material in Kontakt kommen.",
+                "en": "Exposure concerns how organisms encounter a material."
+              }
+            ]
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "🧩",
+          "title": {
+            "de": "Dein nächster Schritt",
+            "en": "Your next step"
+          },
+          "text": {
+            "de": "Beantworte die Einstiegsfrage mit zwei passenden Fachbegriffen. Ergänze ein eigenes Beispiel oder eine Frage, die noch offen ist. Danach kommen die drei Abschlussaufgaben.",
+            "en": "Answer the opening question using two relevant terms. Add your own example or an unresolved question. The three final activities follow next."
+          }
+        },
+        {
+          "kind": "sources",
+          "items": [
+            {
+              "label": {
+                "de": "Hamburg: Chemie, Studienstufe",
+                "en": "Hamburg: chemistry, upper secondary"
+              },
+              "url": "https://dokumente.hamburg.de/resource/blob/123042/e19828c45238e198fc9cfc2a73777685/chemie-gyo-2022-data.pdf#page=22"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "kind": "cloze",
+      "title": {
+        "de": "1. Lückentext",
+        "en": "1. Fill in the blanks"
+      },
+      "intro": {
+        "de": "Ergänze die acht Lücken mit passenden Begriffen aus den Erklärungen. Du darfst zurückblättern.",
+        "en": "Complete the eight gaps using terms from the explanations. You may look back."
+      },
+      "text": {
+        "de": "Zur Erinnerung: ___ sind sehr kleine Längeneinheiten. Bei Nanomaterialien interessieren neben Zusammensetzung auch ___ und Form. Mit kleiner werdenden ähnlichen Körpern wächst die ___ im Verhältnis zum ___. ___ können ___ und weitere Oberflächeneigenschaften beeinflussen. ___ beschreibt, wie Menschen oder Umwelt mit einem Material in Kontakt kommen. Zusammensetzung, ___ und Weg beeinflussen die Bewertung.",
+        "en": "Remember: ___ are tiny length units. Nanomaterials depend on composition, ___ and shape. Smaller similar objects have more ___ per ___, potentially changing interactions. ___ can alter ___ and other surface properties. ___ concerns how organisms encounter a material. Composition, ___ and route matter."
+      }
+    },
+    {
+      "kind": "compare",
+      "title": {
+        "de": "2. Erklären und vergleichen",
+        "en": "2. Explain and compare"
+      },
+      "intro": {
+        "de": "Erkläre den Zusammenhang in drei bis fünf Sätzen. Nutze passende Begriffe und begründe deine Antwort.",
+        "en": "Explain the connection in three to five sentences. Use relevant terms and justify your answer."
+      },
+      "text": {
+        "de": "Erkläre, warum mehr Oberfläche die Wirkung verändern kann.",
+        "en": "Explain how decreasing size can increase surface-to-volume ratio."
+      }
+    },
+    {
+      "kind": "reflect",
+      "title": {
+        "de": "3. Deine Idee für den Alltag",
+        "en": "3. Your idea for everyday life"
+      },
+      "intro": {
+        "de": "Entwickle eine eigene Idee und begründe sie. Mehrere Antworten sind möglich; entscheidend ist deine nachvollziehbare Erklärung.",
+        "en": "Develop and justify your own idea. Several answers are possible; what matters is your reasoning."
+      },
+      "text": {
+        "de": "Eine fiktive Werbung sagt: „Nano-Beschichtung: Wasser perlt ab, deshalb ist sie immer sicher.“ Entwirf zwei Nachfragen zum Nutzenbeleg und zwei zu Kontakt, Freisetzung oder Sicherheitsdaten.",
+        "en": "A fictional advert says: “Nano coating: water beads off, so it is always safe.” Design two questions about performance evidence and two about exposure, release or safety data."
+      }
+    }
+  ]
+}

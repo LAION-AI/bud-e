@@ -1,0 +1,14 @@
+{
+  "key": "s2-03-oekologie",
+  "title": {
+    "de": "Ökologie mit Daten",
+    "en": "Ecology through evidence"
+  },
+  "description": {
+    "de": "Von Toleranzkurven bis zur Renaturierung: Prüfe Erklärungen und Entscheidungen.",
+    "en": "From tolerance curves to restoration: evaluate explanations and decisions."
+  },
+  "icon": "🌍",
+  "accent": "teal",
+  "level": "sek2"
+}

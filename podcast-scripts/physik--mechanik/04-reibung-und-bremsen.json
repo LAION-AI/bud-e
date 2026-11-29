@@ -1,0 +1,54 @@
+{
+  "pathFile": "04-reibung-und-bremsen.json",
+  "title": "Warum du Reibung zum Losfahren brauchst",
+  "thinkingAfter": [
+    6,
+    13,
+    20
+  ],
+  "coverage": {
+    "screens": [
+      "Ohne Halt kein Schritt",
+      "Rutschen ist etwas anderes als Rollen",
+      "Zum Anhalten gehören zwei Strecken",
+      "Manchmal sparen, manchmal verstärken"
+    ],
+    "cloze": [
+      "Haftreibung",
+      "Gleitreibung",
+      "Rollwiderstand",
+      "innere Energie",
+      "Bewegungsenergie",
+      "Reaktionsweg",
+      "Anhalteweg",
+      "Haftung"
+    ],
+    "compare": "Reibung im Radlager und zwischen Schuh und Boden nach ihrer jeweiligen Aufgabe vergleichen.",
+    "reflect": "Einen Sportgriff, eine Schuhsohle oder einen Rollkoffer mit gezielt veränderter Reibung entwerfen."
+  },
+  "turns": [
+    "Auf glattem Eis kommst du schwer voran. Dabei brauchst du Reibung nicht nur zum Bremsen, sondern schon für einen Schritt.",
+    "Beim Gehen drückt dein Schuh den Boden nach hinten. Durch die Reibung wirkt der Boden nach vorne auf deinen Schuh.",
+    "Ohne genügend Halt rutscht dein Fuß weg. Die Reibung wirkt hier nicht einfach gegen jede Bewegung, sondern gegen drohendes relatives Rutschen.",
+    "Haftreibung wirkt zwischen Flächen, die an der Kontaktstelle nicht gegeneinander gleiten. Sie passt sich bis zu einer Grenze an.",
+    "Darum bleibt ein Buch zunächst liegen, obwohl du leicht seitlich schiebst. Die Grenze hängt von den Oberflächen und ihrem gegenseitigen Druck ab.",
+    "Wie kann Reibung beim Gehen nach vorne beschleunigen, obwohl wir sie oft als Bremse kennenlernen?",
+    "Bei der Gleitreibung verschieben sich berührende Flächen gegeneinander, etwa bei einem rutschenden Schlitten.",
+    "Bewegungsenergie wird dabei vor allem in innere Energie der beteiligten Körper übertragen. Sie können wärmer werden.",
+    "Ein Koffer auf Rollen verhält sich anders: Beim idealen Rollen gleiten die Flächen am Kontaktpunkt gerade nicht gegeneinander.",
+    "Rollen ist trotzdem nicht verlustfrei. Reifen und Untergrund verformen sich, und Lager leisten Widerstand; dazu gehört der Rollwiderstand.",
+    "Wasser, Staub und Material verändern den Halt. Allein die Wörter glatt und rau erklären noch nicht jede Oberfläche.",
+    "Vergleiche denselben Koffer mit und ohne Rollen. Wo können jeweils Energieübertragungen auftreten, und welche Bedingungen müsstest du kennen?",
+    "Ein Fahrrad steht nicht sofort, sobald du eine Gefahr bemerkst. Zuerst vergeht Reaktionszeit und das Rad fährt weiter.",
+    "Danach beginnt das Bremsen. Reaktionsweg und Bremsweg zusammen ergeben den Anhalteweg.",
+    "Mehr Tempo verlängert beide Strecken. Bei gleicher Verzögerung wächst der Bremsweg besonders stark; doppeltes Tempo bedeutet vierfache Bewegungsenergie.",
+    "Nässe, Reifen und Gefälle beeinflussen den echten Bremsvorgang zusätzlich. Diese Zusammenhänge erklären Abstand, garantieren aber keine bestimmten Meterwerte.",
+    "Bremsen übertragen Energie zum Beispiel auf Felge oder Bremsscheibe. Zwischen Reifen und Straße braucht es dabei genügend Haftung.",
+    "Warum reichen gute Bremsen allein nicht aus, wenn der Reifen kaum Halt auf der Straße findet?",
+    "Manchmal wollen wir Reibung verringern, manchmal brauchen wir sie. Entscheidend ist die Aufgabe des jeweiligen Bauteils.",
+    "Schmierstoffe können Reibung in geeigneten Lagern vermindern. Auf einer Bremsfläche wären sie gefährlich.",
+    "Schuhsohlen und Griffe sollen dagegen kontrollierten Halt bieten. Vergleiche ein Radlager mit einem Schuh auf dem Boden.",
+    "Nutze dafür eine Zeichnung eines Fahrrads oder Rollkoffers. Verändere keine Bremsen und mache keine Bremsversuche im Verkehr.",
+    "Entwirf auf Papier eine Verbesserung für einen Sportgriff, eine Schuhsohle oder einen Rollkoffer. Begründe, wo du Reibung verstärken oder verringern möchtest."
+  ]
+}

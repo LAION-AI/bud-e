@@ -1,0 +1,35 @@
+{
+  "pathFile": "04-b1-s-04.json",
+  "title": "Wie passen Wissen über den Körper und Respekt zusammen?",
+  "coverage": {
+    "screens": ["Ist Schweigen dasselbe wie Zustimmung?", "Wie sprichst du über Bedürfnisse?", "Sind Geschlecht und Orientierung dasselbe?", "Wie sieht Hilfe ohne Bloßstellen aus?", "Was kannst du jetzt erklären?"],
+    "cloze": ["Einvernehmlichkeit", "Gruppendruck", "Grenzen", "Kommunikation", "Identität", "Orientierung", "Unterstützung", "Selbstbestimmung"],
+    "compare": "In einer fiktiven Chatsituation die Grenzverletzung durch Weitergabe trotz Nein anhand der Handlung erklären.",
+    "reflect": "Eine hilfreiche Antwort in einer fiktiven Situation entwickeln, ohne jemanden bloßzustellen."
+  },
+  "thinkingAfter": [6, 13, 20],
+  "turns": [
+    "In einem erfundenen Gruppenchat verlangt jemand ein privates Bild. Was hat diese Situation mit Wissen über Grenzen und Respekt zu tun?",
+    "Einvernehmlichkeit bedeutet freiwillige Zustimmung. Eine Person kann ihre Zustimmung jederzeit zurücknehmen, auch wenn sie vorher zugestimmt hat.",
+    "Schweigen oder Gruppendruck liefern keine verlässliche Zustimmung. Ein Nein muss respektiert werden, ohne jemanden dafür zu beschämen.",
+    "Wenn jemand auf eine Bitte nicht antwortet, warum ist das kein Ja? Wir betrachten nur die erfundene Situation.",
+    "Niemand schuldet anderen intime Bilder oder persönliche Informationen. Wünsche und Grenzen dürfen klar ausgesprochen werden.",
+    "Kommunikation kann dabei helfen. Bei Unsicherheit nachzufragen und eine Ablehnung zu akzeptieren ist respektvoller, als einfach etwas anzunehmen.",
+    "Intime Inhalte dürfen nicht einfach weitergegeben werden. Wie könntest du auf den Satz Ich möchte das Bild nicht teilen respektvoll antworten?",
+    "Jemand schreibt im erfundenen Chat Nein, bitte nicht teilen. Trotzdem wird das Bild weitergeschickt. Welche beobachtbare Handlung verletzt die Grenze?",
+    "Du kannst benennen, dass das Bild trotz der ausdrücklichen Ablehnung weitergegeben wurde. Eine private Erfahrung musst du dafür nicht erzählen.",
+    "Menschen unterscheiden außerdem verschiedene Begriffe. Sind biologische Merkmale, geschlechtliche Identität und sexuelle Orientierung dasselbe?",
+    "Nein. Sie beschreiben verschiedene Aspekte. Menschen können sich unterschiedlich beschreiben, ohne dass daraus eine Rangordnung entsteht.",
+    "Aus Kleidung oder Aussehen lässt sich weder die geschlechtliche Identität noch das Gefühl eines Menschen sicher ableiten.",
+    "Welche vorschnelle Zuschreibung könntest du vermeiden? Achte darauf, dass du niemanden aufgrund äußerer Merkmale festlegst.",
+    "Und wie sieht Unterstützung aus, wenn eine erfundene Person von einer Grenzverletzung erzählt?",
+    "Du kannst zuhören, ihre Grenzen respektieren und gemeinsam überlegen, welche geeigneten Ansprechpersonen einbezogen werden können.",
+    "Das ist kein Auftrag, selbst zu ermitteln oder ihre Geschichte weiterzuverbreiten. Hilfe soll Sicherheit und Selbstbestimmung stärken.",
+    "Nutze für deine Überlegung fiktive Beispiele und die Hilfewege deiner Schule. Niemand muss private Gesundheitsdaten oder eigene Erlebnisse preisgeben.",
+    "Für den Lückentext helfen Einvernehmlichkeit, Gruppendruck, Grenzen, Kommunikation, Identität, Orientierung, Unterstützung und Selbstbestimmung.",
+    "Entwirf eine hilfreiche Antwort für eine fiktive Situation. Wie bietest du Unterstützung an, ohne jemanden bloßzustellen?",
+    "Vergleiche noch einmal die Weitergabe im Chat mit dem ausgesprochenen Nein. Warum zählt die tatsächliche Handlung für deine Erklärung?",
+    "Beantworte die Einstiegsfrage mit zwei Fachbegriffen. Welche offene Frage zu Respekt oder Unterstützung möchtest du ergänzen?",
+    "Eine gute Erklärung verbindet Wissen mit freiwilliger Zustimmung und achtet die Privatsphäre aller Beteiligten."
+  ]
+}

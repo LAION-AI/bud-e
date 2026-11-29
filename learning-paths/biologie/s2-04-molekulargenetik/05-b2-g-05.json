@@ -1,0 +1,279 @@
+{
+  "key": "b2-g05-wie-macht-man-winzige-dna-spuren-vergleichbar",
+  "title": {
+    "de": "Wie macht man winzige DNA-Spuren vergleichbar?",
+    "en": "How can tiny DNA traces be compared?"
+  },
+  "summary": {
+    "de": "Eine winzige DNA-Spur wird im Labor vervielfältigt. Wie wird daraus ein Vergleich – und warum sind Kontrollen genauso wichtig wie das Ergebnis?",
+    "en": "A tiny DNA trace is amplified in a lab. How does it become a comparison, and why are controls as important as the result?"
+  },
+  "icon": "🧬",
+  "accent": "indigo",
+  "minutes": 25,
+  "screens": [
+    {
+      "key": "entdecken-1",
+      "title": {
+        "de": "Warum muss Material manchmal vervielfältigt werden?",
+        "en": "Why may material need amplification?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Eine winzige DNA-Spur wird im Labor vervielfältigt. Wie wird daraus ein Vergleich – und warum sind Kontrollen genauso wichtig wie das Ergebnis? PCR vervielfältigt einen ausgewählten DNA-Abschnitt. Primer legen geeignete Startbereiche fest. Es wird nicht einfach jede Information einer Probe beliebig genau kopiert. Die Auswahl und Qualität des Ausgangsmaterials beeinflussen, was anschließend überhaupt verglichen werden kann.",
+            "en": "A tiny DNA trace is amplified in a lab. How does it become a comparison, and why are controls as important as the result? PCR amplifies a selected DNA region. Primers define starting regions. Selection and sample quality affect what can be compared; not all sample information is copied equally."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Welche Aufgabe erfüllen Primer bei der Auswahl des DNA-Abschnitts? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "What role do primers play in selecting the DNA section? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-2",
+      "title": {
+        "de": "Welche drei Schritte wiederholen sich?",
+        "en": "Which three steps repeat?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Strangtrennung, Primerbindung und Verlängerung bilden den PCR-Zyklus. Eine geeignete Polymerase ergänzt neue DNA. Die Reaktionen brauchen passende Bedingungen. Eine gezeichnete Verdopplungsfolge erklärt das Prinzip; sie garantiert keine vollkommen fehlerfreie oder unbegrenzt gleichbleibende Ausbeute.",
+            "en": "Strand separation, primer binding and extension form a PCR cycle. A suitable polymerase extends DNA. Conditions matter; an ideal doubling diagram does not guarantee flawless constant yield."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Bringe Strangtrennung, Primerbindung und Verlängerung in die passende Reihenfolge. Ein Satz oder eine kleine Skizze reicht.",
+            "en": "Put strand separation, primer binding and extension in order. One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-3",
+      "title": {
+        "de": "Was trennt das Gel?",
+        "en": "What does the gel separate?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Gelelektrophorese kann DNA-Fragmente nach ihrer Größe unterscheiden. Banden zeigen viele Fragmente ähnlicher Wanderung. Eine Vergleichsspur unterstützt die Einordnung. Eine einzelne Bande ist kein vollständiger Identitätsbeweis: Auswahl des Abschnitts und weitere mögliche Übereinstimmungen müssen berücksichtigt werden.",
+            "en": "Gel electrophoresis separates DNA fragments by size. Bands represent groups of fragments; reference lanes support comparison. A single band cannot establish complete identity."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Warum beweist eine einzelne gleiche Bande nicht eindeutig dieselbe Person? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "Why does one matching band not uniquely identify a person? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-4",
+      "title": {
+        "de": "Warum gehören Kontrollen dazu?",
+        "en": "Why do controls matter?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Eine Negativkontrolle hilft, Verunreinigung zu erkennen. Eine Positivkontrolle prüft, ob das Verfahren grundsätzlich funktioniert. Ohne Kontrollen kann ein fehlendes oder zusätzliches Signal leicht falsch gedeutet werden. Verwende fiktive Proben und keine echten DNA-Daten von Mitschülern oder Familien.",
+            "en": "Negative controls help detect contamination; positive controls check procedure function. Without controls, signals can mislead. Use fictional samples, not classmates’ genetic data."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Was prüft eine Negativkontrolle, und was eine Positivkontrolle? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "What does a negative control test, and what does a positive control test? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "zusammenhaenge",
+      "title": {
+        "de": "Was kannst du jetzt erklären?",
+        "en": "What can you explain now?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Zurück zur Einstiegsfrage: „Wie macht man winzige DNA-Spuren vergleichbar?“ Die Merktabelle verbindet die vier Erklärungen. Wähle zwei davon und zeige, wie sie dir beim Beantworten helfen.",
+            "en": "Return to the opening question: “How can tiny DNA traces be compared?” The memory table connects four explanations. Choose two and show how they help you answer it."
+          }
+        },
+        {
+          "kind": "table",
+          "caption": {
+            "de": "Vier Zusammenhänge zum Merken",
+            "en": "Four connections to remember"
+          },
+          "head": [
+            {
+              "de": "Deine Frage",
+              "en": "Your question"
+            },
+            {
+              "de": "Die wichtige Idee",
+              "en": "The important idea"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "de": "Warum muss Material manchmal vervielfältigt werden?",
+                "en": "Why may material need amplification?"
+              },
+              {
+                "de": "PCR vervielfältigt einen ausgewählten DNA-Abschnitt.",
+                "en": "PCR amplifies a selected DNA region."
+              }
+            ],
+            [
+              {
+                "de": "Welche drei Schritte wiederholen sich?",
+                "en": "Which three steps repeat?"
+              },
+              {
+                "de": "Strangtrennung, Primerbindung und Verlängerung bilden den PCR-Zyklus.",
+                "en": "Strand separation, primer binding and extension form a PCR cycle."
+              }
+            ],
+            [
+              {
+                "de": "Was trennt das Gel?",
+                "en": "What does the gel separate?"
+              },
+              {
+                "de": "Gelelektrophorese kann DNA-Fragmente nach ihrer Größe unterscheiden.",
+                "en": "Gel electrophoresis separates DNA fragments by size."
+              }
+            ],
+            [
+              {
+                "de": "Warum gehören Kontrollen dazu?",
+                "en": "Why do controls matter?"
+              },
+              {
+                "de": "Eine Negativkontrolle hilft, Verunreinigung zu erkennen.",
+                "en": "Negative controls help detect contamination; positive controls check procedure function."
+              }
+            ]
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "🧩",
+          "title": {
+            "de": "Dein nächster Schritt",
+            "en": "Your next step"
+          },
+          "text": {
+            "de": "Beantworte die Einstiegsfrage mit zwei passenden Fachbegriffen. Ergänze ein eigenes Beispiel oder eine Frage, die noch offen ist. Danach kommen die drei Abschlussaufgaben.",
+            "en": "Answer the opening question using two relevant terms. Add your own example or an unresolved question. The three final activities follow next."
+          }
+        },
+        {
+          "kind": "sources",
+          "items": [
+            {
+              "label": {
+                "de": "Hamburg: Biologie, Studienstufe",
+                "en": "Hamburg: biology, upper secondary"
+              },
+              "url": "https://dokumente.hamburg.de/resource/blob/123038/52efc40f9172394cea670444018b89a3/biologie-gyo-2022-data.pdf#page=20"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "kind": "cloze",
+      "title": {
+        "de": "1. Lückentext",
+        "en": "1. Fill in the blanks"
+      },
+      "intro": {
+        "de": "Ergänze die acht Lücken mit passenden Begriffen aus den Erklärungen. Du darfst zurückblättern.",
+        "en": "Complete the eight gaps using terms from the explanations. You may look back."
+      },
+      "text": {
+        "de": "Zur Erinnerung: ___ vervielfältigt einen ausgewählten DNA-Abschnitt. ___ legen geeignete Startbereiche fest. ___, Primerbindung und Verlängerung bilden den PCR-Zyklus. Eine geeignete ___ ergänzt neue DNA. ___ kann DNA-Fragmente nach ihrer Größe unterscheiden. ___ zeigen viele Fragmente ähnlicher Wanderung. Eine ___ hilft, Verunreinigung zu erkennen. Eine ___ prüft, ob das Verfahren grundsätzlich funktioniert.",
+        "en": "Remember: ___ amplifies a selected DNA region. ___ define starting regions. ___, primer binding and extension form a PCR cycle. A suitable ___ extends DNA. ___ separates DNA fragments by size. ___ represent groups of fragments; reference lanes support comparison. ___ help detect contamination; ___ check procedure function."
+      }
+    },
+    {
+      "kind": "compare",
+      "title": {
+        "de": "2. Erklären und vergleichen",
+        "en": "2. Explain and compare"
+      },
+      "intro": {
+        "de": "Erkläre den Zusammenhang in drei bis fünf Sätzen. Nutze passende Begriffe und begründe deine Antwort.",
+        "en": "Explain the connection in three to five sentences. Use relevant terms and justify your answer."
+      },
+      "text": {
+        "de": "Erkläre, warum eine Bande allein keinen eindeutigen Identitätsbeweis liefert.",
+        "en": "Explain why one matching band does not establish identity."
+      }
+    },
+    {
+      "kind": "reflect",
+      "title": {
+        "de": "3. Deine Idee für den Alltag",
+        "en": "3. Your idea for everyday life"
+      },
+      "intro": {
+        "de": "Entwickle eine eigene Idee und begründe sie. Mehrere Antworten sind möglich; entscheidend ist deine nachvollziehbare Erklärung.",
+        "en": "Develop and justify your own idea. Several answers are possible; what matters is your reasoning."
+      },
+      "text": {
+        "de": "Entwirf einen Untersuchungsplan mit Negativ-/Positivkontrollen.",
+        "en": "Design a fictional investigation including positive and negative controls."
+      }
+    }
+  ]
+}

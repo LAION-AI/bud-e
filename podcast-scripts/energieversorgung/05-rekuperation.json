@@ -1,0 +1,33 @@
+{
+  "pathFile": "05-bremsen-und-energie-zurueckgewinnen.json",
+  "title": "Bremsen und dabei Energie zurückgewinnen?",
+  "thinkingAfter": [8, 16],
+  "coverage": {
+    "screens": ["Reibungsbremse wandelt Bewegungsenergie überwiegend in innere Energie um", "Elektrische Maschine als Motor oder Generator; Akku speichert chemisch; Rekuperation", "Ladezustand, Temperatur und Leistung begrenzen Rückgewinnung; gewöhnliche Bremsen bleiben nötig", "Verluste, vorausschauendes Fahren, Höhenunterschiede und kein endloses Selbstladen"],
+    "cloze": ["Bewegungsenergie", "innere Energie", "Motor", "Generator", "chemisch", "Rekuperation", "Leistung", "Lageenergie"],
+    "compare": "Reibungsbremse und Generatorbremse nach Energiepfad und erneut nutzbarer Speicherung vergleichen",
+    "reflect": "Ein ehrliches Busplakat mit einem Vorteil und einer Grenze der Rekuperation entwerfen"
+  },
+  "turns": [
+    "Der Elektrobus hält an der nächsten Haltestelle. Eine Anzeige meldet, dass beim Bremsen Energie zurückgewonnen wird. Klingt fast wie ein Trick: Langsamer werden und dabei laden? Schau dir an, was die Bewegung des Busses damit zu tun hat.",
+    "Ein fahrender Bus besitzt Bewegungsenergie. Bei einer gewöhnlichen Reibungsbremse werden Bremsflächen aneinander gedrückt. Dabei nimmt ihre innere Energie zu. Auch Reifen, Straße und Luft sind beteiligt. Die Energie ist danach überwiegend verteilt und weniger gut für die nächste Fahrt nutzbar.",
+    "Du kennst eine ähnliche Wirkung vom Reiben deiner Hände. Bewegung kann zur Erwärmung beitragen. Bei Fahrzeugen können Teile dabei sehr heiß werden. Fasse deshalb keine Bremsen an und mache keine Versuche im Straßenverkehr.",
+    "Eine elektrische Maschine kann zwei Aufgaben übernehmen. Als Motor wandelt sie elektrische Energie in Bewegung um. Beim Bremsen können umgekehrt die rollenden Räder die Maschine antreiben. Dann arbeitet sie als Generator und gibt elektrische Energie ab.",
+    "Der Generator wirkt der Bewegung entgegen. Dadurch kann der Bus langsamer werden, während elektrische Energie zum Akku gelangt. Die Räder müssen dafür nicht rückwärts laufen. Entscheidend ist, dass sich die Richtung der Energieübertragung gegenüber dem Motorbetrieb umkehrt.",
+    "Im Akku wird ein Teil dieser Energie wieder chemisch gespeichert. Die Rückgewinnung beim Bremsen heißt Rekuperation. Das Wort bedeutet also nicht kostenlose Energieerzeugung: Zurückgewonnen wird ein Teil der Energie, die vorher bereits in der Bewegung steckte.",
+    "Die Kette lautet: Bewegungsenergie, elektrische Energie, chemische Speicherung. Später kann der Akku wieder den Motor versorgen. Bei jedem Schritt entstehen auch Wärme und weitere Verluste. Darum kommt nicht die gesamte Bewegungsenergie wieder als nutzbare Antriebsenergie zurück.",
+    "Vergleiche eine Reibungsbremse mit einer Generatorbremse. Beide machen den Bus langsamer. Welche Art der Speicherung könnte aber bei der Generatorbremse für die nächste Beschleunigung helfen? Überlege auch, warum trotzdem nicht alles zurückkommt.",
+    "Bei der Generatorbremse kann ein Anteil im Akku chemisch gespeichert werden. Bei der Reibungsbremse landet besonders viel in der inneren Energie der Teile und Umgebung. Beides beachtet die Energieerhaltung, aber die erneute Nutzbarkeit unterscheidet sich.",
+    "Rekuperation hat Grenzen. Ein fast voller Akku kann nur noch wenig zusätzliche Energie aufnehmen. Auch seine Temperatur beeinflusst das Laden. Außerdem können Akku und Maschine elektrische Energie nicht beliebig schnell übertragen oder aufnehmen.",
+    "Diese Geschwindigkeit der Energieübertragung heißt Leistung. Viel Energie in kurzer Zeit erfordert hohe Leistung. Dieselbe Energiemenge über längere Zeit kann mit kleinerer Leistung übertragen werden. Menge und Tempo musst du auch beim Bremsen auseinanderhalten.",
+    "Bei starkem Bremsbedarf reicht die mögliche Generatorbremsung deshalb nicht immer aus. Gewöhnliche Bremsen ergänzen sie. Auch bei anderen Betriebsgrenzen bleiben sie nötig. Ein Elektrofahrzeug ist nicht allein deshalb ohne Reibungsbremsen unterwegs, weil es Energie zurückgewinnen kann.",
+    "Wie groß der zurückgewonnene Anteil ist, hängt vom Fahrzeug und der Fahrt ab. Geschwindigkeit, Bremsvorgänge, Akkuzustand und Verluste wirken zusammen. Eine einzige allgemeine Prozentzahl würde diese Unterschiede verdecken. Eine Werbeaussage sollte ihre Bedingungen nennen.",
+    "An vielen Haltestellen kann Rückgewinnung hilfreich sein, weil ohnehin gebremst werden muss. Daraus folgt aber nicht, dass unnötiges Beschleunigen und Bremsen sparsam wäre. Bei jeder Umwandlung wird ein Teil der Energie für den gewünschten Zweck schlechter nutzbar.",
+    "Auch Luftwiderstand und Reifenreibung verschwinden nicht. Wer gleichmäßig und vorausschauend fährt, vermeidet unnötige Verluste. Das beurteilst du hier nur gedanklich als Fahrgast oder Planer, nicht durch eigene Fahrversuche. Sicherheit ist wichtiger als eine Anzeige.",
+    "Jemand sagt: Dann beschleunigen wir einfach immer wieder und laden beim Bremsen alles zurück. Warum könnte dieser Plan keinen endlos fahrenden Bus ergeben? Verfolge gedanklich einen einzigen Durchlauf einschließlich seiner Nebenwirkungen.",
+    "Vom Akku zur Bewegung und zurück entstehen Verluste. Nach einem solchen Durchlauf steht weniger nutzbare Energie im Akku bereit als vorher. Rekuperation kann den Bedarf an neuer Energie verringern, aber keine vollständige Selbstversorgung aus wiederholtem Bremsen schaffen.",
+    "Bergab kann zusätzlich Lageenergie des Fahrzeugs und der Erde verfügbar werden. Deshalb ist bei einer Abfahrt Rückgewinnung möglich. Für die vorherige Bergauffahrt musste aber Energie zugeführt werden. Der Höhenunterschied ist eine zusätzliche Erklärung, keine Ausnahme von der Erhaltung.",
+    "Entwirf jetzt ein ehrliches Plakat für den Bus. Nenne einen Vorteil: Beim nötigen Bremsen kann ein Teil der Bewegungsenergie später erneut nutzbar werden. Ergänze eine Grenze, etwa einen vollen Akku oder die unvermeidlichen Verluste.",
+    "Beim nächsten Halt weißt du genauer, was hinter der Ladeanzeige steckt. Bremsen zaubert keine Energie herbei. Eine geschickt genutzte Maschine verwandelt vorhandene Bewegung so, dass ein Teil für später aufgehoben wird. Genau darin liegt die clevere Idee."
+  ]
+}

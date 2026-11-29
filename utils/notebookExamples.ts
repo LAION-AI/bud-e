@@ -1458,6 +1458,21 @@ heißt es, programmieren zu können.`,
       },
     ],
   },
+  {
+    key: "vibe-lab",
+    name: { de: "9 - Mein Spiele-Labor", en: "9 - My game lab" },
+    about: {
+      de: "Spielregeln verändern, Punkte berechnen und als Balken zeigen – ohne Installation.",
+      en: "Change game rules, calculate scores and show a bar – no installation needed.",
+    },
+    cells: [
+      { type: "markdown", source: "# Mein Spiele-Labor / My game lab\n\nFühre die drei Codezellen von oben nach unten aus (Dreieck oder Strg+Enter). Nach Änderungen berechnest du die nächsten Zellen erneut. / Run the three code cells from top to bottom and rerun later cells after changes." },
+      { type: "code", source: "# Diese Zahlen sind unsere Spielregeln. / Our game settings.\ntreffer = 4\npunkte_pro_treffer = 2\nprint(\"Treffer / hits:\", treffer)\nprint(\"Punkte je Treffer / points per hit:\", punkte_pro_treffer)" },
+      { type: "code", source: "# Wir berechnen den aktuellen Punktestand. / Calculate the score.\npunkte = treffer * punkte_pro_treffer\nprint(\"Punkte / score:\", punkte)" },
+      { type: "code", source: "# Jedes Sternchen steht für einen Punkt. / One star per point.\nprint(\"Punkte-Balken / score bar:\")\nprint(\"★\" * punkte)" },
+      { type: "markdown", source: "## Dein Experiment / Your experiment\n\nÄndere oben nur `punkte_pro_treffer` von 2 auf 3. Was erwartest du? Führe Zelle 1, dann 2, dann 3 aus. Erwartung: 12 Punkte und 12 Sterne. Erkläre anschließend, warum nach einem Neustart zuerst die erste Zelle laufen muss. / Change points per hit from 2 to 3, predict the score, then run cells 1, 2 and 3. Expect 12 points and stars. Explain why cell 1 is needed after restarting the interpreter." },
+    ],
+  },
 ];
 
 /** Builds a fresh, independent notebook from an example. */

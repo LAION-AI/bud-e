@@ -1,0 +1,55 @@
+{
+  "pathFile": "05-schwerpunkt-und-balance.json",
+  "title": "Warum kippt ein Rucksack dich nach hinten?",
+  "thinkingAfter": [
+    6,
+    13,
+    20
+  ],
+  "coverage": {
+    "screens": [
+      "Ein Punkt für die ganze Gewichtskraft",
+      "Ein unsichtbarer Rand unter den Füßen",
+      "Warum breite Möbel oft weniger leicht kippen",
+      "Ein Schwerpunkt muss nicht im Material liegen"
+    ],
+    "cloze": [
+      "Schwerpunkt",
+      "Gewichtskraft",
+      "Standfläche",
+      "Kippkante",
+      "Kippsicherheit",
+      "Gleichgewicht",
+      "stabiles",
+      "Loch"
+    ],
+    "compare": "Zwei gleich schwere Ständer mit gleicher Standfläche und oben beziehungsweise unten liegender Masse bei langsamer Neigung vergleichen.",
+    "reflect": "Einen stabilen Handyhalter mit zwei Merkmalen zu Schwerpunkt und Standfläche auf Papier entwerfen."
+  },
+  "turns": [
+    "Mit einem schweren Rucksack lehnst du dich oft etwas nach vorne. Wie hilft diese Haltung beim Ausbalancieren?",
+    "Für die Wirkung der Schwerkraft können wir die Masse von Körper und Rucksack gedanklich in einem Punkt zusammenfassen: dem Schwerpunkt.",
+    "In Erdnähe wirkt die gesamte Gewichtskraft so, als würde sie dort nach unten angreifen. Der Schwerpunkt ist kein festes Organ.",
+    "Seine Lage hängt von der Massenverteilung ab. Der Rucksack verschiebt den gemeinsamen Schwerpunkt nach hinten; deine Haltung kann ihn wieder über die Füße bringen.",
+    "Auch ein ausgestreckter Arm verändert die Verteilung. Bei einem gleichmäßigen Lineal liegt der Schwerpunkt ungefähr in der Mitte, beim Hammer näher am schweren Kopf.",
+    "Die geometrische Mitte reicht also nicht immer. Wo würdest du in einer Skizze von Lineal und Hammer jeweils den Schwerpunkt vermuten?",
+    "Die Standfläche umfasst die Kontaktstellen zum Boden und den Bereich dazwischen. Beim ruhigen Stehen auf waagerechtem Boden hilft sie uns beim Kippmodell.",
+    "Liegt die senkrechte Linie vom Schwerpunkt innerhalb dieser Fläche, kann der Körper grundsätzlich im Gleichgewicht bleiben.",
+    "Wandert sie über den Rand hinaus, erzeugt die Gewichtskraft eine Kippwirkung um die äußere Kontaktkante, die Kippkante.",
+    "Wenn nichts anderes den Körper hält, beginnt er zu kippen. Ein Mensch kann zum Beispiel mit einem Schritt reagieren; eine starre Kiste nicht.",
+    "Das einfache Bild erklärt vor allem ruhiges Stehen. Beim Laufen und Springen verändern sich Kontakte und Bewegung ständig.",
+    "Zeichne eine Kiste kurz vor dem Kippen. Wie liegen Schwerpunktlinie und Kippkante zueinander?",
+    "Ein breiter Standfuß und ein tiefer Schwerpunkt lassen im einfachen Modell mehr langsame Neigung zu, bevor die Schwerpunktlinie den Rand erreicht.",
+    "Gleiche Masse bedeutet deshalb nicht gleiche Kippsicherheit. Auch die Verteilung der Masse und die Standfläche zählen.",
+    "Vergleiche zwei gleich schwere Ständer mit gleicher Standfläche: Einer trägt den Großteil seiner Masse oben, der andere unten.",
+    "Welcher verträgt im Modell mehr langsame Neigung? Begründe deine Antwort mit der Lage der Schwerpunktlinie und dem Rand.",
+    "Rutschen ist etwas anderes als Kippen. Beim Rutschen verschiebt sich der Kontakt zum Boden, statt dass sich der Körper zunächst um eine Kante dreht.",
+    "Für einen Vergleich genügen gezeichnete Türme. Kippe dafür keine schweren Möbel, denn dabei können Menschen verletzt werden.",
+    "Wo liegt der Schwerpunkt eines gleichmäßigen Rings? In seiner Mitte, also im Loch und nicht unbedingt im Material.",
+    "Der Schwerpunkt beschreibt eine Massenverteilung und ist kein eingebauter kleiner Gegenstand. Diese Vorstellung ist beim Ring besonders anschaulich.",
+    "Bei manchen Balancierspielzeugen liegen Zusatzmassen seitlich und weit unten. Der gemeinsame Schwerpunkt kann dadurch unter dem Auflagepunkt liegen.",
+    "Wird das Spielzeug leicht ausgelenkt, hebt sich der Schwerpunkt und die Schwerkraft wirkt zurück zur tiefsten Lage.",
+    "Diese Rückkehrtendenz nach kleiner Störung kennzeichnet ein stabiles Gleichgewicht. Reibung bremst das anschließende Wackeln.",
+    "Entwirf auf Papier einen stabilen Handyhalter. Welche zwei Merkmale zu Schwerpunkt und Standfläche begründen, warum er weniger leicht kippt?"
+  ]
+}

@@ -1,0 +1,338 @@
+{
+  "key": "b1-g04-warum-ist-eine-wahrscheinlichkeit-kein-versprechen",
+  "title": {
+    "de": "Warum ist eine Wahrscheinlichkeit kein Versprechen?",
+    "en": "Why is a probability not a promise?"
+  },
+  "summary": {
+    "de": "Vier Samen sind keine Garantie für ein bestimmtes Ergebnis. Entdecke, was ein Kreuzungsschema vorhersagt – und was der Zufall verändern kann.",
+    "en": "Four seeds do not guarantee a particular result. Discover what a genetic cross predicts and what chance can change."
+  },
+  "icon": "🧬",
+  "accent": "indigo",
+  "minutes": 20,
+  "screens": [
+    {
+      "key": "entdecken-1",
+      "title": {
+        "de": "Müssen vier Samen das Verhältnis genau zeigen?",
+        "en": "Must four seeds match the predicted ratio?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Vier Samen sind keine Garantie für ein bestimmtes Ergebnis. Entdecke, was ein Kreuzungsschema vorhersagt – und was der Zufall verändern kann. Ein Kreuzungsschema zeigt mögliche Kombinationen und ihre Wahrscheinlichkeiten. Es garantiert keine feste Verteilung in jeder kleinen Nachkommenschaft. Zufall kann bei wenigen Samen deutliche Abweichungen erzeugen. Ein theoretisches Verhältnis und eine konkrete Beobachtung sind deshalb verschiedene Aussagen.",
+            "en": "Four seeds do not guarantee a particular result. Discover what a genetic cross predicts and what chance can change. A genetic cross shows possible combinations and probabilities, not a guaranteed ratio in every small set of offspring. Chance can produce substantial variation among a few seeds."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Warum kann eine Gruppe von vier Samen vom theoretischen Verhältnis abweichen? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "Why can a group of four seeds differ from the theoretical ratio? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-2",
+      "title": {
+        "de": "Was bedeutet dominant?",
+        "en": "What does dominant mean?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Bei einem einfachen dominant-rezessiven Modell prägt ein dominantes Allel den betrachteten Phänotyp auch neben einem rezessiven Allel. Genotyp bezeichnet die genetische Kombination. Dominant bedeutet weder besser noch häufiger. Das Modell gilt für passende Merkmale, nicht als Universalregel für Persönlichkeit oder Begabung.",
+            "en": "In a simple dominance model, a dominant allele affects phenotype alongside a recessive allele. Genotype describes the combination. Dominant means neither better nor more common."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Übersetze Genotyp und Phänotyp in Alltagssprache. Warum bedeutet dominant nicht „besser“? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "Explain genotype and phenotype in everyday language. Why does dominant not mean “better”? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-3",
+      "title": {
+        "de": "Wie liest du die Kombinationen?",
+        "en": "How do you read the combinations?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Jede Zeile und Spalte steht für einen möglichen Beitrag der Eltern. In den Feldern kombinierst du diese Beiträge. Gleiche Allele heißen homozygot, unterschiedliche heterozygot. Ein Schema macht Annahmen über den Erbgang; ohne passende Annahmen ist seine scheinbar klare Zahl nicht zuverlässig.",
+            "en": "Rows and columns represent possible parental contributions. Combining them gives homozygous or heterozygous outcomes. The scheme depends on assumptions about inheritance; numbers alone do not establish those assumptions."
+          }
+        },
+        {
+          "kind": "table",
+          "caption": {
+            "de": "Fiktive Kreuzung Aa × Aa; A im betrachteten Modell dominant, a rezessiv",
+            "en": "Fictional Aa × Aa cross; A dominant and a recessive in this model"
+          },
+          "head": [
+            {
+              "de": "Beitrag einer Keimzelle",
+              "en": "One gamete's contribution"
+            },
+            {
+              "de": "Zweiter Beitrag A",
+              "en": "Other contribution A"
+            },
+            {
+              "de": "Zweiter Beitrag a",
+              "en": "Other contribution a"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "de": "A",
+                "en": "A"
+              },
+              {
+                "de": "AA",
+                "en": "AA"
+              },
+              {
+                "de": "Aa",
+                "en": "Aa"
+              }
+            ],
+            [
+              {
+                "de": "a",
+                "en": "a"
+              },
+              {
+                "de": "Aa",
+                "en": "Aa"
+              },
+              {
+                "de": "aa",
+                "en": "aa"
+              }
+            ]
+          ],
+          "highlightFirst": true
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Nutze das Schema Aa × Aa: Welche Kombinationen sind gleichartig, welche gemischt? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "Use the Aa × Aa cross: which combinations have matching alleles, and which have different ones? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-4",
+      "title": {
+        "de": "Warum reichen einfache Regeln nicht immer?",
+        "en": "Why are simple rules not always enough?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Mendel untersuchte geeignete Merkmale systematisch. Viele menschliche Eigenschaften sind dagegen komplex und werden von mehreren Genen und Umwelt beeinflusst. Eine statistische Erwartung ist keine sichere Vorhersage für eine bestimmte Person. Verwende für diese Übung erfundene Pflanzenmerkmale statt privater Familiendaten.",
+            "en": "Mendel systematically studied suitable traits. Many human characteristics involve several genes and environmental effects. A statistical expectation cannot predict one individual with certainty. Use fictional plant traits."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Warum wäre dasselbe einfache Schema für die Persönlichkeit eines Menschen ungeeignet? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "Why would the same simple cross be unsuitable for predicting a person's personality? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "zusammenhaenge",
+      "title": {
+        "de": "Was kannst du jetzt erklären?",
+        "en": "What can you explain now?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Zurück zur Einstiegsfrage: „Warum ist eine Wahrscheinlichkeit kein Versprechen?“ Die Merktabelle verbindet die vier Erklärungen. Wähle zwei davon und zeige, wie sie dir beim Beantworten helfen.",
+            "en": "Return to the opening question: “Why is a probability not a promise?” The memory table connects four explanations. Choose two and show how they help you answer it."
+          }
+        },
+        {
+          "kind": "table",
+          "caption": {
+            "de": "Vier Zusammenhänge zum Merken",
+            "en": "Four connections to remember"
+          },
+          "head": [
+            {
+              "de": "Deine Frage",
+              "en": "Your question"
+            },
+            {
+              "de": "Die wichtige Idee",
+              "en": "The important idea"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "de": "Müssen vier Samen das Verhältnis genau zeigen?",
+                "en": "Must four seeds match the predicted ratio?"
+              },
+              {
+                "de": "Ein Kreuzungsschema zeigt mögliche Kombinationen und ihre Wahrscheinlichkeiten.",
+                "en": "A genetic cross shows possible combinations and probabilities, not a guaranteed ratio in every small set of offspring."
+              }
+            ],
+            [
+              {
+                "de": "Was bedeutet dominant?",
+                "en": "What does dominant mean?"
+              },
+              {
+                "de": "Bei einem einfachen dominant-rezessiven Modell prägt ein dominantes Allel den betrachteten Phänotyp auch neben einem rezessiven Allel.",
+                "en": "In a simple dominance model, a dominant allele affects phenotype alongside a recessive allele."
+              }
+            ],
+            [
+              {
+                "de": "Wie liest du die Kombinationen?",
+                "en": "How do you read the combinations?"
+              },
+              {
+                "de": "Jede Zeile und Spalte steht für einen möglichen Beitrag der Eltern.",
+                "en": "Rows and columns represent possible parental contributions."
+              }
+            ],
+            [
+              {
+                "de": "Warum reichen einfache Regeln nicht immer?",
+                "en": "Why are simple rules not always enough?"
+              },
+              {
+                "de": "Einfache Mendel-Modelle erklären passende Merkmale, nicht jede komplexe Eigenschaft.",
+                "en": "Simple Mendelian models explain suitable traits, not every complex characteristic."
+              }
+            ]
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "🧩",
+          "title": {
+            "de": "Dein nächster Schritt",
+            "en": "Your next step"
+          },
+          "text": {
+            "de": "Beantworte die Einstiegsfrage mit zwei passenden Fachbegriffen. Ergänze ein eigenes Beispiel oder eine Frage, die noch offen ist. Danach kommen die drei Abschlussaufgaben.",
+            "en": "Answer the opening question using two relevant terms. Add your own example or an unresolved question. The three final activities follow next."
+          }
+        },
+        {
+          "kind": "sources",
+          "items": [
+            {
+              "label": {
+                "de": "Hamburg: Biologie, Gymnasium",
+                "en": "Hamburg: biology curriculum"
+              },
+              "url": "https://dokumente.hamburg.de/resource/blob/798502/841e2c216f485a6f79d3e6705a65294d/biologie-data.pdf#page=23"
+            },
+            {
+              "label": {
+                "de": "Hamburg: Biologie, Stadtteilschule",
+                "en": "Hamburg: comprehensive school biology"
+              },
+              "url": "https://dokumente.hamburg.de/resource/blob/798368/4a4ae47a31b14fb40d06d07b4ebfe405/biologie-data.pdf#page=26"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "kind": "cloze",
+      "title": {
+        "de": "1. Lückentext",
+        "en": "1. Fill in the blanks"
+      },
+      "intro": {
+        "de": "Ergänze die acht Lücken mit passenden Begriffen aus den Erklärungen. Du darfst zurückblättern.",
+        "en": "Complete the eight gaps using terms from the explanations. You may look back."
+      },
+      "text": {
+        "de": "Zur Erinnerung: Ein ___ zeigt mögliche Kombinationen und ihre Wahrscheinlichkeiten. ___ kann bei wenigen Samen deutliche Abweichungen erzeugen. Bei einem einfachen dominant-rezessiven Modell prägt ein dominantes Allel den betrachteten ___ auch neben einem rezessiven Allel. ___ bezeichnet die genetische Kombination. Gleiche Allele heißen ___, unterschiedliche ___. ___ untersuchte geeignete Merkmale systematisch. Viele menschliche Eigenschaften sind dagegen komplex und werden von mehreren Genen und ___ beeinflusst.",
+        "en": "Remember: A ___ shows possible combinations and probabilities, not a guaranteed ratio in every small set of offspring. ___ can produce substantial variation among a few seeds. In a simple dominance model, a dominant allele affects ___ alongside a recessive allele. ___ describes the combination. Combining them gives ___ or ___ outcomes. ___ systematically studied suitable traits. Many human characteristics involve several genes and ___ effects."
+      }
+    },
+    {
+      "kind": "compare",
+      "title": {
+        "de": "2. Erklären und vergleichen",
+        "en": "2. Explain and compare"
+      },
+      "intro": {
+        "de": "Erkläre den Zusammenhang in drei bis fünf Sätzen. Nutze passende Begriffe und begründe deine Antwort.",
+        "en": "Explain the connection in three to five sentences. Use relevant terms and justify your answer."
+      },
+      "text": {
+        "de": "Erkläre das Kreuzungsschema Aa × Aa von Seite 3. Warum muss eine Gruppe von nur vier Nachkommen nicht genau dieselben Anteile zeigen wie das Modell?",
+        "en": "Explain the Aa × Aa cross on page 3. Why need four actual offspring not match the model proportions exactly?"
+      }
+    },
+    {
+      "kind": "reflect",
+      "title": {
+        "de": "3. Deine Idee für den Alltag",
+        "en": "3. Your idea for everyday life"
+      },
+      "intro": {
+        "de": "Entwickle eine eigene Idee und begründe sie. Mehrere Antworten sind möglich; entscheidend ist deine nachvollziehbare Erklärung.",
+        "en": "Develop and justify your own idea. Several answers are possible; what matters is your reasoning."
+      },
+      "text": {
+        "de": "Eine Werbung verspricht: „Bei vier Nachkommen kommen die berechneten Anteile immer genau heraus.“ Verbessere den Satz und erkläre, was eine Wahrscheinlichkeit stattdessen bedeutet.",
+        "en": "An advert promises: “With four offspring the calculated proportions always occur exactly.” Improve it and explain what probability means instead."
+      }
+    }
+  ]
+}

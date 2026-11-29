@@ -58,6 +58,13 @@
   "icon": "🚫",
   "key": "was-kein-computer-kann",
   "minutes": 18,
+  "podcast": {
+    "src": "/learning-audio/lernweg-0b7c6128-was-kein-computer-kann-de-q705d8c43fe.mp3",
+    "language": "de",
+    "filename": "was-kein-computer-kann.mp3",
+    "transcript": "/learning-audio/lernweg-0b7c6128-was-kein-computer-kann-de-q705d8c43fe.txt",
+    "durationSeconds": 234.816
+  },
   "screens": [
     {
       "blocks": [

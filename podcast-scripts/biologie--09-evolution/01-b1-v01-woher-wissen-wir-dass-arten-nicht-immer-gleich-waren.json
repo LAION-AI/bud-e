@@ -1,0 +1,28 @@
+{
+  "pathFile":"01-b1-v-01.json",
+  "title":"Woher wissen wir, dass Arten nicht immer gleich waren?",
+  "coverage":{"screens":["Was kann ein Fossil verraten?","Warum zählen ähnliche Baupläne?","Können Moleküle Geschichte zeigen?","Ist eine wissenschaftliche Theorie nur geraten?","Was kannst du jetzt erklären?"],"cloze":["Fossilien","Spuren","Homologie","Analogie","DNA","Verwandtschaft","Theorie","Evolution"],"compare":"Zwei verschiedene Belegarten für Evolution miteinander verknüpfen.","reflect":"Die Behauptung Niemand war dabei anhand überprüfbarer Belege verständlich beantworten."},
+  "thinkingAfter":[5,12,18],
+  "turns":[
+    "Niemand von uns hat die entfernte Vergangenheit gesehen. Woher können wir trotzdem etwas über frühere Lebewesen wissen?",
+    "Wir untersuchen Spuren und vergleichen verschiedene Befunde. Ein wichtiger Anfang sind Fossilien, also erhaltene Reste oder Spuren früheren Lebens.",
+    "Sie zeigen andere Lebewesen und Kombinationen von Merkmalen. Aber ein Fund spricht nicht von selbst: Alter und Zusammenhang müssen untersucht werden.",
+    "Außerdem wird längst nicht alles erhalten. Die Überlieferung ist lückenhaft, und ein fehlender Fund beweist nicht, dass etwas nie existiert hat.",
+    "Wie würdest du diesen Unterschied zwischen nicht gefunden und nie vorhanden mit eigenen Worten erklären?",
+    "Vergleichen lassen sich auch Körperbaupläne. Homologie bezeichnet eine Ähnlichkeit, die auf gemeinsame Abstammung zurückgeht.",
+    "Ähnliche Grundstrukturen können heute unterschiedliche Aufgaben erfüllen. Die gemeinsame Herkunft ist dabei die entscheidende Idee.",
+    "Analogie meint dagegen eine ähnliche Funktion ohne dieselbe nahe Herkunft des betreffenden Merkmals. Ähnliches Aussehen allein beweist keine Verwandtschaft.",
+    "Kannst du beschreiben, warum eine ähnliche Funktion und eine gemeinsame Abstammung nicht dieselbe Aussage sind?",
+    "Ein weiterer Blick führt zu Molekülen: DNA und Proteine lassen sich vergleichen und liefern zusätzliche Hinweise auf Verwandtschaft.",
+    "Bestimmte Gemeinsamkeiten unterstützen entsprechende Hypothesen. Wichtig sind geeignete Vergleichsstellen und mehrere zusammenpassende Befunde.",
+    "Eine einzelne Ähnlichkeit darf man nicht einfach ungeprüft in eine sichere Zeitangabe umrechnen. Auch diese Deutung braucht sorgfältige Prüfung.",
+    "Verbinde zwei Belegarten: Was könnten Fossilien und geeignete molekulare Vergleiche gemeinsam zur Erklärung beitragen?",
+    "Manchmal heißt es, Evolution sei doch nur eine Theorie. Im wissenschaftlichen Sinn ist eine Theorie aber nicht bloß geraten.",
+    "Sie verbindet viele überprüfte Erklärungen und Befunde. Unterschiedliche Belegarten stützen die Evolution und lassen sich weiter untersuchen.",
+    "Wissenschaftliche Aussagen bleiben überprüfbar und können präzisiert werden. Das ist eine Stärke, keine Einladung zu beliebigen Behauptungen.",
+    "Überlege eine verständliche Antwort auf den Satz: Niemand war dabei. Welche Spuren und Vergleiche kannst du dafür heranziehen?",
+    "Kehre zur Einstiegsfrage zurück und nutze zwei Fachbegriffe. Ergänze ein eigenes Beispiel oder eine offene Frage.",
+    "Im Lückentext helfen Fossilien und Spuren, Homologie und Analogie, DNA und Verwandtschaft sowie Theorie und Evolution.",
+    "Entscheidend ist nicht ein einzelner spektakulärer Hinweis, sondern wie verschiedene überprüfbare Befunde zusammen eine Erklärung stützen."
+  ]
+}

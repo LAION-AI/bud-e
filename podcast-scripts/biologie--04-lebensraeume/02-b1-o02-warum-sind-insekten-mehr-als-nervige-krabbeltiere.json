@@ -1,0 +1,52 @@
+{
+  "pathFile": "02-b1-o-02.json",
+  "title": "Warum sind Insekten mehr als nervige Krabbeltiere?",
+  "thinkingAfter": [
+    6,
+    13,
+    19
+  ],
+  "coverage": {
+    "screens": [
+      "Was würde ohne Insekten fehlen?",
+      "Woran erkennst du ein Insekt?",
+      "Warum sieht eine Raupe anders aus als ein Schmetterling?",
+      "Hilft jedes Insektenhotel gleich gut?",
+      "Was kannst du jetzt erklären?"
+    ],
+    "cloze": [
+      "Insekten",
+      "Nahrung",
+      "Brust",
+      "Beine",
+      "Larve",
+      "Puppe",
+      "Bedürfnissen",
+      "Lebenszyklus"
+    ],
+    "compare": "Spinne und Käfer anhand von Beinen und Körperbau vergleichen.",
+    "reflect": "Eine Schulhofmaßnahme mit Nahrung, Entwicklung oder Lebensraum begründen und die Grenze einer einzelnen Nisthilfe benennen."
+  },
+  "turns": [
+    "Wenn wir bei Insekten nur an Mücken denken, übersehen wir viel. Welche verschiedenen Aufgaben können Insekten in ihrer Umgebung haben?",
+    "Manche bestäuben Blüten. Andere fressen Blätter, dienen als Nahrung oder helfen beim Abbau organischer Stoffe.",
+    "Nicht jede Art übernimmt jede Aufgabe. Zu einem Lebensmittel könntest du überlegen, ob bestäubende Insekten an seiner Entstehung beteiligt sein können.",
+    "Zum typischen Insektenbau gehören Kopf, Brust und Hinterleib. An der Brust sitzen sechs Beine.",
+    "Eine Spinne hat dagegen acht Beine und einen anders gegliederten Körper. Deshalb passt sie nicht zum beschriebenen Insektenbauplan.",
+    "Die Zahl sichtbarer Flügel allein ist kein sicheres Merkmal: Nicht jedes Insekt besitzt sichtbare Flügel.",
+    "Vergleiche einen Käfer und eine Spinne anhand ihrer Merkmale. Welche Angaben helfen dir mehr als bloß ein schneller Blick?",
+    "Warum sieht eine Raupe so anders aus als ein Schmetterling? Beide gehören zu verschiedenen Stadien einer Entwicklung.",
+    "Bei vollständiger Verwandlung folgen auf Ei und Larve eine Puppe und schließlich das erwachsene Tier.",
+    "Andere Insekten entwickeln sich ohne Puppenstadium über Jugendstadien. Metamorphose bezeichnet Entwicklung und Umgestaltung.",
+    "Larven und erwachsene Tiere können unterschiedliche Nahrung und Lebensräume nutzen. Ein Schutzangebot muss daher zum jeweiligen Lebenszyklus passen.",
+    "Was müsste außer einer Nisthilfe vorhanden sein, damit eine bestimmte Insektenart profitieren kann?",
+    "Nahrung, Nistplätze und geeignete Bedingungen müssen zusammenkommen. Eine einzelne künstliche Nisthilfe ersetzt keine vielfältige Umgebung.",
+    "Ein hübsches Insektenhotel allein bedeutet nicht, dass damit alle Arten gerettet sind. Die Bedürfnisse der Arten unterscheiden sich.",
+    "Begründe eine Maßnahme mit dem Lebensraum oder den Entwicklungsbedingungen der betreffenden Art. Eine Maßnahme kann für eine Art passen und für eine andere nicht.",
+    "Für die Aufgabe genügt eine Planung auf Papier. Tiere und Pflanzen werden dabei nicht beschädigt oder wahllos eingesammelt.",
+    "Für den Lückentext helfen Insekten, Nahrung, Brust, Beine, Larve, Puppe, Bedürfnisse und Lebenszyklus.",
+    "Entwirf eine konkrete Schulhofmaßnahme. Begründe sie mit Nahrung, Entwicklungsbedingungen oder Lebensraum und nenne eine Grenze.",
+    "Warum ist ein einzelnes Insektenhotel keine vollständige Lösung? Denke noch einmal an Nahrung und verschiedene Stadien.",
+    "Beantworte die Einstiegsfrage mit zwei Fachbegriffen. Welche eigene Frage zu einem Insekt oder seiner Umgebung bleibt noch offen?"
+  ]
+}

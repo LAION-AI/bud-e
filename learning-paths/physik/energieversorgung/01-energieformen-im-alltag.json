@@ -11,6 +11,13 @@
   "icon": "🔋",
   "accent": "emerald",
   "minutes": 12,
+  "podcast": {
+    "src": "/learning-audio/lernweg-018-energieformen-im-alltag-de-q5ece2712c7.mp3",
+    "language": "de",
+    "filename": "energieformen-im-alltag.mp3",
+    "transcript": "/learning-audio/lernweg-018-energieformen-im-alltag-de-q5ece2712c7.txt",
+    "durationSeconds": 353.256
+  },
   "screens": [
     {
       "key": "quelle-form",

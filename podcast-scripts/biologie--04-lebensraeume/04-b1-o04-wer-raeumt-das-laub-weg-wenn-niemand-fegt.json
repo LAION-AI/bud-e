@@ -1,0 +1,35 @@
+{
+  "pathFile": "04-b1-o-04.json",
+  "title": "Wer räumt das Laub weg, wenn niemand fegt?",
+  "coverage": {
+    "screens": ["Wo bleibt das Laub?", "Wer stellt organische Stoffe bereit?", "Was kann wirklich kreisen?", "Warum ist Energie kein geschlossener Kreis?", "Was kannst du jetzt erklären?"],
+    "cloze": ["Destruenten", "Pilze", "Produzenten", "Konsumenten", "Stoffkreislauf", "Kohlenstoff", "Wärme", "Trophiestufen"],
+    "compare": "Den Weg von Kohlenstoff und den Weg von Energie vergleichen.",
+    "reflect": "Die Behauptung prüfen, ein geschlossenes Terrarium brauche keinerlei Energiezufuhr."
+  },
+  "thinkingAfter": [6, 13, 20],
+  "turns": [
+    "Im Herbst fällt Laub auf den Boden. Warum türmt es sich dort nicht Jahr für Jahr endlos auf?",
+    "Viele Pilze und Bakterien bauen abgestorbenes Material ab. Solche Lebewesen heißen Destruenten, also Zersetzer.",
+    "Auch kleine Tiere zerkleinern und verändern das Material. Die Stoffe des Laubs verschwinden dadurch nicht einfach aus der Welt.",
+    "Sie gelangen in andere Formen und können teilweise wieder aufgenommen werden. Materie verschwindet nicht bloß deshalb, weil ein Blatt unkenntlich wird.",
+    "Wer stellt eigentlich organische Stoffe bereit, bevor sie als Nahrung oder abgestorbenes Material weitergegeben werden?",
+    "Produzenten wie grüne Pflanzen bauen mithilfe von Lichtenergie organische Stoffe auf. Konsumenten nutzen dagegen organische Nahrung.",
+    "Eine Nahrungskette zeigt einen einzelnen Weg solcher Beziehungen. Ein Nahrungsnetz verbindet mehrere Wege miteinander.",
+    "Diese Rollen sind keine Rangliste wertvoller und wertloser Lebewesen. Ordne einmal Pflanze, pflanzenfressendes Tier und abbauenden Pilz zu.",
+    "Nun schauen wir auf Kohlenstoff. Was kann aus einem Kohlenstoffatom werden, das zunächst Teil eines abgefallenen Blatts ist?",
+    "Beim Abbau gelangen Elemente wie Kohlenstoff in andere Verbindungen. Pflanzen können daraus später erneut Stoffe aufbauen.",
+    "Ein solcher Stoffkreislauf ist ein Modell. Nicht jedes Teilchen bleibt im selben kleinen Ökosystem; es gibt auch Zu- und Abflüsse.",
+    "Versuche, einen möglichen Weg vom Blatt zurück in eine neue Pflanze zu beschreiben. Wo könnte der Kohlenstoff unterwegs sein?",
+    "Und was ist mit der Energie: Kreist sie auf genau dieselbe Weise wie die beteiligten Stoffe?",
+    "Nein. Energie wird bei jedem Schritt umgewandelt. Ein Teil wird als Wärme für weitere Vorgänge weniger nutzbar.",
+    "Deshalb braucht das System weiterhin Energiezufuhr, etwa Licht für grüne Pflanzen. Stoffe wiederzuverwenden ersetzt diese Zufuhr nicht.",
+    "Trophiestufen sind Ernährungsstufen. Eine Energiepyramide zeigt, dass zwischen solchen Stufen weniger Energie für weitere Übertragungen verfügbar ist.",
+    "Sie behauptet aber keine für jedes Ökosystem exakt gleiche Prozentzahl. Das wirkliche Nahrungsnetz kann außerdem verzweigt sein.",
+    "Vergleiche den Weg von Kohlenstoff mit dem der Energie. Was kann erneut als Stoff eingebaut werden, und was braucht neue Zufuhr?",
+    "Für den Lückentext helfen Destruenten, Pilze, Produzenten, Konsumenten, Stoffkreislauf, Kohlenstoff, Wärme und Trophiestufen.",
+    "Ein Anbieter behauptet: Ein geschlossenes Terrarium braucht weder Licht noch irgendeine andere Energiezufuhr. Welche wichtige Frage würdest du stellen?",
+    "Prüfe die Behauptung mit dem Unterschied zwischen wiederverwendeten Stoffen und Energiefluss. Ein geschlossener Stoffkreislauf macht Energiezufuhr nicht überflüssig.",
+    "Kehren wir zum Laub zurück. Beantworte die Einstiegsfrage mit zwei Fachbegriffen und ergänze ein Beispiel oder eine offene Frage."
+  ]
+}

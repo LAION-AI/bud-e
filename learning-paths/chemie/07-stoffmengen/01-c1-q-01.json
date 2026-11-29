@@ -1,0 +1,286 @@
+{
+  "key": "c1-q01-wie-zaehlst-du-teilchen-die-viel-zu-klein-zum-zaehlen-sind",
+  "title": {
+    "de": "Wie zählst du Teilchen, die viel zu klein zum Zählen sind?",
+    "en": "How can you count particles too small to count?"
+  },
+  "summary": {
+    "de": "Du kannst ein Dutzend Eier zählen, aber nicht jedes Teilchen in einem Glas Wasser. Welche Zähleinheit verbindet winzige Teilchen mit Portionen im Labor?",
+    "en": "You can count a dozen eggs but not every particle in a glass of water. What counting unit connects particles with laboratory portions?"
+  },
+  "icon": "⚖️",
+  "accent": "indigo",
+  "minutes": 20,
+  "screens": [
+    {
+      "key": "entdecken-1",
+      "title": {
+        "de": "Was zählt ein Mol?",
+        "en": "What does a mole count?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Du kannst ein Dutzend Eier zählen, aber nicht jedes Teilchen in einem Glas Wasser. Welche Zähleinheit verbindet winzige Teilchen mit Portionen im Labor? Stoffmenge ist eine Größe mit der Einheit Mol. Sie beschreibt eine Teilchenanzahl, nicht eine feste Masse. Benenne die Teilchenart: Atome, Moleküle oder Ionen. Ein Dutzend Eier und ein Dutzend Äpfel haben dieselbe Anzahl, aber nicht automatisch dieselbe Masse.",
+            "en": "You can count a dozen eggs but not every particle in a glass of water. What counting unit connects particles with laboratory portions? Amount of substance is measured in moles and relates to particle number, not a fixed mass. Specify atoms, molecules or ions. Equal counts need not mean equal masses."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Warum wiegen ein Dutzend Eier und ein Dutzend Äpfel nicht automatisch gleich viel? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "Why do a dozen eggs and a dozen apples not necessarily weigh the same? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-2",
+      "title": {
+        "de": "Welche Zahl verbindet Anzahl und Stoffmenge?",
+        "en": "Which number connects count and amount?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Die Avogadro-Konstante verbindet Teilchenzahl N und Stoffmenge n. Ein Mol umfasst genau 6,02214076 · 10²³ der benannten Teilchen. Die gewaltige Zahl erklärt, warum alltägliche Portionen so viele Teilchen enthalten. Die Einheit und benannte Teilchenart gehören zur Aussage.",
+            "en": "The Avogadro constant connects particle number N with amount n. One mole contains exactly 6.02214076 × 10²³ specified entities. Always state the entity and unit."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Was muss neben „ein Mol“ genannt werden, damit klar ist, was gezählt wird? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "What must be specified with “one mole” to make clear what is counted? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-3",
+      "title": {
+        "de": "Ist ein Mol Wasser dasselbe wie ein Mol Wasserstoff?",
+        "en": "Is a mole of water the same as a mole of hydrogen?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Ein Mol Wasser und ein Mol Wasserstoff können dieselbe Stoffmenge, aber verschiedene Masse besitzen. Verwechsle außerdem ein Mol Moleküle nicht mit einem Mol sämtlicher darin enthaltener Atome. Eine Formel zeigt, wie viele Atome zu einem Molekül gehören. Diese Information brauchst du für Mengenvergleiche.",
+            "en": "A mole of water and a mole of hydrogen have equal amounts but different masses. A mole of molecules differs from a mole of their constituent atoms. Formulas specify composition."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Warum sind ein Mol Wassermoleküle nicht ein Mol aller enthaltenen Atome? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "Why is one mole of water molecules not one mole of all their constituent atoms? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-4",
+      "title": {
+        "de": "Warum hilft diese Einheit?",
+        "en": "Why is this unit useful?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Reaktionsgleichungen beschreiben Verhältnisse von Teilchen und damit Stoffmengen. Im Labor lassen sich Portionen dagegen wiegen oder über Volumen beschreiben. Der Molbegriff verbindet beide Ebenen. Er ist keine neue Stoffart und kein winziges Materialstück, sondern eine Mengengröße.",
+            "en": "Reaction equations describe ratios of particles and amounts. Laboratory portions are weighed or measured by volume. The mole connects these levels; it is a quantity, not a substance."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Wie verbindet der Molbegriff Teilchenverhältnisse mit abwiegbaren Portionen? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "How does the mole connect particle ratios with weighable portions? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "zusammenhaenge",
+      "title": {
+        "de": "Was kannst du jetzt erklären?",
+        "en": "What can you explain now?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Zurück zur Einstiegsfrage: „Wie zählst du Teilchen, die viel zu klein zum Zählen sind?“ Die Merktabelle verbindet die vier Erklärungen. Wähle zwei davon und zeige, wie sie dir beim Beantworten helfen.",
+            "en": "Return to the opening question: “How can you count particles too small to count?” The memory table connects four explanations. Choose two and show how they help you answer it."
+          }
+        },
+        {
+          "kind": "table",
+          "caption": {
+            "de": "Vier Zusammenhänge zum Merken",
+            "en": "Four connections to remember"
+          },
+          "head": [
+            {
+              "de": "Deine Frage",
+              "en": "Your question"
+            },
+            {
+              "de": "Die wichtige Idee",
+              "en": "The important idea"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "de": "Was zählt ein Mol?",
+                "en": "What does a mole count?"
+              },
+              {
+                "de": "Stoffmenge ist eine Größe mit der Einheit Mol.",
+                "en": "Amount of substance is measured in moles and relates to particle number, not a fixed mass."
+              }
+            ],
+            [
+              {
+                "de": "Welche Zahl verbindet Anzahl und Stoffmenge?",
+                "en": "Which number connects count and amount?"
+              },
+              {
+                "de": "Die Avogadro-Konstante verbindet Teilchenzahl N und Stoffmenge n.",
+                "en": "The Avogadro constant connects particle number N with amount n."
+              }
+            ],
+            [
+              {
+                "de": "Ist ein Mol Wasser dasselbe wie ein Mol Wasserstoff?",
+                "en": "Is a mole of water the same as a mole of hydrogen?"
+              },
+              {
+                "de": "Ein Mol Wasser und ein Mol Wasserstoff können dieselbe Stoffmenge, aber verschiedene Masse besitzen.",
+                "en": "A mole of water and a mole of hydrogen have equal amounts but different masses."
+              }
+            ],
+            [
+              {
+                "de": "Warum hilft diese Einheit?",
+                "en": "Why is this unit useful?"
+              },
+              {
+                "de": "Reaktionsgleichungen beschreiben Verhältnisse von Teilchen und damit Stoffmengen.",
+                "en": "Reaction equations describe ratios of particles and amounts."
+              }
+            ]
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "🧩",
+          "title": {
+            "de": "Dein nächster Schritt",
+            "en": "Your next step"
+          },
+          "text": {
+            "de": "Beantworte die Einstiegsfrage mit zwei passenden Fachbegriffen. Ergänze ein eigenes Beispiel oder eine Frage, die noch offen ist. Danach kommen die drei Abschlussaufgaben.",
+            "en": "Answer the opening question using two relevant terms. Add your own example or an unresolved question. The three final activities follow next."
+          }
+        },
+        {
+          "kind": "sources",
+          "items": [
+            {
+              "label": {
+                "de": "Hamburg: Chemie, Gymnasium",
+                "en": "Hamburg: chemistry curriculum"
+              },
+              "url": "https://dokumente.hamburg.de/resource/blob/798504/525ea40e785e1788a07082bfd216a72d/chemie-data.pdf#page=26"
+            },
+            {
+              "label": {
+                "de": "Hamburg: Chemie, Stadtteilschule",
+                "en": "Hamburg: comprehensive school chemistry"
+              },
+              "url": "https://dokumente.hamburg.de/resource/blob/798370/d2ebe12ab087b60136959e18fc89074a/chemie-data.pdf#page=29"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "kind": "cloze",
+      "title": {
+        "de": "1. Lückentext",
+        "en": "1. Fill in the blanks"
+      },
+      "intro": {
+        "de": "Ergänze die acht Lücken mit passenden Begriffen aus den Erklärungen. Du darfst zurückblättern.",
+        "en": "Complete the eight gaps using terms from the explanations. You may look back."
+      },
+      "text": {
+        "de": "Zur Erinnerung: ___ ist eine Größe mit der Einheit ___. Benenne die Teilchenart: Atome, ___ oder Ionen. Die ___ verbindet ___ N und Stoffmenge n. Ein Mol ___ und ein Mol Wasserstoff können dieselbe Stoffmenge, aber verschiedene Masse besitzen. ___ beschreiben Verhältnisse von Teilchen und damit Stoffmengen. Im Labor lassen sich Portionen dagegen wiegen oder über ___ beschreiben.",
+        "en": "Remember: ___ is measured in ___ and relates to ___, not a fixed mass. Specify atoms, ___ or ions. The ___ connects particle number N with amount n. A mole of ___ and a mole of hydrogen have equal amounts but different masses. ___ describe ratios of particles and amounts. Laboratory portions are weighed or measured by ___."
+      }
+    },
+    {
+      "kind": "compare",
+      "title": {
+        "de": "2. Erklären und vergleichen",
+        "en": "2. Explain and compare"
+      },
+      "intro": {
+        "de": "Erkläre den Zusammenhang in drei bis fünf Sätzen. Nutze passende Begriffe und begründe deine Antwort.",
+        "en": "Explain the connection in three to five sentences. Use relevant terms and justify your answer."
+      },
+      "text": {
+        "de": "Vergleiche ein Mol Wassermoleküle mit einem Mol CO₂-Moleküle: Was ist an der Anzahl gleich, und warum muss die Masse nicht gleich sein?",
+        "en": "Compare one mole of water molecules with one mole of CO₂ molecules: what is equal about their numbers, and why need their masses not be equal?"
+      }
+    },
+    {
+      "kind": "reflect",
+      "title": {
+        "de": "3. Deine Idee für den Alltag",
+        "en": "3. Your idea for everyday life"
+      },
+      "intro": {
+        "de": "Entwickle eine eigene Idee und begründe sie. Mehrere Antworten sind möglich; entscheidend ist deine nachvollziehbare Erklärung.",
+        "en": "Develop and justify your own idea. Several answers are possible; what matters is your reasoning."
+      },
+      "text": {
+        "de": "Formuliere einen verständlichen Mol-Merksatz mit begrenzter Analogie.",
+        "en": "Develop an accurate mole analogy and state one of its limitations."
+      }
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "pathFile": "03-b1-z-03.json",
+  "title": "Warum kann eine Pflanzenzelle mehr als eine Hautzelle?",
+  "thinkingAfter": [
+    7,
+    14,
+    20
+  ],
+  "coverage": {
+    "screens": [
+      "Was haben unterschiedliche Zellen gemeinsam?",
+      "Warum kann ein Blatt Licht nutzen?",
+      "Was unterscheidet deine Zellen davon?",
+      "Ist ein Bakterium einfach eine kleine Tierzelle?",
+      "Was kannst du jetzt erklären?"
+    ],
+    "cloze": [
+      "Zellmembran",
+      "Zellplasma",
+      "Bakterien",
+      "Chloroplasten",
+      "Vakuole",
+      "Tierzelle",
+      "Mitochondrien",
+      "Ribosomen"
+    ],
+    "compare": "Modellzelle X anhand mehrerer Merkmale als typische grüne Pflanzenzelle einordnen und gegen Tierzelle sowie Bakterium abgrenzen.",
+    "reflect": "Drei Merkhilfen zu Zellmerkmalen entwickeln und jeweils eine Grenze nennen."
+  },
+  "turns": [
+    "Ein Blatt kann Licht nutzen, deine Haut erfüllt andere Aufgaben. Bedeutet das, dass eine Pflanzenzelle einfach überall besser ist?",
+    "Nein. Verschiedene Zellen sind unterschiedlich ausgestattet und erfüllen verschiedene Aufgaben. Vergleichen wir zuerst ihre gemeinsamen Grundlagen.",
+    "Eine Zellmembran grenzt die Zelle ab und regelt den Austausch. Im Zellplasma laufen viele Vorgänge ab.",
+    "Erbinformation hilft bei der Herstellung von Zellbestandteilen. Solche Grundlagen findest du bei Pflanzen, Tieren und Bakterien, wenn auch unterschiedlich organisiert.",
+    "Typische grüne Pflanzenzellen besitzen Chloroplasten. Dort findet Fotosynthese statt: Lichtenergie hilft beim Aufbau energiereicher Stoffe.",
+    "Außerhalb der Membran liegt eine feste Zellwand. Eine große Vakuole enthält Zellsaft und unterstützt den Innendruck.",
+    "Nicht jede Pflanzenzelle enthält Chloroplasten. Eine unterirdische Wurzelzelle muss zum Beispiel nicht grün sein.",
+    "Eine typische Tierzelle hat keine Zellwand und keine Chloroplasten. Ihr Zellkern enthält den größten Teil ihrer Erbinformation.",
+    "Mitochondrien sind an der Umwandlung von Energie beteiligt. Sie kommen auch in Pflanzenzellen vor, denn Pflanzen betreiben ebenfalls Zellatmung.",
+    "Ein Tierzellbild ist ein Modell und zeigt nicht die universelle Form aller tierischen Zellen. Was würdest du beim Vergleich zusätzlich beachten?",
+    "Bakterien sind nicht einfach kleine Tierzellen. Sie besitzen keinen von einer Membran umgebenen Zellkern.",
+    "Ihre DNA, das Molekül mit der Erbinformation, liegt im Zellplasma. Viele Bakterien besitzen eine Zellwand, die anders aufgebaut ist als die von Pflanzen.",
+    "Ribosomen sind kleine Werkstätten, die Proteine herstellen. Ihre Anwesenheit allein reicht nicht aus, um einen Zelltyp eindeutig zu bestimmen.",
+    "Betrachte Modellzelle X: Sie besitzt Zellmembran, Zellwand, große Vakuole, Zellkern und Chloroplasten.",
+    "Welche Zuordnung passt anhand mehrerer Merkmale? Begründe auch, was gegen eine typische Tierzelle und gegen ein Bakterium spricht.",
+    "Größe oder Farbe allein wären für eine sichere Zuordnung zu wenig. Warum ist die Kombination mehrerer Merkmale aussagekräftiger?",
+    "Eine grüne Pflanzenzelle kann Fotosynthese betreiben; eine Hautzelle erfüllt andere Aufgaben. Unterschiedliche Ausstattung bedeutet nicht pauschal mehr Wert.",
+    "Für den Lückentext helfen Zellmembran, Zellplasma, Bakterien, Chloroplasten, Vakuole, Tierzelle, Mitochondrien und Ribosomen.",
+    "Entwickle drei Merkhilfen zu den Zelltypen oder ihren Bestandteilen. Nenne zu jeder Merkhilfe auch eine Grenze.",
+    "Du könntest zum Beispiel überlegen, warum nicht jede Pflanzenzelle grün ist. Welche weitere Aussage müsste deine Merkhilfe einschränken?",
+    "Beantworte die Einstiegsfrage mit zwei Fachbegriffen und einem eigenen Beispiel. Welche Frage zur Vielfalt der Zellen bleibt für dich offen?"
+  ]
+}

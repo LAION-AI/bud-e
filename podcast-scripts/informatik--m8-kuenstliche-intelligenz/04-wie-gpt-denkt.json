@@ -1,0 +1,60 @@
+{
+  "pathFile": "04-wie-gpt-denkt.json",
+  "title": "Wie GPT denkt",
+  "thinkingAfter": [
+    8,
+    18
+  ],
+  "coverage": {
+    "screens": [
+      "Die Autovervollständigung denkt",
+      "Wer schaut wen an",
+      "Lesen, lesen, lesen",
+      "Vom Nachplappern zum Befolgen",
+      "Wer prüft den Geschmack"
+    ],
+    "cloze": [
+      "Next-Token",
+      "Token",
+      "Transformer",
+      "wichtig",
+      "Attention",
+      "Pretraining",
+      "vorhersagen",
+      "Modell",
+      "Finetuning",
+      "antwortet",
+      "Zwischenschritte",
+      "Beispielen",
+      "Reinforcement",
+      "gezielter",
+      "Mathematik",
+      "überprüfen",
+      "Bewertungen"
+    ],
+    "compare": "Ein Taschenrechner und ein GPT beantworten beide 247 mal 38. Vergleiche, wie beide zur Antwort kommen – und erkläre, wem du bei einer Mathe-Hausaufgabe mehr vertraust und warum.",
+    "reflect": "Welche Aufgabe würdest du niemals einer KI geben – kein Gedicht, keine Entscheidung, nichts? Und warum gerade diese nicht?"
+  },
+  "turns": [
+    "Dein Handy schlägt ein nächstes Wort vor. Ein großes Sprachmodell kann ganze Erklärungen und Programme erzeugen. Was hat die ähnliche Grundidee der Fortsetzung damit zu tun, und wo endet der Vergleich?",
+    "GPT bezeichnet eine Familie von Sprachmodellen auf Transformer-Grundlage. Das Wort denkt im Titel ist eine Anschauung, keine Aussage darüber, dass ein Computer ein menschliches inneres Erleben hat.",
+    "Ein solcher Generator arbeitet mit Tokens, also Textstücken. Ein Token kann ein Wort, ein Wortteil oder ein Zeichen sein. Wiederholt wird eine nächste passende Fortsetzung berechnet.",
+    "Dabei zählt der vorhandene Kontext: etwa deine Frage und vorheriger Text. Eine passende Fortsetzung hängt davon ab, welche Informationen darin verarbeitet werden und wie das Modell trainiert wurde.",
+    "Attention bedeutet Aufmerksamkeit im Rechenmodell. Verschiedene Teile des erlaubten Kontexts werden unterschiedlich gewichtet. So können Beziehungen zwischen weiter auseinanderstehenden Textstücken genutzt werden.",
+    "Ein erzeugendes Modell darf beim Training der üblichen nächsten Fortsetzung nicht einfach das noch unbekannte zukünftige Lösungsstück abschauen. Der Vergleich alle Wörter schauen alles an ist deshalb zu ungenau.",
+    "Mehrere Schichten verarbeiten solche Beziehungen und weitere Rechenschritte. Das ist keine kleine Bibliothek fertiger Antworten, aber auch kein magischer Wahrheitsdetektor. Das Modell erzeugt Text aus gelernten Parametern und aktuellem Kontext.",
+    "Ein Taschenrechner und ein Sprachmodell erhalten dieselbe Multiplikationsaufgabe. Würdest du beiden aus demselben Grund vertrauen? Überlege, wie der Lösungsweg jeweils zustande kommt und wie du ihn prüfen kannst.",
+    "Der Taschenrechner führt eine dafür festgelegte Rechenoperation aus. Das reine Sprachmodell erzeugt eine Fortsetzung, die den richtigen Rechenweg treffen kann, aber nicht muss. Für verlässliche Rechnungen helfen passende Rechenwerkzeuge.",
+    "Pretraining heißt die umfangreiche erste Trainingsphase. Bei vielen Beispielen wird etwa die nächste Fortsetzung gelernt. Dadurch entstehen nutzbare Sprachmuster und Zusammenhänge, jedoch keine Garantie für jeden seltenen Fakt.",
+    "Der oft gebrauchte Ausdruck inneres Weltmodell beschreibt eine mögliche Sicht auf gelernte Strukturen. Wie gut solche Strukturen tragen, muss an Aufgaben geprüft werden, nicht aus einer einzelnen beeindruckenden Antwort abgeleitet werden.",
+    "Nachtraining kann das Befolgen von Anweisungen verbessern. Menschen und andere Verfahren bewerten oder liefern Beispiele für hilfreiche Antworten. Das englische Wort dafür ist unter anderem Finetuning.",
+    "Auch Lernen aus Rückmeldungen und Belohnungssignalen kann eingesetzt werden. Dabei ist die Frage wichtig, wofür belohnt wird. Gut klingende Antworten und fachlich richtige Antworten sind nicht immer dieselben.",
+    "Manche Modelle erzeugen zusätzliche Zwischenschritte. Das kann Aufgaben erleichtern, ersetzt aber keine Prüfung. Ein überzeugend formulierter Rechenweg kann ebenfalls einen Denkfehler enthalten.",
+    "Bei Code und Mathematik lassen sich bestimmte Ergebnisse direkt testen. Ein Programm läuft oder liefert für Prüffälle falsche Werte. Trotzdem beweisen einige bestandene Tests nicht jede denkbare Eigenschaft.",
+    "Bei Gedichten, Stil und persönlichen Abwägungen ist ein einziges eindeutiges richtiges Ergebnis oft gar nicht vorgesehen. Dort musst du erklären, nach welchen Kriterien du Qualität beurteilst.",
+    "Für die Vergleichsaufgabe kontrollierst du das Produkt mit einem Rechenwerkzeug. Unterscheide, ob das Sprachmodell selbst gerechnet oder tatsächlich ein Werkzeug benutzt hat. Eine Behauptung über Werkzeugnutzung ist noch kein Beleg.",
+    "Welche Aufgabe möchtest du nicht vollständig an eine KI abgeben? Vielleicht eine persönliche Entscheidung. Begründe, welche Informationen, Verantwortung oder menschliche Beziehung für dich dabei fehlen würden.",
+    "Du darfst KI als Hilfe nutzen und trotzdem selbst urteilen. Fragen nach Belegen, Tests und Grenzen machen aus einem beeindruckenden Text ein besser einschätzbares Werkzeug.",
+    "Das Wichtigste ist die Trennung von Erzeugung und Überprüfung. Ein Modell kann sehr nützliche Fortsetzungen liefern. Ob eine bestimmte Antwort stimmt oder passend ist, braucht je nach Aufgabe zusätzliche Nachweise."
+  ]
+}

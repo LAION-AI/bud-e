@@ -11,6 +11,13 @@
   "icon": "💬",
   "accent": "indigo",
   "minutes": 18,
+  "podcast": {
+    "src": "/learning-audio/lernweg-ba29dcbc-das-programm-fragt-zurueck-de-q960f763dbc.mp3",
+    "language": "de",
+    "filename": "das-programm-fragt-zurueck.mp3",
+    "transcript": "/learning-audio/lernweg-ba29dcbc-das-programm-fragt-zurueck-de-q960f763dbc.txt",
+    "durationSeconds": 229.104
+  },
   "screens": [
     {
       "key": "eine-frage-stellen",

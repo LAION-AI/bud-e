@@ -1,0 +1,286 @@
+{
+  "key": "b1-s03-warum-schuetzt-nicht-jedes-verhuetungsmittel-vor-allem",
+  "title": {
+    "de": "Warum schützt nicht jedes Verhütungsmittel vor allem?",
+    "en": "Why does not every contraceptive method protect against everything?"
+  },
+  "summary": {
+    "de": "Ein Schutzschild hilft nicht gegen jede Gefahr. Bei Verhütung lohnt deshalb die Frage: Schutz wovor? Unterscheide Schwangerschaftsverhütung und Schutz vor Infektionen.",
+    "en": "A shield does not protect against every danger. With contraception, ask: protection against what? Distinguish preventing pregnancy from reducing infection risks."
+  },
+  "icon": "💬",
+  "accent": "rose",
+  "minutes": 20,
+  "screens": [
+    {
+      "key": "entdecken-1",
+      "title": {
+        "de": "Welche zwei Schutzziele gibt es?",
+        "en": "What are the two protection goals?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Ein Schutzschild hilft nicht gegen jede Gefahr. Bei Verhütung lohnt deshalb die Frage: Schutz wovor? Unterscheide Schwangerschaftsverhütung und Schutz vor Infektionen. Schwangerschaftsverhütung und Schutz vor sexuell übertragbaren Infektionen sind unterschiedliche Ziele. Eine Methode kann das eine unterstützen, ohne das andere zu leisten. Diese Unterscheidung ist wichtiger als ein pauschales Wort wie sicher. Individuelle Fragen gehören in qualifizierte Beratung.",
+            "en": "A shield does not protect against every danger. With contraception, ask: protection against what? Distinguish preventing pregnancy from reducing infection risks. Contraception and protection from sexually transmitted infections are different goals. A method may address one but not the other. Individual questions require qualified advice."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Welche zwei Schutzziele darf eine Infokarte nicht einfach unter „sicher“ zusammenfassen? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "Which two protection goals should an information card not simply group under “safe”? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-2",
+      "title": {
+        "de": "Wie unterscheiden sich Wirkprinzipien?",
+        "en": "How do mechanisms differ?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Barrieren können bestimmte Kontakte erschweren. Andere Methoden beeinflussen beispielsweise hormonelle Vorgänge. Wirkprinzip, Anwendung und Grenzen unterscheiden sich. Eine Übersicht erklärt diese Unterschiede, ersetzt aber keine persönliche Beratung oder medizinische Prüfung. Verlässliche Information nennt auch Unsicherheit und mögliche Fehlerquellen.",
+            "en": "Barriers reduce certain contacts; other methods influence hormonal processes. Mechanisms, use and limits differ. An overview explains differences without replacing personal advice or medical assessment."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Ein Kondom wirkt als Barriere, die Pille hormonell. Warum darf man daraus nicht denselben Schutz vor Infektionen ableiten? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "A condom acts as a barrier; the pill acts through hormones. Why should we not assume the same protection against infections? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-3",
+      "title": {
+        "de": "Was bedeutet STI?",
+        "en": "What does STI mean?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "STI ist die Abkürzung für sexuell übertragbare Infektion. HIV und HPV sind unterschiedliche Viren mit unterschiedlichen Folgen und Schutzmöglichkeiten. Ansteckungswege sind biologische Sachverhalte, kein Anlass zur Beschämung. Beschwerden können fehlen; aus dem Aussehen lässt sich keine sichere Aussage ableiten.",
+            "en": "STI means sexually transmitted infection. HIV and HPV are different viruses with different consequences and protection options. Transmission is biology, not a reason for shame. Appearance cannot establish infection status."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Warum lässt sich eine sexuell übertragbare Infektion nicht zuverlässig am Aussehen erkennen? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "Why can a sexually transmitted infection not reliably be recognised from appearance? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-4",
+      "title": {
+        "de": "Was gehört zu verantwortlicher Information?",
+        "en": "What belongs in responsible information?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Verantwortung umfasst Kommunikation, geeigneten Schutz und Zugang zu Beratung. Beratungsstellen und Testangebote können helfen. Nutze öffentliche Informationen und fiktive Situationen; eigene Erfahrungen sind nicht erforderlich. Ein sachlicher Hinweis ist hilfreicher als Angst oder ein falsches Sicherheitsversprechen.",
+            "en": "Responsibility includes communication, appropriate protection and access to counselling and testing. Public information and fictional situations suffice. Accurate guidance is better than fear or false guarantees."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Eine Werbung verspricht „Schützt immer vor allem“. Welche wichtige Frage würdest du zuerst stellen? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "An advert promises “Always protects against everything”. What important question would you ask first? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "zusammenhaenge",
+      "title": {
+        "de": "Was kannst du jetzt erklären?",
+        "en": "What can you explain now?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Zurück zur Einstiegsfrage: „Warum schützt nicht jedes Verhütungsmittel vor allem?“ Die Merktabelle verbindet die vier Erklärungen. Wähle zwei davon und zeige, wie sie dir beim Beantworten helfen.",
+            "en": "Return to the opening question: “Why does not every contraceptive method protect against everything?” The memory table connects four explanations. Choose two and show how they help you answer it."
+          }
+        },
+        {
+          "kind": "table",
+          "caption": {
+            "de": "Vier Zusammenhänge zum Merken",
+            "en": "Four connections to remember"
+          },
+          "head": [
+            {
+              "de": "Deine Frage",
+              "en": "Your question"
+            },
+            {
+              "de": "Die wichtige Idee",
+              "en": "The important idea"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "de": "Welche zwei Schutzziele gibt es?",
+                "en": "What are the two protection goals?"
+              },
+              {
+                "de": "Schwangerschaftsverhütung und Schutz vor sexuell übertragbaren Infektionen sind unterschiedliche Ziele.",
+                "en": "Contraception and protection from sexually transmitted infections are different goals."
+              }
+            ],
+            [
+              {
+                "de": "Wie unterscheiden sich Wirkprinzipien?",
+                "en": "How do mechanisms differ?"
+              },
+              {
+                "de": "Barrieren können bestimmte Kontakte erschweren.",
+                "en": "Barriers reduce certain contacts; other methods influence hormonal processes."
+              }
+            ],
+            [
+              {
+                "de": "Was bedeutet STI?",
+                "en": "What does STI mean?"
+              },
+              {
+                "de": "STI ist die Abkürzung für sexuell übertragbare Infektion.",
+                "en": "STI means sexually transmitted infection."
+              }
+            ],
+            [
+              {
+                "de": "Was gehört zu verantwortlicher Information?",
+                "en": "What belongs in responsible information?"
+              },
+              {
+                "de": "Verantwortung umfasst Kommunikation, geeigneten Schutz und Zugang zu Beratung.",
+                "en": "Responsibility includes communication, appropriate protection and access to counselling and testing."
+              }
+            ]
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "🧩",
+          "title": {
+            "de": "Dein nächster Schritt",
+            "en": "Your next step"
+          },
+          "text": {
+            "de": "Beantworte die Einstiegsfrage mit zwei passenden Fachbegriffen. Ergänze ein eigenes Beispiel oder eine Frage, die noch offen ist. Danach kommen die drei Abschlussaufgaben.",
+            "en": "Answer the opening question using two relevant terms. Add your own example or an unresolved question. The three final activities follow next."
+          }
+        },
+        {
+          "kind": "sources",
+          "items": [
+            {
+              "label": {
+                "de": "Hamburg: Biologie, Gymnasium",
+                "en": "Hamburg: biology curriculum"
+              },
+              "url": "https://dokumente.hamburg.de/resource/blob/798502/841e2c216f485a6f79d3e6705a65294d/biologie-data.pdf#page=23"
+            },
+            {
+              "label": {
+                "de": "Hamburg: Biologie, Stadtteilschule",
+                "en": "Hamburg: comprehensive school biology"
+              },
+              "url": "https://dokumente.hamburg.de/resource/blob/798368/4a4ae47a31b14fb40d06d07b4ebfe405/biologie-data.pdf#page=26"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "kind": "cloze",
+      "title": {
+        "de": "1. Lückentext",
+        "en": "1. Fill in the blanks"
+      },
+      "intro": {
+        "de": "Ergänze die acht Lücken mit passenden Begriffen aus den Erklärungen. Du darfst zurückblättern.",
+        "en": "Complete the eight gaps using terms from the explanations. You may look back."
+      },
+      "text": {
+        "de": "Zur Erinnerung: ___ und Schutz vor sexuell übertragbaren ___ sind unterschiedliche Ziele. Individuelle Fragen gehören in qualifizierte ___. ___ können bestimmte Kontakte erschweren. ___, Anwendung und Grenzen unterscheiden sich. ___ ist die Abkürzung für sexuell übertragbare Infektion. ___ und HPV sind unterschiedliche Viren mit unterschiedlichen Folgen und Schutzmöglichkeiten. ___ umfasst Kommunikation, geeigneten Schutz und Zugang zu Beratung.",
+        "en": "Remember: ___ and protection from sexually transmitted ___ are different goals. ___ reduce certain contacts; other methods influence hormonal processes. ___, use and limits differ. ___ means sexually transmitted infection. ___ and HPV are different viruses with different consequences and protection options. ___ includes communication, appropriate protection and access to ___ and testing."
+      }
+    },
+    {
+      "kind": "compare",
+      "title": {
+        "de": "2. Erklären und vergleichen",
+        "en": "2. Explain and compare"
+      },
+      "intro": {
+        "de": "Erkläre den Zusammenhang in drei bis fünf Sätzen. Nutze passende Begriffe und begründe deine Antwort.",
+        "en": "Explain the connection in three to five sentences. Use relevant terms and justify your answer."
+      },
+      "text": {
+        "de": "Erkläre, warum dieselbe Maßnahme nicht alle Risiken gleich beeinflusst.",
+        "en": "Explain why the same measure does not affect all risks equally."
+      }
+    },
+    {
+      "kind": "reflect",
+      "title": {
+        "de": "3. Deine Idee für den Alltag",
+        "en": "3. Your idea for everyday life"
+      },
+      "intro": {
+        "de": "Entwickle eine eigene Idee und begründe sie. Mehrere Antworten sind möglich; entscheidend ist deine nachvollziehbare Erklärung.",
+        "en": "Develop and justify your own idea. Several answers are possible; what matters is your reasoning."
+      },
+      "text": {
+        "de": "Gestalte eine neutrale Informationskarte für eine fiktive Beratungsstelle.",
+        "en": "Design a neutral information card for a fictional counselling service."
+      }
+    }
+  ]
+}

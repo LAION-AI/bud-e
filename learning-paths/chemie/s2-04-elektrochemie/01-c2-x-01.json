@@ -1,0 +1,329 @@
+{
+  "key": "c2-x01-woher-kommt-die-spannung-einer-batterie",
+  "title": {
+    "de": "Woher kommt die Spannung einer Batterie?",
+    "en": "Where does a battery's voltage come from?"
+  },
+  "summary": {
+    "de": "Eine Batterie treibt deinen Stromkreis an. Warum braucht sie innen bewegliche Ionen und außen einen Weg für Elektronen?",
+    "en": "A battery drives your circuit. Why does it need mobile ions inside and an electron pathway outside?"
+  },
+  "icon": "🔋",
+  "accent": "teal",
+  "minutes": 25,
+  "screens": [
+    {
+      "key": "entdecken-1",
+      "title": {
+        "de": "Was wird bei Redox ausgeglichen?",
+        "en": "What must redox reactions balance?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Eine Batterie treibt deinen Stromkreis an. Warum braucht sie innen bewegliche Ionen und außen einen Weg für Elektronen? Oxidationszahlen sind formale Hilfen zur Bilanzierung. Oxidation gibt Elektronen ab, Reduktion nimmt sie auf. Teilgleichungen müssen Atome, Ladungen und Elektronenzahl zusammenpassen lassen. Eine Zahl am Elementsymbol ist nicht automatisch eine direkt gemessene echte Teilladung.",
+            "en": "A battery drives your circuit. Why does it need mobile ions inside and an electron pathway outside? Oxidation numbers are formal bookkeeping tools. Oxidation loses electrons; reduction gains them. Half-reactions must balance atoms, charge and electrons, not confuse formal numbers with measured partial charges."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Warum ist eine Oxidationszahl nicht automatisch eine echte gemessene Ladung? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "Why is an oxidation number not automatically a measured actual charge? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-2",
+      "title": {
+        "de": "Wie arbeiten Halbzellen zusammen?",
+        "en": "How do half-cells cooperate?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Eine galvanische Zelle verbindet passende Halbzellen. Elektronen fließen durch den äußeren Leiter; innen sichern Ionen einen Ladungsausgleich. Diaphragma oder Salzbrücke unterstützen diese Verbindung. Die Spannung beschreibt einen Energieunterschied pro Ladung, nicht die Menge vorhandener Elektronen.",
+            "en": "A galvanic cell joins half-cells. Electrons flow externally while ions balance charge internally. A separator or salt bridge supports this. Voltage concerns energy per charge, not electron quantity."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Was passiert, wenn zwischen den Halbzellen kein Ionenausgleich möglich ist? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "What happens if ions cannot balance charge between half-cells? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-3",
+      "title": {
+        "de": "Was bedeuten Anode und Kathode?",
+        "en": "What do anode and cathode mean?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "An der Anode findet Oxidation statt, an der Kathode Reduktion. Diese Definitionen gelten auch bei Elektrolyse. Vorzeichen können sich zwischen Betriebstypen ändern. Lerne daher nicht bloß links ist minus, sondern ordne Reaktionsart und tatsächlichen Aufbau zu.",
+            "en": "Oxidation occurs at the anode, reduction at the cathode, also during electrolysis. Signs can differ between cell types. Use reaction roles rather than left-right mnemonics."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Welche Reaktion definiert die Anode unabhängig vom Vorzeichen? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "Which reaction defines the anode regardless of its sign? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-4",
+      "title": {
+        "de": "Wie hilft die Spannungsreihe?",
+        "en": "How does the potential series help?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Standardpotenziale erlauben unter passenden Bedingungen eine Zellspannung zu berechnen. Bezugssystem und Stoffzustände gehören dazu. Unter anderen Bedingungen kann die Spannung abweichen. Eine Spannungsreihe sagt zudem nicht allein, wie schnell die tatsächliche Reaktion läuft oder wie groß die verfügbare Kapazität ist.",
+            "en": "Standard potentials support voltage calculations under specified conditions. Actual voltage can differ. The series alone establishes neither reaction speed nor available capacity."
+          }
+        },
+        {
+          "kind": "table",
+          "caption": {
+            "de": "Gerundete Standardwerte geeigneter Halbzellen",
+            "en": "Rounded standard potentials for suitable half-cells"
+          },
+          "head": [
+            {
+              "de": "Reduktion",
+              "en": "Reduction"
+            },
+            {
+              "de": "E°",
+              "en": "E°"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "de": "Zn²⁺ + 2 e⁻ → Zn",
+                "en": "Zn²⁺ + 2 e⁻ → Zn"
+              },
+              {
+                "de": "−0,76 V",
+                "en": "−0.76 V"
+              }
+            ],
+            [
+              {
+                "de": "Cu²⁺ + 2 e⁻ → Cu",
+                "en": "Cu²⁺ + 2 e⁻ → Cu"
+              },
+              {
+                "de": "+0,34 V",
+                "en": "+0.34 V"
+              }
+            ],
+            [
+              {
+                "de": "Modell-Zellspannung: 0,34 − (−0,76)",
+                "en": "Model cell voltage: 0.34 − (−0.76)"
+              },
+              {
+                "de": "1,10 V",
+                "en": "1.10 V"
+              }
+            ]
+          ],
+          "highlightFirst": true
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Warum verrät die Zellspannung allein weder Kapazität noch Reaktionsgeschwindigkeit? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "Why does cell voltage alone reveal neither capacity nor reaction rate? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "zusammenhaenge",
+      "title": {
+        "de": "Was kannst du jetzt erklären?",
+        "en": "What can you explain now?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Zurück zur Einstiegsfrage: „Woher kommt die Spannung einer Batterie?“ Die Merktabelle verbindet die vier Erklärungen. Wähle zwei davon und zeige, wie sie dir beim Beantworten helfen.",
+            "en": "Return to the opening question: “Where does a battery's voltage come from?” The memory table connects four explanations. Choose two and show how they help you answer it."
+          }
+        },
+        {
+          "kind": "table",
+          "caption": {
+            "de": "Vier Zusammenhänge zum Merken",
+            "en": "Four connections to remember"
+          },
+          "head": [
+            {
+              "de": "Deine Frage",
+              "en": "Your question"
+            },
+            {
+              "de": "Die wichtige Idee",
+              "en": "The important idea"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "de": "Was wird bei Redox ausgeglichen?",
+                "en": "What must redox reactions balance?"
+              },
+              {
+                "de": "Oxidationszahlen sind formale Hilfen zur Bilanzierung.",
+                "en": "Oxidation numbers are formal bookkeeping tools."
+              }
+            ],
+            [
+              {
+                "de": "Wie arbeiten Halbzellen zusammen?",
+                "en": "How do half-cells cooperate?"
+              },
+              {
+                "de": "Eine galvanische Zelle verbindet passende Halbzellen.",
+                "en": "A galvanic cell joins half-cells."
+              }
+            ],
+            [
+              {
+                "de": "Was bedeuten Anode und Kathode?",
+                "en": "What do anode and cathode mean?"
+              },
+              {
+                "de": "An der Anode findet Oxidation statt, an der Kathode Reduktion.",
+                "en": "Oxidation occurs at the anode, reduction at the cathode, also during electrolysis."
+              }
+            ],
+            [
+              {
+                "de": "Wie hilft die Spannungsreihe?",
+                "en": "How does the potential series help?"
+              },
+              {
+                "de": "Standardpotenziale erlauben unter passenden Bedingungen eine Zellspannung zu berechnen.",
+                "en": "Standard potentials support voltage calculations under specified conditions."
+              }
+            ]
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "🧩",
+          "title": {
+            "de": "Dein nächster Schritt",
+            "en": "Your next step"
+          },
+          "text": {
+            "de": "Beantworte die Einstiegsfrage mit zwei passenden Fachbegriffen. Ergänze ein eigenes Beispiel oder eine Frage, die noch offen ist. Danach kommen die drei Abschlussaufgaben.",
+            "en": "Answer the opening question using two relevant terms. Add your own example or an unresolved question. The three final activities follow next."
+          }
+        },
+        {
+          "kind": "sources",
+          "items": [
+            {
+              "label": {
+                "de": "Hamburg: Chemie, Studienstufe",
+                "en": "Hamburg: chemistry, upper secondary"
+              },
+              "url": "https://dokumente.hamburg.de/resource/blob/123042/e19828c45238e198fc9cfc2a73777685/chemie-gyo-2022-data.pdf#page=22"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "kind": "cloze",
+      "title": {
+        "de": "1. Lückentext",
+        "en": "1. Fill in the blanks"
+      },
+      "intro": {
+        "de": "Ergänze die acht Lücken mit passenden Begriffen aus den Erklärungen. Du darfst zurückblättern.",
+        "en": "Complete the eight gaps using terms from the explanations. You may look back."
+      },
+      "text": {
+        "de": "Zur Erinnerung: ___ sind formale Hilfen zur Bilanzierung. Oxidation gibt ___ ab, Reduktion nimmt sie auf. Eine galvanische Zelle verbindet passende ___. Diaphragma oder ___ unterstützen diese Verbindung. An der ___ findet Oxidation statt, an der ___ Reduktion. ___ erlauben unter passenden Bedingungen eine Zellspannung zu berechnen. Eine Spannungsreihe sagt zudem nicht allein, wie schnell die tatsächliche Reaktion läuft oder wie groß die verfügbare ___ ist.",
+        "en": "Remember: ___ are formal bookkeeping tools. Oxidation loses ___; reduction gains them. A galvanic cell joins ___. A separator or ___ supports this. Oxidation occurs at the ___, reduction at the ___, also during electrolysis. ___ support voltage calculations under specified conditions. The series alone establishes neither reaction speed nor available ___."
+      }
+    },
+    {
+      "kind": "compare",
+      "title": {
+        "de": "2. Erklären und vergleichen",
+        "en": "2. Explain and compare"
+      },
+      "intro": {
+        "de": "Erkläre den Zusammenhang in drei bis fünf Sätzen. Nutze passende Begriffe und begründe deine Antwort.",
+        "en": "Explain the connection in three to five sentences. Use relevant terms and justify your answer."
+      },
+      "text": {
+        "de": "Erkläre die Wirkung einer unterbrochenen Ionenverbindung.",
+        "en": "Explain what fails if the internal ionic connection is interrupted."
+      }
+    },
+    {
+      "kind": "reflect",
+      "title": {
+        "de": "3. Deine Idee für den Alltag",
+        "en": "3. Your idea for everyday life"
+      },
+      "intro": {
+        "de": "Entwickle eine eigene Idee und begründe sie. Mehrere Antworten sind möglich; entscheidend ist deine nachvollziehbare Erklärung.",
+        "en": "Develop and justify your own idea. Several answers are possible; what matters is your reasoning."
+      },
+      "text": {
+        "de": "Ein Plan beschriftet die Anode einer galvanischen Zelle mit „Reduktion“ und die Kathode mit „Oxidation“. Korrigiere beide Beschriftungen und ergänze Elektronenweg und inneren Ionenausgleich.",
+        "en": "A diagram labels a galvanic cell's anode “reduction” and cathode “oxidation”. Correct both and add the electron path and internal ionic charge balance."
+      }
+    }
+  ]
+}

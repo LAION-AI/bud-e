@@ -1,0 +1,13 @@
+{
+  "feature": "Lokale Stichwortsuche oberhalb der Stufenauswahl",
+  "publication": "Live auf bud-e.ai und school.bud-e.ai; ebenfalls im Klassenraum /schuhmann real getestet.",
+  "index": "Vollständiger geladener Lernpfad-Katalog; aktuell 313 Pfade aus 307 JSON-Dateien und eingebauten Inhalten. Aktualisiert sich nach dem normalen Laden des Katalogs, keine separate statische Liste.",
+  "fields": ["Titel", "Kurzbeschreibung", "Fach und Modul", "Lernseiten einschließlich Tabellen und Codebeispielen", "Abschlussaufgaben"],
+  "excluded": ["Download-URLs", "Strukturschlüssel", "Quellenlisten", "andere Sprachfassung"],
+  "ranking": {"algorithm":"feldgewichtetes BM25","k1":1.2,"b":0.75,"weights":{"title":6,"summary":3,"subjectModule":1.5,"contents":1},"extras":"Wortanfänge, einfache Wortendungen, Groß-/Kleinschreibung und deutsche Umlaut-Ersatzschreibung; passende Wortfolgen im Titel bekommen einen Bonus. Mehrere Stichwörter werden gemeinsam gewichtet, nicht als exakte Pflichtphrase behandelt."},
+  "scope": "Zunächst gewählte Stufe; Alle Stufen durchsuchen erweitert. Ein Klick auf einen Stufen-Tab grenzt wieder auf diese Stufe ein. Sucht stets fachübergreifend.",
+  "interaction": "Ergebnisse öffnen auf Seite 1. Zurück führt zur erhaltenen Suche. Leeren oder Escape zeigt die normale Übersicht. Suchfeld bleibt in Übersichten verfügbar, nicht über den Leseseiten.",
+  "privacy": "Suchbegriffe bleiben im Browser, werden nicht gespeichert und nicht an KI- oder Suchdienste übertragen. Kein neuer Server-Endpunkt, keine API-Kosten.",
+  "testing": ["tests/learningSearch_test.ts: Ranking, Inhalte, Sprache, Umlaute, Stufen, lange Eingaben, kompletter echter Katalog", "tests/learningSearchBrowser_test.py: beide Domains und /schuhmann, Desktop/Mobil, Tastatur, Rückweg, Filter, leere Treffer, keine Modellanfragen", "Bestehende Stufen- und Podcast-Regressionstests grün"],
+  "builds": {"buddy":"f95f61e53e6a588370de25a601d7858f0bfcdd18","school":"02a7c1781fce13d8a752c2f449a97ab1587e2bce"}
+}

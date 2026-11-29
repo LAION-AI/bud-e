@@ -1,0 +1,279 @@
+{
+  "key": "b2-g02-wie-koennen-zellen-denselben-text-unterschiedlich-lesen",
+  "title": {
+    "de": "Wie können Zellen denselben Text unterschiedlich lesen?",
+    "en": "How can cells read the same information differently?"
+  },
+  "summary": {
+    "de": "Derselbe Text, andere Lesestellen: Wie können Zellen Gene unterschiedlich nutzen, ohne die Buchstaben der DNA zu verändern?",
+    "en": "Same text, different passages: how can cells use genes differently without changing the DNA letters?"
+  },
+  "icon": "🧬",
+  "accent": "indigo",
+  "minutes": 25,
+  "screens": [
+    {
+      "key": "entdecken-1",
+      "title": {
+        "de": "Warum ist nicht jedes Gen gleich aktiv?",
+        "en": "Why is not every gene equally active?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Derselbe Text, andere Lesestellen: Wie können Zellen Gene unterschiedlich nutzen, ohne die Buchstaben der DNA zu verändern? Transkriptionsfaktoren beeinflussen, ob und wie stark bestimmte DNA-Abschnitte abgelesen werden. Die Genaktivität kann sich ändern, ohne die Basenfolge zu verändern. So können Zellen mit ähnlicher genetischer Information unterschiedliche Aufgaben erfüllen. Aktiv heißt nicht automatisch gut; der Zusammenhang entscheidet.",
+            "en": "Same text, different passages: how can cells use genes differently without changing the DNA letters? Transcription factors influence how strongly DNA regions are read. Gene activity can change without sequence changes, supporting different cell functions. Active does not automatically mean beneficial."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Was können Transkriptionsfaktoren verändern, ohne die Basenfolge umzuschreiben? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "What can transcription factors change without rewriting the base sequence? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-2",
+      "title": {
+        "de": "Was bedeutet epigenetische Veränderung?",
+        "en": "What is an epigenetic change?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "DNA-Methylierung kann Zugänglichkeit und Nutzung von Information beeinflussen. Das Epigenom beschreibt solche zusätzlichen Markierungen und Zustände. Es ist kein beliebiger Neuentwurf der DNA. Eine Markierung wirkt im Zellzusammenhang; einfache An-oder-Aus-Bilder haben deshalb Grenzen.",
+            "en": "DNA methylation can influence access and use. The epigenome includes additional marks and states, not a wholesale rewriting of DNA. Effects depend on cellular context."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Was unterscheidet eine Markierung an der DNA von einer Änderung ihrer Sequenz? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "How does a DNA mark differ from a sequence change? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-3",
+      "title": {
+        "de": "Welche weiteren Ebenen gibt es?",
+        "en": "What other levels exist?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Histonmodifikation verändert Eigenschaften der Proteine, um die DNA organisiert ist. RNA-Interferenz kann die Nutzung bestimmter RNA beeinflussen. Beide greifen an anderen Stellen als eine Änderung der DNA-Sequenz ein. Ein Vergleich sollte Ort, Ziel und mögliche Wirkung getrennt benennen.",
+            "en": "Histone modification affects DNA-associated proteins. RNA interference influences particular RNA use. These act at different levels from DNA sequence changes; compare their sites and targets."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Welche Ebene betrifft Histonmodifikation, welche RNA-Interferenz? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "Which level is affected by histone modification and which by RNA interference? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-4",
+      "title": {
+        "de": "Wird jede Erfahrung weitervererbt?",
+        "en": "Is every experience inherited?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Epigenetische Befunde erlauben keine pauschale Behauptung, jede Lebenserfahrung werde sicher an spätere Generationen übertragen. Zellteilung und Vererbung zwischen Generationen sind verschiedene Ebenen. Prüfe, was tatsächlich untersucht wurde. Ein interessantes Modell ist kein Ersatz für passende Belege.",
+            "en": "Epigenetic findings do not show that every experience is inherited across generations. Cell division and inheritance between generations differ. Check what was studied and what the evidence supports."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Warum beweist eine weitergegebene Zellmarkierung nicht, dass jede Lebenserfahrung an Kinder vererbt wird? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "Why does a mark passed between cells not prove every experience is inherited by children? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "zusammenhaenge",
+      "title": {
+        "de": "Was kannst du jetzt erklären?",
+        "en": "What can you explain now?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Zurück zur Einstiegsfrage: „Wie können Zellen denselben Text unterschiedlich lesen?“ Die Merktabelle verbindet die vier Erklärungen. Wähle zwei davon und zeige, wie sie dir beim Beantworten helfen.",
+            "en": "Return to the opening question: “How can cells read the same information differently?” The memory table connects four explanations. Choose two and show how they help you answer it."
+          }
+        },
+        {
+          "kind": "table",
+          "caption": {
+            "de": "Vier Zusammenhänge zum Merken",
+            "en": "Four connections to remember"
+          },
+          "head": [
+            {
+              "de": "Deine Frage",
+              "en": "Your question"
+            },
+            {
+              "de": "Die wichtige Idee",
+              "en": "The important idea"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "de": "Warum ist nicht jedes Gen gleich aktiv?",
+                "en": "Why is not every gene equally active?"
+              },
+              {
+                "de": "Transkriptionsfaktoren beeinflussen, ob und wie stark bestimmte DNA-Abschnitte abgelesen werden.",
+                "en": "Transcription factors influence how strongly DNA regions are read."
+              }
+            ],
+            [
+              {
+                "de": "Was bedeutet epigenetische Veränderung?",
+                "en": "What is an epigenetic change?"
+              },
+              {
+                "de": "DNA-Methylierung kann Zugänglichkeit und Nutzung von Information beeinflussen.",
+                "en": "DNA methylation can influence access and use."
+              }
+            ],
+            [
+              {
+                "de": "Welche weiteren Ebenen gibt es?",
+                "en": "What other levels exist?"
+              },
+              {
+                "de": "Histonmodifikation verändert Eigenschaften der Proteine, um die DNA organisiert ist.",
+                "en": "Histone modification affects DNA-associated proteins."
+              }
+            ],
+            [
+              {
+                "de": "Wird jede Erfahrung weitervererbt?",
+                "en": "Is every experience inherited?"
+              },
+              {
+                "de": "Epigenetische Befunde erlauben keine pauschale Behauptung, jede Lebenserfahrung werde sicher an spätere Generationen übertragen.",
+                "en": "Epigenetic findings do not show that every experience is inherited across generations."
+              }
+            ]
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "🧩",
+          "title": {
+            "de": "Dein nächster Schritt",
+            "en": "Your next step"
+          },
+          "text": {
+            "de": "Beantworte die Einstiegsfrage mit zwei passenden Fachbegriffen. Ergänze ein eigenes Beispiel oder eine Frage, die noch offen ist. Danach kommen die drei Abschlussaufgaben.",
+            "en": "Answer the opening question using two relevant terms. Add your own example or an unresolved question. The three final activities follow next."
+          }
+        },
+        {
+          "kind": "sources",
+          "items": [
+            {
+              "label": {
+                "de": "Hamburg: Biologie, Studienstufe",
+                "en": "Hamburg: biology, upper secondary"
+              },
+              "url": "https://dokumente.hamburg.de/resource/blob/123038/52efc40f9172394cea670444018b89a3/biologie-gyo-2022-data.pdf#page=20"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "kind": "cloze",
+      "title": {
+        "de": "1. Lückentext",
+        "en": "1. Fill in the blanks"
+      },
+      "intro": {
+        "de": "Ergänze die acht Lücken mit passenden Begriffen aus den Erklärungen. Du darfst zurückblättern.",
+        "en": "Complete the eight gaps using terms from the explanations. You may look back."
+      },
+      "text": {
+        "de": "Zur Erinnerung: ___ beeinflussen, ob und wie stark bestimmte DNA-Abschnitte abgelesen werden. Die ___ kann sich ändern, ohne die Basenfolge zu verändern. ___ kann Zugänglichkeit und Nutzung von Information beeinflussen. Das ___ beschreibt solche zusätzlichen Markierungen und Zustände. ___ verändert Eigenschaften der Proteine, um die DNA organisiert ist. ___ kann die Nutzung bestimmter RNA beeinflussen. ___ und Vererbung zwischen Generationen sind verschiedene Ebenen. Ein interessantes Modell ist kein Ersatz für passende ___.",
+        "en": "Remember: ___ influence how strongly DNA regions are read. ___ can change without sequence changes, supporting different cell functions. ___ can influence access and use. The ___ includes additional marks and states, not a wholesale rewriting of DNA. ___ affects DNA-associated proteins. ___ influences particular RNA use. ___ and inheritance between generations differ. Check what was studied and what the ___ supports."
+      }
+    },
+    {
+      "kind": "compare",
+      "title": {
+        "de": "2. Erklären und vergleichen",
+        "en": "2. Explain and compare"
+      },
+      "intro": {
+        "de": "Erkläre den Zusammenhang in drei bis fünf Sätzen. Nutze passende Begriffe und begründe deine Antwort.",
+        "en": "Explain the connection in three to five sentences. Use relevant terms and justify your answer."
+      },
+      "text": {
+        "de": "Unterscheide Genmutation und veränderte Genaktivität.",
+        "en": "Distinguish a mutation from a change in gene activity."
+      }
+    },
+    {
+      "kind": "reflect",
+      "title": {
+        "de": "3. Deine Idee für den Alltag",
+        "en": "3. Your idea for everyday life"
+      },
+      "intro": {
+        "de": "Entwickle eine eigene Idee und begründe sie. Mehrere Antworten sind möglich; entscheidend ist deine nachvollziehbare Erklärung.",
+        "en": "Develop and justify your own idea. Several answers are possible; what matters is your reasoning."
+      },
+      "text": {
+        "de": "Prüfe eine übertriebene Behauptung zur „Vererbung jeder Lebenserfahrung“.",
+        "en": "Evaluate the claim that epigenetics proves every experience is inherited."
+      }
+    }
+  ]
+}

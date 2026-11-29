@@ -1,0 +1,22 @@
+{"pathFile":"03-b2-g-03.json","title":"Wann verändert ein kleiner DNA-Fehler die Wirkung eines Proteins?","coverage":{"screens":["Sind alle Sequenzänderungen gleich?","Warum kann ein Austausch stumm bleiben?","Was verändert das Leseraster?","Was fehlt für eine Funktionsaussage?","Was kannst du jetzt erklären?"],"cloze":["Genmutation","Deletion","Code","Codons","Aminosäure","Leseraster","Proteinfaltung","Befunde"],"compare":"Fiktive mRNA-Ausgangssequenz AUG GCU GAA UAA mit Variante 1 AUG GCC GAA UAA und Variante 2 AUG GCU GUA UAA anhand der Codonhilfe vergleichen.","reflect":"Zusatzbefunde zur Beurteilung möglicher Krankheitsrelevanz benennen, ohne individuelle Diagnose."},"thinkingAfter":[5,12,18],"turns":[
+"Ein einzelner Buchstabe in einem Text kann viel ändern oder wenig. Gilt das als einfaches Bild auch für DNA-Veränderungen?",
+"Eine Genmutation verändert einen DNA-Abschnitt. Ihre Wirkung hängt von Art und Stelle ab, nicht nur davon, wie klein die Änderung erscheint.",
+"Ein Basenaustausch ersetzt eine Base. Eine Insertion fügt Material ein, eine Deletion entfernt Material aus der Sequenz.",
+"Der genetische Code ordnet mehrere Codons derselben Aminosäure zu. Deshalb kann ein Austausch die Aminosäurefolge unverändert lassen.",
+"Das heißt stille Mutation im Übersetzungsmodell. Missense bezeichnet einen anderen Aminosäurebaustein, Nonsense ein vorzeitiges Stoppsignal.",
+"Diese Begriffe allein sind noch keine Krankheitsdiagnose. Sehen wir uns dazu ausschließlich fiktive RNA-Beispiele an.",
+"Wir lesen jeweils Dreiergruppen. Die Hilfe lautet: A U G steht für Methionin, G C U und G C C für Alanin.",
+"Außerdem steht G A A für Glutamat, G U A für Valin und U A A für Stopp. Diese Zuordnungen gelten für unser Beispiel.",
+"Die Ausgangsfolge lautet A U G, G C U, G A A, U A A. Was entsteht nach der angegebenen Hilfe?",
+"Sie ergibt Methionin, Alanin, Glutamat und dann Stopp. Die erste Variante lautet A U G, G C C, G A A, U A A.",
+"Vergleiche nun selbst: Ändert sich durch G C C statt G C U die angegebene Aminosäurefolge?",
+"Nein, beide Codons stehen hier für Alanin. Die zweite Variante lautet A U G, G C U, G U A, U A A.",
+"Dort steht Valin statt Glutamat. Das zeigt einen anderen Baustein; es beweist aber für sich allein keine schädliche Wirkung.",
+"Eine dritte fiktive Variante lautet A U G, G C U, U A A, U A A. Hier erscheint das Stoppsignal früher.",
+"Auch das Leseraster ist wichtig: Codons werden in Dreiergruppen gelesen. Eine geeignete Verschiebung kann viele nachfolgende Gruppen verändern.",
+"Nicht jede Einfügung hat denselben Effekt. Anzahl und Stelle zählen; Richtung, Start und Gruppierung müssen beim Vergleich klar sein.",
+"Für eine Funktionsaussage brauchen wir weitere Befunde, etwa zu Proteinfaltung, Menge, Zellkontext und weiteren Einflüssen.",
+"Welche Zusatzdaten wären nötig, um mögliche Krankheitsrelevanz zu beurteilen? Wir verwenden keine echten Gesundheitsdaten und stellen keine individuelle Diagnose.",
+"Im Lückentext helfen Genmutation, Deletion, Code, Codons, Aminosäure, Leseraster, Proteinfaltung und Befunde.",
+"Beantworte die Ausgangsfrage mit zwei Fachbegriffen. Ergänze ein fiktives Beispiel oder eine offene Frage zur Wirkung einer Veränderung."
+]}

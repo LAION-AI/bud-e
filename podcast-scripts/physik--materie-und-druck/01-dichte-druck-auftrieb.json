@@ -1,0 +1,60 @@
+{
+  "pathFile": "01-dichte-druck-auftrieb.json",
+  "title": "Wie ein Stahlschiff schwimmen kann",
+  "thinkingAfter": [
+    7,
+    16,
+    24
+  ],
+  "coverage": {
+    "screens": [
+      "Nicht nur die Masse zählt",
+      "Verdrängtes Wasser macht Volumen sichtbar",
+      "Die gleiche Kraft kann unterschiedlich drücken",
+      "Wasser drückt unten stärker",
+      "Gestalten mit Dichte und Fläche"
+    ],
+    "cloze": [
+      "Dichte",
+      "Volumen",
+      "Fläche",
+      "Pascal",
+      "Druck",
+      "Auftrieb",
+      "Flüssigkeit",
+      "Gleichgewicht",
+      "Dichte"
+    ],
+    "compare": "Massiven Stahlblock und geschlossenen hohlen Stahlrumpf gleicher Masse anhand von Volumen, Dichte und verdrängtem Wasser vergleichen.",
+    "reflect": "Eine Sensorplattform oder einen Rucksack mit zwei Größen und einer offenen Prüfung entwerfen."
+  },
+  "turns": [
+    "Ein großer Stahlrumpf schwimmt, während ein kleiner Metallklotz sinken kann. Offenbar erklärt die Masse allein das Verhalten noch nicht.",
+    "Die Dichte beschreibt Masse geteilt durch Volumen. Volumen ist der Platzbedarf; das Formelzeichen Rho steht für diese Dichte.",
+    "Ein Körper mit sechzig Gramm Masse und zwanzig Kubikzentimetern Volumen hat eine mittlere Dichte von drei Gramm pro Kubikzentimeter.",
+    "Wasser hat im Alltag ungefähr ein Gramm pro Kubikzentimeter. Bei einem einheitlichen Stoff ist die Dichte unter bestimmten Bedingungen eine Stoffeigenschaft.",
+    "Bei einem hohlen Gegenstand betrachten wir seine gesamte Masse und sein äußeres verdrängendes Volumen. Im Schiffsrumpf befindet sich viel Luft.",
+    "Ein hohler Rumpf hat dadurch eine geringere mittlere Dichte als ein gleich großer massiver Stahlkörper. Die Form verändert den Zusammenhang zwischen Masse und äußerem Volumen.",
+    "Stell dir denselben Stahl einmal kompakt und einmal als geschlossene hohle Schale vor. Wie verändert sich seine mittlere Dichte?",
+    "Wie misst du das Volumen eines unregelmäßigen Steins? In einem Messzylinder steigt das Wasser, wenn der wasserfeste Stein vollständig eintaucht.",
+    "Steigt der Stand von fünfzig auf siebzig Milliliter, beträgt die Differenz zwanzig Milliliter. Das entspricht zwanzig Kubikzentimetern verdrängtem Volumen.",
+    "Milliliter sind keine Gramm: Volumen und Masse bleiben verschiedene Größen, auch wenn bei Wasser ähnliche Zahlen auftreten.",
+    "Ein schwimmender Körper taucht nur teilweise ein. Aus dem normalen Schwimmzustand liest du daher nicht einfach sein gesamtes äußeres Volumen ab.",
+    "In einer vorbereiteten Messreihe prüfst du vollständiges Eintauchen, mögliche Luftblasen und Wasseraufnahme. Lies eine Skala auf Augenhöhe ab.",
+    "Jetzt zum Rucksack: Warum fühlt sich ein breiter Gurt oft angenehmer an als ein schmaler, obwohl derselbe Rucksack daran hängt?",
+    "Druck ist die senkrechte Kraft pro Fläche. Dieselbe Kraft verteilt sich bei einem breiteren Gurt auf eine größere Kontaktfläche.",
+    "Die Einheit Pascal bedeutet Newton pro Quadratmeter. Bei derselben Kraft halbiert eine doppelt so große Fläche den mittleren Druck.",
+    "Hundert Newton auf null Komma null eins Quadratmeter ergeben zehntausend Pascal. Auf null Komma null zwei Quadratmetern ergeben sie fünftausend Pascal.",
+    "Das sind Mittelwerte; echte Kontaktflächen verteilen Kräfte nicht immer gleichmäßig. Ein breiter Gurt beseitigt nicht die gesamte Belastung für Muskeln oder Gelenke.",
+    "In Flüssigkeiten und Gasen wirkt Druck in verschiedene Richtungen. Eingeschlossene Flüssigkeit kann Druckänderungen übertragen; hydraulische Systeme nutzen dieses Prinzip.",
+    "Was drückt einen Rumpf nach oben? In ruhendem Wasser nimmt der Druck mit der Tiefe zu, sodass die Unterseite stärker nach oben gedrückt wird.",
+    "Die gemeinsame Wirkung der Druckkräfte heißt Auftrieb. Nach dem archimedischen Prinzip entspricht die Auftriebskraft der Gewichtskraft der verdrängten Flüssigkeit.",
+    "Bei null Komma null null zwei Kubikmetern Wasser beträgt die verdrängte Masse ungefähr zwei Kilogramm. Mit ungefähr zehn Newton pro Kilogramm ergibt das zwanzig Newton Auftrieb.",
+    "Ist die Gewichtskraft größer als der Auftrieb, sinkt der Körper zunächst. Ist sie kleiner, steigt er; beim Schwimmen stellt sich ein Gleichgewicht ein.",
+    "Dann sind Auftriebskraft und Gewichtskraft gleich groß. Zusätzliche Ladung lässt ein Schiff tiefer eintauchen und mehr Wasser verdrängen.",
+    "Zu viel Ladung oder Wasser im Rumpf kann die Grenze überschreiten. Ein hohler Rumpf schwimmt also nicht unter allen Umständen.",
+    "Vergleiche nun einen massiven Stahlblock mit einem geschlossenen hohlen Rumpf gleicher Masse. Was ändern äußeres Volumen, mittlere Dichte und verdrängtes Wasser?",
+    "Entwirf eine schwimmende Sensorplattform oder einen bequemeren Rucksack. Welche zwei messbaren Größen helfen dir, und was müsstest du noch prüfen?",
+    "Bei der Plattform sind auch Reserve, Schwerpunkt und Form wichtig. Eine geringere mittlere Dichte allein beweist noch keine sichere aufrechte Lage."
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "key": "s2-05-werkstoffe",
+  "title": {
+    "de": "Werkstoffe und Kreisläufe",
+    "en": "Materials and circularity"
+  },
+  "description": {
+    "de": "Wie Molekülketten und Nanostrukturen Materialeigenschaften prägen.",
+    "en": "How molecular chains and nanostructures shape material properties."
+  },
+  "icon": "♻️",
+  "accent": "sky",
+  "level": "sek2"
+}

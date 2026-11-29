@@ -11,6 +11,13 @@
   "icon": "🔢",
   "accent": "sky",
   "minutes": 20,
+  "podcast": {
+    "src": "/learning-audio/lernweg-003-jedes-geraet-eine-nummer-de.mp3",
+    "language": "de",
+    "filename": "jedes-geraet-eine-nummer.mp3",
+    "transcript": "/learning-audio/lernweg-003-jedes-geraet-eine-nummer-de.txt",
+    "durationSeconds": 322.248
+  },
   "screens": [
     {
       "key": "die-hausnummer",

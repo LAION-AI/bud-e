@@ -1,0 +1,456 @@
+{
+  "key": "how-email-works",
+  "title": {
+    "de": "Wie eine E-Mail funktioniert",
+    "en": "How e-mail works"
+  },
+  "summary": {
+    "de": "Wo deine Nachrichten wirklich liegen, während dein Handy aus ist - und warum das jemandem gehört.",
+    "en": "Where your messages really sit while your phone is off - and why that belongs to somebody."
+  },
+  "icon": "✉️",
+  "accent": "teal",
+  "minutes": 13,
+  "podcast": {
+    "src": "/learning-audio/grundbildung-how-email-works-de-qfcc8b6ce8b.mp3",
+    "language": "de",
+    "filename": "how-email-works.mp3",
+    "transcript": "/learning-audio/grundbildung-how-email-works-de-qfcc8b6ce8b.txt",
+    "durationSeconds": 363.864
+  },
+  "screens": [
+    {
+      "key": "client-and-server",
+      "title": {
+        "de": "Dein Handy hat deine Mails gar nicht",
+        "en": "Your phone does not actually have your mail"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Schalte dein Handy aus und wirf es weg. Kauf dir ein neues, melde dich an - und alle deine E-Mails sind wieder da. Das ist kein Zauber, sondern der Hinweis darauf, wo sie die ganze Zeit lagen: nicht bei dir.",
+            "en": "Switch your phone off and throw it away. Buy a new one, sign in - and all your e-mails are back. That is not magic, it is the clue to where they were all along: not with you."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Für dieses Kunststück braucht es zwei Computer, die sich Arbeit teilen. Der eine steht in deiner Hand, der andere in einer Halle voller Rechner, irgendwo in Europa oder Amerika. Sie haben Namen, die dir überall in der Informatik wieder begegnen werden: Client und Server.",
+            "en": "This trick needs two computers sharing the work. One is in your hand, the other in a hall full of machines somewhere in Europe or America. They have names you will meet again everywhere in computing: client and server."
+          }
+        },
+        {
+          "kind": "steps",
+          "items": [
+            {
+              "title": {
+                "de": "Der Client",
+                "en": "The client"
+              },
+              "text": {
+                "de": "Das ist das Programm, mit dem du Mails liest und schreibst - die Mail-App auf dem Handy, Outlook auf dem Rechner, oder einfach ein Browser-Tab. Der Client zeigt an und fragt nach. Er besitzt die Mails nicht, er holt sie sich.",
+                "en": "That is the program you read and write mail with - the mail app on your phone, Outlook on the computer, or simply a browser tab. The client displays and asks. It does not own the mail, it fetches it."
+              }
+            },
+            {
+              "title": {
+                "de": "Der Server",
+                "en": "The server"
+              },
+              "text": {
+                "de": "Das ist der Computer, auf dem deine Mails wirklich liegen. Er läuft Tag und Nacht, auch wenn dein Handy aus ist, und nimmt in dieser Zeit neue Nachrichten für dich entgegen. Server heißt Diener - er bedient Anfragen.",
+                "en": "That is the computer where your mail actually sits. It runs day and night, even while your phone is off, and takes in new messages for you meanwhile. Server means servant - it serves requests."
+              }
+            },
+            {
+              "title": {
+                "de": "Der Provider",
+                "en": "The provider"
+              },
+              "text": {
+                "de": "Das ist die Firma, der dieser Server gehört und die ihn betreibt: Google, Tuta, die Schule, ein Verein. Wenn du dir eine Adresse anlegst, bekommst du von ihr Zugangsdaten - Benutzername und Passwort - und einen Platz auf ihrem Server.",
+                "en": "That is the company that owns and runs that server: Google, Tuta, your school, a club. When you create an address, they give you credentials - a user name and a password - and a place on their server."
+              }
+            }
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "icon": "🔑",
+          "title": {
+            "de": "Deshalb kannst du dich überall anmelden",
+            "en": "That is why you can sign in anywhere"
+          },
+          "text": {
+            "de": "Weil die Mails auf dem Server liegen und nicht auf dem Gerät, kommst du mit denselben Zugangsdaten von jedem Client aus an dieselben Nachrichten - vom Handy, vom Schulrechner, vom Laptop einer Freundin. Und aus demselben Grund ist dein Passwort so wichtig: Es ist das Einzige, was zwischen deinen Nachrichten und allen anderen steht.",
+            "en": "Because the mail sits on the server and not on the device, the same credentials get you to the same messages from any client - your phone, a school computer, a friend's laptop. And for the same reason your password matters so much: it is the only thing standing between your messages and everyone else."
+          }
+        }
+      ]
+    },
+    {
+      "key": "anatomy-of-an-address",
+      "title": {
+        "de": "Was in einer Adresse und in einer Mail steckt",
+        "en": "What is inside an address and inside a message"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Eine E-Mail-Adresse besteht aus zwei Teilen, getrennt durch das Zeichen @. Links steht, wer du bist, rechts, wo du zu finden bist - das ist wörtlich gemeint, wie bei einer Postadresse aus Name und Ort.",
+            "en": "An e-mail address has two parts, separated by @. On the left is who you are, on the right where to find you - and that is meant literally, like a postal address made of a name and a town."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Bei anna.beispiel@tuta.com ist anna.beispiel das Postfach und tuta.com die Domain - der Name des Servers, auf dem dieses Postfach liegt. Das @ zwischen beiden spricht man \"at\" aus, englisch für \"bei\": Anna Beispiel bei tuta.com. Genau so war es gemeint, als Ray Tomlinson 1971 dieses Zeichen aussuchte, weil es in Namen nie vorkam und deshalb nichts durcheinanderbringen konnte.",
+            "en": "In anna.example@tuta.com, anna.example is the mailbox and tuta.com is the domain - the name of the server that mailbox lives on. The @ between them is read \"at\": Anna Example at tuta.com. That is exactly what was meant when Ray Tomlinson picked the character in 1971, because it never appeared in names and so could not be confused with anything."
+          }
+        },
+        {
+          "kind": "table",
+          "highlightFirst": true,
+          "caption": {
+            "de": "Die Felder, die du bei jeder Mail ausfüllst - und was sie bedeuten.",
+            "en": "The fields you fill in on every message - and what they mean."
+          },
+          "head": [
+            {
+              "de": "Feld",
+              "en": "Field"
+            },
+            {
+              "de": "Was hineingehört",
+              "en": "What goes in it"
+            },
+            {
+              "de": "Worauf du achten solltest",
+              "en": "What to watch out for"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "de": "An (Empfänger)",
+                "en": "To (recipient)"
+              },
+              {
+                "de": "die Adresse der Person, an die die Mail geht",
+                "en": "the address of the person the message is going to"
+              },
+              {
+                "de": "ein Tippfehler und die Mail landet bei jemand anderem oder nirgends",
+                "en": "one typo and it goes to someone else, or nowhere"
+              }
+            ],
+            [
+              {
+                "de": "Betreff",
+                "en": "Subject"
+              },
+              {
+                "de": "worum es geht, in einer knappen Zeile",
+                "en": "what it is about, in one short line"
+              },
+              {
+                "de": "wird zuerst gelesen und entscheidet oft, ob überhaupt geöffnet wird",
+                "en": "it is read first and often decides whether it is opened at all"
+              }
+            ],
+            [
+              {
+                "de": "Kopie (CC)",
+                "en": "Copy (CC)"
+              },
+              {
+                "de": "wer mitlesen soll, ohne gemeint zu sein",
+                "en": "who should read along without being addressed"
+              },
+              {
+                "de": "alle sehen, wer sonst noch im Verteiler steht",
+                "en": "everyone can see who else is on the list"
+              }
+            ],
+            [
+              {
+                "de": "Blindkopie (BCC)",
+                "en": "Blind copy (BCC)"
+              },
+              {
+                "de": "wer mitlesen soll, ohne dass die anderen es merken",
+                "en": "who should read along without the others noticing"
+              },
+              {
+                "de": "schützt fremde Adressen, wenn du an viele auf einmal schreibst",
+                "en": "protects other people's addresses when you write to many at once"
+              }
+            ],
+            [
+              {
+                "de": "Text",
+                "en": "Body"
+              },
+              {
+                "de": "die eigentliche Nachricht",
+                "en": "the message itself"
+              },
+              {
+                "de": "Anrede und Name am Ende kosten nichts und wirken erwachsen",
+                "en": "a greeting and your name at the end cost nothing and read as grown up"
+              }
+            ],
+            [
+              {
+                "de": "Anhang",
+                "en": "Attachment"
+              },
+              {
+                "de": "Dateien, die mitgeschickt werden",
+                "en": "files sent along with it"
+              },
+              {
+                "de": "meist bei 20 bis 25 MB Schluss - größeres kommt nicht an",
+                "en": "usually capped at 20 to 25 MB - anything larger will not arrive"
+              }
+            ]
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "fact",
+          "icon": "🚚",
+          "title": {
+            "de": "Hin und zurück auf verschiedenen Wegen",
+            "en": "Out and back by different roads"
+          },
+          "text": {
+            "de": "Zum Verschicken benutzt dein Client ein anderes Verfahren als zum Abholen. Hinaus geht es über SMTP, herein über IMAP - deshalb stehen in den Einstellungen jedes Mailprogramms zwei Server: ein Postausgangs- und ein Posteingangsserver. Es ist wie ein Briefkasten und ein Postfach: zwei Richtungen, zwei Einrichtungen.",
+            "en": "Your client uses a different method for sending than for fetching. Out goes over SMTP, in comes over IMAP - which is why the settings of every mail program list two servers: one outgoing and one incoming. It is like a postbox and a pigeonhole: two directions, two arrangements."
+          }
+        }
+      ]
+    },
+    {
+      "key": "the-journey",
+      "title": {
+        "de": "Die Reise einer Nachricht",
+        "en": "The journey of a message"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Du schreibst an eine Freundin, die bei einem ganz anderen Anbieter ist. Trotzdem kommt die Mail an - in Sekunden. Das liegt daran, dass sich alle Anbieter der Welt auf dieselben Regeln geeinigt haben. Hier ist der Weg, Station für Station.",
+            "en": "You write to a friend who is with a completely different provider. The message still arrives - in seconds. That is because every provider in the world has agreed on the same rules. Here is the route, stop by stop."
+          }
+        },
+        {
+          "kind": "steps",
+          "items": [
+            {
+              "title": {
+                "de": "Du drückst auf Senden",
+                "en": "You press send"
+              },
+              "text": {
+                "de": "Dein Client packt Empfänger, Betreff und Text zusammen und schickt alles an den Postausgangsserver deines Providers. Ab hier hat dein Handy seinen Teil getan - es könnte jetzt ausgehen.",
+                "en": "Your client bundles recipient, subject and body together and sends it all to your provider's outgoing server. From here your phone has done its part - it could switch off now."
+              }
+            },
+            {
+              "title": {
+                "de": "Der Server sucht den Empfänger",
+                "en": "The server looks up the recipient"
+              },
+              "text": {
+                "de": "Er liest den Teil hinter dem @ und fragt im Internet nach, welcher Server für diese Domain zuständig ist. Das ist wie im Telefonbuch nachschlagen, nur in Millisekunden.",
+                "en": "It reads the part after the @ and asks the internet which server is responsible for that domain. It is like looking something up in a phone book, only in milliseconds."
+              }
+            },
+            {
+              "title": {
+                "de": "Server spricht mit Server",
+                "en": "Server talks to server"
+              },
+              "text": {
+                "de": "Dein Server übergibt die Nachricht direkt an den Server des anderen Anbieters. Beide sprechen SMTP - dieselbe Sprache, obwohl sie verschiedenen Firmen gehören und auf verschiedenen Kontinenten stehen können.",
+                "en": "Your server hands the message straight to the other provider's server. Both speak SMTP - the same language, although they belong to different companies and may stand on different continents."
+              }
+            },
+            {
+              "title": {
+                "de": "Die Mail wartet",
+                "en": "The message waits"
+              },
+              "text": {
+                "de": "Sie liegt jetzt im Postfach deiner Freundin auf deren Server - und wartet dort geduldig, Tage oder Wochen, bis sich ein Client meldet.",
+                "en": "It now sits in your friend's mailbox on her server - waiting patiently, for days or weeks, until a client comes asking."
+              }
+            },
+            {
+              "title": {
+                "de": "Sie schaltet ihr Handy ein",
+                "en": "She switches her phone on"
+              },
+              "text": {
+                "de": "Ihr Client meldet sich mit ihren Zugangsdaten beim Server, fragt über IMAP nach neuen Nachrichten und bekommt deine. Jetzt erst leuchtet bei ihr die Eins.",
+                "en": "Her client signs in to the server with her credentials, asks over IMAP for new messages and gets yours. Only now does the little one light up for her."
+              }
+            }
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "warn",
+          "icon": "📬",
+          "title": {
+            "de": "Eine Postkarte, kein Brief",
+            "en": "A postcard, not a letter"
+          },
+          "text": {
+            "de": "Auf diesem Weg liegt deine Mail auf mindestens zwei fremden Servern, und beide Anbieter können sie im Grundsatz lesen. Die Verbindungen sind heute meist verschlüsselt, die Nachricht auf dem Server aber oft nicht. Wer das nicht möchte, braucht Ende-zu-Ende-Verschlüsselung - dann kann nur die Empfängerin den Text entschlüsseln, nicht einmal der Anbieter.",
+            "en": "On this route your message rests on at least two other people's servers, and in principle both providers can read it. The connections are usually encrypted these days, the message on the server often is not. Anyone who does not want that needs end-to-end encryption - then only the recipient can decrypt the text, not even the provider."
+          }
+        }
+      ]
+    },
+    {
+      "key": "your-own-mailbox",
+      "title": {
+        "de": "Ein eigenes Postfach - und wem es gehört",
+        "en": "A mailbox of your own - and whose it is"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Eine E-Mail-Adresse ist kostenlos zu bekommen. Aber \"kostenlos\" heißt nicht \"ohne Preis\": Wenn du für einen Dienst kein Geld zahlst, verdient er meist an dem, was er über dich weiß. Bei E-Mail ist das besonders heikel, denn im Postfach landet mit der Zeit alles - Bestellungen, Bewerbungen, Arzttermine, Passwort-Rücksetzungen.",
+            "en": "An e-mail address is free to get. But \"free\" does not mean \"without a price\": if you pay no money for a service, it usually earns from what it knows about you. With e-mail that matters especially, because over time everything ends up in the mailbox - orders, applications, doctor's appointments, password resets."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Es lohnt sich deshalb, beim Anlegen einer Adresse eine Frage zu stellen, die sonst niemand stellt: In welchem Land steht der Server, und welches Recht gilt dort? In der Europäischen Union gilt die Datenschutz-Grundverordnung, die DSGVO. Sie schreibt unter anderem vor, dass ein Anbieter dir sagen muss, was er über dich speichert, und dass er es auf Verlangen löschen muss.",
+            "en": "So it is worth asking a question when creating an address that nobody else asks: which country is the server in, and which law applies there? In the European Union the General Data Protection Regulation applies, the GDPR. Among other things it requires a provider to tell you what it stores about you, and to delete it on request."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "icon": "🇪🇺",
+          "title": {
+            "de": "Ein Beispiel, an dem sich der Unterschied zeigt",
+            "en": "An example where the difference shows"
+          },
+          "text": {
+            "de": "Tuta aus Hannover ist ein deutscher Anbieter: Server in Deutschland, DSGVO, kostenloses Postfach, und die Nachrichten sind Ende-zu-Ende verschlüsselt. Proton Mail wird oft im selben Atemzug genannt, sitzt aber in der Schweiz - die gehört nicht zur EU, hat eigene, ebenfalls strenge Gesetze, aber eben nicht die DSGVO. Beides sind gute Anbieter. Der Punkt ist, dass es ein Unterschied ist und dass man ihn wissen kann.",
+            "en": "Tuta from Hanover is a German provider: servers in Germany, GDPR, a free mailbox, and messages are end-to-end encrypted. Proton Mail is often mentioned in the same breath, but it is based in Switzerland - which is not in the EU and has its own, also strict, laws, just not the GDPR. Both are good providers. The point is that there is a difference and that you can know it."
+          }
+        },
+        {
+          "kind": "list",
+          "items": [
+            {
+              "de": "Nimm einen Namen, den du in fünf Jahren noch schreiben magst - er steht unter jeder Bewerbung.",
+              "en": "Pick a name you will still want to write in five years - it appears under every application."
+            },
+            {
+              "de": "Nimm ein Passwort, das du nirgendwo sonst benutzt. Aus dem Postfach lassen sich fast alle anderen Konten zurücksetzen.",
+              "en": "Use a password you use nowhere else. Almost every other account can be reset from the mailbox."
+            },
+            {
+              "de": "Schalte die Zwei-Faktor-Anmeldung ein, wenn der Anbieter sie hat.",
+              "en": "Switch on two-factor sign-in if the provider offers it."
+            },
+            {
+              "de": "Trag eine zweite Adresse oder eine Handynummer für den Notfall ein - sonst ist ein vergessenes Passwort endgültig.",
+              "en": "Add a second address or a phone number for emergencies - otherwise a forgotten password is final."
+            }
+          ]
+        },
+        {
+          "kind": "sources",
+          "items": [
+            {
+              "label": {
+                "de": "RFC 5321 - SMTP, das Verfahren zum Verschicken",
+                "en": "RFC 5321 - SMTP, the sending protocol"
+              },
+              "url": "https://www.rfc-editor.org/rfc/rfc5321"
+            },
+            {
+              "label": {
+                "de": "RFC 9051 - IMAP, das Verfahren zum Abholen",
+                "en": "RFC 9051 - IMAP, the fetching protocol"
+              },
+              "url": "https://www.rfc-editor.org/rfc/rfc9051"
+            },
+            {
+              "label": {
+                "de": "Datenschutz-Grundverordnung, amtlicher Text",
+                "en": "General Data Protection Regulation, official text"
+              },
+              "url": "https://eur-lex.europa.eu/eli/reg/2016/679/oj"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "kind": "cloze",
+      "title": {
+        "de": "1. Lückentext: von deinem Handy zum Server und zurück",
+        "en": "1. Fill in the blanks: from your phone to the server and back"
+      },
+      "intro": {
+        "de": "Setze die fehlenden Wörter ein.",
+        "en": "Fill in the missing words."
+      },
+      "text": {
+        "de": "Das Programm, mit dem du deine Nachrichten liest und schreibst, heißt ___. Die Nachrichten selbst liegen aber nicht auf deinem Gerät, sondern auf einem ___, der Tag und Nacht läuft. Die Firma, die diesen Rechner betreibt und dir ein Postfach gibt, ist dein ___. Von ihr bekommst du beim Anlegen deine ___, also Benutzername und Passwort. Eine Adresse besteht aus zwei Teilen, getrennt durch das Zeichen ___: links das Postfach, rechts die ___. Zum Verschicken benutzt dein Programm das Verfahren ___, zum Abholen dagegen ___. Die knappe Zeile, die sagt, worum es in einer Nachricht geht, heißt ___. Wer in ___ steht, liest mit, ohne dass die übrigen Empfänger es sehen. In der Europäischen Union regelt die ___, was ein Anbieter mit deinen Daten tun darf.",
+        "en": "The program you read and write your messages with is called the ___. The messages themselves do not sit on your device but on a ___ that runs day and night. The company operating that machine and giving you a mailbox is your ___. From them you receive your ___ when you sign up, that is a user name and a password. An address has two parts separated by the character ___: the mailbox on the left, the ___ on the right. To send, your program uses ___, to fetch it uses ___ instead. The short line saying what a message is about is called the ___. Anyone in ___ reads along without the other recipients seeing it. In the European Union the ___ governs what a provider may do with your data."
+      }
+    },
+    {
+      "kind": "compare",
+      "title": {
+        "de": "2. Leg dir ein eigenes Postfach an und erkläre, was passiert ist",
+        "en": "2. Create a mailbox of your own and explain what happened"
+      },
+      "intro": {
+        "de": "Diese Aufgabe hat einen praktischen Teil und einen zum Nachdenken. Beides gehört zusammen.",
+        "en": "This task has a practical part and a thinking part. They belong together."
+      },
+      "text": {
+        "de": "Lege dir bei Tuta (tuta.com) ein kostenloses Postfach an - ein deutscher Anbieter, Server in Deutschland, DSGVO, Ende-zu-Ende-Verschlüsselung. Schick dir selbst eine Nachricht mit einem Betreff deiner Wahl. Beschreibe dann in eigenen Worten: Was ist bei dieser Anmeldung eigentlich passiert - wer hat was bekommen, und wo liegt deine Nachricht in dem Moment, in dem du das Handy weglegst? Ordne dabei die drei Begriffe Client, Server und Provider den beteiligten Dingen zu. Und schließlich: Was wäre anders, wenn du dasselbe bei einem Anbieter außerhalb der EU getan hättest?",
+        "en": "Create a free mailbox at Tuta (tuta.com) - a German provider, servers in Germany, GDPR, end-to-end encryption. Send yourself a message with a subject of your choosing. Then describe in your own words what actually happened during that sign-up: who received what, and where is your message the moment you put the phone down? Assign the three terms client, server and provider to the things involved. And finally: what would be different had you done the same with a provider outside the EU?"
+      },
+      "hint": {
+        "de": "Denk daran, dass in dem Moment, in dem du das Handy weglegst, irgendwo ein Rechner weiterläuft, der dir nicht gehört.",
+        "en": "Remember that the moment you put the phone down, a machine that is not yours keeps running somewhere."
+      }
+    },
+    {
+      "kind": "reflect",
+      "title": {
+        "de": "3. Zum Nachdenken: das Postfach, das dich überlebt",
+        "en": "3. Something to think about: the mailbox that outlives you"
+      },
+      "intro": {
+        "de": "Auf diese Frage gibt es keine richtige Antwort. Schreib auf, was du denkst.",
+        "en": "There is no right answer to this one. Write down what you think."
+      },
+      "text": {
+        "de": "E-Mail ist über fünfzig Jahre alt und funktioniert immer noch nach denselben Regeln - anders als jede Chat-App, die es je gab. Der Grund ist, dass keine einzige Firma sie besitzt: Jeder darf einen Mailserver betreiben, und alle sprechen dieselbe Sprache. Vergleiche das einmal mit den Diensten, über die du täglich schreibst. Was änderte sich für dich, wenn du deine Nachrichten dort genauso mitnehmen könntest wie deine Mails - zu einem anderen Anbieter, ohne dass jemand mitkommen muss? Und warum, glaubst du, ist das dort nicht vorgesehen?",
+        "en": "E-mail is over fifty years old and still works by the same rules - unlike any chat app there has ever been. The reason is that no single company owns it: anyone may run a mail server, and they all speak the same language. Compare that with the services you write on every day. What would change for you if you could take your messages with you there the way you can with your mail - to another provider, without anyone having to come along? And why do you think that is not provided for?"
+      }
+    }
+  ]
+}

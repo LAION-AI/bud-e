@@ -1,0 +1,52 @@
+{
+  "pathFile": "02-was-im-netz-passiert.json",
+  "title": "Was in so einem Netz passiert",
+  "thinkingAfter": [
+    8,
+    18
+  ],
+  "coverage": {
+    "screens": [
+      "Ein Neuron, von Hand gerechnet",
+      "Viele davon nebeneinander und hintereinander",
+      "Wie die Zahlen ihre Werte bekommen",
+      "Rechnen wie ein Neuron"
+    ],
+    "cloze": [
+      "Neuron",
+      "Gewichtung",
+      "Schwelle",
+      "Layer",
+      "Netz",
+      "Zahlen",
+      "Wahrscheinlichkeit",
+      "Gewichtungen",
+      "zufällig",
+      "überwachtem"
+    ],
+    "compare": "Rechne das Freibad-Neuron aus diesem Pfad für drei weitere Tage durch: 30 Grad mit Regen und ohne Freunde, 15 Grad ohne Regen mit Freunden, 24 Grad mit Regen und mit Freunden. Notiere jeweils die Summe und ob das Neuron feuert. Ändere danach die Gewichtung für Regen von minus drei auf minus eins und rechne dieselben drei Tage noch einmal. Beschreibe, welche Entscheidungen sich ändern, und erkläre, was diese eine Zahl über die Person aussagt, deren Verhalten das Neuron abbildet.",
+    "reflect": "Alles, was ein Modell kann, steckt in einer sehr langen Liste von Zahlen. Diese Liste ist entstanden aus Millionen Beispielen - Texten, Bildern, Musik, die andere Menschen gemacht haben. Sie ist keine Kopie davon und trotzdem ohne sie nicht denkbar. Überlege, wem so eine Liste gehören sollte: dem, der das Training bezahlt hat, denen, deren Werke darin eingeflossen sind, oder allen? Und woran würdest du das festmachen?"
+  },
+  "turns": [
+    "Du überlegst, ob du ins Freibad gehen möchtest. Wärme spricht dafür, Regen dagegen, Freunde vielleicht besonders dafür. Lässt sich so eine vereinfachte Entscheidung als kleine Rechnung beschreiben?",
+    "Ein künstliches Neuron nimmt Zahlen entgegen. Jede Eingabe wird mit einer Gewichtung multipliziert. Dann werden die Beiträge addiert. In unserem einfachen Modell entscheidet eine Schwelle über das Ergebnis.",
+    "Die Gewichtung sagt, wie stark eine Eingabe zählt. Ein positiver Wert verstärkt die Summe. Ein negativer verringert sie. Damit werden nicht Gefühle gemessen, sondern ausdrücklich gewählte Modellannahmen.",
+    "Im Beispiel wird die Temperatur durch dreißig geteilt. Vierundzwanzig Grad werden damit zur Eingabe null Komma acht. Regen und mitkommende Freunde sind jeweils als null oder eins dargestellt.",
+    "Wärme wird mit zwei gewichtet, Regen mit minus drei und Freunde mit eins Komma fünf. Ohne Regen und mit Freunden ergibt das bei vierundzwanzig Grad insgesamt drei Komma eins.",
+    "Die Schwelle liegt bei zwei. Die Summe liegt darüber, also fällt die Modellentscheidung für das Freibad aus. Dein tatsächlicher Wunsch muss deshalb nicht genauso sein: Es ist nur ein vereinfachtes Modell.",
+    "Auch die Schwelle gehört zum Verfahren. Andere neuronale Modelle verwenden statt einer harten Ja-Nein-Grenze andere Umrechnungen. Unser Rechenbeispiel erklärt zunächst die gemeinsame Idee gewichteter Eingaben.",
+    "Was verändert sich, wenn Regen nur mit minus eins statt minus drei zählt? Bleiben Temperatur und Freunde gleich, welche Summe erwartest du dann? Überlege, bevor du die Zahlen neu einsetzt.",
+    "Der negative Regeneinfluss wird kleiner. Bei einem Regentag kann die Ausgabe dadurch umspringen. Das Modell hat nicht selbst eine Meinung zu schlechtem Wetter; eine Zahl verändert die Rechenregel.",
+    "Viele künstliche Neuronen bilden eine Schicht, auch Layer genannt. Mehrere Schichten hintereinander ergeben ein neuronales Netz. Die Ausgaben einer Schicht werden zu Eingaben der nächsten.",
+    "Für ein Bild werden zunächst Zahlen verarbeitet, etwa Farbwerte von Bildpunkten. Durch die Schichten können zunehmend zusammengesetzte Muster nutzbar werden. Es sitzt darin niemand, der kleine Bildchen betrachtet.",
+    "Am Ende stehen zum Beispiel Werte für verschiedene Kategorien. Manche werden als Wahrscheinlichkeiten angezeigt. Wie gut diese Zahlen tatsächliche Sicherheit ausdrücken, muss zusätzlich geprüft werden.",
+    "Beim Training werden Gewichtungen und andere Modellparameter angepasst. Am Anfang werden viele Werte geeignet zufällig initialisiert. Ein Lernverfahren verändert sie so, dass ein gewähltes Fehlermaß kleiner werden soll.",
+    "Überwachtes Lernen verwendet Beispiele mit bekannten Zielantworten. Ein Bild kann etwa mit Katze markiert sein. Bei unüberwachtem Lernen fehlen solche Zielantworten, und das Verfahren sucht andere Strukturen in den Daten.",
+    "Das Gelernte steckt wesentlich in Modellparametern. Das bedeutet nicht, dass ein Modell garantiert keine Trainingsinhalte wiedergeben kann. Ob Informationen gespeichert oder reproduziert werden, ist eine eigene wichtige Prüffrage.",
+    "Für die Vergleichsaufgabe rechnest du die drei genannten Tage mit genau derselben Temperaturskalierung durch. Trage die jeweiligen Summen auf. Erst danach änderst du die Regengewichtung.",
+    "So veränderst du nur eine Annahme und kannst ihre Wirkung erkennen. Vergleiche nicht bloß die Endentscheidung, sondern auch, wie weit die Summe jeweils von der Schwelle entfernt ist.",
+    "In großen Modellen stammen die Trainingsbeispiele oft von vielen Menschen. Welche Interessen sollten bei Nutzung, Vergütung und Zugang berücksichtigt werden? Unterscheide deine eigene begründete Position von einer pauschalen Behauptung über Eigentum.",
+    "Das Freibad-Neuron sagt nicht, wie dein Gehirn tatsächlich über Freizeit entscheidet. Es macht aber nachvollziehbar, was Eingaben, Gewichte und Schwelle in einem kleinen Rechenmodell leisten.",
+    "Du musst keine riesige Zahlenliste im Kopf behalten. Wenn du eine einzige gewichtete Summe erklären kannst, hast du einen brauchbaren Einstieg. Danach lässt sich verstehen, was durch viele solche Bausteine gemeinsam möglich wird."
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "pathFile": "02-algorithmen-die-nichts-lernen.json",
+  "title": "Algorithmen, die nichts lernen",
+  "thinkingAfter": [
+    8,
+    18
+  ],
+  "coverage": {
+    "screens": [
+      "Der kürzeste Weg",
+      "Schritt für Schritt",
+      "Sortieren: zwei Wege",
+      "Fleißig, aber eng"
+    ],
+    "cloze": [
+      "Dijkstra",
+      "kürzesten",
+      "unbesuchten",
+      "Distanzen",
+      "Bubble",
+      "Nachbarn",
+      "Blase",
+      "Quick",
+      "Pivot",
+      "Hälften",
+      "fünfhunderttausend",
+      "zehntausend",
+      "nachweisbar",
+      "Transfer"
+    ],
+    "compare": "Statt Dijkstra könnte man einfach alle Wege ausprobieren und den kürzesten nehmen. Vergleiche beide Vorgehen bei 10 Orten – und erkläre, was dabei explodiert und warum Dijkstra trotzdem ankommt.",
+    "reflect": "Wo in deinem Leben läuft – unbewusst – ein Dijkstra? Denke an Schulweg, Umsteigen oder Einkaufen: Wo nimmst du immer den bisher kürzesten Stand und verbesserst von dort?"
+  },
+  "turns": [
+    "Dein Navi berechnet einen Weg, und eine Tabelle ordnet Zahlen. Muss hinter jeder nützlichen Computerleistung ein lernendes Modell stecken? Nein: Viele Aufgaben lassen sich mit ausdrücklich beschriebenen Algorithmen lösen.",
+    "Ein Algorithmus ist ein genau beschriebener Ablauf. Dijkstra ist ein bekanntes Verfahren für kürzeste Wege in einem Netzwerk mit nichtnegativen Kantengewichten. Das können zum Beispiel Fahrzeiten zwischen Orten sein.",
+    "Orte werden als Knoten dargestellt, Verbindungen als Kanten. Die Gewichte beschreiben den Aufwand. Was der kürzeste Weg bedeutet, hängt deshalb davon ab, ob du etwa Zeit oder Entfernung eingetragen hast.",
+    "Am Start wird die bisher bekannte Entfernung auf null gesetzt. Andere Orte erhalten zunächst den Platzhalter unendlich, also noch keinen bekannten erreichbaren Wert. Danach werden diese vorläufigen Werte verbessert.",
+    "Das Verfahren betrachtet den noch nicht abgeschlossenen Ort mit dem kleinsten bisherigen Wert. Von dort prüft es die Nachbarn: Ist über diesen Ort ein besserer Weg bekannt?",
+    "Bei passenden Voraussetzungen kann der kleinste ausgewählte Wert endgültig festgehalten werden. So wächst die gelöste Umgebung schrittweise, statt jede vollständige Route blind durchzuspielen.",
+    "Die Annahme nichtnegativer Gewichte ist wichtig. Wenn deine Modellannahmen nicht passen, darfst du nicht bloß den Algorithmusnamen als Garantie verwenden. Reale Navigationsdienste können zudem weitere Verfahren und Daten einsetzen.",
+    "Was würde passieren, wenn du einfach alle möglichen Routen aufzählst? Überlege, wie viele Wahlmöglichkeiten dazukommen, sobald weitere Orte und Verbindungen im Plan stehen.",
+    "Das vollständige Durchprobieren kann sehr schnell enorm aufwendig werden. Ein passender Algorithmus nutzt die Struktur des Problems, um unnötige Arbeit zu vermeiden. Geschwindigkeit entsteht also nicht nur durch einen schnelleren Prozessor.",
+    "Auch Sortieren lässt sich ganz ohne Training beschreiben. Bubble Sort vergleicht benachbarte Werte und vertauscht sie bei falscher Reihenfolge. Mehrere Durchläufe bringen die Liste nach und nach in Ordnung.",
+    "Der Name erinnert an aufsteigende Blasen. Große Werte wandern im üblichen aufsteigenden Beispiel schrittweise nach hinten. Bei vielen Einträgen können dafür sehr viele Vergleiche nötig sein.",
+    "Quick Sort wählt dagegen ein Trennelement, das Pivot. Die Werte werden in kleinere und größere Bereiche aufgeteilt. Anschließend werden diese Bereiche nach demselben Prinzip weiter sortiert.",
+    "Bei günstigen oder durchschnittlichen Bedingungen braucht das oft wesentlich weniger Arbeit als einfaches Bubble Sort. Eine schlechte Aufteilung kann Quick Sort aber ebenfalls langsam machen. Durchschnitt und ungünstigster Fall sind verschieden.",
+    "Die Vergleichszahlen in einer Tabelle sind deshalb Größenordnungen unter Annahmen. Sie sind keine feste Stoppuhrzeit für jeden Rechner. Die Eingabe und die Umsetzung spielen ebenfalls eine Rolle.",
+    "Ein korrekt begründeter Algorithmus löst seine festgelegte Aufgabe unter passenden Voraussetzungen. Er lernt dadurch nicht von selbst ein fremdes Spiel. Trotzdem kann ein allgemein formulierter Ablauf auf viele passende Eingaben übertragen werden.",
+    "Für die Vergleichsaufgabe erklärst du vollständige Routensuche und Dijkstras gezieltes Verbessern. Benenne, welche Zwischeninformation jeweils aufgehoben wird und welche unnötige Suche eingespart wird.",
+    "Zeichne dafür einen kleinen erlaubten Beispielplan mit positiven Wegzeiten. Prüfe das Ergebnis selbst. So kannst du einen einzelnen Verbesserungsschritt erklären, statt nur dem fertigen Endweg zu vertrauen.",
+    "Wo verbesserst du im Alltag schrittweise einen bekannten Weg? Vielleicht bei Umstiegen oder beim Einkaufen. Welche Ähnlichkeit gibt es, und wo wäre der Vergleich mit Dijkstra zu streng?",
+    "Menschen haben oft unvollständige Informationen und andere Ziele, etwa einen angenehmen Weg. Ein mathematisch kürzester Weg ist nicht automatisch der von dir gewünschte. Auch die Zielgröße ist eine Entscheidung.",
+    "Du kannst jetzt bewusster fragen, was ein Verfahren leistet: feste Regeln, passende Voraussetzungen und überprüfbare Ergebnisse. Lernende Modelle sind spannend, aber sie ersetzen nicht die vielen starken Ideen klassischer Algorithmen."
+  ]
+}

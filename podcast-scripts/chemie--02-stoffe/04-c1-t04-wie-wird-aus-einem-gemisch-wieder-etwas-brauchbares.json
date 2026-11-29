@@ -1,0 +1,27 @@
+{
+ "pathFile":"04-c1-t-04.json", "title":"Wie wird aus einem Gemisch wieder etwas Brauchbares?",
+ "coverage":{"screens":["Welche Eigenschaft hilft beim Trennen?","Was können Sieb und Filter leisten?","Warum helfen unterschiedliche Siedebedingungen?","Wie entsteht eine sinnvolle Prozesskette?","Was kannst du jetzt erklären?"],"cloze":["Trennverfahren","Dichte","Filtrieren","Sedimentieren","Destillation","Chromatografie","Recycling","Stoffeigenschaften"],"compare":"Erklären, weshalb gewöhnliche Filter gelöste Stoffe nicht automatisch entfernen.","reflect":"Sand und gelöstes Salz in Wasser gedanklich mit zwei geeigneten Trennschritten und genanntem Zielprodukt betrachten."},
+ "thinkingAfter":[6,13,19],
+ "turns":[
+  "Ein Gemisch enthält verschiedene Bestandteile. Wie wählen wir eine Trennung, statt einfach irgendein Gerät aufzustellen?",
+  "Zuerst brauchen wir Informationen über die Stoffe und unser gewünschtes Ergebnis. Ein Trennverfahren nutzt Unterschiede zwischen Bestandteilen.",
+  "Teilchengröße, Dichte, Löslichkeit und Siedeverhalten können entscheidend sein. Durch bloße Trennung erzeugen wir nicht einfach neue Elemente.",
+  "Sieben und Filtrieren nutzen passende Größenunterschiede. Ein geeigneter Filter kann ungelöste Teilchen zurückhalten.",
+  "Gelöste Teilchen passieren dagegen viele gewöhnliche Filter. Klareres Wasser ist deshalb nicht automatisch trinkbar oder frei von allen Stoffen.",
+  "Warum entfernt ein gewöhnlicher Papierfilter gelöstes Salz nicht zuverlässig? Denk an den Unterschied zwischen ungelöst und gelöst.",
+  "Beim Sedimentieren sinken geeignete Teilchen ab. Danach kann Dekantieren bedeuten, die darüberliegende Flüssigkeit vorsichtig abzugießen.",
+  "Destillation verbindet Verdampfen mit anschließendem Kondensieren. Eindampfen kann dagegen beispielsweise einen nichtflüchtigen gelösten Stoff zurückgewinnen.",
+  "Chromatografie nutzt unterschiedliche Wechselwirkungen mit zwei Phasen. Welche Methode hilft, hängt also von den Eigenschaften des Gemischs ab.",
+  "Jedes Verfahren braucht passende Bedingungen und kann Verluste oder Grenzen haben. Eine Liste von Geräten allein ist noch kein begründeter Plan.",
+  "Wasseraufbereitung und Recycling kombinieren häufig mehrere Schritte. Ein Filter für grobe Teilchen beseitigt nicht automatisch gelöste Stoffe.",
+  "Unser Beispiel bleibt ein Gedankenplan: Sand und gelöstes Kochsalz befinden sich in Wasser. Ein geeigneter Filter hält hier den ungelösten Sand zurück.",
+  "Das gelöste Salz passiert den gewöhnlichen Papierfilter mit dem Wasser. Welche Trennung könnte danach für das gewünschte Produkt infrage kommen?",
+  "Wenn Salz zurückgewonnen werden soll, passt im Modell das Eindampfen. Soll Wasser zurückgewonnen werden, gehört zum Verdampfen auch Kondensieren.",
+  "Die Reihenfolge begründest du mit den gegebenen Stoffeigenschaften und dem Ziel. Eine improvisierte Destillation zu Hause führen wir nicht aus.",
+  "Untersuche nur Bilder oder freigegebene betreute Schulversuche. Unsere Aufgabe verlangt Planung, keine eigenständige Durchführung.",
+  "Beantworte die Einstiegsfrage mit zwei Fachbegriffen und ergänze ein Beispiel oder eine offene Frage.",
+  "Im Lückentext helfen Trennverfahren, Dichte, Filtrieren und Sedimentieren sowie Destillation, Chromatografie, Recycling und Stoffeigenschaften.",
+  "Erkläre beim Vergleich, weshalb ein Filter gelöste Stoffe nicht automatisch entfernt. Warum folgt aus klarem Wasser keine Trinkbarkeit?",
+  "Wähle für das fiktive Gemisch zwei Schritte und ihre Reihenfolge. Sage ausdrücklich, ob du Salz oder Wasser zurückgewinnen möchtest."
+ ]
+}

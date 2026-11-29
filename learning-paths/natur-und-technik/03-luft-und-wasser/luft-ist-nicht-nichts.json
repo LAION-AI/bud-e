@@ -11,6 +11,13 @@
   "icon": "💧",
   "accent": "teal",
   "minutes": 12,
+  "podcast": {
+    "src": "/learning-audio/lernweg-ce782db7-nwt-luft-ist-nicht-nichts-de-q366a280b95.mp3",
+    "language": "de",
+    "filename": "nwt-luft-ist-nicht-nichts.mp3",
+    "transcript": "/learning-audio/lernweg-ce782db7-nwt-luft-ist-nicht-nichts-de-q366a280b95.txt",
+    "durationSeconds": 207.912
+  },
   "screens": [
     {
       "key": "entdecken-1",

@@ -1,0 +1,22 @@
+{"pathFile":"02-kreisbewegung-im-alltag.json","title":"Warum braucht eine Kurve eine Kraft?","coverage":{"screens":["Auch gleich schnell kann beschleunigt sein","Die Kraft hält die Richtung im Wandel","Enge Kurven verlangen mehr","Warum es sich nach außen anfühlt"],"cloze":["Richtung","Beschleunigung","resultierende Kraft","Zentripetalkraft","Radius","Bezugssystem","Zentrifugalkraft","Tangente"],"compare":"Gerade und Kreisfahrt bei gleichem Tempo bezüglich Geschwindigkeit, Beschleunigung und resultierender Kraft vergleichen.","reflect":"Eine Sport- oder Verkehrskurve für jüngere Lernende erklären und Quelle der nach innen gerichteten Kraft nennen."},"thinkingAfter":[5,12,18],"turns":[
+"Du fährst im Kreis und der Tacho bleibt gleich. Kannst du trotzdem beschleunigen? Ja, denn Geschwindigkeit besitzt Tempo und Richtung.",
+"Bei einer gleichförmigen Kreisbewegung ändert sich ständig die Richtung. Beschleunigung beschreibt eine Änderung der Geschwindigkeit pro Zeit.",
+"Sie zeigt dabei zur Kreismitte. Die augenblickliche Bewegung zeigt tangential entlang der Bahn und nicht zur Mitte.",
+"Zwei Pfeile helfen: einer für die Geschwindigkeit entlang der Tangente, einer für die Beschleunigung zur Mitte.",
+"Warum folgt ein Auto der Kurve statt geradeaus weiterzufahren? Eine resultierende Kraft verändert seine Bewegungsrichtung.",
+"Resultierend heißt gemeinsame Wirkung aller Kräfte. Die nach innen gerichtete resultierende Kraft nennen wir Zentripetalkraft.",
+"Das ist keine zusätzliche geheimnisvolle Kraftart. Auf ebener Straße kann Haftreibung zwischen Reifen und Straße sie bereitstellen.",
+"Bei einer gedachten Kugel am Faden übernimmt die Zugkraft diese Rolle. Ohne passende nach innen gerichtete Kraft bleibt die Kreisbahn nicht erhalten.",
+"Der Kraftbetrag ist Masse mal Tempo zum Quadrat geteilt durch Radius. Radius heißt Abstand von der Kreismitte.",
+"Bei gleicher Masse und gleichem Radius braucht doppeltes Tempo die vierfache Kraft. Bei gleichem Tempo benötigt eine engere Kurve mehr Kraft.",
+"Das liefert keine sichere Fahrgeschwindigkeit. Reifen, Nässe, Straßenform und weitere Bedingungen verändern die tatsächlich verfügbaren Kräfte.",
+"Vergleiche eine gerade Fahrt mit einer Kreisfahrt bei gleichem Tempo. Welche Richtung und welche resultierende Kraft unterscheiden sich?",
+"Im Karussell fühlt es sich oft an, als würde etwas nach außen drücken. Die Erklärung hängt vom gewählten Bezugssystem ab.",
+"Von außen gesehen würde der Körper ohne Kreisführung zunächst geradeaus weiterlaufen. Der Sitz übt die für die Kurve nötige Kraft nach innen aus.",
+"Im mitdrehenden Bezugssystem verwendet man zusätzlich die nach außen gerichtete Zentrifugalkraft als Trägheitskraft.",
+"Sie ist keine zusätzliche Wechselwirkung mit einem Gegenstand. Beide Beschreibungen können passen, dürfen aber nicht unbemerkt vermischt werden.",
+"Wird eine gedachte Kreisführung gelöst, verläuft die Anfangsbewegung entlang der Tangente. Weitere Kräfte können sie anschließend verändern.",
+"Eine Tangente ist die Gerade, die den Kreis am betreffenden Ort berührt. Sie zeigt nicht radial durch die Kreismitte nach außen.",
+"Erkläre eine Kurve im Sport oder Verkehr für jüngere Lernende. Was liefert dort die tatsächlich nach innen wirkende Kraft?",
+"Im Lückentext helfen Richtung, Beschleunigung, resultierende Kraft, Zentripetalkraft, Radius, Bezugssystem, Zentrifugalkraft und Tangente."
+]}

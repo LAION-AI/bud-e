@@ -1,0 +1,49 @@
+{
+  "pathFile": "fair-forschen.json",
+  "title": "Woher weißt du, ob das stimmt?",
+  "thinkingAfter": [
+    8,
+    18
+  ],
+  "coverage": {
+    "screens": [
+      "Erst schauen, dann erklären",
+      "Nur eine Sache ändern",
+      "Eine Zahl braucht eine Einheit"
+    ],
+    "cloze": [
+      "Beobachtung",
+      "Vermutung",
+      "eine",
+      "Protokoll",
+      "Einheit",
+      "Skala",
+      "Lupe",
+      "genau"
+    ],
+    "compare": "Zwei Teams vergleichen Küchenrollen. Team A verändert Sorte und Stückgröße, Team B nur die Sorte. Welches Ergebnis ist aussagekräftiger? Begründe in zwei Sätzen.",
+    "reflect": "Welche Frage aus deinem Alltag würdest du fair testen? Nenne eine Sache, die du änderst, und zwei Dinge, die gleich bleiben sollen."
+  },
+  "turns": [
+    "Du hörst: Diese Küchenrolle saugt am besten. Woher wissen wir das eigentlich? Heute wirst du selbst zur Forscherin oder zum Forscher und machst aus einer Behauptung eine prüfbare Frage.",
+    "Zuerst beobachtest du. Das heißt: Du beschreibst, was du tatsächlich siehst oder misst. Zum Beispiel: Die Pflanze neigt ihren Stängel zum Fenster.",
+    "Eine Vermutung ist deine mögliche Erklärung. Vielleicht wächst sie dorthin, weil dort mehr Licht ankommt. Beobachtung und Erklärung gehören zusammen, sind aber nicht dasselbe.",
+    "Du kannst beides getrennt notieren: Ich sehe dies. Vielleicht liegt es daran. So merkst du später leichter, was du wirklich geprüft hast.",
+    "Eine Lupe vergrößert kleine Dinge. Ein Mikroskop zeigt noch kleinere Strukturen. Beschrifte deine Zeichnung nur mit Dingen, die du tatsächlich erkennen kannst.",
+    "Beim Küchenrollenvergleich möchtest du herausfinden, welche Sorte mehr Wasser aufnimmt. Dafür sollen beide Sorten möglichst dieselbe Chance bekommen.",
+    "Verwende gleich große Stücke, gleich viel Wasser und dieselbe Wartezeit. Ändere nur die Sorte. Dann passt ein beobachteter Unterschied eher zu deiner Frage.",
+    "Ein Team nimmt von Sorte A ein großes Stück und von Sorte B ein kleines. Was könnte einen Unterschied erklären: die Sorte oder die Größe? Überlege, warum der Versuch noch nicht fair ist.",
+    "Du kannst die beiden Einflüsse dabei nicht trennen. Deshalb ist das Ergebnis noch kein guter Beleg für die bessere Sorte. Eine neue faire Versuchsanordnung hilft mehr als eine laute Behauptung.",
+    "Wiederhole den Versuch. Ein einzelnes Ergebnis kann zufällig abweichen, etwa weil etwas verschüttet wurde. Schreibe solche Probleme ehrlich auf, statt sie zu verstecken.",
+    "Deine Aufzeichnung heißt Protokoll. Darin stehen Frage, Vermutung, Durchführung, Beobachtung und Ergebnis. Ein anderer Mensch soll verstehen können, was du getan hast.",
+    "Wenn deine Vermutung nicht passt, änderst du die Erklärung, nicht heimlich die Messwerte. Ein überraschendes Ergebnis kann gerade das Spannendste am Forschen sein.",
+    "Eine Zahl allein reicht beim Messen meist nicht. Fünfhundert was? Milliliter in einer Flasche oder Gramm auf einer Waage bedeuten unterschiedliche Dinge.",
+    "Die Einheit sagt, welche Größe beschrieben wird. Volumen bedeutet, wie viel Raum etwas einnimmt. Bei Flüssigkeiten begegnen dir dafür zum Beispiel Milliliter.",
+    "Für die Länge eines Stifts passt ein Lineal mit Zentimetern und Millimetern. Für eine Apfelmasse eine Waage mit Gramm. Wähle das Gerät passend zur Frage.",
+    "Eine Skala besteht aus zugeordneten Strichen und Zahlen. Lies den Messzylinder auf Augenhöhe ab. Ein schräger Blick kann den abgelesenen Wert verändern.",
+    "Messgeräte sind nicht beliebig genau. Ein Lineal mit Millimeterstrichen verrät keine winzigen Millionstel Millimeter. Schreibe nur eine Genauigkeit auf, die dein Gerät tatsächlich unterstützt.",
+    "Welche Alltagsfrage möchtest du selbst untersuchen? Vielleicht welche erlaubte Papierform weiter fliegt. Welche eine Sache änderst du und welche zwei Dinge bleiben gleich?",
+    "Besprich Versuche vorher mit der Lehrkraft. Unbekannte Stoffe werden nicht probiert oder vermischt. Neugier braucht keine gefährlichen Überraschungen.",
+    "Du kannst jetzt eine Aussage fair prüfen: genau beobachten, eine Vermutung formulieren, sinnvoll messen und ehrlich festhalten. Wissenschaft beginnt nicht mit Rechtbehalten, sondern mit einer guten Frage."
+  ]
+}

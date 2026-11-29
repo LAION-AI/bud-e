@@ -1,4 +1,5 @@
 import { CODE_DOWNLOAD_INSTRUCTIONS } from "../../utils/codeDownload.ts";
+import { speechNotesInstruction } from "../../utils/speechNotes.ts";
 // routes/api/chat.ts
 import { Handlers } from "$fresh/server.ts";
 import { ServerSentEventStream } from "https://deno.land/std@0.210.0/http/server_sent_event_stream.ts";
@@ -759,6 +760,7 @@ async function getModelResponseStream(
   orVlmModel: string = "",
   rqLlmModel: string = "",
   rqVlmModel: string = "",
+  speechNotes = false,
 ) {
   // An OpenRouter key bypasses the middleware: the model, the provider policy
   // and the URL are all decided further down, in step 7. A Requesty key does
@@ -827,6 +829,9 @@ async function getModelResponseStream(
   const toolSection = buildToolSection(toolFlags, lang);
   if (toolSection) useThisSystemPrompt += "\n\n" + toolSection;
   useThisSystemPrompt += "\n\n" + CODE_DOWNLOAD_INSTRUCTIONS;
+  if (speechNotes && !isCorrectionInLastMessage) {
+    useThisSystemPrompt += "\n\n" + speechNotesInstruction(lang);
+  }
   messages.unshift({ role: "system", content: useThisSystemPrompt });
 
   // 4b) Sanitize multimodal content before forwarding upstream.
@@ -1432,6 +1437,7 @@ export const handler: Handlers = {
       payload.orVlmModel,
       payload.rqLlmModel,
       payload.rqVlmModel,
+      payload.speechNotes === true,
     );
   },
 
@@ -1493,6 +1499,7 @@ export const handler: Handlers = {
       payload.orVlmModel,
       payload.rqLlmModel,
       payload.rqVlmModel,
+      payload.speechNotes === true,
     );
   },
 

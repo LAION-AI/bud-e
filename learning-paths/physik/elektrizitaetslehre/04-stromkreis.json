@@ -11,6 +11,13 @@
   "icon": "⚡",
   "accent": "amber",
   "minutes": 12,
+  "podcast": {
+    "src": "/learning-audio/elektrizitaetslehre-stromkreis-de.mp3",
+    "language": "de",
+    "filename": "stromkreis.mp3",
+    "transcript": "/learning-audio/elektrizitaetslehre-stromkreis-de.txt",
+    "durationSeconds": 252.36
+  },
   "screens": [
     {
       "key": "vorbereiten",

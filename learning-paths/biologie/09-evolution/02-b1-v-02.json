@@ -1,0 +1,286 @@
+{
+  "key": "b1-v02-warum-werden-manche-bakterien-gegen-ein-mittel-unempfindlich",
+  "title": {
+    "de": "Warum werden manche Bakterien gegen ein Mittel unempfindlich?",
+    "en": "Why can some bacteria become resistant?"
+  },
+  "summary": {
+    "de": "Ein Mittel wirkt nicht mehr gegen manche Bakterien. Haben sie sich absichtlich angepasst – oder verändert sich, welche Varianten überleben?",
+    "en": "A treatment no longer works against some bacteria. Did they adapt on purpose, or did the surviving variants change?"
+  },
+  "icon": "🦎",
+  "accent": "amber",
+  "minutes": 20,
+  "screens": [
+    {
+      "key": "entdecken-1",
+      "title": {
+        "de": "Sind Individuen einer Art identisch?",
+        "en": "Are members of a species identical?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Ein Mittel wirkt nicht mehr gegen manche Bakterien. Haben sie sich absichtlich angepasst – oder verändert sich, welche Varianten überleben? Variation bedeutet Unterschiede innerhalb einer Population. Mutationen können neue Varianten erzeugen; viele Unterschiede sind vererbbar. Nicht jede Variante hat überall denselben Vorteil. Eine Population verändert sich anders als ein einzelnes Tier, das im Laufe seines Lebens etwas lernt.",
+            "en": "A treatment no longer works against some bacteria. Did they adapt on purpose, or did the surviving variants change? Variation means differences within a population. Mutations can produce variants, some heritable. A variant is not advantageous everywhere. Population change differs from an individual learning."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Was ist der Unterschied zwischen dem Lernen eines Tieres und der Veränderung einer Population über Generationen? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "How does an animal learning differ from a population changing over generations? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-2",
+      "title": {
+        "de": "Was verändert die Umwelt?",
+        "en": "What does the environment change?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Selektion beschreibt unterschiedlichen Fortpflanzungserfolg unter bestimmten Bedingungen. Trägt eine Variante zu mehr überlebenden Nachkommen bei, kann sie häufiger werden. Der Erreger entscheidet nicht, sich passend umzubauen. Die Umwelt sortiert vorhandene Unterschiede mit, statt gezielt die benötigte Veränderung zu bestellen.",
+            "en": "Selection means differing reproductive success under particular conditions. Helpful heritable variants may become common. Organisms do not decide to mutate to match a need. Offspring inherit variants."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Warum kann eine bereits vorhandene Variante unter neuen Bedingungen häufiger werden? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "Why can an existing variant become more common under new conditions? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-3",
+      "title": {
+        "de": "Warum sieht es nach Absicht aus?",
+        "en": "Why can it look intentional?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Anpassung entsteht über Generationen durch solche Prozesse, nicht durch einen Zukunftsplan. Bei Resistenz überleben unter einer Belastung manche Varianten eher und vermehren sich. Das erklärt Häufigkeitsänderungen. Es ist keine Anleitung zur Medikamentenanwendung; Behandlungsentscheidungen gehören zu medizinischen Fachleuten.",
+            "en": "Adaptation develops over generations without a future plan. Resistance can spread when variants survive and reproduce more successfully. This explains frequency change, not personal medication use."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Korrigiere: „Die Bakterien haben gemerkt, dass sie eine Resistenz brauchen.“ Ein Satz oder eine kleine Skizze reicht.",
+            "en": "Correct: “The bacteria realised they needed resistance.” One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-4",
+      "title": {
+        "de": "Lässt sich das auf andere Arten übertragen?",
+        "en": "Can this apply to other species?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Vererbung, Unterschiede und Fortpflanzung verbinden viele Evolutionsbeispiele. Welche Merkmale günstig sind, hängt von Bedingungen ab. Wenn sich die Umgebung verändert, kann ein bisheriger Vorteil verschwinden. Das Modell erklärt weder moralischen Wert noch eine allgemeine Leiter vom schlechteren zum besseren Lebewesen.",
+            "en": "Inheritance, variation and reproduction connect many evolutionary examples. Advantages depend on conditions and may disappear. Evolution provides no moral ranking or universal ladder of progress."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Warum kann ein Merkmal in einer Umgebung günstig und in einer anderen ungünstig sein? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "Why can a trait be helpful in one environment but unhelpful in another? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "zusammenhaenge",
+      "title": {
+        "de": "Was kannst du jetzt erklären?",
+        "en": "What can you explain now?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Zurück zur Einstiegsfrage: „Warum werden manche Bakterien gegen ein Mittel unempfindlich?“ Die Merktabelle verbindet die vier Erklärungen. Wähle zwei davon und zeige, wie sie dir beim Beantworten helfen.",
+            "en": "Return to the opening question: “Why can some bacteria become resistant?” The memory table connects four explanations. Choose two and show how they help you answer it."
+          }
+        },
+        {
+          "kind": "table",
+          "caption": {
+            "de": "Vier Zusammenhänge zum Merken",
+            "en": "Four connections to remember"
+          },
+          "head": [
+            {
+              "de": "Deine Frage",
+              "en": "Your question"
+            },
+            {
+              "de": "Die wichtige Idee",
+              "en": "The important idea"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "de": "Sind Individuen einer Art identisch?",
+                "en": "Are members of a species identical?"
+              },
+              {
+                "de": "Variation bedeutet Unterschiede innerhalb einer Population.",
+                "en": "Variation means differences within a population."
+              }
+            ],
+            [
+              {
+                "de": "Was verändert die Umwelt?",
+                "en": "What does the environment change?"
+              },
+              {
+                "de": "Selektion beschreibt unterschiedlichen Fortpflanzungserfolg unter bestimmten Bedingungen.",
+                "en": "Selection means differing reproductive success under particular conditions."
+              }
+            ],
+            [
+              {
+                "de": "Warum sieht es nach Absicht aus?",
+                "en": "Why can it look intentional?"
+              },
+              {
+                "de": "Anpassung entsteht über Generationen durch solche Prozesse, nicht durch einen Zukunftsplan.",
+                "en": "Adaptation develops over generations without a future plan."
+              }
+            ],
+            [
+              {
+                "de": "Lässt sich das auf andere Arten übertragen?",
+                "en": "Can this apply to other species?"
+              },
+              {
+                "de": "Vererbung, Unterschiede und Fortpflanzung verbinden viele Evolutionsbeispiele.",
+                "en": "Inheritance, variation and reproduction connect many evolutionary examples."
+              }
+            ]
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "🧩",
+          "title": {
+            "de": "Dein nächster Schritt",
+            "en": "Your next step"
+          },
+          "text": {
+            "de": "Beantworte die Einstiegsfrage mit zwei passenden Fachbegriffen. Ergänze ein eigenes Beispiel oder eine Frage, die noch offen ist. Danach kommen die drei Abschlussaufgaben.",
+            "en": "Answer the opening question using two relevant terms. Add your own example or an unresolved question. The three final activities follow next."
+          }
+        },
+        {
+          "kind": "sources",
+          "items": [
+            {
+              "label": {
+                "de": "Hamburg: Biologie, Gymnasium",
+                "en": "Hamburg: biology curriculum"
+              },
+              "url": "https://dokumente.hamburg.de/resource/blob/798502/841e2c216f485a6f79d3e6705a65294d/biologie-data.pdf#page=23"
+            },
+            {
+              "label": {
+                "de": "Hamburg: Biologie, Stadtteilschule",
+                "en": "Hamburg: comprehensive school biology"
+              },
+              "url": "https://dokumente.hamburg.de/resource/blob/798368/4a4ae47a31b14fb40d06d07b4ebfe405/biologie-data.pdf#page=26"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "kind": "cloze",
+      "title": {
+        "de": "1. Lückentext",
+        "en": "1. Fill in the blanks"
+      },
+      "intro": {
+        "de": "Ergänze die acht Lücken mit passenden Begriffen aus den Erklärungen. Du darfst zurückblättern.",
+        "en": "Complete the eight gaps using terms from the explanations. You may look back."
+      },
+      "text": {
+        "de": "Zur Erinnerung: ___ bedeutet Unterschiede innerhalb einer ___. Nicht jede Variante hat überall denselben ___. ___ beschreibt unterschiedlichen Fortpflanzungserfolg unter bestimmten Bedingungen. Trägt eine Variante zu mehr überlebenden ___ bei, kann sie häufiger werden. ___ entsteht über Generationen durch solche Prozesse, nicht durch einen Zukunftsplan. Bei ___ überleben unter einer Belastung manche Varianten eher und vermehren sich. ___, Unterschiede und Fortpflanzung verbinden viele Evolutionsbeispiele.",
+        "en": "Remember: ___ means differences within a ___. ___ means differing reproductive success under particular conditions. ___ inherit variants. ___ develops over generations without a future plan. ___ can spread when variants survive and reproduce more successfully. ___, variation and reproduction connect many evolutionary examples. ___ depend on conditions and may disappear."
+      }
+    },
+    {
+      "kind": "compare",
+      "title": {
+        "de": "2. Erklären und vergleichen",
+        "en": "2. Explain and compare"
+      },
+      "intro": {
+        "de": "Erkläre den Zusammenhang in drei bis fünf Sätzen. Nutze passende Begriffe und begründe deine Antwort.",
+        "en": "Explain the connection in three to five sentences. Use relevant terms and justify your answer."
+      },
+      "text": {
+        "de": "Unterscheide Selektion von zielgerichteter Gewöhnung.",
+        "en": "Distinguish selection across generations from an individual deliberately adapting."
+      }
+    },
+    {
+      "kind": "reflect",
+      "title": {
+        "de": "3. Deine Idee für den Alltag",
+        "en": "3. Your idea for everyday life"
+      },
+      "intro": {
+        "de": "Entwickle eine eigene Idee und begründe sie. Mehrere Antworten sind möglich; entscheidend ist deine nachvollziehbare Erklärung.",
+        "en": "Develop and justify your own idea. Several answers are possible; what matters is your reasoning."
+      },
+      "text": {
+        "de": "Eine Überschrift lautet: „Bakterien bauen absichtlich einen Schutz gegen Medikamente.“ Ersetze sie durch eine kurze, spannende und fachlich richtige Überschrift. Begründe die Änderung.",
+        "en": "A headline says: “Bacteria deliberately build protection against medicines.” Replace it with a short, engaging, accurate headline and explain your change."
+      }
+    }
+  ]
+}

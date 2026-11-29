@@ -1,0 +1,33 @@
+{
+ "pathFile":"06-aufloesung-und-mikroskope.json", "title":"Warum macht mehr Zoom nicht mehr sichtbar?",
+ "coverage":{"screens":["Warum trennt Zoom keine verschwommenen Punkte?","Größer kann feinere Winkel trennen","Warum zählt beim Mikroskop der Lichtkegel?","Kann man die Beugungsgrenze umgehen?"],"cloze":["Vergrößerung","Auflösung","Beugung","Airy-Muster","Durchmesser","Apertur","Kontrast","Lokalisierung"],"compare":"Digitales Vergrößern und ein größeres beugungsbegrenztes Teleskop bezüglich verfügbarer Information vergleichen.","reflect":"Eine ehrliche Mikroskopkamera-Werbekarte mit drei aussagekräftigen Angaben statt bloßem Zoomwert entwerfen."},
+ "thinkingAfter":[6,13,20],
+ "turns":[
+  "Warum zeigt ein stark vergrößertes Bild manchmal nur größere Flecken statt neuer Einzelheiten? Vergrößerung und Auflösung sind verschieden.",
+  "Vergrößerung beschreibt die Darstellungsgröße. Auflösung fragt, ob benachbarte Strukturen unterscheidbar bleiben; Kontrast betrifft den Unterschied zum Hintergrund.",
+  "Selbst ein ideales Objektiv bildet einen Lichtpunkt durch seine begrenzte Öffnung nicht als mathematischen Punkt ab. Beugung erzeugt ein Intensitätsmuster.",
+  "Bei einer kreisförmigen Öffnung heißt es Airy-Muster: ein helles Zentrum mit schwächeren Ringen. Nahe Punktquellen erzeugen überlappende Muster.",
+  "Werden sie einem einzelnen Fleck zu ähnlich, wird ihre Trennung schwierig. Mehr Bildschirmpixel stellen fehlende optische Information nicht einfach wieder her.",
+  "Software kann mit zusätzlichen Daten und Annahmen helfen. Erzeugte Details dürfen aber nicht einfach als direkt gemessene Strukturen ausgegeben werden.",
+  "Welche neue Information müsste tatsächlich hinzukommen, um zwei Quellen statt eines bloß vergrößerten Flecks zu belegen?",
+  "Eine größere wirksame Teleskopöffnung sammelt mehr Licht und verkleinert unter passenden Bedingungen den Beugungsfleck. Das ist mehr als bloßer Zoom.",
+  "Das Rayleigh-Kriterium bietet eine Orientierung für zwei gleich helle unabhängige Punktquellen hinter einer kreisförmigen Öffnung.",
+  "Es nennt sie gerade getrennt, wenn das zentrale Maximum des einen Musters beim ersten Minimum des anderen liegt.",
+  "Für kleine Winkel gilt näherungsweise: Winkel gleich eins Komma zweiundzwanzig mal Wellenlänge, das gesamte Produkt geteilt durch Öffnungsdurchmesser.",
+  "Der Winkel ist im Bogenmaß angegeben. Größerer Durchmesser oder kleinere Wellenlänge verbessert diese ideale Winkelauflösung.",
+  "Luftunruhe, Linsenfehler, Kontrast und Rauschen können stärker begrenzen. Das Kriterium ist keine harte Naturgrenze für jede moderne Auswertung.",
+  "Beim Mikroskop zählt der erfasste Lichtkegel. Die numerische Apertur verbindet seinen Öffnungswinkel mit dem Brechungsindex zwischen Probe und Objektiv.",
+  "Ein größerer erfasster Lichtkegel kann feinere räumliche Information zugänglich machen. Bildschirmgröße allein beschreibt diese Fähigkeit nicht.",
+  "Ein charakteristischer kleinster Abstand liegt bei üblicher beugungsbegrenzter Betrachtung ungefähr bei Wellenlänge geteilt durch das gesamte Produkt zwei mal numerische Apertur.",
+  "Der genaue Vorfaktor hängt vom Kriterium und von der Beleuchtung ab. Immersionsöl kann bei dafür ausgelegten Objektiven die Apertur erhöhen.",
+  "Es ist keine beliebige Flüssigkeit zum Nachfüllen. Präparation, Beleuchtung und Kontrast bleiben ebenfalls wichtig.",
+  "Warum kann ein geometrisch trennbares, fast durchsichtiges Detail trotzdem im Hintergrund verschwinden?",
+  "Superauflösungsverfahren verändern Annahmen der gewöhnlichen Bildentstehung. Manche lassen geeignete fluoreszierende Moleküle zeitlich getrennt aufleuchten.",
+  "Aus vielen Photonen eines isolierten Leuchtpunkts kann man dessen Position genauer bestimmen als die Breite seines Beugungsflecks.",
+  "Die Lokalisierung eines einzelnen Punkts ist nicht dasselbe wie die Trennung zweier gleichzeitig überlagerter Punkte. Die Beugung verschwindet nicht.",
+  "Markierungen, genügend Nachweise und verlässliche Auswertung sind nötig; Probenbewegung kann begrenzen. Eine Karte soll gemessene und rekonstruierte Teile unterscheiden.",
+  "Vergleiche digitalen Zoom mit größerer Teleskopöffnung. Welche Information kommt hinzu, und was bleibt bei bloßer Vergrößerung unverändert?",
+  "Im Lückentext helfen Vergrößerung, Auflösung, Beugung, Airy-Muster, Durchmesser, Apertur, Kontrast und Lokalisierung.",
+  "Entwirf eine ehrliche Mikroskopkamera-Werbekarte. Welche drei Angaben zu Methode, Auflösung oder Kontrast sind hilfreicher als tausendfacher Zoom?"
+ ]
+}

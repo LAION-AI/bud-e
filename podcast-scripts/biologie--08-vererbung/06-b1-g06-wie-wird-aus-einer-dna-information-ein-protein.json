@@ -1,0 +1,35 @@
+{
+  "pathFile": "06-b1-g-06.json",
+  "title": "Wie wird aus einer DNA-Information ein Protein?",
+  "coverage": {
+    "screens": ["Ist ein Gen schon ein fertiges Protein?", "Was wird bei der Transkription hergestellt?", "Wie wird die Information übersetzt?", "Warum ist der Weg nicht immer gleich einfach?", "Was kannst du jetzt erklären?"],
+    "cloze": ["Genexpression", "Transkription", "Proteinprodukt", "Vorlage", "Ribosom", "Codon", "Proteine", "Regulation"],
+    "compare": "Transkription und Translation hinsichtlich Ort, Vorlage und Produkt vergleichen.",
+    "reflect": "Die Vorstellung eines fertig verpackten Merkmals mit RNA, Protein und Zellumgebung verbessern."
+  },
+  "thinkingAfter": [5, 12, 19],
+  "turns": [
+    "Liegt in einem Gen schon ein fertiges Protein bereit, das die Zelle nur noch auspacken muss?",
+    "Nein. Ein Gen enthält Information, nicht das fertige Protein. Genexpression bezeichnet die Nutzung genetischer Information.",
+    "In unserem einfachen Modell führen Transkription und Translation zu einem Proteinprodukt. Zwischen Information und sichtbarem Merkmal liegen weitere Schritte.",
+    "Ein Gen ist also kein winziger direkt sichtbarer Charakterzug. Welche Station könnte zwischen Information und Protein liegen?",
+    "Bei der Transkription dient ein DNA-Abschnitt als Vorlage. Anhand davon wird RNA hergestellt, die anschließend verarbeitet werden kann.",
+    "Dabei wird nicht immer die gesamte DNA gleichzeitig abgeschrieben. Die Zelle nutzt bestimmte Abschnitte entsprechend ihren Vorgängen.",
+    "In Zellen mit Zellkern findet die Transkription im Zellkern statt. Die spätere Translation läuft an Ribosomen im Zellplasma ab.",
+    "Was war noch einmal Vorlage und was Produkt bei der Transkription? Halte kurz inne und formuliere es selbst.",
+    "Eine passende RNA-Abschrift heißt Boten-RNA oder mRNA. Sie kann nach Verarbeitung zum Ribosom gelangen.",
+    "Das Ribosom liest bei der Translation die mRNA. Je drei RNA-Basen bilden ein Codon, also ein Lesepaket.",
+    "Transportmoleküle namens tRNA bringen passende Aminosäuren. Diese sind Bausteine von Proteinen und werden am Ribosom zu einer Kette verknüpft.",
+    "Die Kette muss sich anschließend passend falten. Ihre Form und die Zellumgebung beeinflussen, welche Funktion sie erfüllen kann.",
+    "Verbinde die Aufgaben: Was liest das Ribosom, was bringt die tRNA, und was geschieht mit den Aminosäuren?",
+    "Proteine können unterschiedliche Aufgaben übernehmen, zum Beispiel als Enzym oder als Strukturbaustein in einer Zelle.",
+    "Auch Regulation und Zellumgebung beeinflussen die Wirkung. Deshalb folgt aus einer ähnlichen Sequenz nicht unter allen Bedingungen derselbe sichtbare Effekt.",
+    "Unterscheide also Information, Herstellung und tatsächliche Funktion. Warum reicht die Herstellung allein nicht, um jedes Merkmal sicher vorherzusagen?",
+    "Kehre zur Eingangsfrage zurück und nutze zwei Fachbegriffe. Ergänze ein eigenes Beispiel oder eine Frage, die noch offen ist.",
+    "Im Lückentext helfen Genexpression, Transkription, Proteinprodukt und Vorlage. Auch Ribosom, Codon, Proteine und Regulation kommen vor.",
+    "Beim Vergleich ordne beiden Schritten jeweils Ort, Vorlage und Produkt zu. Bleibe dabei bei unserem Modell einer Zelle mit Zellkern.",
+    "Die Transkription nutzt DNA als Vorlage für RNA. Die Translation liest mRNA am Ribosom und verknüpft Aminosäuren zu einer Kette.",
+    "Zum Schluss prüfe die Behauptung, ein Gen sei ein fertig verpacktes Merkmal. Verbessere sie mit RNA, Protein und Zellumgebung.",
+    "Der Weg von Information zur Wirkung hat mehrere Stationen. Welche davon findest du besonders wichtig für deine Erklärung?"
+  ]
+}

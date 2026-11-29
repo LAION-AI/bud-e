@@ -142,6 +142,49 @@ Deno.test("personal API: ciphertext-only registration, authenticated reads, cros
       }, cookie),
     );
     assertEquals(response.status, 200);
+    const fileId = "file:" + crypto.randomUUID();
+    const random = new Uint8Array(6_400_000);
+    for (let i = 0; i < random.length; i += 65536) {
+      crypto.getRandomValues(random.subarray(i, i + 65536));
+    }
+    const file = await encryptPersonal(keys.key, slug, fileId, {
+      name: "Opaque.bin",
+      mime: "application/octet-stream",
+      data: toBase64(random),
+    });
+    const writes = [{ id: fileId, revision: 0, value: toBase64(file) }];
+    response = await call("PUT", request("PUT", { slug, writes }, cookie));
+    assertEquals(response.status, 413);
+    response = await call(
+      "PUT",
+      request("PUT", { slug, writes }, "", undefined, "?upload=" + slug),
+    );
+    assertEquals(response.status, 401);
+    response = await call(
+      "PUT",
+      request("PUT", { slug, writes }, cookie, undefined, "?upload=otherroom"),
+    );
+    assertEquals(response.status, 401);
+    response = await call(
+      "PUT",
+      request("PUT", { slug, writes }, cookie, undefined, "?upload=" + slug),
+    );
+    assertEquals(response.status, 200);
+    response = await call(
+      "GET",
+      request(
+        "GET",
+        undefined,
+        cookie,
+        undefined,
+        "?slug=" + slug + "&id=" + fileId,
+      ),
+    );
+    assertEquals(response.status, 200);
+    assertEquals(
+      fromBase64((await response.json()).value).byteLength,
+      file.byteLength,
+    );
     response = await call(
       "POST",
       request("POST", { action: "logout" }, cookie),

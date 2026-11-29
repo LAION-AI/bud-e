@@ -1,0 +1,27 @@
+{
+ "pathFile":"04-b2-n-04.json", "title":"Wie wird aus Licht oder Druck ein Nervensignal?",
+ "coverage":{"screens":["Ist ein Reiz schon eine elektrische Nachricht?","Was bedeutet primäre Sinneszelle?","Was macht eine sekundäre Sinneszelle?","Warum werden Kontraste verstärkt?","Was kannst du jetzt erklären?"],"cloze":["Reiztransduktion","Rezeptorpotenzial","Aktionspotenzial","primäre","sekundäre","Nervenzelle","Inhibition","Wahrnehmung"],"compare":"Graduelles Rezeptorpotenzial und Alles-oder-nichts-Aktionspotenzial vergleichen.","reflect":"Die falsche Aussage über stärkere Aktionspotenziale und höhere elektrische Kurven korrigieren."},
+ "thinkingAfter":[6,13,19],
+ "turns":[
+  "Ein Lichtreiz trifft auf ein Sinnesorgan, ein anderer Reiz übt Druck aus. Wie wird daraus Information für das Nervensystem?",
+  "Reiztransduktion bezeichnet die Umwandlung eines passenden Reizes in ein zelluläres Signal. Der Reiz selbst ist noch nicht die weitergeleitete Nachricht.",
+  "Ein Rezeptorpotenzial verändert sich graduell mit dem Reiz. Seine Größe kann also unterschiedlich ausfallen, statt nur zwei feste Zustände anzunehmen.",
+  "Ein Aktionspotenzial folgt dagegen dem Alles-oder-nichts-Prinzip. Eine höhere elektrische Kurve ist deshalb nicht automatisch ein stärkeres Aktionspotenzial.",
+  "Reizenergie und spätere Signalform sind verschiedene Dinge. Wie würdest du graduell und Alles oder nichts miteinander vergleichen?",
+  "Bei einer primären Sinneszelle übernimmt dieselbe Zelle die Aufnahme und kann im eigenen neuronalen Fortsatz Aktionspotenziale weitergeben.",
+  "Das bedeutet nicht, dass jeder Reiz automatisch dieselbe Signalfolge erzeugt. Reizstärke und weitere Bedingungen bleiben wichtig.",
+  "Eine sekundäre Sinneszelle arbeitet anders: Sie überträgt Information zunächst chemisch an eine nachgeschaltete Nervenzelle.",
+  "Dort können anschließend weitergeleitete Aktionspotenziale entstehen. Das Rezeptorpotenzial der Sinneszelle ist eine andere Messgröße als diese Signalfolge.",
+  "Zeichne dir gedanklich zwei Zellen und ihre Verbindung. Warum wäre eine einzige durchgehende Linie für dieses Modell unvollständig?",
+  "Auch danach wird Information verarbeitet. Ein vereinfachtes Modell für Kontrastverstärkung heißt laterale Inhibition.",
+  "Dabei können benachbarte Signalwege einander hemmen. Unterschiede zwischen ihnen werden dadurch stärker hervorgehoben.",
+  "Wahrnehmung ist also nicht bloß die unveränderte Weiterleitung einer Nachricht. Schon die beteiligten Signalwege verarbeiten Information.",
+  "Das Modell erklärt einen möglichen Kontrasteffekt, aber nicht sämtliche Vorgänge jedes Sinnesorgans auf dieselbe Weise.",
+  "Wie könnte die Hemmung von Nachbarwegen helfen, eine Grenze zwischen hell und dunkel deutlicher hervorzuheben?",
+  "Beantworte die Einstiegsfrage mit zwei Fachbegriffen und ergänze ein eigenes Beispiel oder eine offene Frage.",
+  "Für den Lückentext helfen Reiztransduktion, Rezeptorpotenzial, Aktionspotenzial und primäre sowie sekundäre Sinneszelle, Nervenzelle, Inhibition und Wahrnehmung.",
+  "Vergleiche dann Rezeptorpotenzial und Aktionspotenzial. Welche Größe kann graduell variieren, und welches Signal folgt dem Alles-oder-nichts-Prinzip?",
+  "Korrigiere die Bildunterschrift, jede höhere elektrische Kurve zeige ein stärkeres Aktionspotenzial. Unterscheide zuerst, welches Signal überhaupt dargestellt wird.",
+  "Mit dieser Unterscheidung kannst du Zellgrenzen, Reizumwandlung und Weiterleitung genauer beschreiben, ohne verschiedene elektrische Messgrößen zu vermischen."
+ ]
+}

@@ -1,0 +1,57 @@
+{
+  "pathFile": "02-teilchen-auf-kurs.json",
+  "title": "Wie lenkt man etwas, das kein Lenkrad hat?",
+  "thinkingAfter": [
+    8,
+    16,
+    24
+  ],
+  "coverage": {
+    "screens": [
+      "Ein Feld kann Tempo oder Richtung verändern",
+      "Eine Kraft, die im idealen Fall nicht schneller macht",
+      "Ein seitlicher Ladungsstau wird zum Signal",
+      "Teilchen sortieren, ohne sie anzufassen"
+    ],
+    "cloze": [
+      "Kraft",
+      "Spannung",
+      "Lorentzkraft",
+      "Kreisbahn",
+      "Bewegungsenergie",
+      "Hall-Spannung",
+      "Geschwindigkeitsfilter",
+      "Massenspektrometer"
+    ],
+    "compare": "Elektrische und magnetische Felder bei Energiezufuhr und Ablenkung vergleichen; gerade Bahn durch Kräftegleichgewicht erklären.",
+    "reflect": "Eine Ausstellung zu Hall-Sensor oder Massenspektrometer mit Signal, unsichtbarem Vorgang und Deutungsgrenze entwerfen."
+  },
+  "turns": [
+    "Wie lenken wir ein Elektron, ohne es anzufassen? Ein elektrisches Feld übt eine Kraft auf seine Ladung aus.",
+    "Die Kraft ist Ladung q mal Feldstärke E. Positive Ladungen beschleunigen in Feldrichtung, negative entgegen der Feldrichtung.",
+    "Beschleunigung kann Tempo, Richtung oder beides ändern. Welche Bahn entsteht, hängt auch von der Eintrittsgeschwindigkeit ab.",
+    "Entlang eines homogenen Feldes kann ein Teilchen schneller oder langsamer werden. Bei seitlichem Eintritt ist die Bahn ohne weitere Kräfte gekrümmt.",
+    "Durchläuft es eine beschleunigende Spannung U, wächst seine Bewegungsenergie um den Betrag seiner Ladung mal U.",
+    "Ein Elektronenvolt ist die Energieänderung einer Elementarladung bei einem Volt. Es ist eine Energieeinheit und keine Spannung.",
+    "Mehr Strahlstrom bedeutet mehr transportierte Ladung pro Zeit. Daraus folgt nicht automatisch, dass die einzelnen Teilchen schneller sind.",
+    "Vergleiche höhere Beschleunigungsspannung und größeren Strahlstrom. Welche Änderung betrifft die Energie eines einzelnen Elektrons?",
+    "Die magnetische Lorentzkraft wirkt auf bewegte Ladungen senkrecht zur Bewegungsrichtung und zum Magnetfeld.",
+    "Bei senkrechtem Eintritt beträgt ihr Betrag Ladungsbetrag mal Tempo v mal magnetische Flussdichte B. B wird in Tesla gemessen. Parallel zum Feld verschwindet diese magnetische Kraft.",
+    "In einem zeitlich konstanten Magnetfeld ändert diese Kraft allein die Richtung, nicht die Bewegungsenergie. Bei senkrechtem Eintritt entsteht eine Kreisbahn.",
+    "Für nichtrelativistische Teilchen ist der Radius gleich Masse mal Tempo geteilt durch das Produkt aus Ladungsbetrag und B. Bei gleichem Impuls macht stärkeres B die Bahn enger.",
+    "Ein zusätzlicher Geschwindigkeitsanteil entlang des Feldes ergibt eine Schraubenbahn. Bei sehr hohen Geschwindigkeiten muss der Impuls relativistisch beschrieben werden.",
+    "Elektrische Felder können Energie zuführen, Magnete den Strahl führen. Eine engere Bahn beweist nicht, dass das Teilchen langsamer geworden ist.",
+    "Ein Hall-Sensor nutzt eine seitliche Ablenkung bewegter Ladungsträger in einem stromdurchflossenen Plättchen.",
+    "Getrennte Ladungen erzeugen ein elektrisches Querfeld und eine Hall-Spannung. Die Trennung wächst nicht unbegrenzt, weil sich elektrische und magnetische Querkräfte schließlich ausgleichen.",
+    "Das Signal hängt unter anderem von Feld, Strom, Material und Dicke ab. Sein Vorzeichen kann bei bekannter Anordnung Hinweise auf die Ladungsträger geben.",
+    "In Metallen tragen Elektronen zum Strom bei; in Halbleitern können auch positiv beschriebene Löcher beitragen.",
+    "Ein vorbeilaufender Magnet verändert das Sensorsignal. Erst die Auswertung der Pulse und eine Kalibrierung führen zu einer begründeten Drehzahlanzeige.",
+    "Ein Massenspektrometer untersucht Ionen nach ihrem Verhältnis von Masse zu Ladung. Dazu wird eine Probe ionisiert und die geladenen Teilchen werden durch Felder beschleunigt.",
+    "Ein Geschwindigkeitsfilter nutzt gekreuzte elektrische und magnetische Felder. Für die ausgewählte Flugrichtung wirken die Kräfte entgegengesetzt.",
+    "Geradeaus fliegen im idealen Modell Teilchen mit Tempo E geteilt durch B. Schnellere und langsamere werden abgelenkt.",
+    "Ein anschließendes Magnetfeld kann Ionen dieses Tempos nach Masse zu Ladung trennen. Gleicher Radius bedeutet nicht zwingend gleiche Masse, weil der Ladungszustand zählt.",
+    "Isotope eines Elements unterscheiden sich in der Neutronenzahl. Bekannte Vergleichsproben helfen, Signalspitzen zuzuordnen.",
+    "Vergleiche Energiezufuhr und Ablenkung durch elektrische und magnetische Felder. Warum kann eine gerade Bahn trotzdem aus zwei entgegengesetzten Kräften entstehen?",
+    "Entwirf eine Ausstellung zu Hall-Sensor oder Massenspektrometer. Verbinde sichtbares Signal, unsichtbaren Vorgang und eine wichtige Grenze der Deutung."
+  ]
+}

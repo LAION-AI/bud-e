@@ -58,6 +58,13 @@
   "icon": "0️⃣",
   "key": "nullen-und-einsen",
   "minutes": 16,
+  "podcast": {
+    "src": "/learning-audio/lernweg-b33b2837-nullen-und-einsen-de-q0ca3650b01.mp3",
+    "language": "de",
+    "filename": "nullen-und-einsen.mp3",
+    "transcript": "/learning-audio/lernweg-b33b2837-nullen-und-einsen-de-q0ca3650b01.txt",
+    "durationSeconds": 230.112
+  },
   "screens": [
     {
       "blocks": [

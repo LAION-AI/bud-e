@@ -1,0 +1,14 @@
+{
+  "key": "s2-03-saeure-base",
+  "title": {
+    "de": "pH, Titration und Puffer",
+    "en": "pH, titration and buffers"
+  },
+  "description": {
+    "de": "Lies Kurven und prüfe Modelle hinter Säuren, Basen und Konzentrationen.",
+    "en": "Read curves and examine models of acids, bases and concentrations."
+  },
+  "icon": "🧪",
+  "accent": "rose",
+  "level": "sek2"
+}

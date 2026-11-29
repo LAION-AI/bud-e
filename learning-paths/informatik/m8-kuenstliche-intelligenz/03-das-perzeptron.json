@@ -58,6 +58,13 @@
   "icon": "⚡",
   "key": "das-perzeptron",
   "minutes": 17,
+  "podcast": {
+    "src": "/learning-audio/lernweg-f5212a93-das-perzeptron-de-qcad78e69ca.mp3",
+    "language": "de",
+    "filename": "das-perzeptron.mp3",
+    "transcript": "/learning-audio/lernweg-f5212a93-das-perzeptron-de-qcad78e69ca.txt",
+    "durationSeconds": 238.08
+  },
   "screens": [
     {
       "blocks": [

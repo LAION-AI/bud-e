@@ -1,0 +1,14 @@
+{
+  "key": "s2-04-molekulargenetik",
+  "title": {
+    "de": "Gene lesen und verändern",
+    "en": "Reading and changing genes"
+  },
+  "description": {
+    "de": "Genregulation, moderne Methoden und ihre Möglichkeiten und Grenzen.",
+    "en": "Gene regulation, modern methods and their possibilities and limits."
+  },
+  "icon": "🧬",
+  "accent": "indigo",
+  "level": "sek2"
+}

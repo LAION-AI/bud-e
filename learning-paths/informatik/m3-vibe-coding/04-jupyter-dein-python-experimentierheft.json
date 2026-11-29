@@ -1,0 +1,421 @@
+{
+  "key": "jupyter-dein-python-experimentierheft",
+  "title": {
+    "de": "Jupyter: dein Python-Experimentierheft",
+    "en": "Jupyter: your Python experiment book"
+  },
+  "summary": {
+    "de": "Führe kleine Programmteile einzeln aus, sieh ihre Ergebnisse und speichere dein Notebook zum Weiterarbeiten. Direkt im Python-Fenster, ohne Installation.",
+    "en": "Run small sections individually, see their results and save your notebook for later. In the Python window, without installing anything."
+  },
+  "icon": "📓",
+  "accent": "teal",
+  "minutes": 20,
+  "podcast": {
+    "src": "/learning-audio/vibe-coding-jupyter-dein-python-experimentierheft-de.mp3",
+    "language": "de",
+    "filename": "jupyter-dein-python-experimentierheft.mp3",
+    "transcript": "/learning-audio/vibe-coding-jupyter-dein-python-experimentierheft-de.txt",
+    "durationSeconds": 299.16
+  },
+  "screens": [
+    {
+      "key": "notebook-kennenlernen",
+      "title": {
+        "de": "1. Ein Heft, das rechnen kann",
+        "en": "1. A notebook that can calculate"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Wie wäre ein Schulheft, in dem du neben einer Erklärung auch ein Experiment starten und das Ergebnis direkt darunter sehen kannst? Genau diese Idee steckt in einem Jupyter Notebook: Text, Code und Ergebnisse bleiben beieinander.",
+            "en": "Imagine a school notebook where you could run an experiment beside an explanation and see its result directly below. That is the idea of a Jupyter notebook: text, code and results stay together."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Ein Notebook ist in Zellen aufgeteilt – kleine bearbeitbare Abschnitte. Textzellen erklären etwas. Codezellen enthalten Python-Anweisungen. Wenn du eine Codezelle startest, führt die Python-Laufzeit sie aus. Die Ausgabe heißt auch Output: zum Beispiel eine Zahl, ein Satz oder ein Diagramm. In SchoolBuddy findest du ein vereinfachtes Notebook beim Python-Knopf. Du brauchst für dieses Experiment keinen KI-Zugang.",
+            "en": "A notebook is divided into cells, small editable sections. Text cells explain things; code cells contain Python instructions. Starting a code cell makes the Python runtime execute it. The output might be a number, a sentence or a diagram. SchoolBuddy has a simplified notebook under the Python button. No AI access is needed for this experiment."
+          }
+        },
+        {
+          "kind": "notebook",
+          "example": "vibe-lab",
+          "cell": 1,
+          "title": {
+            "de": "Öffne dein Spiele-Labor",
+            "en": "Open your game lab"
+          },
+          "text": {
+            "de": "Der Python-Knopf öffnet ein vorbereitetes Notebook. Starte zunächst nur die genannte Zelle; du brauchst keinen API-Key und keine Python-Installation.",
+            "en": "The Python button opens a prepared notebook. Start only the named cell for now; no API key or Python installation is needed."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "note",
+          "title": {
+            "de": "Ein anderer Blick als auf dein Spiel",
+            "en": "A different view from your game"
+          },
+          "text": {
+            "de": "Beim HTML-Spiel siehst du die fertige Oberfläche. Im Notebook kannst du kleine Python-Teile getrennt untersuchen. Dafür kopierst du nicht die gesamte HTML-Datei in eine Python-Zelle: HTML-Tags sind keine Python-Anweisungen.",
+            "en": "An HTML game shows the finished interface. A notebook lets you investigate small Python sections separately. Do not paste the whole HTML file into a Python cell: HTML tags are not Python instructions."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "title": {
+            "de": "Dein nächster Schritt",
+            "en": "Your next step"
+          },
+          "text": {
+            "de": "Öffne das Spiele-Labor. Suche eine Textzelle und eine Codezelle. Zeige einem Partner den Unterschied, ohne zunächst alles auszuführen.",
+            "en": "Open the game lab. Find a text cell and a code cell. Show a partner the difference without running everything yet."
+          }
+        }
+      ]
+    },
+    {
+      "key": "zelle-regeln",
+      "title": {
+        "de": "2. Ändere eine Spielregel",
+        "en": "2. Change a game rule"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Was wäre fairer: ein Punkt pro Treffer oder zwei? Im Notebook kannst du eine solche Idee untersuchen, ohne gleich ein ganzes Spiel zu starten. Zuerst legst du die Werte fest, mit denen du rechnen möchtest.",
+            "en": "Which would be fairer, one point per hit or two? A notebook lets you investigate that idea without starting a whole game. First define the values to use."
+          }
+        },
+        {
+          "kind": "code",
+          "caption": {
+            "de": "Codezelle 1 im Spiele-Labor",
+            "en": "Code cell 1 in the game lab"
+          },
+          "text": {
+            "de": "# Diese Zahlen sind unsere Spielregeln.\ntreffer = 4\npunkte_pro_treffer = 2\nprint(\"Treffer:\", treffer)\nprint(\"Punkte je Treffer:\", punkte_pro_treffer)",
+            "en": "# These numbers are our game settings.\ntreffer = 4\npunkte_pro_treffer = 2\nprint(\"Hits:\", treffer)\nprint(\"Points per hit:\", punkte_pro_treffer)"
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "`print(...)` schreibt eine Ausgabe unter die Zelle. Die Namen `treffer` und `punkte_pro_treffer` sind Variablen: Sie merken sich unsere Zahlen. Klicke auf das Dreieck an der ersten Codezelle oder in die Zelle und drücke Strg+Enter. Beim ersten Öffnen kann der Python-Start kurz dauern. Darunter sollten die Zahlen 4 und 2 mit ihren Beschriftungen erscheinen.",
+            "en": "print(...) writes output below the cell. treffer and punkte_pro_treffer are variables remembering our numbers. Click the triangle on the first code cell, or click inside the cell and press Ctrl+Enter. Python may take a moment to start initially. The labelled numbers 4 and 2 should appear below."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": {
+            "de": "Nur diese Zelle starten",
+            "en": "Run only this cell"
+          },
+          "text": {
+            "de": "„Alle ausführen“ ist später praktisch. Jetzt möchten wir absichtlich jeden Schritt einzeln beobachten. Ein Beispiel ist deine eigene Kopie; deine Änderungen verändern nicht das Beispiel für die ganze Klasse.",
+            "en": "Run all can be useful later. For now we deliberately want to observe each step. An example opens as your own copy; changing it does not change the example for the whole class."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "title": {
+            "de": "Dein nächster Schritt",
+            "en": "Your next step"
+          },
+          "text": {
+            "de": "Ändere nur `punkte_pro_treffer` auf `3` und starte die erste Codezelle erneut. Welche Ausgabe ändert sich? Noch wurde der gesamte Punktestand nicht neu berechnet.",
+            "en": "Change only punkte_pro_treffer to 3 and rerun the first code cell. Which output changes? The total score has not been recalculated yet."
+          }
+        }
+      ]
+    },
+    {
+      "key": "ergebnis-visualisieren",
+      "title": {
+        "de": "3. Aus Zahlen wird ein Punkte-Balken",
+        "en": "3. Turn numbers into a score bar"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Sieht man acht Punkte schneller als Zahl oder als kleine Reihe Sterne? Im Notebook kannst du beides nebeneinander untersuchen. Eine Visualisierung macht Daten sichtbar – hier mit einem sehr einfachen Balken aus Zeichen.",
+            "en": "Is a score of eight easier to grasp as a number or a row of stars? A notebook lets you investigate both. A visualisation makes data visible, here using a very simple bar of characters."
+          }
+        },
+        {
+          "kind": "code",
+          "caption": {
+            "de": "Codezelle 2: die Rechnung",
+            "en": "Code cell 2: the calculation"
+          },
+          "text": {
+            "de": "punkte = treffer * punkte_pro_treffer\nprint(\"Punkte:\", punkte)",
+            "en": "punkte = treffer * punkte_pro_treffer\nprint(\"Score:\", punkte)"
+          }
+        },
+        {
+          "kind": "code",
+          "caption": {
+            "de": "Codezelle 3: das Ergebnis zeigen",
+            "en": "Code cell 3: show the result"
+          },
+          "text": {
+            "de": "print(\"Punkte-Balken:\")\nprint(\"★\" * punkte)",
+            "en": "print(\"Score bar:\")\nprint(\"★\" * punkte)"
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Der Stern `*` zwischen zwei Zahlen bedeutet in Python multiplizieren. Zwischen einem Text und einer ganzen Zahl wiederholt er den Text: `\"★\" * 3` ergibt drei Sternchen. Starte die zweite, dann die dritte Codezelle. Mit vier Treffern und drei Punkten pro Treffer sollten 12 Punkte und zwölf Sterne erscheinen. Mit den ursprünglichen zwei Punkten wären es acht.",
+            "en": "Between two numbers, * means multiplication in Python. Between text and a whole number it repeats the text: a star multiplied by 3 produces three stars. Run code cell 2, then code cell 3. With four hits and three points per hit, expect 12 points and twelve stars. With the original two points, it would be eight."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "title": {
+            "de": "Dein nächster Schritt",
+            "en": "Your next step"
+          },
+          "text": {
+            "de": "Wähle selbst eine Trefferzahl zwischen 0 und 10. Sage zuerst Zahl und Sternanzahl voraus. Starte danach die drei Zellen in Reihenfolge und vergleiche mit deiner Vermutung.",
+            "en": "Choose a hit count between 0 and 10. First predict the score and star count. Then run the three cells in order and compare with your prediction."
+          }
+        }
+      ]
+    },
+    {
+      "key": "reihenfolge",
+      "title": {
+        "de": "4. Warum zeigt das Heft noch alte Werte?",
+        "en": "4. Why does the notebook still show old values?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Du änderst oben eine Zahl, aber unten bleibt der alte Balken stehen. Ist das Notebook kaputt? Nicht unbedingt: Das Bearbeiten einer Zelle ist noch nicht dasselbe wie das Ausführen.",
+            "en": "You change a number at the top, but the old bar remains below. Is the notebook broken? Not necessarily: editing a cell is not the same as executing it."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Die Zellen teilen sich eine Python-Laufzeit, auch Kernel genannt. Der Kernel ist hier das ausführende Python im Hintergrund. Er merkt sich Werte aus bereits ausgeführten Zellen. Eine Änderung an Zelle 1 berechnet Zelle 2 nicht automatisch neu. Auch alte Ausgaben bleiben stehen, bis du die betreffenden Zellen neu ausführst. Darum ist die Reihenfolge wichtig.",
+            "en": "The cells share a Python runtime, also called a kernel. Here the kernel is the Python running in the background. It remembers values from executed cells. Changing cell 1 does not automatically recalculate cell 2. Old output also remains until those cells are rerun. This makes execution order important."
+          }
+        },
+        {
+          "kind": "table",
+          "head": [
+            {
+              "de": "Was du tust",
+              "en": "What you do"
+            },
+            {
+              "de": "Was dadurch passiert",
+              "en": "What happens"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "de": "Nur Text einer Codezelle bearbeiten",
+                "en": "Only edit a code cell's text"
+              },
+              {
+                "de": "Der gespeicherte Python-Wert ändert sich noch nicht",
+                "en": "The stored Python value has not changed yet"
+              }
+            ],
+            [
+              {
+                "de": "Zellen 1 → 2 → 3 ausführen",
+                "en": "Run cells 1 → 2 → 3"
+              },
+              {
+                "de": "Regeln, Rechnung und Balken passen wieder zusammen",
+                "en": "Settings, calculation and bar match again"
+              }
+            ],
+            [
+              {
+                "de": "Interpreter neu starten",
+                "en": "Restart the interpreter"
+              },
+              {
+                "de": "Ausgeführte Variablen sind weg; starte wieder oben",
+                "en": "Executed variables are gone; start from the top"
+              }
+            ]
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": {
+            "de": "Eine verständliche Fehlermeldung",
+            "en": "An understandable error message"
+          },
+          "text": {
+            "de": "`NameError: name 'punkte' is not defined` bedeutet: Python kennt diesen Namen gerade noch nicht. Vielleicht fehlt die vorherige Zelle. Starte die Zellen von oben, bevor du den Code unnötig umschreibst.",
+            "en": "NameError: name 'punkte' is not defined means Python does not know that name yet. A previous cell may not have run. Run cells from the top before unnecessarily rewriting code."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "title": {
+            "de": "Dein nächster Schritt",
+            "en": "Your next step"
+          },
+          "text": {
+            "de": "Ändere nur oben eine Zahl und beobachte die zunächst alte Ausgabe unten. Stelle dann durch Ausführen der richtigen Zellen wieder einen passenden Stand her. Erkläre den Unterschied zwischen Ändern und Ausführen.",
+            "en": "Change a number at the top and observe the initially old output below. Then run the appropriate cells to make them match. Explain the difference between editing and executing."
+          }
+        }
+      ]
+    },
+    {
+      "key": "sichern-laden",
+      "title": {
+        "de": "5. Nimm dein Experiment mit",
+        "en": "5. Take your experiment with you"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Wie kannst du morgen genau dort weiterforschen, wo du heute aufgehört hast? Ein Jupyter Notebook lässt sich als `.ipynb`-Datei speichern. Diese Datei enthält Zellen und gespeicherte Ergebnisse – aber nicht den gerade lebenden Zustand des Python-Kernels.",
+            "en": "How can you continue tomorrow where you stopped today? A Jupyter notebook can be saved as an .ipynb file. It contains cells and saved results, but not the live state of the Python kernel."
+          }
+        },
+        {
+          "kind": "steps",
+          "items": [
+            {
+              "title": {
+                "de": "Notebook benennen und herunterladen",
+                "en": "Name and download your notebook"
+              },
+              "text": {
+                "de": "Gib dem Notebook oben einen Namen, zum Beispiel `Mein-Spiele-Labor`. Klicke auf „.ipynb speichern“. Bewahre die heruntergeladene Datei in deinem eigenen Ordner auf; allein auf den Browser-Speicher solltest du dich nicht verlassen.",
+                "en": "Give the notebook a name at the top, such as My-Game-Lab. Click Save .ipynb. Keep the downloaded file in your own folder; do not rely only on browser storage."
+              }
+            },
+            {
+              "title": {
+                "de": "Wieder importieren",
+                "en": "Import it again"
+              },
+              "text": {
+                "de": "Klicke daneben auf „.ipynb importieren“ und wähle deine gespeicherte Datei. SchoolBuddy öffnet eine neue Kopie; das bisherige Notebook bleibt erhalten. Es wird dabei kein Code automatisch gestartet. Danach kannst du die Codezellen von oben nach unten ausführen.",
+                "en": "Click Import .ipynb next to Save and choose your downloaded file. SchoolBuddy opens a new copy and keeps the old notebook. It does not automatically run code. You can then execute cells from top to bottom."
+              }
+            }
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "note",
+          "title": {
+            "de": "Auch anderswo verwendbar – mit Grenzen",
+            "en": "Usable elsewhere, with limits"
+          },
+          "text": {
+            "de": "`.ipynb` ist ein verbreitetes Notebook-Format, zum Beispiel für JupyterLab. Andere Programme brauchen eventuell Pakete oder Dateien, die im Browser fehlen. SchoolBuddy importiert Python-Notebooks der Version 4 bis 10 MB mit Code- und Textzellen. Öffne nur vertrauenswürdige Dateien; gespeicherte Ausgaben beweisen nicht, dass du den Code selbst gerade ausgeführt hast.",
+            "en": ".ipynb is a widely used notebook format, for example in JupyterLab. Other programs may require packages or files missing from the browser. SchoolBuddy imports version-4 Python notebooks up to 10 MB with code and text cells. Use trusted files; saved output does not prove you have just run the code yourself."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "title": {
+            "de": "Dein nächster Schritt",
+            "en": "Your next step"
+          },
+          "text": {
+            "de": "Speichere dein eigenes Experiment und importiere die Datei wieder. Prüfe den Namen, deine geänderte Zahl und eine Ausgabe. Woran erkennst du den Unterschied zwischen gespeicherter Ausgabe und einer frisch ausgeführten Zelle?",
+            "en": "Save your experiment and import the file again. Check its name, your changed number and an output. How can you distinguish saved output from a freshly executed cell?"
+          }
+        },
+        {
+          "kind": "sources",
+          "items": [
+            {
+              "label": {
+                "de": "Project Jupyter: Was ist ein Notebook?",
+                "en": "Project Jupyter: what is a notebook?"
+              },
+              "url": "https://docs.jupyter.org/en/latest/"
+            },
+            {
+              "label": {
+                "de": "Jupyter: Aufbau einer Notebook-Datei",
+                "en": "Jupyter: notebook file structure"
+              },
+              "url": "https://nbformat.readthedocs.io/en/latest/format_description.html"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "kind": "cloze",
+      "title": {
+        "de": "1. Die wichtigsten Ideen",
+        "en": "1. The key ideas"
+      },
+      "intro": {
+        "de": "Setze passende Fachwörter aus dem Lernpfad ein. Du darfst nachlesen.",
+        "en": "Fill in suitable terms from this path. You may look back."
+      },
+      "text": {
+        "de": "Ein digitales Heft mit Text, Code und Ergebnissen heißt ___. Seine bearbeitbaren Abschnitte sind ___. Den Programmteil starte ich in einer ___. Das angezeigte Ergebnis heißt auch ___. Die gemeinsame Python-Laufzeit heißt ___. Nach einer Änderung ist die richtige ___ beim Ausführen wichtig. Die Datei zum Mitnehmen hat die Endung ___. Eine gespeicherte Datei öffne ich in SchoolBuddy über ___.",
+        "en": "A digital book combining text, code and results is a ___. Its editable sections are ___. I start the program part in a ___. The displayed result is called ___. The shared Python runtime is the ___. After editing, the execution ___ matters. The portable file ends in ___. I open a saved file in SchoolBuddy using ___."
+      }
+    },
+    {
+      "kind": "compare",
+      "title": {
+        "de": "2. Gleicher Text, anderes Ergebnis?",
+        "en": "2. Same text, different result?"
+      },
+      "intro": {
+        "de": "Erkläre mit den drei Codezellen.",
+        "en": "Explain using the three code cells."
+      },
+      "text": {
+        "de": "Zwei Personen haben denselben Notebook-Text. Die erste hat alle Zellen von oben nach unten ausgeführt. Die zweite hat nach einer Regeländerung nur die letzte Zelle gestartet. Warum können ihre Ausgaben verschieden sein? Beschreibe in drei bis vier Sätzen einen Weg, beide Ergebnisse zuverlässig vergleichbar zu machen.",
+        "en": "Two people have identical notebook text. One ran all cells from top to bottom. The other ran only the last cell after changing a rule. Why can their outputs differ? In three or four sentences describe how to make their results reliably comparable."
+      }
+    },
+    {
+      "kind": "reflect",
+      "title": {
+        "de": "3. Dein eigenes Mini-Labor",
+        "en": "3. Your own mini-lab"
+      },
+      "intro": {
+        "de": "Nutze drei Zellen für eine Frage aus deinem Alltag.",
+        "en": "Use three cells for a question from your life."
+      },
+      "text": {
+        "de": "Untersuche einen Punktestand, die Dauer deiner Musik-Playlist oder die Kosten von vier Snacks. Nutze eine Zelle für Werte, eine für die Rechnung und eine für die Ausgabe oder einen Zeichenbalken. Kommentare erklären die Einheiten. Speichere und importiere dein Notebook. Beschreibe in drei bis vier Sätzen deine Frage, eine Vorhersage und das Ergebnis.",
+        "en": "Investigate a game score, your playlist duration or the cost of four snacks. Use one cell for values, one for calculation and one for output or a character bar. Use comments to explain units. Save and import your notebook. In three or four sentences describe your question, a prediction and the result."
+      }
+    }
+  ]
+}

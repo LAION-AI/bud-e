@@ -1,0 +1,286 @@
+{
+  "key": "b1-i05-wie-wird-aus-vielen-informationen-eine-faire-gesundheitsentscheidung",
+  "title": {
+    "de": "Wie wird aus vielen Informationen eine faire Gesundheitsentscheidung?",
+    "en": "How can information support a fair health decision?"
+  },
+  "summary": {
+    "de": "Eine laute Gesundheitsgeschichte ist noch kein guter Rat – trenne überprüfbare Fakten, persönliche Werte und offene Fragen.",
+    "en": "A dramatic health story is not automatically sound advice: separate facts, values and unresolved questions."
+  },
+  "icon": "🩸",
+  "accent": "rose",
+  "minutes": 20,
+  "screens": [
+    {
+      "key": "entdecken-1",
+      "title": {
+        "de": "Sind Fakten und Werte dasselbe?",
+        "en": "Are facts and values the same?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Eine laute Gesundheitsgeschichte ist noch kein guter Rat – trenne überprüfbare Fakten, persönliche Werte und offene Fragen. Ein Fakt beschreibt einen überprüfbaren Sachverhalt. Ein Wert betrifft, was Menschen wichtig finden, etwa Selbstbestimmung. Beides kann bei einer Spendenfrage wichtig sein. Biologische Information entscheidet nicht automatisch, welche persönlichen Gründe am meisten wiegen.",
+            "en": "A dramatic health story is not automatically sound advice: separate facts, values and unresolved questions. A fact describes something testable. A value concerns what matters, such as autonomy. Both influence donation decisions; biological information alone does not dictate personal priorities."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Was unterscheidet eine überprüfbare Aussage von einem persönlichen Wert? Nutze das Spendenbeispiel. Ein Satz oder eine kleine Skizze reicht.",
+            "en": "Distinguish a testable statement from a personal value using the donation example. One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-2",
+      "title": {
+        "de": "Ist jede Erkrankung ansteckend?",
+        "en": "Is every illness infectious?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Eine Infektion entsteht durch Erreger. Eine Allergie ist eine unangemessene Abwehrreaktion gegen normalerweise harmlose Stoffe. Ähnliche Beschwerden beweisen keine gleiche Ursache. Die Unterscheidung hilft beim Verstehen, nicht beim Diagnostizieren von Mitschülern.",
+            "en": "An infection involves pathogens. An allergy is an inappropriate immune response to usually harmless substances. Similar symptoms do not establish the same cause. This distinction is not a tool for diagnosing classmates."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Warum beweisen ähnliche Beschwerden keine gemeinsame ansteckende Ursache? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "Why do similar symptoms not establish a shared infectious cause? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-3",
+      "title": {
+        "de": "Welche Quellen verdienen Vertrauen?",
+        "en": "Which sources deserve trust?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Eine Quelle sollte Urheberschaft, Belege und Grenzen nennen. Eine wahre Einzelgeschichte zeigt noch keine typische Häufigkeit. Werbung und Erfahrungsberichte ersetzen keine wissenschaftliche Untersuchung. Frage, welche Befunde eine Behauptung tatsächlich stützen.",
+            "en": "A source should identify authorship, evidence and limits. A true anecdote does not show typical frequency. Advertising and testimonials cannot replace scientific investigation."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Welche zwei Angaben würdest du bei einer eindrucksvollen Gesundheitsmeldung nachprüfen? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "Which two details would you check in a dramatic health report? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-4",
+      "title": {
+        "de": "Wie sieht eine faire Entscheidungshilfe aus?",
+        "en": "What does a fair decision aid look like?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Eine Entscheidungshilfe trennt bekannte Informationen, offene Fragen und persönliche Abwägung. Sie nennt fachkundige Ansprechpersonen, statt ein Ergebnis zu erzwingen. Respekt umfasst auch Privatsphäre: Verlange keine persönlichen Gesundheitsdaten. Erfundenes Material reicht für deinen Auftrag.",
+            "en": "A decision aid separates facts, questions and personal judgement. It points toward qualified support without forcing an outcome. Respect includes privacy. Fictional situations suffice."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Wie könnte eine Entscheidungshilfe informieren, ohne eine private Entscheidung vorzuschreiben? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "How could a decision aid inform someone without dictating a private choice? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "zusammenhaenge",
+      "title": {
+        "de": "Was kannst du jetzt erklären?",
+        "en": "What can you explain now?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Zurück zur Einstiegsfrage: „Wie wird aus vielen Informationen eine faire Gesundheitsentscheidung?“ Die Merktabelle verbindet die vier Erklärungen. Wähle zwei davon und zeige, wie sie dir beim Beantworten helfen.",
+            "en": "Return to the opening question: “How can information support a fair health decision?” The memory table connects four explanations. Choose two and show how they help you answer it."
+          }
+        },
+        {
+          "kind": "table",
+          "caption": {
+            "de": "Vier Zusammenhänge zum Merken",
+            "en": "Four connections to remember"
+          },
+          "head": [
+            {
+              "de": "Deine Frage",
+              "en": "Your question"
+            },
+            {
+              "de": "Die wichtige Idee",
+              "en": "The important idea"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "de": "Sind Fakten und Werte dasselbe?",
+                "en": "Are facts and values the same?"
+              },
+              {
+                "de": "Ein Fakt beschreibt einen überprüfbaren Sachverhalt.",
+                "en": "A fact describes something testable."
+              }
+            ],
+            [
+              {
+                "de": "Ist jede Erkrankung ansteckend?",
+                "en": "Is every illness infectious?"
+              },
+              {
+                "de": "Eine Infektion entsteht durch Erreger.",
+                "en": "An infection involves pathogens."
+              }
+            ],
+            [
+              {
+                "de": "Welche Quellen verdienen Vertrauen?",
+                "en": "Which sources deserve trust?"
+              },
+              {
+                "de": "Eine Quelle sollte Urheberschaft, Belege und Grenzen nennen.",
+                "en": "A source should identify authorship, evidence and limits."
+              }
+            ],
+            [
+              {
+                "de": "Wie sieht eine faire Entscheidungshilfe aus?",
+                "en": "What does a fair decision aid look like?"
+              },
+              {
+                "de": "Eine Entscheidungshilfe trennt bekannte Informationen, offene Fragen und persönliche Abwägung.",
+                "en": "A decision aid separates facts, questions and personal judgement."
+              }
+            ]
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "🧩",
+          "title": {
+            "de": "Dein nächster Schritt",
+            "en": "Your next step"
+          },
+          "text": {
+            "de": "Beantworte die Einstiegsfrage mit zwei passenden Fachbegriffen. Ergänze ein eigenes Beispiel oder eine Frage, die noch offen ist. Danach kommen die drei Abschlussaufgaben.",
+            "en": "Answer the opening question using two relevant terms. Add your own example or an unresolved question. The three final activities follow next."
+          }
+        },
+        {
+          "kind": "sources",
+          "items": [
+            {
+              "label": {
+                "de": "Hamburg: Biologie, Gymnasium",
+                "en": "Hamburg: biology curriculum"
+              },
+              "url": "https://dokumente.hamburg.de/resource/blob/798502/841e2c216f485a6f79d3e6705a65294d/biologie-data.pdf#page=23"
+            },
+            {
+              "label": {
+                "de": "Hamburg: Biologie, Stadtteilschule",
+                "en": "Hamburg: comprehensive school biology"
+              },
+              "url": "https://dokumente.hamburg.de/resource/blob/798368/4a4ae47a31b14fb40d06d07b4ebfe405/biologie-data.pdf#page=26"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "kind": "cloze",
+      "title": {
+        "de": "1. Lückentext",
+        "en": "1. Fill in the blanks"
+      },
+      "intro": {
+        "de": "Ergänze die acht Lücken mit passenden Begriffen aus den Erklärungen. Du darfst zurückblättern.",
+        "en": "Complete the eight gaps using terms from the explanations. You may look back."
+      },
+      "text": {
+        "de": "Zur Erinnerung: Ein ___ beschreibt einen überprüfbaren Sachverhalt. Ein ___ betrifft, was Menschen wichtig finden, etwa Selbstbestimmung. Eine ___ entsteht durch Erreger. Eine ___ ist eine unangemessene Abwehrreaktion gegen normalerweise harmlose Stoffe. Eine ___ sollte Urheberschaft, ___ und Grenzen nennen. Eine ___ trennt bekannte Informationen, offene Fragen und persönliche Abwägung. Respekt umfasst auch ___: Verlange keine persönlichen Gesundheitsdaten.",
+        "en": "Remember: A ___ describes something testable. A ___ concerns what matters, such as autonomy. An ___ involves pathogens. An ___ is an inappropriate immune response to usually harmless substances. A ___ should identify authorship, ___ and limits. A ___ separates facts, questions and personal judgement. Respect includes ___."
+      }
+    },
+    {
+      "kind": "compare",
+      "title": {
+        "de": "2. Erklären und vergleichen",
+        "en": "2. Explain and compare"
+      },
+      "intro": {
+        "de": "Erkläre den Zusammenhang in drei bis fünf Sätzen. Nutze passende Begriffe und begründe deine Antwort.",
+        "en": "Explain the connection in three to five sentences. Use relevant terms and justify your answer."
+      },
+      "text": {
+        "de": "Ordne diese Aussagen ein: „Rote Blutkörperchen transportieren Sauerstoff“ und „Freiwilligkeit ist mir besonders wichtig“. Was ist eine überprüfbare Sachinformation, was ein Wert? Begründe.",
+        "en": "Classify ‘Red blood cells transport oxygen’ and ‘Voluntary choice matters to me’. Which is a factual claim and which a value? Explain."
+      }
+    },
+    {
+      "kind": "reflect",
+      "title": {
+        "de": "3. Deine Idee für den Alltag",
+        "en": "3. Your idea for everyday life"
+      },
+      "intro": {
+        "de": "Entwickle eine eigene Idee und begründe sie. Mehrere Antworten sind möglich; entscheidend ist deine nachvollziehbare Erklärung.",
+        "en": "Develop and justify your own idea. Several answers are possible; what matters is your reasoning."
+      },
+      "text": {
+        "de": "Gestalte eine neutrale Entscheidungshilfe für eine erfundene Person.",
+        "en": "Design a neutral decision aid for a fictional person without requesting private information."
+      }
+    }
+  ]
+}

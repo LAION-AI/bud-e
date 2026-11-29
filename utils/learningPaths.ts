@@ -6,6 +6,7 @@
 // block below has a typed counterpart in LearningModal.tsx.
 
 import type { LearningDiagramId } from "./learningDiagrams.ts";
+import type { LearningPodcast } from "./learningAudio.ts";
 
 /** Every user facing string carries both languages side by side. */
 export interface Localized {
@@ -149,6 +150,8 @@ export interface LearningPath {
   accent: Accent;
   minutes: number;
   screens: Screen[];
+  /** Optional ready-to-listen, locally published recording; no on-demand inference. */
+  podcast?: LearningPodcast;
   /** Shown on a closing screen and printed on the worksheet. */
   exercises?: Exercise[];
 }

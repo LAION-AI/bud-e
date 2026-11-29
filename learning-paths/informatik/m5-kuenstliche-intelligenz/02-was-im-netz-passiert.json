@@ -11,6 +11,13 @@
   "icon": "🕸️",
   "accent": "violet",
   "minutes": 21,
+  "podcast": {
+    "src": "/learning-audio/lernweg-c6941ce1-was-im-netz-passiert-de-q0c9cdf8789.mp3",
+    "language": "de",
+    "filename": "was-im-netz-passiert.mp3",
+    "transcript": "/learning-audio/lernweg-c6941ce1-was-im-netz-passiert-de-q0c9cdf8789.txt",
+    "durationSeconds": 232.2
+  },
   "screens": [
     {
       "key": "ein-neuron",

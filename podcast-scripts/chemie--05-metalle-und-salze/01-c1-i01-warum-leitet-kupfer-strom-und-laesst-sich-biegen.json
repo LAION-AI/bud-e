@@ -1,0 +1,27 @@
+{
+ "pathFile":"01-c1-i-01.json", "title":"Warum leitet Kupfer Strom und lässt sich biegen?",
+ "coverage":{"screens":["Was hält ein Metall zusammen?","Warum kann Ladung transportiert werden?","Warum kann man Metall verformen?","Was bedeutet schwer oder unedel?","Was kannst du jetzt erklären?"],"cloze":["Metallbindung","Atomrümpfe","Elektronen","Ladungsträger","Verformbarkeit","Temperatur","Dichte","Recycling"],"compare":"Leitfähigkeit und Verformbarkeit gemeinsam mit dem Metallmodell erklären.","reflect":"Ein fiktives biegsames Kabel mit leitendem Inneren, isolierender Hülle und weiterem Auswahlkriterium begründen."},
+ "thinkingAfter":[6,13,19],
+ "turns":[
+  "Kupfer steckt in Kabeln und lässt sich zu Draht ziehen. Wie kann ein einfaches Metallmodell beides verständlich machen?",
+  "Im Modell sind einige Elektronen im Material beweglich und nicht fest an ein einzelnes Atom gebunden.",
+  "Positive Atomrümpfe bestehen aus Kernen und stärker gebundenen Elektronen. Ihre Anziehung zu den beweglichen Elektronen hält das Metall zusammen.",
+  "Das Modell besteht nicht aus einzelnen kleinen Metallmolekülen. Welche entgegengesetzt geladenen Bestandteile ziehen sich hier an?",
+  "Bewegliche Ladungsträger ermöglichen elektrische Leitfähigkeit. Im Metall übernehmen Elektronen diese Aufgabe, wenn ein geeigneter Stromkreis geschlossen ist.",
+  "Die Energieübertragung im Stromkreis ist nicht einfach dieselbe Geschwindigkeit wie die langsame mittlere Drift einzelner Elektronen.",
+  "Für eine Erklärung betrachten wir daher sowohl den Leiter als auch den vollständigen Stromkreis. Eine schnelle Wirkung bedeutet nicht schnelle Wanderung jedes Elektrons.",
+  "Wie passt nun Verformbarkeit dazu? Atomlagen können sich unter geeigneten Bedingungen gegeneinander verschieben, ohne die Anziehung sofort vollständig zu verlieren.",
+  "Das verbindet Struktur und Stoffeigenschaft. Nicht jedes Metall ist gleich gut biegsam; Temperatur, Zusammensetzung und Bearbeitung beeinflussen sein Verhalten.",
+  "Warum zerfällt das Metall in diesem Modell beim Verschieben der Lagen nicht sofort? Welche Anziehung bleibt beteiligt?",
+  "Dichte ordnet Masse im Verhältnis zum Volumen. Die Bezeichnung edel oder unedel betrifft dagegen das Reaktionsverhalten.",
+  "Ein dichtes Metall ist nicht automatisch besonders reaktiv oder in jeder Form giftig. Die Begriffe beantworten verschiedene Fragen.",
+  "Für eine Materialentscheidung zählen außerdem Vorkommen, Gewinnung und Recycling. Auch diese Aspekte können unterschiedliche Ziele betreffen.",
+  "Ein fiktives Gerät braucht ein biegsames Kabel. Warum übernehmen das leitende Metall innen und das isolierende Material außen verschiedene Aufgaben?",
+  "Das Innere soll Ladung leiten, die Hülle Berührungsschutz bieten. Als weiteres Kriterium könntest du Haltbarkeit oder Recycling betrachten.",
+  "Das ist eine Begründungsaufgabe, keine Aufforderung, mit elektrischen Geräten oder blanken Leitungen zu experimentieren.",
+  "Beantworte die Einstiegsfrage mit zwei Fachbegriffen und ergänze ein eigenes Beispiel oder eine offene Frage.",
+  "Im Lückentext helfen Metallbindung, Atomrümpfe, Elektronen und Ladungsträger sowie Verformbarkeit, Temperatur, Dichte und Recycling.",
+  "Erkläre beim Vergleich Leitfähigkeit und Verformbarkeit mit demselben Modell. Welche Rolle spielen bewegliche Elektronen und verschiebbare Atomlagen?",
+  "Begründe zuletzt deinen Kabelentwurf mit beiden Materialaufgaben und einem zusätzlichen Auswahlkriterium. Das Modell ersetzt keine technische Sicherheitsprüfung."
+ ]
+}

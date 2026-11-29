@@ -1,0 +1,359 @@
+{
+  "key": "c2-s03-woher-weisst-du-beim-titrieren-wann-genug-zugegeben-wurde",
+  "title": {
+    "de": "Woher weißt du beim Titrieren, wann genug zugegeben wurde?",
+    "en": "How do you know when enough titrant has been added?"
+  },
+  "summary": {
+    "de": "Ein einziger Tropfen kann eine Indikatorfarbe verändern. Wann bedeutet das wirklich „genau genug“ – und wann wäre ein anderes Signal besser?",
+    "en": "One drop can change an indicator's colour. When does that really mean “the right amount”, and when would another signal be better?"
+  },
+  "icon": "🧪",
+  "accent": "rose",
+  "minutes": 25,
+  "screens": [
+    {
+      "key": "entdecken-1",
+      "title": {
+        "de": "Was bestimmt eine Titration?",
+        "en": "What does a titration determine?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Ein einziger Tropfen kann eine Indikatorfarbe verändern. Wann bedeutet das wirklich „genau genug“ – und wann wäre ein anderes Signal besser? Titration nutzt bekannte Zugaben, um eine unbekannte Menge oder Konzentration zu bestimmen. Reaktionsverhältnis und genaue Volumenmessung sind nötig. Ein Farbumschlag ist ein Signal, nicht unmittelbar die gesuchte Stoffmenge. Das Prinzip bleibt auch ohne eigenen Versuch verständlich.",
+            "en": "One drop can change an indicator's colour. When does that really mean “the right amount”, and when would another signal be better? Titration uses known additions to determine an unknown amount or concentration. Ratios and volume measurements matter. A colour change is a signal, not the amount itself."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Welche bekannte Größe wird bei einer Titration genutzt, um eine unbekannte zu bestimmen? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "Which known quantity is used in a titration to determine an unknown one? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-2",
+      "title": {
+        "de": "Ist Umschlag dasselbe wie Äquivalenz?",
+        "en": "Is endpoint the same as equivalence?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Der Äquivalenzpunkt folgt aus dem stöchiometrischen Verhältnis. Ein Indikator zeigt einen geeigneten Umschlagsbereich. Beide müssen ausreichend zusammenpassen. Neutralpunkt bedeutet eine andere Aussage über die Lösung. Eine starke Säure und starke Base liefern einen einfachen Einstieg, nicht jedes mögliche System.",
+            "en": "Equivalence follows stoichiometry; an indicator endpoint must match it suitably. Neutrality is a different concept. Strong-acid/strong-base titration is an introductory case, not every system."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Was unterscheidet Äquivalenzpunkt, Umschlag und Neutralpunkt? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "What distinguishes equivalence point, endpoint colour change and neutral point? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-3",
+      "title": {
+        "de": "Was ergänzt eine Titrationskurve?",
+        "en": "What does a titration curve add?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Eine Titrationskurve zeigt pH gegen zugegebenes Volumen. Schwache oder mehrprotonige Säuren erzeugen andere Verläufe als einfache vollständige Protolyse. Anfangspunkt, Halbäquivalenzpunkt und Äquivalenzpunkt verlangen unterschiedliche Betrachtungen. Skala und angenommene Reaktionsstufen müssen deutlich sein.",
+            "en": "A titration curve plots pH against added volume. Weak and polyprotic acids differ from simple complete transfer. Initial, half-equivalence and equivalence points need distinct interpretations."
+          }
+        },
+        {
+          "kind": "table",
+          "caption": {
+            "de": "Modelldaten: 10 ml 0,010 mol/l starke Säure, Zugabe gleich konzentrierter starker Base; 25 °C, idealisiert",
+            "en": "Model: 10 ml 0.010 mol/l strong acid; equal-concentration strong base added; 25 °C, idealised"
+          },
+          "head": [
+            {
+              "de": "Zugegebenes Basenvolumen in ml",
+              "en": "Added base volume in ml"
+            },
+            {
+              "de": "pH, gerundet",
+              "en": "pH, rounded"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "de": "0",
+                "en": "0"
+              },
+              {
+                "de": "2,00",
+                "en": "2.00"
+              }
+            ],
+            [
+              {
+                "de": "5",
+                "en": "5"
+              },
+              {
+                "de": "2,48",
+                "en": "2.48"
+              }
+            ],
+            [
+              {
+                "de": "9",
+                "en": "9"
+              },
+              {
+                "de": "3,28",
+                "en": "3.28"
+              }
+            ],
+            [
+              {
+                "de": "10",
+                "en": "10"
+              },
+              {
+                "de": "7,00",
+                "en": "7.00"
+              }
+            ],
+            [
+              {
+                "de": "11",
+                "en": "11"
+              },
+              {
+                "de": "10,68",
+                "en": "10.68"
+              }
+            ],
+            [
+              {
+                "de": "15",
+                "en": "15"
+              },
+              {
+                "de": "11,30",
+                "en": "11.30"
+              }
+            ]
+          ],
+          "highlightFirst": true
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Welche Größen stehen auf den Achsen einer Titrationskurve? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "Which quantities appear on a titration curve's axes? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-4",
+      "title": {
+        "de": "Wie wählst du ein geeignetes Signal?",
+        "en": "How can a suitable signal be chosen?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Indikatorwahl, Messgerät und Konzentrationsberechnung müssen zur Kurve passen. Ein geringer Ablesefehler wirkt sich nicht in jedem Bereich gleich aus. Prüfe die Voraussetzungen vor der Rechnung. Diese Modellaufgabe ersetzt keine praktische Einweisung und ist keine Mischanweisung für Haushaltschemikalien.",
+            "en": "Indicator choice and calculation must fit the curve. Reading errors have different effects in different regions. Check assumptions; this is not a household mixing protocol."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Warum muss der Indikator zur Kurve passen statt nur eine gut sichtbare Farbe haben? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "Why must an indicator suit the curve rather than merely have a visible colour? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "zusammenhaenge",
+      "title": {
+        "de": "Was kannst du jetzt erklären?",
+        "en": "What can you explain now?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Zurück zur Einstiegsfrage: „Woher weißt du beim Titrieren, wann genug zugegeben wurde?“ Die Merktabelle verbindet die vier Erklärungen. Wähle zwei davon und zeige, wie sie dir beim Beantworten helfen.",
+            "en": "Return to the opening question: “How do you know when enough titrant has been added?” The memory table connects four explanations. Choose two and show how they help you answer it."
+          }
+        },
+        {
+          "kind": "table",
+          "caption": {
+            "de": "Vier Zusammenhänge zum Merken",
+            "en": "Four connections to remember"
+          },
+          "head": [
+            {
+              "de": "Deine Frage",
+              "en": "Your question"
+            },
+            {
+              "de": "Die wichtige Idee",
+              "en": "The important idea"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "de": "Was bestimmt eine Titration?",
+                "en": "What does a titration determine?"
+              },
+              {
+                "de": "Titration nutzt bekannte Zugaben, um eine unbekannte Menge oder Konzentration zu bestimmen.",
+                "en": "Titration uses known additions to determine an unknown amount or concentration."
+              }
+            ],
+            [
+              {
+                "de": "Ist Umschlag dasselbe wie Äquivalenz?",
+                "en": "Is endpoint the same as equivalence?"
+              },
+              {
+                "de": "Der Äquivalenzpunkt folgt aus dem stöchiometrischen Verhältnis.",
+                "en": "Equivalence follows stoichiometry; an indicator endpoint must match it suitably."
+              }
+            ],
+            [
+              {
+                "de": "Was ergänzt eine Titrationskurve?",
+                "en": "What does a titration curve add?"
+              },
+              {
+                "de": "Eine Titrationskurve zeigt pH gegen zugegebenes Volumen.",
+                "en": "A titration curve plots pH against added volume."
+              }
+            ],
+            [
+              {
+                "de": "Wie wählst du ein geeignetes Signal?",
+                "en": "How can a suitable signal be chosen?"
+              },
+              {
+                "de": "Indikatorwahl, Messgerät und Konzentrationsberechnung müssen zur Kurve passen.",
+                "en": "Indicator choice and calculation must fit the curve."
+              }
+            ]
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "🧩",
+          "title": {
+            "de": "Dein nächster Schritt",
+            "en": "Your next step"
+          },
+          "text": {
+            "de": "Beantworte die Einstiegsfrage mit zwei passenden Fachbegriffen. Ergänze ein eigenes Beispiel oder eine Frage, die noch offen ist. Danach kommen die drei Abschlussaufgaben.",
+            "en": "Answer the opening question using two relevant terms. Add your own example or an unresolved question. The three final activities follow next."
+          }
+        },
+        {
+          "kind": "sources",
+          "items": [
+            {
+              "label": {
+                "de": "Hamburg: Chemie, Studienstufe",
+                "en": "Hamburg: chemistry, upper secondary"
+              },
+              "url": "https://dokumente.hamburg.de/resource/blob/123042/e19828c45238e198fc9cfc2a73777685/chemie-gyo-2022-data.pdf#page=22"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "kind": "cloze",
+      "title": {
+        "de": "1. Lückentext",
+        "en": "1. Fill in the blanks"
+      },
+      "intro": {
+        "de": "Ergänze die acht Lücken mit passenden Begriffen aus den Erklärungen. Du darfst zurückblättern.",
+        "en": "Complete the eight gaps using terms from the explanations. You may look back."
+      },
+      "text": {
+        "de": "Zur Erinnerung: ___ nutzt bekannte Zugaben, um eine unbekannte Menge oder ___ zu bestimmen. Der ___ folgt aus dem stöchiometrischen Verhältnis. Ein ___ zeigt einen geeigneten Umschlagsbereich. Eine ___ zeigt pH gegen zugegebenes Volumen. Anfangspunkt, ___ und Äquivalenzpunkt verlangen unterschiedliche Betrachtungen. Indikatorwahl, ___ und Konzentrationsberechnung müssen zur Kurve passen. Prüfe die ___ vor der Rechnung.",
+        "en": "Remember: ___ uses known additions to determine an unknown amount or ___. ___ follows stoichiometry; an ___ endpoint must match it suitably. A ___ plots pH against added volume. Initial, ___ and equivalence points need distinct interpretations. ___ errors have different effects in different regions. Check ___; this is not a household mixing protocol."
+      }
+    },
+    {
+      "kind": "compare",
+      "title": {
+        "de": "2. Erklären und vergleichen",
+        "en": "2. Explain and compare"
+      },
+      "intro": {
+        "de": "Erkläre den Zusammenhang in drei bis fünf Sätzen. Nutze passende Begriffe und begründe deine Antwort.",
+        "en": "Explain the connection in three to five sentences. Use relevant terms and justify your answer."
+      },
+      "text": {
+        "de": "Unterscheide Umschlag, Neutralpunkt und Äquivalenzpunkt.",
+        "en": "Distinguish endpoint, equivalence point and neutrality."
+      }
+    },
+    {
+      "kind": "reflect",
+      "title": {
+        "de": "3. Deine Idee für den Alltag",
+        "en": "3. Your idea for everyday life"
+      },
+      "intro": {
+        "de": "Entwickle eine eigene Idee und begründe sie. Mehrere Antworten sind möglich; entscheidend ist deine nachvollziehbare Erklärung.",
+        "en": "Develop and justify your own idea. Several answers are possible; what matters is your reasoning."
+      },
+      "text": {
+        "de": "Nutze die Modellwerte von Seite 3: Ein Team wählt einen Indikator mit Umschlag bei pH 3, ein anderes einen Bereich um pH 7. Welche Wahl passt besser zum steilen Bereich um die Äquivalenz? Begründe und nenne eine Messunsicherheit.",
+        "en": "Use the model values on page 3: one team chooses an indicator changing at pH 3, another a range around pH 7. Which better matches the steep region around equivalence? Justify and name a measurement uncertainty."
+      }
+    }
+  ]
+}

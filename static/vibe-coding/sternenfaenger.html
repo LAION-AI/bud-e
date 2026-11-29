@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sterne fangen – Python im Browser</title>
+  <!-- PyScript lädt die Python-Laufzeit. Dafür ist Internet nötig. -->
+  <script type="module" src="https://pyscript.net/releases/2026.1.1/core.js"></script>
+  <style>
+    /* CSS gestaltet die Seite; die Spielregeln stehen unten in Python. */
+    * { box-sizing: border-box; }
+    body { margin: 0; padding: 24px 16px; font: 18px/1.6 system-ui, sans-serif; background: #eef2ff; color: #18243c; }
+    main { max-width: 700px; margin: auto; }
+    h1 { line-height: 1.2; }
+    button { font: inherit; cursor: pointer; border: 2px solid #4338ca; border-radius: 12px; padding: 8px 16px; background: white; color: #312e81; }
+    button:focus-visible { outline: 4px solid #0e7490; outline-offset: 3px; }
+    button:disabled { cursor: wait; opacity: .6; }
+    #spielfeld { position: relative; width: 100%; overflow: hidden; border: 3px solid #64748b; border-radius: 16px; background: #0f172a; }
+    #stern { position: absolute; width: 44px; height: 44px; padding: 0; line-height: 1; font-size: 30px; background: #fde68a; color: #422006; border-color: #f59e0b; }
+    .hinweis { font-size: 14px; color: #475569; }
+    #status { min-height: 3.2em; }
+    script[type="py"] { display: none; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Sterne fangen</h1>
+    <p>Tippe oder klicke auf den Stern. Er springt nach jedem Treffer weiter. Auch Tab und die Leertaste funktionieren.</p>
+    <p id="punktestand" aria-live="polite">Punkte: 0</p>
+    <p id="status" role="status">Python wird aus dem Internet geladen. Beim ersten Mal kann das etwa eine Minute dauern. Bleibt diese Meldung stehen, prüfe mit der Lehrkraft die Internetverbindung oder die Freigabe von PyScript.</p>
+    <div id="spielfeld" aria-label="Spielfeld" style="max-width:480px;height:300px">
+      <button id="stern" aria-label="Stern fangen" disabled>★</button>
+    </div>
+    <p><button id="neustart" disabled>Neu starten</button></p>
+    <p class="hinweis">Diese Beispieldatei speichert keine Spielstände und sendet keine Spielerdaten. Zum Laden der Laufzeit werden externe Server kontaktiert. Öffne nur Code, dessen Herkunft du kennst.</p>
+    <p class="hinweis">Zum Untersuchen: Rechtsklick auf die gespeicherte Datei → Öffnen mit → Editor. Suche nach <code>type="py"</code>. Sichere vor Änderungen eine Kopie.</p>
+  </main>
+
+  <!-- Hier beginnt das eigentliche Python-Programm; ein Browser allein versteht es nicht. -->
+  <script type="py">
+# document verbindet Python mit den sichtbaren Elementen dieser Webseite.
+from js import document
+# when verbindet einen Klick mit einer Python-Funktion.
+from pyscript import when
+# randint liefert eine zufällige ganze Zahl, damit der Stern woanders auftaucht.
+from random import randint
+
+# Maximale Spielfeldbreite in CSS-Pixeln; auf kleinen Displays wird es schmaler.
+BREITE = 480
+# Spielfeldhöhe in CSS-Pixeln – nicht Zentimeter und nicht Bildschirmauflösung.
+HOEHE = 300
+# So viele Punkte bringt ein gefangener Stern.
+PUNKTE_PRO_TREFFER = 1
+# Ab diesem Punktestand ist die Runde gewonnen.
+ZIEL_PUNKTE = 10
+# Der Sternknopf ist im CSS oben 44 Pixel breit und hoch.
+STERN_GROESSE = 44
+
+# Der aktuelle Punktestand beginnt bei null.
+punkte = 0
+# False bedeutet: Die Runde ist noch nicht beendet.
+beendet = False
+
+# Wir suchen die HTML-Elemente anhand ihrer eindeutigen id-Namen.
+spielfeld = document.getElementById("spielfeld")
+# Dieses Element ist der anklickbare Stern.
+stern = document.getElementById("stern")
+# In dieser Textanzeige steht der Punktestand.
+anzeige = document.getElementById("punktestand")
+# Die Statusanzeige erklärt das Ziel oder meldet einen Sieg.
+status = document.getElementById("status")
+
+# Die Zahlen aus Python werden mit der Einheit px an die Seitengestaltung übergeben.
+spielfeld.style.maxWidth = f"{BREITE}px"
+# Auch für die Höhe hängen wir die Einheit CSS-Pixel an die Zahl an.
+spielfeld.style.height = f"{HOEHE}px"
+
+# Eine Funktion ist ein benannter Ablauf, den wir mehrmals verwenden können.
+def stern_versetzen():
+    # Wir lesen die tatsächlich verfügbare Innenbreite aus: wichtig auf dem Handy.
+    breite_jetzt = int(spielfeld.clientWidth)
+    # Der Abzug verhindert, dass ein Teil des Sterns über den Rand hinausragt.
+    x = randint(0, max(0, breite_jetzt - STERN_GROESSE))
+    # Für die Höhe verwenden wir ebenfalls die tatsächliche Innenfläche.
+    y = randint(0, max(0, int(spielfeld.clientHeight) - STERN_GROESSE))
+    # left und top sind Abstände vom linken beziehungsweise oberen Spielfeldrand.
+    stern.style.left = f"{x}px"
+    stern.style.top = f"{y}px"
+
+# Diese Zeile verbindet einen Klick auf den Stern mit dem Ablauf treffer.
+@when("click", "#stern")
+def treffer(event):
+    # global erlaubt der Funktion, den gemeinsamen Spielstand zu verändern.
+    global punkte, beendet
+    # Nach dem Sieg sollen weitere Klicks keine zusätzlichen Punkte mehr bringen.
+    if beendet:
+        return
+    # Wir erhöhen den bisherigen Stand um die vereinbarten Punkte pro Treffer.
+    punkte = punkte + PUNKTE_PRO_TREFFER
+    # Der neue Punktestand erscheint sofort als Text auf der Webseite.
+    anzeige.textContent = f"Punkte: {punkte}"
+    # >= bedeutet: größer oder gleich. So klappt es auch bei zwei Punkten pro Treffer.
+    if punkte >= ZIEL_PUNKTE:
+        # Wir merken uns das Rundenende und sperren den Sternknopf.
+        beendet = True
+        stern.disabled = True
+        # Eine verständliche Rückmeldung ersetzt eine unklare leere Seite.
+        status.textContent = "Geschafft! Du hast die Runde gewonnen. Starte gern neu."
+    else:
+        # Solange das Ziel fehlt, erscheint der nächste Stern an einer neuen Stelle.
+        stern_versetzen()
+
+# Der zweite Knopf startet eine neue Runde ohne Neuladen der ganzen Seite.
+@when("click", "#neustart")
+def neu_starten(event):
+    # Auch hier verändern wir den gemeinsamen Spielstand statt einer lokalen Kopie.
+    global punkte, beendet
+    # Die neue Runde beginnt wieder bei null und ist noch nicht beendet.
+    punkte = 0
+    # Die Sieg-Sperre aus der vorigen Runde wird aufgehoben.
+    beendet = False
+    # Wir aktualisieren die Anzeige und erlauben wieder Treffer.
+    anzeige.textContent = "Punkte: 0"
+    # Der Stern kann wieder gedrückt werden.
+    stern.disabled = False
+    # Die Regel wird aus der Variablen eingesetzt und passt dadurch nach Änderungen.
+    status.textContent = f"Fange Sterne, bis du {ZIEL_PUNKTE} Punkte hast."
+    # Auch der erste Stern der neuen Runde erhält einen zufälligen Platz.
+    stern_versetzen()
+
+# Jetzt ist Python bereit: Die anfangs gesperrten Knöpfe werden freigegeben.
+document.getElementById("neustart").disabled = False
+# Wir rufen den Startablauf einmal selbst auf; dafür ist kein Klick nötig.
+neu_starten(None)
+  </script>
+</body>
+</html>

@@ -1,4 +1,4 @@
-"""Read-only browser acceptance: junior tabs, all 18 links, exercises, mobile.
+"""Read-only browser acceptance: junior tabs, all 20 links, exercises, mobile.
 Usage: python tests/learningBrowser_test.py http://127.0.0.1:8182
 No provider calls or changes to rooms. Requires Playwright/Chromium.
 """
@@ -10,7 +10,7 @@ origin = sys.argv[1].rstrip('/')
 with sync_playwright() as p:
     browser = p.chromium.launch(headless=True, args=['--no-sandbox'])
     context = browser.new_context(viewport={'width': 1360, 'height': 1000})
-    context.add_init_script("localStorage.setItem('bud-e-agreement','true');localStorage.setItem('school-bud-e-agreement','true')")
+    context.add_init_script("if(window===window.top){localStorage.setItem('bud-e-agreement','true');localStorage.setItem('school-bud-e-agreement','true')}")
     context.grant_permissions(['clipboard-read', 'clipboard-write'])
     page = context.new_page()
     errors = []
@@ -19,7 +19,7 @@ with sync_playwright() as p:
     assert not catalogue['errors'], catalogue['errors']
     subject = next(s for s in catalogue['subjects'] if s['key'] == 'natur-und-technik')
     targets = [(m['key'], path) for m in subject['modules'] for path in m['paths']]
-    assert len(targets) == 18
+    assert len(targets) == 20
     page.goto(origin, wait_until='domcontentloaded')
     page.get_by_role('button', name=re.compile('Lernpfade')).first.click()
     tabs = page.get_by_role('tablist', name='Klassenstufe wählen')
@@ -40,18 +40,19 @@ with sync_playwright() as p:
     for module, path in targets:
         query = '?lernpfad=natur-und-technik/' + module + '/' + path['key']
         page.goto(origin + '/' + query, wait_until='domcontentloaded')
-        expect(page.get_by_text('Seite 1 von 4', exact=True)).to_be_visible(timeout=20000)
+        total = len(path['screens']) + 1
+        expect(page.get_by_text(f'Seite 1 von {total}', exact=True)).to_be_visible(timeout=20000)
         expect(page.get_by_role('heading', name=path['screens'][0]['title']['de'], exact=True)).to_be_visible()
-        for at in range(1, 3):
+        for at in range(1, len(path['screens'])):
             page.get_by_role('button', name='Weiter', exact=True).click()
             expect(page.get_by_role('heading', name=path['screens'][at]['title']['de'], exact=True)).to_be_visible()
         page.get_by_role('button', name='Weiter', exact=True).click()
-        expect(page.get_by_text('Seite 4 von 4', exact=True)).to_be_visible()
+        expect(page.get_by_text(f'Seite {total} von {total}', exact=True)).to_be_visible()
         expect(page.get_by_role('heading', name='Überprüfe dich selbst', exact=True)).to_be_visible()
-        expect(page.get_by_role('heading', name='Deine Idee für den Alltag', exact=True)).to_be_visible()
-    print('PASS all 18 readable direct links, all 54 content pages and exercise pages', flush=True)
+        expect(page.get_by_role('heading', name=path['exercises'][2]['title']['de'], exact=True)).to_be_visible()
+    print('PASS all 20 readable direct links, content pages and exercise pages', flush=True)
     mobile = browser.new_context(viewport={'width': 390, 'height': 844})
-    mobile.add_init_script("localStorage.setItem('bud-e-agreement','true');localStorage.setItem('school-bud-e-agreement','true')")
+    mobile.add_init_script("if(window===window.top){localStorage.setItem('bud-e-agreement','true');localStorage.setItem('school-bud-e-agreement','true')}")
     small = mobile.new_page()
     small.on('pageerror', lambda error: errors.append(str(error)))
     small.goto(origin, wait_until='domcontentloaded')

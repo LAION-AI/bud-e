@@ -1,0 +1,482 @@
+{
+  "key": "python-dateien-und-terminal-als-zusatzweg",
+  "title": {
+    "de": "Python-Dateien und Terminal: ein Zusatzweg",
+    "en": "Python files and terminals: another route"
+  },
+  "summary": {
+    "de": "Verstehe, wozu Python-Dateien und ein Interpreter da sind. Wenn Python eingerichtet ist, probierst du IDLE oder das Terminal – sonst bleibst du beim Browser.",
+    "en": "Understand Python files and interpreters. Try IDLE or a terminal if Python is set up; otherwise keep using the browser."
+  },
+  "icon": "💻",
+  "accent": "teal",
+  "minutes": 20,
+  "podcast": {
+    "src": "/learning-audio/vibe-coding-python-dateien-und-terminal-als-zusatzweg-de.mp3",
+    "language": "de",
+    "filename": "python-dateien-und-terminal-als-zusatzweg.mp3",
+    "transcript": "/learning-audio/vibe-coding-python-dateien-und-terminal-als-zusatzweg-de.txt",
+    "durationSeconds": 289.272
+  },
+  "screens": [
+    {
+      "key": "drei-dateiformate",
+      "title": {
+        "de": "1. Drei Wege für deine Idee",
+        "en": "1. Three ways to build your idea"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Warum reicht bei deinem Browser-Spiel ein Doppelklick, während jemand anderes mit einer `.py`-Datei arbeitet? Es gibt verschiedene Verpackungen für Programme. Keine davon ist automatisch die einzig richtige oder nur etwas für Profis.",
+            "en": "Why can you double-click your browser game while someone else works with a .py file? Programs come in different kinds of packaging. None is automatically the only right choice or reserved for experts."
+          }
+        },
+        {
+          "kind": "table",
+          "head": [
+            {
+              "de": "Datei",
+              "en": "File"
+            },
+            {
+              "de": "Was darin steckt",
+              "en": "What it contains"
+            },
+            {
+              "de": "Wie du hier damit arbeitest",
+              "en": "How you use it here"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "de": ".html",
+                "en": ".html"
+              },
+              {
+                "de": "Eine Webseite, bei unserem Spiel mit eingebettetem Python",
+                "en": "A web page, with embedded Python in our game"
+              },
+              {
+                "de": "Im Browser öffnen; Laufzeit muss geladen werden",
+                "en": "Open in a browser; the runtime must load"
+              }
+            ],
+            [
+              {
+                "de": ".ipynb",
+                "en": ".ipynb"
+              },
+              {
+                "de": "Notebook-Zellen, Erklärungen und gespeicherte Ausgaben",
+                "en": "Notebook cells, explanations and saved output"
+              },
+              {
+                "de": "Im Python-Fenster importieren, Zellen ausführen",
+                "en": "Import in the Python window and execute cells"
+              }
+            ],
+            [
+              {
+                "de": ".py",
+                "en": ".py"
+              },
+              {
+                "de": "Python-Quellcode als Text",
+                "en": "Python source code as text"
+              },
+              {
+                "de": "Mit installiertem Python ausführen, zum Beispiel in IDLE",
+                "en": "Run with installed Python, for example in IDLE"
+              }
+            ]
+          ]
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Für die bisherigen Browser- und Notebook-Aufgaben musstest du Python nicht selbst installieren. Bei einer normalen `.py`-Datei muss eine passende Python-Umgebung auf deinem Computer vorhanden sein. Sie wird nicht allein durch Umbenennen zu einer HTML-Datei oder zu einem fertigen Windows-Programm. Umgekehrt gehören HTML-Markierungen nicht in eine reine Python-Datei.",
+            "en": "For the browser and notebook tasks you did not have to install Python yourself. A normal .py file needs a suitable Python environment on the computer. Renaming it does not turn it into an HTML file or a finished Windows application. Conversely, HTML markers do not belong in a plain Python file."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "title": {
+            "de": "Dein nächster Schritt",
+            "en": "Your next step"
+          },
+          "text": {
+            "de": "Wähle für zwei Situationen ein Dateiformat und begründe: Du willst einen Spiel-Link beziehungsweise eine HTML-Datei zeigen. Du willst kleine Rechnungen samt Erklärungen Schritt für Schritt untersuchen.",
+            "en": "Choose and justify a file format for two situations: showing a playable browser project, and investigating small calculations step by step with explanations."
+          }
+        }
+      ]
+    },
+    {
+      "key": "interpreter",
+      "title": {
+        "de": "2. Wer führt Python eigentlich aus?",
+        "en": "2. What actually runs Python?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Eine Kochanleitung kocht noch kein Essen. Ebenso führt ein Text voller Python-Anweisungen sich nicht selbst aus. Er braucht Software, die mit diesen Anweisungen arbeiten kann: eine Python-Laufzeit mit einem Interpreter.",
+            "en": "A recipe does not cook the food by itself. Likewise, a text full of Python instructions cannot run itself. It needs software able to work with those instructions: a Python runtime containing an interpreter."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Vereinfacht gesagt liest der Interpreter dein Programm und sorgt dafür, dass die vorgesehenen Schritte ausgeführt werden. Kommentare sind dabei Notizen für Menschen, keine Arbeitsaufträge. Bedingungen und Schleifen bestimmen, welche Schritte laufen und welche wiederholt werden. Darum wird nicht einfach jede geschriebene Zeile genau einmal von oben nach unten ausgeführt.",
+            "en": "In simple terms, the interpreter reads your program and makes its intended steps happen. Comments are notes for people, not tasks. Conditions and loops determine which steps run and which repeat. That is why not every written line is simply executed once from top to bottom."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "fact",
+          "title": {
+            "de": "Ein genauerer Blick – freiwillig",
+            "en": "A closer look – optional"
+          },
+          "text": {
+            "de": "Ein Compiler übersetzt Programmcode in eine andere Form. Das verbreitete Python CPython übersetzt Quelltext zuerst in einen Zwischencode, den Bytecode. Diesen führt seine Laufzeit aus. Der Prozessor arbeitet letztlich mit Maschinenbefehlen der ausführenden Software. „Python übersetzt jede Textzeile direkt in Maschinencode“ wäre deshalb zu ungenau.",
+            "en": "A compiler translates program code into another form. The common Python implementation CPython first translates source into an intermediate form called bytecode. Its runtime executes that. The processor ultimately carries out the running software's machine instructions. 'Python translates every text line straight into machine code' is therefore too simplistic."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Du brauchst diese inneren Schritte noch nicht auswendig zu lernen. Für deinen Alltag reicht: Eine Python-Datei braucht Python zum Ausführen. Im Browser stellt unsere Zusatzsoftware diese Umgebung bereit; auf dem Computer kann sie installiert sein. Eine `.exe` ist eine andere Art ausführbarer Datei, nicht bloß Python mit einer anderen Endung.",
+            "en": "You do not need to memorise those internal steps. The practical point is that a Python file needs Python to run. In our browser project, extra software provides it; on a computer it can be installed. An .exe is another kind of executable file, not just Python with a different extension."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "title": {
+            "de": "Dein nächster Schritt",
+            "en": "Your next step"
+          },
+          "text": {
+            "de": "Erkläre mit der Kochanleitung als Vergleich den Unterschied zwischen Programmtext und ausführender Software. Wo steckt die ausführende Software bei deinem Browser-Spiel?",
+            "en": "Use the recipe comparison to explain the difference between program text and software running it. Where is that software in your browser game?"
+          }
+        }
+      ]
+    },
+    {
+      "key": "idle-datei",
+      "title": {
+        "de": "3. Eine kleine Python-Datei in IDLE",
+        "en": "3. A small Python file in IDLE"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Kannst du Python auch ohne den Browser ausprobieren? Ja – wenn es auf dem Rechner bereits eingerichtet ist. Frage zuerst die Lehrkraft. Du musst auf einem Schulcomputer nichts selbst installieren oder Sicherheitseinstellungen ändern.",
+            "en": "Can you try Python without a browser? Yes, if it is already set up on the computer. Ask your teacher first. You do not need to install anything yourself or change school computer security settings."
+          }
+        },
+        {
+          "kind": "steps",
+          "items": [
+            {
+              "title": {
+                "de": "Eine Datei statt der Eingabezeile öffnen",
+                "en": "Open a file, not the interactive prompt"
+              },
+              "text": {
+                "de": "Windows-Taste → `IDLE` suchen und öffnen. IDLE ist ein Editor mit Python-Ausführung. Wähle „File → New File“ beziehungsweise „Datei → Neue Datei“. Es öffnet sich ein leeres Editorfenster ohne `>>>`.",
+                "en": "Windows key → search for IDLE and open it. IDLE combines an editor and Python execution. Choose File → New File. An empty editor window opens without >>>."
+              }
+            },
+            {
+              "title": {
+                "de": "Dieses kleine Programm einfügen",
+                "en": "Paste this small program"
+              },
+              "text": {
+                "de": "Kopiere den Code in das neue Editorfenster. Hier sind mehrere Zeilen erlaubt; nicht als ganzen Block hinter `>>>` in die Python-Shell einfügen.",
+                "en": "Paste the code into the new editor window. Multiple lines are allowed here; do not paste the whole block after >>> in the interactive Python shell."
+              },
+              "code": {
+                "caption": {
+                  "de": "Code für `spiel.py`",
+                  "en": "Code for spiel.py"
+                },
+                "text": {
+                  "de": "# Wir testen eine kleine Spielregel ohne Browser.\ntreffer = 4\npunkte = treffer * 2\nprint(\"Dein Punktestand:\", punkte)",
+                  "en": "# Test a small game rule without a browser.\ntreffer = 4\npunkte = treffer * 2\nprint(\"Your score:\", punkte)"
+                }
+              }
+            },
+            {
+              "title": {
+                "de": "Speichern und ausführen",
+                "en": "Save and run"
+              },
+              "text": {
+                "de": "Speichere über „File → Save As“ als `spiel.py` in deinem eigenen Ordner, zum Beispiel `H:\\VibeCoding`, falls es das Schullaufwerk gibt. Über „Run → Run Module“ oder F5 startest du es. Die Python-Shell zeigt `Dein Punktestand: 8`. Ohne eingerichtetes IDLE kannst du dieselben vier Zeilen im SchoolBuddy-Notebook testen.",
+                "en": "Use File → Save As to save as spiel.py in your own folder, for example H:\\VibeCoding if that school drive exists. Run → Run Module or F5 starts it. The Python shell shows Your score: 8. If IDLE is not available, try the same four lines in SchoolBuddy's notebook."
+              }
+            }
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "title": {
+            "de": "Dein nächster Schritt",
+            "en": "Your next step"
+          },
+          "text": {
+            "de": "Sage die Ausgabe voraus und prüfe sie. Was ändert sich, wenn du die Trefferzahl änderst und die Datei erneut ausführst?",
+            "en": "Predict the output and check it. What changes when you edit the number of hits and run the file again?"
+          }
+        }
+      ]
+    },
+    {
+      "key": "terminal-windows",
+      "title": {
+        "de": "4. Was ist ein Terminal?",
+        "en": "4. What is a terminal?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Warum tippen manche Menschen Befehle in ein Fenster, statt auf Symbole zu klicken? Ein Terminal ist ein Fenster für Textbefehle an Programme. Du redest dort nicht mit einer KI: Der Computer führt genaue Befehle aus.",
+            "en": "Why do some people type commands in a window instead of clicking icons? A terminal is a window for text commands to programs. You are not talking to AI there: the computer carries out precise commands."
+          }
+        },
+        {
+          "kind": "steps",
+          "items": [
+            {
+              "title": {
+                "de": "Windows: Eingabeaufforderung öffnen",
+                "en": "Windows: open Command Prompt"
+              },
+              "text": {
+                "de": "Drücke die Windows-Taste, tippe `cmd` und öffne „Eingabeaufforderung“. Sie ist ein solcher Befehlsweg. Prüfe mit diesem Befehl, ob der Python-Starter eingerichtet ist. `--version` fragt nur die Version ab.",
+                "en": "Press the Windows key, type cmd and open Command Prompt. It is one such command interface. This command checks whether the Python launcher is set up. --version only asks for its version."
+              },
+              "code": {
+                "caption": {
+                  "de": "In CMD eingeben und Enter drücken",
+                  "en": "Enter in Command Prompt and press Enter"
+                },
+                "text": {
+                  "de": "py --version",
+                  "en": "py --version"
+                }
+              }
+            },
+            {
+              "title": {
+                "de": "Den Ordner deiner Datei wählen",
+                "en": "Select your file's folder"
+              },
+              "text": {
+                "de": "Liegt deine Datei aus der vorigen Seite wirklich in `H:\\VibeCoding`, nutze genau diesen Befehl. `cd` bedeutet Verzeichnis wechseln; `/d` wechselt unter Windows zugleich das Laufwerk. Liegt die Datei woanders, muss der Pfad angepasst werden. Frage im Zweifel nach, statt irgendeinen Ordner zu nehmen.",
+                "en": "If your previous file really is in H:\\VibeCoding, use this command. cd changes directory; /d also changes the drive on Windows. Adapt the path if the file is elsewhere. Ask if unsure rather than using a random folder."
+              },
+              "code": {
+                "caption": {
+                  "de": "Nur für eine Datei in `H:\\VibeCoding`",
+                  "en": "Only for a file in H:\\VibeCoding"
+                },
+                "text": {
+                  "de": "cd /d H:\\VibeCoding",
+                  "en": "cd /d H:\\VibeCoding"
+                }
+              }
+            },
+            {
+              "title": {
+                "de": "Die Datei starten",
+                "en": "Run the file"
+              },
+              "text": {
+                "de": "`py` startet Python; `spiel.py` sagt, welche Datei es ausführen soll. Du solltest dieselbe Ausgabe wie in IDLE sehen. Wenn `py` unbekannt ist, kann die Einrichtung fehlen. Nutze dann IDLE beziehungsweise das Notebook und frage die Lehrkraft; installiere nicht auf eigene Faust etwas nach.",
+                "en": "py starts Python; spiel.py specifies the file to execute. Expect the same output as in IDLE. If py is unknown, the setup may be missing. Use IDLE or the notebook and ask your teacher; do not install software on your own."
+              },
+              "code": {
+                "caption": {
+                  "de": "Die gespeicherte Datei ausführen",
+                  "en": "Execute the saved file"
+                },
+                "text": {
+                  "de": "py spiel.py",
+                  "en": "py spiel.py"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "title": {
+            "de": "Dein nächster Schritt",
+            "en": "Your next step"
+          },
+          "text": {
+            "de": "Ordne in `py spiel.py` zu: Was ist der Programmstarter, was die Datei? Wenn Python nicht eingerichtet ist, erkläre den geplanten Ablauf statt etwas zu installieren.",
+            "en": "In py spiel.py, identify the launcher and the file. If Python is not set up, explain the planned process instead of installing anything."
+          }
+        }
+      ]
+    },
+    {
+      "key": "passender-weg",
+      "title": {
+        "de": "5. Wähle den Weg, der zu dir passt",
+        "en": "5. Choose the route that suits you"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Musst du jetzt für jedes Spiel ein Terminal benutzen? Nein. Du hast mehrere Möglichkeiten kennengelernt. Die passende hängt davon ab, was du bauen und wie du lernen möchtest – nicht davon, ob du dich schon als „Profi“ fühlst.",
+            "en": "Do you have to use a terminal for every game now? No. You have learned several options. Choose based on what you want to build and how you want to learn, not whether you feel like an expert."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "note",
+          "title": {
+            "de": "macOS: Terminal kurz erklärt",
+            "en": "macOS: a quick terminal guide"
+          },
+          "text": {
+            "de": "Mit Cmd+Leertaste nach „Terminal“ suchen und öffnen. Wenn Python 3 eingerichtet ist, prüfst du es mit dem folgenden Befehl. Danach startest du eine Datei im aktuell gewählten Ordner. Ein Finder-Pfad ist nicht derselbe wie der Windows-Pfad `H:\\VibeCoding`.",
+            "en": "Use Cmd+Space to search for Terminal and open it. If Python 3 is set up, check with the following command. Then run a file in the currently selected folder. A Finder path is not the same as the Windows path H:\\VibeCoding."
+          }
+        },
+        {
+          "kind": "code",
+          "caption": {
+            "de": "macOS und Ubuntu: erst Version prüfen, dann eine vorhandene Datei starten",
+            "en": "macOS and Ubuntu: check the version, then run an existing file"
+          },
+          "text": {
+            "de": "python3 --version\npython3 spiel.py",
+            "en": "python3 --version\npython3 spiel.py"
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "note",
+          "title": {
+            "de": "Ubuntu: derselbe Grundgedanke",
+            "en": "Ubuntu: the same basic idea"
+          },
+          "text": {
+            "de": "Oft öffnet Strg+Alt+T ein Terminal; alternativ im App-Menü nach „Terminal“ suchen. Die Befehle oben verwenden `python3`. Sie funktionieren nur, wenn Python und die Datei im richtigen Ordner vorhanden sind. Lass dir den genauen Ordnerwechsel für deinen Speicherort zeigen.",
+            "en": "Ctrl+Alt+T often opens a terminal, or search for Terminal in the app menu. The commands above use python3. They work only when Python is installed and the file is in the correct folder. Ask how to change to your particular folder."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Ein Doppelklick auf `.py` kann je nach Einrichtung Python starten, einen Editor öffnen oder gar nicht funktionieren. Bei einem kurzen Programm verschwindet eventuell das Ausgabefenster sofort wieder. IDLE oder ein Terminal machen die Ausgabe leichter sichtbar. Auch Anfänger dürfen beide benutzen. Führe trotzdem keinen unbekannten Befehl aus, nur weil eine KI ihn vorgeschlagen hat.",
+            "en": "Double-clicking a .py file may run Python, open an editor or fail, depending on setup. A short program's output window may disappear immediately. IDLE or a terminal make output easier to see. Beginners can use both. Still, do not execute an unknown command just because AI suggested it."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "title": {
+            "de": "Dein nächster Schritt",
+            "en": "Your next step"
+          },
+          "text": {
+            "de": "Wähle für dein nächstes eigenes Projekt Browser-Spiel, Notebook oder Python-Datei. Nenne einen Grund und eine Voraussetzung. Du darfst bewusst beim Notebook bleiben.",
+            "en": "Choose a browser game, notebook or Python file for your next project. Give one reason and one prerequisite. It is fine to stay with notebooks."
+          }
+        },
+        {
+          "kind": "sources",
+          "items": [
+            {
+              "label": {
+                "de": "Python: IDLE – Editor und Shell",
+                "en": "Python: IDLE editor and shell"
+              },
+              "url": "https://docs.python.org/3/library/idle.html"
+            },
+            {
+              "label": {
+                "de": "Python: Interpreter verwenden",
+                "en": "Python: using the interpreter"
+              },
+              "url": "https://docs.python.org/3/tutorial/interpreter.html"
+            },
+            {
+              "label": {
+                "de": "Python: Bytecode erklärt",
+                "en": "Python: bytecode explained"
+              },
+              "url": "https://docs.python.org/3/glossary.html#term-bytecode"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "kind": "cloze",
+      "title": {
+        "de": "1. Die wichtigsten Ideen",
+        "en": "1. The key ideas"
+      },
+      "intro": {
+        "de": "Setze passende Fachwörter aus dem Lernpfad ein. Du darfst nachlesen.",
+        "en": "Fill in suitable terms from this path. You may look back."
+      },
+      "text": {
+        "de": "Eine reine Python-Datei hat die Endung ___. Zum Ausführen braucht sie einen Python-___. IDLE verbindet einen Editor mit einer Python-___. Ein Fenster für Textbefehle heißt ___. Unter Windows kann ich es über ___ suchen. Mit ___ wechsle ich den Ordner. Der Befehl `py spiel.py` startet die angegebene ___. Mein Experimentierheft mit Zellen speichere ich dagegen als ___.",
+        "en": "A plain Python file ends in ___. It needs a Python ___ to run. IDLE combines an editor with a Python ___. A window for text commands is called a ___. On Windows I can search for ___. I change folder with ___. The command py spiel.py starts the specified ___. I save my cell-based experiment book as ___ instead."
+      }
+    },
+    {
+      "kind": "compare",
+      "title": {
+        "de": "2. Ein Programm – zwei Startwege",
+        "en": "2. One program, two ways to start"
+      },
+      "intro": {
+        "de": "Vergleiche IDLE und Terminal.",
+        "en": "Compare IDLE and a terminal."
+      },
+      "text": {
+        "de": "Du führst denselben Python-Code in IDLE und mit `py spiel.py` aus. Welche Software wird in beiden Fällen gebraucht? Was unterscheidet sich beim Starten und Anzeigen der Ausgabe? Erkläre in drei bis vier Sätzen auch, warum bloßes Umbenennen in `.html` keine Python-Laufzeit ersetzt.",
+        "en": "You run the same Python code in IDLE and using py spiel.py. What software is needed in both cases? What differs in starting it and showing output? In three or four sentences also explain why renaming it .html does not replace a Python runtime."
+      }
+    },
+    {
+      "kind": "reflect",
+      "title": {
+        "de": "3. Dein Werkzeugkoffer wächst",
+        "en": "3. Your toolkit grows"
+      },
+      "intro": {
+        "de": "Entscheide passend zu einem eigenen Ziel.",
+        "en": "Choose tools to suit your own goal."
+      },
+      "text": {
+        "de": "Stell dir vor, du willst entweder ein kleines Spiel teilen, ein Sporttraining auswerten oder ein eigenes Python-Programm weiterentwickeln. Wähle eine Situation und entscheide dich für HTML, Notebook oder `.py`. Begründe in drei bis vier Sätzen, was du damit erreichen willst, welche Umgebung du brauchst und wie du dir bei einem Problem sinnvoll Hilfe holen würdest.",
+        "en": "Imagine sharing a small game, analysing sports training or developing your own Python program. Choose one situation and select HTML, a notebook or .py. In three or four sentences explain your goal, the environment you need and how you would seek useful help if something went wrong."
+      }
+    }
+  ]
+}

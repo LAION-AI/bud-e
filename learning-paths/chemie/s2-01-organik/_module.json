@@ -1,0 +1,14 @@
+{
+  "key": "s2-01-organik",
+  "title": {
+    "de": "Moleküle des Lebens",
+    "en": "Molecules of life"
+  },
+  "description": {
+    "de": "Strukturen und Reaktionswege hinter Fetten, Proteinen und Alltagsstoffen.",
+    "en": "Structures and reaction pathways behind fats, proteins and everyday substances."
+  },
+  "icon": "🧬",
+  "accent": "emerald",
+  "level": "sek2"
+}

@@ -1,0 +1,22 @@
+{"pathFile":"01-b2-v-01.json","title":"Wie rekonstruierst du Verwandtschaft aus Molekülen?","coverage":{"screens":["Ist ähnliche Form immer gemeinsame Herkunft?","Was wird in Sequenzen verglichen?","Wie entsteht daraus ein Stammbaum?","Was würde eine Erklärung stärker machen?","Was kannst du jetzt erklären?"],"cloze":["Homologie","Analogie","Daten","Datensatzes","Stammbaum","Hypothese","Fossilien","Unsicherheit"],"compare":"Fiktive homologe Sequenzen A ACGTAC, B ACGTAT, C TCGGAT vergleichen und eine begrenzte Verwandtschaftshypothese bilden.","reflect":"Zusätzliche Sequenzen, Fossilien oder Körpermerkmale als unabhängige Prüfung der Hypothese beurteilen."},"thinkingAfter":[5,12,18],"turns":[
+"Zwei Lebewesen ähneln sich. Reicht das schon, um ihre Verwandtschaft und die Geschichte ihrer Merkmale sicher zu kennen?",
+"Nein. Homologie beruht auf gemeinsamer Abstammung. Analogie beschreibt ähnliche Funktion oder Bedingungen ohne denselben Ursprung des betrachteten Merkmals.",
+"Ähnliche Funktion allein beweist also keine gemeinsame Herkunft. Geeignete Vergleiche müssen zeigen, welche Merkmale überhaupt zusammengehören.",
+"Auch Moleküle liefern Hinweise. Forschende vergleichen entsprechende DNA- oder Proteinabschnitte an geeigneten homologen Stellen.",
+"Zufällig ähnliche Stücke aus unterschiedlichen Genen reichen nicht. Die Auswahl und Vergleichbarkeit des Datensatzes gehören zur Begründung.",
+"Betrachten wir drei fiktive homologe Abschnitte gleicher Länge. Art A hat A C G T A C.",
+"Art B hat A C G T A T. Art C hat T C G G A T.",
+"Vergleiche die sechs Stellen in derselben Reihenfolge. Welche beiden Abschnitte unterscheiden sich an den wenigsten Stellen?",
+"A und B unterscheiden sich hier an einer Stelle. B und C unterscheiden sich an zwei, A und C an drei Stellen.",
+"Das stützt eine vorsichtige Hypothese über Ähnlichkeit in diesem Ausschnitt. Ein kurzer Abschnitt allein beweist keinen vollständigen Stammbaum.",
+"Ein Stammbaum ist eine Hypothese über Abstammungsverzweigungen. Gemeinsam abgeleitete Merkmale können bestimmte Verwandtschaftsgruppen stützen.",
+"Dreht man Zweige an einem Verzweigungspunkt, bleiben die dargestellten Beziehungen gleich. Die räumliche Reihenfolge der Enden ist keine Rangliste.",
+"Ein Datensatz kann mit einem anderen scheinbar in Konflikt stehen. Dann prüfen wir Methode, Vergleichbarkeit und weitere Befunde.",
+"Aus diesen sechs Stellen lässt sich keine sichere Datierung ableiten. Auch eine einzelne Prozentzahl liefert nicht automatisch ein zuverlässiges Alter.",
+"Welche zusätzliche Prüfung könnte unsere Hypothese stärken? Weitere geeignete Sequenzen, Fossilien oder Körpermerkmale liefern verschiedene Belege.",
+"Begründe bei deiner Wahl, wie der zusätzliche Befund zwischen Alternativen unterscheiden könnte. Gute Wissenschaft benennt auch verbleibende Unsicherheit.",
+"Die fiktiven Sequenzen sind keine persönlichen genetischen Daten. Wir brauchen für diese Aufgabe keine Proben von Menschen.",
+"Beantworte die Ausgangsfrage mit zwei Fachbegriffen und ergänze ein Beispiel oder eine offene Frage.",
+"Im Lückentext helfen Homologie, Analogie, Daten, Datensatz, Stammbaum, Hypothese, Fossilien und Unsicherheit.",
+"So entsteht eine prüfbare Erklärung aus passenden Vergleichen und verschiedenen Befunden, nicht aus einem einzigen hübschen Ähnlichkeitsbild."
+]}

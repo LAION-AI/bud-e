@@ -1,0 +1,53 @@
+{
+  "pathFile": "02-luftdruck-im-alltag.json",
+  "title": "Wer drückt deinen Saugnapf fest?",
+  "thinkingAfter": [
+    6,
+    13,
+    20
+  ],
+  "coverage": {
+    "screens": [
+      "Unsichtbar, aber nicht leer",
+      "Außen drückt stärker",
+      "Beim Strohhalm hilft die Außenluft",
+      "Warum sich Druck mit der Höhe ändert"
+    ],
+    "cloze": [
+      "Teilchen",
+      "Druck",
+      "Fläche",
+      "Pascal",
+      "Abdichtung",
+      "Drücke",
+      "Barometer",
+      "Luftdruck"
+    ],
+    "compare": "Saugnapf und Strohhalm im offenen Glas anhand ihrer Druckunterschiede vergleichen.",
+    "reflect": "Eine Alltagssituation mit eingeschlossener Luft zeichnen und die für die Erklärung nötigen Informationen benennen."
+  },
+  "turns": [
+    "Warum fühlt sich ein aufgepumpter Ball fest an? Unsichtbare Luft ist nicht einfach nichts, sondern besteht aus winzigen bewegten Teilchen.",
+    "Diese Teilchen stoßen ständig gegen die Innenwand. Viele Stöße zusammen üben eine Kraft auf die Wand des Balls aus.",
+    "Druck beschreibt Kraft pro Fläche; seine Einheit heißt Pascal. Luft drückt auf Flächen in alle Richtungen und nicht nur nach unten.",
+    "Auch die Außenluft drückt. Du wirst nicht einfach zusammengedrückt, weil in deinem Körper ebenfalls Druck herrscht.",
+    "Oft ist der Druckunterschied zwischen innen und außen entscheidend. Warum reicht der Satz da ist Luft drin für die Ballfestigkeit noch nicht?",
+    "Jetzt zum Saugnapf: Beim Andrücken entweicht ein Teil der Luft. Unter einem gut abgedichteten Napf kann anschließend geringerer Druck herrschen als außen.",
+    "Die Außenluft drückt den Napf gegen die Fläche. Das ist keine geheimnisvolle Klebewirkung und erfordert keinen vollständig luftleeren Raum.",
+    "Hebst du den Rand an, kann Luft eindringen. Die Drücke gleichen sich an und der Halt lässt nach.",
+    "Eine raue oder poröse Oberfläche dichtet oft schlecht ab. Die Abdichtung ist für einen anhaltenden Druckunterschied wichtig.",
+    "Das Wort Vakuum wird im Alltag auch für stark verringerten Gasdruck verwendet. Ein Saugnapf erzeugt nicht unbedingt ein nahezu perfektes Vakuum.",
+    "Wie kommt ein Getränk im Strohhalm nach oben? Stell dir einen offenen Becher vor, dessen Flüssigkeit zunächst ruht.",
+    "Wenn du den Druck im Mund und Halm verringerst, bleibt auf der offenen Getränkefläche der äußere Luftdruck wirksam.",
+    "Dieser Druckunterschied kann Flüssigkeit im Halm nach oben drücken. Dabei wirkt das Gewicht der Flüssigkeit entgegen.",
+    "Ein immer längerer Halm funktioniert deshalb nicht beliebig gut. Zeichne zwei Bereiche mit unterschiedlichem Druck und markiere die offene Getränkefläche.",
+    "Bei einer vollständig geschlossenen Flasche müsste zusätzlich betrachtet werden, ob Luft nachströmen kann. Das Modell mit offenem Becher darfst du nicht blind übertragen.",
+    "Vergleiche Saugnapf und Strohhalm: Wo wirkt jeweils der äußere Druck, und warum erklärt Ziehen durch ein Loch die Vorgänge nicht vollständig?",
+    "Eine verschlossene Chipstüte kann auf einer Bergfahrt anschwellen. Mit zunehmender Höhe liegt weniger Luft über dir und der äußere Luftdruck nimmt gewöhnlich ab.",
+    "In der Tüte kann zunächst ein höherer Druck als außen bestehen. Temperaturänderungen spielen ebenfalls eine Rolle und können das Verhalten beeinflussen.",
+    "Ein Barometer misst den Luftdruck. Ein einzelner Wert ist leichter einzuordnen, wenn Ort und Messbedingungen bekannt sind.",
+    "Wetterdienste rechnen Messwerte häufig auf eine gemeinsame Bezugshöhe um. So lassen sich Wetterunterschiede besser von reinen Höhenunterschieden unterscheiden.",
+    "Welche zusätzliche Angabe brauchst du, um Werte vom Berg und vom Meer fair zu vergleichen? Denke an die Höhe und die Bedingungen.",
+    "Überlege dir eine Alltagssituation mit eingeschlossener Luft. Skizziere innen und außen und erkläre, welche Information für eine gute Druckerklärung noch fehlt."
+  ]
+}

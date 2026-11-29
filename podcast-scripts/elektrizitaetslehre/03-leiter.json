@@ -1,0 +1,37 @@
+{
+  "pathFile": "03-leiter-und-isolatoren.json",
+  "title": "Warum ist im Kabel Metall?",
+  "thinkingAfter": [8, 18],
+  "coverage": {
+    "screens": ["Kupfer, Leitungselektronen und isolierende Hülle", "Ionenleitung und Materialbedingungen", "Drift und bedingtes Zahlenbeispiel", "Feld und Signalausbreitung statt Elektronenreise"],
+    "cloze": ["Leiter", "Isolator", "Elektronen", "Ionen", "Atomrümpfe", "Drift", "Feld", "Signal"],
+    "compare": "Langsame gerichtete Elektronenbewegung und schnelle Lampenreaktion",
+    "reflect": "Kabelmodell mit Material, Ladungsbewegung und Signal beschriften"
+  },
+  "turns": [
+    "Dein Ladekabel ist außen weich und innen aus Metall. Warum baut man nicht das ganze Kabel aus einem einzigen Stoff? Beide Schichten haben verschiedene Aufgaben.",
+    "Im Kupfer können sich viele elektrische Ladungsträger bewegen. Darum ist Kupfer ein Leiter. Die beweglichen Teilchen im Metall heißen Leitungselektronen und sind negativ geladen.",
+    "Sie gehören nicht nur einem einzelnen Kupferatom. Im Metall können sie sich durch das Material bewegen. Sie sind schon überall im Draht vorhanden, bevor du ihn anschließt.",
+    "Die positiven Atomrümpfe bilden dagegen ein weitgehend ortsfestes Gerüst. Stell dir also keine positiven Protonen vor, die beim Laden durch das Kabel marschieren.",
+    "Kunststoff besitzt nur wenige frei bewegliche Ladungsträger. Solche Stoffe heißen Isolatoren. Ihre Ladungen fehlen nicht; sie können nur nicht so frei durch den Stoff wandern.",
+    "Die Kabelhülle trennt leitende Teile und schützt vor Berührung. Aber sie kann beschädigt werden. Defekte Kabel bleiben außer Betrieb und werden von zuständigen Erwachsenen geprüft.",
+    "Zum Verstehen brauchst du kein Kabel aufzuschneiden. Ein Bild reicht. Beschrifte gedanklich, wo Ladung transportiert werden soll und wo ein Kontakt gerade verhindert werden muss.",
+    "Kann eigentlich auch etwas leiten, das gar kein Metall ist? Denk an eine Salzlösung. Welche anderen beweglichen Ladungsträger könnten dort vorkommen?",
+    "In einer Salzlösung bewegen sich Ionen: elektrisch geladene Atome oder Moleküle. Sowohl positive als auch negative Ionen können zum elektrischen Strom beitragen.",
+    "Das ist anders als in einem festen Kupferdraht. Dort transportieren Elektronen die Ladung. Welcher Stoff vorliegt, entscheidet also mit, welche Teilchen beweglich sind.",
+    "Alltagswasser enthält häufig gelöste Stoffe und kann leiten. Feuchtigkeit verändert auch Oberflächen. Materialversuche gehören deshalb nur in einen von der Lehrkraft freigegebenen Aufbau.",
+    "Jetzt das Kabelrätsel: Wenn die Elektronen bereits im ganzen Draht sind, wie schnell laufen sie eigentlich nach dem Einschalten? So schnell wie das Licht?",
+    "Nein. Ihre ungeordnete Bewegung bekommt nur eine kleine gerichtete Bewegung dazu. Diese mittlere gerichtete Bewegung heißt Drift. Sie ist nicht die gesamte Bewegung eines Elektrons.",
+    "In einem Beispiel fließt ein Ampere durch einen Kupferdraht mit einem Quadratmillimeter Querschnitt. Die Drift beträgt dann ungefähr null Komma null sieben Millimeter pro Sekunde.",
+    "Dabei nimmt man ungefähr ein Leitungselektron pro Kupferatom an. Ein anderer Querschnitt, ein anderes Material oder eine andere Stromstärke ergibt auch eine andere Driftgeschwindigkeit.",
+    "Das Beispiel ist also keine feste Geschwindigkeitsregel für alle Elektronen. Viele Elektronen tragen gleichzeitig zum Transport bei. Es müssen nicht erst neue Teilchen ankommen.",
+    "Ein elektrisches Feld beschreibt die elektrische Wirkung auf Ladungen. Seine Änderung breitet sich entlang der Anordnung aus und beeinflusst die Elektronen an ihrem jeweiligen Ort.",
+    "Überleg kurz: Wenn du den Schalter drückst und die Lampe fast sofort reagiert, muss dann ein bestimmtes Elektron schon die ganze Strecke zurückgelegt haben?",
+    "Nein. Die Signaländerung ist viel schneller als die Drift. In vielen Kabeln liegt die Signalgeschwindigkeit ungefähr zwischen hunderttausend und zweihunderttausend Kilometern pro Sekunde.",
+    "Auch diese Zahl hängt vom Kabelaufbau und den Isolierstoffen ab. Sie folgt nicht allein aus der Spannung und ist nicht die Reisegeschwindigkeit eines einzelnen Elektrons.",
+    "Denk an eine Nachricht, die Menschen weitergeben. Die Nachricht kann weit kommen, ohne dass eine Person den ganzen Weg läuft. Das Bild erklärt den Unterschied der Geschwindigkeiten.",
+    "Es erklärt aber nicht jede Einzelheit eines elektrischen Feldes. Die Elektronen werden auch nicht wie neu herausgeschlagene Kugeln von einem Atom zum nächsten produziert.",
+    "Für die Aufgaben kannst du unterscheiden: Leiter und Isolator beschreiben Beweglichkeit. Elektronen und Ionen sind Ladungsträger. Atomrümpfe bleiben im Metall weitgehend am Ort.",
+    "Drift bedeutet langsame gerichtete Teilchenbewegung. Feld und Signal erklären die schnelle Wirkung. Entwirf jetzt eine Kabellegende, die genau diese Dinge mit getrennten Pfeilen zeigt."
+  ]
+}

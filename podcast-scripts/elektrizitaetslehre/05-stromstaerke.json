@@ -1,0 +1,37 @@
+{
+  "pathFile": "05-stromstaerke.json",
+  "title": "Wie viel Ladung kommt vorbei?",
+  "thinkingAfter": [8, 18],
+  "coverage": {
+    "screens": ["Durchsatz als Ladung pro Zeit", "Coulomb, Elementarladung und Ampere", "Stromrichtung versus Drift", "Ladungsbilanz und Energieumwandlung"],
+    "cloze": ["Zeit", "Ampere", "Coulomb", "Elementarladung", "Elektronen", "Stromrichtung", "Strom", "Energie"],
+    "compare": "Gleicher Strom vor und hinter Lampe trotz Energieabgabe",
+    "reflect": "Tür-/Verkehrsmodell mit Nutzen und Grenze"
+  },
+  "turns": [
+    "Zwanzig Menschen gehen durch eine Tür. Ist das ein großer Andrang? Vielleicht. Aber zwanzig in einer Minute sind etwas anderes als zwanzig in einer Stunde.",
+    "Du brauchst die Zeit dazu. Elektrische Stromstärke beschreibt ebenfalls einen Durchsatz: Wie viel elektrische Ladung kommt in einer bestimmten Zeit durch eine Stelle des Stromkreises?",
+    "Stell dir eine gedachte Schnittfläche im Draht vor. Dort wird Ladung gezählt. Nicht einfach die Zahl der Menschen oder Elektronen ist entscheidend, sondern Ladung pro Zeit.",
+    "Die Stromstärke hat das Formelzeichen I. Die Ladungsmenge heißt Q, die Zeitspanne t. Bei gleichbleibendem Strom ist I gleich Q geteilt durch t.",
+    "Ändert sich der Strom währenddessen, beschreibt diese Rechnung den Durchschnitt. Das ist ähnlich wie ein mittlerer Andrang an der Tür während einer ganzen Pause.",
+    "Die Einheit der Ladung heißt Coulomb, abgekürzt C. Die Einheit der Stromstärke heißt Ampere, abgekürzt A. Ein Ampere bedeutet ein Coulomb pro Sekunde.",
+    "Ein Coulomb und ein Ampere sind also keine zwei Namen für dieselbe Sache. Das eine ist eine Ladungsmenge, das andere ein Ladungsdurchsatz pro Zeit.",
+    "Überleg kurz: Durch zwei Türen gehen gleich viele Menschen. Die erste Gruppe braucht eine Minute, die zweite fünf. Wo ist der durchschnittliche Durchsatz größer?",
+    "An der ersten Tür. Dieselbe Menge passiert in kürzerer Zeit. Genau diese Unterscheidung brauchst du, wenn du elektrische Stromstärken miteinander vergleichst.",
+    "Ein Elektron trägt eine winzige negative Ladung. Ihr Betrag heißt Elementarladung. Ein Proton trägt genau denselben Ladungsbetrag, aber mit positivem Vorzeichen.",
+    "Ein Coulomb entspricht ungefähr sechs Komma vierundzwanzig mal zehn hoch achtzehn Elementarladungen. Das ist eine riesige Anzahl. Darum zählen wir normalerweise nicht einzelne Elektronen pro Sekunde.",
+    "Bei einem Ampere wird jede Sekunde diese Ladungsmenge durch den Querschnitt transportiert. Tausend Milliampere sind ein Ampere. Milli bedeutet hier ein Tausendstel.",
+    "Die Einheit erinnert an André-Marie Ampère. Er erforschte Zusammenhänge zwischen Strom und Magnetismus. Aber eine Stromangabe verrät nicht automatisch, wie schnell ein einzelnes Elektron reist.",
+    "Auch die Anzahl beweglicher Ladungsträger und die Drahtdicke zählen. Auf einer mehrspurigen Straße können mehr Autos vorbeikommen, ohne dass jedes einzelne schneller fährt.",
+    "Das Verkehrsbild hilft beim Durchsatz. Es erklärt aber weder die elektrische Spannung noch die Energieübertragung vollständig. Ein gutes Modell braucht immer einen Hinweis auf seine Grenzen.",
+    "Vielleicht sind dir entgegengesetzte Pfeile in Schaltbildern aufgefallen. Die technische Stromrichtung wurde für positive Ladung festgelegt. Im äußeren Gleichstromkreis zeigt sie von Plus nach Minus.",
+    "Elektronen sind negativ. Im Metalldraht driften sie entgegengesetzt. Beschrifte deshalb beide Pfeile ausdrücklich: technische Stromrichtung und Elektronenbewegung. Beide können dieselbe Schaltung richtig beschreiben.",
+    "Und jetzt die Lampe: Kommt im unverzweigten, gleichmäßig arbeitenden Kreis direkt hinter ihr weniger Strom vorbei als davor? Überleg mit zwei gedachten Zählstellen.",
+    "In gleicher Zeit muss an beiden gleich viel Ladung vorbeikommen. Sonst würde sich dauerhaft Ladung ansammeln. Deshalb ist die Stromstärke dort gleich groß.",
+    "Die Lampe wandelt trotzdem Energie um: in Licht und innere Energie, also Erwärmung. Sie verbraucht Energie als nutzbare elektrische Form, aber keine elektrische Ladung.",
+    "An einer Verzweigung verteilt sich der Strom auf mehrere Wege. Die Teilströme müssen nicht gleich groß sein. Zusammen ergeben sie aber wieder den Gesamtstrom.",
+    "Auch eine leere Batterie hat nicht einfach alle Elektronen verloren. Sie kann nur nicht mehr ausreichend Energie für den gewünschten Betrieb bereitstellen. Ladung und Energie bleiben verschiedene Größen.",
+    "Deine Merkhilfe: Stromstärke ist Ladung pro Zeit in Ampere. Ladung misst du in Coulomb. Elementarladung, Elektronen und Stromrichtung erklären, was diese Zählung bedeutet.",
+    "Entwickle nun dein eigenes Tür- oder Verkehrsbild. Zeige seinen Nutzen für den Durchsatz und nenne eine Grenze. Erkläre außerdem, warum die Lampe keine Ladungsvernichtungsmaschine ist."
+  ]
+}

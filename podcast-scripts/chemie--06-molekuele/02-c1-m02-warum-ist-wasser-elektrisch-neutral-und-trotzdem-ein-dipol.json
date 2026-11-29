@@ -1,0 +1,27 @@
+{
+ "pathFile":"02-c1-m-02.json", "title":"Warum ist Wasser elektrisch neutral und trotzdem ein Dipol?",
+ "coverage":{"screens":["Muss elektrisch neutral überall gleich verteilt heißen?","Was bedeutet Elektronegativität?","Warum ist die Form entscheidend?","Besteht Wasser aus frei geladenen Atomen?","Was kannst du jetzt erklären?"],"cloze":["Molekül","Partialladungen","Elektronegativität","Bindungspolarität","Form","Dipol","Wassermolekül","Löslichkeit"],"compare":"Erklären, weshalb polare Bindungen bei geeigneter symmetrischer Form keinen gesamten Moleküldipol ergeben müssen.","reflect":"Die Behauptung frei schwimmender positiver und negativer Atome im Wassermolekül korrigieren."},
+ "thinkingAfter":[6,13,19],
+ "turns":[
+  "Ein Wassermolekül ist insgesamt elektrisch neutral. Wie kann es trotzdem ein elektrischer Dipol sein?",
+  "Neutral bedeutet Gesamtladung null, nicht überall gleiche Ladungsverteilung. Elektronendichte kann innerhalb eines Moleküls ungleich verteilt sein.",
+  "Partialladungen markieren diese teilweise Verschiebung. Sie sind keine vollständigen Ionenladungen; dafür nutzt man kleine Delta-plus- und Delta-minus-Zeichen.",
+  "Elektronegativität beschreibt im Modell, wie stark ein Atom Bindungselektronen anzieht. Unterschiedliche Werte können eine polare Bindung erklären.",
+  "Beim Wasser zieht Sauerstoff die Bindungselektronen stärker an als Wasserstoff. Sauerstoff trägt im Modell eine negative, Wasserstoff eine positive Partialladung.",
+  "Die Elektronen sind dabei nicht automatisch vollständig von einem Partner gestohlen. Bindungspolarität und tatsächliche Ionenbildung sind verschiedene Beschreibungen.",
+  "Was unterscheidet eine teilweise Ladungsverschiebung von einer vollständigen Ionenladung? Halte diese Ebenen im Kopf auseinander.",
+  "Für einen gesamten Moleküldipol zählt auch die räumliche Form. Die Wirkungen einzelner polarer Bindungen können sich aufheben.",
+  "Bei einem passend symmetrischen Molekül können polare Bindungen vorliegen, ohne dass ein gesamter Moleküldipol entsteht.",
+  "Wasser ist gewinkelt. Seine Bindungswirkungen heben sich nicht auf; es besitzt deshalb im Modell einen permanenten Dipol.",
+  "Die Gesamtladung bleibt dennoch null. Das ist kein Widerspruch, weil ungleiche Verteilung und Gesamtladung verschiedene Aussagen sind.",
+  "Ein Wassermolekül enthält kovalent gebundene Atome. Es besteht nicht aus frei herumschwimmenden vollständig positiven und negativen Atomen.",
+  "Ein Vergleich muss also gleichzeitig die neutrale Gesamtladung und die ungleiche Verteilung erklären. Welche Aussage wäre zu grob?",
+  "Der Dipolcharakter beeinflusst Wechselwirkungen und Löslichkeit. Für einen konkreten Stoff müssen auch seine eigenen Eigenschaften betrachtet werden.",
+  "Beantworte die Einstiegsfrage mit zwei Fachbegriffen und ergänze ein Beispiel oder eine offene Frage.",
+  "Im Lückentext helfen Molekül, Partialladungen, Elektronegativität und Bindungspolarität sowie Form, Dipol, Wassermolekül und Löslichkeit.",
+  "Erkläre beim Vergleich, warum polare Bindungen allein noch keinen gesamten Moleküldipol garantieren. Nutze dazu die räumliche Form.",
+  "Korrigiere die Behauptung, Wasser bestehe aus frei schwimmenden positiven und negativen Atomen. Was bleibt im Molekül gebunden?",
+  "Was beschreiben die kleinen Partialladungszeichen, und welche Größe bleibt für das gesamte Wassermolekül null?",
+  "Mit Bindung und Molekülform zusammen erhältst du eine genauere Erklärung als mit dem Wort geladen allein."
+ ]
+}

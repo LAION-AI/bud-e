@@ -1,0 +1,35 @@
+{
+  "pathFile": "01-deine-idee-wird-ein-browserspiel.json",
+  "title": "Deine Idee wird ein Python-Browserspiel",
+  "thinkingAfter": [8, 16],
+  "coverage": {
+    "screens": ["Kleine eigene Idee, Vibe Coding und Code", "HTML-Datei, Browser und Editor als zwei Ansichten", "Python braucht PyScript und eine geladene Laufzeit", "Vollständige Datei herunterladen oder korrekt speichern", "Regeln testen, Fehler beschreiben und persönliche Daten schützen"],
+    "cloze": ["Idee", "Code", ".html", "Browser", "Editor", "Laufzeit", "PyScript", "Test"],
+    "compare": "Browser zeigt Spiel, Editor zeigt Text; reiner Python-Code ersetzt keine Laufzeit",
+    "reflect": "Eigene kleine Spielidee umsetzen oder planen, Zielgruppe und einen tatsächlichen Test begründen"
+  },
+  "turns": [
+    "Welches Spiel würdest du selbst gern erfinden? Vielleicht einen Sternenfänger für die Pause. Du musst nicht mit hundert Funktionen beginnen. Ein Stern, ein Klick und ein sichtbarer Punktestand reichen für einen Anfang.",
+    "Mit SchoolBuddy kannst du diese Idee in Alltagssprache beschreiben. Die KI schlägt Programmcode vor. Du bestimmst das Ziel, probierst aus und verbesserst. Diese Zusammenarbeit wird oft Vibe Coding genannt.",
+    "Code ist der geschriebene Text mit Anweisungen für ein Programm. Hilfe dabei ist völlig okay. Dein eigener Beitrag besteht auch darin, gute Fragen zu stellen und zu prüfen, was tatsächlich passiert.",
+    "Formuliere zuerst zwei Sätze: Was macht die Person vor dem Bildschirm? Woran erkennt sie einen Erfolg? Ein kleines erreichbares Ziel hilft mehr als der Auftrag, sofort ein riesiges Weltraumspiel zu bauen.",
+    "Und wie wird daraus eine Datei, die du öffnen kannst? Eine HTML-Datei enthält Text und Markierungen für eine Webseite. Ihre Dateiendung lautet Punkt HTML. Die Endung ist der Zusatz hinter dem Punkt.",
+    "Ein Browser wie Firefox oder Edge liest diese Markierungen und zeigt die Seite. Ein Texteditor zeigt dagegen den geschriebenen Inhalt. Dieselbe Datei hat also zwei Ansichten: das spielbare Ergebnis und seinen Text.",
+    "Im Editor könntest du eine Überschrift oder einen Knopf erkennen. Ein Screenshot zeigt nur ein Bild des Spiels. Die HTML-Datei enthält dagegen die Anweisungen, mit denen die Seite aufgebaut wird.",
+    "Stell dir vor, du öffnest die Datei einmal im Browser und einmal im Editor. Wo würdest du spielen, und wo würdest du einen geschriebenen Titel verändern? Überleg kurz.",
+    "Zum Spielen nimmst du den Browser. Zum Bearbeiten des Textes nimmst du den Editor. Aber Python versteht der Browser nicht einfach von selbst. Dafür braucht er zusätzliche Software.",
+    "Unser Beispiel verwendet PyScript. Dieser Zusatz lädt eine Python-Laufzeit in den Browser. Die Laufzeit ist die Umgebung, die Python-Anweisungen ausführt. Pyodide ist eine dafür vorbereitete Browser-Version von Python.",
+    "Du musst dabei Python nicht selbst auf dem Schulcomputer installieren. Die benötigte Laufzeit wird jedoch aus dem Internet geladen. Eine einzelne HTML-Datei bedeutet hier deshalb nicht automatisch, dass alles ohne Internet funktioniert.",
+    "Bitte SchoolBuddy um ein vollständiges HTML-Dokument. Verlange außerdem eine Ladeanzeige, verständliche Kommentare und alle Spielregeln. Ein einzelner Python-Ausschnitt reicht dafür nicht.",
+    "Den genauen kopierbaren Auftrag findest du im Lernpfad. Verlange die vollständige Datei in einem Codeblock mit der Sprachangabe HTML, ohne ausgelassene Teile. Ein halbes Programm ist noch kein zuverlässiges Spiel.",
+    "Falls angeboten, klicke am Codefenster auf das Download-Symbol. Speichere die HTML-Datei in deinem eigenen Ordner. Alternativ kopierst du den vollständigen Code ohne die umgebenden drei Backticks in einen Texteditor.",
+    "Unter Windows suchst du nach Editor, fügst den Text ein und wählst Speichern unter. Nimm den Dateityp Alle Dateien und die Endung Punkt HTML. Eine zusätzliche Endung Punkt TXT wäre hier falsch.",
+    "Dann öffnest du die Datei im Browser und wartest auf die Laufzeit. Ein Stern soll pro Klick einen Punkt bringen. Was müsstest du beobachten, um diese Regel wirklich zu prüfen? Denk kurz nach.",
+    "Notiere den Stand, klicke einmal und vergleiche. Teste außerdem Start, Ende und Neustart. Beginnt die neue Runde wirklich bei null? Eine hübsche Oberfläche allein beweist noch nicht, dass die Regeln stimmen.",
+    "Wenn etwas scheitert, beschreibe Ziel, Handlung und beobachtetes Ergebnis. Kopiere den Wortlaut einer Fehlermeldung dazu. Sage auch, dass du die HTML-Datei per Doppelklick öffnest. Damit kann SchoolBuddy gezielter helfen.",
+    "Eine gesperrte Internetquelle kann den Start verhindern. Frage dann die Lehrkraft und umgehe keine Sperren. Nutze bei fehlendem KI-Zugang das kommentierte Beispiel aus dem Lernpfad. Öffne nur vertrauenswürdige Dateien.",
+    "Auch HTML kann ausführbaren Code enthalten. Verwende keine echten Namen, Passwörter oder geheimen Zugangsschlüssel in deinem Spiel. Ein solcher Schlüssel heißt auch API-Key und gehört nicht in eine geteilte Datei.",
+    "Für die Merkhilfe bleiben Idee, Code, HTML, Browser, Editor, Laufzeit, PyScript und Test. Du beschreibst die Idee, sicherst die vollständige Datei und prüfst, ob das beobachtete Verhalten zur Regel passt.",
+    "Baue jetzt eine kleine Version für eine bestimmte Personengruppe. Erkläre, was daran Spaß machen soll und wie du eine Regel getestet hast. Falls Technik fehlt, entwickle stattdessen einen klaren Auftrag und Testplan."
+  ]
+}

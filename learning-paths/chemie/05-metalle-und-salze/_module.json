@@ -1,0 +1,14 @@
+{
+  "key": "05-metalle-und-salze",
+  "title": {
+    "de": "Metalle, Salze und Batterien",
+    "en": "Metals, salts and batteries"
+  },
+  "description": {
+    "de": "Was bewegliche Elektronen und Ionen mit Alltagstechnik zu tun haben.",
+    "en": "What mobile electrons and ions have to do with everyday technology."
+  },
+  "icon": "🔋",
+  "accent": "teal",
+  "level": "sek1"
+}

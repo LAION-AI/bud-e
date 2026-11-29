@@ -65,6 +65,7 @@ export function validSlug(slug: string): boolean {
       "static",
       "login",
       "logout",
+      "test",
       "favicon",
       "robots",
     ]).has(slug);
@@ -145,7 +146,14 @@ async function init() {
     slug TEXT NOT NULL, feature TEXT NOT NULL, model TEXT NOT NULL,
     checked_at INTEGER NOT NULL, ok INTEGER NOT NULL, error TEXT NOT NULL DEFAULT '',
     PRIMARY KEY(slug, feature, model)
-  );`);
+  );
+  CREATE TABLE IF NOT EXISTS classroom_materials (
+    id TEXT PRIMARY KEY,
+    slug TEXT NOT NULL REFERENCES classrooms(slug) ON DELETE CASCADE,
+    name TEXT NOT NULL, kind TEXT NOT NULL CHECK (kind IN ('docx', 'pptx')),
+    size INTEGER NOT NULL, created_at INTEGER NOT NULL, data BLOB NOT NULL
+  );
+  CREATE INDEX IF NOT EXISTS classroom_materials_slug ON classroom_materials(slug);`);
   const columns = db.prepare("PRAGMA table_info(classrooms)").all() as Array<
     { name: string }
   >;

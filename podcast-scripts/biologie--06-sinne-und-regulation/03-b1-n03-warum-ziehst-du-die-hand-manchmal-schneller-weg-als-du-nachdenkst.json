@@ -1,0 +1,52 @@
+{
+  "pathFile": "03-b1-n-03.json",
+  "title": "Warum ziehst du die Hand manchmal schneller weg, als du nachdenkst?",
+  "thinkingAfter": [
+    6,
+    13,
+    19
+  ],
+  "coverage": {
+    "screens": [
+      "Muss jede Reaktion auf Nachdenken warten?",
+      "Welche Stationen gehören zusammen?",
+      "Ist eine bewusste Reaktion dasselbe?",
+      "Wie könntest du sicher untersuchen?",
+      "Was kannst du jetzt erklären?"
+    ],
+    "cloze": [
+      "Reflex",
+      "Rückenmark",
+      "Muskel",
+      "Reflexbogen",
+      "Reaktionszeit",
+      "Messwerte",
+      "Untersuchung",
+      "Streuung"
+    ],
+    "compare": "Einen vereinfachten Reflexbogen und eine bewusste Reaktion vom Reiz zum Muskel beschriften und unterscheiden.",
+    "reflect": "Eine sichere betreute Untersuchung der Reaktionszeit ohne Schmerz, Hitze oder Erschrecken planen und Grenzen benennen."
+  },
+  "turns": [
+    "Eine schnelle Reaktion kann dich schützen. Muss sie immer darauf warten, dass du bewusst über jeden Schritt nachgedacht hast?",
+    "Ein Reflex ist eine schnelle, relativ festgelegte Reaktion auf einen Reiz. Manche Verschaltungen erfolgen über das Rückenmark.",
+    "Das Gehirn kann trotzdem Informationen erhalten. Schnell bedeutet nicht, dass im Körper ein eigener kleiner Entscheider sitzt.",
+    "Betrachten wir einen vereinfachten Reflexbogen. Eine Sinneszelle nimmt zunächst einen geeigneten Einfluss auf.",
+    "Eine sensorische Nervenzelle leitet die Information zur Verschaltung. Über eine motorische Nervenzelle erreicht ein Signal den Muskel.",
+    "Das Schema zeigt die Aufgaben der Stationen, aber nicht jede beteiligte Zelle im Detail. Zeichne die Stationen als Pfeilfolge.",
+    "Warum kann eine Reaktion schon beginnen, bevor du bewusst über sie nachdenkst? Welche Rolle spielt die Verschaltung im Modell?",
+    "Eine bewusste Reaktion berücksichtigt Wahrnehmung, Erfahrung und Entscheidung. Ihre Reaktionszeit kann stärker schwanken.",
+    "Eine einfache Zeitmessung trennt diese Prozesse nicht vollständig. Für Vergleiche brauchst du eine klare Aufgabe und vergleichbare Bedingungen.",
+    "Warum könnte dieselbe Person bei einem Reaktionsspiel unterschiedlich schnell reagieren? Denke an die Bedingungen, nicht an eine feste Bewertung.",
+    "Eine Untersuchung muss ohne Schmerz, Hitze oder Erschrecken auskommen. Ein geeignetes betreutes Reaktionsspiel kann wiederholbare Beobachtungen liefern.",
+    "Für unseren Entwurf genügen erfundene Messwerte auf Papier. Du musst keine persönlichen Reaktionszeiten messen oder veröffentlichen.",
+    "Stell dir fünf Zeiten vor. Warum wäre es wenig aussagekräftig, nur den schnellsten Wert anzugeben?",
+    "Auch die Streuung gehört zur Beschreibung. Einzelne Werte sind keine vollständige Aussage über die Leistung eines Menschen.",
+    "Zeichne zwei beschriftete Wege vom Reiz zum Muskel: einen vereinfachten Reflexbogen und eine bewusste Reaktion.",
+    "Erkläre einen Unterschied zwischen beiden Wegen. Beachte, dass das Gehirn auch bei einem Reflex Informationen erhalten kann.",
+    "Plane auf Papier eine sichere betreute Messung der Reaktionszeit. Welche Aufgabe und welche vergleichbaren Bedingungen würdest du festhalten?",
+    "Nenne auch eine Grenze deiner Planung. Eine Zeit allein trennt nicht alle beteiligten Prozesse und ersetzt keine individuelle Beurteilung.",
+    "Für den Lückentext helfen Reflex, Rückenmark, Muskel, Reflexbogen, Reaktionszeit, Messwerte, Untersuchung und Streuung.",
+    "Beantworte die Einstiegsfrage mit zwei Fachbegriffen. Welche offene Frage zum Weg der Nervensignale bleibt für dich noch?"
+  ]
+}

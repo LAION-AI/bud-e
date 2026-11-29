@@ -13,8 +13,9 @@
 // (pptx.ts). The assistant sees the names of the decks and can build or
 // change one when it is allowed to - never their contents unasked.
 
-import { useEffect, useRef, useState } from "preact/hooks";
+import { useEffect, useLayoutEffect, useRef, useState } from "preact/hooks";
 import { slidesContent } from "../internalization/content.ts";
+import ClassroomMaterialFiles from "./ClassroomMaterialFiles.tsx";
 import {
   type Deck,
   deckToPptx,
@@ -30,6 +31,7 @@ import {
   SLIDE_W,
   slideBackgroundCss,
   type SlideElement,
+  type TextLayout,
 } from "../utils/pptx.ts";
 import {
   applyTheme,
@@ -109,6 +111,7 @@ interface Props {
   incoming?: { name: string; bytes: Uint8Array } | null;
   /** Opened straight away: a deck already in the store. */
   openId?: string;
+  classroomSlug?: string;
 }
 
 /* ============================================================== helpers */
@@ -157,17 +160,31 @@ function runHtml(r: Run): string {
   return style ? `<span style="${style}">${esc || "&#8203;"}</span>` : esc;
 }
 
-function paragraphsHtml(ps: Paragraph[]): string {
+const paragraphFont = (p: Paragraph) =>
+  p.runs.reduce((max, run) => run.text === "\n" ? max : Math.max(max, run.size ?? 18), 1);
+
+function paragraphSpacing(p: Paragraph): string {
+  const line = p.lineSpacing;
+  return `font-size:${fitSize(paragraphFont(p), "pt")};line-height:${
+    line ? "px" in line ? fitSize(line.px, "px") : line.ratio : 1.15
+  };margin-top:${p.spaceBefore ?? 0}px;margin-bottom:${p.spaceAfter ?? 0}px;`;
+}
+
+const fitSize = (size: number, unit: "pt" | "px") =>
+  `calc(${size}${unit} * var(--pptx-fit, 1))`;
+
+const textLayoutCss = (layout?: TextLayout) => layout
+  ? `padding:${layout.insets.map((px) => `${px}px`).join(" ")};${layout.wrap ? "" : "white-space:pre;"}`
+  : "";
+
+function paragraphsHtml(ps: Paragraph[], layout?: TextLayout): string {
   return ps.map((p) => {
     const tag = p.bullet ? "li" : p.numbered ? "li" : "div";
+    const style = (p.align ? `text-align:${p.align};` : "") +
+      (p.level ? `margin-left:${p.level * 24}px;` : "") +
+      (layout ? paragraphSpacing(p) : "");
     const attrs = [
-      p.align
-        ? `style="text-align:${p.align}${
-          p.level ? `;margin-left:${p.level * 24}px` : ""
-        }"`
-        : p.level
-        ? `style="margin-left:${p.level * 24}px"`
-        : "",
+      style ? `style="${style}"` : "",
       p.bullet ? 'data-bullet="1"' : "",
       p.numbered ? 'data-numbered="1"' : "",
       p.level ? `data-level="${p.level}"` : "",
@@ -393,13 +410,59 @@ function ShapeSvg({ el }: { el: Extract<SlideElement, { kind: "shape" }> }) {
       style="pointer-events:none"
     >
       {body}
+      {el.cellBorders && ([
+        ["left", 0, 0, 0, h],
+        ["right", w, 0, w, h],
+        ["top", 0, 0, w, 0],
+        ["bottom", 0, h, w, h],
+      ] as const).map(([edge, x1, y1, x2, y2]) => {
+        const line = el.cellBorders?.[edge];
+        return line && <line key={edge} x1={x1} y1={y1} x2={x2} y2={y2}
+          stroke={line.color} stroke-width={line.width} />;
+      })}
     </svg>
   );
 }
 
 function TextView(
-  { paragraphs, valign }: { paragraphs: Paragraph[]; valign?: string },
+  { paragraphs, valign, layout }: { paragraphs: Paragraph[]; valign?: string; layout?: TextLayout },
 ) {
+  const box = useRef<HTMLDivElement>(null);
+  useLayoutEffect(() => {
+    const target = box.current;
+    if (!target || !layout) return;
+    const fits = () => {
+      const available = target.clientHeight - layout.insets[0] - layout.insets[2];
+      let required = 0;
+      for (const paragraph of Array.from(target.children)) {
+        const style = getComputedStyle(paragraph);
+        required += Math.max((paragraph as HTMLElement).offsetHeight, paragraph.scrollHeight) +
+          parseFloat(style.marginTop) + parseFloat(style.marginBottom);
+        if (paragraph.scrollWidth > paragraph.clientWidth + 1) return false;
+      }
+      return required <= available + 0.6;
+    };
+    const resize = () => {
+      target.style.removeProperty("--pptx-fit");
+      if (target.clientWidth === 0 || target.clientHeight === 0 || fits()) return;
+      // Browser font substitutions can wrap a line that fits in PowerPoint.
+      // Fit short fields without moving cells or scaling the whole slide.
+      let low = 0.65;
+      let high = 1;
+      for (let i = 0; i < 6; i++) {
+        const mid = (low + high) / 2;
+        target.style.setProperty("--pptx-fit", String(mid));
+        if (fits()) low = mid;
+        else high = mid;
+      }
+      target.style.setProperty("--pptx-fit", String(low));
+    };
+    resize();
+    if (typeof ResizeObserver === "undefined") return;
+    const observer = new ResizeObserver(resize);
+    observer.observe(target);
+    return () => observer.disconnect();
+  }, [layout, paragraphs]);
   const justify = valign === "middle"
     ? "center"
     : valign === "bottom"
@@ -408,8 +471,9 @@ function TextView(
   let num = 0;
   return (
     <div
+      ref={box}
       class="absolute inset-0 flex flex-col overflow-hidden px-2 py-1"
-      style={`justify-content:${justify}`}
+      style={`justify-content:${justify};${textLayoutCss(layout)}`}
     >
       {paragraphs.map((p, i) => {
         num = p.numbered ? num + 1 : 0;
@@ -417,7 +481,9 @@ function TextView(
         return (
           <div
             key={i}
-            class="relative leading-[1.3] whitespace-pre-wrap break-words"
+            class={`relative leading-[1.3] ${layout?.wrap === false
+              ? "whitespace-pre"
+              : "whitespace-pre-wrap break-words"}`}
             style={`text-align:${
               p.align ?? "left"
             };padding-left:${indent}px;min-height:1em;${
@@ -428,13 +494,13 @@ function TextView(
                 : i > 0
                 ? "margin-top:0.45em;"
                 : ""
-            }`}
+            }${layout ? paragraphSpacing(p) : ""}`}
           >
             {(p.bullet || p.numbered) && (
               <span
                 class="absolute"
                 style={`left:${(p.level ?? 0) * 24 + 2}px;${
-                  p.runs[0]?.size ? `font-size:${p.runs[0].size}pt;` : ""
+                  p.runs[0]?.size ? `font-size:${layout ? fitSize(p.runs[0].size, "pt") : `${p.runs[0].size}pt`};` : ""
                 }${p.runs[0]?.color ? `color:${p.runs[0].color}` : ""}`}
               >
                 {p.numbered ? `${num}.` : "•"}
@@ -456,8 +522,8 @@ function TextView(
                       }`
                       : "",
                     r.color ? `color:${r.color}` : "",
-                    r.size ? `font-size:${r.size}pt` : "",
-                    r.font ? `font-family:'${r.font}'` : "",
+                    r.size ? `font-size:${layout ? fitSize(r.size, "pt") : `${r.size}pt`}` : "",
+                    r.font ? `font-family:'${r.font}',Carlito,'Segoe UI',system-ui,sans-serif` : "",
                   ].filter(Boolean).join(";")}
                 >
                   {r.text}
@@ -522,6 +588,7 @@ export function SlideView(
           return (
             <div
               key={el.id}
+              data-slide-table-cell={el.kind === "shape" && el.cellBorders ? "" : undefined}
               class={`absolute ${interactive ? "cursor-move" : ""}`}
               style={`left:${el.x}px;top:${el.y}px;width:${el.w}px;height:${el.h}px;${rot}${
                 el.kind !== "image" && el.kind !== "shape" && el.fill
@@ -562,6 +629,7 @@ export function SlideView(
                 (el.kind === "text" || el.paragraphs) && (
                 <TextView
                   paragraphs={el.paragraphs ?? []}
+                  layout={el.textLayout}
                   valign={el.valign ??
                     (el.kind === "shape" ? "middle" : undefined)}
                 />
@@ -570,7 +638,7 @@ export function SlideView(
                 <div
                   ref={editRef as never}
                   contentEditable
-                  class="absolute inset-0 px-2 py-1 outline-none overflow-hidden slides-edit leading-[1.25]"
+                  class="absolute inset-0 px-2 py-1 outline-none overflow-auto slides-edit leading-[1.25]"
                   style={`display:flex;flex-direction:column;justify-content:${
                     (() => {
                       const v = el.kind === "image" ? "top" : (el.valign ??
@@ -581,7 +649,7 @@ export function SlideView(
                         ? "flex-end"
                         : "flex-start";
                     })()
-                  }`}
+                  };${el.kind === "image" ? "" : textLayoutCss(el.textLayout)}`}
                   onPointerDown={(e) => e.stopPropagation()}
                 />
               )}
@@ -628,7 +696,7 @@ export function SlideView(
 /* ================================================================ modal */
 
 export default function SlidesModal(
-  { lang = "en", onClose, onDeckOpen, revision = 0, incoming, openId }: Props,
+  { lang = "en", onClose, onDeckOpen, revision = 0, incoming, openId, classroomSlug }: Props,
 ) {
   const t = (key: string) =>
     (slidesContent[lang]?.[key] ?? slidesContent.en[key] ?? key) as string;
@@ -994,26 +1062,31 @@ export default function SlidesModal(
   };
 
   const importFile = async (file: File) => {
-    if (dirty) await autosave();
+    if (dirty && !await autosave()) return false;
     if (/\.ppt$/i.test(file.name) && !/\.pptx$/i.test(file.name)) {
       setStatus(t("oldPpt"));
-      return;
+      return false;
     }
     if (!/\.pptx$/i.test(file.name)) {
       setStatus(t("unsupportedFile"));
-      return;
+      return false;
     }
     setBusy(true);
     try {
       const d = await pptxToDeck(new Uint8Array(await file.arrayBuffer()));
       const deckName = await freeDeckName(file.name.replace(/\.[^.]+$/, ""));
       const fresh = newDeckId();
-      await saveDeck({ id: fresh, name: deckName, deck: d });
+      if (!await saveDeck({ id: fresh, name: deckName, deck: d })) {
+        setStatus(t("saveFailed"));
+        return false;
+      }
       load({ id: fresh, name: deckName, deck: d });
       await refresh();
       setStatus(t("imported"));
+      return true;
     } catch (err) {
       setStatus(`${t("openFailed")}: ${String(err).slice(0, 120)}`);
+      return false;
     } finally {
       setBusy(false);
     }
@@ -1345,6 +1418,7 @@ export default function SlidesModal(
       if (!box) return;
       box.innerHTML = paragraphsHtml(
         el.paragraphs ?? [{ runs: [{ text: "" }] }],
+        el.textLayout,
       );
       box.focus();
       const range = document.createRange();
@@ -1369,7 +1443,12 @@ export default function SlidesModal(
     if (!el || el.kind === "image") return;
     const base = dominantRun(el.paragraphs);
     const { text: _t, ...baseMarks } = base;
-    const paragraphs = htmlToParagraphs(box, baseMarks);
+    const paragraphs = htmlToParagraphs(box, baseMarks).map((p, index) => {
+      const old = el.textLayout ? el.paragraphs?.[index] : undefined;
+      return old
+        ? { ...p, spaceBefore: old.spaceBefore, spaceAfter: old.spaceAfter, lineSpacing: old.lineSpacing }
+        : p;
+    });
     if (JSON.stringify(paragraphs) !== JSON.stringify(el.paragraphs)) {
       updateElement(
         elId,
@@ -2160,6 +2239,14 @@ export default function SlidesModal(
                     <h3 class="text-xs font-semibold uppercase tracking-wide text-slate-500">
                       {t("fileSection")}
                     </h3>
+                    {classroomSlug && (
+                      <ClassroomMaterialFiles slug={classroomSlug} kind="pptx" disabled={busy}
+                        onOpen={async (file) => {
+                          if (await importFile(file) && globalThis.matchMedia?.("(max-width: 767px)").matches) {
+                            setSidebarOpen(false);
+                          }
+                        }} />
+                    )}
                     <button
                       onClick={() => fileRef.current?.click()}
                       class="w-full text-left px-2.5 py-2 border border-slate-200 rounded-lg hover:border-blue-400 hover:bg-blue-50/60 text-sm"

@@ -1,0 +1,35 @@
+{
+  "pathFile": "01-erste-schritte-mit-scratch.json",
+  "title": "Der dümmste Mitarbeiter der Welt",
+  "thinkingAfter": [8, 18],
+  "coverage": {
+    "screens": ["Alltagsanleitung, Befehl, Programm und Reihenfolge; die zugespitzte Mitarbeiter-Metapher einordnen", "Scratch-Blöcke, Kategorien, Syntax und Logik unterscheiden; ohne Konto starten und lokal speichern", "Grüne Flagge, sage, gehe, drehen; einzeln verändern und Startzustand für fairen Vergleich herstellen"],
+    "cloze": ["Befehl", "Programm", "Reihenfolge", "Bausteine", "schreiben", "Flagge", "sage", "gehe", "testen"],
+    "compare": "Dieselben Bewegungs-, Dreh- und Sprechblöcke von gleichem Startzustand in anderer Reihenfolge vergleichen",
+    "reflect": "Eine missverständliche Alltagserklärung untersuchen und menschliches Mitdenken von exakten Anweisungen unterscheiden"
+  },
+  "turns": [
+    "Du sagst einem Freund: Mach mir ein Butterbrot. Wahrscheinlich versteht er sofort, was du meinst. Aber welche Schritte hast du dabei weggelassen? Genau hier beginnt Programmieren: Was für Menschen selbstverständlich klingt, muss ein Programm oft ganz genau festlegen.",
+    "Der Titel vom dümmsten Mitarbeiter ist zugespitzt. Gemeint ist kein Mensch. Die Idee lautet: Ein Computer führt Anweisungen aus, ohne deine heimlichen Absichten einfach mitzudenken. Darum prüfst du nicht nur deine Idee, sondern auch, was tatsächlich im Programm steht.",
+    "Eine einzelne Anweisung heißt Befehl. Eine Folge von Befehlen nennen wir Programm. Ihre Reihenfolge gehört zur Bedeutung. Erst die Schuhe anziehen und dann die Socken ist etwas anderes als erst die Socken und dann die Schuhe.",
+    "Probiert eine harmlose Anleitung zu zweit: Eine Person beschreibt, wie man einen Stift neben ein Heft legt. Die andere ergänzt keine fehlenden Schritte. Besprecht anschließend, was unklar war. Es geht ums genaue Beschreiben, nicht darum, jemanden vorzuführen.",
+    "Und dafür soll ich jetzt schon eine schwierige Programmiersprache schreiben? Nein. In Scratch setzt du farbige Bausteine zusammen. Auf jedem steht, was er macht. Du kannst dich erst einmal darauf konzentrieren, welche Handlung wann stattfinden soll.",
+    "Die Formen helfen beim Zusammenstecken. Sie verhindern manche Schreibfehler, aber kein falsches Konzept. Auch ein sauber zusammengestecktes Programm kann etwas anderes tun als geplant. Bausteine erleichtern den Einstieg; das Nachdenken nehmen sie dir nicht ab.",
+    "Die gelben Ereignisblöcke sagen zum Beispiel, wann ein Ablauf startet. Blau steht für Bewegung. Bei den lila Blöcken findest du Aussehen und Sprechblasen. Orange Steuerungsblöcke können etwas wiederholen oder einen Ablauf von einer Bedingung abhängig machen.",
+    "Stell dir vor, deine Katze soll zuerst Hallo sagen, dann laufen und sich schließlich drehen. Welche drei Handlungen brauchst du? Und welche davon muss ganz oben stehen, wenn du genau diese kleine Szene sehen möchtest? Halte den Ablauf kurz im Kopf fest.",
+    "Öffne Scratch über den Scratch-Knopf in School Bud-E oder über die von deiner Lehrkraft genannte Webseite. Du kannst im Browser anfangen, ohne selbst etwas zu installieren. Die Beschriftungen können je nach Sprache und eingebauter Version etwas anders aussehen.",
+    "Auch ohne Scratch-Konto kannst du ein Projekt als Datei auf deinem Gerät speichern und später wieder laden. Ein Konto wird vor allem für die Online-Speicherung und Veröffentlichung gebraucht. Teile keine persönlichen Angaben, nur um diese erste Übung auszuprobieren.",
+    "Im Editor gibt es drei wichtige Bereiche. Du suchst Bausteine in der Blockauswahl, setzt sie im Arbeitsbereich zusammen und beobachtest rechts die Bühne. Die ausgewählte Figur bekommt deine Befehle. Achte deshalb darauf, welche Figur gerade markiert ist.",
+    "Ziehe den Ereignisblock für die grüne Flagge in den Arbeitsbereich. Darunter kommt der Block: sage Hallo für zwei Sekunden. Wenn du jetzt die Flagge anklickst, startet genau dieser Stapel. Es gibt auch andere Ereignisse; wir verwenden hier bewusst die Flagge.",
+    "Ändere Hallo in einen eigenen kurzen Satz und teste wieder. Die Sprechblase ist deine Ausgabe, also etwas, das das Programm sichtbar zeigt. Du hast nicht nur geklickt: Du hast eine Anweisung verändert und überprüft, welche Wirkung sie hat.",
+    "Hänge danach den Bewegungsblock für zehn Schritte an. Die Katze bewegt sich in ihre aktuelle Blickrichtung. Klickst du wieder auf die Flagge, startet der Ablauf erneut. Ohne einen zusätzlichen Rücksetzblock kann sie dabei von ihrer letzten Position weiterlaufen.",
+    "Jetzt kannst du noch eine Drehung um fünfzehn Grad einbauen. Bewegung und Drehung zusammen verändern den Weg. Wiederholst du beides oft, entsteht ein Vieleck, das wie ein Bogen oder Kreis aussehen kann. Die Reihenfolge entscheidet darüber, wo die Figur ankommt.",
+    "Wie finde ich heraus, welcher Block meinen Fehler verursacht? Ändere möglichst nur eine Sache und teste sofort. Wenn du gleichzeitig Text, Bewegung und Richtung änderst, weißt du danach viel schwerer, welche Änderung die neue Wirkung ausgelöst hat.",
+    "Für einen fairen Vergleich brauchen zwei Versuche denselben Anfang. Setze die Katze wieder an dieselbe Position und in dieselbe Richtung. Sonst vergleichst du nicht nur zwei Programme, sondern zusätzlich zwei verschiedene Startzustände. Das kann dich leicht auf eine falsche Spur bringen.",
+    "Stell dir die Katze wieder am Anfang vor. Einmal läuft sie hundert Schritte und dreht sich danach um neunzig Grad. Einmal dreht sie sich zuerst und läuft danach. Zeichne beide Wege mit dem Finger auf dem Tisch. Was müsste sich unterscheiden?",
+    "Für die Vergleichsaufgabe baust du genau diese Idee aus: Bewegung, Drehung und eine Sprechblase bleiben vorhanden, aber du änderst ihre Reihenfolge. Beobachte den Weg und den Zeitpunkt der Ausgabe. Beschreibe anschließend den Unterschied, statt nur zu sagen: Es ist anders.",
+    "Vielleicht erinnerst du dich an eine Erklärung, die du falsch verstanden hast. Welche Information fehlte: Richtung, Reihenfolge oder ein genauer Gegenstand? Menschen ergänzen vieles aus Erfahrung. Im Programm musst du prüfen, welche Annahmen du selbst noch unausgesprochen mitbringst.",
+    "Die Ideen hinter den Blöcken tauchen später in Textsprachen wieder auf. Dort schreibt man Befehle und Bedingungen anders. Scratch ist deshalb kein Umweg: Du übst bereits, Abläufe zu ordnen, Vermutungen zu testen und Ergebnisse genau zu beschreiben.",
+    "Dein erstes Ziel ist klein und trotzdem echt: Ein Programm mit verständlichen Befehlen startet, zeigt etwas und bewegt eine Figur. Wenn du erklären kannst, warum es genau das tut, hast du mehr gelernt als eine Sammlung bunter Blöcke zu verschieben."
+  ]
+}

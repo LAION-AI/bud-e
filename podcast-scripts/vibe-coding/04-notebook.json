@@ -1,0 +1,37 @@
+{
+  "pathFile": "04-jupyter-dein-python-experimentierheft.json",
+  "title": "Jupyter: dein Python-Experimentierheft",
+  "thinkingAfter": [8, 18],
+  "coverage": {
+    "screens": ["Notebook verbindet Text, Code und Output in Zellen", "Werte festlegen, Variablen und print, einzelne Zelle starten", "Rechnung und Zeichenbalken getrennt untersuchen", "Kernel speichert Zustand; Reihenfolge, erneute Ausführung und NameError", "ipynb speichern und ohne automatischen Code-Start als neue Kopie importieren"],
+    "cloze": ["Notebook", "Zellen", "Codezelle", "Output", "Kernel", "Reihenfolge", ".ipynb", "Importieren"],
+    "compare": "Gleicher Zelltext kann durch verschiedenen Ausführungszustand verschiedene Ergebnisse zeigen",
+    "reflect": "Eigenes Drei-Zellen-Labor mit Werten, Rechnung und sichtbarer Ausgabe vorhersagen, speichern und importieren"
+  },
+  "turns": [
+    "Stell dir ein Schulheft vor, das neben deinen Notizen eine Rechnung selbst ausführen kann. Direkt darunter erscheint das Ergebnis. Ein Jupyter Notebook verbindet genau diese Dinge: Erklärung, Programmcode und sichtbare Ausgabe.",
+    "Notebook bedeutet hier digitales Experimentierheft, nicht Laptop. Es besteht aus Zellen, also kleinen bearbeitbaren Abschnitten. Textzellen erklären etwas. Codezellen enthalten Anweisungen, die du einzeln ausführen kannst.",
+    "Das angezeigte Ergebnis heißt Ausgabe oder Output. Es kann eine Zahl, ein Satz oder ein Diagramm sein. Im Python-Fenster von SchoolBuddy findest du ein vereinfachtes Notebook und ein vorbereitetes Spiele-Labor.",
+    "Für dieses Experiment brauchst du keinen KI-Zugang und keine eigene Python-Installation. Beim ersten Start wird die Browser-Laufzeit vorbereitet. Schau zuerst nach einer Textzelle und einer Codezelle, statt sofort alles auszuführen.",
+    "In der ersten Codezelle stehen zwei Regeln: vier Treffer und zwei Punkte pro Treffer. Die Namen sind Variablen, also Namen mit gespeichertem Inhalt. Die Anweisung print zeigt die Werte unter der Zelle an.",
+    "Starte nur diese Codezelle mit ihrem Dreieck oder mit Steuerung und Enter. Zuerst sollten vier Treffer und zwei Punkte je Treffer erscheinen. Der gesamte Punktestand wird erst in der nächsten Codezelle berechnet.",
+    "Ändere nun die Punkte pro Treffer auf drei. Solange du nur den Text bearbeitest, kennt die laufende Python-Umgebung noch den alten Wert. Erst das erneute Ausführen übernimmt die neue Regel.",
+    "Vier Treffer, drei Punkte je Treffer: Welche Gesamtzahl erwartest du? Und reicht es, nur den Text der ersten Zelle zu verändern, damit alle anderen Ergebnisse neu entstehen? Überleg kurz.",
+    "Du erwartest zwölf Punkte. Damit diese Rechnung wirklich mit dem neuen Wert arbeitet, führst du zuerst die erste und danach die zweite Codezelle aus. Eine Textänderung berechnet andere Zellen nicht automatisch neu.",
+    "In der zweiten Zelle werden Trefferzahl und Punkte pro Treffer multipliziert. Der Stern zwischen zwei Zahlen bedeutet in Python mal. Print zeigt anschließend den berechneten Punktestand als Zahl.",
+    "Die dritte Zelle macht daraus einen kleinen Zeichenbalken. Ein Stern in Anführungszeichen ist Text. Multiplizierst du diesen Text mit einer ganzen Zahl, wird er entsprechend oft wiederholt.",
+    "Mit zwölf Punkten erhältst du so zwölf Sterne. Das ist eine einfache Visualisierung: Ein Wert wird sichtbar dargestellt. Dafür brauchst du noch kein kompliziertes Grafikprogramm und keinen vollständigen Spielbildschirm.",
+    "Die Zellen teilen sich einen Kernel. Das ist die gemeinsame laufende Python-Umgebung im Hintergrund. Sie merkt sich Werte aus bereits ausgeführten Zellen. Genau deshalb beeinflusst die Ausführungsreihenfolge das Ergebnis.",
+    "Zwei Menschen können denselben Notebook-Text sehen und trotzdem verschiedene Ausgaben haben. Eine Person hat alle Zellen neu ausgeführt. Die andere hat nur den letzten Balken mit einem alten gespeicherten Punktestand gestartet.",
+    "Auch alte Ausgaben bleiben zunächst sichtbar. Sie sind kein Beweis für eine gerade ausgeführte Rechnung. Für einen fairen Vergleich startest du die Zellen bewusst von oben nach unten mit denselben Eingaben.",
+    "Ein Neustart des Interpreters löscht den laufenden Variablenzustand. Danach müssen die passenden Zellen erneut ausgeführt werden. Der aufgeschriebene Code und der lebende Zustand sind also zwei verschiedene Dinge.",
+    "Die Meldung NameError bedeutet zum Beispiel, dass Python einen verwendeten Namen noch nicht kennt. Vielleicht wurde die vorherige Zelle nicht gestartet. Prüfe erst die Reihenfolge, bevor du funktionierenden Code unnötig umschreibst.",
+    "Nach einem Neustart führst du sofort nur den Balken aus. Python kennt den Punktestand nicht. Würdest du jetzt eine neue Punktregel erfinden oder zuerst die früheren Zellen starten? Begründe deinen Plan kurz.",
+    "Starte erst die Zellen, welche die Werte festlegen und den Punktestand berechnen. Dann folgt die Darstellung. So kannst du nachvollziehen, aus welchen Eingaben die Ausgabe entsteht, statt nur zufällig einen passenden Zustand zu treffen.",
+    "Dein Notebook kannst du als Datei speichern. Die Endung wird Punkt i p y n b geschrieben. Sie steht für ein verbreitetes Notebook-Format mit Zellen und gespeicherten Ausgaben, nicht dem lebenden Kernel.",
+    "Benenne dein Experiment und nutze den Speichern-Knopf. Sichere die heruntergeladene Datei in deinem eigenen Ordner. Verlasse dich nicht allein auf den Browser-Speicher, wenn du morgen zuverlässig weiterarbeiten möchtest.",
+    "Neben Speichern findest du Importieren. Wähle deine Datei aus; SchoolBuddy öffnet eine neue Kopie und startet dabei keinen Code automatisch. Danach führst du die Codezellen wieder in sinnvoller Reihenfolge aus.",
+    "Öffne nur vertrauenswürdige Notebooks. Andere Programme können zusätzliche Pakete brauchen, die im Browser fehlen. Gespeicherte Ergebnisse ersetzen keinen eigenen Test. Nimm im Zweifel ein kleines bekanntes Beispiel und frage nach.",
+    "Baue jetzt drei Zellen für eine eigene Frage: erst Werte, dann Rechnung, dann Ausgabe. Das können Spielpunkte, eine Playlist oder Snackkosten sein. Erkläre Einheiten, prüfe deine Vorhersage und teste Speichern und Importieren."
+  ]
+}

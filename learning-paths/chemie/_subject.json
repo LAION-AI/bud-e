@@ -1,0 +1,13 @@
+{
+  "key": "chemie",
+  "title": {
+    "de": "Chemie",
+    "en": "Chemistry"
+  },
+  "description": {
+    "de": "Entdecke, wie Stoffe aufgebaut sind, sich verändern und deinen Alltag prägen.",
+    "en": "Discover how substances are built, change and shape everyday life."
+  },
+  "icon": "🧪",
+  "accent": "sky"
+}

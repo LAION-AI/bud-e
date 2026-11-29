@@ -1,0 +1,27 @@
+{
+ "pathFile":"07-b2-e-07.json", "title":"Warum kann Stoffwechsel auch ohne Sauerstoff weitergehen?",
+ "coverage":{"screens":["Was fehlt ohne Sauerstoff wirklich?","Wie hilft alkoholische Gärung?","Was ist bei Milchsäuregärung anders?","Warum kann ein kleinerer Ertrag nützlich sein?","Was kannst du jetzt erklären?"],"cloze":["Glykolyse","NAD+","Gärung","Ethanol","Milchsäuregärung","Lactat","Stoffwechselweg","Energieertrag"],"compare":"Erklären, wie Gärung trotz geringerem Energieertrag die Glykolyse unterstützen kann.","reflect":"Muskelkaterbehauptung korrigieren und Rolle der Lactatbildung im Gärungsmodell erklären."},
+ "thinkingAfter":[6,13,19],
+ "turns":[
+  "Warum entstehen Bläschen im Hefeteig, und wie können manche Zellen bei knapper Sauerstoffversorgung zeitweise weiterarbeiten?",
+  "Ein Anfang ist die Glykolyse. Sie kann ATP bereitstellen, braucht dafür aber verfügbare Elektronenakzeptoren.",
+  "NAD plus nimmt dabei Elektronen auf und wird zu NADH. Damit Glykolyse weiterlaufen kann, muss NAD plus wieder verfügbar werden.",
+  "Ohne solche Regeneration wäre der verfügbare Vorrat begrenzt. Die Frage ist also auch, wie Elektronenträger wieder nutzbar werden.",
+  "Bei alkoholischer Gärung wird NAD plus durch weitere Stoffumwandlungen zurückgewonnen. Dabei entstehen Ethanol und Kohlenstoffdioxid.",
+  "Das Kohlenstoffdioxid erklärt die Bläschen im Hefeteig. Der nutzbare ATP-Ertrag stammt wesentlich aus der vorgeschalteten Glykolyse.",
+  "Gärung ist keine vollständige Zellatmung mit denselben Produkten und derselben Energiebilanz. Sie erfüllt unter anderen Bedingungen eine andere Aufgabe.",
+  "Was würde mit der Glykolyse geschehen, wenn der Elektronenakzeptor nicht wieder verfügbar würde? Denk einen Moment darüber nach.",
+  "Bei der Milchsäuregärung entsteht Lactat, während NAD plus wieder bereitgestellt wird. Auch hier ist die Kopplung an die Glykolyse wichtig.",
+  "Ein einzelnes Produkt erklärt nicht jede spätere Körperbeschwerde. Muskelkater ist nicht einfach Lactat, das tagelang im Muskel liegen bleibt.",
+  "Je nach vorhandenen Bedingungen kann Gärung zeitweise Abläufe unterstützen, wenn oxidative Schritte begrenzt sind.",
+  "Ein kleinerer ATP-Ertrag kann nützlich sein, wenn dadurch die Glykolyse weiterläuft statt wegen fehlendem NAD plus zu stocken.",
+  "Vergleiche dabei Stoffbilanz, Energieertrag und Grenzen. Ein Beispiel mit Nahrung oder Sport erklärt das Prinzip, ohne eine Behandlung zu empfehlen.",
+  "Auch ist das hier keine Anleitung zur Herstellung alkoholischer Getränke. Uns interessieren die Stoffwege und ihre Funktionen.",
+  "Welcher Träger wird bei beiden Gärungsformen wieder verfügbar, und welche Produkte unterscheiden die beiden Beispiele?",
+  "Beantworte die Einstiegsfrage mit zwei passenden Fachbegriffen und ergänze eine Frage oder ein eigenes Beispiel.",
+  "Für den Lückentext helfen Glykolyse, NAD plus, Gärung und Ethanol. Dazu kommen Milchsäuregärung, Lactat, Stoffwechselweg und Energieertrag.",
+  "Beim Vergleich erkläre, weshalb Regeneration von NAD plus einen kleineren Energieertrag trotzdem nützlich machen kann.",
+  "Eine Sportwerbung behauptet, Muskelkater sei einfach tagelang angesammeltes Lactat. Formuliere eine kurze, sachliche Richtigstellung.",
+  "Ergänze dabei die Aufgabe der Lactatbildung im Gärungsmodell. Verwechsle diese Erklärung nicht mit einer individuellen Diagnose oder Selbstbehandlung."
+ ]
+}

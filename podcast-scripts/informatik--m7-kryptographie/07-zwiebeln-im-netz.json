@@ -1,0 +1,56 @@
+{
+  "pathFile": "07-zwiebeln-im-netz.json",
+  "title": "Zwiebeln im Netz",
+  "thinkingAfter": [
+    8,
+    18
+  ],
+  "coverage": {
+    "screens": [
+      "Zwiebeln im Netz",
+      "Wofür – und wogegen",
+      "Drei Sätze über Tor"
+    ],
+    "cloze": [
+      "Stationen",
+      "Nachbarn",
+      "Ziel",
+      "Schichten",
+      "Schicht",
+      "Ziel",
+      "Passwort",
+      "privater",
+      "wiedererkennbar",
+      "Weg",
+      "Ehrlichkeit"
+    ],
+    "compare": "Deine Nachricht reist einmal direkt, einmal über Tor. Vergleiche, was ein Lauscher unterwegs jeweils erfährt – und erkläre, warum Tor trotzdem keine Bankgeschäfte ohne weiteres absichert.",
+    "reflect": "Journalisten unter Zensur brauchen Tor, Kriminelle missbrauchen es. Ist ein Werkzeug gut, das beides kann? Wo ziehst du die Grenze – und wer sollte sie ziehen?"
+  },
+  "editorialSources": [
+    "https://support.torproject.org/glossary/",
+    "https://blog.torproject.org/bad-exit-relays-may-june-2020/"
+  ],
+  "turns": [
+    "Du recherchierst eine persönliche Frage und möchtest nicht, dass jeder Vermittler den gesamten Zusammenhang kennt. Kann man den Weg einer Internetverbindung so aufteilen, dass einzelne Stationen weniger darüber erfahren?",
+    "Tor ist ein Netzwerk für mehr Privatsphäre bei der Kommunikation. Bei einer typischen Verbindung zu einer normalen Webseite wird der Verkehr über mehrere Stationen weitergeleitet.",
+    "Das Bild der Zwiebel erklärt die Schutzschichten. Mehrere Verschlüsselungsschichten werden nacheinander entfernt. Jede beteiligte Station erhält nur die Informationen, die sie für ihren Teil der Weiterleitung braucht.",
+    "Im einfachen Modell gibt es Eingang, Mitte und Ausgang. Der Eingang kennt deine Verbindung, aber nicht unmittelbar das endgültige Webseitenziel aus dem weitergeleiteten Inhalt. Der Ausgang verbindet zum Ziel.",
+    "Die Webseite sieht bei einer solchen Verbindung zunächst die Adresse des Ausgangs statt deiner normalen Anschlussadresse. Das erschwert eine direkte Zuordnung, macht aber nicht jede Wiedererkennung unmöglich.",
+    "Wichtig ist der Unterschied zwischen Verbindungsweg und Inhaltsverschlüsselung. Tor ersetzt nicht automatisch alle weiteren Sicherheitsmaßnahmen. Besonders die Verbindung vom Ausgang zur normalen Webseite verdient Aufmerksamkeit.",
+    "Bei unverschlüsseltem HTTP können dort Inhalte sichtbar oder veränderbar sein. Bei richtig geprüfter HTTPS-Verbindung bleibt der Inhalt zwischen Browser und Webseite verschlüsselt, auch gegenüber dem Tor-Ausgang.",
+    "Eine Webseite kennt deinen angemeldeten Kontonamen. Würde das Verbergen deiner üblichen IP-Adresse diese freiwillige Anmeldung unsichtbar machen? Überlege, welches Wissen du dem Dienst selbst unmittelbar gibst.",
+    "Wenn du dich mit einem persönlichen Konto anmeldest, kann der Dienst diese Sitzung deinem Konto zuordnen. Der Ausgang kann bei HTTPS nicht einfach das Passwort mitlesen. Anmeldung und Sichtbarkeit für Vermittler sind verschiedene Fragen.",
+    "Auch sonst können Verhalten, Dateien oder technische Merkmale Hinweise liefern. Tor ist deshalb keine Garantie vollkommener Anonymität. Der Schutz hängt von Anwendung, Konfiguration und möglichem Angreifer ab.",
+    "Menschen unter Zensur, journalistische Quellen und andere schutzbedürftige Gruppen können auf solche Werkzeuge angewiesen sein. Der legitime Nutzen verschwindet nicht dadurch, dass die Technik auch missbraucht werden kann.",
+    "Die zusätzlichen Wege und Schutzmechanismen können Verbindungen langsamer machen. Das ist eine praktische Abwägung, keine sichere Aussage über jede einzelne Verbindung und jeden Zeitpunkt.",
+    "Der Lernpfad ist eine Erklärung, kein Auftrag, Schulregeln oder technische Schutzmaßnahmen zu umgehen. Für praktische Versuche benutzt ihr nur ausdrücklich erlaubte Werkzeuge und Wege.",
+    "Zur Vergleichsaufgabe zeichnest du einen direkten Weg und einen Weg über mehrere Stationen. Trage ein, welche Stelle welche Adressinformationen kennt. Kennzeichne zusätzlich, ob der Inhalt durch HTTPS geschützt ist.",
+    "So vermeidest du den häufigen Denkfehler, alle Vermittler könnten immer alles lesen oder umgekehrt niemand könne überhaupt etwas erfahren. Beide pauschalen Aussagen wären falsch.",
+    "Trenne außerdem normale Webseiten vom besonderen Aufbau von Onion-Diensten. Das einfache Ausgangsmodell beschreibt nicht jeden Tor-Dienst gleich. Für diese Aufgabe bleibt ihr beim erläuterten Webseitenbeispiel.",
+    "Sichere Kommunikation benötigt neben Technik sorgfältiges Verhalten. Eine vertrauliche Quelle versehentlich selbst zu nennen, kann kein verborgen geführter Netzwerkweg rückgängig machen.",
+    "Soll ein Werkzeug erlaubt sein, das Schutzbedürftigen hilft und gleichzeitig missbraucht werden kann? Begründe deine Position mit konkreten Folgen, statt nur seine bekanntesten Nutzer zu beurteilen.",
+    "Frage auch, wer Regeln festlegt und welche weniger einschneidenden Schutzmaßnahmen möglich wären. Eine gute Abwägung betrachtet Rechte, Risiken und den Nutzen für Menschen, die sich nicht einfach öffentlich zeigen können.",
+    "Die wichtigste Merkhilfe lautet: Ein verteilter Weg kann Zuordnungen erschweren. Er beweist weder die Ehrlichkeit einer Webseite noch vollständige Unkenntlichkeit. Erst mit diesen Grenzen lässt sich der Nutzen von Tor sinnvoll verstehen."
+  ]
+}

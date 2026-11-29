@@ -1,0 +1,52 @@
+{
+  "pathFile": "03-b1-o-03.json",
+  "title": "Warum kann eine Beziehung beiden helfen – oder nur einem?",
+  "thinkingAfter": [
+    6,
+    13,
+    19
+  ],
+  "coverage": {
+    "screens": [
+      "Sind Nachbarn immer Konkurrenten?",
+      "Wie können beide Seiten profitieren?",
+      "Wann profitiert nur eine Seite?",
+      "Warum kann ein Eingriff unerwartete Folgen haben?",
+      "Was kannst du jetzt erklären?"
+    ],
+    "cloze": [
+      "Konkurrenz",
+      "Ressource",
+      "nutzen",
+      "Symbiose",
+      "Parasit",
+      "Wirt",
+      "Nahrungsnetz",
+      "Daten"
+    ],
+    "compare": "Zwei Beziehungen hinsichtlich Nutzen und möglichem Nachteil der beteiligten Lebewesen vergleichen.",
+    "reflect": "Die Forderung, alle lästigen Arten zu entfernen, mit einer direkten und möglichen indirekten Folge im Nahrungsnetz beantworten."
+  },
+  "turns": [
+    "An derselben Hecke können sich Lebewesen helfen, fressen oder behindern. Sind Nachbarn deswegen immer Konkurrenten?",
+    "Konkurrenz entsteht, wenn Lebewesen dieselbe begrenzte Ressource nutzen. Das können Licht, Nahrung oder Nistplätze sein.",
+    "Zwei Pflanzen können etwa um einen knappen Platz mit Licht konkurrieren. Entscheidend sind die Bedingungen und die beteiligten Arten.",
+    "Eine Art ist deswegen nicht grundsätzlich gut oder böse. Zuerst untersuchen wir die Beziehung, statt ihr ein vorschnelles Etikett zu geben.",
+    "Bei einer Symbiose profitieren unterschiedliche Arten voneinander. Eine Pflanze kann Nahrung anbieten und durch einen Partner bestäubt werden.",
+    "Der Nutzen muss am konkreten Beispiel belegt werden. Das bloße gemeinsame Vorkommen zweier Arten beweist noch keine gegenseitige Hilfe.",
+    "Welchen möglichen Nutzen hätte ein bestäubendes Tier, welchen die Pflanze? Welche Beobachtung allein würde als Nachweis nicht ausreichen?",
+    "Ein Parasit nutzt einen Wirt und schädigt ihn dabei. Er muss seinen Wirt nicht sofort töten.",
+    "Ein Räuber frisst dagegen Beute. Beide Beziehungen können Populationen beeinflussen, sind aber nicht dasselbe.",
+    "Vergleiche Parasit und Räuber: Wer profitiert jeweils, und welchen Nachteil hat das genutzte Tier?",
+    "In einem Nahrungsnetz ist eine Art mit mehreren anderen verbunden. Eine einzelne Nahrungskette zeigt nicht alle diese Beziehungen.",
+    "Verschwindet eine Art, können sich Nahrungsangebote, Konkurrenz und weitere Beziehungen ändern. Folgen können verstärkt oder abgeschwächt werden.",
+    "Auch Arten, die nicht unmittelbar gefressen werden, können über weitere Verbindungen betroffen sein. Die genaue Folge lässt sich nicht ohne Daten sicher vorhersagen.",
+    "Warum braucht eine verlässliche Einschätzung mehr als einen einzigen Pfeil zwischen zwei Arten? Denke an weitere Beziehungen im Netz.",
+    "Jemand sagt: Wir sollten alle Arten entfernen, die uns lästig sind. Welche unmittelbare und welche mögliche indirekte Folge würdest du bedenken?",
+    "Für diese Überlegung genügt eine Zeichnung. Wir entfernen oder stören keine Lebewesen, um eine solche Vermutung auszuprobieren.",
+    "Vergleiche zwei Beziehungen aus dem Pfad. Beschreibe jeweils, wer profitiert und wer einen Nachteil hat oder ebenfalls profitiert.",
+    "Für den Lückentext helfen Konkurrenz, begrenzte Ressource, nutzen, Symbiose, Parasit, Wirt, Nahrungsnetz und Daten.",
+    "Formuliere eine begründete Antwort auf die Forderung nach dem Entfernen. Unterscheide deine direkte Beobachtung von einer möglichen indirekten Folge.",
+    "Beantworte die Einstiegsfrage mit zwei Fachbegriffen. Welche weitere Information wäre nötig, um eine Wirkung im Nahrungsnetz besser einzuschätzen?"
+  ]
+}

@@ -1,0 +1,286 @@
+{
+  "key": "c1-s01-warum-ist-sauer-kein-verlaesslicher-sicherheitstest",
+  "title": {
+    "de": "Warum ist „sauer“ kein verlässlicher Sicherheitstest?",
+    "en": "Why is sour not a reliable safety test?"
+  },
+  "summary": {
+    "de": "Zitronensaft schmeckt sauer – im Chemieraum ist Probieren trotzdem tabu. Was können Indikator und pH-Wert zeigen, ohne alle Gefahren zu erklären?",
+    "en": "Lemon juice tastes sour, but tasting is forbidden in the chemistry room. What can indicators and pH reveal without explaining every hazard?"
+  },
+  "icon": "🧪",
+  "accent": "rose",
+  "minutes": 20,
+  "screens": [
+    {
+      "key": "entdecken-1",
+      "title": {
+        "de": "Was ist sauer und was alkalisch?",
+        "en": "What is acidic or alkaline?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Zitronensaft schmeckt sauer – im Chemieraum ist Probieren trotzdem tabu. Was können Indikator und pH-Wert zeigen, ohne alle Gefahren zu erklären? Saure und alkalische Lösungen unterscheiden sich in ihrem Reaktionsverhalten. Ein Indikator kann durch Farbe Hinweise auf den Zustand geben. Das Wort sauer beschreibt hier keine Aufforderung zum Schmecken. Unbekannte Chemikalien werden niemals probiert, auch wenn ein Alltagsprodukt ähnlich riecht.",
+            "en": "Lemon juice tastes sour, but tasting is forbidden in the chemistry room. What can indicators and pH reveal without explaining every hazard? Acidic and alkaline solutions behave differently. An indicator provides colour information. Acidic is not permission to taste chemicals. Never taste unknown substances."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Warum darf „sauer“ bei unbekannten Chemikalien kein Geschmackstest sein? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "Why must “acidic” never invite tasting unknown chemicals? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-2",
+      "title": {
+        "de": "Was zeigt die pH-Skala?",
+        "en": "What does the pH scale show?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Für verdünnte wässrige Lösungen bei etwa 25 °C gilt: pH unter 7 ist sauer, pH 7 neutral, pH über 7 alkalisch, also basisch. Ein Indikator macht Unterschiede durch Farben sichtbar. Der pH hängt unter anderem von Stoff und Konzentration ab. Die häufig gezeichnete Skala von 0 bis 14 deckt viele Schulbeispiele ab, ist aber keine Grenze für alle möglichen Lösungen.",
+            "en": "For dilute aqueous solutions at about 25°C, pH below 7 is acidic, pH 7 neutral and pH above 7 alkaline or basic. Indicators reveal differences through colour. pH depends on the substance and its concentration, among other factors. The familiar 0–14 scale covers many school examples, but is not a limit for all possible solutions."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Ordne bei etwa 25 °C ein: pH unter 7, gleich 7, über 7. Ein Satz oder eine kleine Skizze reicht.",
+            "en": "At about 25°C, classify pH below 7, equal to 7 and above 7. One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-3",
+      "title": {
+        "de": "Ist niedriger pH dasselbe wie starke Säure?",
+        "en": "Is low pH identical to acid strength?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Säurestärke beschreibt eine Stoffeigenschaft im betrachteten Reaktionsmodell. Der pH hängt zusätzlich von der Konzentration ab. Schwach bedeutet daher nicht automatisch ungefährlich. Prüfe Kennzeichnung und vorgesehene Verwendung. Ein einziges Farbkästchen ersetzt keine vollständige Gefahrenbeurteilung.",
+            "en": "Acid strength is a property in a reaction model. pH also depends on concentration. Weak does not mean harmless; check labelling and intended use."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Warum bedeutet schwache Säure nicht automatisch ungefährlich? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "Why does weak acid not automatically mean harmless? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-4",
+      "title": {
+        "de": "Wie bleibt ein Vergleich sicher?",
+        "en": "How can comparisons remain safe?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Nutze vorgegebene Messwerte oder freigegebene betreute Untersuchungen. Reiniger werden nicht gemischt, um ihre Farbe auszuprobieren. Gefahrensymbole und Schutzmaßnahmen gehören zur Einordnung. Eine sachliche Information erklärt Unterschied und Grenze, statt aus natürlichen Zutaten automatisch Sicherheit abzuleiten.",
+            "en": "Use supplied measurements or approved supervised work. Never mix cleaners to test colours. Hazard symbols and precautions matter; natural ingredients do not automatically establish safety."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Warum darfst du Reiniger nicht zum pH-Vergleich mischen? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "Why must cleaning products not be mixed to compare pH? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "zusammenhaenge",
+      "title": {
+        "de": "Was kannst du jetzt erklären?",
+        "en": "What can you explain now?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Zurück zur Einstiegsfrage: „Warum ist „sauer“ kein verlässlicher Sicherheitstest?“ Die Merktabelle verbindet die vier Erklärungen. Wähle zwei davon und zeige, wie sie dir beim Beantworten helfen.",
+            "en": "Return to the opening question: “Why is sour not a reliable safety test?” The memory table connects four explanations. Choose two and show how they help you answer it."
+          }
+        },
+        {
+          "kind": "table",
+          "caption": {
+            "de": "Vier Zusammenhänge zum Merken",
+            "en": "Four connections to remember"
+          },
+          "head": [
+            {
+              "de": "Deine Frage",
+              "en": "Your question"
+            },
+            {
+              "de": "Die wichtige Idee",
+              "en": "The important idea"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "de": "Was ist sauer und was alkalisch?",
+                "en": "What is acidic or alkaline?"
+              },
+              {
+                "de": "Saure und alkalische Lösungen unterscheiden sich in ihrem Reaktionsverhalten.",
+                "en": "Acidic and alkaline solutions behave differently."
+              }
+            ],
+            [
+              {
+                "de": "Was zeigt die pH-Skala?",
+                "en": "What does the pH scale show?"
+              },
+              {
+                "de": "Bei etwa 25 °C: pH unter 7 sauer, 7 neutral, über 7 alkalisch; Konzentration und Bedingungen spielen mit.",
+                "en": "At about 25°C: pH below 7 acidic, 7 neutral and above 7 alkaline; concentration and conditions matter."
+              }
+            ],
+            [
+              {
+                "de": "Ist niedriger pH dasselbe wie starke Säure?",
+                "en": "Is low pH identical to acid strength?"
+              },
+              {
+                "de": "Säurestärke beschreibt eine Stoffeigenschaft im betrachteten Reaktionsmodell.",
+                "en": "Acid strength is a property in a reaction model."
+              }
+            ],
+            [
+              {
+                "de": "Wie bleibt ein Vergleich sicher?",
+                "en": "How can comparisons remain safe?"
+              },
+              {
+                "de": "pH ist keine vollständige Gefahrenbewertung. Keine Reiniger mischen; Kennzeichnung und Schutzregeln beachten.",
+                "en": "pH is not a complete hazard assessment. Do not mix cleaners; follow labelling and safety rules."
+              }
+            ]
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "🧩",
+          "title": {
+            "de": "Dein nächster Schritt",
+            "en": "Your next step"
+          },
+          "text": {
+            "de": "Beantworte die Einstiegsfrage mit zwei passenden Fachbegriffen. Ergänze ein eigenes Beispiel oder eine Frage, die noch offen ist. Danach kommen die drei Abschlussaufgaben.",
+            "en": "Answer the opening question using two relevant terms. Add your own example or an unresolved question. The three final activities follow next."
+          }
+        },
+        {
+          "kind": "sources",
+          "items": [
+            {
+              "label": {
+                "de": "Hamburg: Chemie, Gymnasium",
+                "en": "Hamburg: chemistry curriculum"
+              },
+              "url": "https://dokumente.hamburg.de/resource/blob/798504/525ea40e785e1788a07082bfd216a72d/chemie-data.pdf#page=26"
+            },
+            {
+              "label": {
+                "de": "Hamburg: Chemie, Stadtteilschule",
+                "en": "Hamburg: comprehensive school chemistry"
+              },
+              "url": "https://dokumente.hamburg.de/resource/blob/798370/d2ebe12ab087b60136959e18fc89074a/chemie-data.pdf#page=29"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "kind": "cloze",
+      "title": {
+        "de": "1. Lückentext",
+        "en": "1. Fill in the blanks"
+      },
+      "intro": {
+        "de": "Ergänze die acht Lücken mit passenden Begriffen aus den Erklärungen. Du darfst zurückblättern.",
+        "en": "Complete the eight gaps using terms from the explanations. You may look back."
+      },
+      "text": {
+        "de": "Zur Erinnerung: Saure und alkalische ___ unterscheiden sich in ihrem Reaktionsverhalten. Ein ___ kann durch Farbe Hinweise auf den Zustand geben. Der ___ beschreibt sauren oder alkalischen Charakter unter bestimmten Bedingungen. Beispielwerte hängen von Zusammensetzung und ___ ab. ___ beschreibt eine Stoffeigenschaft im betrachteten Reaktionsmodell. Prüfe ___ und vorgesehene Verwendung. Nutze vorgegebene ___ oder freigegebene betreute Untersuchungen. Gefahrensymbole und ___ gehören zur Einordnung.",
+        "en": "Remember: Acidic and alkaline ___ behave differently. An ___ provides colour information. ___ describes acidity or alkalinity under defined conditions. Values depend on composition and ___; a product name alone does not specify an unchanging measurement. ___ is a property in a reaction model. Weak does not mean harmless; check ___ and intended use. Use supplied ___ or approved supervised work. Hazard symbols and ___ matter; natural ingredients do not automatically establish safety."
+      }
+    },
+    {
+      "kind": "compare",
+      "title": {
+        "de": "2. Erklären und vergleichen",
+        "en": "2. Explain and compare"
+      },
+      "intro": {
+        "de": "Erkläre den Zusammenhang in drei bis fünf Sätzen. Nutze passende Begriffe und begründe deine Antwort.",
+        "en": "Explain the connection in three to five sentences. Use relevant terms and justify your answer."
+      },
+      "text": {
+        "de": "Ein Indikator zeigt in einer unbekannten Lösung eine saure Reaktion. Erkläre, was das über den pH-Bereich aussagt und warum daraus noch keine vollständige Gefahrenbeurteilung folgt.",
+        "en": "An indicator shows an acidic response in an unknown solution. Explain what this says about pH range and why it is not a complete hazard assessment."
+      }
+    },
+    {
+      "kind": "reflect",
+      "title": {
+        "de": "3. Deine Idee für den Alltag",
+        "en": "3. Your idea for everyday life"
+      },
+      "intro": {
+        "de": "Entwickle eine eigene Idee und begründe sie. Mehrere Antworten sind möglich; entscheidend ist deine nachvollziehbare Erklärung.",
+        "en": "Develop and justify your own idea. Several answers are possible; what matters is your reasoning."
+      },
+      "text": {
+        "de": "Erstelle eine sichere Informationskarte für einen fiktiven Haushalt.",
+        "en": "Write a safe information card for a fictional household without mixing instructions."
+      }
+    }
+  ]
+}

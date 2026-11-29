@@ -1,0 +1,35 @@
+{
+  "pathFile": "02-energie-umwandeln-und-erhalten.json",
+  "title": "Wohin geht Energie, wenn etwas stoppt?",
+  "thinkingAfter": [8, 18],
+  "coverage": {
+    "screens": ["Ball, Umgebung, Systemgrenze und vollständige Energiebilanz", "Fahrrad, Nahrung, Höhe und Reibung beim Bremsen", "Akkuverluste und Wirkungsgrad als nutzbarer Anteil", "Energieentwertung und Unterschied zwischen Erhaltung und Nutzbarkeit", "Leistung in Watt, Energie in Joule und Kilowattstunde als Produkt"],
+    "cloze": ["Energiebilanz", "System", "Energieerhaltung", "Bewegungsenergie", "Reibung", "Energie", "nutzbare Energie", "Wirkungsgrad", "Energieentwertung", "Leistung"],
+    "compare": "Beim Ball und beim bremsenden Fahrrad Energieformen und Umgebung in die Bilanz einbeziehen",
+    "reflect": "Einen Energiespartipp mit Erhaltung und schlechterer Nutzbarkeit begründen"
+  },
+  "turns": [
+    "Du lässt einen Ball fallen. Er springt hoch, noch einmal niedriger, dann bleibt er liegen. Ist seine Energie jetzt einfach weg? Genau dieses Alltagsrätsel hilft dir, einen der wichtigsten Gedanken der Physik zu verstehen.",
+    "Vor dem Loslassen besitzt der Ball zusammen mit der Erde Lageenergie. Beim Fallen nimmt seine Bewegungsenergie zu. Beim Aufprall verformt er sich kurz; dabei kann Spannenergie gespeichert werden. Ein Teil treibt das nächste Hochspringen an.",
+    "Der Ball erreicht aber nicht wieder dieselbe Höhe. Bei jedem Aufprall werden Ball und Boden etwas wärmer. Es entsteht Schall, und auch die Luft wird beeinflusst. Nur auf die sichtbare Bewegung zu schauen, würde einen wichtigen Teil übersehen.",
+    "Darum legen wir ein System fest: den Bereich, den wir untersuchen. Beim Ball können wir Boden und Luft mit einbeziehen. Ziehen wir die Grenze enger, müssen wir notieren, welche Energie die Grenze nach außen oder innen überquert.",
+    "Eine Energiebilanz ist diese geordnete Übersicht. Was war vorher da? Was kommt hinein, was geht hinaus, was bleibt danach? Für ein abgeschlossenes System bleibt die Gesamtenergie gleich. Das nennt man Energieerhaltung, auch wenn sich ihre Formen verändern.",
+    "Auf dem Fahrrad wird chemische Energie deiner Nahrung unter anderem in Bewegung und innere Energie umgewandelt. Bergauf wächst zusätzlich deine Lageenergie im Schwerefeld. Dein Körper wird warm; deshalb wäre auch hier eine Bilanz nur mit Bewegung unvollständig.",
+    "Beim Bremsen wirkt Reibung. Die Bewegungsenergie von Fahrrad und Fahrer wird überwiegend zu innerer Energie von Bremse, Reifen, Straße und Umgebung. Das Fahrrad steht, aber Energie wurde nicht vernichtet. Sie ist anders verteilt.",
+    "Vergleiche den hüpfenden Ball mit dem bremsenden Fahrrad. Beide verlieren sichtbare Bewegung. Welche Gemeinsamkeit entdeckst du, wenn du Boden, Luft und warme Teile mitzählst? Überlege kurz, bevor wir weitermachen.",
+    "In beiden Fällen verlässt Energie die gut erkennbare Bewegung und verteilt sich auf andere Vorgänge. Deshalb endet eine vollständige Energiegeschichte nicht bei: Es bleibt stehen. Sie fragt weiter: Was verändert sich noch, auch wenn ich es kaum bemerke?",
+    "Beim Laden eines Akkus wird elektrische Energie zu chemischer Energie. Gleichzeitig erwärmen sich Akku und Ladegerät. Später wird nicht die gesamte zugeführte Energie wieder als nutzbare elektrische Energie abgegeben. Das widerspricht der Erhaltung nicht.",
+    "Mit dem Wirkungsgrad vergleichen wir nutzbar abgegebene Energie mit zugeführter Energie. Ein Teil kann für unseren Zweck unbrauchbar werden. Was nutzbar bedeutet, hängt vom Gerät ab: Wärme ist beim Heizgerät erwünscht, beim Handy oft eher eine Nebenwirkung.",
+    "Stell dir vor, Wärme hat sich überall im Zimmer verteilt. Der Raum ist dadurch kaum merklich wärmer. Die Energie existiert noch, aber du kannst damit nicht einfach das Fahrrad wieder genauso antreiben. Die Nutzbarkeit ist schlechter geworden.",
+    "Dafür steht das Wort Energieentwertung. Es bedeutet nicht, dass Energie verschwindet. Sie ist nur nicht mehr gleich gut für den gewünschten Zweck verfügbar. Aus gleichmäßig verteilter Umgebungswärme wird nicht ohne weitere Veränderungen wieder vollständig geordnete Bewegung.",
+    "Wärmeübertragung benötigt einen Temperaturunterschied. Sind zwei Gegenstände gleich warm, gibt es allein wegen ihrer Temperatur keinen Netto-Wärmefluss zwischen ihnen. Nicht jede vorhandene innere Energie lässt sich darum beliebig als nützliche Energie abholen.",
+    "Energie sparen ist trotzdem sinnvoll. Gemeint ist, weniger hochwertige Energie für denselben gewünschten Nutzen einzusetzen oder unnötigen Bedarf zu vermeiden. Die Energieerhaltung sagt nicht, dass wir endlos nutzbare Vorräte oder kostenlose Energie zur Verfügung hätten.",
+    "Jetzt kommt ein zweiter Unterschied: Menge und Tempo. Energie beschreibt eine Menge, Leistung das Tempo der Energieumwandlung oder Übertragung. Eine Lampe mit größerer Leistung setzt pro Sekunde mehr Energie um. Das sagt noch nicht, wie lange sie eingeschaltet bleibt.",
+    "Leistung misst man in Watt. Ein Watt bedeutet ein Joule pro Sekunde. Bei gleichbleibender Leistung erhältst du die umgesetzte Energie, indem du Leistung und Zeit multiplizierst. Mehr Zeit bedeutet dann mehr Energie, nicht automatisch mehr Leistung.",
+    "Zwei Geräte laufen mit unterschiedlicher Leistung. Das kräftigere bleibt nur kurz an, das andere sehr lange. Muss das kräftigere am Ende mehr Energie umgesetzt haben? Überlege, welche zweite Angabe du neben der Leistung brauchst.",
+    "Du brauchst die Laufzeit. Ein leistungsschwächeres Gerät kann bei langer Nutzung insgesamt mehr Energie umsetzen. Beim Stromzähler begegnet dir dafür die Kilowattstunde. Sie ist eine Energieeinheit: Leistung in Kilowatt mal Zeit in Stunden, nicht Kilowatt pro Stunde.",
+    "Auch beim schnellen Laden lohnt dieser Blick. Schneller beschreibt zunächst eine höhere Ladeleistung. Es bedeutet nicht automatisch weniger insgesamt benötigte Energie. Wärme und andere Verluste gehören weiter zur Bilanz. Eine flotte Anzeige ersetzt keine vollständige Betrachtung.",
+    "Formuliere nun einen Energiespartipp aus deinem Alltag. Vielleicht lässt du Licht nicht unnötig brennen. Erkläre dabei, welche Zufuhr du vermeidest und warum erhaltene, aber verteilte Energie nicht einfach im ursprünglichen Gerät wieder bereitsteht.",
+    "Beim nächsten Stopp kannst du also genauer hinschauen: Wo landet die Energie, und wie gut ist sie danach noch nutzbar? Aus dem scheinbaren Verschwinden wird eine nachvollziehbare Geschichte. Genau das macht eine Energiebilanz so hilfreich."
+  ]
+}

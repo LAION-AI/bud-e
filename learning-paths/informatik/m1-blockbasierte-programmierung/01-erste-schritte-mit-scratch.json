@@ -11,6 +11,13 @@
   "icon": "🧱",
   "accent": "emerald",
   "minutes": 13,
+  "podcast": {
+    "src": "/learning-audio/lernweg-002-erste-schritte-mit-scratch-de.mp3",
+    "language": "de",
+    "filename": "erste-schritte-mit-scratch.mp3",
+    "transcript": "/learning-audio/lernweg-002-erste-schritte-mit-scratch-de.txt",
+    "durationSeconds": 317.352
+  },
   "screens": [
     {
       "key": "woertlich-genommen",

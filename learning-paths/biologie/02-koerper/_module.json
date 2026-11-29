@@ -1,0 +1,14 @@
+{
+  "key": "02-koerper",
+  "title": {
+    "de": "Dein Körper versorgt sich",
+    "en": "How your body supplies itself"
+  },
+  "description": {
+    "de": "Vom Pausenbrot bis zum kleinen Zeh: Entdecke, wie dein Körper zusammenarbeitet.",
+    "en": "From lunch to your little toe: discover how your body works together."
+  },
+  "icon": "🫀",
+  "accent": "rose",
+  "level": "sek1"
+}

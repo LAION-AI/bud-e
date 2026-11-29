@@ -11,6 +11,13 @@
   "icon": "🏭",
   "accent": "emerald",
   "minutes": 14,
+  "podcast": {
+    "src": "/learning-audio/lernweg-018-kraftwerke-und-strommix-de.mp3",
+    "language": "de",
+    "filename": "kraftwerke-und-strommix.mp3",
+    "transcript": "/learning-audio/lernweg-018-kraftwerke-und-strommix-de.txt",
+    "durationSeconds": 363.336
+  },
   "screens": [
     {
       "key": "waerme",

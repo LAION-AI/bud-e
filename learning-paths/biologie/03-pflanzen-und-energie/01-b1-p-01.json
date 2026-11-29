@@ -1,0 +1,346 @@
+{
+  "key": "b1-p01-wie-wird-aus-luft-ein-stueck-baum",
+  "title": {
+    "de": "Wie wird aus Luft ein Stück Baum?",
+    "en": "How can air become part of a tree?"
+  },
+  "summary": {
+    "de": "In einem Stück Holz steckt Kohlenstoff aus der Luft: Entdecke die Stoffwege hinter dem Wachsen eines Baums.",
+    "en": "Wood contains carbon from the air: discover the material pathways behind a growing tree."
+  },
+  "icon": "🌱",
+  "accent": "emerald",
+  "minutes": 20,
+  "screens": [
+    {
+      "key": "entdecken-1",
+      "title": {
+        "de": "Woher kommt das Material eines Baums?",
+        "en": "Where does a tree's material come from?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "In einem Stück Holz steckt Kohlenstoff aus der Luft: Entdecke die Stoffwege hinter dem Wachsen eines Baums. Ein Baum gewinnt nicht seine ganze Masse aus dem Boden. Bei der Fotosynthese bauen grüne Pflanzenteile aus Kohlenstoffdioxid und Wasser energiereiche Stoffe auf. Licht liefert die notwendige Energie. Kohlenstoff aus der Luft kann dadurch später im Holz stecken. Mineralstoffe aus dem Boden bleiben trotzdem wichtig.",
+            "en": "Wood contains carbon from the air: discover the material pathways behind a growing tree. A tree does not obtain all its mass from soil. Photosynthesis uses carbon dioxide and water to build energy-rich substances using light. Carbon from air can become wood; soil minerals still matter."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Warum kann Erde allein die Herkunft der Holzmasse nicht erklären? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "Why can soil alone not explain where a tree's wood comes from? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-2",
+      "title": {
+        "de": "Wo geschieht diese Umwandlung?",
+        "en": "Where does this transformation happen?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Chloroplasten sind Zellbestandteile, in denen Fotosynthese stattfindet. Chlorophyll ist ein Farbstoff, der Licht aufnimmt. Spaltöffnungen erlauben den Gasaustausch des Blatts; über Wurzeln und Leitbahnen kommt Wasser. Ein Blatt ist deshalb kein bloßes Sonnensegel: Unterschiedliche Strukturen arbeiten zusammen.",
+            "en": "Chloroplasts perform photosynthesis. Chlorophyll absorbs light. Stomata allow gas exchange, while roots and vessels supply water. A leaf is not merely a solar sail: several structures cooperate."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Ordne Lichtaufnahme, Gasaustausch und Wassertransport den beschriebenen Blattstrukturen zu. Ein Satz oder eine kleine Skizze reicht.",
+            "en": "Match light capture, gas exchange and water transport to the leaf structures described. One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-3",
+      "title": {
+        "de": "Was geht hinein, was kommt heraus?",
+        "en": "What goes in and what comes out?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Die Wortgleichung lautet vereinfacht: Kohlenstoffdioxid + Wasser → Glucose + Sauerstoff, unter Nutzung von Lichtenergie. Glucose ist ein Zucker und Ausgangsstoff für weitere Stoffe. Sauerstoff wird frei. Energie ist dabei kein zusätzlicher Stoffpfeil, sondern wird in chemische Energie umgewandelt.",
+            "en": "The simplified word equation is carbon dioxide + water → glucose + oxygen, using light energy. Glucose is a sugar used to build other substances. Energy is transformed, not an extra material."
+          }
+        },
+        {
+          "kind": "table",
+          "caption": {
+            "de": "Fotosynthese: Stoffe und Energie getrennt",
+            "en": "Photosynthesis: separate materials and energy"
+          },
+          "head": [
+            {
+              "de": "Rolle",
+              "en": "Role"
+            },
+            {
+              "de": "Beispiel",
+              "en": "Example"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "de": "Ausgangsstoffe",
+                "en": "Inputs"
+              },
+              {
+                "de": "Kohlenstoffdioxid und Wasser",
+                "en": "Carbon dioxide and water"
+              }
+            ],
+            [
+              {
+                "de": "Produkte im Modell",
+                "en": "Model products"
+              },
+              {
+                "de": "Glucose und Sauerstoff",
+                "en": "Glucose and oxygen"
+              }
+            ],
+            [
+              {
+                "de": "Energiezufuhr",
+                "en": "Energy input"
+              },
+              {
+                "de": "Licht; kein zusätzlicher Stoff",
+                "en": "Light; not another material"
+              }
+            ],
+            [
+              {
+                "de": "Kohlenstoff danach",
+                "en": "Carbon afterwards"
+              },
+              {
+                "de": "etwa in Zucker und später Holz",
+                "en": "in sugar and potentially wood"
+              }
+            ]
+          ],
+          "highlightFirst": true
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Verfolge den Kohlenstoff in der Wortgleichung. Warum ist Licht kein zusätzlicher Ausgangsstoff? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "Trace carbon through the word equation. Why is light not an additional material? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-4",
+      "title": {
+        "de": "Warum betrifft das auch dein Pausenbrot?",
+        "en": "Why does this matter for your lunch?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Pflanzliche Biomasse liefert direkt oder über Nahrungsketten die Grundlage vieler Lebensmittel. Auch der freigesetzte Sauerstoff ist für viele Lebewesen wichtig. Fotosynthese verbindet daher Luft, Nahrung und Energieversorgung. Sie erzeugt nicht Materie aus dem Nichts, sondern ordnet vorhandene Atome zu neuen Stoffen an.",
+            "en": "Plant biomass supports food supplies directly or through food chains. Released oxygen matters to many organisms. Photosynthesis connects air, food and energy supply by rearranging existing atoms, not creating matter."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Erkläre eine Verbindung zwischen Fotosynthese und einem Lebensmittel deiner Wahl. Ein Satz oder eine kleine Skizze reicht.",
+            "en": "Explain a connection between photosynthesis and one food you choose. One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "zusammenhaenge",
+      "title": {
+        "de": "Was kannst du jetzt erklären?",
+        "en": "What can you explain now?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Zurück zur Einstiegsfrage: „Wie wird aus Luft ein Stück Baum?“ Die Merktabelle verbindet die vier Erklärungen. Wähle zwei davon und zeige, wie sie dir beim Beantworten helfen.",
+            "en": "Return to the opening question: “How can air become part of a tree?” The memory table connects four explanations. Choose two and show how they help you answer it."
+          }
+        },
+        {
+          "kind": "table",
+          "caption": {
+            "de": "Vier Zusammenhänge zum Merken",
+            "en": "Four connections to remember"
+          },
+          "head": [
+            {
+              "de": "Deine Frage",
+              "en": "Your question"
+            },
+            {
+              "de": "Die wichtige Idee",
+              "en": "The important idea"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "de": "Woher kommt das Material eines Baums?",
+                "en": "Where does a tree's material come from?"
+              },
+              {
+                "de": "Ein Baum gewinnt nicht seine ganze Masse aus dem Boden.",
+                "en": "A tree does not obtain all its mass from soil."
+              }
+            ],
+            [
+              {
+                "de": "Wo geschieht diese Umwandlung?",
+                "en": "Where does this transformation happen?"
+              },
+              {
+                "de": "Chloroplasten sind Zellbestandteile, in denen Fotosynthese stattfindet.",
+                "en": "Chloroplasts perform photosynthesis."
+              }
+            ],
+            [
+              {
+                "de": "Was geht hinein, was kommt heraus?",
+                "en": "What goes in and what comes out?"
+              },
+              {
+                "de": "Die Wortgleichung lautet vereinfacht: Kohlenstoffdioxid + Wasser → Glucose + Sauerstoff, unter Nutzung von Lichtenergie.",
+                "en": "The simplified word equation is carbon dioxide + water → glucose + oxygen, using light energy."
+              }
+            ],
+            [
+              {
+                "de": "Warum betrifft das auch dein Pausenbrot?",
+                "en": "Why does this matter for your lunch?"
+              },
+              {
+                "de": "Pflanzliche Biomasse liefert direkt oder über Nahrungsketten die Grundlage vieler Lebensmittel.",
+                "en": "Plant biomass supports food supplies directly or through food chains."
+              }
+            ]
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "🧩",
+          "title": {
+            "de": "Dein nächster Schritt",
+            "en": "Your next step"
+          },
+          "text": {
+            "de": "Beantworte die Einstiegsfrage mit zwei passenden Fachbegriffen. Ergänze ein eigenes Beispiel oder eine Frage, die noch offen ist. Danach kommen die drei Abschlussaufgaben.",
+            "en": "Answer the opening question using two relevant terms. Add your own example or an unresolved question. The three final activities follow next."
+          }
+        },
+        {
+          "kind": "sources",
+          "items": [
+            {
+              "label": {
+                "de": "Hamburg: Biologie, Gymnasium",
+                "en": "Hamburg: biology curriculum"
+              },
+              "url": "https://dokumente.hamburg.de/resource/blob/798502/841e2c216f485a6f79d3e6705a65294d/biologie-data.pdf#page=23"
+            },
+            {
+              "label": {
+                "de": "Hamburg: Biologie, Stadtteilschule",
+                "en": "Hamburg: comprehensive school biology"
+              },
+              "url": "https://dokumente.hamburg.de/resource/blob/798368/4a4ae47a31b14fb40d06d07b4ebfe405/biologie-data.pdf#page=26"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "kind": "cloze",
+      "title": {
+        "de": "1. Lückentext",
+        "en": "1. Fill in the blanks"
+      },
+      "intro": {
+        "de": "Ergänze die acht Lücken mit passenden Begriffen aus den Erklärungen. Du darfst zurückblättern.",
+        "en": "Complete the eight gaps using terms from the explanations. You may look back."
+      },
+      "text": {
+        "de": "Zur Erinnerung: Bei der ___ bauen grüne Pflanzenteile aus ___ und Wasser energiereiche Stoffe auf. ___ sind Zellbestandteile, in denen Fotosynthese stattfindet. ___ ist ein Farbstoff, der Licht aufnimmt. Die ___ lautet vereinfacht: Kohlenstoffdioxid + Wasser → ___ + Sauerstoff, unter Nutzung von Lichtenergie. Pflanzliche ___ liefert direkt oder über ___ die Grundlage vieler Lebensmittel.",
+        "en": "Remember: ___ uses ___ and water to build energy-rich substances using light. ___ perform photosynthesis. ___ absorbs light. The simplified ___ is carbon dioxide + water → ___ + oxygen, using light energy. Plant ___ supports food supplies directly or through ___."
+      }
+    },
+    {
+      "kind": "compare",
+      "title": {
+        "de": "2. Erklären und vergleichen",
+        "en": "2. Explain and compare"
+      },
+      "intro": {
+        "de": "Erkläre den Zusammenhang in drei bis fünf Sätzen. Nutze passende Begriffe und begründe deine Antwort.",
+        "en": "Explain the connection in three to five sentences. Use relevant terms and justify your answer."
+      },
+      "text": {
+        "de": "Verbessere die Behauptung „Die ganze Holzmasse kommt aus dem Boden“.",
+        "en": "Improve the claim that all a tree's wood comes from the soil."
+      }
+    },
+    {
+      "kind": "reflect",
+      "title": {
+        "de": "3. Deine Idee für den Alltag",
+        "en": "3. Your idea for everyday life"
+      },
+      "intro": {
+        "de": "Entwickle eine eigene Idee und begründe sie. Mehrere Antworten sind möglich; entscheidend ist deine nachvollziehbare Erklärung.",
+        "en": "Develop and justify your own idea. Several answers are possible; what matters is your reasoning."
+      },
+      "text": {
+        "de": "Entwirf eine gute Erklärung für ein Schulhofschild.",
+        "en": "Design a clear school-ground sign explaining how air can become part of a tree."
+      }
+    }
+  ]
+}

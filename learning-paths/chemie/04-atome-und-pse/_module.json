@@ -1,0 +1,14 @@
+{
+  "key": "04-atome-und-pse",
+  "title": {
+    "de": "Atome und Periodensystem",
+    "en": "Atoms and the periodic table"
+  },
+  "description": {
+    "de": "Wie Modelle Unsichtbares erklären und Elemente geordnet werden.",
+    "en": "How models explain the invisible and organise the elements."
+  },
+  "icon": "⚛️",
+  "accent": "violet",
+  "level": "sek1"
+}

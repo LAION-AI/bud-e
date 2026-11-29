@@ -1,0 +1,37 @@
+{
+  "pathFile": "04-kraftwerke-und-strommix.json",
+  "title": "Wie wird aus Wind, Sonne und Brennstoff Strom?",
+  "thinkingAfter": [10, 20],
+  "coverage": {
+    "screens": ["Turbine und Generator, Kohle, Gasturbine und gekoppelte Dampfprozesse", "Biomasse, Biogas und Kernspaltung mit unterschiedlichen Umweltfolgen", "Wind und Wasser treiben Generatoren; Erneuerbarkeit ersetzt keine Umweltprüfung", "Photovoltaik, Wechselrichter und Solarthermie unterscheiden", "Pumpspeicher, zeitlich passender Strommix und ehrliche Statistik mit Bezugszeitraum"],
+    "cloze": ["Energie", "Turbine", "elektrische Energie", "Kernspaltung", "Biomasse", "Luft", "Photovoltaik", "Solarthermie", "Lageenergie", "Strommix"],
+    "compare": "Wind treibt einen Generator; Photovoltaik wandelt Strahlung direkt um; beide benötigen zeitlich passende Ergänzungen",
+    "reflect": "Zwei Quellen und einen Speicher für einen Ort begründet kombinieren, Umweltfrage und fehlende Angaben nennen"
+  },
+  "turns": [
+    "Du drückst den Lichtschalter, und der Raum wird hell. Doch woher kommt die elektrische Energie gerade? Ein Windrad, ein Kraftwerk oder ein Solardach arbeiten ganz unterschiedlich. Folge einmal dem Weg der Energie, statt nur die Namen auswendig zu lernen.",
+    "Ein Generator wandelt Bewegung in elektrische Energie um. Eine Turbine wird dagegen von strömendem Wasser, Wind oder Dampf angetrieben. Ihre Drehbewegung kann einen Generator antreiben. Turbine und Generator erfüllen also verschiedene Aufgaben.",
+    "Im Kohlekraftwerk wird chemische Energie beim Verbrennen verfügbar. Wasser wird erhitzt, Dampf treibt eine Turbine an, und diese dreht einen Generator. Zur Kette gehören auch Wärmeabgaben an die Umgebung. Nicht die gesamte Energie wird elektrisch nutzbar.",
+    "Eine Gasturbine kann direkt durch heiße Verbrennungsgase angetrieben werden. In einem kombinierten Kraftwerk wird heiße Abluft zusätzlich für einen Dampfprozess genutzt. So lässt sich mehr elektrische Energie aus derselben Brennstoffmenge gewinnen. Verluste verschwinden dadurch nicht vollständig.",
+    "Kohle und Erdgas sind endliche fossile Brennstoffe. Ihr Betrieb lässt sich vergleichsweise gezielt planen, erzeugt beim Verbrennen aber Kohlendioxid. Gute Regelbarkeit löst nicht automatisch das Klima- und Ressourcenproblem. Verschiedene Eigenschaften müssen getrennt betrachtet werden.",
+    "Biomasse wie Holz enthält ebenfalls chemische Energie, die ursprünglich durch Sonnenlicht gespeichert wurde. Biogas entsteht, wenn organisches Material ohne Sauerstoff abgebaut wird. Es kann beispielsweise einen Motor antreiben, der einen Generator dreht.",
+    "Nachwachsend heißt dabei nicht automatisch klimaneutral oder folgenlos. Anbaufläche, Nachwachsen, Transport und Nutzung spielen eine Rolle. Auch die Frage, was sonst mit dem Material oder der Fläche geschehen wäre, gehört zu einem fairen Vergleich.",
+    "Im Kernkraftwerk stammt die Wärme aus Kernspaltung, nicht aus gewöhnlicher Verbrennung. Schwere Atomkerne werden gespalten. In vielen Anlagen folgen anschließend wieder Dampf, Turbine und Generator. Ähnliche Maschinen können also mit ganz unterschiedlichen Energiequellen zusammenarbeiten.",
+    "Beim Betrieb entstehen vergleichsweise geringe direkte Kohlendioxidemissionen. Trotzdem müssen Brennstoffgewinnung, Bau, Kühlung, mögliche Unfälle und radioaktive Abfälle berücksichtigt werden. Eine einzelne günstige Eigenschaft beantwortet nicht alle Umwelt- und Sicherheitsfragen.",
+    "Zwei Anlagen besitzen beide eine Dampfturbine und einen Generator. Beweist das, dass sie denselben Brennstoff verwenden oder dieselben Folgen haben? Überlege, an welcher Stelle ihrer Energiegeschichte du nach dem Unterschied suchen musst.",
+    "Du musst vor die Turbine schauen: Woher kommt die Wärme? Kohleverbrennung und Kernspaltung sind verschiedene Vorgänge. Ein gemeinsames Bauteil macht die ganze Anlage noch nicht gleich. Die vollständige Umwandlungskette ist aussagekräftiger als ein einzelnes Foto.",
+    "Windräder nutzen bewegte Luft. Der Wind treibt den Rotor an, dessen Bewegung ein Generator nutzt. Bei Wasserkraft kann Wasser aus größerer Höhe durch eine Turbine strömen. Lageenergie wird dabei über Bewegung in elektrische Energie umgewandelt.",
+    "Wind hängt vom Wetter ab, Wasser unter anderem von Zufluss und vorhandenem Speicher. Auch erneuerbare Anlagen brauchen Material und passende Standorte. Lärm, Landschaft, Fische oder Flussläufe können betroffen sein. Erneuerbar bedeutet nicht, dass jede Ausführung überall folgenlos ist.",
+    "Photovoltaik geht einen anderen Weg. Solarzellen wandeln Strahlungsenergie direkt in elektrische Energie um. Dafür nutzen sie besondere Materialeigenschaften von Halbleitern. Es braucht dafür keinen drehenden Generator und keinen Dampf als Zwischenstufe.",
+    "Die Solarzellen liefern Gleichstrom. Ein Wechselrichter kann daraus passenden Wechselstrom fürs Netz machen. Das ist ein elektrisches Gerät, keine kleine Turbine. Eine Anlage liefert nachts aber nicht plötzlich Sonnenenergie, nur weil sie an ein Netz angeschlossen ist.",
+    "Solarthermie nutzt Sonnenstrahlung zum Erwärmen, beispielsweise von Wasser. Große Anlagen können Sonnenlicht auch so bündeln, dass ein Dampfprozess möglich wird. Solardach ist daher kein eindeutiger Technikname: Photovoltaik und Solarthermie verfolgen zunächst unterschiedliche Wege.",
+    "Beim Pumpspeicher wird Wasser mit elektrischer Energie bergauf gepumpt. Oben besitzt es mehr Lageenergie. Später fließt es hinunter und treibt Turbine und Generator an. Der Speicher liefert dabei weniger elektrische Energie zurück, als zuvor hineingesteckt wurde.",
+    "Er ist deshalb keine neue Energiequelle. Sein Nutzen liegt darin, verfügbare Energie zeitlich zu verschieben. Auch andere Speicher brauchen vorherige Ladung. Das Wort Speicher bedeutet nicht, dass Energie kostenlos entsteht oder unbegrenzt bereitliegt.",
+    "Der Strommix beschreibt die Anteile verschiedener Beiträge zu einer elektrischen Versorgung. Du musst fragen: Für welches Gebiet und welchen Zeitraum? Ein Jahreswert beschreibt nicht automatisch die Versorgung heute Abend. Angebot, Nachfrage, Speicher und Netz müssen gerade dann zusammenpassen.",
+    "Eine Grafik behauptet: Die Hälfte unseres Stroms kommt von der Sonne. Welche Angaben würdest du prüfen, bevor du die Aussage weitergibst? Denk an Ort, Zeitraum, Quelle und daran, worauf sich die Hälfte bezieht.",
+    "Ohne diese Angaben bleibt die Zahl unklar. Geht es um ein Haus im Sommer, eine Region in einer Stunde oder ein ganzes Jahr? Eine ehrliche Erklärung nennt den Bezugsrahmen. Du brauchst keine auswendig gelernte Prozentzahl, um diese Frage zu stellen.",
+    "Vergleiche nun Windrad und Photovoltaik. Beim Wind gibt es die Bewegung des Rotors und den Generator; bei Solarzellen die direkte Umwandlung von Strahlungsenergie. Beide können einander ergänzen, sind aber allein kein Versprechen für jede Uhrzeit.",
+    "Plane für einen selbst gewählten Ort zwei passende Quellen und einen Speicher. Erkläre die wichtigsten Umwandlungen. Nenne eine Umweltfrage und eine noch fehlende Information. Dein Entwurf darf offen zeigen, wo erst Daten nötig sind.",
+    "Beim nächsten Lichtschalter kannst du eine ganze Landschaft von Energiegeschichten mitdenken. Nicht jede Anlage nutzt Feuer, nicht jedes Solardach liefert Strom, und kein Speicher erschafft neue Energie. Diese Unterschiede helfen dir, über Versorgung wirklich mitzureden."
+  ]
+}

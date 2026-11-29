@@ -1,0 +1,43 @@
+{
+  "pathFile": "02-sonnensystem-tag-und-jahr.json",
+  "title": "Warum ist Sommer nicht überall gleichzeitig?",
+  "thinkingAfter": [8, 17, 25],
+  "coverage": {
+    "screens": ["Unsere Nachbarschaft um die Sonne", "Warum fällt die Erde nicht in die Sonne?", "Warum wandert die Sonne scheinbar über den Himmel?", "Eine geneigte Achse verändert das Sonnenlicht"],
+    "cloze": ["Planet", "Mond", "Schwerkraft", "Ellipse", "Jahr", "Rotation", "Nacht", "Erdachse", "Fläche"],
+    "compare": "Tag und Nacht mit Sommer und Winter vergleichen, die jeweils nötige Bewegung und Ausrichtung erklären und die unzureichende Abstandserklärung widerlegen.",
+    "reflect": "Ein bewegliches Ausstellungsmodell der Jahreszeiten planen und mit einer Beschriftung die falsche Abstandserklärung verhindern."
+  },
+  "turns": [
+    "Warum ist in Hamburg Winter, während in Australien Sommer sein kann? Für die Antwort schauen wir zuerst in unsere Nachbarschaft um die Sonne.",
+    "Merkur, Venus, Erde und Mars sind die vier inneren Gesteinsplaneten. Weiter außen folgen Jupiter und Saturn als Gasriesen.",
+    "Uranus und Neptun sind Eisriesen. Zwischen und jenseits dieser Planeten bewegen sich außerdem viele kleinere Körper.",
+    "Ein Planet leuchtet im sichtbaren Licht hauptsächlich durch reflektiertes Sonnenlicht. Monde begleiten Planeten; Asteroiden sind meist kleinere felsige Körper.",
+    "Kometen enthalten auch Eis und können in Sonnennähe einen Schweif entwickeln. Dieser zeigt nicht einfach immer entgegen ihrer Flugrichtung.",
+    "Sonnenstrahlung und der Sonnenwind, ein Strom geladener Teilchen, beeinflussen den Schweif. Die Körper im Sonnensystem bewegen sich und wirken aufeinander ein.",
+    "In Zeichnungen sind Planeten häufig viel größer dargestellt, als sie im Verhältnis zu ihren Abständen wären. Beschrifte unterschiedliche Maßstäbe deshalb deutlich.",
+    "Warum fällt die Erde nicht einfach gerade in die Sonne? Welche Rolle könnten ihre Bewegung und die Anziehung der Sonne zusammen spielen?",
+    "Schwerkraft, auch Gravitation genannt, ist die gegenseitige Anziehung von Massen. Die Sonne zieht die Erde an, und die Erde zieht auch die Sonne an.",
+    "Gleichzeitig besitzt die Erde eine seitliche Bewegung. Sie fällt ständig zur Sonne hin, ohne einfach gerade auf sie zuzustürzen.",
+    "Ihre Umlaufbahn braucht keine feste Schiene: Die Anziehung verändert die Bewegungsrichtung fortlaufend. Ohne sie bliebe die Erde nicht auf derselben gekrümmten Bahn.",
+    "Planetenbahnen sind Ellipsen, also geschlossene, meist etwas gestreckte Kurven. Die Erdbahn ist fast kreisförmig.",
+    "Ein Jahr entspricht ungefähr einem Umlauf der Erde um die Sonne. Weiter entfernte Planeten brauchen in unserem Sonnensystem länger für einen Umlauf.",
+    "Das liegt an ihrer Bahn und Bewegung, nicht daran, dass dort eine Uhr grundsätzlich langsamer läuft. Zeichne einen Anziehungspfeil und einen Bewegungspfeil ein.",
+    "Für Tag und Nacht betrachten wir eine andere Bewegung: Die Erde dreht sich um ihre eigene Achse. Diese Drehung heißt Rotation und dauert bezogen auf die Sonne ungefähr vierundzwanzig Stunden.",
+    "Die der Sonne zugewandte Seite erhält direktes Sonnenlicht, die andere liegt im Schatten. Ein Ort dreht sich in die beleuchtete Hälfte hinein und wieder heraus.",
+    "Eine Kugel und eine gewöhnliche seitliche Lampe können das zeigen. Markiere einen Ort und überlege: Wann liegt er im Licht und wann im Schatten?",
+    "Die Sonne muss dafür nicht täglich einmal um die Erde laufen. Der Mond verursacht die gewöhnliche Nacht ebenfalls nicht; er verdeckt die Sonne nur bei seltenen Sonnenfinsternissen.",
+    "Ein Umlauf um die Sonne und die Drehung um die Erdachse sind also verschiedene Bewegungen. Das Jahr beschreibt ungefähr den Umlauf, der Tag die Drehung.",
+    "Die Erdachse ist eine gedachte Linie durch Nord- und Südpol. Für die Jahreszeiten ist ihre Neigung besonders wichtig.",
+    "Sie ist um ungefähr dreiundzwanzig Komma fünf Grad gegen die Senkrechte auf der Bahnebene geneigt und zeigt während eines Jahres annähernd in dieselbe Raumrichtung.",
+    "Ist die Nordhalbkugel der Sonne zugeneigt, steht die Sonne dort höher am Himmel und die Tage sind länger. Gleichzeitig erlebt die Südhalbkugel die entgegengesetzte Situation.",
+    "Bei höherem Sonnenstand verteilt sich dieselbe Strahlungsmenge auf eine kleinere Bodenfläche. Längere Tage geben zusätzlich mehr Zeit für Energieaufnahme; beides begünstigt den Sommer.",
+    "Der wechselnde Abstand zwischen Erde und Sonne ist nicht die Hauptursache der Jahreszeiten. Sonst müssten beide Halbkugeln zugleich Sommer haben.",
+    "Was beobachtest du stattdessen an Hamburg und Australien? Nutze die entgegengesetzten Jahreszeiten, um die einfache Abstandserklärung zu überprüfen.",
+    "Boden und besonders Ozeane speichern Energie. Deshalb folgt der Temperaturverlauf dem Sonnenstand verzögert, statt sich überall sofort anzupassen.",
+    "In Äquatornähe sind die Tageslängen ähnlicher. Jahreszeiten können sich dort stärker durch Regen und Trockenheit unterscheiden.",
+    "Vergleiche nun Tag und Nacht mit Sommer und Winter. Welche Bewegung und welche Ausrichtung brauchst du jeweils, und warum reicht der Abstand nicht?",
+    "Entwirf ein Ausstellungsmodell für die Jahreszeiten. Was sollen Besucher bewegen können, und wie bleibt die Richtung der geneigten Achse erkennbar?",
+    "Eine Beschriftung könnte die typische falsche Vorstellung verhindern, Sommer entstehe hauptsächlich durch geringeren Sonnenabstand. Begründe dein Modell mit Sonnenstand und Tageslänge."
+  ]
+}

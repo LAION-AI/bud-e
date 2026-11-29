@@ -1,0 +1,52 @@
+{
+  "pathFile": "01-b1-o-01.json",
+  "title": "Wie viel Wildnis steckt zwischen Schulhofplatten?",
+  "thinkingAfter": [
+    6,
+    13,
+    19
+  ],
+  "coverage": {
+    "screens": [
+      "Ist der Schulhof nur Beton?",
+      "Wie findest du einen Namen heraus?",
+      "Was macht Beobachtungen vergleichbar?",
+      "Wie schaust du genau hin, ohne zu stören?",
+      "Was kannst du jetzt erklären?"
+    ],
+    "cloze": [
+      "Ökosystem",
+      "Lebensraum",
+      "Lebensgemeinschaft",
+      "Bestimmungsschlüssel",
+      "Merkmale",
+      "Dokumentation",
+      "Stichprobe",
+      "Vergleich"
+    ],
+    "compare": "Zwei fiktive Standorte anhand gleicher Fläche und Beobachtungszeit vergleichen, Beobachtungen und ungeklärte Ursachen trennen.",
+    "reflect": "Eine schonende Beobachtungsroute mit zwei Standorten und vergleichbarem Vorgehen planen."
+  },
+  "turns": [
+    "Zwischen Schulhofplatten und an einer Hecke kann mehr Leben sein, als wir beim Vorbeigehen bemerken. Wie schauen wir fair hin?",
+    "Ein Ökosystem besteht aus einem Lebensraum und seiner Lebensgemeinschaft. Selbst auf kleiner Fläche wirken viele Bedingungen zusammen.",
+    "Licht und Feuchtigkeit sind unbelebte, also abiotische Einflüsse. Einflüsse durch andere Lebewesen heißen biotisch.",
+    "Eine Hecke neben einer Mauer kann verschiedenen Arten Nahrung und Schutz bieten. Welche biotischen und abiotischen Einflüsse fallen dir dort ein?",
+    "Um einen unbekannten Fund einzuordnen, hilft ein Bestimmungsschlüssel. Er führt über erkennbare Merkmale schrittweise zu einer möglichen Zuordnung.",
+    "Blattform oder Anzahl der Beine können solche Merkmale sein. Foto oder App helfen manchmal ebenfalls, aber auch dabei bleibt Unsicherheit möglich.",
+    "Notiere eine unsichere Zuordnung lieber als unsicher, statt eine Vermutung als sichere Artbestimmung auszugeben.",
+    "Eine gute Dokumentation verbindet Fund, Zeitpunkt und untersuchte Fläche. So können andere den Vergleich besser nachvollziehen.",
+    "Eine kleine Stichprobe zeigt nur einen Ausschnitt. Wenn du eine Art nicht siehst, beweist das nicht, dass sie dort sicher nicht vorkommt.",
+    "Vergleiche nicht unbesehen eine sonnige Sommerwiese mit einer dunklen Ecke im Winter. Jahreszeit und Bedingungen können sich gleichzeitig unterscheiden.",
+    "Betrachten wir zwei erfundene Standorte mit gleicher Flächengröße und Beobachtungszeit. Standort A ist sonnig und trocken.",
+    "Dort wurden fünf Pflanzenarten erfasst. Standort B ist schattig und feucht; dort wurden drei Pflanzenarten erfasst.",
+    "Diese Unterschiede dürfen wir beschreiben. Aus den Artenzahlen allein folgt aber noch keine sichere Ursache und keine vollständige Bewertung des Lebensraums.",
+    "Welche Erklärung für den Unterschied müsste erst geprüft werden? Denke daran, dass Licht und Feuchtigkeit hier gemeinsam verschieden sind.",
+    "Untersuchungen sollen den Lebensraum möglichst wenig verändern. Beobachte Tiere, statt sie wahllos einzusammeln, und beschädige keine Pflanzen.",
+    "Wie könntest du dieselbe kleine Fläche mehrmals untersuchen, ohne sie dabei zu beschädigen? Notiere Zeit und Fläche für den Vergleich.",
+    "Ein einzelnes schönes Naturfoto ersetzt keinen nachvollziehbaren Vergleich. Eine begründete Verbesserungsidee braucht erkennbare Beobachtungen und passende Bedingungen.",
+    "Für den Lückentext helfen Ökosystem, Lebensraum, Lebensgemeinschaft, Bestimmungsschlüssel, Merkmale, Dokumentation, Stichprobe und Vergleich.",
+    "Plane eine kurze Route über einen erfundenen Schulhof mit zwei unterschiedlichen Standorten. Wie beobachtest du vergleichbar und ohne Tiere oder Pflanzen zu stören?",
+    "Beantworte die Einstiegsfrage mit zwei Fachbegriffen. Welche Frage zu einem möglichen Fund bleibt nach deiner kleinen Stichprobe noch offen?"
+  ]
+}

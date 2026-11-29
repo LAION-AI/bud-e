@@ -25,6 +25,8 @@
  *                 Anything else keeps whatever path it had before.
  */
 
+import { routerThinking, type ThinkingMetadata } from "./personalThinking.ts";
+
 export const REQUESTY_BASE = "https://router.requesty.ai/v1";
 
 /**
@@ -77,6 +79,7 @@ export interface RqCatalogModel {
   completionPrice: number;
   /** Available when Requesty's live catalogue reports an output cap. */
   maxOutputTokens?: number;
+  thinking?: ThinkingMetadata;
   context: number;
 }
 
@@ -149,6 +152,7 @@ async function buildCatalog(): Promise<RqCatalog> {
     models.push({
       id: m.id,
       name: nameOf(m),
+      thinking: routerThinking(m),
       zdr: m.data_retention === false,
       eu: m.geolocation === "eu",
       free: m.input_price != null && m.output_price != null &&

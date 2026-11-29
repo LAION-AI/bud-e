@@ -1,0 +1,54 @@
+{
+  "pathFile": "04-b1-z-04.json",
+  "title": "Wie arbeitet die kleine Stadt in deiner Zelle?",
+  "thinkingAfter": [
+    6,
+    13,
+    20
+  ],
+  "coverage": {
+    "screens": [
+      "Warum braucht eine Zelle getrennte Räume?",
+      "Was unterscheidet die beiden großen Zelltypen?",
+      "Wie gelangt ein Protein nach draußen?",
+      "Warum ist die Zellstadt nur ein Vergleich?",
+      "Was kannst du jetzt erklären?"
+    ],
+    "cloze": [
+      "Kompartimente",
+      "Membranen",
+      "Eukaryoten",
+      "Prokaryoten",
+      "Proteinen",
+      "Vesikel",
+      "Mitochondrien",
+      "Organellen"
+    ],
+    "compare": "Den Weg eines typischen Exportproteins von Ribosom über ER und Golgi zur Zellmembran mit Vesikeln erklären.",
+    "reflect": "Die Behauptungen eines entscheidenden Zellkerns und einer starren Membran anhand der Grenzen des Stadtvergleichs korrigieren."
+  },
+  "turns": [
+    "In einer Zelle laufen viele Reaktionen gleichzeitig ab. Wie können unterschiedliche Vorgänge unter verschiedenen Bedingungen nebeneinander stattfinden?",
+    "Kompartimente sind abgegrenzte Räume mit eigenen Bedingungen. Membranen trennen solche Bereiche und helfen, verschiedene Prozesse räumlich zu organisieren.",
+    "Das ist keine bewusst geplante Fabrik, sondern eine biologische Organisation. Warum könnten getrennte Arbeitsräume für zwei unterschiedliche Reaktionen hilfreich sein?",
+    "Zellen mit einem Zellkern heißen Eukaryoten. Tiere, Pflanzen und Pilze gehören dazu; ihre Zellen besitzen weitere membranumgrenzte Bereiche.",
+    "Der Zellkern grenzt Erbinformation ab. Prokaryoten wie Bakterien besitzen keinen solchen membranumgrenzten Zellkern.",
+    "Beide Zelltypen haben aber eine Zellmembran, DNA als Träger der Erbinformation und Ribosomen zur Herstellung von Proteinen.",
+    "Einfacher gegliedert bedeutet nicht, dass Bakterien nichts können. Sie erfüllen viele Aufgaben mit ihrer jeweiligen Ausstattung.",
+    "Vergleiche die räumliche Gliederung einer Bakterienzelle und einer Pflanzenzelle. Was unterscheidet ihre Organisation?",
+    "Verfolgen wir nun ein typisches Protein, das nach draußen gelangen soll. Ribosomen verknüpfen Aminosäuren zu Proteinen.",
+    "Viele Exportproteine gelangen dabei in das endoplasmatische Retikulum, kurz ER. Das ist ein verzweigtes Membransystem.",
+    "Vesikel sind kleine Membranbläschen. Sie transportieren Proteine vom ER zum Golgi-Apparat.",
+    "Im Golgi-Apparat werden diese Proteine verändert und sortiert. Weitere Vesikel können ihren Inhalt an der Zellmembran nach außen abgeben.",
+    "Nicht jedes Protein nimmt diesen Weg. Andere Proteine bleiben innerhalb der Zelle und können andere Wege einschlagen.",
+    "Zeichne die Proteinreise mit beschrifteten Stationen und Transportpfeilen. Welche Aufgabe übernehmen die Vesikel zwischen den Stationen?",
+    "Mitochondrien und Chloroplasten besitzen gefaltete beziehungsweise gestapelte Membransysteme. Große Oberflächen helfen dort bei bestimmten Energieumwandlungen.",
+    "Im Stadtvergleich könnte man von besonderen Arbeitsbereichen sprechen. Aber Organellen denken und entscheiden nicht wie Menschen.",
+    "Ein Modell macht Beziehungen anschaulich, lässt aber Details weg. Seine Grenzen gehören zu einer guten Erklärung dazu.",
+    "Jemand behauptet: Der Zellkern entscheidet alles und die Membran ist eine starre Mauer. Welche beiden Bilder könnten dich daran irreführen?",
+    "Der Kern grenzt Erbinformation ab; Vorgänge entstehen durch das Zusammenwirken von Zellbestandteilen. Die Membran grenzt ab, ist aber keine starre Mauer.",
+    "Für den Lückentext helfen Kompartimente, Membranen, Eukaryoten, Prokaryoten, Proteine, Vesikel, Mitochondrien und Organellen.",
+    "Erkläre den Exportweg noch einmal vom Ribosom über ER und Golgi bis zur Zellmembran. Wo werden die Proteine transportiert und sortiert?",
+    "Beantworte die Einstiegsfrage mit zwei Fachbegriffen und nenne eine Grenze deines Stadtvergleichs. Welche Frage zur Zelle bleibt offen?"
+  ]
+}

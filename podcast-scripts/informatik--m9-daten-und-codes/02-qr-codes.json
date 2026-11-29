@@ -1,0 +1,54 @@
+{
+  "pathFile": "02-qr-codes.json",
+  "title": "QR-Codes",
+  "thinkingAfter": [
+    8,
+    18
+  ],
+  "coverage": {
+    "screens": [
+      "Quadrate, die sprechen",
+      "Striche gegen Quadrate",
+      "Bauen und misstrauen",
+      "Offen für alle"
+    ],
+    "cloze": [
+      "QR",
+      "quadratisches",
+      "Link",
+      "Markierungen",
+      "oben",
+      "Redundanz",
+      "Fehlerkorrektur",
+      "Nutzdaten",
+      "Handy",
+      "prüfen",
+      "Wege",
+      "stecken"
+    ],
+    "compare": "Strichcode und QR-Code speichern beide Text für Maschinen. Vergleiche beide – und erkläre, warum der eine auf Verpackungen klebt und der andere auf Plakaten, Tickets und Tischen.",
+    "reflect": "Überall Codes: Türen, Tickets, Tische. Wo helfen sie dir wirklich – und wo ersetzen sie nur ein Gespräch, das schöner wäre? Sammle eine Woche lang Beispiele für beides."
+  },
+  "turns": [
+    "Du scannst einen kleinen Code am Tisch und landest auf einer Speisekarte. Was steckt in den schwarzen und weißen Quadraten, und warum sollte ein schneller Scan trotzdem nicht jede Prüfung ersetzen?",
+    "QR bedeutet Quick Response, also schnelle Antwort. Ein QR-Code stellt Daten als zweidimensionales Muster dar. Darin kann etwa Text oder eine Webadresse gespeichert sein.",
+    "Die großen Markierungen in drei Ecken helfen der Kamera beim Erkennen und Ausrichten. Weitere festgelegte Muster unterstützen das Lesen. Nicht jedes sichtbare Kästchen ist daher einfach ein Buchstabe.",
+    "Das Gerät wandelt das erkannte Muster nach gemeinsamen Regeln zurück in Daten. Ein Link führt erst anschließend zu einem Internetziel. Der gedruckte Code selbst muss keine aktive Internetverbindung haben.",
+    "Darum kann ein QR-Code auch einen kurzen Text direkt enthalten. Die Anzeige dieses Textes benötigt keinen Webseitenabruf. Bei einer gespeicherten Webadresse wird dagegen meist ein Browser geöffnet.",
+    "Fehlerkorrektur speichert zusätzliche Information. Damit kann ein Leser unter passenden Bedingungen Teile rekonstruieren, wenn etwas beschädigt oder verdeckt ist. Die zusätzliche Information nennt man auch Redundanz.",
+    "Wie viel Schaden ausgleichbar ist, hängt unter anderem von Fehlerkorrekturstufe und Art der Beschädigung ab. Ein pauschales ein Drittel der Fläche darf fehlen wäre als Garantie falsch.",
+    "Du siehst zwei Codes, einer mit mehr Fehlerkorrektur. Warum könnte bei gleicher Größe weniger Platz für den eigentlichen Inhalt bleiben? Überlege, wofür die zusätzlichen Kästchen gebraucht werden.",
+    "Mehr Schutzinformation benötigt Platz. Inhalt, Mustergröße und Fehlerkorrektur hängen deshalb zusammen. Ein riesiger Text lässt sich nicht beliebig in ein winziges Quadrat pressen und dabei problemlos lesen.",
+    "Ein typischer Kassen-Strichcode speichert dagegen eine kurze Produktkennung in einem eindimensionalen Muster. Das Kassensystem schlägt dazu Produktinformationen nach. Name und Preis müssen nicht vollständig im Strichmuster stehen.",
+    "QR-Codes können wesentlich mehr verschiedene Datenarten darstellen. Das macht sie für Plakate und Verknüpfungen praktisch. Welche Technik besser passt, hängt von Aufgabe, Lesegerät und gewünschter Datenmenge ab.",
+    "Beschädigte Strichcodes sind nicht grundsätzlich immer sofort unlesbar, und QR-Codes nicht grundsätzlich immer robust. Auch Druckqualität, Licht und Größe beeinflussen beide. Vermeide zu einfache Werbevergleiche.",
+    "Für einen eigenen Übungscode verwendest du eine harmlose erfundene Nachricht oder einen erlaubten öffentlichen Link. Gib kein echtes WLAN-Passwort oder andere private Zugangsdaten in einen unbekannten Onlinedienst ein.",
+    "Teste den Code mit der Kamera und kontrolliere, was wirklich angezeigt wird. Ein schönes Quadrat allein beweist nicht, dass das richtige Ziel gespeichert wurde. Ein einfacher Lesetest gehört zum Erstellen.",
+    "Vor dem Öffnen eines fremden Links prüfst du die angezeigte Adresse. Aufkleber können überklebt worden sein. Ein QR-Code beweist weder die Ehrlichkeit des Ziels noch die Sicherheit einer Zahlung.",
+    "Bei unerwarteten Anmelde- oder Zahlungsaufforderungen bleibst du vorsichtig. Öffne einen bekannten Dienst lieber über seinen überprüften Zugang, statt ungeprüft deine Daten in die verlinkte Seite einzutragen.",
+    "Für die Vergleichsaufgabe beschreibst du Informationsmenge, Anordnung und typische Aufgabe beider Codearten. Erkläre, warum eine kurze Produktnummer an der Kasse reicht, ein Plakat aber direkt eine Webadresse vermitteln kann.",
+    "Wo erleichtert dir ein Code wirklich etwas, und wo wäre ein sichtbarer Text oder ein Gespräch angenehmer? Sammle Beispiele und denke auch an Menschen ohne passendes Handy oder ohne Kameranutzung.",
+    "QR-Codes beruhen auf einem dokumentierten standardisierten Format. Das ermöglicht viele miteinander kompatible Leser. Ein gemeinsamer Standard ist etwas anderes als eine Pflicht, dafür ein bestimmtes Konto anzulegen.",
+    "Beim nächsten Scan siehst du nicht mehr nur ein geheimnisvolles Muster. Du erkennst gespeicherte Information, Orientierungshilfen und Fehlerkorrektur und kannst trotzdem bewusst entscheiden, ob du dem angebotenen Weg folgen möchtest."
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "key": "03-reaktionen",
+  "title": {
+    "de": "Wenn neue Stoffe entstehen",
+    "en": "When new substances form"
+  },
+  "description": {
+    "de": "Entdecke Stoffumwandlung, Energie und die Bedeutung von Systemgrenzen.",
+    "en": "Explore chemical change, energy and system boundaries."
+  },
+  "icon": "✨",
+  "accent": "amber",
+  "level": "sek1"
+}

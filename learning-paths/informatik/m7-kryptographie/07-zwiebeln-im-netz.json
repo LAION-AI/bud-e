@@ -58,6 +58,13 @@
   "icon": "🧅",
   "key": "zwiebeln-im-netz",
   "minutes": 16,
+  "podcast": {
+    "src": "/learning-audio/lernweg-6318c3e8-zwiebeln-im-netz-de-q1eda3cf440.mp3",
+    "language": "de",
+    "filename": "zwiebeln-im-netz.mp3",
+    "transcript": "/learning-audio/lernweg-6318c3e8-zwiebeln-im-netz-de-q1eda3cf440.txt",
+    "durationSeconds": 239.208
+  },
   "screens": [
     {
       "blocks": [

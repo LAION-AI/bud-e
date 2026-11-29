@@ -1,0 +1,279 @@
+{
+  "key": "b2-e02-wie-bezahlt-eine-zelle-ihre-arbeit",
+  "title": {
+    "de": "Wie bezahlt eine Zelle ihre Arbeit?",
+    "en": "How does a cell pay for its work?"
+  },
+  "summary": {
+    "de": "Ob Muskelbewegung oder Aufbau neuer Zellstoffe: Zellen brauchen ständig nutzbare Energie. Wie hilft ein kleines Molekül namens ATP dabei?",
+    "en": "Muscle movement and making cell materials both need usable energy. How does a small molecule called ATP help?"
+  },
+  "icon": "🌿",
+  "accent": "emerald",
+  "minutes": 25,
+  "screens": [
+    {
+      "key": "entdecken-1",
+      "title": {
+        "de": "Warum reichen Bausteine allein nicht?",
+        "en": "Why are building blocks alone insufficient?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Ob Muskelbewegung oder Aufbau neuer Zellstoffe: Zellen brauchen ständig nutzbare Energie. Wie hilft ein kleines Molekül namens ATP dabei? Anabolismus baut körpereigene Stoffe auf; Katabolismus baut Stoffe ab. Beide sind über Energieübertragung und gemeinsame Zwischenprodukte verbunden. Der Stoffwechsel ist deshalb ein Netz, keine einzelne Fließbandstraße. Eine Zelle tauscht dabei Stoffe und Energie mit ihrer Umgebung aus.",
+            "en": "Muscle movement and making cell materials both need usable energy. How does a small molecule called ATP help? Anabolism builds substances; catabolism breaks them down. Energy transfer and intermediates connect them in a metabolic network. Cells exchange both matter and energy with surroundings."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Warum gehören Aufbau und Abbau von Stoffen zu einem verbundenen Netz? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "Why do building and breaking down substances form a connected network? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-2",
+      "title": {
+        "de": "Was leistet ATP?",
+        "en": "What does ATP do?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Das ATP/ADP-System koppelt Energie liefernde und Energie benötigende Vorgänge. ATP ist kein unbegrenzt gefüllter Langzeitspeicher. Seine Umsetzung kann andere Reaktionen antreiben, wenn die Vorgänge passend gekoppelt sind. Energie entsteht nicht durch bloßes Zerschneiden einer einzelnen Bindung.",
+            "en": "The ATP/ADP system couples energy-releasing and energy-requiring processes. ATP is not an unlimited long-term store. Coupled reactions matter; simply breaking one bond does not create energy."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Was kann der Vergleich „ATP als Zellwährung“ erklären – und wo endet er? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "What does “ATP as cellular currency” explain, and where does the analogy stop? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-3",
+      "title": {
+        "de": "Warum braucht eine Zelle Membranen?",
+        "en": "Why does a cell need membranes?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Kompartimente erlauben unterschiedliche Bedingungen. Passiver Transport folgt einem elektrochemischen Gefälle; aktiver Transport nutzt eine Energiequelle gegen dieses Gefälle. Uniport betrifft eine Stoffart, Symport gekoppelten Transport in gleiche Richtung, Antiport in entgegengesetzte Richtungen. Die Begriffe beschreiben gekoppelte Transportwege.",
+            "en": "Compartments maintain different conditions. Passive transport follows an electrochemical gradient; active transport requires energy against it. Uniport transports one type, symport coupled types together, antiport in opposite directions."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Ordne zu: eine Stoffart, gemeinsam in gleiche Richtung, gemeinsam in Gegenrichtung – Uniport, Symport, Antiport. Ein Satz oder eine kleine Skizze reicht.",
+            "en": "Match one substance, together in one direction, together in opposite directions to uniport, symport and antiport. One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-4",
+      "title": {
+        "de": "Wie treibt ein Gefälle ATP-Bildung an?",
+        "en": "How does a gradient support ATP formation?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Chemiosmose verbindet einen Protonengradienten mit ATP-Synthese. Die ATP-Synthase nutzt den Rückfluss von Protonen durch die Membran. Redoxreaktionen können den nötigen Gradienten aufbauen helfen. Energieentwertung bedeutet, dass Energie nach Umwandlungen weniger nutzbar wird, nicht dass sie verschwindet.",
+            "en": "Chemiosmosis couples a proton gradient to ATP synthesis. ATP synthase uses proton flow through a membrane. Redox reactions help establish gradients. Energy degradation reduces usefulness without destroying energy."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Warum hilft eine trennende Membran dabei, ein Protonengefälle für ATP-Bildung zu nutzen? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "Why does a separating membrane help use a proton gradient to make ATP? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "zusammenhaenge",
+      "title": {
+        "de": "Was kannst du jetzt erklären?",
+        "en": "What can you explain now?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Zurück zur Einstiegsfrage: „Wie bezahlt eine Zelle ihre Arbeit?“ Die Merktabelle verbindet die vier Erklärungen. Wähle zwei davon und zeige, wie sie dir beim Beantworten helfen.",
+            "en": "Return to the opening question: “How does a cell pay for its work?” The memory table connects four explanations. Choose two and show how they help you answer it."
+          }
+        },
+        {
+          "kind": "table",
+          "caption": {
+            "de": "Vier Zusammenhänge zum Merken",
+            "en": "Four connections to remember"
+          },
+          "head": [
+            {
+              "de": "Deine Frage",
+              "en": "Your question"
+            },
+            {
+              "de": "Die wichtige Idee",
+              "en": "The important idea"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "de": "Warum reichen Bausteine allein nicht?",
+                "en": "Why are building blocks alone insufficient?"
+              },
+              {
+                "de": "Anabolismus baut körpereigene Stoffe auf; Katabolismus baut Stoffe ab.",
+                "en": "Anabolism builds substances; catabolism breaks them down."
+              }
+            ],
+            [
+              {
+                "de": "Was leistet ATP?",
+                "en": "What does ATP do?"
+              },
+              {
+                "de": "Das ATP/ADP-System koppelt Energie liefernde und Energie benötigende Vorgänge.",
+                "en": "The ATP/ADP system couples energy-releasing and energy-requiring processes."
+              }
+            ],
+            [
+              {
+                "de": "Warum braucht eine Zelle Membranen?",
+                "en": "Why does a cell need membranes?"
+              },
+              {
+                "de": "Kompartimente erlauben unterschiedliche Bedingungen.",
+                "en": "Compartments maintain different conditions."
+              }
+            ],
+            [
+              {
+                "de": "Wie treibt ein Gefälle ATP-Bildung an?",
+                "en": "How does a gradient support ATP formation?"
+              },
+              {
+                "de": "Chemiosmose verbindet einen Protonengradienten mit ATP-Synthese.",
+                "en": "Chemiosmosis couples a proton gradient to ATP synthesis."
+              }
+            ]
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "🧩",
+          "title": {
+            "de": "Dein nächster Schritt",
+            "en": "Your next step"
+          },
+          "text": {
+            "de": "Beantworte die Einstiegsfrage mit zwei passenden Fachbegriffen. Ergänze ein eigenes Beispiel oder eine Frage, die noch offen ist. Danach kommen die drei Abschlussaufgaben.",
+            "en": "Answer the opening question using two relevant terms. Add your own example or an unresolved question. The three final activities follow next."
+          }
+        },
+        {
+          "kind": "sources",
+          "items": [
+            {
+              "label": {
+                "de": "Hamburg: Biologie, Studienstufe",
+                "en": "Hamburg: biology, upper secondary"
+              },
+              "url": "https://dokumente.hamburg.de/resource/blob/123038/52efc40f9172394cea670444018b89a3/biologie-gyo-2022-data.pdf#page=20"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "kind": "cloze",
+      "title": {
+        "de": "1. Lückentext",
+        "en": "1. Fill in the blanks"
+      },
+      "intro": {
+        "de": "Ergänze die acht Lücken mit passenden Begriffen aus den Erklärungen. Du darfst zurückblättern.",
+        "en": "Complete the eight gaps using terms from the explanations. You may look back."
+      },
+      "text": {
+        "de": "Zur Erinnerung: ___ baut körpereigene Stoffe auf; ___ baut Stoffe ab. Das ___/___-System koppelt Energie liefernde und Energie benötigende Vorgänge. ___ erlauben unterschiedliche Bedingungen. Uniport betrifft eine Stoffart, Symport gekoppelten Transport in gleiche Richtung, ___ in entgegengesetzte Richtungen. ___ verbindet einen ___ mit ATP-Synthese.",
+        "en": "Remember: ___ builds substances; ___ breaks them down. The ___/___ system couples energy-releasing and energy-requiring processes. ___ maintain different conditions. Uniport transports one type, symport coupled types together, ___ in opposite directions. ___ couples a ___ to ATP synthesis."
+      }
+    },
+    {
+      "kind": "compare",
+      "title": {
+        "de": "2. Erklären und vergleichen",
+        "en": "2. Explain and compare"
+      },
+      "intro": {
+        "de": "Erkläre den Zusammenhang in drei bis fünf Sätzen. Nutze passende Begriffe und begründe deine Antwort.",
+        "en": "Explain the connection in three to five sentences. Use relevant terms and justify your answer."
+      },
+      "text": {
+        "de": "Erkläre, warum ATP kein unbegrenzt gefüllter Langzeitspeicher ist.",
+        "en": "Explain why ATP is useful for coupling but is not an unlimited energy store."
+      }
+    },
+    {
+      "kind": "reflect",
+      "title": {
+        "de": "3. Deine Idee für den Alltag",
+        "en": "3. Your idea for everyday life"
+      },
+      "intro": {
+        "de": "Entwickle eine eigene Idee und begründe sie. Mehrere Antworten sind möglich; entscheidend ist deine nachvollziehbare Erklärung.",
+        "en": "Develop and justify your own idea. Several answers are possible; what matters is your reasoning."
+      },
+      "text": {
+        "de": "Prüfe ein anschauliches „Zellwährung“-Modell auf Nutzen und Grenzen.",
+        "en": "Evaluate the strengths and limits of comparing ATP with a currency."
+      }
+    }
+  ]
+}

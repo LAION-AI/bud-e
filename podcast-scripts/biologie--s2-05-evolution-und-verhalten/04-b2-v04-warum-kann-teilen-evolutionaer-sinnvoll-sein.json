@@ -1,0 +1,27 @@
+{
+ "pathFile":"04-b2-v-04.json", "title":"Warum kann Teilen evolutionär sinnvoll sein?",
+ "coverage":{"screens":["Muss jedes Verhalten sofort belohnt werden?","Wie werden Kosten und Nutzen verglichen?","Ist Auslöser dasselbe wie Entstehungsgrund?","Darf daraus eine Moralregel werden?","Was kannst du jetzt erklären?"],"cloze":["Verhalten","Fitness","Kosten-Nutzen-Analyse","Annahmen","Auslöser","Hormone","Tierverhalten","Hypothesen"],"compare":"Fiktive Überlebenszahlen 14 von 20 und 10 von 20 mit Aufwand und Grenzen der Ursachendeutung vergleichen.","reflect":"Eine Untersuchung entwerfen, die eine alternative Erklärung unterscheidet."},
+ "thinkingAfter":[6,13,19],
+ "turns":[
+  "Ein Tier teilt Nahrung oder warnt andere vor Gefahr. Wie können wir untersuchen, warum solches Verhalten bestehen kann?",
+  "Verhalten kann Zeit und Energie kosten und trotzdem den Fortpflanzungserfolg beeinflussen. Ein unmittelbarer Aufwand ist nicht automatisch ein evolutionärer Widerspruch.",
+  "Reproduktive Fitness betrachtet Fortpflanzungserfolg unter bestimmten Bedingungen. Dafür vergleichen Forschende mögliche Folgen und passende Beobachtungen.",
+  "Müssen Tiere dafür bewusst rechnen? Nein. Eine Kosten-Nutzen-Analyse ist ein Werkzeug der Forschenden, keine behauptete Rechnung im Tierkopf.",
+  "Sie fragt nach möglichen Wirkungen auf Überleben und Fortpflanzung. Zahlen und Kategorien brauchen nachvollziehbare Daten und Annahmen.",
+  "Ein passendes Ergebnis beweist noch nicht, dass nur eine einzige Erklärung möglich ist. Welche alternative Ursache könnte ebenfalls passen?",
+  "Stellen wir uns erfundene Beobachtungen vor: In einer helfenden Gruppe überleben vierzehn von zwanzig Jungtieren.",
+  "In einer anderen Gruppe überleben zehn von zwanzig. Der Unterschied könnte auf einen Nutzen hindeuten, doch er erklärt sich nicht selbst.",
+  "Welche Zeit und Energie kostet die Hilfe? Und unterscheiden sich die Gruppen noch in Nahrung, Umgebung oder anderen Bedingungen?",
+  "Ohne solche Informationen zeigen die Zahlen weder sicher die Ursache noch die evolutionäre Entstehung des Verhaltens.",
+  "Eine Untersuchung könnte alternative Erklärungen vergleichen und passende Beobachtungen sammeln, ohne Tieren einen bewussten Zukunftsplan zu unterstellen.",
+  "Eine weitere Unterscheidung betrifft die Erklärungsebene. Ein aktueller Auslöser beschreibt, warum ein Verhalten gerade jetzt auftritt.",
+  "Eine evolutionäre Erklärung fragt dagegen nach seiner Geschichte und möglichen Folgen für Fitness. Beide Fragen können sich ergänzen.",
+  "Hormone, Erfahrung und Umwelt können auf verschiedenen Ebenen beitragen. Welche Beobachtung würde eher einen unmittelbaren Auslöser untersuchen?",
+  "Und darf eine Beschreibung von Tierverhalten menschlichen Gesellschaften vorschreiben, was moralisch richtig ist? Nein, daraus folgt keine solche Regel.",
+  "Auch eine plausible Anpassungserklärung beweist nicht, dass ein Verhalten unveränderlich oder richtig ist. Alternativen bleiben prüfbar.",
+  "Beantworte die Ausgangsfrage mit zwei Fachbegriffen und ergänze eine offene Frage oder ein fiktives Beispiel.",
+  "Im Lückentext helfen Verhalten, Fitness, Kosten-Nutzen-Analyse, Annahmen und Auslöser sowie Hormone, Tierverhalten und Hypothesen.",
+  "Vergleiche die vierzehn und zehn überlebenden Jungtiere jeweils mit der Gesamtzahl zwanzig. Welche Aufwandsdaten und Kontrollen fehlen?",
+  "Entwickle zum Schluss eine Untersuchungsidee gegen eine alternative Erklärung. Welche Beobachtung könnte zwischen den Hypothesen unterscheiden?"
+ ]
+}

@@ -1,0 +1,279 @@
+{
+  "key": "c2-x07-ist-wasserstoff-eine-energiequelle-oder-ein-energiespeicher",
+  "title": {
+    "de": "Ist Wasserstoff eine Energiequelle oder ein Energiespeicher?",
+    "en": "Is hydrogen an energy source or an energy carrier?"
+  },
+  "summary": {
+    "de": "Wasserstoff klingt nach sauberer Mobilität. Warum musst du zuerst fragen, woher seine Energie kommt und wofür er eingesetzt wird?",
+    "en": "Hydrogen sounds like clean mobility. Why must you first ask where its energy comes from and what it is used for?"
+  },
+  "icon": "🔋",
+  "accent": "teal",
+  "minutes": 25,
+  "screens": [
+    {
+      "key": "entdecken-1",
+      "title": {
+        "de": "Woher muss Wasserstoff zunächst kommen?",
+        "en": "Where must hydrogen come from first?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Wasserstoff klingt nach sauberer Mobilität. Warum musst du zuerst fragen, woher seine Energie kommt und wofür er eingesetzt wird? Wasserstoff muss für viele Anwendungen zunächst hergestellt werden. Als Energieträger speichert er Energie aus anderen Quellen. Die Gewinnung benötigt Stoffe und Energie. Darum reicht die Aussage Wasserstoff ist sauber nicht als vollständige Bilanz. Herkunft und Verfahren sind entscheidend.",
+            "en": "Hydrogen sounds like clean mobility. Why must you first ask where its energy comes from and what it is used for? Hydrogen usually needs production before use. As an energy carrier it stores energy from other sources. Production pathways and inputs matter beyond a clean-hydrogen slogan."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Warum ist Wasserstoff hier ein Energieträger statt eine ursprüngliche Energiequelle? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "Why is hydrogen an energy carrier here rather than a primary energy source? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-2",
+      "title": {
+        "de": "Was bedeutet grüner Wasserstoff?",
+        "en": "What does green hydrogen mean?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Grüner Wasserstoff bezeichnet üblicherweise Elektrolyse mit erneuerbarer Energie. Die Bezeichnung allein beantwortet nicht jede Frage zu Herstellung, Speicherung und Transport. Umwandlungsverluste bleiben möglich. Ein Systemvergleich braucht denselben betrachteten Nutzen und dieselben Grenzen.",
+            "en": "Green hydrogen usually refers to electrolysis using renewable electricity. Production, storage and transport still matter, including losses. Compare equal services with equal boundaries."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Warum bleiben auch bei grünem Wasserstoff Umwandlungsverluste wichtig? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "Why do conversion losses still matter for green hydrogen? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-3",
+      "title": {
+        "de": "Wie arbeitet eine Brennstoffzelle?",
+        "en": "How does a fuel cell work?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Eine Brennstoffzelle verbindet getrennte elektrochemische Teilreaktionen mit äußerem Elektronenfluss. Bei geeigneter Wasserstoff-Sauerstoff-Nutzung entsteht Wasser. Eine Protonenaustauschmembran kann Stoffwege trennen und Protonentransport ermöglichen. Das unterscheidet sich von direkter Verbrennung; Details hängen vom Zelltyp ab.",
+            "en": "A fuel cell couples separated reactions and external electron flow. Hydrogen and oxygen can produce water. A proton-exchange membrane supports particular transport, unlike direct combustion."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Was trennt eine Brennstoffzelle räumlich, um elektrischen Strom zu ermöglichen? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "What does a fuel cell separate spatially to enable electric current? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-4",
+      "title": {
+        "de": "Wann ist welcher Speicher sinnvoll?",
+        "en": "When is each storage option useful?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Akku und Wasserstoffkette haben unterschiedliche Anforderungen und Verluste. Reichweite allein ist kein vollständiges Kriterium. Nutzungsprofil, Infrastruktur und Energieherkunft gehören dazu. Eine begründete Empfehlung nennt Bedingungen, statt eine Technik grundsätzlich für alle Anwendungen zum Sieger zu erklären.",
+            "en": "Batteries and hydrogen chains differ in requirements and losses. Compare use, infrastructure and energy origin, not range alone. Recommendations should state conditions rather than declare one universal winner."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Welche zwei Einsatzbedingungen könnten beim Vergleich mit Akkus entscheidend sein? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "Which two use conditions might matter when comparing with batteries? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "zusammenhaenge",
+      "title": {
+        "de": "Was kannst du jetzt erklären?",
+        "en": "What can you explain now?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Zurück zur Einstiegsfrage: „Ist Wasserstoff eine Energiequelle oder ein Energiespeicher?“ Die Merktabelle verbindet die vier Erklärungen. Wähle zwei davon und zeige, wie sie dir beim Beantworten helfen.",
+            "en": "Return to the opening question: “Is hydrogen an energy source or an energy carrier?” The memory table connects four explanations. Choose two and show how they help you answer it."
+          }
+        },
+        {
+          "kind": "table",
+          "caption": {
+            "de": "Vier Zusammenhänge zum Merken",
+            "en": "Four connections to remember"
+          },
+          "head": [
+            {
+              "de": "Deine Frage",
+              "en": "Your question"
+            },
+            {
+              "de": "Die wichtige Idee",
+              "en": "The important idea"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "de": "Woher muss Wasserstoff zunächst kommen?",
+                "en": "Where must hydrogen come from first?"
+              },
+              {
+                "de": "Wasserstoff muss für viele Anwendungen zunächst hergestellt werden.",
+                "en": "Hydrogen usually needs production before use."
+              }
+            ],
+            [
+              {
+                "de": "Was bedeutet grüner Wasserstoff?",
+                "en": "What does green hydrogen mean?"
+              },
+              {
+                "de": "Grüner Wasserstoff bezeichnet üblicherweise Elektrolyse mit erneuerbarer Energie.",
+                "en": "Green hydrogen usually refers to electrolysis using renewable electricity."
+              }
+            ],
+            [
+              {
+                "de": "Wie arbeitet eine Brennstoffzelle?",
+                "en": "How does a fuel cell work?"
+              },
+              {
+                "de": "Eine Brennstoffzelle verbindet getrennte elektrochemische Teilreaktionen mit äußerem Elektronenfluss.",
+                "en": "A fuel cell couples separated reactions and external electron flow."
+              }
+            ],
+            [
+              {
+                "de": "Wann ist welcher Speicher sinnvoll?",
+                "en": "When is each storage option useful?"
+              },
+              {
+                "de": "Akku und Wasserstoffkette haben unterschiedliche Anforderungen und Verluste.",
+                "en": "Batteries and hydrogen chains differ in requirements and losses."
+              }
+            ]
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "🧩",
+          "title": {
+            "de": "Dein nächster Schritt",
+            "en": "Your next step"
+          },
+          "text": {
+            "de": "Beantworte die Einstiegsfrage mit zwei passenden Fachbegriffen. Ergänze ein eigenes Beispiel oder eine Frage, die noch offen ist. Danach kommen die drei Abschlussaufgaben.",
+            "en": "Answer the opening question using two relevant terms. Add your own example or an unresolved question. The three final activities follow next."
+          }
+        },
+        {
+          "kind": "sources",
+          "items": [
+            {
+              "label": {
+                "de": "Hamburg: Chemie, Studienstufe",
+                "en": "Hamburg: chemistry, upper secondary"
+              },
+              "url": "https://dokumente.hamburg.de/resource/blob/123042/e19828c45238e198fc9cfc2a73777685/chemie-gyo-2022-data.pdf#page=22"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "kind": "cloze",
+      "title": {
+        "de": "1. Lückentext",
+        "en": "1. Fill in the blanks"
+      },
+      "intro": {
+        "de": "Ergänze die acht Lücken mit passenden Begriffen aus den Erklärungen. Du darfst zurückblättern.",
+        "en": "Complete the eight gaps using terms from the explanations. You may look back."
+      },
+      "text": {
+        "de": "Zur Erinnerung: ___ muss für viele Anwendungen zunächst hergestellt werden. Als ___ speichert er Energie aus anderen Quellen. Grüner Wasserstoff bezeichnet üblicherweise ___ mit erneuerbarer Energie. ___ bleiben möglich. Eine ___ verbindet getrennte elektrochemische Teilreaktionen mit äußerem Elektronenfluss. Eine ___ kann Stoffwege trennen und Protonentransport ermöglichen. ___ und Wasserstoffkette haben unterschiedliche Anforderungen und Verluste. Nutzungsprofil, ___ und Energieherkunft gehören dazu.",
+        "en": "Remember: ___ usually needs production before use. As an ___ it stores energy from other sources. Green hydrogen usually refers to ___ using renewable electricity. Production, storage and transport still matter, including ___. A ___ couples separated reactions and external electron flow. A ___ supports particular transport, unlike direct combustion. ___ and hydrogen chains differ in requirements and losses. Compare use, ___ and energy origin, not range alone."
+      }
+    },
+    {
+      "kind": "compare",
+      "title": {
+        "de": "2. Erklären und vergleichen",
+        "en": "2. Explain and compare"
+      },
+      "intro": {
+        "de": "Erkläre den Zusammenhang in drei bis fünf Sätzen. Nutze passende Begriffe und begründe deine Antwort.",
+        "en": "Explain the connection in three to five sentences. Use relevant terms and justify your answer."
+      },
+      "text": {
+        "de": "Erkläre, warum „am Fahrzeug nur Wasser“ keine vollständige Klimabilanz ist.",
+        "en": "Explain why water at the vehicle outlet does not establish a complete climate balance."
+      }
+    },
+    {
+      "kind": "reflect",
+      "title": {
+        "de": "3. Deine Idee für den Alltag",
+        "en": "3. Your idea for everyday life"
+      },
+      "intro": {
+        "de": "Entwickle eine eigene Idee und begründe sie. Mehrere Antworten sind möglich; entscheidend ist deine nachvollziehbare Erklärung.",
+        "en": "Develop and justify your own idea. Several answers are possible; what matters is your reasoning."
+      },
+      "text": {
+        "de": "Vergleiche zwei fiktive Speicheraufgaben: täglich kurze Speicherung elektrischer Energie und längerfristige Speicherung großer Mengen. Welche Kriterien würden für Akku oder Wasserstoff sprechen? Entwirf eine bedingte Empfehlung und nenne fehlende Daten.",
+        "en": "Compare two fictional tasks: short daily storage of electrical energy and longer-term storage of large amounts. Which criteria favour batteries or hydrogen? Write a conditional recommendation and identify missing evidence."
+      }
+    }
+  ]
+}

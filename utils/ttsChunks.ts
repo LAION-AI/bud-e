@@ -17,15 +17,14 @@
  * Below this the clip sounds clipped, because the model has no context to put
  * an intonation on, and the round trip is mostly overhead anyway.
  */
-export const MIN_TTS_WORDS = 5;
+export const MIN_TTS_WORDS = 10;
 
 /**
  * Minimum for every chunk after the first.
  *
  * Measured against Gemini 3.1 Flash TTS: a request costs about 1.3 s of fixed
- * overhead on top of roughly 0.12 s per word. Five words therefore return only
- * 1.24 seconds of speech per second spent, while twelve return 1.69 and
- * twenty-eight return 1.88. The first chunk stays small so the voice starts
+ * overhead on top of roughly 0.12 s per word. Short fragments pay that overhead
+ * repeatedly. The first chunk stays small so the voice starts
  * quickly; the ones after it are allowed to grow, which is what lets synthesis
  * outrun playback and keeps the seams inaudible.
  */
@@ -80,26 +79,18 @@ export function sentenceEnds(text: string): number[] {
  * it would lose the end of the answer.
  */
 export function splitIntoSmartChunks(text: string): string[] {
-  const t = text.trim();
-  if (!t) return [];
-
   const chunks: string[] = [];
-  let start = 0;
-
-  for (const end of sentenceEnds(t)) {
-    if (end <= start) continue;
-    const candidate = t.slice(start, end);
-    // The first chunk may be short so speaking starts early; later ones are
-    // held to a larger size, where a request pays for itself far better.
+  let tail = text.trim();
+  while (tail) {
     const min = chunks.length === 0 ? MIN_TTS_WORDS : MIN_TTS_WORDS_FOLLOWUP;
-    if (countWords(candidate) < min) continue; // too short: keep going
-    chunks.push(candidate.trim());
-    start = end;
+    const block = takeSpeechChunk(tail, min);
+    if (!block) break;
+    chunks.push(block.speak);
+    tail = block.rest.trimStart();
   }
-
-  const tail = t.slice(start).trim();
   if (tail) {
-    if (chunks.length && countWords(tail) < MIN_TTS_WORDS) {
+    if (chunks.length && countWords(tail) < MIN_TTS_WORDS &&
+      chunks[chunks.length - 1].length + tail.length + 1 <= 700) {
       chunks[chunks.length - 1] = `${chunks[chunks.length - 1]} ${tail}`;
     } else {
       chunks.push(tail);
@@ -121,10 +112,18 @@ export function takeSpeechChunk(
   minWords: number = MIN_TTS_WORDS,
 ): { speak: string; rest: string } | null {
   for (const end of sentenceEnds(buffer)) {
+    if (end > 700) break;
     const candidate = buffer.slice(0, end);
     if (countWords(candidate) >= minWords) {
       return { speak: candidate.trim(), rest: buffer.slice(end) };
     }
+  }
+  // Long unpunctuated text still needs to start playing.
+  if (buffer.trim().length > 700) {
+    const cut = Math.max(buffer.lastIndexOf(" ", 700), buffer.lastIndexOf("\n", 700));
+    const end = cut > 350 ? cut : 700;
+    const safe = /[\uD800-\uDBFF]/.test(buffer.charAt(end - 1)) ? end - 1 : end;
+    return { speak: buffer.slice(0, safe).trim(), rest: buffer.slice(safe) };
   }
   return null;
 }

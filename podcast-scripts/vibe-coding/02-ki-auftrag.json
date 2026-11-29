@@ -1,0 +1,37 @@
+{
+  "pathFile": "02-so-versteht-die-ki-deine-spielidee.json",
+  "title": "So versteht die KI deine Spielidee",
+  "thinkingAfter": [8, 18],
+  "coverage": {
+    "screens": ["Spielerlebnis vor Programmcode und Prompt als Auftrag", "Beobachtbare Steuerung, Punktregeln, Ende und Zielgruppe", "Kommentare mit Raute, Interpreter und hilfreiche Erklärungen", "Vollständige HTML-Datei mit Python-Laufzeit ausdrücklich anfordern", "Spracheingabe, Transkript prüfen und Vorlesen unterscheiden", "Version sichern, genau eine Verbesserung und ehrlicher KI-Einsatz"],
+    "cloze": ["Prompt", "Erlebnis", "Steuerung", "Kommentare", "#", "Interpreter", "Spracheingabe", "Version"],
+    "compare": "Vager Wunsch gegen überprüfbare Angaben zu Erlebnis, Regeln, Dateiformat und Kommentaren",
+    "reflect": "Kleines Spiel für eigene Zielgruppe entwerfen, eine Regel testen und genau eine Änderung begründen"
+  },
+  "turns": [
+    "Du sagst einer Freundin: Bau mir ein cooles Spiel. Denkt sie an dasselbe wie du? Vielleicht wünscht sie sich ein ruhiges Rätsel, während du ein schnelles Ausweichspiel meinst.",
+    "Einer KI geht es ähnlich. Sie kann deine Vorstellung nicht erraten. Ein Prompt ist dein Auftrag an die KI. Je genauer du Erlebnis und Regeln beschreibst, desto besser lässt sich das Ergebnis überprüfen.",
+    "Beginne mit dem Erlebnis: Die Spielenden sollen sich geschickt fühlen, entspannt entdecken oder gemeinsam lachen. Danach beschreibst du eine konkrete Handlung. Ein Raumschiff weicht langsamen Felsen aus, statt einfach nur cool zu sein.",
+    "Für den ersten Entwurf reicht eine zentrale Handlung. Frage dich, für wen das Spiel gedacht ist. Große Knöpfe, langsamer Beginn und gut lesbare Schrift können für neue Spielende wichtiger sein als viele Effekte.",
+    "Jetzt kommen überprüfbare Regeln. Wie steuert man? Zum Beispiel mit Pfeiltasten nach links und rechts. Wann gibt es Punkte? Vielleicht genau einen Punkt für jeden erfolgreich ausgewichenen Felsen.",
+    "Wann endet die Runde? Etwa nach drei Zusammenstößen. Was passiert danach? Ein verständlicher Neustartknopf erscheint. Sage auch, was du nicht willst: keine Anmeldung und keine echten persönlichen Daten.",
+    "Lass wichtige Lücken nicht still mit Vermutungen füllen. Du kannst SchoolBuddy bitten, bei einer unbekannten Regel zuerst nachzufragen. Eine kleine Grundversion ist leichter zu verstehen als zehn neue Funktionen gleichzeitig.",
+    "Vergleiche zwei Aufträge: Mach etwas Cooles. Oder: Langsames Ausweichspiel, Pfeiltasten, ein Punkt pro Felsen, Ende nach drei Treffern. Welchen Auftrag könntest du besser testen, und warum? Überleg kurz.",
+    "Beim zweiten kannst du konkrete Handlungen mit erwarteten Ergebnissen vergleichen. Ergänze trotzdem dein gewünschtes Erlebnis. Die Regeln beschreiben, wie es funktioniert; die Spielerfahrung erklärt, warum du es so gestalten möchtest.",
+    "Damit du den Code später verstehst, fordere ausführliche Kommentare an. Kommentare sind Notizen für Menschen im Programmtext. Sie helfen auch im Team und dann, wenn du dich nach Wochen nicht mehr erinnerst.",
+    "In Python beginnt ein Kommentar mit der Raute und reicht bis zum Zeilenende. Die Raute sieht aus wie ein kleines Gitter. Innerhalb eines Textes in Anführungszeichen kann sie dagegen einfach ein Textzeichen sein.",
+    "Der Interpreter ist die Software, die das Python-Programm ausführt. Kommentare behandelt er nicht als Arbeitsanweisungen. Die Notiz Ein Punkt pro Stern erhöht also noch keinen Punktestand; das erledigt die passende Codeanweisung.",
+    "Bitte um eine Erklärung zu jeder wichtigen Zeile: Was bewirkt sie, warum ist sie nötig und welche Einheit hat eine Zahl? Ein Kommentar sollte nicht bloß sagen: Hier steht eine Zahl.",
+    "Auch Kommentare können falsch sein oder veralten. Prüfe sie am tatsächlichen Verhalten. Wenn du die Punktregel änderst, muss die Erklärung dazu ebenfalls stimmen. Verstehen bedeutet mehr als den Kommentar nur abzuschreiben.",
+    "Dein vollständiger Auftrag braucht außerdem die technische Verpackung. Verlange eine vollständige HTML-Datei mit echtem Python und passender Browser-Laufzeit, hier PyScript. Nur In Python zu sagen kann zu einer anderen Datei führen.",
+    "Fordere einen einzigen vollständigen HTML-Codeblock, keine zusätzliche eigene Python-Datei und keine ausgelassenen Stellen. Die Laufzeit darf aus dem Internet geladen werden. Die kopierbare Vorlage im Lernpfad enthält die genauen technischen Angaben.",
+    "Du kannst deinen Auftrag auch sprechen, wenn Spracheingabe im Raum freigegeben ist. Sie macht Gesprochenes zu Text. Vorlesen funktioniert umgekehrt: Es macht geschriebenen Text hörbar. Das sind verschiedene Aufgaben.",
+    "Nach dem Diktieren steht plötzlich zwei Leben statt drei Leben im Text. Warum solltest du das vor dem Absenden korrigieren, obwohl du selbst drei gesagt hast? Denk kurz an die Grundlage des Auftrags.",
+    "Die KI erhält das erkannte Transkript, also den verschriftlichten Auftrag. Prüfe Zahlen, Regeln und Dateiformat. In SchoolBuddy kann Stopp mit Text einfügen den Text erst ins Eingabefeld setzen, ohne ihn sofort zu senden.",
+    "Wenn die erste Version läuft, sichere sie als eigene Version. Danach beschreibst du genau eine Verbesserung, etwa halb so schnell fallende Felsen. Andere Regeln sollen unverändert bleiben und die Kommentare angepasst werden.",
+    "Teste alte und neue Version mit derselben Handlung. So erkennst du die Wirkung und hast einen Rückweg, falls etwas schiefgeht. Teile beim Nachfragen nur nötigen Code, keine Schlüssel oder Daten anderer Personen.",
+    "Du darfst ehrlich sagen, wo KI geholfen hat. Beachte die Aufgabenregeln deiner Lehrkraft. Dein Beitrag ist, das Ziel zu gestalten, kritisch zu testen und immer mehr vom Code selbst erklären zu können.",
+    "Merke dir Prompt, Erlebnis, Steuerung, Kommentare, Raute und Interpreter. Dazu kommen Spracheingabe und eine gesicherte Version. Diese Wörter verbinden einen guten Auftrag mit einem überprüfbaren Ergebnis.",
+    "Entwirf jetzt dein kleines Spiel für eine bestimmte Zielgruppe. Teste eine Regel und verbessere genau eine Sache. Erkläre danach, welche Angabe der KI geholfen hat und was du selbst nachgeprüft hast."
+  ]
+}

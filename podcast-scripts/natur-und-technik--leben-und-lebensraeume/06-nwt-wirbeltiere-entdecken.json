@@ -1,0 +1,49 @@
+{
+  "pathFile": "wirbeltiere-entdecken.json",
+  "title": "Warum ist ein Wal kein Fisch?",
+  "thinkingAfter": [
+    8,
+    18
+  ],
+  "coverage": {
+    "screens": [
+      "Nicht nur nach dem Wohnort sortieren",
+      "Fünf Gruppen, viele Lösungen",
+      "Der Körper passt zum Lebensraum"
+    ],
+    "cloze": [
+      "Wirbelsäule",
+      "Säugetieren",
+      "Lungen",
+      "Kiemen",
+      "Federn",
+      "Amphibien",
+      "Reptilien",
+      "Anpassungen"
+    ],
+    "compare": "Ein Pinguin schwimmt und kann nicht fliegen. Ein Wal schwimmt ebenfalls. Warum gehören sie dennoch zu verschiedenen Gruppen? Nenne passende Merkmale.",
+    "reflect": "Erfinde ein Fantasietier für einen matschigen Lebensraum. Gib ihm zwei hilfreiche Körpermerkmale und erkläre ihre Aufgaben. Kennzeichne deine Idee als Fantasie."
+  },
+  "turns": [
+    "Ein Wal schwimmt im Meer. Ein Fisch auch. Gehören sie deshalb zur selben Tiergruppe? Heute schaust du nicht nur auf den Wohnort, sondern auf Merkmale des Körpers.",
+    "Wirbeltiere besitzen ein inneres Skelett mit einer Wirbelsäule. Auch Menschen gehören dazu. Diese Gemeinsamkeit verbindet sehr unterschiedlich aussehende Tiere.",
+    "Für den ersten Überblick verwendet der Lernpfad fünf Gruppen: Fische, Amphibien, Reptilien, Vögel und Säugetiere. Das hilft beim Vergleichen, auch wenn Verwandtschaft in der Biologie noch genauer untersucht wird.",
+    "Ein Wal gehört zu den Säugetieren. Er atmet mit Lungen und säugt seine Jungen mit Milch. Dafür ist es nicht entscheidend, dass sein Lebensraum das Wasser ist.",
+    "Zum Atmen muss er an die Oberfläche kommen. Fische nehmen Sauerstoff dagegen normalerweise über Kiemen aus dem Wasser auf. Die ähnliche äußere Form beantwortet also nicht jede Körperfrage.",
+    "Vögel tragen Federn und atmen mit Lungen. Säugetiere besitzen zumindest zeitweise Haare und ernähren ihre Jungen mit Milch. Betrachte mehrere Merkmale gemeinsam.",
+    "Ein Pinguin kann nicht fliegen. Trotzdem ist er ein Vogel. Fliegen allein wäre deshalb keine passende Regel, um alle Vögel zu erkennen.",
+    "Pinguin und Wal schwimmen beide sehr geschickt. Welche Merkmale helfen dir trotzdem, sie auseinanderzuhalten? Überlege mit Federn, Lungen und Milch statt nur mit Wasser und Land.",
+    "Beim Pinguin zeigen unter anderem die Federn die Zugehörigkeit zu den Vögeln. Beim Wal ist das Säugen ein wichtiges Säugetiermerkmal. Beide müssen zum Atmen Luft aufnehmen.",
+    "Amphibien wie Frösche haben eine durchlässige Haut. Viele beginnen als Larven im Wasser und verändern während ihrer Entwicklung ihren Körper deutlich.",
+    "Reptilien wie Eidechsen haben trockene schuppige Haut und atmen mit Lungen. Nicht jedes einzelne Merkmal ist ausschließlich bei einer Gruppe vorhanden. Der Zusammenhang bleibt wichtig.",
+    "Ordne nun Forelle, Frosch, Eidechse, Amsel und Hund ein. Begründe bei zwei Beispielen mit einem Körpermerkmal. Der bloße Name der Gruppe erklärt deine Entscheidung noch nicht.",
+    "Der Körperbau kann gut zu einer Aufgabe passen. Bei einer Ente vergrößern Schwimmhäute die Fläche zwischen den Zehen. Damit kann sie beim Paddeln Wasser nach hinten drücken.",
+    "Solche passenden Körpermerkmale heißen Anpassungen. Das bedeutet nicht, dass ein Tier beschließt, sich ein neues Körperteil wachsen zu lassen.",
+    "Erbliche passende Merkmale haben sich über viele Generationen entwickelt. Das heutige Tier kann daneben lernen, etwa einen neuen Futterplatz zu finden. Lernen und Entwicklung einer Art sind verschieden.",
+    "Ein Maulwurf besitzt zum Graben geeignete Vordergliedmaßen. Beschreibe zunächst das sichtbare Merkmal und danach seine mögliche Aufgabe. So wird aus einer Behauptung eine verständliche Erklärung.",
+    "Für die Vergleichsaufgabe hältst du Pinguin und Wal nebeneinander fest. Welche ähnliche Aufgabe erfüllen sie, und welche unterschiedlichen Merkmale zeigen ihre Gruppenzugehörigkeit?",
+    "Erfinde ein Fantasietier für matschigen Boden. Welche zwei Merkmale würden ihm helfen? Vielleicht breite Füße und eine passende Schutzhaut. Kennzeichne ausdrücklich, dass es deine Fantasie ist.",
+    "Begründe bei jedem erfundenen Merkmal die Aufgabe. Muss es laufen, graben, Nahrung finden oder sich schützen? So verbindest du Kreativität mit dem, was du gelernt hast.",
+    "Beim nächsten Tiervergleich fragst du genauer: Welche Merkmale passen zusammen, und wozu dienen sie? Dann wird klar, warum derselbe Lebensraum nicht automatisch dieselbe Tiergruppe bedeutet."
+  ]
+}

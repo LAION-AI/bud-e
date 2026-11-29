@@ -1,0 +1,27 @@
+{
+ "pathFile":"03-c1-m-03.json", "title":"Warum schwimmt Eis und warum mischen sich Öl und Wasser schlecht?",
+ "coverage":{"screens":["Gibt es Kräfte zwischen ganzen Molekülen?","Was ist eine Wasserstoffbrücke?","Warum ist Eis weniger dicht?","Warum mischen sich Öl und Wasser schlecht?","Was kannst du jetzt erklären?"],"cloze":["Wechselwirkungen","Van-der-Waals-Kräfte","Wasserstoffbrücke","Schmelzverhalten","Eis","Dichteanomalie","Löslichkeit","Lösungsmittel"],"compare":"Wasserstoffbrücken zwischen geeigneten Partnern von O–H-Bindungen innerhalb desselben Wassermoleküls unterscheiden.","reflect":"Eine Alltags- oder Naturbeobachtung mit dem Modell und einer Modellgrenze erklären."},
+ "thinkingAfter":[6,13,19],
+ "turns":[
+  "Eis schwimmt auf Wasser, und Öl mischt sich mit Wasser schlecht. Welche Rolle spielen dabei Anziehungen zwischen Molekülen?",
+  "Zwischenmolekulare Wechselwirkungen unterscheiden sich von Bindungen innerhalb eines Moleküls. Diese beiden Ebenen dürfen wir nicht vermischen.",
+  "Van-der-Waals-Kräfte tragen bei vielen Stoffen zur Anziehung bei. Dipol-Dipol-Wechselwirkungen betreffen Moleküle mit permanenten Dipolen.",
+  "Auch Größe und Form der Teilchen zählen. Eine starre Rangliste ohne Vergleich konkreter Stoffe kann deshalb irreführen.",
+  "Eine Wasserstoffbrücke ist eine besondere Wechselwirkung zwischen geeigneten Partnern. Bei Wasser kann sie verschiedene Moleküle miteinander verbinden.",
+  "Sie ist keine zusätzliche normale Sauerstoff-Wasserstoff-Bindung innerhalb desselben Wassermoleküls. Warum ist dieser Unterschied wichtig?",
+  "Solche Wechselwirkungen beeinflussen unter anderem Siede- und Schmelzverhalten. Um passende Anziehungen zu überwinden, wird Energie benötigt.",
+  "Im Eis bildet Wasser unter geeigneten Bedingungen eine offenere Struktur als in der Flüssigkeit. Die Dichteanomalie hängt mit diesen Anordnungen zusammen.",
+  "Gleiche Masse nimmt dadurch ein anderes Volumen ein. Eis ist weniger dicht als flüssiges Wasser und kann deshalb darauf schwimmen.",
+  "Dabei blähen sich einzelne Wasserteilchen nicht selbst auf. Eine Zeichnung sollte Moleküle, Abstände und Grenzen des Modells kennzeichnen.",
+  "Was verändert sich beim Übergang im Modell: die Größe einzelner Teilchen oder ihre Anordnung?",
+  "Warum mischen sich Öl und Wasser schlecht? Löslichkeit hängt davon ab, welche Wechselwirkungen beim Mischen verändert werden.",
+  "Die Faustregel Ähnliches löst Ähnliches kann helfen, ist aber kein allgültiges Gesetz. Für jeden Stoff müssen wir die Bedingungen konkret betrachten.",
+  "Wasser ist eine besondere Ressource, aber kein unbegrenzt gutes Lösungsmittel für jede Substanz. Welche Grenze der Faustregel würdest du nennen?",
+  "Beantworte die Einstiegsfrage mit zwei Fachbegriffen und ergänze ein Beispiel oder eine offene Frage.",
+  "Im Lückentext helfen Wechselwirkungen, Van-der-Waals-Kräfte und Wasserstoffbrücke sowie Schmelzverhalten, Eis, Dichteanomalie, Löslichkeit und Lösungsmittel.",
+  "Vergleiche die Wasserstoffbrücke mit einer Sauerstoff-Wasserstoff-Bindung innerhalb eines Wassermoleküls. Was verbindet jeweils die beteiligten Partner?",
+  "Wähle eine Beobachtung aus Alltag oder Natur. Welche Anordnung oder Wechselwirkung kann dein Modell dafür veranschaulichen?",
+  "Nenne auch eine Grenze deiner Darstellung. Ein gezeichnetes Muster zeigt nicht alle Bewegungen und Bedingungen der wirklichen Teilchen.",
+  "So bleiben Stoffeigenschaften, Bindungen und Wechselwirkungen miteinander verbunden, ohne sie zu derselben Sache zu erklären."
+ ]
+}

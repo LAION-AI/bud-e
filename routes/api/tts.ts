@@ -1,5 +1,6 @@
 // routes/api/tts.ts
 import { Handlers } from "$fresh/server.ts";
+import { spokenText } from "../../utils/speechNotes.ts";
 import { Buffer } from "npm:buffer";
 import {
   buildSpeechPrompt,
@@ -116,33 +117,8 @@ function decodeMiddlewareBaseFromUniversalKey(
   }
 }
 
-/* ========================= JSON-BLOCK STRIPPER ========================= */
-/** Entfernt alle Inhalte innerhalb von geschweiften Klammern (inkl. verschachtelt). */
-function stripJsonLikeBlocks(text: string): string {
-  let result = "";
-  let depth = 0;
-  for (let i = 0; i < text.length; i++) {
-    const ch = text[i];
-    if (ch === "{") {
-      depth++;
-      continue;
-    }
-    if (ch === "}") {
-      if (depth > 0) depth--;
-      continue;
-    }
-    if (depth === 0) result += ch;
-  }
-  return result;
-}
-
-/**
- * Bereitet Text für die Sprachausgabe auf: JSON-Blöcke raus, Fettmarkierung
- * weg, und "bud-e" wird zu "buddy", weil es sonst buchstabiert klingt.
- * Gilt für jeden Anbieter gleichermaßen, auch für OpenRouter.
- */
-function cleanForSpeech(text: string): string {
-  return stripJsonLikeBlocks(String(text))
+function cleanForSpeech(text: string, skipCurlyBraces: boolean): string {
+  return spokenText(text, skipCurlyBraces)
     .replace(/\*\*(.*?)\*\*/g, "$1")
     .replace(/bud-e/gi, "buddy");
 }
@@ -263,8 +239,6 @@ async function textToSpeech(
   ttsKey: string,
   ttsModel: string,
 ): Promise<Buffer | null> {
-  text = cleanForSpeech(text);
-
   const useThisTtsUrl   = (ttsUrl   || TTS_URL);
   const useThisTtsKey   = (ttsKey   || TTS_KEY);
   const useThisTtsModel = (ttsModel || TTS_MODEL);
@@ -465,19 +439,17 @@ export const handler: Handlers = {
     if (!text || typeof text !== "string") {
       return new Response("No text provided", { status: 400 });
     }
+    text = cleanForSpeech(text, payload.skipCurlyBraces !== false);
+    if (!text) return new Response("Nothing to speak", { status: 400 });
 
     // Ein OpenRouter-Schlüssel geht direkt zu OpenRouter, nicht zur Middleware.
     if (isOpenRouterKey(universalApiKey)) {
-      const spoken = cleanForSpeech(text);
-      if (!spoken.trim()) {
-        return new Response("Nothing to speak", { status: 400 });
-      }
       const origin = (() => {
         try { return new URL(req.url).origin; } catch { return ""; }
       })();
       try {
         const { audio, contentType, route } = await speakWithOpenRouter(
-          spoken,
+          text,
           universalApiKey,
           String(orModel || ""),
           // Ein Feld traegt Stimme, Format und Stil; ttsVoice ist der Altweg.

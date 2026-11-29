@@ -1,0 +1,22 @@
+{"pathFile":"01-atome-und-strahlungsarten.json","title":"Was im Atomkern anders ist als in der Hülle","coverage":{"screens":["Ein kleiner Kern, viel Raum für ein Modell","Gleiche Protonenzahl, andere Neutronenzahl","Alpha, Beta und Gamma sind nicht dasselbe","Ionisieren ist mehr als erwärmen","Ein Zähler misst nicht automatisch Gefahr"],"cloze":["Neutronen","Nukleonen","Element","Isotope","Heliumkern","Elektron","Strahlung","Ionisation","Zählrate","Nullrate"],"compare":"Alpha, Beta-minus und Gamma nach Bestandteilen und Kernzahlen vergleichen; Zählrate von Aktivität und Dosis unterscheiden.","reflect":"Eine Infografik zu Zählrate versus Dosis oder unsichtbar versus gefährlich mit Kontext und Modellgrenze entwerfen."},"thinkingAfter":[5,12,18],"turns":[
+"Was steckt in einem Atom, und warum ist eine Zeichnung von Kern und Hülle nur ein Modell?",
+"Im Kern sitzen positive Protonen und neutrale Neutronen. Die negativ geladenen Elektronen gehören zur Hülle.",
+"Fast die ganze Masse liegt im Kern, die Hülle bestimmt die atomare Größenordnung. Eine Zeichnung ist gewöhnlich nicht maßstabsgetreu.",
+"Protonen und Neutronen heißen zusammen Nukleonen. Die starke Kernwechselwirkung wirkt auf sehr kurzen Abständen und kann Kerne trotz elektrischer Abstoßung binden.",
+"Die Protonenzahl bestimmt das Element. Die Massenzahl zählt Protonen und Neutronen; Neutronenzahl ist Massenzahl minus Protonenzahl.",
+"Kohlenstoff hat sechs Protonen. Kohlenstoff zwölf hat sechs Neutronen, Kohlenstoff vierzehn acht: Das sind Isotope desselben Elements.",
+"Ein neutrales Kohlenstoffatom hat sechs Elektronen. Verliert es eines, entsteht ein positives Ion, aber kein anderes Element.",
+"Radioaktive instabile Kerne wandeln sich spontan um und senden Strahlung aus. Alpha-, Beta- und Gammastrahlung sind verschieden.",
+"Ein Alphateilchen ist ein Heliumkern mit zwei Protonen und zwei Neutronen. Massenzahl sinkt um vier, Ordnungszahl um zwei.",
+"Bei Beta minus wird ein Neutron zu einem Proton; ein Elektron und ein Antineutrino entstehen. Massenzahl bleibt gleich, Ordnungszahl steigt um eins.",
+"Gammastrahlung ist hochenergetisches elektromagnetisches Licht aus einem angeregten Kern. Ihre Abgabe allein ändert weder Massenzahl noch Protonenzahl.",
+"Ionisation bedeutet, dass ein Elektron aus einem Atom oder Molekül entfernt wird. Die Wirkung hängt von Art, Energie, Dosis und Gewebe ab.",
+"Röntgenstrahlung entsteht typischerweise durch andere Prozesse als Gamma und endet beim Abschalten des Geräts. Radioaktiver Zerfall einer Quelle läuft dagegen weiter.",
+"Sichtbares Licht ist nicht ionisierend; starke Lichtstrahlen können trotzdem Augen schädigen. Unsichtbar heißt weder automatisch gefährlich noch automatisch harmlos.",
+"Ein Geiger-Müller-Zählrohr registriert bestimmte Ereignisse. Deren Zahl pro Zeit heißt Zählrate und schwankt auch wegen zufälliger Vorgänge.",
+"Eine Hintergrundmessung oder Nullrate kann Ereignisse enthalten. Fiktiv ergeben hundertzwanzig pro Minute mit Probe minus vierzig ohne Probe achtzig pro Minute.",
+"Diese Differenz ist nicht automatisch die Aktivität. Geometrie, Abschirmung und Nachweiswahrscheinlichkeit beeinflussen die registrierten Ereignisse.",
+"Aktivität zählt Kernumwandlungen pro Sekunde in Becquerel. Energiedosis ist aufgenommene Energie pro Masse in Gray; gewichtete Dosisgrößen berücksichtigen weitere Faktoren.",
+"Entwirf eine Infografik gegen eine Denkfalle und nenne eine Kontextangabe sowie eine Modellgrenze. Wir nutzen ausschließlich Modelle und Daten.",
+"Im Lückentext helfen Neutronen, Nukleonen, Element, Isotope, Heliumkern, Elektron, Strahlung, Ionisation, Zählrate und Nullrate."
+]}

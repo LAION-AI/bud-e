@@ -1,0 +1,38 @@
+{
+  "pathFile": "01-nt-k-01.json",
+  "title": "Mein Körper verändert sich – Fragen sind erlaubt",
+  "coverage": {
+    "screens": ["Müssen alle zur gleichen Zeit wachsen?", "Was darf privat bleiben?", "Woher kommt eine gute Erklärung?", "Wie könntest du freundlich reagieren?", "Was kannst du jetzt erklären?"],
+    "cloze": ["Entwicklung", "Pubertät", "Grenzen", "Zustimmung", "Information", "Quelle", "Respekt", "Unterstützung"],
+    "compare": "Zwei erfundene Kinder mit unterschiedlichem Wachstum betrachten und freundlich erklären, warum Entwicklung kein Wettbewerb ist und niemand deswegen ausgelacht werden darf.",
+    "reflect": "Auf einen verletzenden Kommentar über Körpergröße respektvoll reagieren und die betroffene Person unterstützen, ohne private Fragen zu stellen."
+  },
+  "thinkingAfter": [6, 13, 20],
+  "turns": [
+    "Heute geht es um Veränderungen und Fragen zum eigenen Körper. Du musst dabei nichts Persönliches erzählen; wir verwenden erfundene Beispiele und sprechen respektvoll.",
+    "Menschen entwickeln sich nicht alle gleichzeitig. Manche wachsen früher, andere später. Der Körper ist kein Wettbewerb, bei dem jemand gewinnen muss.",
+    "Die Pubertät bringt körperliche Veränderungen mit sich und kann auch Gefühle verändern. Wann und wie Menschen solche Veränderungen erleben, kann unterschiedlich sein.",
+    "Stell dir zwei erfundene Kinder vor, die unterschiedlich schnell wachsen. Was sagt dieser Unterschied aus, und was lässt sich daraus allein nicht schließen?",
+    "Ein Vergleich mit anderen beweist keine Krankheit und zeigt nicht automatisch, dass etwas falsch ist. Er ersetzt aber auch keine Beurteilung einer persönlichen Gesundheitsfrage.",
+    "Bei einer persönlichen Gesundheitsfrage können fachkundige Erwachsene helfen. Ein Chat kann Grundlagen erklären, aber keine Untersuchung ersetzen oder eine Diagnose stellen.",
+    "Für die Vergleichsaufgabe kannst du freundlich erklären, warum unterschiedlich schnelles Wachsen kein Wettbewerb ist. Niemand darf allein deshalb ausgelacht oder abgewertet werden.",
+    "Vielleicht fragst du dich auch, worüber andere sprechen möchten. Grenzen zeigen, was jemand möchte und was nicht. Diese Grenzen verdienen Respekt.",
+    "Wenn jemand sagt: Das möchte ich nicht erzählen, musst du nicht nachbohren. Du könntest freundlich antworten: In Ordnung, das respektiere ich.",
+    "Persönliche Informationen und Bilder gehören nicht einfach anderen. Nur weil jemand neugierig ist, muss niemand über den eigenen Körper oder persönliche Erfahrungen Auskunft geben.",
+    "Zustimmung muss freiwillig sein. Ein Nein wird respektiert; Druck oder Überreden macht es nicht zu einer freiwilligen Zustimmung.",
+    "Was wäre eine freundliche Antwort auf eine Grenze, die jemand setzt? Du kannst sie mit einer erfundenen Situation üben, ohne private Einzelheiten zu nennen.",
+    "Woher bekommst du eine gute Erklärung, wenn du eine Frage hast? Ein Video mit vielen Likes ist nicht automatisch richtig.",
+    "Eine verlässliche Quelle erklärt Begriffe und auch die Grenzen ihrer Aussagen. Bei Werbung lohnt die Frage, ob jemand vor allem etwas verkaufen möchte.",
+    "Für persönliche Gesundheitsfragen sind fachkundige Erwachsene eine passende Anlaufstelle. Du darfst um Hilfe bitten, ohne deine Frage öffentlich vor der Klasse zu stellen.",
+    "Ein Chat kann dir allgemeine Begriffe erklären. Er kann aber eine Untersuchung nicht ersetzen; aus wenigen Angaben lässt sich keine sichere persönliche Diagnose ableiten.",
+    "Stell dir vor, eine erfundene Person wird wegen ihrer Entwicklung ausgelacht. Wie könntest du den Kommentar stoppen, ohne die Person noch mehr bloßzustellen?",
+    "Du könntest zum Beispiel sagen: Lass das bitte, solche Kommentare verletzen. Danach kannst du Unterstützung anbieten, ohne eine Erklärung über ihren Körper zu verlangen.",
+    "Wenn etwas belastet, ist Hilfeholen erlaubt. Niemand muss eine private Geschichte vor allen erzählen, um ernst genommen zu werden.",
+    "In der letzten Aufgabe sagt jemand auf dem Pausenhof: Du bist kleiner, mit dir stimmt etwas nicht. Wie könntest du respektvoll darauf reagieren?",
+    "Achte darauf, die betroffene Person zu unterstützen, ohne ihr private Fragen zu stellen. Du kannst einen eigenen Satz wählen und begründen, warum er hilft.",
+    "Beantworte die Einstiegsfrage mit zwei passenden Fachbegriffen. Ergänze ein eigenes Beispiel oder eine offene Frage, ohne etwas Persönliches erzählen zu müssen.",
+    "Dazu passen zwei weitere Gedanken: Viele Likes beweisen keine richtige Information, und Respekt bedeutet, Menschen wegen ihrer Entwicklung nicht abzuwerten.",
+    "Für den Lückentext helfen unter anderem die Wörter Pubertät, Zustimmung, Quelle und Unterstützung. Du darfst auf den Lernseiten nachschauen.",
+    "Fragen sind willkommen, und Antworten dürfen Raum für Unsicherheit lassen. Deine Privatsphäre und die Grenzen anderer Menschen bleiben dabei wichtig."
+  ]
+}

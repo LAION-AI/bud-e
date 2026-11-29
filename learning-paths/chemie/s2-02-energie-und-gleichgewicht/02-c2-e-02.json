@@ -1,0 +1,279 @@
+{
+  "key": "c2-e02-warum-kannst-du-eine-reaktionsenthalpie-aus-anderen-wegen-bestimmen",
+  "title": {
+    "de": "Warum kannst du eine Reaktionsenthalpie aus anderen Wegen bestimmen?",
+    "en": "Why can one reaction's enthalpy be found from other routes?"
+  },
+  "summary": {
+    "de": "Zwei Wege führen zum gleichen Ziel. Warum kann das beim Bestimmen von Reaktionsenergie helfen, auch wenn ein Weg schwer messbar ist?",
+    "en": "Two routes reach the same destination. How can this help determine reaction energy when one route is hard to measure?"
+  },
+  "icon": "📈",
+  "accent": "amber",
+  "minutes": 25,
+  "screens": [
+    {
+      "key": "entdecken-1",
+      "title": {
+        "de": "Was beschreibt Enthalpie?",
+        "en": "What does enthalpy describe?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Zwei Wege führen zum gleichen Ziel. Warum kann das beim Bestimmen von Reaktionsenergie helfen, auch wenn ein Weg schwer messbar ist? Enthalpie ist eine Zustandsgröße. Unter geeigneten Bedingungen lässt ihre Änderung den Wärmeaustausch bei konstantem Druck beschreiben. Zustand, Stoffmenge und Bedingungen gehören zum Wert. Eine Reaktionsenthalpie ist deshalb nicht bloß eine Temperatur oder die Geschwindigkeit des Vorgangs.",
+            "en": "Two routes reach the same destination. How can this help determine reaction energy when one route is hard to measure? Enthalpy is a state function. Its change can describe heat exchange at constant pressure under suitable conditions. It depends on state and amount, not simply temperature or reaction speed."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Warum braucht eine Enthalpieangabe Stoffmenge und Zustand? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "Why does an enthalpy value need an amount of substance and state? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-2",
+      "title": {
+        "de": "Warum hilft der Satz von Hess?",
+        "en": "Why does Hess's law help?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Der Satz von Hess verbindet Reaktionswege, weil Anfangs- und Endzustand entscheidend sind. Wird eine Teilreaktion umgekehrt, wechselt das Vorzeichen ihrer Enthalpieänderung. Werden Mengen vervielfacht, wird auch der Wert angepasst. Atome und Zustände müssen in der zusammengesetzten Gleichung passen.",
+            "en": "Hess’s law combines pathways with matching start and finish states. Reversing a step changes its sign; scaling it scales enthalpy. Check atoms and states."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Was passiert mit ΔH, wenn eine Teilreaktion umgedreht wird? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "What happens to ΔH when a component reaction is reversed? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-3",
+      "title": {
+        "de": "Wie werden Standardwerte genutzt?",
+        "en": "How are standard values used?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Standardbildungsenthalpien erlauben die Berechnung einer Standardreaktionsenthalpie aus passenden Tabellenwerten. Ein Standardzustand ist eine definierte Bezugsbedingung, nicht automatisch jedes Klassenzimmer. Quellen, Stoffzustände und Einheiten müssen zusammenpassen. Ein geschicktes Rechenschema ersetzt diese Prüfung nicht.",
+            "en": "Standard formation enthalpies support calculation from tabulated data. Standard states are defined references, not arbitrary classroom conditions. Sources, phases and units must match."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Warum müssen Tabellenwerte dieselben Bezugsbedingungen verwenden? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "Why must tabulated values use consistent reference conditions? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-4",
+      "title": {
+        "de": "Warum können Energieangaben unterschiedlich sein?",
+        "en": "Why can energy ratings differ?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Heizwert und Brennwert unterscheiden sich unter anderem durch die Betrachtung des entstehenden Wassers. Systemgrenzen machen Vergleiche fair. Bindungsbruch benötigt Energie, Bindungsbildung kann sie freisetzen. Die gesamte Bilanz entscheidet, nicht eine vermeintlich energieliefernde einzelne Schnittstelle im Molekül.",
+            "en": "Heating values differ partly in treatment of product water. Boundaries matter. Bond breaking requires energy; forming bonds can release it. The overall balance determines the outcome."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Welche Rolle spielt der Zustand des Wassers beim Unterschied zwischen Heizwert und Brennwert? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "What role does water's state play in the difference between lower and higher heating values? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "zusammenhaenge",
+      "title": {
+        "de": "Was kannst du jetzt erklären?",
+        "en": "What can you explain now?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Zurück zur Einstiegsfrage: „Warum kannst du eine Reaktionsenthalpie aus anderen Wegen bestimmen?“ Die Merktabelle verbindet die vier Erklärungen. Wähle zwei davon und zeige, wie sie dir beim Beantworten helfen.",
+            "en": "Return to the opening question: “Why can one reaction's enthalpy be found from other routes?” The memory table connects four explanations. Choose two and show how they help you answer it."
+          }
+        },
+        {
+          "kind": "table",
+          "caption": {
+            "de": "Vier Zusammenhänge zum Merken",
+            "en": "Four connections to remember"
+          },
+          "head": [
+            {
+              "de": "Deine Frage",
+              "en": "Your question"
+            },
+            {
+              "de": "Die wichtige Idee",
+              "en": "The important idea"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "de": "Was beschreibt Enthalpie?",
+                "en": "What does enthalpy describe?"
+              },
+              {
+                "de": "Enthalpie ist eine Zustandsgröße.",
+                "en": "Enthalpy is a state function."
+              }
+            ],
+            [
+              {
+                "de": "Warum hilft der Satz von Hess?",
+                "en": "Why does Hess's law help?"
+              },
+              {
+                "de": "Der Satz von Hess verbindet Reaktionswege, weil Anfangs- und Endzustand entscheidend sind.",
+                "en": "Hess’s law combines pathways with matching start and finish states."
+              }
+            ],
+            [
+              {
+                "de": "Wie werden Standardwerte genutzt?",
+                "en": "How are standard values used?"
+              },
+              {
+                "de": "Standardbildungsenthalpien erlauben die Berechnung einer Standardreaktionsenthalpie aus passenden Tabellenwerten.",
+                "en": "Standard formation enthalpies support calculation from tabulated data."
+              }
+            ],
+            [
+              {
+                "de": "Warum können Energieangaben unterschiedlich sein?",
+                "en": "Why can energy ratings differ?"
+              },
+              {
+                "de": "Heizwert und Brennwert unterscheiden sich unter anderem durch die Betrachtung des entstehenden Wassers.",
+                "en": "Heating values differ partly in treatment of product water."
+              }
+            ]
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "🧩",
+          "title": {
+            "de": "Dein nächster Schritt",
+            "en": "Your next step"
+          },
+          "text": {
+            "de": "Beantworte die Einstiegsfrage mit zwei passenden Fachbegriffen. Ergänze ein eigenes Beispiel oder eine Frage, die noch offen ist. Danach kommen die drei Abschlussaufgaben.",
+            "en": "Answer the opening question using two relevant terms. Add your own example or an unresolved question. The three final activities follow next."
+          }
+        },
+        {
+          "kind": "sources",
+          "items": [
+            {
+              "label": {
+                "de": "Hamburg: Chemie, Studienstufe",
+                "en": "Hamburg: chemistry, upper secondary"
+              },
+              "url": "https://dokumente.hamburg.de/resource/blob/123042/e19828c45238e198fc9cfc2a73777685/chemie-gyo-2022-data.pdf#page=22"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "kind": "cloze",
+      "title": {
+        "de": "1. Lückentext",
+        "en": "1. Fill in the blanks"
+      },
+      "intro": {
+        "de": "Ergänze die acht Lücken mit passenden Begriffen aus den Erklärungen. Du darfst zurückblättern.",
+        "en": "Complete the eight gaps using terms from the explanations. You may look back."
+      },
+      "text": {
+        "de": "Zur Erinnerung: ___ ist eine ___. Der Satz von ___ verbindet Reaktionswege, weil Anfangs- und Endzustand entscheidend sind. Wird eine Teilreaktion umgekehrt, wechselt das ___ ihrer Enthalpieänderung. ___ erlauben die Berechnung einer Standardreaktionsenthalpie aus passenden Tabellenwerten. Ein ___ ist eine definierte Bezugsbedingung, nicht automatisch jedes Klassenzimmer. ___ und Brennwert unterscheiden sich unter anderem durch die Betrachtung des entstehenden Wassers. ___ benötigt Energie, Bindungsbildung kann sie freisetzen.",
+        "en": "Remember: ___ is a ___. ___’s law combines pathways with matching start and finish states. Reversing a step changes its ___; scaling it scales enthalpy. ___ support calculation from tabulated data. ___ are defined references, not arbitrary classroom conditions. ___ differ partly in treatment of product water. ___ requires energy; forming bonds can release it."
+      }
+    },
+    {
+      "kind": "compare",
+      "title": {
+        "de": "2. Erklären und vergleichen",
+        "en": "2. Explain and compare"
+      },
+      "intro": {
+        "de": "Erkläre den Zusammenhang in drei bis fünf Sätzen. Nutze passende Begriffe und begründe deine Antwort.",
+        "en": "Explain the connection in three to five sentences. Use relevant terms and justify your answer."
+      },
+      "text": {
+        "de": "Für einen fiktiven Übergang A → B gilt ΔH = −10 kJ. Jemand schreibt für den umgekehrten Weg B → A ebenfalls −10 kJ. Korrigiere das Vorzeichen und begründe mit Anfangs- und Endzustand.",
+        "en": "A fictional A → B transition has ΔH = −10 kJ. Someone assigns −10 kJ to B → A too. Correct the sign and justify using the states."
+      }
+    },
+    {
+      "kind": "reflect",
+      "title": {
+        "de": "3. Deine Idee für den Alltag",
+        "en": "3. Your idea for everyday life"
+      },
+      "intro": {
+        "de": "Entwickle eine eigene Idee und begründe sie. Mehrere Antworten sind möglich; entscheidend ist deine nachvollziehbare Erklärung.",
+        "en": "Develop and justify your own idea. Several answers are possible; what matters is your reasoning."
+      },
+      "text": {
+        "de": "Zwei Anbieter vergleichen einen Heizwert mit einem Brennwert und behaupten, die größere Zahl sei automatisch besser. Entwirf eine kurze Checkliste für einen fairen Vergleich: Welche Zustände, Stoffmengen und Systemgrenzen müssen zusammenpassen?",
+        "en": "Two suppliers compare a lower heating value with a higher heating value and claim the larger number is automatically better. Design a fair-comparison checklist: which states, amounts and system boundaries must match?"
+      }
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "pathFile": "06-b1-o-06.json",
+  "title": "Kann ein Schulessen etwas mit Artenvielfalt zu tun haben?",
+  "coverage": {
+    "screens": ["Welche Wege stecken hinter einem Essen?", "Warum ist Vielfalt mehr als die Zahl der Tiere?", "Was verändert ein wärmeres Klima?", "Wie würdest du eine Schulidee abwägen?", "Was kannst du jetzt erklären?"],
+    "cloze": ["Landwirtschaft", "Transport", "Biodiversität", "Artenvielfalt", "Klimawandel", "Fußabdruck", "Kosten", "Entscheidung"],
+    "compare": "Mit mehreren Schritten erklären, wie ein veränderter Schulhof Lebensbedingungen und Arten beeinflussen könnte, und Sicheres von Vermutungen trennen.",
+    "reflect": "Eine realistische Schulmaßnahme mit Vorteil und Gegenargument vorschlagen."
+  },
+  "thinkingAfter": [6, 13, 20],
+  "turns": [
+    "Ein Schulessen liegt auf dem Teller. Welche Verbindungen könnte es zu Feldern, Insekten und anderen Lebensräumen haben?",
+    "Eine Mahlzeit verbindet Landwirtschaft, Verarbeitung und Transport. Für eine Umweltbewertung reicht die Entfernung zur Schule allein nicht aus.",
+    "Auch Anbauweise, Flächenbedarf und weitere Bedingungen spielen eine Rolle. Vergleiche Angebote deshalb mit derselben konkreten Fragestellung.",
+    "Ein einzelnes Merkmal liefert noch kein vollständiges Gesamturteil. Welche Information über ein Essen würdest du zusätzlich brauchen?",
+    "Hier begegnet uns ein wichtiges Wort: Biodiversität. Meint das einfach nur, möglichst viele einzelne Tiere zu zählen?",
+    "Nein. Biodiversität umfasst verschiedene Arten, unterschiedliche Erbanlagen innerhalb einer Art und die Vielfalt von Ökosystemen.",
+    "Viele Individuen einer einzigen Art sind deshalb nicht dasselbe wie viele verschiedene Arten. Welche Ebene der Vielfalt möchtest du untersuchen?",
+    "Wie Flächen genutzt werden, kann Nahrung und Unterschlupf verändern. Es kann Lebensräume auch voneinander trennen.",
+    "Stell dir einen umgestalteten Schulhof vor. Überlege Schritt für Schritt, wie veränderte Lebensbedingungen verschiedene Arten beeinflussen könnten.",
+    "Trenne dabei einen nachvollziehbaren Zusammenhang von einer Vermutung. Ob eine bestimmte Art tatsächlich vorkommt, müsste man gesondert beobachten.",
+    "Was verändert sich, wenn das Klima wärmer wird? Temperaturen und Niederschläge können sich verschieben, aber Arten reagieren unterschiedlich.",
+    "Zum Beispiel können Blütezeit und Entwicklung von Insekten auseinanderlaufen. Was könnte das für ihre Beziehung zueinander bedeuten?",
+    "Ein ökologischer Fußabdruck bündelt bestimmte Umweltansprüche in einem vereinfachten Indikator. Er erfasst nicht automatisch jede Wirkung.",
+    "Aus einem solchen Wert folgt auch kein vollständiges moralisches Urteil über eine Person. Die Berechnungsgrundlage und ihre Grenzen sind wichtig.",
+    "Wie wägen wir nun eine Idee für die Schule ab, ohne aus einem einzigen Etikett zu viel abzuleiten?",
+    "Prüfe einen möglichen Nutzen, die Kosten und denkbare Nebenwirkungen. Eine begründete Entscheidung kann trotzdem Zielkonflikte enthalten.",
+    "Konventionelle und ökologische Landwirtschaft unterscheiden sich. Doch ein Etikett ersetzt nicht die konkrete Betrachtung der jeweiligen Bedingungen.",
+    "Arbeite für diese Aufgabe mit fiktiven Beispielen. Persönliche Ernährungsdaten musst du nicht nennen oder hochladen.",
+    "Für den Lückentext helfen Landwirtschaft, Transport, Biodiversität, Artenvielfalt, Klimawandel, Fußabdruck, Kosten und Entscheidung.",
+    "Schlage eine realistische Maßnahme für die Schule vor. Welchen Vorteil erwartest du, und welches Gegenargument oder welcher Zielkonflikt gehört dazu?",
+    "Welche Wirkung deiner Idee ist gut begründet, und was wäre zunächst nur eine Vermutung? So bleibt deine Erklärung überprüfbar.",
+    "Beantworte die Einstiegsfrage mit zwei Fachbegriffen. Welche eigene Frage zu Essen und Lebensräumen möchtest du noch offenlassen?"
+  ]
+}

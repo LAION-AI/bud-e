@@ -1,0 +1,31 @@
+{
+ "pathFile":"04-gravitation-veraendert-zeit.json", "title":"Warum tickt eine Uhr oben anders als unten?",
+ "coverage":{"screens":["Schwerelos ist nicht ohne Gravitation","Geradeaus kann gekrümmt aussehen","Ein winziger Höhenunterschied kann zählen","Dein Standort hängt an genauen Zeiten"],"cloze":["Schwerelosigkeit","Äquivalenzprinzip","Gezeitenwirkungen","Raumzeit","Geodäten","Gravitationspotenzial","Zeitdilatation","Entfernung"],"compare":"Bewegungsbedingte und gravitative GPS-Zeitdilatation sowie Schwerelosigkeit trotz Gravitation erklären.","reflect":"Eine Ausstellungsstation zu Bewegung oder Höhe und eine gewöhnliche technische Fehlerquelle entwerfen."},
+ "thinkingAfter":[6,13,20],
+ "turns":[
+  "In einer Raumstation schweben Dinge. Hat die Erdanziehung dort aufgehört zu wirken?",
+  "Nein. Station und Inhalt fallen nahezu gemeinsam. Deshalb fehlt im kleinen mitfallenden Raum der gewohnte dauernde Bodendruck.",
+  "Ein losgelassener Stift bleibt zunächst neben dir. Schwerelosigkeit bedeutet hier nicht, dass keine Gravitation vorhanden ist.",
+  "Das lokale Äquivalenzprinzip beschreibt: In einem ausreichend kleinen frei fallenden Labor lassen sich unmittelbare Feldwirkungen näherungsweise beseitigen.",
+  "Lokal meint einen kleinen Raumbereich und eine kurze Beobachtungsdauer. Umgekehrt kann eine beschleunigte Rakete ähnlichen Bodendruck erzeugen.",
+  "Das macht Gravitation nicht überall zu einem bloßen Trick. Über größere Abstände können Fallrichtungen und Fallbeschleunigungen unterschiedlich sein.",
+  "Solche Unterschiede heißen Gezeitenwirkungen. Was verschwindet im kleinen mitfallenden Labor näherungsweise, was zeigt sich bei größerem Abstand?",
+  "Die allgemeine Relativitätstheorie beschreibt Gravitation durch Raumzeitgeometrie. Materie und Energie beeinflussen diese gemeinsame Beschreibung von Orten und Zeiten.",
+  "Frei fallende Körper und Licht folgen geeigneten natürlichen Bahnen, den Geodäten. Sie verallgemeinern einen geraden Weg.",
+  "Ein Gummituchbild ist begrenzt: Es braucht selbst Schwerkraft nach unten und zeigt die Zeit nicht. Raumzeit ist keine materielle Folie.",
+  "Gravitationslinsen liefern dagegen Messungen: Lichtablenkung kann ferne Objekte verzerrt oder mehrfach erscheinen lassen.",
+  "In schwachen Feldern und bei kleinen Geschwindigkeiten bleibt Newtons Kraftbeschreibung eine sehr gute Näherung.",
+  "Vergleichen wir ruhende Uhren nahe der Erde: Die höher gelegene tickt etwas schneller als die tiefer gelegene.",
+  "Das tiefere Gravitationspotenzial beschreibt vereinfacht eine niedrigere gravitative Energielage pro Masse. Auch Atomuhren ohne Zahnräder zeigen den Effekt.",
+  "Für kleine Höhenunterschiede nahe der Erdoberfläche gilt näherungsweise: relative Gangänderung gleich g mal Höhenunterschied, geteilt durch Lichtgeschwindigkeit zum Quadrat.",
+  "Dabei ist g die örtliche Fallbeschleunigung. Entscheidend ist beim ruhenden Vergleich der Potenzialunterschied; Bewegung muss zusätzlich berücksichtigt werden.",
+  "2022 wurde ein Uhrenvergleich innerhalb einer Atomwolke mit ungefähr einem Millimeter Höhenunterschied berichtet. Empfindliche Uhren können solche Unterschiede untersuchen.",
+  "Navigation nutzt Zeit- und Bahndaten mehrerer Satelliten. Aus Signallaufzeiten lassen sich Entfernungen sowie Standort und Empfängeruhrfehler gemeinsam bestimmen.",
+  "Bei GPS verlangsamt die Satellitenbewegung den Uhrgang gegenüber einer passenden erdbezogenen Zeitbeschreibung. Das höhere Gravitationspotenzial beschleunigt ihn.",
+  "Für typische GPS-Bahnen überwiegt der zweite Beitrag. Beide Effekte werden berücksichtigt; Atmosphäre und Gebäudereflexionen können zusätzlich Signale stören.",
+  "Welche Ursache betrifft also den Uhrenvergleich, welche den Signalweg? Nicht jeder falsche Standort ist ein Relativitätseffekt.",
+  "Vergleiche für die Aufgabe beide GPS-Uhrenbeiträge und erkläre, warum ein schwereloser Raum nicht frei von Gravitation sein muss.",
+  "Im Lückentext helfen Schwerelosigkeit, Äquivalenzprinzip, Gezeitenwirkungen und Raumzeit sowie Geodäten, Gravitationspotenzial, Zeitdilatation und Entfernung.",
+  "Entwirf eine Ausstellung zu Einstein im Navi: Wähle eine Station zu Bewegung oder Höhe und nenne eine gewöhnliche technische Fehlerquelle."
+ ]
+}

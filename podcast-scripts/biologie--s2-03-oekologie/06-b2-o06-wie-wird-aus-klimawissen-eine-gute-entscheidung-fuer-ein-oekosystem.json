@@ -1,0 +1,27 @@
+{
+ "pathFile":"06-b2-o-06.json", "title":"Wie wird aus Klimawissen eine gute Entscheidung für ein Ökosystem?",
+ "coverage":{"screens":["Was verändert ein wärmeres Klima am Gewässer?","Was soll Renaturierung erreichen?","Was zeigt ein Fußabdruck nicht?","Wie würdest du entscheiden?","Was kannst du jetzt erklären?"],"cloze":["Treibhauseffekt","Temperaturänderungen","Ökosystemmanagement","Biodiversität","Fußabdruck","Exposition","Kosten","Zielkonflikte"],"compare":"Direkte Temperaturwirkung einer Teichbeschattung und mögliche indirekte Wirkung über Beziehungen zwischen Arten unterscheiden.","reflect":"Zwei Teichmaßnahmen mit überprüfbarem Ziel und einem Zielkonflikt entwerfen."},
+ "thinkingAfter":[6,13,19],
+ "turns":[
+  "Ein fiktiver Teich soll gegen Hitze widerstandsfähiger werden. Wie wird aus Klimawissen eine Maßnahme, deren Erfolg überprüfbar ist?",
+  "Der anthropogene Treibhauseffekt bezeichnet zusätzliche Erwärmungswirkung durch vom Menschen verstärkte Treibhausgase. Temperaturänderungen beeinflussen Organismen und ihre Wechselwirkungen.",
+  "Eine einzelne warme Woche am Teich erklärt oder beweist das globale Klima nicht allein. Ursache, mögliche Folge und örtlicher Nachweis sind zu unterscheiden.",
+  "Was müssten wir zusätzlich betrachten, um eine langfristige Aussage über Klima von einer einzelnen Wetterbeobachtung zu trennen?",
+  "Ökosystemmanagement verbindet Nutzung, Erhalt und Renaturierung. Vor einer Maßnahme sollten Ziele feststehen, damit später Erfolg geprüft werden kann.",
+  "Biodiversität umfasst genetische Vielfalt, Artenvielfalt und Vielfalt von Lebensräumen. Eine Maßnahme kann einer Ebene helfen und andere Interessen berühren.",
+  "Ein ökologischer Fußabdruck fasst bestimmte Ansprüche an Ressourcen zusammen. Er ist ein Indikator mit Modellannahmen, kein Gesamturteil über Menschen.",
+  "Ein anderer möglicher Einfluss sind hormonartig wirkende Umweltstoffe. Ihre Wirkung hängt vom Stoff, der Exposition und den jeweiligen Bedingungen ab.",
+  "Ein beunruhigender Name allein sagt nicht, welche Wirkung unter konkreten Bedingungen eintritt. Welche Daten wären für eine Beurteilung nötig?",
+  "Für Entscheidungen vergleichen wir Wirksamkeit, Kosten, Umsetzbarkeit und mögliche Nebenfolgen. Datenlücken sollten dabei sichtbar bleiben.",
+  "Ein begründetes Urteil kann Zielkonflikte anerkennen und trotzdem eine Handlung empfehlen. Für unsere Aufgabe reichen fiktive Fallangaben.",
+  "Angenommen, Beschattung senkt im Modell die Wassertemperatur. Das ist eine direkte Veränderung der Bedingungen im Teich.",
+  "Indirekt könnten sich dadurch Beziehungen zwischen Arten verändern. Welche Beziehung und welche tatsächliche Folge eintreten, müsste untersucht werden.",
+  "Ein passendes Erfolgskriterium könnte eine über Zeit vergleichbar gemessene Wassertemperatur sein. Weitere Ziele brauchen eigene geeignete Messgrößen.",
+  "Welche zwei Interessen könnten bei einer Teichmaßnahme in Konflikt geraten, etwa Nutzung und Schutz? Begründe deine Überlegung.",
+  "Beantworte die Eingangsfrage mit zwei Fachbegriffen und ergänze eine offene Frage oder ein fiktives Beispiel.",
+  "Im Lückentext helfen Treibhauseffekt, Temperaturänderungen, Ökosystemmanagement und Biodiversität sowie Fußabdruck, Exposition, Kosten und Zielkonflikte.",
+  "Vergleiche für die Beschattung die direkte Temperaturwirkung mit einer möglichen indirekten Wirkung über Beziehungen zwischen Arten.",
+  "Entwirf ein Maßnahmenpaket mit zwei Vorschlägen für den fiktiven Teich. Nenne ein überprüfbares Ziel und einen möglichen Zielkonflikt.",
+  "Nutze dafür keine privaten Verbrauchsdaten. Ein guter Vorschlag nennt auch Unsicherheiten und prüft später, ob die erhoffte Wirkung eintritt."
+ ]
+}

@@ -58,6 +58,13 @@
   "icon": "⛓️",
   "key": "kette-der-alle-trauen",
   "minutes": 16,
+  "podcast": {
+    "src": "/learning-audio/lernweg-eaefe348-kette-der-alle-trauen-de-q216c217b47.mp3",
+    "language": "de",
+    "filename": "kette-der-alle-trauen.mp3",
+    "transcript": "/learning-audio/lernweg-eaefe348-kette-der-alle-trauen-de-q216c217b47.txt",
+    "durationSeconds": 253.2
+  },
   "screens": [
     {
       "blocks": [

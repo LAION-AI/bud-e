@@ -1,0 +1,14 @@
+{
+  "key": "02-stoffe",
+  "title": {
+    "de": "Stoffe erkennen und trennen",
+    "en": "Identify and separate substances"
+  },
+  "description": {
+    "de": "Warum Materialien verschieden sind und wie aus Gemischen Brauchbares wird.",
+    "en": "Why materials differ and how mixtures can be separated."
+  },
+  "icon": "🧪",
+  "accent": "sky",
+  "level": "sek1"
+}

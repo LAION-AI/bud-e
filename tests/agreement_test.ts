@@ -1,15 +1,16 @@
 import { handler } from "../routes/api/agreement.ts";
 import { handler as homeHandler } from "../routes/index.tsx";
-import {
-  AGREEMENT_COOKIE,
-  hasAgreementCookie,
-} from "../utils/agreement.ts";
+import { AGREEMENT_COOKIE, hasAgreementCookie } from "../utils/agreement.ts";
+import { learningPathShareUrl } from "../utils/learningPathLinks.ts";
 
 function assert(condition: unknown, message: string) {
   if (!condition) throw new Error(message);
 }
 
-function request(fields: Record<string, string>, origin = "https://school.bud-e.ai") {
+function request(
+  fields: Record<string, string>,
+  origin = "https://school.bud-e.ai",
+) {
   return new Request("https://school.bud-e.ai/api/agreement", {
     method: "POST",
     headers: {
@@ -29,7 +30,10 @@ Deno.test("consent form works without client JavaScript and returns to the class
   assert(response.headers.get("location") === "/maryasis", "wrong return path");
   const cookie = response.headers.get("set-cookie") ?? "";
   assert(cookie.startsWith(`${AGREEMENT_COOKIE}=1;`), "consent cookie missing");
-  assert(cookie.includes("HttpOnly") && cookie.includes("Secure"), "cookie flags missing");
+  assert(
+    cookie.includes("HttpOnly") && cookie.includes("Secure"),
+    "cookie flags missing",
+  );
   const nextPage = new Request("https://school.bud-e.ai/maryasis", {
     headers: { cookie: cookie.split(";")[0] },
   });
@@ -84,4 +88,22 @@ Deno.test("shared learning path survives first-time agreement", async () => {
     {} as never,
   );
   assert(unsafe.status === 400, "unsafe agreement redirect was accepted");
+});
+
+Deno.test("a room-aware shared learning path survives the native consent fallback", async () => {
+  const link = new URL(learningPathShareUrl({
+    subject: "informatik",
+    module: "m2-rechnernetze",
+    path: "woher-kommen-webseiten",
+  }, "https://school.bud-e.ai/schuhmann?temporary=not-shared#old"));
+  const returnTo = link.pathname + link.search;
+  const accepted = await handler.POST!(
+    request({ agree: "yes", returnTo }),
+    {} as never,
+  );
+  assert(accepted.status === 303, "room learning path consent failed");
+  assert(
+    accepted.headers.get("location") === returnTo,
+    "consent lost the room or learning path",
+  );
 });

@@ -1,0 +1,60 @@
+{
+  "pathFile": "03-objektorientierte-modellierung.json",
+  "title": "Objektorientierte Modellierung",
+  "thinkingAfter": [
+    8,
+    18
+  ],
+  "coverage": {
+    "screens": [
+      "Warum die Welt aus Dingen besteht",
+      "Klasse, Attribut, Methode",
+      "Bauplan und Haus",
+      "Modellieren heißt entscheiden",
+      "Die Sprache der Pläne"
+    ],
+    "cloze": [
+      "Chaos",
+      "zusammen",
+      "objektorientierte",
+      "Dinge",
+      "Attribute",
+      "Größe",
+      "Methoden",
+      "Klasse",
+      "Werte",
+      "Objekt",
+      "Instanz",
+      "Instanzen",
+      "Werten",
+      "entscheiden",
+      "Zustand",
+      "nicht",
+      "Zweck"
+    ],
+    "compare": "Ein Architekturbüro verkauft denselben Haus-Bauplan zwanzigmal – und kein Haus gleicht dem anderen. Vergleiche Bauplan und Haus – und erkläre, was Klasse und Objekt unterscheidet und was sie verbindet.",
+    "reflect": "Wenn du eine Schulhof-App bauen dürftest: Welche drei Klassen gäbe es – und welche Attribute und Methoden bekäme jede? Begründe, was du weglässt."
+  },
+  "turns": [
+    "Du möchtest eine App für einen Fahrradverleih planen. Räder, Ausleihen, Rückgaben und Reparaturen hängen zusammen. Wie behältst du den Überblick, bevor aus der Idee ein riesiger Haufen Code wird?",
+    "Eine mögliche Ordnung heißt objektorientierte Modellierung. Du beschreibst wichtige Dinge als Objekte. Zu jedem gehören Informationen über seinen Zustand und passende Möglichkeiten, mit ihm zu arbeiten.",
+    "Eigenschaften heißen Attribute. Bei einem Fahrrad könnten Rahmenhöhe und Verfügbarkeit wichtig sein. Was das Objekt tun oder anbieten kann, beschreibst du mit Methoden, etwa ausleihen oder zurückgeben.",
+    "Attribute und Methoden gehören zu deinem Modell, nicht automatisch zu jeder Sache der Wirklichkeit. Ein Fahrrad führt nicht selbst eine Datenbankbuchung aus. Du beschreibst hier seine Rolle in deinem Programm.",
+    "Eine Klasse ist ein gemeinsamer Bauplan für solche Objekte. Sie legt fest, welche Merkmale und Methoden die gleichartigen Objekte im Programm haben sollen.",
+    "Ein einzelnes Objekt nach diesem Bauplan heißt Instanz. Zwei Fahrräder können Instanzen derselben Klasse sein und trotzdem verschiedene Rahmenhöhen oder Zustände haben.",
+    "Der Attributname bleibt gleich, der zugehörige Wert gehört zum einzelnen Objekt. Ein Rad ist gerade ausgeliehen, das andere verfügbar. Die gemeinsame Klasse macht daraus nicht automatisch denselben Zustand.",
+    "Ein Architekt verkauft denselben Bauplan für mehrere Häuser. Was ist allen gemeinsam, und was gehört jeweils nur zum einzelnen Haus? Übertrage diesen Vergleich auf Klasse und Objekt.",
+    "Ein Bauplan ist noch kein bewohntes Haus. Ebenso ist eine Klasse noch nicht jedes konkrete Objekt. Erst die einzelnen Instanzen liefern dir unterscheidbare Dinge mit ihren eigenen Werten.",
+    "Das Bild hat Grenzen: Programme können Klassen und Objekte auf verschiedene Weise behandeln. Für den Einstieg reicht die Trennung zwischen gemeinsamem Aufbau und einzelnen Ausprägungen.",
+    "Modellieren heißt auswählen. Der Fahrradverleih braucht vielleicht den Zustand der Bremsen. Die genaue Melodie einer Klingel ist für seine Aufgabe möglicherweise unnötig.",
+    "Für eine Klingel-Test-App wäre gerade dieser Klang wichtig. Dieselbe Wirklichkeit kann daher zu verschiedenen Klassenmodellen führen. Der Zweck erklärt, welche Eigenschaft aufgenommen wird.",
+    "Du beschreibst außerdem Beziehungen. Eine Ausleihe kann zu einem Fahrrad und zu einem Nutzerkonto gehören. Dafür solltest du nicht wahllos alle privaten Angaben einer Person speichern.",
+    "Ein übersichtliches Modell hilft bei der Zusammenarbeit. Ein Team kann den Verleihablauf planen, während ein anderes die Anzeige gestaltet. Dafür müssen die vereinbarten Eigenschaften und Methoden verständlich sein.",
+    "Zum Zeichnen von Klassen gibt es UML, eine gemeinsame Modellierungssprache. Ein einfacher Klassenkasten zeigt oben den Namen, darunter Attribute und anschließend Methoden.",
+    "Du musst nicht jedes Symbol beherrschen, um einen solchen Kasten lesen zu können. Frage zuerst: Welches Ding ist gemeint, was wird gespeichert und welche Handlungen sind vorgesehen?",
+    "Für die Vergleichsaufgabe beschreibst du Gemeinsamkeiten und Unterschiede zwischen Bauplan und Häusern. Benenne dabei Klasse, Instanz und Attributwerte ausdrücklich, statt nur allgemein von ähnlich zu sprechen.",
+    "Welche drei Klassen würde deine Schulhof-App benötigen? Vielleicht Spielgerät, Ausleihe und Reparaturmeldung. Wähle pro Klasse wenige passende Attribute und Methoden und begründe auch eine bewusste Auslassung.",
+    "Eine gute Klasse muss nicht möglichst viele Dinge können. Ein klarer Aufgabenbereich ist oft leichter zu prüfen und zu verändern. Zu viel auf einmal macht auch einen ordentlich gezeichneten Kasten unübersichtlich.",
+    "Objektorientierung ist eine nützliche Art der Ordnung, nicht die einzige. Du kennst jetzt ihre Grundidee: gemeinsame Baupläne, konkrete Objekte und bewusst gewählte Zustände und Handlungen für eine verständliche Aufgabe."
+  ]
+}

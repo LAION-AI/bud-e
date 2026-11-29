@@ -1,0 +1,14 @@
+{
+  "key": "07-stoffmengen",
+  "title": {
+    "de": "Von Teilchen zu Mengen",
+    "en": "From particles to quantities"
+  },
+  "description": {
+    "de": "Zählen, wiegen, vergleichen: Verstehe Mol und Reaktionsverhältnisse.",
+    "en": "Count, weigh and compare: understand moles and reaction ratios."
+  },
+  "icon": "⚖️",
+  "accent": "indigo",
+  "level": "sek1"
+}

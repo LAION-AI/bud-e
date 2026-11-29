@@ -1,0 +1,22 @@
+{"pathFile":"04-strahlung-in-der-medizin.json","title":"Wie wird das Körperinnere sichtbar?","coverage":{"screens":["Ein Bild aus unterschiedlich viel Durchlass","Nicht jedes Bild entsteht mit Röntgenstrahlung","Eine Spur zeigt, was im Körper geschieht","Eine gute Frage statt pauschaler Angst"],"cloze":["Röntgenstrahlung","Detektor","Schnittbilder","Echos","Magnetfelder","Tracer","Diagnose","Therapie","Dosis","Wahrscheinlichkeit"],"compare":"Röntgenaufnahme und radioaktiven Tracer nach Quelle, Information und Verhalten nach Ausschalten unterscheiden.","reflect":"Infokarte mit drei Fragen zu Nutzen, Dosis und Alternativen für ein Aufklärungsgespräch entwerfen."},"thinkingAfter":[5,12,18],"turns":[
+"Warum erscheinen Knochen auf einem Röntgenbild anders als ihre Umgebung? Ein Detektor misst, was nach dem Durchgang ankommt.",
+"Verschiedene Gewebe schwächen Röntgenstrahlung unterschiedlich. Ein einzelnes Bild überlagert Strukturen entlang der Strahlrichtung.",
+"Bei der Computertomografie kombiniert ein Computer viele Aufnahmen aus verschiedenen Richtungen zu rekonstruierten Schnittbildern.",
+"Röntgenstrahlung ist ionisierend und wird durch Elektronenprozesse erzeugt. Das Gerät lässt sich abschalten.",
+"Eine gewöhnliche Röntgenaufnahme macht die untersuchte Person nicht selbst zu einer radioaktiven Quelle. Bilder und Modelle genügen für unsere Aufgabe.",
+"Ultraschall nutzt dagegen Schallimpulse und zurückkehrende Echos. Schall braucht ein Medium und ist keine elektromagnetische Strahlung.",
+"Ein MRT verwendet starke Magnetfelder und Radiowellen. Beide Verfahren arbeiten ohne ionisierende Röntgenstrahlung.",
+"Das bedeutet nicht, dass jedes Verfahren jede Frage gleich gut beantwortet. Luft und Knochen können bestimmte Ultraschalleinblicke erschweren.",
+"Beim MRT gelten besondere Regeln für metallische Gegenstände und bestimmte Implantate. Welche Information benötigt die konkrete Untersuchung?",
+"In der Nuklearmedizin kann ein geeigneter radioaktiv markierter Stoff als Tracer eingesetzt werden. Sein Weg hängt von seinen chemischen Eigenschaften ab.",
+"Von außen registrierte Strahlung zeigt Hinweise auf seine Verteilung und damit mögliche Organfunktionen. Die Quelle befindet sich hier im Körper.",
+"Ein Tracer zerfällt nach dem Ausschalten eines Detektors weiter. Seine Aktivität sinkt durch Zerfall; zusätzlich kann der Körper Stoff ausscheiden.",
+"Physikalische Halbwertszeit und biologische Ausscheidung sind verschiedene Vorgänge. Vergleiche sie mit der abgeschalteten äußeren Röntgenquelle.",
+"Diagnose dient der Erkennung und Einordnung einer Erkrankung. Bei Strahlentherapie soll eine gezielte Dosis krankes Gewebe schädigen.",
+"Energiedosis ist aufgenommene Energie pro Masse in Gray. Gewichtete Dosisgrößen berücksichtigen Strahlungsart und gegebenenfalls Gewebe; sie sind nicht die Aktivität der Quelle.",
+"Ziel einer Untersuchung ist ausreichende Information bei angemessener Dosis. Nutzen, mögliche Nachteile und Alternativen werden konkret abgewogen.",
+"Große Dosen können Gewebe direkt schädigen; kleinere können spätere Erkrankungswahrscheinlichkeit erhöhen, ohne eine Erkrankung sicher vorherzusagen.",
+"Entwirf eine Wartebereichskarte: Welche Fragen zu Zweck, Dosis und Alternativen helfen beim Aufklärungsgespräch, ohne Angst oder pauschale Entwarnung?",
+"Dies ist keine individuelle Diagnose oder Therapieempfehlung. Persönliche Gesundheitsdaten benötigen wir für das Gedankenbeispiel nicht.",
+"Im Lückentext helfen Röntgenstrahlung, Detektor, Schnittbilder, Echos, Magnetfelder, Tracer, Diagnose, Therapie, Dosis und Wahrscheinlichkeit."
+]}

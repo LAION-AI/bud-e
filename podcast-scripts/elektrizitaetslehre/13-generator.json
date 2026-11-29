@@ -1,0 +1,39 @@
+{
+  "pathFile": "13-induktion-und-generator.json",
+  "title": "Wie Bewegung dein Fahrradlicht versorgt",
+  "thinkingAfter": [8, 20],
+  "coverage": {
+    "screens": ["Bewegung, Ruhe und Induktion", "Änderungsrate, Windungen und fairer Vergleich", "Generator, Energieumwandlung und Lenzsche Regel", "Transformator, Windungsverhältnis und veränderliches Feld", "Ferntransport, Leitungsverluste und kabelloses Laden"],
+    "cloze": ["Spannung", "Induktion", "Stromkreis", "Energie", "Gegenwirkung", "Transformator", "Windungen", "Stromstärke", "Wärme"],
+    "compare": "Ruhender/bewegter Magnet; zeitliche Änderung beim Transformator",
+    "reflect": "Mobile Versorgung mit Quelle, Umwandlung, Speicher und Verlusten"
+  },
+  "turns": [
+    "Du trittst beim Radfahren in die Pedale, und dein Licht wird versorgt. Wie kann Bewegung elektrische Energie bereitstellen, obwohl das Fahrrad keine Steckdose hinter sich herzieht?",
+    "In einer Simulation bewegst du einen Magneten auf eine Spule zu. Ein Messgerät zeigt Spannung. Hältst du ihn anschließend ruhig, verschwindet die Anzeige wieder.",
+    "Der Magnet ist weiterhin da. Entscheidend ist also nicht einfach seine Nähe. Es muss sich die magnetische Wirkung durch die Fläche der Spule ändern. Das heißt elektromagnetische Induktion.",
+    "Bewegst du den Magneten heraus, kehrt sich das Vorzeichen der Spannung um. Wie das Zeichen genau ausfällt, hängt auch von Magnetpol, Bewegungsrichtung und Wicklungsrichtung ab.",
+    "Auch eine bewegte Spule oder ein veränderliches Magnetfeld einer Nachbarspule kann Spannung induzieren. Ein Strom fließt zusätzlich nur dann dauerhaft, wenn ein passender geschlossener Stromkreis vorliegt.",
+    "Bewegst du denselben Magneten bei sonst gleichem Aufbau schneller, kann die Induktionsspannung größer werden. Mehr Windungen können die Spannung ebenfalls erhöhen, weil sich ihre Beiträge addieren.",
+    "Für einen fairen Vergleich bleiben Magnetstärke, Spule, Ausrichtung und Form gleich. Das Voltmeter zeigt Spannung. Eine größere Anzeige heißt nicht ohne weitere Bedingungen automatisch mehr Strom.",
+    "Vergleiche jetzt langsam hineinschieben, schnell hineinschieben und innen stillhalten. Welche Beobachtung widerlegt die Behauptung, ein Magnet in der Spule liefere immer Spannung? Denk kurz nach.",
+    "Beim Stillhalten gibt es ohne andere Änderung keine Induktionsspannung. Beim Bewegen gibt es eine. Das Änderungsprinzip erklärt also alle drei Fälle, die bloße Anwesenheit des Magneten nicht.",
+    "Ein Generator sorgt fortlaufend für eine solche Änderung, zum Beispiel durch Drehung eines Magneten oder einer Spule. Ein einfacher rotierender Generator kann dabei Wechselspannung liefern.",
+    "Wechselspannung bedeutet, dass die Spannungsrichtung regelmäßig umkehrt. Beim Fahrraddynamo kommt die zugeführte mechanische Energie letztlich aus deiner Bewegung. Der Magnet ist kein kostenloser Energievorrat.",
+    "Im Windkraftwerk liefert der Wind Bewegungsenergie. In vielen Wärmekraftwerken treibt eine Turbine den Generator an. Verschiedene Energiequellen können also denselben Umwandlungsschritt nutzen.",
+    "Wird eine Lampe versorgt, wirkt der Generator seiner antreibenden Bewegung entgegen. Die Lenzsche Regel beschreibt diese Gegenwirkung zur auslösenden Änderung. Du musst weiter Energie zuführen.",
+    "Zusätzlich erwärmen sich Teile durch Reibung und elektrischen Widerstand. Energie ist nicht verschwunden. Sie gelangt zur Umgebung und steht nicht mehr vollständig als gewünschte elektrische Abgabe bereit.",
+    "Erhält ein Generator hundert Joule und gibt achtzig Joule elektrisch ab, fehlen zwanzig Joule in dieser Teilangabe. Für eine vollständige Bilanz musst du ihre Übertragung an die Umgebung berücksichtigen.",
+    "Ein Magnet-Generator kann sich also nicht ohne Energiezufuhr endlos selbst antreiben. Ein Generator erzeugt keine Energie aus dem Nichts. Er wandelt zugeführte Energie in andere Formen um.",
+    "Und wie überträgt man elektrische Energie zwischen zwei getrennten Spulen? Ein einfacher Transformator verwendet zwei Wicklungen an einem gemeinsamen Eisenkern. Eine direkte leitende Verbindung ist dafür nicht nötig.",
+    "Ein veränderlicher Strom in der ersten Spule erzeugt ein veränderliches Magnetfeld. Dieses induziert in der zweiten Spule Spannung. Ein geeignet konstruiertes Gerät kann die Stromkreise dadurch elektrisch trennen.",
+    "Im idealen Modell entspricht das Spannungsverhältnis dem Windungsverhältnis. Mehr Windungen auf der zweiten Seite können eine höhere Spannung bedeuten. Zusätzliche Energie entsteht dadurch aber nicht.",
+    "Was würde bei unveränderlicher Gleichspannung nach dem Einschalten passieren? Gibt es dann im einfachen Transformator weiterhin eine Änderung, die dauerhaft Spannung in der zweiten Spule induziert?",
+    "Nein. Nach dem Einschaltvorgang fehlt die fortlaufende Änderung. Der einfache Transformator braucht ein veränderliches Feld. Dieses Prinzip erklärt, weshalb eine konstante Feldstärke allein nicht genügt.",
+    "Bei gleicher übertragener Leistung bedeutet höhere Spannung kleinere Stromstärke. Das hilft beim Ferntransport: Die Erwärmungsleistung einer Leitung wächst bei festem Widerstand mit dem Quadrat der Stromstärke.",
+    "Halbiert man die Stromstärke, wird diese Wärmeleistung nur ein Viertel so groß. Hohe Spannung erfordert allerdings besondere Isolation, Abstand und Fachpersonal. Das ist kein Versuch für zu Hause.",
+    "Auch kabelloses Laden nutzt ein veränderliches Magnetfeld. Dabei kann unerwünschte Wärme entstehen. Bequemlichkeit und Energiebedarf sind deshalb zwei verschiedene Fragen, die du getrennt bewerten solltest.",
+    "Deine Merkhilfe: Änderung erzeugt Induktionsspannung. Strom braucht zusätzlich einen geschlossenen Kreis. Generator und Transformator übertragen Energie; Gegenwirkung, Windungen, Stromstärke und Wärme gehören zur Erklärung.",
+    "Plane jetzt eine mobile Versorgung auf Papier. Zeige Energiequelle, Generator oder Solarzelle, Speicher und Verluste. Welche Lösung passt zu deinem Alltag, und welchen Nachteil würdest du dabei ehrlich dazuschreiben?"
+  ]
+}

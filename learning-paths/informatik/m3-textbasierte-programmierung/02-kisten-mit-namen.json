@@ -11,6 +11,13 @@
   "icon": "📦",
   "accent": "indigo",
   "minutes": 13,
+  "podcast": {
+    "src": "/learning-audio/lernweg-a5250395-kisten-mit-namen-py-de-qc6f8afc693.mp3",
+    "language": "de",
+    "filename": "kisten-mit-namen-py.mp3",
+    "transcript": "/learning-audio/lernweg-a5250395-kisten-mit-namen-py-de-qc6f8afc693.txt",
+    "durationSeconds": 251.904
+  },
   "screens": [
     {
       "key": "sich-etwas-merken",

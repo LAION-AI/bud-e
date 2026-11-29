@@ -1,0 +1,52 @@
+{
+  "pathFile": "02-b1-z-02.json",
+  "title": "Wie machst du etwas sichtbar, das du nicht sehen kannst?",
+  "thinkingAfter": [
+    6,
+    13,
+    19
+  ],
+  "coverage": {
+    "screens": [
+      "Warum reicht Vergrößern allein nicht?",
+      "Wie gelangt das Bild zu deinem Auge?",
+      "Was kannst du wirklich beobachten?",
+      "Wie bleibt dein Ergebnis nachvollziehbar?",
+      "Was kannst du jetzt erklären?"
+    ],
+    "cloze": [
+      "Vergrößerung",
+      "Auflösung",
+      "Präparat",
+      "Objektträger",
+      "Beobachtung",
+      "Deutung",
+      "Skizze",
+      "Maßstab"
+    ],
+    "compare": "Rechteckige Umrisse als Beobachtung und Zellgrenzen als Deutung unterscheiden.",
+    "reflect": "Ein erfundenes Protokoll über angeblich wachsende Zellen in dokumentierbare Beobachtung und Erklärung aufteilen."
+  },
+  "turns": [
+    "Ein Handyfoto wird beim Hineinzoomen größer. Bedeutet das automatisch, dass du nun mehr feine Zellstrukturen erkennen kannst?",
+    "Nein. Vergrößerung sagt, wie groß etwas dargestellt wird. Auflösung beschreibt, wie nahe zwei Punkte liegen dürfen und noch getrennt erkennbar bleiben.",
+    "Ein unscharfes Handyfoto wird beim Vergrößern nicht automatisch genauer. Ein Mikroskop kann dagegen feine Strukturen unterscheidbar machen.",
+    "Beschreibe mit eigenen Worten, warum größer und genauer nicht dasselbe bedeuten. Das Beispiel mit dem unscharfen Foto kann dir helfen.",
+    "Bei einem Lichtmikroskop liegt ein dünnes Präparat auf dem Objektträger. Licht fällt durch das Präparat und durch Linsen zum Auge.",
+    "Ein Deckglas schützt das Präparat und hilft bei einer gleichmäßigen Schicht. Gehe mit Glas und Einstellschrauben vorsichtig um.",
+    "Beginne unter Anleitung mit der kleinsten Vergrößerung und suche erst danach mehr Details. Zeichne den Lichtweg als Pfeile.",
+    "Was kannst du im Präparat tatsächlich beobachten? In einer Zwiebelhaut könntest du zum Beispiel viele rechteckige Umrisse erkennen.",
+    "Diese Aussage ist eine Beobachtung. Die Deutung verbindet die sichtbaren Umrisse anschließend mit Zellgrenzen.",
+    "Du kannst nicht jedes Zellorganell im Schulmikroskop sehen. Fehlende Sichtbarkeit beweist deshalb nicht, dass eine Struktur fehlt.",
+    "Eine Zeichnung zeigt, was tatsächlich erkennbar war. Sie soll nicht bloß ein Lehrbuchbild nachahmen.",
+    "Eine sachliche Skizze braucht klare Linien, Beschriftungen und Angaben zum untersuchten Material. Welche dieser Informationen fehlen einem Bild ohne Kontext?",
+    "Ein Maßstab verbindet Bild und wirkliche Größe. Auch ein Foto braucht Materialangabe und Größeninformation, damit andere es richtig einordnen können.",
+    "Ein Foto hält viele Details fest; eine sachliche Zeichnung kann erkennbare Strukturen hervorheben. Beide brauchen eine nachvollziehbare Beschreibung.",
+    "Vergleiche die Aussagen: Ich sehe rechteckige Umrisse. Und: Die Umrisse sind Zellgrenzen. Welche ist Beobachtung, welche Deutung?",
+    "Für den Lückentext helfen Vergrößerung, Auflösung, Präparat, Objektträger, Beobachtung, Deutung, Skizze und Maßstab.",
+    "Ein erfundenes Protokoll behauptet: Die Zellen wollten unbedingt wachsen. Kannst du aus einem einzelnen Bild diesen Wunsch wirklich beobachten?",
+    "Trenne stattdessen, was tatsächlich sichtbar war, von einer möglichen Erklärung. Dokumentiere Material, erkennbaren Zustand und passende Größenangaben.",
+    "Falls eine Veränderung untersucht wird, braucht die Person außerdem nachvollziehbare Beobachtungen zu verschiedenen Zeitpunkten, statt einen Willen zu unterstellen.",
+    "Beantworte die Einstiegsfrage mit zwei Fachbegriffen. Welches eigene Beispiel oder welche offene Frage möchtest du ergänzen?"
+  ]
+}

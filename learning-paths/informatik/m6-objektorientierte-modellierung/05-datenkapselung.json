@@ -58,6 +58,13 @@
   "icon": "🔒",
   "key": "datenkapselung",
   "minutes": 20,
+  "podcast": {
+    "src": "/learning-audio/lernweg-aac57b7b-datenkapselung-de-q9f9ce65d3b.mp3",
+    "language": "de",
+    "filename": "datenkapselung.mp3",
+    "transcript": "/learning-audio/lernweg-aac57b7b-datenkapselung-de-q9f9ce65d3b.txt",
+    "durationSeconds": 240.72
+  },
   "screens": [
     {
       "blocks": [

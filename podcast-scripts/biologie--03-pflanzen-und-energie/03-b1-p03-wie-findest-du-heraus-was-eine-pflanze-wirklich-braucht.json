@@ -1,0 +1,52 @@
+{
+  "pathFile": "03-b1-p-03.json",
+  "title": "Wie findest du heraus, was eine Pflanze wirklich braucht?",
+  "thinkingAfter": [
+    6,
+    13,
+    19
+  ],
+  "coverage": {
+    "screens": [
+      "Was wäre ein fairer Vergleich?",
+      "Was würdest du wirklich messen?",
+      "Warum genügen zwei Zahlen nicht immer?",
+      "Wie wird eine gute Untersuchung daraus?",
+      "Was kannst du jetzt erklären?"
+    ],
+    "cloze": [
+      "Licht",
+      "Hypothese",
+      "Messgröße",
+      "Sauerstoffmessungen",
+      "Wiederholung",
+      "Kontrolle",
+      "Dokumentation",
+      "Daten"
+    ],
+    "compare": "Pflanze A hell mit viel Wasser und B dunkel mit wenig Wasser hinsichtlich vermischter Einflussfaktoren beurteilen und verbessern.",
+    "reflect": "Eine begründete Untersuchungsidee für einen Schulraum mit sicheren Bedingungen und Dokumentation entwerfen."
+  },
+  "turns": [
+    "Zwei Pflanzen wachsen verschieden. Reicht das schon für die Aussage, dass allein das Licht den Unterschied verursacht hat?",
+    "Nein. Vielleicht unterscheiden sich zugleich Licht, Wasser oder Temperatur. Ohne vergleichbare Bedingungen lässt sich die Ursache nicht eindeutig zuordnen.",
+    "Eine Hypothese ist eine prüfbare Vermutung. Für einen fairen Vergleich veränderst du möglichst nur einen Einfluss und hältst andere wichtige Bedingungen gleich.",
+    "Wenn du die Wirkung von Licht untersuchst, könntest du die Lichtbedingung verändern und die Wasserversorgung vergleichbar halten.",
+    "Welche weitere Bedingung müsste deine Planung beachten? Denke auch an ähnliche Pflanzen und einen klaren Zeitabschnitt.",
+    "Die Messgröße muss zur Frage passen. Geeignete Sauerstoffmessungen können zum Beispiel Hinweise auf Fotosyntheseleistung liefern.",
+    "Wachstum über mehrere Tage ist nicht genau dieselbe Messgröße. Messwerte brauchen Einheiten und Angaben zu ihren Bedingungen.",
+    "Ein einzelner sichtbarer Gasbläschenwert ist nur ein vereinfachtes Signal und keine perfekte Bestimmung aller Stoffumsätze.",
+    "Wiederholung hilft, zufällige Schwankungen zu erkennen. Warum wären mehrere Messungen aussagekräftiger als nur der schönste Einzelwert?",
+    "Eine Kontrolle zeigt, ob eine beobachtete Veränderung auch ohne den untersuchten Einfluss auftritt. Ihr genauer Aufbau hängt von der Frage ab.",
+    "Schreibe Beobachtung und Deutung getrennt auf. Eine passende Kurve beweist nicht automatisch, dass nur eine Erklärung möglich ist.",
+    "Plane vergleichbare Pflanzen, einen klaren Zeitraum und eine nachvollziehbare Dokumentation. Wasser und Licht können auch zusammenwirken.",
+    "Ein echter Schulversuch braucht Anleitung und geeignete Materialien. Der Lernpfad lässt sich auch mit bereitgestellten Daten bearbeiten.",
+    "Schädige keine Lebewesen, um eine Vermutung zu testen. Eine Planung auf Papier kann bereits zeigen, welche Bedingungen wichtig sind.",
+    "Betrachte Pflanze A mit viel Licht und viel Wasser. Pflanze B steht dunkel und erhält wenig Wasser.",
+    "Ein Wachstumsunterschied zwischen beiden beweist nicht allein die Wirkung von Licht, weil gleichzeitig die Wassermenge verändert wurde.",
+    "Wie würdest du den Vergleich verbessern? Beschreibe, was sich ändern soll und welche Bedingungen möglichst gleich bleiben.",
+    "Für den Lückentext helfen Licht, Hypothese, Messgröße, Sauerstoffmessungen, Wiederholung, Kontrolle, Dokumentation und Daten.",
+    "Entwickle eine begründete Untersuchungsidee für einen Schulraum. Welche Frage, welche Messung und welche Dokumentation wählst du?",
+    "Beantworte die Einstiegsfrage mit zwei Fachbegriffen. Welche Unsicherheit oder offene Frage bleibt auch nach einem fairen Vergleich?"
+  ]
+}

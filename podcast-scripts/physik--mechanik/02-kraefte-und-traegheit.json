@@ -1,0 +1,61 @@
+{
+  "pathFile": "02-kraefte-und-traegheit.json",
+  "title": "Warum du beim Bremsen nach vorne willst",
+  "thinkingAfter": [
+    7,
+    16,
+    25
+  ],
+  "coverage": {
+    "screens": [
+      "Eine Kraft ist kein Vorrat im Gegenstand",
+      "Bewegung braucht keine dauernde Anschubskraft",
+      "Masse bleibt, Gewichtskraft hängt vom Ort ab",
+      "Gleich groß, aber auf verschiedene Körper",
+      "Länger abbremsen kann die Kraft verkleinern"
+    ],
+    "cloze": [
+      "Wechselwirkung",
+      "Newton",
+      "Kraftpfeil",
+      "Trägheitsprinzip",
+      "Kilogramm",
+      "Gewichtskraft",
+      "Wechselwirkungspaar",
+      "Kräftegleichgewicht",
+      "Kraft"
+    ],
+    "compare": "Kräfte auf einen Rucksack auf dem Tisch mit dem Wechselwirkungspaar zwischen Hand und Wand vergleichen.",
+    "reflect": "Eine schützende Verpackung mit Kraft, Zeit, Verformung und einer Grenze auf Papier entwerfen."
+  },
+  "turns": [
+    "Ein Ball fliegt nach einem Schuss weiter, obwohl der Fuß ihn nicht mehr berührt. Trägt er etwa einen Vorrat an Schusskraft mit?",
+    "Nein. Eine Kraft beschreibt eine Wechselwirkung zwischen Körpern. Sie kann einen Körper verformen oder seine Geschwindigkeit nach Betrag oder Richtung verändern.",
+    "Beim Flug wirken beispielsweise Erdanziehung und Luftwiderstand. Die Einheit einer Kraft heißt Newton; ein Kraftpfeil zeigt Angriffspunkt, Richtung und Stärke.",
+    "Betrachte einen ruhenden Rucksack auf einem Tisch. Nach unten wirkt die Gewichtskraft, nach oben die Stützkraft des Tisches.",
+    "Die beiden Kräfte wirken auf denselben Rucksack und ihre Summe ist null. Sie verschwinden nicht, aber seine Bewegung verändert sich nicht.",
+    "Wähle für eine Kräftezeichnung zuerst den Körper, dessen Bewegung du untersuchst. So vermischst du nicht Kräfte auf verschiedene Gegenstände.",
+    "Warum gleitet ein Spielstein auf Eis länger als auf Teppich? Auf dem Teppich bremst ihn stärkere Reibung.",
+    "Ohne resultierende äußere Kraft bleibt ein Körper in Ruhe oder bewegt sich gleichförmig geradlinig. Das ist das Trägheitsprinzip, Newtons erstes Gesetz.",
+    "Resultierend meint die gemeinsame Wirkung aller Kräfte auf den betrachteten Körper. Eine Bewegung muss nicht durch eine dauernde Anschubskraft aufrechterhalten werden.",
+    "Bremst ein Bus, behält dein Körper zunächst seinen bisherigen Bewegungszustand bei. Boden, Halt oder Gurt müssen eine Kraft auf dich ausüben.",
+    "Es braucht keine geheimnisvolle Kraft, die dich nach vorne zieht. Im mitbewegten Bus sieht es trotzdem so aus; beim Fahren solltest du dich gut festhalten.",
+    "Stell dir denselben Rucksack auf Erde und Mond vor. Seine Masse beschreibt unter anderem, wie träge er auf eine Kraft reagiert.",
+    "Masse wird in Kilogramm gemessen. Die Gewichtskraft ist eine Anziehungskraft und wird in Newton gemessen; ihr Wert hängt vom Ort ab.",
+    "Nahe der Erdoberfläche beträgt der Ortsfaktor ungefähr neun Komma einundachtzig Newton pro Kilogramm. Für Überschläge verwenden wir zehn.",
+    "Ein Rucksack mit fünf Kilogramm Masse hat damit ungefähr fünfzig Newton Gewichtskraft auf der Erde.",
+    "Auf dem Mond ist seine Gewichtskraft kleiner, seine Masse bleibt fünf Kilogramm. Auch dort brauchst du Kraft, um ihn zu beschleunigen.",
+    "Eine Badezimmerwaage erfasst eine Kraft und zeigt unter Erdannahmen eine Masse an. Ein Federkraftmesser zeigt dagegen Newton.",
+    "Drückst du mit der Hand gegen eine Wand, drückt die Wand gleichzeitig gegen deine Hand. Beide Kräfte sind gleich groß und entgegengesetzt.",
+    "Sie wirken auf verschiedene Körper und heben sich deshalb nicht gegenseitig auf. Das Wechselwirkungspaar gehört zu Newtons drittem Gesetz.",
+    "Es ist etwas anderes als das Kräftegleichgewicht auf einem einzigen Rucksack. Welche Kräfte wirken bei den beiden Beispielen jeweils auf denselben Körper?",
+    "Beim Gehen drückst du den Boden nach hinten und der Boden dich nach vorne. Dafür muss genügend Haftreibung vorhanden sein.",
+    "Bei konstanter Masse bewirkt eine größere resultierende Kraft eine größere Beschleunigung. Dieselbe Kraft beschleunigt eine größere Masse weniger stark.",
+    "Gleiche Wechselwirkungskräfte bedeuten deshalb nicht gleiche Beschleunigungen verschiedener Körper. Die unterschiedlichen Massen spielen eine Rolle.",
+    "Ein Fanghandschuh gibt beim Fangen nach und verlängert so die Abbremszeit. Ein Helm nutzt ebenfalls Material, das sich beim Aufprall verformt.",
+    "Für dieselbe Masse und dieselbe Geschwindigkeitsänderung kann eine längere Wirkzeit die mittlere Kraft verkleinern.",
+    "Im Modell wird ein Kilogramm um vier Meter pro Sekunde abgebremst. In null Komma zwei Sekunden sind durchschnittlich zwanzig Newton nötig.",
+    "In null Komma null zwei Sekunden wären es durchschnittlich zweihundert Newton. Diese Mittelwerte sind keine tatsächlichen Spitzenkräfte oder Verletzungsgrenzen.",
+    "Entwirf eine Verpackung für einen empfindlichen Gegenstand auf Papier. Wie helfen Bremsweg, Verformung und Halt, und wo liegt eine Grenze deiner Idee?"
+  ]
+}

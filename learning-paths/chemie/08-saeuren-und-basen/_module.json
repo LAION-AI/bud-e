@@ -1,0 +1,14 @@
+{
+  "key": "08-saeuren-und-basen",
+  "title": {
+    "de": "Saure und alkalische Lösungen",
+    "en": "Acidic and alkaline solutions"
+  },
+  "description": {
+    "de": "Was pH, Indikatorfarben und Protonenübertragung erklären.",
+    "en": "What pH, indicator colours and proton transfer explain."
+  },
+  "icon": "🧪",
+  "accent": "rose",
+  "level": "sek1"
+}

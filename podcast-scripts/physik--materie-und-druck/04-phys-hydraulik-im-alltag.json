@@ -1,0 +1,53 @@
+{
+  "pathFile": "04-hydraulik-im-alltag.json",
+  "title": "Wie hebt eine kleine Kraft ein Auto?",
+  "thinkingAfter": [
+    6,
+    13,
+    20
+  ],
+  "coverage": {
+    "screens": [
+      "Eine Flüssigkeit gibt den Druck weiter",
+      "Große Fläche, große Kraft",
+      "Der versteckte Tausch: Kraft gegen Weg",
+      "Warum Luftblasen stören können"
+    ],
+    "cloze": [
+      "Hydraulik",
+      "Druck",
+      "Kolben",
+      "Pascalschen",
+      "Kraft",
+      "Weg",
+      "Arbeit",
+      "Pneumatik"
+    ],
+    "compare": "Bei idealen gleich hohen Kolben Druck, Kraft und Weg am kleinen und großen Kolben vergleichen.",
+    "reflect": "Die Behauptung eines Energiegewinns durch Hydraulik verständlich korrigieren."
+  },
+  "turns": [
+    "Wie kann eine Werkstatt ein schweres Auto mit einer Hebebühne anheben? Eine Möglichkeit ist Hydraulik.",
+    "Hydraulik überträgt Kräfte mithilfe einer eingeschlossenen Flüssigkeit. Stell dir zwei verbundene flüssigkeitsgefüllte Zylinder mit beweglichen, dicht passenden Kolben vor.",
+    "Drückst du auf einen Kolben, erhöht sich der Druck in der Flüssigkeit. Druck ist Kraft geteilt durch Fläche.",
+    "Der zusätzliche Druck wird in einer ruhenden eingeschlossenen Flüssigkeit in alle Richtungen übertragen. Das heißt Pascalsches Prinzip.",
+    "Für unser Modell liegen die Kolben auf gleicher Höhe. Unterschiedliche Flüssigkeitshöhen müssen wir hier nicht zusätzlich berücksichtigen.",
+    "Nicht ein einzelnes Wasserteilchen muss vom einen Kolben bis zum anderen reisen. Warum bedeutet gleicher zusätzlicher Druck noch nicht gleiche Kraft?",
+    "Bei gleichem Druck wirkt auf einer größeren Fläche eine größere Gesamtkraft. Kraft ergibt sich hier aus Druck mal Fläche.",
+    "Ist die Ausgangsfläche im idealen Modell viermal so groß, ist dort auch die Kraft viermal so groß.",
+    "Entscheidend ist die Fläche, nicht direkt der Durchmesser. Bei runden Kolben bedeutet ein doppelter Durchmesser bereits die vierfache Fläche.",
+    "Zeichne einen kleinen und einen großen Kreis. Stelle dir auf jedem gleich großen Flächenstück gleich viele Druckpfeile vor.",
+    "Gewinnt die Hebebühne damit Energie aus dem Nichts? Nein, wir müssen auch die Wege der beiden Kolben vergleichen.",
+    "Eine Flüssigkeit lässt sich unter üblichen Bedingungen nur sehr wenig zusammendrücken. Im idealen geschlossenen Aufbau muss verdrängtes Volumen am anderen Kolben Platz finden.",
+    "Bei vierfacher Ausgangsfläche bewegt sich der große Kolben nur ein Viertel so weit wie der kleine. Mehr Kraft wird mit weniger Weg bezahlt.",
+    "Bei gleichgerichteter Kraft und Bewegung ist die übertragene Arbeit Kraft mal Weg. Im idealen Modell ist sie auf beiden Seiten gleich.",
+    "Echte Anlagen übertragen zusätzlich Energie etwa durch Reibung in Wärme. Die Maschine spart Kraft, erzeugt aber keine zusätzliche Energie.",
+    "Vergleiche kleinen und großen Kolben: Wie verhalten sich zusätzlicher Druck, Kraft und Weg unter unseren idealen Bedingungen?",
+    "Eine Luftblase in einer hydraulischen Bremse ist unerwünscht. Luft lässt sich deutlich stärker zusammendrücken als die Flüssigkeit.",
+    "Ein Teil der Bewegung kann zunächst die Blase verkleinern, statt den Ausgangskolben wie vorgesehen zu bewegen. Die Bedienung kann sich weich anfühlen.",
+    "Pneumatik nutzt dagegen bewusst Gas, häufig Druckluft. Beide Techniken verwenden Druck, doch Gase und Flüssigkeiten verhalten sich nicht gleich.",
+    "Eine Skizze mit einer Luftblase genügt für das Gedankenmodell. Bremsen, Wagenheber und Druckleitungen bleiben geschlossen und werden nicht selbst verändert.",
+    "Die Wartung gehört in fachkundige Hände. Ein Modell erklärt ein Prinzip, ersetzt aber keine Prüfung eines echten Geräts.",
+    "Ein Plakat verspricht mehr Energie heraus als hinein. Wie würdest du diesen Satz mit Kraft, Weg und Verlusten verständlich korrigieren?"
+  ]
+}

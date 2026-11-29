@@ -1,0 +1,56 @@
+{
+  "pathFile": "03-das-perzeptron.json",
+  "title": "Das Perzeptron",
+  "thinkingAfter": [
+    8,
+    18
+  ],
+  "coverage": {
+    "screens": [
+      "Die Zelle, die rechnet",
+      "Das Perzeptron",
+      "Lernen heißt drehen",
+      "Eine Gerade als Grenze"
+    ],
+    "cloze": [
+      "Dendriten",
+      "Axon",
+      "Schwelle",
+      "Perzeptron",
+      "Gewichte",
+      "addieren",
+      "Gewichte",
+      "Fehler",
+      "verschoben",
+      "Grenzen",
+      "XOR",
+      "Gerade",
+      "Schichten",
+      "Backpropagation"
+    ],
+    "compare": "Zum Apfel-Erkennen gibt es zwei Wege: eine If-Kette („wenn rot und rund, dann Apfel“) und ein Perzeptron mit Gewichten. Vergleiche beide, wenn eine neue Obstsorte auftaucht – und erkläre, wo jeweils die Arbeit steckt.",
+    "reflect": "Wo ziehst du im Kopf eine „Gerade“ – eine Schwelle, ab der du entscheidest? Und wo geht genau das schief, weil die Welt kein Entweder-oder ist?"
+  },
+  "turns": [
+    "Du sortierst Obst nach Farbe und Form. Wie könnte eine ganz einfache künstliche Recheneinheit daraus eine Entscheidung machen? Das Perzeptron zeigt dir einen wichtigen Anfang neuronaler Modelle.",
+    "Der Name geht auf Arbeiten von Frank Rosenblatt in den fünfziger Jahren zurück. Das Modell ist durch Nervenzellen angeregt, beschreibt aber nicht die ganze biologische Wirklichkeit.",
+    "Eine echte Nervenzelle empfängt unter anderem über Dendriten Signale und kann über ihr Axon Signale weitergeben. Die tatsächlichen Vorgänge sind viel komplexer als die kleine Rechnung unseres Lernmodells.",
+    "Das einfache Perzeptron nimmt Zahlen als Eingaben. Jede wird mit einer Gewichtung multipliziert. Dann werden die Beiträge addiert und mit einer Schwelle verglichen.",
+    "Liegt die Summe passend über der Grenze, entsteht eine Ausgabe, sonst die andere. Die Gewichte bestimmen, welche Merkmale stark, schwach oder entgegenwirkend zählen.",
+    "Für Obst könnten die Eingaben vereinfachte Merkmale wie Rundheit und ein Farbwert sein. Solche Merkmale müssen erst sinnvoll beschrieben werden. Das Perzeptron sieht nicht automatisch das ganze Obst wie ein Mensch.",
+    "Du kannst die Rechenregel mit einer Wenn-Kette vergleichen. Bei der Kette schreiben Menschen die einzelnen Bedingungen aus. Beim trainierten Perzeptron werden Gewichte anhand markierter Beispiele angepasst.",
+    "Eine neue Obstsorte kommt dazu. Welche Regeln müsstest du selbst umschreiben, und welche neuen Beispiele bräuchte das Modell? Überlege auch, ob die bisherigen Merkmale überhaupt noch ausreichen.",
+    "Lernen bedeutet hier: Nach einem Fehler werden Parameter nach einer festgelegten Regel verändert. Das Ziel ist, die Trainingsbeispiele besser zu trennen. Nicht jeder Fehler lässt sich mit genau diesem Modell beseitigen.",
+    "In einem Bild mit zwei Eingabeachsen entspricht die Entscheidung einer geraden Trennlinie. Auf der einen Seite liegt die eine Kategorie, auf der anderen die andere.",
+    "Das ist eine echte Grenze des einfachen Modells. Wenn sich die beiden Gruppen nicht durch eine solche Gerade trennen lassen, helfen andere Gewichte allein nicht.",
+    "Ein berühmtes Beispiel heißt XOR, ausgesprochen exklusives Oder. Es soll genau dann wahr sein, wenn genau eine von zwei Eingaben wahr ist, nicht wenn beide wahr sind.",
+    "Die zugehörigen Punkte liegen so, dass eine einzelne gerade Trennlinie nicht genügt. Ein einzelnes einfaches Perzeptron kann dieses Muster daher nicht darstellen.",
+    "Das heißt nicht, dass XOR unberechenbar wäre. Eine gewöhnliche feste Regel kann es leicht lösen. Es zeigt die Grenze einer bestimmten Modellform, nicht die Grenze aller Computer.",
+    "Mehrere Schichten und geeignete nichtlineare Umrechnungen können andere Entscheidungsflächen ermöglichen. Verfahren wie Backpropagation helfen beim Trainieren entsprechender Netze, indem Beiträge zum Fehler zurückverfolgt werden.",
+    "Für deine Vergleichsaufgabe stellst du menschlich formulierte Regeln und gelernte Gewichte gegenüber. Wo steckt nach einer Änderung die Arbeit? Wer entscheidet, welche Beispiele und Merkmale verwendet werden?",
+    "Beide Wege brauchen Prüfung. Eine ausführliche Wenn-Kette kann wichtige Sonderfälle vergessen, ein Modell an ungeeigneten Daten lernen. Keiner ist durch seinen Namen automatisch der bessere.",
+    "Wo ziehst du selbst eine einfache Grenze, etwa ab einer bestimmten Verspätung? Wann werden mehrere Situationen dadurch zu grob gleichbehandelt? Suche ein Beispiel, bei dem eine zusätzliche Unterscheidung nötig wäre.",
+    "Die eigene Alltagsschwelle ist nur eine Analogie. Menschen urteilen nicht durchgehend wie ein einziges Perzeptron. Sie hilft aber zu verstehen, warum eine einzige Trennlinie manchmal eine zu kleine Idee ist.",
+    "Du hast jetzt nicht nur eine Rechenregel kennengelernt, sondern auch ihre Grenze. Das gehört zusammen: Ein gutes Verständnis erklärt, was ein Modell kann und welche Aufgaben eine andere Struktur verlangen."
+  ]
+}

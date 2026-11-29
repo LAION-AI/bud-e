@@ -58,6 +58,13 @@
   "icon": "🕵️",
   "key": "caesar-und-vigenere",
   "minutes": 22,
+  "podcast": {
+    "src": "/learning-audio/lernweg-db106a5e-caesar-und-vigenere-de-q862efb22a0.mp3",
+    "language": "de",
+    "filename": "caesar-und-vigenere.mp3",
+    "transcript": "/learning-audio/lernweg-db106a5e-caesar-und-vigenere-de-q862efb22a0.txt",
+    "durationSeconds": 232.152
+  },
   "screens": [
     {
       "blocks": [

@@ -5,6 +5,8 @@
 
 // The ChatIsland component is responsible for managing the chat messages and audio playback.
 import ChatTemplate from "../components/ChatTemplate.tsx";
+import { createSpeechNotesFilter, spokenText } from "../utils/speechNotes.ts";
+import { useSpeechNotesPreference } from "../utils/speechNotesPreference.ts";
 import ResearchDetails from "../components/ResearchDetails.tsx";
 import type { ResearchReport } from "../utils/classroomResearch.ts";
 
@@ -203,24 +205,6 @@ interface AudioItem {
   played: boolean;
 }
 
-// Simple non-streaming JSON-stripper (used in cleanForTTS & elsewhere if needed)
-const stripJsonLikeBlocks = (text: string): string => {
-  let result = "";
-  let depth = 0;
-  for (let i = 0; i < text.length; i++) {
-    const ch = text[i];
-    if (ch === "{") {
-      depth++;
-      continue;
-    }
-    if (ch === "}") {
-      if (depth > 0) depth--;
-      continue;
-    }
-    if (depth === 0) result += ch;
-  }
-  return result;
-};
 
 // Define the AudioFileDict type if not already defined
 type AudioFileDict = Record<number, Record<number, AudioItem>>;
@@ -267,7 +251,8 @@ export default function ChatIsland({ lang }: { lang: string }) {
   // General settings
   const [readAlways, setReadAlways] = useState(false);
   const [autoScroll, setAutoScroll] = useState(true);
-  const [skipCurlyBraces, setSkipCurlyBraces] = useState(false); // NEW: skip { ... } blocks for TTS
+  const [skipCurlyBraces, setSkipCurlyBraces] = useSpeechNotesPreference();
+  const speechRevision = useRef(0);
 
   // The concrete “Image” type depends on your uploader; keep as any[] to avoid collisions with DOM Image
   const [images, setImages] = useState([] as any[]);
@@ -539,17 +524,23 @@ export default function ChatIsland({ lang }: { lang: string }) {
       )
     );
 
+  const persistOrder = useRef(new Map<string, symbol>());
   const safePersist = (msgs: Message[], suffix: string) => {
+    const ticket = Symbol();
+    persistOrder.current.set(suffix, ticket);
+    const commit = (value: Message[]) => {
+      if (persistOrder.current.get(suffix) === ticket) writeChatToStorage(value, suffix);
+    };
     if (!hasInlineImages(msgs)) {
-      writeChatToStorage(msgs, suffix);
+      commit(msgs);
       return;
     }
     // Base64 images go to IndexedDB; localStorage only keeps idb:// placeholders.
     stripImagesForStorage(msgs, suffix)
-      .then((stripped) => writeChatToStorage(stripped, suffix))
+      .then(commit)
       .catch((e) => {
         console.warn("Failed to offload images to IndexedDB:", e);
-        writeChatToStorage(msgs, suffix);
+        commit(msgs);
       });
   };
 
@@ -1062,22 +1053,41 @@ export default function ChatIsland({ lang }: { lang: string }) {
     });
   }, [audioFileDict, readAlways, stopList, ttsIdleTick]);
 
-  // 6) Flush throttled persist on unload/hidden
+  // Never write the last rendered snapshot over a newer unpainted stream delta.
   useEffect(() => {
     const flush = () => {
+      const pending = persistThrottleRef.current.pending;
+      if (!pending) return; // Already saved; a stale render must not replace it.
       flushPersistThrottle();
-      safePersist(messages, currentChatSuffix);
+      if (!hasInlineImages(pending.msgs)) return;
+      // IndexedDB promises might not finish once the tab is gone. Use only
+      // media refs already on disk for a synchronous emergency text snapshot.
+      const known = new Map<string, unknown>();
+      try {
+        const existing = JSON.parse(localStorage.getItem("bude-chat-" + pending.suffix) ?? "[]");
+        for (const entry of existing) if (Array.isArray(entry.content)) {
+          for (const part of entry.content) if (part?.id && (part.image_url || part.audio_url)) known.set(part.id, part);
+        }
+      } catch { /* recover text even if there is no prior local copy */ }
+      const snapshot = pending.msgs.map((message) => Array.isArray(message.content)
+        ? { ...message, content: (message.content as any[]).flatMap((part) => {
+          if (!part?.id || !String(part.image_url?.url ?? part.audio_url?.url ?? "").startsWith("data:")) return [part];
+          return known.has(part.id) ? [known.get(part.id)] : [];
+        }) } : message) as Message[];
+      writeChatToStorage(snapshot, pending.suffix);
     };
     const vis = () => {
       if (document.visibilityState === "hidden") flush();
     };
     window.addEventListener("beforeunload", flush);
+    window.addEventListener("pagehide", flush);
     document.addEventListener("visibilitychange", vis);
     return () => {
       window.removeEventListener("beforeunload", flush);
+      window.removeEventListener("pagehide", flush);
       document.removeEventListener("visibilitychange", vis);
     };
-  }, [messages, currentChatSuffix]);
+  }, []);
 
   // ---------- Audio helpers ----------
   const findNextUnplayedAudio = (
@@ -2020,7 +2030,7 @@ export default function ChatIsland({ lang }: { lang: string }) {
 
   // send smart chunks in parallel
   const speakMessageInSmartChunks = (groupIndex: number, fullText: string) => {
-    const chunks = splitIntoSmartChunks(fullText);
+    const chunks = splitIntoSmartChunks(spokenText(fullText, skipCurlyBraces));
     if (chunks.length === 0) return;
 
     // Drop the old audio for this group - both in state and in the ref the
@@ -2203,72 +2213,8 @@ export default function ChatIsland({ lang }: { lang: string }) {
     setImages(images_);
   };
 
-  // ======= TTS CLEANING & CURLY-BRACE STRIPPER =======
-
-  /**
-   * Remove everything inside *balanced* { ... } blocks, including nested ones.
-   * Example:
-   *   "Hello { \"a\": {\"b\": 1} } world" -> "Hello  world"
-   */
-  const stripCurlyBraceBlocks = (s: string): string => {
-    let out = "";
-    let depth = 0;
-    let inString = false;
-    let quote: string | null = null;
-    let escape = false;
-
-    for (let i = 0; i < s.length; i++) {
-      const ch = s[i];
-
-      if (inString) {
-        if (escape) {
-          escape = false;
-          continue;
-        }
-        if (ch === "\\") {
-          escape = true;
-          continue;
-        }
-        if (ch === quote) {
-          inString = false;
-          quote = null;
-          continue;
-        }
-        if (depth === 0) out += ch; // string outside { } should still be kept
-        continue;
-      }
-
-      if (ch === '"' || ch === "'") {
-        if (depth === 0) out += ch;
-        inString = true;
-        quote = ch;
-        continue;
-      }
-
-      if (ch === "{") {
-        depth++;
-        // do not include "{" nor content while depth > 0
-        continue;
-      }
-      if (ch === "}") {
-        if (depth > 0) {
-          depth--;
-          continue;
-        }
-        // stray } outside a block
-        out += ch;
-        continue;
-      }
-
-      if (depth === 0) out += ch;
-      // else inside { ... } -> skip
-    }
-
-    return out;
-  };
-
   const cleanForTTS = (s: string) =>
-    stripJsonLikeBlocks(String(s))
+    s
       .replace(/\*/g, "")
       .replace(
         /[\u{1F1E6}-\u{1F1FF}\u{1F300}-\u{1F5FF}\u{1F600}-\u{1F64F}\u{1F680}-\u{1F6FF}\u{1F700}-\u{1F77F}\u{1F780}-\u{1F7FF}\u{1F800}-\u{1F8FF}\u{1F900}-\u{1F9FF}\u{1FA00}-\u{1FAFF}\u2600-\u26FF\u2700-\u27BF\uFE0F\u200D]/gu,
@@ -2346,42 +2292,6 @@ export default function ChatIsland({ lang }: { lang: string }) {
     return { consume, flush };
   };
 
-  // ======= STREAMING JSON SUPPRESSOR FOR TTS =======
-  type JsonTtsFilterState = { depth: number };
-  const makeJsonTtsFilter = () => {
-    const state: JsonTtsFilterState = { depth: 0 };
-
-    /**
-     * Streaming filter:
-     * - as soon as we see '{', we start "muting" until the matching '}' (depth back to 0)
-     * - everything inside the braces is *never* emitted to TTS
-     * - braces themselves are also not emitted
-     * - depth is kept across chunks
-     */
-    const consume = (chunk: string): string => {
-      let out = "";
-      for (let i = 0; i < chunk.length; i++) {
-        const ch = chunk[i];
-        if (ch === "{") {
-          state.depth++;
-          continue;
-        }
-        if (ch === "}") {
-          if (state.depth > 0) {
-            state.depth--;
-            continue;
-          }
-          // stray closing brace outside a block → keep
-          out += ch;
-          continue;
-        }
-        if (state.depth === 0) out += ch;
-      }
-      return out;
-    };
-
-    return { consume };
-  };
 
   // ---- API helpers ----
   const fetchBildungsplan = async (query_: string, top_n: number) => {
@@ -3819,7 +3729,8 @@ ${result.snapshot}`
     let pendingInstreamTriggers: AutoTrigger[] = [];
 
     const filterThink = makeThinkFilter();
-    const jsonTtsFilter = makeJsonTtsFilter();
+    const notesFilter = createSpeechNotesFilter(skipCurlyBraces);
+    const streamSpeechRevision = speechRevision.current;
 
     const ensureDraft = () => {
       if (assistantDraftIndex !== -1) return;
@@ -4125,12 +4036,13 @@ ${result.snapshot}`
       if (flushed) {
         appendToAssistant(flushed);
         assistantAccum += flushed;
-        const ttsTail = jsonTtsFilter.consume(flushed);
+        const ttsTail = notesFilter.consume(flushed);
         if (ttsTail) {
           ongoingStream.push(ttsTail);
         }
       }
 
+      ongoingStream.push(notesFilter.finish());
       flushPersistThrottle();
 
       if (!gotAnyText) {
@@ -4163,7 +4075,9 @@ ${result.snapshot}`
           const groupIndex = assistantDraftIndex === -1
             ? messagesRef.current.length - 1
             : assistantDraftIndex;
-          getTTS(remaining, groupIndex, `stream${currentAudioIndex}`);
+          if (streamSpeechRevision === speechRevision.current) {
+            getTTS(remaining, groupIndex, `stream${currentAudioIndex}`);
+          }
         }
       }
 
@@ -4254,6 +4168,7 @@ ${result.snapshot}`
         rqLlmModel: settings.rqLlmModel,
         rqVlmModel: settings.rqVlmModel,
         systemPrompt: settings.systemPrompt,
+        speechNotes: skipCurlyBraces,
         // Only the flags travel; the instructions themselves are assembled
         // on the server.
         toolFlags: { ...buildToolFlags(), scratch: !!scratchSnapshot, scratchRequested,
@@ -4346,11 +4261,9 @@ ${result.snapshot}`
         // full text (inkl. JSON) für Trigger-Erkennung
         assistantAccum += chunk;
 
-        // Nur JSON-bereinigten Text in den TTS-Puffer schieben
-        const ttsChunk = jsonTtsFilter.consume(chunk);
+        const ttsChunk = notesFilter.consume(chunk);
 
-        if (ttsChunk) {
-          // TTS buffer (nur Text außerhalb von { ... })
+        if (ttsChunk && streamSpeechRevision === speechRevision.current) {
           ongoingStream.push(ttsChunk);
           // Keep pulling: one arriving delta can complete more than one chunk.
           // A sentence shorter than MIN_TTS_WORDS stays in the buffer and is
@@ -4362,7 +4275,7 @@ ${result.snapshot}`
             // eine Anfrage kostet rund 1,3 s Fixaufwand, siehe ttsChunks.ts.
             const next = takeSpeechChunk(
               combined,
-              currentAudioIndex === 0 ? MIN_TTS_WORDS : MIN_TTS_WORDS_FOLLOWUP,
+              currentAudioIndex === 1 ? MIN_TTS_WORDS : MIN_TTS_WORDS_FOLLOWUP,
             );
             if (!next) break;
             const groupIndex = assistantDraftIndex === -1
@@ -4491,9 +4404,10 @@ ${result.snapshot}`
       return;
     }
 
-    // Optionally strip JSON / { ... }-blocks before cleaning for TTS
-    const baseText = skipCurlyBraces ? stripCurlyBraceBlocks(text) : text;
-    const ttsText = cleanForTTS(baseText);
+    // Normal replies were already filtered before splitting into clips.
+    const ttsText = cleanForTTS(sourceFunction === "stream"
+      ? spokenText(text, skipCurlyBraces)
+      : text);
 
     const slotIdx = indexFromSourceFunction(sourceFunction);
 
@@ -4506,7 +4420,9 @@ ${result.snapshot}`
     }
 
     // Queue the TTS fetch
+    const notesRevision = speechRevision.current;
     scheduleTTSJob(async () => {
+      if (notesRevision !== speechRevision.current) return;
       const controller = new AbortController();
       const timeoutId = setTimeout(
         () => controller.abort(),
@@ -4518,6 +4434,7 @@ ${result.snapshot}`
           headers: { "Content-Type": "application/json" },
           body: JSON.stringify({
             text: ttsText,
+            skipCurlyBraces: false,
             textPosition: sourceFunction,
             voice: lang === "en" ? "Stefanie" : "Florian",
             ttsKey: settings.ttsKey,
@@ -4537,6 +4454,7 @@ ${result.snapshot}`
         const contentType = response.headers.get("Content-Type") ||
           "audio/mpeg";
         const audioData = await response.arrayBuffer();
+        if (notesRevision !== speechRevision.current) return;
         if (audioData.byteLength === 0) {
           throw new Error("TTS returned an empty audio body");
         }
@@ -4586,6 +4504,7 @@ ${result.snapshot}`
           clearManualSpeak(groupIndex);
         }
       } catch (error) {
+        if (notesRevision !== speechRevision.current) return;
         console.error("Error fetching TTS:", error);
         // Reserve the index with a placeholder so the following chunks keep
         // playing instead of waiting on a clip that will never exist.
@@ -4652,6 +4571,17 @@ ${result.snapshot}`
   };
 
   // ---------- Chat management ----------
+  const previousSpeechNotes = useRef(skipCurlyBraces);
+  useEffect(() => {
+    if (previousSpeechNotes.current === skipCurlyBraces) return;
+    previousSpeechNotes.current = skipCurlyBraces;
+    speechRevision.current++;
+    playSessionRef.current++;
+    stopAndResetAudio();
+    audioFileDictRef.current = {};
+    pendingManualSpeakRef.current.clear();
+  }, [skipCurlyBraces]);
+
   const startNewChat = () => {
     const maxValueInChatSuffix = Math.max(
       ...localStorageKeys.map((key) => Number(key.slice(10))),
@@ -5048,13 +4978,13 @@ ${result.snapshot}`
         }}
         readAlways={readAlways}
         autoScroll={autoScroll}
-        skipCurlyBraces={skipCurlyBraces} // NEW
+        skipCurlyBraces={skipCurlyBraces}
         audioFileDict={audioFileDict}
         currentEditIndex={currentEditIndex!}
         onSpeakAtGroupIndexAction={handleOnSpeakAtGroupIndexAction}
         onToggleReadAlwaysAction={() => toggleReadAlways(!readAlways)}
         onToggleAutoScrollAction={() => toggleAutoScroll(!autoScroll)}
-        onToggleSkipCurlyBracesAction={() => setSkipCurlyBraces((v) => !v)} // NEW
+        onToggleSkipCurlyBracesAction={() => setSkipCurlyBraces(!skipCurlyBraces)}
         onRefreshAction={handleRefreshAction}
         onEditAction={handleEditAction}
         onUploadActionToMessages={handleUploadActionToMessages}

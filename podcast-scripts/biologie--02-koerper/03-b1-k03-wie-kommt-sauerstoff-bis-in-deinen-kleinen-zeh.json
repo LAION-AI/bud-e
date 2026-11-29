@@ -1,0 +1,52 @@
+{
+  "pathFile": "03-b1-k-03.json",
+  "title": "Wie kommt Sauerstoff bis in deinen kleinen Zeh?",
+  "thinkingAfter": [
+    6,
+    13,
+    19
+  ],
+  "coverage": {
+    "screens": [
+      "Warum braucht Blut einen Rückweg?",
+      "Warum gibt es zwei Kreislaufabschnitte?",
+      "Sind Arterien immer sauerstoffreich?",
+      "Was verrät dir dein Puls?",
+      "Was kannst du jetzt erklären?"
+    ],
+    "cloze": [
+      "Herz",
+      "Kreislauf",
+      "Lungenkreislauf",
+      "Körperkreislauf",
+      "Arterien",
+      "Venen",
+      "Kapillaren",
+      "Herzfrequenz"
+    ],
+    "compare": "Den geschlossenen Weg eines roten Blutkörperchens durch rechte Herzhälfte, Lunge, linke Herzhälfte und Körper beschreiben.",
+    "reflect": "Eine fiktiv vertauschte Kreislaufskizze berichtigen und die Verbindung beider Abschnitte erläutern."
+  },
+  "turns": [
+    "Die Lunge liegt nicht neben deinem kleinen Zeh. Wie erreicht Sauerstoff trotzdem Zellen in weit entfernten Körperteilen?",
+    "Das Herz treibt Blut durch einen geschlossenen Kreislauf. Blut wird nicht nur einmal zum Fuß geschickt und dort verbraucht.",
+    "Es kehrt zurück. Diese ständige Bewegung verteilt Stoffe und Wärme über verbundene Hin- und Rückwege.",
+    "Im Lungenkreislauf gelangt Blut zur Lunge und nimmt Sauerstoff auf. Im Körperkreislauf versorgt es andere Organe.",
+    "Die rechte und linke Herzhälfte arbeiten zusammen. Sauerstoffarmes und sauerstoffreiches Blut bleiben im gesunden menschlichen Herzen weitgehend getrennt.",
+    "Die beiden Kreislaufabschnitte sind verbunden und keine unabhängigen Ringe. Zeichne eine Pfeilfolge zwischen Herz, Lunge und Körper.",
+    "Welche Gefäße führen nun in welche Richtung? Ihre Namen beschreiben die Richtung des Blutflusses bezogen auf das Herz.",
+    "Arterien führen vom Herzen weg. Venen führen zum Herzen hin. Das sagt nicht allein, wie viel Sauerstoff das Blut enthält.",
+    "Die Lungenarterie führt sauerstoffarmes Blut vom Herzen zur Lunge. Ihr Name passt zur Richtung, nicht zu einem immer hohen Sauerstoffgehalt.",
+    "Kapillaren sind feinste Gefäße, die beide Seiten verbinden und Stoffaustausch ermöglichen. Sauerstoff kann so Gewebe und Zellen erreichen.",
+    "Blau in einer Kreislaufzeichnung ist eine Farbkonvention. Es erklärt nicht für sich allein die wirkliche Farbe des Blutes.",
+    "Verfolge ein rotes Blutkörperchen gedanklich vom Körper zur rechten Herzhälfte, weiter zur Lunge und anschließend zur linken Herzhälfte.",
+    "Von dort führt sein Weg in den Körperkreislauf und schließlich zurück zum Herzen. Warum braucht diese Reise einen Rückweg?",
+    "Die Herzfrequenz zählt Herzschläge pro Zeit. Belastung, Aufregung und weitere Bedingungen können sie beeinflussen.",
+    "Für einen fairen Vergleich brauchst du ähnliche Messbedingungen und mehrere Beobachtungen. Ein einzelner Wert ist keine Diagnose.",
+    "Du musst für diese Aufgabe keine eigenen Pulswerte messen oder persönliche Körperdaten angeben. Ein erfundenes Beispiel oder eine Skizze genügt.",
+    "Ein Plan behauptet: Körper, linke Herzhälfte, Lunge, rechte Herzhälfte, Körper. Was ist an dieser Reihenfolge vertauscht?",
+    "Korrigiere den Plan und erkläre, warum Lungenkreislauf und Körperkreislauf miteinander verbunden sind. Wo wird Sauerstoff aufgenommen?",
+    "Für den Lückentext helfen Herz, Kreislauf, Lungenkreislauf, Körperkreislauf, Arterien, Venen, Kapillaren und Herzfrequenz.",
+    "Beantworte die Einstiegsfrage mit zwei Fachbegriffen. Welche eigene Frage zum Weg des Sauerstoffs bleibt für dich offen?"
+  ]
+}

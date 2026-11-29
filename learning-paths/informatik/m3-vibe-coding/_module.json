@@ -1,0 +1,15 @@
+{
+  "key": "m3-vibe-coding",
+  "title": {
+    "de": "Vibe Coding: deine Ideen werden Programme",
+    "en": "Vibe coding: turn ideas into programs"
+  },
+  "description": {
+    "de": "Mit KI ein kleines Python-Browserspiel entwickeln, den Code verstehen und gezielt verändern. Danach erkundest du Notebooks und Python-Dateien als Zusatzwege.",
+    "en": "Develop a small Python browser game with AI, understand its code and change it deliberately. Then explore notebooks and Python files as additional routes."
+  },
+  "icon": "🎮",
+  "accent": "violet",
+  "badge": "M3+",
+  "level": "sek1"
+}

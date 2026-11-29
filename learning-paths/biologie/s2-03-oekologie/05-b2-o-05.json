@@ -1,0 +1,359 @@
+{
+  "key": "b2-o05-wie-pruefst-du-ob-eine-wiese-wirklich-artenreicher-geworden-ist",
+  "title": {
+    "de": "Wie prüfst du, ob eine Wiese wirklich artenreicher geworden ist?",
+    "en": "How can you test whether a meadow gained species?"
+  },
+  "summary": {
+    "de": "Die neue Blühwiese sieht bunt aus. Ist sie wirklich artenreicher geworden? Plane einen fairen Vergleich statt eines überzeugenden Vorher-nachher-Fotos.",
+    "en": "The new flower meadow looks colourful. Has it really become more diverse? Plan a fair comparison rather than a convincing before-and-after photo."
+  },
+  "icon": "🌍",
+  "accent": "teal",
+  "minutes": 25,
+  "screens": [
+    {
+      "key": "entdecken-1",
+      "title": {
+        "de": "Reicht ein schönes Foto als Nachweis?",
+        "en": "Is an attractive photograph enough evidence?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Die neue Blühwiese sieht bunt aus. Ist sie wirklich artenreicher geworden? Plane einen fairen Vergleich statt eines überzeugenden Vorher-nachher-Fotos. Eine Untersuchungsfrage muss festlegen, was mehr Vielfalt bedeutet. Artenzahl und Häufigkeit sind unterschiedliche Größen. Eine günstige Jahreszeit oder andere Beobachtungsdauer können Ergebnisse verändern. Ein Vergleich braucht deshalb einen nachvollziehbaren Stichprobenplan statt nur zwei besonders überzeugender Bilder.",
+            "en": "The new flower meadow looks colourful. Has it really become more diverse? Plan a fair comparison rather than a convincing before-and-after photo. A research question must define diversity. Species count and abundance differ. Season and observation duration affect findings. Comparisons require a sampling plan, not selected photographs."
+          }
+        },
+        {
+          "kind": "table",
+          "caption": {
+            "de": "Fiktive gleich große Flächen, gleiche Beobachtungszeit",
+            "en": "Fictional equal areas, equal observation time"
+          },
+          "head": [
+            {
+              "de": "Beobachtung",
+              "en": "Observation"
+            },
+            {
+              "de": "Fläche A",
+              "en": "Site A"
+            },
+            {
+              "de": "Fläche B",
+              "en": "Site B"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "de": "Art X: Individuen",
+                "en": "Species X: individuals"
+              },
+              {
+                "de": "8",
+                "en": "8"
+              },
+              {
+                "de": "12",
+                "en": "12"
+              }
+            ],
+            [
+              {
+                "de": "Art Y: Individuen",
+                "en": "Species Y: individuals"
+              },
+              {
+                "de": "2",
+                "en": "2"
+              },
+              {
+                "de": "0",
+                "en": "0"
+              }
+            ],
+            [
+              {
+                "de": "Art Z: Individuen",
+                "en": "Species Z: individuals"
+              },
+              {
+                "de": "1",
+                "en": "1"
+              },
+              {
+                "de": "0",
+                "en": "0"
+              }
+            ],
+            [
+              {
+                "de": "Erfasste Arten",
+                "en": "Recorded species"
+              },
+              {
+                "de": "3",
+                "en": "3"
+              },
+              {
+                "de": "1",
+                "en": "1"
+              }
+            ]
+          ],
+          "highlightFirst": true
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Warum sind zwei Fotos zu verschiedenen Jahreszeiten kein fairer Erfolgsnachweis? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "Why are two photos from different seasons not a fair success test? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-2",
+      "title": {
+        "de": "Wie werden Flächen vergleichbar?",
+        "en": "How can sites become comparable?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Ein Transekt ist eine festgelegte Untersuchungsstrecke; Quadrate begrenzen Probeflächen. Notiere Umweltfaktoren und Bestimmungsverfahren. Qualitative Erfassung nennt vorkommende Arten. Die gewählte Methode beeinflusst, welche Organismen du überhaupt bemerkst. Vergleichbarkeit entsteht nicht automatisch durch gleiche Bildgröße.",
+            "en": "A transect is a defined sampling line; quadrats define areas. Record conditions and identification methods. Qualitative surveys list species. Method choice affects which organisms are detected."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Was legt ein Transekt fest, und was ein Probeflächenquadrat? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "What does a transect define, and what does a sample quadrat define? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-3",
+      "title": {
+        "de": "Was ergänzt Zählen?",
+        "en": "What does counting add?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Quantitative Erfassung betrachtet Anzahl, Dichte oder Häufigkeit. Wiederholungen helfen, Schwankungen abzuschätzen. Unsichere Bestimmungen müssen markiert werden. Eine App kann unterstützen, ersetzt aber keine Prüfung erkennbarer Merkmale. Mehr Zahlen bedeuten nur dann mehr Aussage, wenn die Erhebung sinnvoll ist.",
+            "en": "Quantitative surveys measure counts, density or frequency. Repetitions estimate variability. Mark uncertain identifications; apps do not replace checking features. More numbers help only with sound sampling."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Warum solltest du eine unsichere Artbestimmung markieren statt sie als sicher mitzuzählen? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "Why mark an uncertain identification instead of counting it as certain? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-4",
+      "title": {
+        "de": "Wie bleibt die Untersuchung schonend?",
+        "en": "How can the study avoid harm?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Feldarbeit soll den Lebensraum möglichst wenig verändern. Keine seltenen Arten entnehmen und Tiere nicht unnötig stören. Dokumentation macht Entscheidungen und Grenzen nachvollziehbar. Ein Managementerfolg braucht geeignete Daten über Zeit, nicht nur einen begeisterten Bericht nach einem einzigen Besuch.",
+            "en": "Fieldwork should minimise disturbance and avoid collecting rare organisms. Documentation makes choices and limits transparent. Management success requires suitable evidence over time, not one enthusiastic visit."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Wie könntest du Arten erfassen, ohne sie mitzunehmen oder unnötig zu stören? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "How could you record species without removing or unnecessarily disturbing them? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "zusammenhaenge",
+      "title": {
+        "de": "Was kannst du jetzt erklären?",
+        "en": "What can you explain now?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Zurück zur Einstiegsfrage: „Wie prüfst du, ob eine Wiese wirklich artenreicher geworden ist?“ Die Merktabelle verbindet die vier Erklärungen. Wähle zwei davon und zeige, wie sie dir beim Beantworten helfen.",
+            "en": "Return to the opening question: “How can you test whether a meadow gained species?” The memory table connects four explanations. Choose two and show how they help you answer it."
+          }
+        },
+        {
+          "kind": "table",
+          "caption": {
+            "de": "Vier Zusammenhänge zum Merken",
+            "en": "Four connections to remember"
+          },
+          "head": [
+            {
+              "de": "Deine Frage",
+              "en": "Your question"
+            },
+            {
+              "de": "Die wichtige Idee",
+              "en": "The important idea"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "de": "Reicht ein schönes Foto als Nachweis?",
+                "en": "Is an attractive photograph enough evidence?"
+              },
+              {
+                "de": "Eine Untersuchungsfrage muss festlegen, was mehr Vielfalt bedeutet.",
+                "en": "A research question must define diversity."
+              }
+            ],
+            [
+              {
+                "de": "Wie werden Flächen vergleichbar?",
+                "en": "How can sites become comparable?"
+              },
+              {
+                "de": "Ein Transekt ist eine festgelegte Untersuchungsstrecke; Quadrate begrenzen Probeflächen.",
+                "en": "A transect is a defined sampling line; quadrats define areas."
+              }
+            ],
+            [
+              {
+                "de": "Was ergänzt Zählen?",
+                "en": "What does counting add?"
+              },
+              {
+                "de": "Quantitative Erfassung betrachtet Anzahl, Dichte oder Häufigkeit.",
+                "en": "Quantitative surveys measure counts, density or frequency."
+              }
+            ],
+            [
+              {
+                "de": "Wie bleibt die Untersuchung schonend?",
+                "en": "How can the study avoid harm?"
+              },
+              {
+                "de": "Feldarbeit soll den Lebensraum möglichst wenig verändern.",
+                "en": "Fieldwork should minimise disturbance and avoid collecting rare organisms."
+              }
+            ]
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "🧩",
+          "title": {
+            "de": "Dein nächster Schritt",
+            "en": "Your next step"
+          },
+          "text": {
+            "de": "Beantworte die Einstiegsfrage mit zwei passenden Fachbegriffen. Ergänze ein eigenes Beispiel oder eine Frage, die noch offen ist. Danach kommen die drei Abschlussaufgaben.",
+            "en": "Answer the opening question using two relevant terms. Add your own example or an unresolved question. The three final activities follow next."
+          }
+        },
+        {
+          "kind": "sources",
+          "items": [
+            {
+              "label": {
+                "de": "Hamburg: Biologie, Studienstufe",
+                "en": "Hamburg: biology, upper secondary"
+              },
+              "url": "https://dokumente.hamburg.de/resource/blob/123038/52efc40f9172394cea670444018b89a3/biologie-gyo-2022-data.pdf#page=20"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "kind": "cloze",
+      "title": {
+        "de": "1. Lückentext",
+        "en": "1. Fill in the blanks"
+      },
+      "intro": {
+        "de": "Ergänze die acht Lücken mit passenden Begriffen aus den Erklärungen. Du darfst zurückblättern.",
+        "en": "Complete the eight gaps using terms from the explanations. You may look back."
+      },
+      "text": {
+        "de": "Zur Erinnerung: ___ und Häufigkeit sind unterschiedliche Größen. Ein Vergleich braucht deshalb einen nachvollziehbaren ___ statt nur zwei besonders überzeugender Bilder. Ein ___ ist eine festgelegte Untersuchungsstrecke; Quadrate begrenzen Probeflächen. ___ Erfassung nennt vorkommende Arten. ___ Erfassung betrachtet Anzahl, Dichte oder Häufigkeit. ___ helfen, Schwankungen abzuschätzen. ___ soll den Lebensraum möglichst wenig verändern. ___ macht Entscheidungen und Grenzen nachvollziehbar.",
+        "en": "Remember: ___ and abundance differ. Comparisons require a ___, not selected photographs. A ___ is a defined sampling line; quadrats define areas. ___ surveys list species. ___ surveys measure counts, density or frequency. ___ estimate variability. ___ should minimise disturbance and avoid collecting rare organisms. ___ makes choices and limits transparent."
+      }
+    },
+    {
+      "kind": "compare",
+      "title": {
+        "de": "2. Erklären und vergleichen",
+        "en": "2. Explain and compare"
+      },
+      "intro": {
+        "de": "Erkläre den Zusammenhang in drei bis fünf Sätzen. Nutze passende Begriffe und begründe deine Antwort.",
+        "en": "Explain the connection in three to five sentences. Use relevant terms and justify your answer."
+      },
+      "text": {
+        "de": "Ein Team zählt auf der neuen Blühwiese im Juni 30 Minuten lang Arten, auf der alten Fläche aber im November nur 5 Minuten. Verbessere den Plan und begründe zwei Änderungen.",
+        "en": "A team surveys a new flower meadow for 30 minutes in June but the old area for 5 minutes in November. Improve the plan and justify two changes."
+      }
+    },
+    {
+      "kind": "reflect",
+      "title": {
+        "de": "3. Deine Idee für den Alltag",
+        "en": "3. Your idea for everyday life"
+      },
+      "intro": {
+        "de": "Entwickle eine eigene Idee und begründe sie. Mehrere Antworten sind möglich; entscheidend ist deine nachvollziehbare Erklärung.",
+        "en": "Develop and justify your own idea. Several answers are possible; what matters is your reasoning."
+      },
+      "text": {
+        "de": "Entwirf eine schonende Untersuchung zur Wirkung einer Schulhofmaßnahme.",
+        "en": "Design a non-harmful study of a school-ground improvement measure."
+      }
+    }
+  ]
+}

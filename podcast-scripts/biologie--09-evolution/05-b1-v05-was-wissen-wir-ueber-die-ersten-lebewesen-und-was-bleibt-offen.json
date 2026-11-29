@@ -1,0 +1,33 @@
+{
+  "pathFile": "05-b1-v-05.json",
+  "title": "Was wissen wir über die ersten Lebewesen – und was bleibt offen?",
+  "coverage": {
+    "screens": ["Ist Lebensentstehung dieselbe Frage wie Evolution?", "Welche Bedingungen könnten wichtig gewesen sein?", "Was können Experimente prüfen?", "Warum gehören offene Fragen zur Wissenschaft?", "Was kannst du jetzt erklären?"],
+    "cloze": ["Evolution", "Lebensentstehung", "Bausteine", "Modell", "Experiment", "Kontrolle", "Hypothese", "Spekulation"],
+    "compare": "Einen experimentellen Befund zu einem organischen Baustein von einer weitergehenden Ursprungserklärung abgrenzen.",
+    "reflect": "Eine neugierig machende Museumstafel entwerfen, die Befunde und offene Fragen unterscheidet."
+  },
+  "thinkingAfter": [6, 13, 19],
+  "turns": [
+    "Wie könnte erstes Leben aus unbelebten Stoffen entstanden sein? Und was können wir über spätere Veränderungen von Lebewesen erfahren?",
+    "Das sind verwandte, aber unterschiedliche Forschungsfragen. Evolution untersucht Veränderungen von Populationen und ihre Abstammung über Generationen.",
+    "Die Frage nach Lebensentstehung betrifft dagegen den Übergang zu ersten lebenden Systemen. Sie fragt nach einem früheren Abschnitt.",
+    "Eine offene Frage zum Anfang widerlegt nicht die Belege für spätere Evolution. Welche Frage untersucht also welche Zeit und welchen Vorgang?",
+    "Die frühe Erde bot andere Bedingungen als heute. Forschende untersuchen Modelle, wie unter möglichen Bedingungen bestimmte Schritte ablaufen könnten.",
+    "Chemische Bausteine, Energiequellen und abgegrenzte Bereiche sind mögliche Teile solcher Modelle. Eine bloße Liste erklärt aber noch keinen gesamten Übergang.",
+    "Ein Modell beschreibt eine untersuchte Möglichkeit. Es beweist nicht automatisch, dass genau dieser Weg historisch stattgefunden hat.",
+    "Wie lässt sich eine solche Möglichkeit prüfen? Ein Experiment kann zeigen, ob ein Teilprozess unter bestimmten Bedingungen abläuft.",
+    "Kontrolle und Vergleich helfen dabei zu erkennen, welche Bedingungen für das beobachtete Ergebnis wichtig sein könnten.",
+    "Ein einzelner Versuch stellt jedoch nicht die gesamte frühe Erde nach. Er prüft einen begrenzten Ausschnitt unter festgelegten Bedingungen.",
+    "Wenn im Versuch ein organischer Baustein entsteht, ist das ein Befund zu diesen Bedingungen. Es erklärt für sich allein nicht die gesamte Lebensentstehung.",
+    "Die Behauptung, genau so sei das erste Leben entstanden, reicht also über diesen beschriebenen Befund hinaus.",
+    "Überlege selbst: Welche zusätzliche Information bräuchtest du, um zwischen einer möglichen Reaktion und einem historischen Ablauf zu unterscheiden?",
+    "Mehrere passende Befunde und klar begrenzte Schlussfolgerungen stärken eine Erklärung. Offene Fragen gehören dabei zur wissenschaftlichen Arbeit.",
+    "Unterscheide Befund, Hypothese und Spekulation. Eine prüfbare Hypothese schlägt eine Erklärung vor, die weitere Beobachtungen untersuchen können.",
+    "Eine Museumstafel darf neugierig machen, ohne eine unbewiesene Geschichte als sicher auszugeben. Wie könnte eine vorsichtige Überschrift lauten?",
+    "Beantworte die Einstiegsfrage mit zwei Fachbegriffen und ergänze eine offene Frage oder ein Beispiel.",
+    "Für den Lückentext helfen Evolution, Lebensentstehung, Bausteine, Modell, Experiment, Kontrolle, Hypothese und Spekulation.",
+    "Beim Vergleich ordne den Befund eines organischen Bausteins und die Behauptung eines exakt bekannten Ursprungs getrennt ein.",
+    "Entwirf schließlich deine eigene Museumstafel: Was ist belegt, was eine untersuchte Möglichkeit, und welche Frage bleibt offen?"
+  ]
+}

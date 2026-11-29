@@ -1,0 +1,286 @@
+{
+  "key": "b1-n04-warum-bleibt-dein-blutzucker-nicht-einfach-immer-gleich",
+  "title": {
+    "de": "Warum bleibt dein Blutzucker nicht einfach immer gleich?",
+    "en": "Why does blood sugar not stay constant by itself?"
+  },
+  "summary": {
+    "de": "Nach dem Essen und zwischen Mahlzeiten braucht dein Körper Zucker im Blut. Wie hält er die Menge im passenden Bereich, ohne dass du daran denken musst?",
+    "en": "After eating and between meals, your body needs sugar in the blood. How does it keep the amount within a suitable range without you thinking about it?"
+  },
+  "icon": "👁️",
+  "accent": "violet",
+  "minutes": 20,
+  "screens": [
+    {
+      "key": "entdecken-1",
+      "title": {
+        "de": "Wie kommen Botschaften zu entfernten Zellen?",
+        "en": "How do messages reach distant cells?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Nach dem Essen und zwischen Mahlzeiten braucht dein Körper Zucker im Blut. Wie hält er die Menge im passenden Bereich, ohne dass du daran denken musst? Hormone sind Botenstoffe. Sie gelangen zu Zielzellen, die passende Bindungsstellen besitzen. Ein Hormon wirkt deshalb nicht einfach auf jede Zelle gleich. Die Vorstellung einer Nachricht hilft, solange du nicht annimmst, Zellen würden Wörter lesen oder Absichten verstehen.",
+            "en": "After eating and between meals, your body needs sugar in the blood. How does it keep the amount within a suitable range without you thinking about it? Hormones are chemical messengers acting on target cells with suitable binding sites. Not every cell responds equally. The message analogy does not mean cells read words or intentions."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Warum wirkt ein Hormon nicht auf jede Zelle gleich? Nutze den Vergleich mit einer passenden Nachricht. Ein Satz oder eine kleine Skizze reicht.",
+            "en": "Why does a hormone not affect every cell equally? Use the idea of a message for a particular recipient. One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-2",
+      "title": {
+        "de": "Warum braucht der Körper Regelung?",
+        "en": "Why does the body need regulation?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Nach einer Mahlzeit können sich Stoffmengen im Blut verändern. Ein Regelkreis verbindet Erfassung, Reaktion und Rückmeldung. Rückkopplung bedeutet, dass ein Ergebnis die weitere Steuerung beeinflusst. So kann ein System Schwankungen begrenzen, ohne völlig unveränderlich zu sein.",
+            "en": "After a meal, blood composition changes. A control loop connects detection, response and feedback. Feedback means an outcome affects further control, limiting fluctuations without eliminating all change."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Eine Heizung schaltet bei erreichter Temperatur herunter. Was wäre hier die Rückmeldung? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "A heater turns down when the temperature reaches its target. What is the feedback here? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-3",
+      "title": {
+        "de": "Wie hilft das Blutzuckermodell?",
+        "en": "How does the blood-sugar model help?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Insulin unterstützt unter anderem Aufnahme und Speicherung von Glucose. Glucagon fördert unter geeigneten Bedingungen die Bereitstellung von Glucose. Diese gegensinnigen Wirkungen helfen bei der Blutzuckerregulation. Das vereinfachte Modell erklärt Zusammenhänge, aber keine individuelle Erkrankung oder richtige Medikamentendosis.",
+            "en": "Insulin supports glucose uptake and storage. Glucagon supports glucose availability under appropriate conditions. Their opposing effects help blood-sugar regulation. This model cannot diagnose disease or determine medication."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Glucose ist ein Zucker. Welche unterschiedlichen Aufgaben haben Insulin und Glucagon im vereinfachten Modell? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "Glucose is a sugar. What different roles do insulin and glucagon have in the simplified model? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-4",
+      "title": {
+        "de": "Ist mehr Hormon immer besser?",
+        "en": "Is more hormone always better?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Entscheidend sind Bedarf, Konzentration und Reaktion des Systems. Eine Regelung ist keine Rangliste: Besonders viel bedeutet nicht automatisch besonders gesund. Vergleiche ein Modell mit einer Heizung und benenne auch Grenzen. Der Körper hat viele miteinander verbundene Regelungen, keine einzige einfache Stellschraube.",
+            "en": "Effects depend on need, concentration and system response. More is not automatically healthier. Compare regulation with a thermostat, but state its limits: bodies contain many interacting control processes."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Korrigiere: „Wenn ein Hormon hilft, muss möglichst viel davon immer besser sein.“ Ein Satz oder eine kleine Skizze reicht.",
+            "en": "Correct this claim: “If a hormone helps, having as much as possible must always be better.” One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "zusammenhaenge",
+      "title": {
+        "de": "Was kannst du jetzt erklären?",
+        "en": "What can you explain now?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Zurück zur Einstiegsfrage: „Warum bleibt dein Blutzucker nicht einfach immer gleich?“ Die Merktabelle verbindet die vier Erklärungen. Wähle zwei davon und zeige, wie sie dir beim Beantworten helfen.",
+            "en": "Return to the opening question: “Why does blood sugar not stay constant by itself?” The memory table connects four explanations. Choose two and show how they help you answer it."
+          }
+        },
+        {
+          "kind": "table",
+          "caption": {
+            "de": "Vier Zusammenhänge zum Merken",
+            "en": "Four connections to remember"
+          },
+          "head": [
+            {
+              "de": "Deine Frage",
+              "en": "Your question"
+            },
+            {
+              "de": "Die wichtige Idee",
+              "en": "The important idea"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "de": "Wie kommen Botschaften zu entfernten Zellen?",
+                "en": "How do messages reach distant cells?"
+              },
+              {
+                "de": "Hormone sind Botenstoffe.",
+                "en": "Hormones are chemical messengers acting on target cells with suitable binding sites."
+              }
+            ],
+            [
+              {
+                "de": "Warum braucht der Körper Regelung?",
+                "en": "Why does the body need regulation?"
+              },
+              {
+                "de": "Bei Rückkopplung beeinflusst das Ergebnis die weitere Steuerung; so werden Schwankungen begrenzt.",
+                "en": "In feedback, an outcome affects further control, helping limit fluctuations."
+              }
+            ],
+            [
+              {
+                "de": "Wie hilft das Blutzuckermodell?",
+                "en": "How does the blood-sugar model help?"
+              },
+              {
+                "de": "Insulin unterstützt unter anderem Aufnahme und Speicherung von Glucose.",
+                "en": "Insulin supports glucose uptake and storage."
+              }
+            ],
+            [
+              {
+                "de": "Ist mehr Hormon immer besser?",
+                "en": "Is more hormone always better?"
+              },
+              {
+                "de": "Entscheidend sind Bedarf, Konzentration und Reaktion des Systems.",
+                "en": "Effects depend on need, concentration and system response."
+              }
+            ]
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "🧩",
+          "title": {
+            "de": "Dein nächster Schritt",
+            "en": "Your next step"
+          },
+          "text": {
+            "de": "Beantworte die Einstiegsfrage mit zwei passenden Fachbegriffen. Ergänze ein eigenes Beispiel oder eine Frage, die noch offen ist. Danach kommen die drei Abschlussaufgaben.",
+            "en": "Answer the opening question using two relevant terms. Add your own example or an unresolved question. The three final activities follow next."
+          }
+        },
+        {
+          "kind": "sources",
+          "items": [
+            {
+              "label": {
+                "de": "Hamburg: Biologie, Gymnasium",
+                "en": "Hamburg: biology curriculum"
+              },
+              "url": "https://dokumente.hamburg.de/resource/blob/798502/841e2c216f485a6f79d3e6705a65294d/biologie-data.pdf#page=23"
+            },
+            {
+              "label": {
+                "de": "Hamburg: Biologie, Stadtteilschule",
+                "en": "Hamburg: comprehensive school biology"
+              },
+              "url": "https://dokumente.hamburg.de/resource/blob/798368/4a4ae47a31b14fb40d06d07b4ebfe405/biologie-data.pdf#page=26"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "kind": "cloze",
+      "title": {
+        "de": "1. Lückentext",
+        "en": "1. Fill in the blanks"
+      },
+      "intro": {
+        "de": "Ergänze die acht Lücken mit passenden Begriffen aus den Erklärungen. Du darfst zurückblättern.",
+        "en": "Complete the eight gaps using terms from the explanations. You may look back."
+      },
+      "text": {
+        "de": "Zur Erinnerung: ___ sind Botenstoffe. Sie gelangen zu ___, die passende Bindungsstellen besitzen. Ein ___ verbindet Erfassung, Reaktion und Rückmeldung. ___ bedeutet, dass ein Ergebnis die weitere Steuerung beeinflusst. ___ unterstützt unter anderem Aufnahme und Speicherung von Glucose. ___ fördert unter geeigneten Bedingungen die Bereitstellung von Glucose. Entscheidend sind Bedarf, ___ und Reaktion des Systems. Vergleiche ein Modell mit einer ___ und benenne auch Grenzen.",
+        "en": "Remember: ___ are chemical messengers acting on ___ with suitable binding sites. A ___ connects detection, response and ___. ___ supports glucose uptake and storage. ___ supports glucose availability under appropriate conditions. Effects depend on need, ___ and system response. Compare regulation with a ___, but state its limits: bodies contain many interacting control processes."
+      }
+    },
+    {
+      "kind": "compare",
+      "title": {
+        "de": "2. Erklären und vergleichen",
+        "en": "2. Explain and compare"
+      },
+      "intro": {
+        "de": "Erkläre den Zusammenhang in drei bis fünf Sätzen. Nutze passende Begriffe und begründe deine Antwort.",
+        "en": "Explain the connection in three to five sentences. Use relevant terms and justify your answer."
+      },
+      "text": {
+        "de": "Erkläre, warum gegensinnige Wirkungen gemeinsam stabilisieren können.",
+        "en": "Explain why opposing effects can stabilise a system."
+      }
+    },
+    {
+      "kind": "reflect",
+      "title": {
+        "de": "3. Deine Idee für den Alltag",
+        "en": "3. Your idea for everyday life"
+      },
+      "intro": {
+        "de": "Entwickle eine eigene Idee und begründe sie. Mehrere Antworten sind möglich; entscheidend ist deine nachvollziehbare Erklärung.",
+        "en": "Develop and justify your own idea. Several answers are possible; what matters is your reasoning."
+      },
+      "text": {
+        "de": "Korrigiere eine fehlerhafte Aussage über „mehr Hormon ist besser“.",
+        "en": "Correct a fictional claim that more of a hormone must always be better."
+      }
+    }
+  ]
+}

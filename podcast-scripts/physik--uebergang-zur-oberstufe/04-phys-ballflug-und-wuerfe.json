@@ -1,0 +1,31 @@
+{
+ "pathFile":"04-ballflug-und-wuerfe.json", "title":"Warum fliegt ein Ball im Bogen?",
+ "coverage":{"screens":["Zwei Richtungen, eine gemeinsame Uhr","Am höchsten Punkt steht nicht alles still","Ist 45 Grad immer am besten?","Warum echte Bälle vom Bogen abweichen"],"cloze":["Gewichtskraft","Richtungen","gleich","senkrechte","Parabel","Reichweite","Luftwiderstand","Magnus"],"compare":"Geschwindigkeit und Beschleunigung am Scheitelpunkt eines schrägen Wurfs ohne Luftwiderstand vergleichen.","reflect":"Die 45-Grad-Behauptung durch Modellbedingungen und eine ungeeignete Basketballsituation ergänzen."},
+ "thinkingAfter":[6,13,20],
+ "turns":[
+  "Ein Basketball verlässt die Hand und fliegt im Bogen. Braucht er nach dem Loslassen weiter einen Schub nach vorn?",
+  "Im ersten Modell nicht: Nach dem Loslassen wirkt nur die Gewichtskraft nach unten. Luftwiderstand und Drehung lassen wir zunächst weg.",
+  "Bewegung braucht keine dauernde Kraft in Bewegungsrichtung. Wir zerlegen sie gedanklich in waagerechten und senkrechten Anteil.",
+  "Waagerecht bleibt die Geschwindigkeit im Modell gleich. Senkrecht ändert die Gewichtskraft die Geschwindigkeit fortlaufend.",
+  "Beide Anteile gehören zu demselben Ball und derselben Zeit. Die Vorwärtsbewegung schaltet sein Fallen nicht aus.",
+  "Denke an drei gleich lange Zeitschritte eines waagerecht gestarteten Balls: Was bleibt waagerecht gleich, was verändert sich senkrecht?",
+  "Bei einem schrägen Wurf ist am höchsten Punkt nur der senkrechte Geschwindigkeitsanteil null. Der waagerechte bleibt im einfachen Modell erhalten.",
+  "Der Ball bewegt sich dort also weiter nach vorn. Gewichtskraft und Beschleunigung zeigen weiterhin nach unten.",
+  "Beschleunigung bedeutet Änderung der Geschwindigkeit, nicht unbedingt wachsendes Tempo. Beim Aufstieg wird der senkrechte Anteil kleiner und danach nach unten größer.",
+  "Die idealisierte Bahn ist eine Parabel. Aufstieg und Abstieg sind aber nur zwischen gleich hohen Punkten symmetrisch.",
+  "Liegt ein Korb höher als der Abwurfpunkt, endet die betrachtete Flugbahn nicht am Spiegelpunkt des Starts. Die Zielhöhe gehört zur Skizze.",
+  "Ist fünfundvierzig Grad immer der beste Abwurfwinkel? Diese Regel beantwortet nur eine besondere Frage unter bestimmten Annahmen.",
+  "Für maximale waagerechte Reichweite gilt sie im Modell bei festem Anfangstempo, gleicher Start- und Landhöhe und ohne Luftwiderstand.",
+  "Ein höherer Korb erfüllt diese Bedingungen nicht. Im Sport zählen außerdem Zielhöhe, Eintrittsrichtung und möglicherweise ein Hindernis.",
+  "Auch das erreichbare Anfangstempo kann von der Wurftechnik abhängen. Warum ist maximale Weite bei einem Korbwurf nicht unbedingt das Ziel?",
+  "Echte Bälle weichen vom einfachen Modell ab. Luftwiderstand bremst ihre Bewegung relativ zur Luft.",
+  "Bei einem rotierenden Ball kann zusätzlich eine seitliche Kraft entstehen: der Magnus-Effekt. Die Drehung verändert die Strömung und damit die Kräfte.",
+  "Tempo, Drehung, Oberfläche und Luftbewegung beeinflussen die Abweichung. Luftportionen müssen hinter dem Ball nicht gleichzeitig ankommen.",
+  "Eine einfache Vergleichsbahn bleibt trotzdem nützlich. Ein Standbild allein beweist aber weder Drehung noch die Ursache einer seitlichen Kurve.",
+  "Welche Beobachtungen über Zeit, Drehung und Wind würden gegenüber einem einzelnen Endpunkt helfen?",
+  "Vergleiche für die Aufgabe Geschwindigkeit und Beschleunigung am höchsten Punkt. Beschrifte beide Richtungen und behalte die Modellannahmen bei.",
+  "Im Lückentext helfen Gewichtskraft, Richtungen, gleich und senkrecht sowie Parabel, Reichweite, Luftwiderstand und Magnus-Effekt.",
+  "Ergänze eine Grafik mit der Behauptung perfekter fünfundvierzig Grad um die nötigen Bedingungen. Nenne auch eine Situation, in der sie nicht hilft.",
+  "So wird aus einer griffigen Regel ein prüfbares Modell. Welche zusätzliche Beobachtung würdest du bei einem echten Wurf suchen?"
+ ]
+}

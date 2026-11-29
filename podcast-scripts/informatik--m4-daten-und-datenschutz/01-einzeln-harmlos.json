@@ -1,0 +1,57 @@
+{
+  "pathFile": "01-einzeln-harmlos.json",
+  "title": "Einzeln harmlos",
+  "thinkingAfter": [
+    8,
+    18
+  ],
+  "coverage": {
+    "screens": [
+      "Drei Angaben, und du bist gefunden",
+      "Viel mehr, als die meisten denken",
+      "Spuren, die man nicht wieder loswird",
+      "Der Klassenchat als Beispiel"
+    ],
+    "cloze": [
+      "personenbezogene Daten",
+      "Geburtsdatum",
+      "identifizierbar",
+      "sonst",
+      "Standortverlauf",
+      "Verweildauer",
+      "aussagekräftig",
+      "Datensatz",
+      "entscheiden",
+      "wissen"
+    ],
+    "compare": "Öffne den Standortverlauf oder die Nutzungsstatistik auf deinem Gerät und sieh dir an, was dort steht - ohne etwas davon in der Klasse vorzuzeigen. Wähle danach zwei Angaben über dich aus: eine, die du selbst angegeben hast, und eine, die nebenbei entstanden ist. Beschreibe für beide, wie viel man daraus über dich erfahren kann, und begründe, welche der beiden mehr verrät. Erkläre zum Schluss, was sich an deiner Einschätzung ändert, wenn beide Angaben zusammengeführt werden.",
+    "reflect": "Stell dir vor, du dürftest eine einzige Spur aus den letzten Jahren löschen - endgültig, überall, aus jeder Sicherungskopie. Welche wäre es, und warum gerade die? Überlege dabei auch, ob es überhaupt eine gibt, die dich stört, oder ob dich eher der Gedanke stört, dass es sie gibt, ohne dass du es entschieden hast. Und dann die schwierigere Frage: Wärst du bereit, dafür auf eine Bequemlichkeit zu verzichten, die du täglich nutzt?"
+  },
+  "editorialSources": [
+    "https://commission.europa.eu/law/law-topic/data-protection/information-individuals_en",
+    "https://eur-lex.europa.eu/eli/reg/2016/679/oj",
+    "https://datenschutz-hamburg.de/informationsfreiheit/informationen-zum-hmbtg"
+  ],
+  "turns": [
+    "Du zeigst einen kleinen Ausschnitt aus deinem Alltag: Wohngegend, Geburtstag, Lieblingssport. Jede Angabe wirkt harmlos. Was passiert aber, wenn jemand viele solche Ausschnitte zusammenlegt? Genau darum geht es heute.",
+    "Daten können wie Puzzleteile wirken. Eine Postleitzahl beschreibt viele Menschen, ein Geburtstag ebenfalls. Zusammen mit weiteren Angaben kann die Auswahl immer kleiner werden, bis eine Person erkennbar ist.",
+    "Dabei gibt es keine Zauberzahl von Angaben, die überall jeden Menschen identifiziert. Es hängt vom Datensatz und vom Umfeld ab. Entscheidend ist die Kombination, nicht eine pauschale Behauptung über drei Felder.",
+    "Personenbezogene Daten sind Angaben, die sich auf eine identifizierte oder identifizierbare Person beziehen. Der Name gehört dazu, aber die Liste endet keineswegs bei Namen und Anschrift.",
+    "Ein Standortverlauf kann typische Wege zeigen. Wiederkehrende Aufenthaltsorte können Hinweise auf Wohnung oder Schule geben. Einzelne Punkte beweisen dagegen nicht automatisch, warum jemand dort war.",
+    "Auch Nutzungszeiten und die Verweildauer bei Videos verraten möglicherweise Interessen oder Gewohnheiten. Solche Angaben entstehen nebenbei. Du hast dafür nicht unbedingt selbst ein ausführliches Formular ausgefüllt.",
+    "Eine Gerätenummer kann mehrere Aktivitäten wiedererkennbar verbinden. Dafür muss nicht jedes Mal dein Klarname danebenstehen. Namen weglassen und eine Person wirklich unkenntlich machen sind deshalb zwei verschiedene Dinge.",
+    "Welche Angabe verrät mehr: ein selbst gewähltes Lieblingslied oder eine Woche mit genauen Nutzungszeiten? Überlege, welche Fragen sich jeweils beantworten lassen und welche Vermutungen bloß geraten bleiben.",
+    "Die Antwort hängt vom Zusammenhang ab. Ein Lied kann wenig verraten, eine lange Zeitreihe vielleicht viel. Werden beide verbunden, kann ein Profil entstehen, das mehr enthält als jede einzelne Quelle.",
+    "Ein Profil ist trotzdem keine vollständige Person. Es kann veraltet, lückenhaft oder falsch sein. Gerade wenn Menschen daraus Entscheidungen ableiten, musst du nach Fehlern und fehlendem Kontext fragen.",
+    "Digitale Daten lassen sich leicht kopieren und zusammenführen. Das kann nützliche Dienste ermöglichen, erschwert aber die Kontrolle darüber, welche Kopien noch existieren und wer sie später nutzt.",
+    "Anders als ein gesprochenes Gespräch kann eine gespeicherte Nachricht lange auffindbar bleiben. Das bedeutet nicht, dass digitale Daten niemals gelöscht werden. Es heißt: Löschen und Weitergeben brauchen bewusste Regeln und technische Schritte.",
+    "Ein Klassenchat zeigt das im Kleinen. Ein Foto, ein Stundenplan und ein genannter Ort können zusammen etwas Persönliches verraten. Veröffentliche für diese Übung keine echten Angaben anderer Menschen.",
+    "Für die Aufgabe kannst du eine Nutzungsstatistik auf deinem eigenen Gerät ansehen, wenn du möchtest. Du musst sie nicht vorzeigen. Beschreibe lieber allgemein, welche Arten von Angaben dort auftauchen.",
+    "Vergleiche dann eine bewusst eingegebene und eine nebenbei entstandene Information. Frage: Wie entsteht sie, wer könnte sie sehen und was ließe sich daraus schließen?",
+    "Wähle anschließend eine mögliche Kombination. Erkläre, was dadurch zusätzlich erkennbar würde. Trenne dabei beobachtete Tatsachen von bloßen Vermutungen über eine Person.",
+    "Datenschutz bedeutet nicht, jede digitale Hilfe abzulehnen. Es bedeutet auch, Zwecke und Folgen zu verstehen und bewusst auszuwählen. Nicht jede denkbare Datennutzung ist dafür notwendig oder angemessen.",
+    "Wenn du eine digitale Spur entfernen könntest, welche wäre dir wichtig? Du kannst mit einem erfundenen Beispiel antworten. Überlege auch, welche Bequemlichkeit an ihrer Entstehung beteiligt war.",
+    "Du musst persönliche Erlebnisse nicht erzählen, um gut über Datenschutz nachzudenken. Ein nachvollziehbares Beispiel und eine begründete Abwägung reichen. Deine eigene Grenze gehört zum Thema.",
+    "Nimm als Merksatz mit: Der Aussagewert einer Angabe hängt auch davon ab, was sonst bekannt ist. Wer Puzzleteile zusammenlegt, gewinnt vielleicht Informationen, trägt aber auch Verantwortung für den Umgang damit."
+  ]
+}

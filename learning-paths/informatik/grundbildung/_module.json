@@ -1,0 +1,13 @@
+{
+  "key": "grundbildung",
+  "title": {
+    "de": "Informatische Grundbildung",
+    "en": "Computing basics"
+  },
+  "description": {
+    "de": "Wie Computer entstanden sind, wie sie im Inneren wirklich arbeiten und warum sie jedes Jahr schneller werden - ohne Vorwissen, ohne Formelangst.",
+    "en": "How computers came about, how they really work inside and why they get faster every year - no prior knowledge, no fear of formulas."
+  },
+  "icon": "🧭",
+  "accent": "indigo"
+}

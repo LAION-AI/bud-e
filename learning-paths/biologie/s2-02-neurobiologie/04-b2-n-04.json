@@ -1,0 +1,279 @@
+{
+  "key": "b2-n04-wie-wird-aus-licht-oder-druck-ein-nervensignal",
+  "title": {
+    "de": "Wie wird aus Licht oder Druck ein Nervensignal?",
+    "en": "How does light or pressure become a nerve signal?"
+  },
+  "summary": {
+    "de": "Wie wird ein Tastendruck oder ein Lichtreiz zu einer Nachricht im Nervensystem? Nicht jedes elektrische Signal folgt derselben Regel.",
+    "en": "How does a touch or light stimulus become a nervous-system message? Not every electrical signal follows the same rule."
+  },
+  "icon": "🧠",
+  "accent": "violet",
+  "minutes": 25,
+  "screens": [
+    {
+      "key": "entdecken-1",
+      "title": {
+        "de": "Ist ein Reiz schon eine elektrische Nachricht?",
+        "en": "Is a stimulus already a nerve signal?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Wie wird ein Tastendruck oder ein Lichtreiz zu einer Nachricht im Nervensystem? Nicht jedes elektrische Signal folgt derselben Regel. Reiztransduktion bezeichnet die Umwandlung eines passenden Reizes in ein zelluläres Signal. Ein Rezeptorpotenzial verändert sich graduell mit dem Reiz. Es folgt nicht einfach demselben Alles-oder-nichts-Prinzip wie ein Aktionspotenzial. Reizenergie und spätere Signalform müssen unterschieden werden.",
+            "en": "How does a touch or light stimulus become a nervous-system message? Not every electrical signal follows the same rule. Transduction converts a stimulus into a cellular signal. A receptor potential is graded, unlike an all-or-none action potential. Stimulus energy and signal form differ."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Was bedeutet graduell bei einem Rezeptorpotenzial, im Gegensatz zu Alles-oder-nichts? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "What does graded mean for a receptor potential, in contrast to all-or-nothing? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-2",
+      "title": {
+        "de": "Was bedeutet primäre Sinneszelle?",
+        "en": "What is a primary sensory cell?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Eine primäre Sinneszelle kann den aufgenommenen Einfluss im eigenen neuronalen Fortsatz als Aktionspotenzial weitergeben. Aufnahme und Erregungsbildung gehören hier zum selben Zelltyp. Das bedeutet nicht, dass jeder Reiz automatisch dieselbe Signalfolge erzeugt. Bedingungen und Reizstärke bleiben wichtig.",
+            "en": "A primary sensory cell can generate action potentials in its own neuronal process. Detection and spike generation occur within the same cell type, with responses depending on conditions."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Welche Aufgaben übernimmt bei einer primären Sinneszelle dieselbe Zelle? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "Which tasks does the same cell perform in a primary sensory receptor? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-3",
+      "title": {
+        "de": "Was macht eine sekundäre Sinneszelle?",
+        "en": "What does a secondary sensory cell do?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Eine sekundäre Sinneszelle überträgt Information zunächst chemisch auf eine nachgeschaltete Nervenzelle. Erst dort entstehen weitergeleitete Aktionspotenziale. Das Rezeptorpotenzial der Sinneszelle und die Signalfolge der Nervenzelle sind verschiedene Messgrößen. Eine Zeichnung muss deshalb Zellgrenzen und Verbindungen zeigen.",
+            "en": "A secondary sensory cell signals chemically to a downstream neuron, where action potentials arise. Receptor potential and neuronal spike train are different measurements. Diagrams must show cell boundaries."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Warum muss eine Zeichnung der sekundären Sinneszelle zwei Zellen und ihre Verbindung zeigen? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "Why must a secondary sensory receptor diagram show two cells and their connection? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-4",
+      "title": {
+        "de": "Warum werden Kontraste verstärkt?",
+        "en": "Why can contrasts be enhanced?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Laterale Inhibition bedeutet vereinfacht, dass benachbarte Signalwege einander hemmen können. Unterschiede werden dadurch stärker hervorgehoben. Wahrnehmung ist bereits Verarbeitung, nicht bloß Weiterleitung. Das Modell kann einen Kontrasteffekt erklären, aber nicht sämtliche Vorgänge jedes Sinnesorgans auf dieselbe Weise abbilden.",
+            "en": "Lateral inhibition lets neighbouring pathways suppress each other, enhancing differences. Perception involves processing, not just transmission. This model does not explain every sensory process identically."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Wie kann gegenseitige Hemmung benachbarter Signalwege einen Kontrast verstärken? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "How can neighbouring signal pathways inhibiting each other enhance contrast? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "zusammenhaenge",
+      "title": {
+        "de": "Was kannst du jetzt erklären?",
+        "en": "What can you explain now?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Zurück zur Einstiegsfrage: „Wie wird aus Licht oder Druck ein Nervensignal?“ Die Merktabelle verbindet die vier Erklärungen. Wähle zwei davon und zeige, wie sie dir beim Beantworten helfen.",
+            "en": "Return to the opening question: “How does light or pressure become a nerve signal?” The memory table connects four explanations. Choose two and show how they help you answer it."
+          }
+        },
+        {
+          "kind": "table",
+          "caption": {
+            "de": "Vier Zusammenhänge zum Merken",
+            "en": "Four connections to remember"
+          },
+          "head": [
+            {
+              "de": "Deine Frage",
+              "en": "Your question"
+            },
+            {
+              "de": "Die wichtige Idee",
+              "en": "The important idea"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "de": "Ist ein Reiz schon eine elektrische Nachricht?",
+                "en": "Is a stimulus already a nerve signal?"
+              },
+              {
+                "de": "Reiztransduktion bezeichnet die Umwandlung eines passenden Reizes in ein zelluläres Signal.",
+                "en": "Transduction converts a stimulus into a cellular signal."
+              }
+            ],
+            [
+              {
+                "de": "Was bedeutet primäre Sinneszelle?",
+                "en": "What is a primary sensory cell?"
+              },
+              {
+                "de": "Eine primäre Sinneszelle kann den aufgenommenen Einfluss im eigenen neuronalen Fortsatz als Aktionspotenzial weitergeben.",
+                "en": "A primary sensory cell can generate action potentials in its own neuronal process."
+              }
+            ],
+            [
+              {
+                "de": "Was macht eine sekundäre Sinneszelle?",
+                "en": "What does a secondary sensory cell do?"
+              },
+              {
+                "de": "Eine sekundäre Sinneszelle überträgt Information zunächst chemisch auf eine nachgeschaltete Nervenzelle.",
+                "en": "A secondary sensory cell signals chemically to a downstream neuron, where action potentials arise."
+              }
+            ],
+            [
+              {
+                "de": "Warum werden Kontraste verstärkt?",
+                "en": "Why can contrasts be enhanced?"
+              },
+              {
+                "de": "Laterale Inhibition bedeutet vereinfacht, dass benachbarte Signalwege einander hemmen können.",
+                "en": "Lateral inhibition lets neighbouring pathways suppress each other, enhancing differences."
+              }
+            ]
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "🧩",
+          "title": {
+            "de": "Dein nächster Schritt",
+            "en": "Your next step"
+          },
+          "text": {
+            "de": "Beantworte die Einstiegsfrage mit zwei passenden Fachbegriffen. Ergänze ein eigenes Beispiel oder eine Frage, die noch offen ist. Danach kommen die drei Abschlussaufgaben.",
+            "en": "Answer the opening question using two relevant terms. Add your own example or an unresolved question. The three final activities follow next."
+          }
+        },
+        {
+          "kind": "sources",
+          "items": [
+            {
+              "label": {
+                "de": "Hamburg: Biologie, Studienstufe",
+                "en": "Hamburg: biology, upper secondary"
+              },
+              "url": "https://dokumente.hamburg.de/resource/blob/123038/52efc40f9172394cea670444018b89a3/biologie-gyo-2022-data.pdf#page=20"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "kind": "cloze",
+      "title": {
+        "de": "1. Lückentext",
+        "en": "1. Fill in the blanks"
+      },
+      "intro": {
+        "de": "Ergänze die acht Lücken mit passenden Begriffen aus den Erklärungen. Du darfst zurückblättern.",
+        "en": "Complete the eight gaps using terms from the explanations. You may look back."
+      },
+      "text": {
+        "de": "Zur Erinnerung: ___ bezeichnet die Umwandlung eines passenden Reizes in ein zelluläres Signal. Ein ___ verändert sich graduell mit dem Reiz. Es folgt nicht einfach demselben Alles-oder-nichts-Prinzip wie ein ___. Eine ___ Sinneszelle kann den aufgenommenen Einfluss im eigenen neuronalen Fortsatz als Aktionspotenzial weitergeben. Eine ___ Sinneszelle überträgt Information zunächst chemisch auf eine nachgeschaltete ___. Laterale ___ bedeutet vereinfacht, dass benachbarte Signalwege einander hemmen können. ___ ist bereits Verarbeitung, nicht bloß Weiterleitung.",
+        "en": "Remember: ___ converts a stimulus into a cellular signal. A ___ is graded, unlike an all-or-none action potential. A ___ sensory cell can generate ___ in its own neuronal process. A ___ sensory cell signals chemically to a downstream ___, where action potentials arise. Lateral ___ lets neighbouring pathways suppress each other, enhancing differences. ___ involves processing, not just transmission."
+      }
+    },
+    {
+      "kind": "compare",
+      "title": {
+        "de": "2. Erklären und vergleichen",
+        "en": "2. Explain and compare"
+      },
+      "intro": {
+        "de": "Erkläre den Zusammenhang in drei bis fünf Sätzen. Nutze passende Begriffe und begründe deine Antwort.",
+        "en": "Explain the connection in three to five sentences. Use relevant terms and justify your answer."
+      },
+      "text": {
+        "de": "Vergleiche Rezeptor- und Aktionspotenzial.",
+        "en": "Compare a receptor potential with an action potential."
+      }
+    },
+    {
+      "kind": "reflect",
+      "title": {
+        "de": "3. Deine Idee für den Alltag",
+        "en": "3. Your idea for everyday life"
+      },
+      "intro": {
+        "de": "Entwickle eine eigene Idee und begründe sie. Mehrere Antworten sind möglich; entscheidend ist deine nachvollziehbare Erklärung.",
+        "en": "Develop and justify your own idea. Several answers are possible; what matters is your reasoning."
+      },
+      "text": {
+        "de": "Eine Bildunterschrift behauptet: „Jede höhere elektrische Kurve ist ein stärkeres Aktionspotenzial.“ Formuliere eine bessere Regel, die Rezeptorpotenzial und Aktionspotenzial unterscheidet.",
+        "en": "A caption claims: “Every taller electrical trace is a stronger action potential.” Improve the rule to distinguish receptor potentials from action potentials."
+      }
+    }
+  ]
+}

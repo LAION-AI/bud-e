@@ -1,0 +1,14 @@
+{
+  "key": "s2-02-neurobiologie",
+  "title": {
+    "de": "Informationen im Nervensystem",
+    "en": "Information in the nervous system"
+  },
+  "description": {
+    "de": "Wie Nervenzellen Informationen aufnehmen, weitergeben und verarbeiten.",
+    "en": "How neurons receive, transmit and process information."
+  },
+  "icon": "🧠",
+  "accent": "violet",
+  "level": "sek2"
+}

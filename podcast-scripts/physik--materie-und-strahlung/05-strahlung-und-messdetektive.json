@@ -1,0 +1,22 @@
+{"pathFile":"05-strahlung-und-messdetektive.json","title":"Warum klickt es auch ohne sichtbare Quelle?","coverage":{"screens":["Warum zählt ein Detektor im leeren Raum?","Was verändert sich auf einem Berg?","Ein Gas passt durch kleine Öffnungen","Ein Ausschlag ist noch keine Geschichte"],"cloze":["Hintergrundstrahlung","Ereignisse","Zählrate","Atmosphäre","Radon","Gebäude","Regen","Einheit"],"compare":"Kurze Zählmessung und langfristige Radonmessung nach Fragestellung und Grenzen vergleichen.","reflect":"Prüfliste für einen Strahlungs-Screenshot mit Einheit, Zeitraum, Wetter und Messmethode entwickeln."},"thinkingAfter":[5,12,18],"turns":[
+"Ein Detektor klickt, obwohl keine Quelle danebenliegt. Ist er deshalb kaputt? Nicht unbedingt, denn Hintergrundstrahlung ist vorhanden.",
+"Natürliche Beiträge kommen unter anderem aus Boden und Weltall. Auch natürliche radioaktive Stoffe gelangen über Luft und Nahrung in den Körper.",
+"Ein Detektor registriert Ereignisse abhängig von Bauart, Strahlungsart und Energie. Ihre Anzahl pro Zeit heißt Zählrate.",
+"Zählrate ist nicht automatisch die Dosis eines Menschen. Null Ereignisse in einer kurzen Messung beweisen nicht, dass überhaupt keine Strahlung vorhanden ist.",
+"Wir verwenden veröffentlichte Daten und Modelle, keine eigenen Experimente mit radioaktiven Quellen. Welche Messbedingungen müsste ein Vergleich nennen?",
+"Teilchen aus dem All treffen auf die Atmosphäre und erzeugen dort bei Wechselwirkungen weitere Teilchen. Die Luftschicht verändert und schwächt den Beitrag.",
+"Auf einem Berg liegt weniger Atmosphäre darüber. Deshalb ist der kosmische Beitrag dort im Allgemeinen höher als nahe dem Meeresspiegel.",
+"Ein höherer Gesamtwert allein beweist aber nicht seine Ursache. Untergrund, Gerät, Messdauer und zufällige Schwankungen müssen mitbetrachtet werden.",
+"Radon ist ein natürlich entstehendes radioaktives Gas. Es kann aus dem Boden durch Öffnungen in Gebäude gelangen und sich ansammeln.",
+"Seine radioaktiven Zerfallsprodukte können mit der Atemluft in die Lunge gelangen. Natürlich bedeutet also nicht automatisch unbedenklich.",
+"Radon lässt sich nicht zuverlässig sehen oder riechen. Geeignete längere Messungen berücksichtigen Schwankungen durch Lüftung, Wetter und Gebäude.",
+"Eine Gebietskarte ersetzt keine Messung eines einzelnen Hauses. Maßnahmen hängen von geeigneten Messwerten und fachlicher Beratung ab.",
+"Vergleiche eine kurze Zählmessung mit einer langfristigen Radonmessung. Welche verschiedenen Fragen beantworten sie, und warum sind ihre Anzeigen nicht direkt gleichzusetzen?",
+"Nach Regen kann eine Umweltmesskurve vorübergehend steigen, weil natürliche Zerfallsprodukte aus der Luft auf den Boden gelangen können.",
+"Ein Ausschlag beweist aber nicht automatisch diese Ursache oder einen Unfall. Wetterdaten, Nachbarstationen und zeitlicher Verlauf helfen bei der Prüfung.",
+"Die Ortsdosisleistung beschreibt eine Dosisgröße pro Zeit an einem Ort unter festgelegten Bedingungen. Sie ist nicht die persönliche Gesamtdosis aller dort Lebenden.",
+"Ein Screenshot braucht Einheit, Zeitraum und Messmethode. Erst dann lässt sich zwischen kurzem Ausschlag und längerem Trend unterscheiden.",
+"Entwirf eine Prüfliste für den Klassenchat: Welche Angaben verhindern sowohl Panik als auch voreilige Entwarnung?",
+"Verdächtige Daten sollten untersucht und nicht ohne Grundlage als gefährlich oder harmlos abgestempelt werden. Eine individuelle Risikobewertung leisten wir hier nicht.",
+"Im Lückentext helfen Hintergrundstrahlung, Ereignisse, Zählrate, Atmosphäre, Radon, Gebäude, Regen und Einheit."
+]}

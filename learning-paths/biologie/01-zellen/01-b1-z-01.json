@@ -1,0 +1,286 @@
+{
+  "key": "b1-z01-was-haben-deine-haut-und-ein-blatt-gemeinsam",
+  "title": {
+    "de": "Was haben deine Haut und ein Blatt gemeinsam?",
+    "en": "What do your skin and a leaf have in common?"
+  },
+  "summary": {
+    "de": "Entdecke, was deine Haut mit einem Blatt verbindet – und warum winzige Zellen gemeinsam Großes leisten.",
+    "en": "Discover what your skin shares with a leaf and how tiny cells work together."
+  },
+  "icon": "🔬",
+  "accent": "emerald",
+  "minutes": 20,
+  "screens": [
+    {
+      "key": "entdecken-1",
+      "title": {
+        "de": "Was steckt unter der sichtbaren Oberfläche?",
+        "en": "What is beneath the visible surface?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Entdecke, was deine Haut mit einem Blatt verbindet – und warum winzige Zellen gemeinsam Großes leisten. Deine Haut und ein Blatt bestehen aus Zellen. Eine Zelle ist die kleinste lebende Einheit: Sie nimmt Stoffe auf, verarbeitet sie und ist von ihrer Umgebung abgegrenzt. Viele Zellen sind so klein, dass du sie erst mit einem Mikroskop erkennst. Ein glänzender Stein besitzt dagegen keine lebenden Zellen.",
+            "en": "Discover what your skin shares with a leaf and how tiny cells work together. Your skin and a leaf contain cells. A cell is the smallest living unit: it takes in and processes substances and has a boundary. Most cells need a microscope to become visible. A shiny stone contains no living cells."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Nenne eine Gemeinsamkeit von Haut und Blatt, die du ohne Vergrößerung nicht erkennen würdest. Ein Satz oder eine kleine Skizze reicht.",
+            "en": "Name a similarity between skin and leaf that needs magnification to see. One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-2",
+      "title": {
+        "de": "Wie wird aus vielen Zellen ein Körper?",
+        "en": "How do cells form a body?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Ähnliche Zellen arbeiten als Gewebe zusammen, etwa in der Haut. Verschiedene Gewebe bilden ein Organ wie das Herz. Mehrere Organe wirken im Organismus zusammen: Das ist das ganze Lebewesen. Diese Ebenen helfen dir, eine Beobachtung richtig einzuordnen. Ein Blatt ist ein Organ, keine einzelne riesige Pflanzenzelle.",
+            "en": "Similar cells work together as tissue. Different tissues form an organ such as the heart. Organs cooperate within an organism, the whole living being. These levels organise observations: a leaf is an organ, not one enormous plant cell."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Ordne Blattzelle, Blatt und ganze Pflanze vom kleinsten zum größten Bestandteil. Ein Satz oder eine kleine Skizze reicht.",
+            "en": "Put leaf cell, leaf and whole plant in order from smallest to largest. One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-3",
+      "title": {
+        "de": "Warum sehen nicht alle Zellen gleich aus?",
+        "en": "Why do cells have different shapes?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Form und Aufgabe hängen zusammen. Lange Muskelzellen können sich zusammenziehen; Nervenzellen besitzen lange Fortsätze zur Weitergabe von Informationen. Das ist eine Spezialisierung. Eine Zeichnung einer runden Musterzelle zeigt deshalb nicht jede wirkliche Zelle. Modelle lassen Details weg, damit ein bestimmter Zusammenhang leichter sichtbar wird.",
+            "en": "Shape and function are connected. Muscle cells contract; nerve cells have long extensions carrying information. This is specialisation. A round textbook cell does not represent every actual cell. Models omit details to make a particular connection easier to understand."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Warum passt eine lange Form zu einer Nervenzelle? Verknüpfe Form und Aufgabe. Ein Satz oder eine kleine Skizze reicht.",
+            "en": "Why does an extended shape suit a nerve cell? Connect shape and role. One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-4",
+      "title": {
+        "de": "Warum reicht ein einzelnes Bauteil nicht?",
+        "en": "Why is one component not enough?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Dein Körper funktioniert durch Zusammenarbeit. Der Kreislauf bringt Sauerstoff zu Zellen, die ihn für ihre Energieversorgung benötigen. Umgekehrt besteht auch die pumpende Herzwand aus lebenden Zellen. Wenn du von der Zelle zum Organismus wechselst, erklärst du unterschiedliche Ebenen desselben Systems – nicht voneinander unabhängige Dinge.",
+            "en": "Your body depends on cooperation. Circulation delivers oxygen to cells, while the pumping heart wall itself consists of living cells. Cell and organism describe different levels of the same system, not independent objects. A system’s parts influence one another."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Warum braucht eine Muskelzelle den Kreislauf? Beschreibe eine Zusammenarbeit. Ein Satz oder eine kleine Skizze reicht.",
+            "en": "Why does a muscle cell need circulation? Describe one example of cooperation. One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "zusammenhaenge",
+      "title": {
+        "de": "Was kannst du jetzt erklären?",
+        "en": "What can you explain now?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Zurück zur Einstiegsfrage: „Was haben deine Haut und ein Blatt gemeinsam?“ Die Merktabelle verbindet die vier Erklärungen. Wähle zwei davon und zeige, wie sie dir beim Beantworten helfen.",
+            "en": "Return to the opening question: “What do your skin and a leaf have in common?” The memory table connects four explanations. Choose two and show how they help you answer it."
+          }
+        },
+        {
+          "kind": "table",
+          "caption": {
+            "de": "Vier Zusammenhänge zum Merken",
+            "en": "Four connections to remember"
+          },
+          "head": [
+            {
+              "de": "Deine Frage",
+              "en": "Your question"
+            },
+            {
+              "de": "Die wichtige Idee",
+              "en": "The important idea"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "de": "Was steckt unter der sichtbaren Oberfläche?",
+                "en": "What is beneath the visible surface?"
+              },
+              {
+                "de": "Deine Haut und ein Blatt bestehen aus Zellen.",
+                "en": "Your skin and a leaf contain cells."
+              }
+            ],
+            [
+              {
+                "de": "Wie wird aus vielen Zellen ein Körper?",
+                "en": "How do cells form a body?"
+              },
+              {
+                "de": "Ähnliche Zellen arbeiten als Gewebe zusammen, etwa in der Haut.",
+                "en": "Similar cells work together as tissue."
+              }
+            ],
+            [
+              {
+                "de": "Warum sehen nicht alle Zellen gleich aus?",
+                "en": "Why do cells have different shapes?"
+              },
+              {
+                "de": "Form und Aufgabe hängen zusammen.",
+                "en": "Shape and function are connected."
+              }
+            ],
+            [
+              {
+                "de": "Warum reicht ein einzelnes Bauteil nicht?",
+                "en": "Why is one component not enough?"
+              },
+              {
+                "de": "Zellen bilden Gewebe, Gewebe bilden Organe; mehrere Organe arbeiten im Organismus zusammen.",
+                "en": "Cells form tissues, tissues form organs, and organs work together in an organism."
+              }
+            ]
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "🧩",
+          "title": {
+            "de": "Dein nächster Schritt",
+            "en": "Your next step"
+          },
+          "text": {
+            "de": "Beantworte die Einstiegsfrage mit zwei passenden Fachbegriffen. Ergänze ein eigenes Beispiel oder eine Frage, die noch offen ist. Danach kommen die drei Abschlussaufgaben.",
+            "en": "Answer the opening question using two relevant terms. Add your own example or an unresolved question. The three final activities follow next."
+          }
+        },
+        {
+          "kind": "sources",
+          "items": [
+            {
+              "label": {
+                "de": "Hamburg: Biologie, Gymnasium",
+                "en": "Hamburg: biology curriculum"
+              },
+              "url": "https://dokumente.hamburg.de/resource/blob/798502/841e2c216f485a6f79d3e6705a65294d/biologie-data.pdf#page=23"
+            },
+            {
+              "label": {
+                "de": "Hamburg: Biologie, Stadtteilschule",
+                "en": "Hamburg: comprehensive school biology"
+              },
+              "url": "https://dokumente.hamburg.de/resource/blob/798368/4a4ae47a31b14fb40d06d07b4ebfe405/biologie-data.pdf#page=26"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "kind": "cloze",
+      "title": {
+        "de": "1. Lückentext",
+        "en": "1. Fill in the blanks"
+      },
+      "intro": {
+        "de": "Ergänze die acht Lücken mit passenden Begriffen aus den Erklärungen. Du darfst zurückblättern.",
+        "en": "Complete the eight gaps using terms from the explanations. You may look back."
+      },
+      "text": {
+        "de": "Zur Erinnerung: Deine Haut und ein Blatt bestehen aus ___. Viele Zellen sind so klein, dass du sie erst mit einem ___ erkennst. Ähnliche Zellen arbeiten als ___ zusammen, etwa in der Haut. Verschiedene Gewebe bilden ein ___ wie das Herz. Mehrere Organe wirken im ___ zusammen: Das ist das ganze Lebewesen. Lange Muskelzellen können sich zusammenziehen; Nervenzellen besitzen lange Fortsätze zur Weitergabe von Informationen. Das ist eine ___. Der ___ bringt ___ zu Zellen, die ihn für ihre Energieversorgung benötigen.",
+        "en": "Remember: Your skin and a leaf contain ___. Most cells need a ___ to become visible. Similar cells work together as ___. Different tissues form an ___ such as the heart. Organs cooperate within an ___, the whole living being. Muscle cells contract; nerve cells have long extensions carrying information. This is ___. ___ delivers ___ to cells, while the pumping heart wall itself consists of living cells."
+      }
+    },
+    {
+      "kind": "compare",
+      "title": {
+        "de": "2. Erklären und vergleichen",
+        "en": "2. Explain and compare"
+      },
+      "intro": {
+        "de": "Erkläre den Zusammenhang in drei bis fünf Sätzen. Nutze passende Begriffe und begründe deine Antwort.",
+        "en": "Explain the connection in three to five sentences. Use relevant terms and justify your answer."
+      },
+      "text": {
+        "de": "Ordne Blatt, Blattzelle, Blattgewebe und ganze Pflanze den passenden Ebenen zu. Erkläre in eigenen Worten, warum ein Blatt nicht einfach eine große Zelle ist.",
+        "en": "Place leaf, leaf cell, leaf tissue and whole plant at their correct levels. Explain why a leaf is not one large cell."
+      }
+    },
+    {
+      "kind": "reflect",
+      "title": {
+        "de": "3. Deine Idee für den Alltag",
+        "en": "3. Your idea for everyday life"
+      },
+      "intro": {
+        "de": "Entwickle eine eigene Idee und begründe sie. Mehrere Antworten sind möglich; entscheidend ist deine nachvollziehbare Erklärung.",
+        "en": "Develop and justify your own idea. Several answers are possible; what matters is your reasoning."
+      },
+      "text": {
+        "de": "Entwirf eine Zoom-Reise von der ganzen Pflanze bis zur Blattzelle für ein jüngeres Kind. Nutze vier Stationen. Nenne danach einen Unterschied zwischen lebenden Zellen und unbelebten Bausteinen.",
+        "en": "Design a four-stop zoom journey from a whole plant to a leaf cell for a younger child. Then name one difference between living cells and non-living building blocks."
+      }
+    }
+  ]
+}

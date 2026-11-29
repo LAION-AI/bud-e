@@ -1,0 +1,27 @@
+{
+ "pathFile":"04-b2-o-04.json", "title":"Warum wächst keine Population für immer exponentiell?",
+ "coverage":{"screens":["Welche Annahme steckt hinter exponentiellem Wachstum?","Was ergänzt das logistische Modell?","Warum wirken Einflüsse unterschiedlich?","Sind Arten eindeutig r oder K?","Was kannst du jetzt erklären?"],"cloze":["Exponentielles Wachstum","Population","Logistisches Wachstum","Umweltkapazität","Dichteabhängige","Dichteunabhängige","Strategien","Nachkommen"],"compare":"Schnelles Wachstum bei reichlichen Ressourcen und gebremstes Wachstum mit exponentiellem und logistischem Modell vergleichen.","reflect":"Eine behauptete jährliche Verdopplung nach einmaliger Beobachtung prüfen und notwendige Prognosedaten nennen."},
+ "thinkingAfter":[6,13,19],
+ "turns":[
+  "Ein Tierbestand wächst in einem Jahr sehr schnell. Bedeutet das, dass er sich von nun an immer weiter verdoppelt?",
+  "Nicht unbedingt. Ein Wachstumsmodell beschreibt zunächst Annahmen, keine Garantie dafür, wie eine reale Population künftig verläuft.",
+  "Exponentielles Wachstum nimmt vereinfacht eine konstante relative Zuwachsrate an. Mit wachsendem Bestand wächst dadurch auch der absolute Zuwachs.",
+  "Der relative Zuwachs bleibt im Modell gleich, nicht die Zahl zusätzlich hinzukommender Individuen. Welche Ressourcenannahme könnte zunächst dazu passen?",
+  "Bei reichlichen Ressourcen kann ein Bestand anfangs rasch wachsen. Begrenzte Nahrung oder andere veränderte Bedingungen können den Verlauf später ändern.",
+  "Das logistische Modell ergänzt eine Umweltkapazität. Nähert sich der Bestand dieser Kapazität, wird sein Wachstum im Modell stärker begrenzt.",
+  "Die glatte S-Kurve ist eine Idealisierung. Reale Bestände schwanken, und auch die Umweltkapazität ist kein für immer unveränderlicher Deckel.",
+  "Weshalb könnte sich die Kapazität eines Lebensraums verändern? Überlege zum Beispiel, welche Ressourcen und Bedingungen verfügbar sind.",
+  "Dichteabhängige Faktoren wirken je nach Populationsdichte unterschiedlich. Konkurrenz um Nahrung kann dafür ein Beispiel sein.",
+  "Dichteunabhängige Einflüsse können unabhängig von dieser Dichte auftreten. Ein Kälteeinbruch ist ein mögliches Beispiel.",
+  "Diese Unterscheidung ordnet Einflüsse, erklärt aber nicht ohne weitere Daten jede konkrete Bestandsänderung.",
+  "Auch Lebensgeschichten lassen sich vereinfacht vergleichen. Die Modelle der r- und K-Strategien beschreiben mögliche Gegensätze.",
+  "Viele Nachkommen mit geringer Investition und wenige mit hoher Investition markieren solche Gegensätze. Wirkliche Arten passen nicht immer in starre Schubladen.",
+  "Ein Modell soll Vergleiche ermöglichen, nicht Ausnahmen wegdefinieren. Welche Beobachtungen könnten zeigen, wo ein einfaches Modell zu kurz greift?",
+  "Beantworte die Einstiegsfrage mit zwei passenden Fachbegriffen. Ergänze ein eigenes Beispiel oder eine offene Frage.",
+  "Im Lückentext helfen exponentielles Wachstum, Population, logistisches Wachstum und Umweltkapazität sowie dichteabhängig, dichteunabhängig, Strategien und Nachkommen.",
+  "Beschreibe beim Vergleich zuerst reichliche Ressourcen und schnelles Wachstum. Erkläre danach die zunehmende Begrenzung im logistischen Modell.",
+  "Eine Person behauptet: Dieses Jahr verdoppelt, also ab jetzt jedes Jahr verdoppelt. Welche Annahme versteckt sich darin?",
+  "Für eine bessere Prognose wären weitere Bestandsdaten über Zeit und Informationen über Ressourcen und Bedingungen hilfreich.",
+  "Formuliere eine begründete Antwort: Ein einzelnes Jahr kann auf schnelles Wachstum hinweisen, aber nicht unbegrenzte Verdopplung beweisen."
+ ]
+}

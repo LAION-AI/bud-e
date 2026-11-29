@@ -1,0 +1,286 @@
+{
+  "key": "c1-s02-was-wird-bei-einer-saeure-base-reaktion-weitergegeben",
+  "title": {
+    "de": "Was wird bei einer Säure-Base-Reaktion weitergegeben?",
+    "en": "What is transferred in an acid-base reaction?"
+  },
+  "summary": {
+    "de": "Bei Reaktionen kann Unterschiedliches weitergegeben werden. Warum ist die Frage „Proton oder Elektron?“ entscheidend für Säure-Base und Redox?",
+    "en": "Reactions can transfer different particles. Why is asking “proton or electron?” crucial for acid–base and redox reactions?"
+  },
+  "icon": "🧪",
+  "accent": "rose",
+  "minutes": 20,
+  "screens": [
+    {
+      "key": "entdecken-1",
+      "title": {
+        "de": "Wer gibt ein Proton ab?",
+        "en": "Who donates a proton?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Bei Reaktionen kann Unterschiedliches weitergegeben werden. Warum ist die Frage „Proton oder Elektron?“ entscheidend für Säure-Base und Redox? Nach Brønsted ist eine Säure ein Protonendonator und eine Base ein Protonenakzeptor. Diese Rollen gelten in einer konkreten Reaktion. Ein Proton ist der positiv geladene Kern eines gewöhnlichen Wasserstoffatoms. Im Wasser liegt es nicht dauerhaft als nacktes freies Teilchen vor.",
+            "en": "Reactions can transfer different particles. Why is asking “proton or electron?” crucial for acid–base and redox reactions? In Brønsted theory, an acid donates a proton and a base accepts one. These are reaction roles. A proton is a hydrogen nucleus; in water it does not remain a bare isolated particle."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Wer nimmt bei einer Säure-Base-Reaktion ein Proton auf? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "Which partner accepts a proton in an acid–base reaction? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-2",
+      "title": {
+        "de": "Warum ist Wasser beteiligt?",
+        "en": "Why does water matter?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Oxoniumionen H₃O⁺ entstehen, wenn Wasser Protonen aufnimmt. Hydroxidionen OH⁻ spielen bei alkalischen Lösungen eine wichtige Rolle. Beide Schreibweisen zeigen Ladungen und Atomzahlen. Ein plus im Reaktionsschema ist nicht dasselbe wie das hochgestellte Ladungszeichen.",
+            "en": "Water can accept protons to form hydronium H₃O⁺. Hydroxide OH⁻ matters in alkaline solutions. Formula charges differ from plus signs separating reaction partners."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Was unterscheidet das Pluszeichen zwischen Stoffen vom hochgestellten Ladungszeichen? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "How does a plus sign between substances differ from a superscript charge sign? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-3",
+      "title": {
+        "de": "Ist Protonenübertragung dasselbe wie Redox?",
+        "en": "Is proton transfer the same as redox?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Protolyse beschreibt Protonenübertragung. Bei Redoxreaktionen werden Elektronen übertragen. Donator und Akzeptor sind deshalb nur mit Angabe des Übertragenen eindeutig. Ein Teilchen kann in verschiedenen Zusammenhängen unterschiedliche Rollen haben. Prüfe die Bilanz statt nur einen Begriff wiederzuerkennen.",
+            "en": "Protolysis transfers protons; redox transfers electrons. Donor and acceptor need the transferred entity specified. Check the balance rather than recognising only a familiar label."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Was wird bei Protolyse übertragen, was bei Redox? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "What is transferred in proton transfer and what in redox? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-4",
+      "title": {
+        "de": "Wie wird daraus ein Nachweis?",
+        "en": "How can this support detection?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Indikatoren reagieren auf bestimmte Bedingungen und zeigen veränderte Farben. Ammoniumnachweise nutzen wiederum konkrete chemische Zusammenhänge. Solche Verfahren gehören in betreute Fachraumarbeit mit geeigneter Sicherheit. Ein Nachweisschema ist keine Einladung, Reiniger oder unbekannte Lösungen zusammenzuschütten.",
+            "en": "Indicators change colour under particular conditions. Ammonium tests use specific chemistry. These require supervised laboratory conditions, not mixing cleaners or unknown solutions."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Warum muss bei einem Nachweis das Mittel zu den untersuchten Teilchen passen? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "Why must a detection reagent match the particles being investigated? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "zusammenhaenge",
+      "title": {
+        "de": "Was kannst du jetzt erklären?",
+        "en": "What can you explain now?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Zurück zur Einstiegsfrage: „Was wird bei einer Säure-Base-Reaktion weitergegeben?“ Die Merktabelle verbindet die vier Erklärungen. Wähle zwei davon und zeige, wie sie dir beim Beantworten helfen.",
+            "en": "Return to the opening question: “What is transferred in an acid-base reaction?” The memory table connects four explanations. Choose two and show how they help you answer it."
+          }
+        },
+        {
+          "kind": "table",
+          "caption": {
+            "de": "Vier Zusammenhänge zum Merken",
+            "en": "Four connections to remember"
+          },
+          "head": [
+            {
+              "de": "Deine Frage",
+              "en": "Your question"
+            },
+            {
+              "de": "Die wichtige Idee",
+              "en": "The important idea"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "de": "Wer gibt ein Proton ab?",
+                "en": "Who donates a proton?"
+              },
+              {
+                "de": "Nach Brønsted ist eine Säure ein Protonendonator und eine Base ein Protonenakzeptor.",
+                "en": "In Brønsted theory, an acid donates a proton and a base accepts one."
+              }
+            ],
+            [
+              {
+                "de": "Warum ist Wasser beteiligt?",
+                "en": "Why does water matter?"
+              },
+              {
+                "de": "Oxoniumionen H₃O⁺ entstehen, wenn Wasser Protonen aufnimmt.",
+                "en": "Water can accept protons to form hydronium H₃O⁺."
+              }
+            ],
+            [
+              {
+                "de": "Ist Protonenübertragung dasselbe wie Redox?",
+                "en": "Is proton transfer the same as redox?"
+              },
+              {
+                "de": "Protolyse beschreibt Protonenübertragung.",
+                "en": "Protolysis transfers protons; redox transfers electrons."
+              }
+            ],
+            [
+              {
+                "de": "Wie wird daraus ein Nachweis?",
+                "en": "How can this support detection?"
+              },
+              {
+                "de": "Indikatoren reagieren auf bestimmte Bedingungen und zeigen veränderte Farben.",
+                "en": "Indicators change colour under particular conditions."
+              }
+            ]
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "🧩",
+          "title": {
+            "de": "Dein nächster Schritt",
+            "en": "Your next step"
+          },
+          "text": {
+            "de": "Beantworte die Einstiegsfrage mit zwei passenden Fachbegriffen. Ergänze ein eigenes Beispiel oder eine Frage, die noch offen ist. Danach kommen die drei Abschlussaufgaben.",
+            "en": "Answer the opening question using two relevant terms. Add your own example or an unresolved question. The three final activities follow next."
+          }
+        },
+        {
+          "kind": "sources",
+          "items": [
+            {
+              "label": {
+                "de": "Hamburg: Chemie, Gymnasium",
+                "en": "Hamburg: chemistry curriculum"
+              },
+              "url": "https://dokumente.hamburg.de/resource/blob/798504/525ea40e785e1788a07082bfd216a72d/chemie-data.pdf#page=26"
+            },
+            {
+              "label": {
+                "de": "Hamburg: Chemie, Stadtteilschule",
+                "en": "Hamburg: comprehensive school chemistry"
+              },
+              "url": "https://dokumente.hamburg.de/resource/blob/798370/d2ebe12ab087b60136959e18fc89074a/chemie-data.pdf#page=29"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "kind": "cloze",
+      "title": {
+        "de": "1. Lückentext",
+        "en": "1. Fill in the blanks"
+      },
+      "intro": {
+        "de": "Ergänze die acht Lücken mit passenden Begriffen aus den Erklärungen. Du darfst zurückblättern.",
+        "en": "Complete the eight gaps using terms from the explanations. You may look back."
+      },
+      "text": {
+        "de": "Zur Erinnerung: Nach Brønsted ist eine ___ ein Protonendonator und eine ___ ein Protonenakzeptor. ___ H₃O⁺ entstehen, wenn Wasser Protonen aufnimmt. ___ OH⁻ spielen bei alkalischen Lösungen eine wichtige Rolle. ___ beschreibt Protonenübertragung. Bei Redoxreaktionen werden ___ übertragen. ___ reagieren auf bestimmte Bedingungen und zeigen veränderte Farben. ___ nutzen wiederum konkrete chemische Zusammenhänge.",
+        "en": "Remember: In Brønsted theory, an ___ donates a proton and a ___ accepts one. Water can accept protons to form ___ H₃O⁺. ___ OH⁻ matters in alkaline solutions. ___ transfers protons; redox transfers ___. ___ change colour under particular conditions. ___ use specific chemistry."
+      }
+    },
+    {
+      "kind": "compare",
+      "title": {
+        "de": "2. Erklären und vergleichen",
+        "en": "2. Explain and compare"
+      },
+      "intro": {
+        "de": "Erkläre den Zusammenhang in drei bis fünf Sätzen. Nutze passende Begriffe und begründe deine Antwort.",
+        "en": "Explain the connection in three to five sentences. Use relevant terms and justify your answer."
+      },
+      "text": {
+        "de": "Erkläre, warum nicht jede Übertragung eine Redoxreaktion ist.",
+        "en": "Explain why proton transfer is not automatically a redox reaction."
+      }
+    },
+    {
+      "kind": "reflect",
+      "title": {
+        "de": "3. Deine Idee für den Alltag",
+        "en": "3. Your idea for everyday life"
+      },
+      "intro": {
+        "de": "Entwickle eine eigene Idee und begründe sie. Mehrere Antworten sind möglich; entscheidend ist deine nachvollziehbare Erklärung.",
+        "en": "Develop and justify your own idea. Several answers are possible; what matters is your reasoning."
+      },
+      "text": {
+        "de": "Eine Grafik beschriftet eine Brønsted-Säure als „Elektronenspender“. Entwirf die richtige Beschriftung und ergänze eine zweite Zeile, die Säure-Base und Redox klar unterscheidet.",
+        "en": "A graphic labels a Brønsted acid as an “electron donor”. Correct the label and add a second line clearly distinguishing acid–base from redox."
+      }
+    }
+  ]
+}

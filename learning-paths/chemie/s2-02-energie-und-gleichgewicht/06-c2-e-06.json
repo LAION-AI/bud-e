@@ -1,0 +1,279 @@
+{
+  "key": "c2-e06-warum-loest-sich-nicht-unbegrenzt-viel-salz-im-wasser",
+  "title": {
+    "de": "Warum löst sich nicht unbegrenzt viel Salz im Wasser?",
+    "en": "Why can water not dissolve unlimited salt?"
+  },
+  "summary": {
+    "de": "Im Salzstreuer ist noch viel Salz, im Wasser löst sich irgendwann kaum mehr. Was passiert in einer gesättigten Lösung weiterhin?",
+    "en": "Plenty of salt remains in the shaker, but eventually little more dissolves. What still happens in a saturated solution?"
+  },
+  "icon": "📈",
+  "accent": "amber",
+  "minutes": 25,
+  "screens": [
+    {
+      "key": "entdecken-1",
+      "title": {
+        "de": "Was geschieht in einer gesättigten Lösung?",
+        "en": "What happens in a saturated solution?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Im Salzstreuer ist noch viel Salz, im Wasser löst sich irgendwann kaum mehr. Was passiert in einer gesättigten Lösung weiterhin? Im Löslichkeitsgleichgewicht können Teilchen weiterhin gelöst und wieder eingebaut werden. Die konstante makroskopische Zusammensetzung bedeutet keinen Stillstand. Eine feste Phase muss bei der Beschreibung berücksichtigt werden. Gesättigt heißt unter diesen Bedingungen, nicht für jede Temperatur und Mischung.",
+            "en": "Plenty of salt remains in the shaker, but eventually little more dissolves. What still happens in a saturated solution? At solubility equilibrium particles continue dissolving and rejoining a solid. Constant composition does not mean inactivity. Saturation depends on conditions and the presence of the solid phase."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Warum ist eine gesättigte Lösung kein Stillstand aller Teilchen? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "Why is a saturated solution not a standstill of all particles? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-2",
+      "title": {
+        "de": "Was vergleicht das Löslichkeitsprodukt?",
+        "en": "What does the solubility product relate?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Das Löslichkeitsprodukt verknüpft passende Ionengrößen im Gleichgewicht. Form und Exponenten folgen der Salzstöchiometrie. Die feste Phase wird im einfachen Ausdruck nicht wie eine beliebige Lösungskonzentration eingesetzt. Formel und betrachtetes Stoffsystem müssen zusammenpassen.",
+            "en": "The solubility product relates ionic quantities at equilibrium with exponents from stoichiometry. The solid is not inserted as an arbitrary solution concentration. Match expression and system."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Wovon hängen die Exponenten im Löslichkeitsprodukt ab? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "What determines the exponents in the solubility product? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-3",
+      "title": {
+        "de": "Wann kann Fällung auftreten?",
+        "en": "When can precipitation occur?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Ein Vergleich von Ionenprodukt und Gleichgewichtswert hilft bei der Beurteilung. Konzentrationen nach dem Mischen brauchen korrekte Volumenbetrachtung. Gemeinsame Ionen können die Gleichgewichtslage beeinflussen. Ein Rechenwert ohne Bedingungen ist deshalb keine universelle Aussage zur Wasserqualität.",
+            "en": "Compare ion product with equilibrium value. After mixing, account for changed volume. Common ions can affect equilibrium. A context-free number does not establish water quality."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Warum brauchst du nach dem Mischen neue Konzentrationen für das Ionenprodukt? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "Why do you need the concentrations after mixing to calculate the ion product? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-4",
+      "title": {
+        "de": "Welche Grenzen hat die Rechnung?",
+        "en": "What limits the calculation?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Vereinfachte Konzentrationsmodelle lassen weitere Wechselwirkungen weg. Für technische Trennung sind außerdem Zeit, Nebenbestandteile und Sicherheit wichtig. Beurteile eine fiktive Prozessidee mit mehreren Kriterien. Keine eigenständige Behandlung von Trinkwasser oder Mischung unbekannter Chemikalien aus diesem Modell ableiten.",
+            "en": "Simplified concentration models omit interactions. Technical separation also needs timing, other components and safety. Assess fictional processes, not improvised drinking-water treatment or unknown mixtures."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Warum ist eine Modellrechnung keine Anleitung zur Trinkwasserbehandlung? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "Why is a model calculation not an instruction for treating drinking water? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "zusammenhaenge",
+      "title": {
+        "de": "Was kannst du jetzt erklären?",
+        "en": "What can you explain now?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Zurück zur Einstiegsfrage: „Warum löst sich nicht unbegrenzt viel Salz im Wasser?“ Die Merktabelle verbindet die vier Erklärungen. Wähle zwei davon und zeige, wie sie dir beim Beantworten helfen.",
+            "en": "Return to the opening question: “Why can water not dissolve unlimited salt?” The memory table connects four explanations. Choose two and show how they help you answer it."
+          }
+        },
+        {
+          "kind": "table",
+          "caption": {
+            "de": "Vier Zusammenhänge zum Merken",
+            "en": "Four connections to remember"
+          },
+          "head": [
+            {
+              "de": "Deine Frage",
+              "en": "Your question"
+            },
+            {
+              "de": "Die wichtige Idee",
+              "en": "The important idea"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "de": "Was geschieht in einer gesättigten Lösung?",
+                "en": "What happens in a saturated solution?"
+              },
+              {
+                "de": "Im Löslichkeitsgleichgewicht können Teilchen weiterhin gelöst und wieder eingebaut werden.",
+                "en": "At solubility equilibrium particles continue dissolving and rejoining a solid."
+              }
+            ],
+            [
+              {
+                "de": "Was vergleicht das Löslichkeitsprodukt?",
+                "en": "What does the solubility product relate?"
+              },
+              {
+                "de": "Das Löslichkeitsprodukt verknüpft passende Ionengrößen im Gleichgewicht.",
+                "en": "The solubility product relates ionic quantities at equilibrium with exponents from stoichiometry."
+              }
+            ],
+            [
+              {
+                "de": "Wann kann Fällung auftreten?",
+                "en": "When can precipitation occur?"
+              },
+              {
+                "de": "Ein Vergleich von Ionenprodukt und Gleichgewichtswert hilft bei der Beurteilung.",
+                "en": "Compare ion product with equilibrium value."
+              }
+            ],
+            [
+              {
+                "de": "Welche Grenzen hat die Rechnung?",
+                "en": "What limits the calculation?"
+              },
+              {
+                "de": "Vereinfachte Konzentrationsmodelle lassen weitere Wechselwirkungen weg.",
+                "en": "Simplified concentration models omit interactions."
+              }
+            ]
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "🧩",
+          "title": {
+            "de": "Dein nächster Schritt",
+            "en": "Your next step"
+          },
+          "text": {
+            "de": "Beantworte die Einstiegsfrage mit zwei passenden Fachbegriffen. Ergänze ein eigenes Beispiel oder eine Frage, die noch offen ist. Danach kommen die drei Abschlussaufgaben.",
+            "en": "Answer the opening question using two relevant terms. Add your own example or an unresolved question. The three final activities follow next."
+          }
+        },
+        {
+          "kind": "sources",
+          "items": [
+            {
+              "label": {
+                "de": "Hamburg: Chemie, Studienstufe",
+                "en": "Hamburg: chemistry, upper secondary"
+              },
+              "url": "https://dokumente.hamburg.de/resource/blob/123042/e19828c45238e198fc9cfc2a73777685/chemie-gyo-2022-data.pdf#page=22"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "kind": "cloze",
+      "title": {
+        "de": "1. Lückentext",
+        "en": "1. Fill in the blanks"
+      },
+      "intro": {
+        "de": "Ergänze die acht Lücken mit passenden Begriffen aus den Erklärungen. Du darfst zurückblättern.",
+        "en": "Complete the eight gaps using terms from the explanations. You may look back."
+      },
+      "text": {
+        "de": "Zur Erinnerung: Im ___ können Teilchen weiterhin gelöst und wieder eingebaut werden. Eine feste ___ muss bei der Beschreibung berücksichtigt werden. Das ___ verknüpft passende Ionengrößen im Gleichgewicht. Form und ___ folgen der Salzstöchiometrie. Ein Vergleich von ___ und Gleichgewichtswert hilft bei der Beurteilung. Konzentrationen nach dem Mischen brauchen korrekte ___. Vereinfachte ___ lassen weitere Wechselwirkungen weg. Für technische Trennung sind außerdem Zeit, Nebenbestandteile und ___ wichtig.",
+        "en": "Remember: At ___ particles continue dissolving and rejoining a solid. Saturation depends on conditions and the presence of the solid ___. The ___ relates ionic quantities at equilibrium with ___ from stoichiometry. Compare ___ with equilibrium value. After mixing, account for changed ___. Simplified ___ omit interactions. Technical separation also needs timing, other components and ___."
+      }
+    },
+    {
+      "kind": "compare",
+      "title": {
+        "de": "2. Erklären und vergleichen",
+        "en": "2. Explain and compare"
+      },
+      "intro": {
+        "de": "Erkläre den Zusammenhang in drei bis fünf Sätzen. Nutze passende Begriffe und begründe deine Antwort.",
+        "en": "Explain the connection in three to five sentences. Use relevant terms and justify your answer."
+      },
+      "text": {
+        "de": "Erkläre, welche Aussage ein Ionenprodukt oberhalb des passenden Löslichkeitsprodukts im Modell erlaubt. Warum müssen Konzentrationen nach dem Mischen und die Reaktionsgleichung berücksichtigt werden?",
+        "en": "Explain what an ion product above the appropriate solubility product suggests in the model, and why mixed concentrations and stoichiometry matter."
+      }
+    },
+    {
+      "kind": "reflect",
+      "title": {
+        "de": "3. Deine Idee für den Alltag",
+        "en": "3. Your idea for everyday life"
+      },
+      "intro": {
+        "de": "Entwickle eine eigene Idee und begründe sie. Mehrere Antworten sind möglich; entscheidend ist deine nachvollziehbare Erklärung.",
+        "en": "Develop and justify your own idea. Several answers are possible; what matters is your reasoning."
+      },
+      "text": {
+        "de": "Ein fiktiver Abwasserprozess soll bestimmte gelöste Ionen als schwer lösliches Salz abtrennen. Entwirf eine begründete Prüfliste mit Gleichgewichtsbedingung, möglichem Trennschritt und nötigen Sicherheitsdaten. Plane nur gedanklich.",
+        "en": "A fictional wastewater process aims to remove certain dissolved ions as a poorly soluble salt. Design a checklist covering equilibrium conditions, a possible separation step and required safety information. Plan only in thought."
+      }
+    }
+  ]
+}

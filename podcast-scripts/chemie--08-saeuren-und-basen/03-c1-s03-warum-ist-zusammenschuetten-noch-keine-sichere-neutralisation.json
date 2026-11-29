@@ -1,0 +1,27 @@
+{
+ "pathFile":"03-c1-s-03.json", "title":"Warum ist „zusammenschütten“ noch keine sichere Neutralisation?",
+ "coverage":{"screens":["Warum reichen gleiche Volumina nicht?","Wie reagieren Oxonium- und Hydroxidionen?","Warum bleibt eine Lösung manchmal sauer?","Wo wird kontrolliertes Dosieren gebraucht?","Was kannst du jetzt erklären?"],"cloze":["Neutralisation","Volumina","Oxoniumionen","Salz","Überschuss","Messung","Wärme","Titration"],"compare":"Einen sauren Endzustand trotz Basenzugabe anhand möglichen Überschusses erklären.","reflect":"Den Rat, saure und alkalische Reiniger zu mischen, mit fehlenden Mengenangaben und möglichen Gefahren zurückweisen und einen sicheren Hinweis geben."},
+ "thinkingAfter":[6,13,19],
+ "turns":[
+  "Zwei gleich große Becher mit unterschiedlichen Lösungen ergeben nicht automatisch eine neutrale Mischung. Warum reicht das Volumen allein nicht?",
+  "Neutralisation betrifft passende Mengen reagierender Teilchen. Gleiche Volumina können unterschiedliche Stoffmengen enthalten.",
+  "Dazu müssen Konzentration und Reaktionsverhältnis bekannt sein. Auch eine starke Farbe beweist nicht automatisch mehr wirksame Säure.",
+  "Oxoniumionen und Hydroxidionen können zu Wasser reagieren. Die Atom- und Ladungsbilanz muss dabei stimmen.",
+  "Andere Ionen verbleiben zunächst in der Lösung und können ein Salz bilden oder zu dessen Zusammensetzung gehören. Materie wird nicht vernichtet.",
+  "Wenn nach der Reaktion ein Überschuss bleibt, ist der Endzustand nicht automatisch neutral. Ein Säureüberschuss kann eine saure Lösung erklären.",
+  "Warum kann also eine Lösung trotz Basenzugabe sauer bleiben? Denke an Mengen statt nur an die Größe zweier Gefäße.",
+  "pH und Temperatur brauchen geeignete Messung. Eine insgesamt passende Reaktion kann zudem Wärme abgeben.",
+  "Ein theoretisches Modell ist deshalb keine sichere Mischanleitung für den Haushalt. Wir betrachten ausschließlich gedankliche Beispiele.",
+  "In der Abwasserbehandlung können Säuren und Basen unter kontrollierten Bedingungen eingesetzt werden. Fachwissen und geeignete Sicherheitsmaßnahmen sind nötig.",
+  "Titration untersucht Mengenverhältnisse durch bekannte Zugaben und Messung. Hier ist das ein Ausblick, keine praktische Handlungsanweisung.",
+  "Warum reicht Augenmaß für kontrolliertes Dosieren nicht? Welche Information über Menge und Zustand müsste gemessen werden?",
+  "Ein Tipp behauptet: Mische sauren und alkalischen Reiniger, dann wird alles harmlos. Diesen Rat weisen wir zurück.",
+  "Reiniger dürfen nicht zusammengemischt werden. Fehlende Mengen- und Inhaltsangaben sowie mögliche gefährliche Reaktionen machen das unberechenbar.",
+  "Nutze Produkte nur nach ihrer Kennzeichnung und den geltenden Sicherheitsvorgaben. Bei Unsicherheit halte Abstand und frage eine verantwortliche Fachperson.",
+  "Beantworte die Einstiegsfrage mit zwei Fachbegriffen und ergänze ein gedankliches Beispiel oder eine offene Frage.",
+  "Im Lückentext helfen Neutralisation, Volumina, Oxoniumionen und Salz sowie Überschuss, Messung, Wärme und Titration.",
+  "Erkläre beim Vergleich, weshalb eine Lösung nach Zugabe einer Base noch sauer sein kann. Welche Teilchen könnten im Überschuss verbleiben?",
+  "Formuliere zum Schluss einen sicheren Hinweis statt des falschen Mischtipps. Nenne fehlende Mengenangaben und mögliche Gefahren.",
+  "Gleiche Bechergrößen ersetzen keine Stoffmengenbilanz. Eine Rechnung auf Papier gibt keine Freigabe, unbekannte Produkte zu mischen."
+ ]
+}

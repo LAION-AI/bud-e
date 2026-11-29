@@ -1,0 +1,506 @@
+{
+  "key": "dein-ki-spiel-verstehen-und-gezielt-aendern",
+  "title": {
+    "de": "Dein KI-Spiel verstehen und gezielt ändern",
+    "en": "Understand and change your AI-made game"
+  },
+  "summary": {
+    "de": "Finde das Python in deiner HTML-Datei, entziffere Kommentare und untersuche kleine Codeabschnitte mit SchoolBuddy – bis du selbst erklären kannst, was sie tun.",
+    "en": "Find the Python in your HTML file, read comments and investigate small sections with SchoolBuddy until you can explain what they do."
+  },
+  "icon": "🔎",
+  "accent": "violet",
+  "minutes": 30,
+  "podcast": {
+    "src": "/learning-audio/vibe-coding-dein-ki-spiel-verstehen-und-gezielt-aendern-de.mp3",
+    "language": "de",
+    "filename": "dein-ki-spiel-verstehen-und-gezielt-aendern.mp3",
+    "transcript": "/learning-audio/vibe-coding-dein-ki-spiel-verstehen-und-gezielt-aendern-de.txt",
+    "durationSeconds": 292.416
+  },
+  "screens": [
+    {
+      "key": "datei-im-editor",
+      "title": {
+        "de": "1. Schau hinter dein Spiel",
+        "en": "1. Look behind your game"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Dein Spiel funktioniert – aber weißt du, wo seine Regeln stehen? Du musst nicht sofort jede Zeile verstehen. Suche zuerst eine kleine Stelle, zum Beispiel den Punktestand. Mit jeder verstandenen Stelle bekommst du mehr Kontrolle über dein eigenes Projekt.",
+            "en": "Your game works, but do you know where its rules are? You do not need to understand every line at once. Start with a small section, such as scoring. Each section you understand gives you more control over your project."
+          }
+        },
+        {
+          "kind": "steps",
+          "items": [
+            {
+              "title": {
+                "de": "Mit einer Kopie arbeiten",
+                "en": "Work on a copy"
+              },
+              "text": {
+                "de": "Suche deine gespeicherte HTML-Datei im Explorer. Kopiere sie und gib der Kopie zum Beispiel den Namen `spiel-v2.html`. Die bisherige Version bleibt dein Rückweg.",
+                "en": "Find your saved HTML file in File Explorer. Copy it and call the copy `game-v2.html`, for example. Keep the previous version as your way back."
+              }
+            },
+            {
+              "title": {
+                "de": "Windows: Öffnen mit",
+                "en": "Windows: Open with"
+              },
+              "text": {
+                "de": "Rechtsklick auf die Kopie → „Öffnen mit“ → „Editor“. Fehlt „Editor“, wähle „Andere App auswählen“ beziehungsweise „Anderes Programm auswählen“ und suche dort „Editor“. Falls nötig „Weitere Apps“ öffnen. Ein bereits vorhandener Codeeditor geht auch. Ändere nicht die Standard-App für alle HTML-Dateien.",
+                "en": "Right-click the copy → Open with → Notepad. If Notepad is missing, choose 'Choose another app' or the similarly named option and look for it there, using 'More apps' if needed. An existing code editor also works. Do not change the default application for all HTML files."
+              }
+            },
+            {
+              "title": {
+                "de": "Falls du noch keine Datei hast",
+                "en": "If you do not have a file yet"
+              },
+              "text": {
+                "de": "Lade dieses vollständig kommentierte Beispiel herunter und öffne es wie oben im Editor. Du brauchst dafür kein selbst erstelltes KI-Spiel.",
+                "en": "Download this fully commented example and open it in an editor as above. You do not need an AI-generated game of your own."
+              },
+              "download": {
+                "label": {
+                  "de": "Kommentiertes Python-Spiel herunterladen",
+                  "en": "Download the commented Python game"
+                },
+                "url": "/api/download-vibe",
+                "filename": "sternenfaenger.html"
+              }
+            }
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "note",
+          "title": {
+            "de": "macOS und Ubuntu",
+            "en": "macOS and Ubuntu"
+          },
+          "text": {
+            "de": "Öffne die Datei über „Öffnen mit“ in einem reinen Text- oder Codeeditor. Bei TextEdit auf macOS muss HTML als Quelltext statt als formatiertes Dokument geöffnet werden. Frage SchoolBuddy bei abweichenden Menüs mit dem Namen deines Programms.",
+            "en": "Use Open with to open the file in a plain-text or code editor. In macOS TextEdit, open HTML as source text rather than a formatted document. Ask SchoolBuddy about differing menus using your program's name."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "title": {
+            "de": "Dein nächster Schritt",
+            "en": "Your next step"
+          },
+          "text": {
+            "de": "Öffne eine Kopie im Editor und lasse die alte Version unangetastet. Noch nichts ändern: Finde zuerst die erste Zeile.",
+            "en": "Open a copy in an editor and leave the old version untouched. Change nothing yet: find the first line."
+          }
+        }
+      ]
+    },
+    {
+      "key": "html-und-python-finden",
+      "title": {
+        "de": "2. Hier ist HTML – und hier Python",
+        "en": "2. Here is HTML, and here is Python"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Warum steht am Anfang nicht gleich `punkte = 0`? Die Datei ist eine Webseite als Hülle für dein Spiel. Sie enthält mehrere Arten von Anweisungen, ähnlich wie ein Theaterstück Bühne, Kostüme und Spielregeln zusammenbringt.",
+            "en": "Why does the file not start with `score = 0`? It is a web page containing your game. It combines different kinds of instructions, just as a play combines a stage, costumes and rules for the action."
+          }
+        },
+        {
+          "kind": "table",
+          "head": [
+            {
+              "de": "Was du findest",
+              "en": "What you find"
+            },
+            {
+              "de": "Was es hier bedeutet",
+              "en": "What it means here"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "de": "<!DOCTYPE html>",
+                "en": "<!DOCTYPE html>"
+              },
+              {
+                "de": "Kennzeichnet ein modernes HTML-Dokument; noch kein Python-Befehl",
+                "en": "Identifies a modern HTML document; not a Python instruction"
+              }
+            ],
+            [
+              {
+                "de": "<style> … </style>",
+                "en": "<style> … </style>"
+              },
+              {
+                "de": "CSS: Farben, Abstände und Gestaltung der Seite",
+                "en": "CSS: colours, spacing and visual design"
+              }
+            ],
+            [
+              {
+                "de": "<body> … </body>",
+                "en": "<body> … </body>"
+              },
+              {
+                "de": "Der Seitenbereich mit Überschrift, Anzeige und Knöpfen",
+                "en": "The page area with a heading, display and buttons"
+              }
+            ],
+            [
+              {
+                "de": "<script type=\"py\"> … </script>",
+                "en": "<script type=\"py\"> … </script>"
+              },
+              {
+                "de": "Unser eingebetteter Python-Code; PyScript führt ihn aus",
+                "en": "Our embedded Python code; PyScript runs it"
+              }
+            ]
+          ]
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Eine Markierung in spitzen Klammern heißt HTML-Tag. Suche im Editor mit Strg+F nach `type=\"py\"`. Im Beispiel folgt dort der Python-Teil. Weiter oben wird PyScript geladen: Ohne diesen Zusatz startet der Python-Teil nicht. Wenn deine KI eine andere Laufzeit verwendet hat, frage nach dem genauen Start und Ende des Python-Bereichs. Nicht jeder beliebige `script`-Bereich enthält Python.",
+            "en": "A marker in angle brackets is called an HTML tag. Use Ctrl+F to search for `type=\"py\"` in the editor. In our example the Python section follows it. PyScript is loaded further up; without that addition the Python section cannot start. If your AI used another runtime, ask where the Python section begins and ends. Not every script section contains Python."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "title": {
+            "de": "Dein nächster Schritt",
+            "en": "Your next step"
+          },
+          "text": {
+            "de": "Zeige einem Partner `<!DOCTYPE html>`, den PyScript-Ladeeintrag und den Beginn des Python-Teils. Erkläre mit eigenen Worten, warum es alle drei braucht.",
+            "en": "Show a partner the doctype, the PyScript loader entry and the beginning of the Python section. Explain in your own words why all three are needed."
+          }
+        }
+      ]
+    },
+    {
+      "key": "kommentare-lesen",
+      "title": {
+        "de": "3. Lies eine Regel, nicht das ganze Spiel",
+        "en": "3. Read one rule, not the whole game"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Wie liest man hundert Zeilen Code, ohne sich zu verlieren? Du startest mit einer Frage: „Wie entsteht ein Punkt?“ Suche dafür nach `PUNKTE_PRO_TREFFER` oder `punkte`. Die Namen sind Wegweiser – aber erst die Anweisungen zeigen, was wirklich passiert.",
+            "en": "How can you read a hundred lines without getting lost? Start with a question: 'How is a point awarded?' Search for PUNKTE_PRO_TREFFER or punkte. Names are signposts, but the instructions show what really happens."
+          }
+        },
+        {
+          "kind": "code",
+          "caption": {
+            "de": "Ein Ausschnitt aus dem Beispielspiel",
+            "en": "A section from the example game"
+          },
+          "text": {
+            "de": "# So viele Punkte bringt ein gefangener Stern.\nPUNKTE_PRO_TREFFER = 1\n\n# Wir erhöhen den bisherigen Stand um die Punkte pro Treffer.\npunkte = punkte + PUNKTE_PRO_TREFFER",
+            "en": "# So viele Punkte bringt ein gefangener Stern.\nPUNKTE_PRO_TREFFER = 1\n\n# Wir erhöhen den bisherigen Stand um die Punkte pro Treffer.\npunkte = punkte + PUNKTE_PRO_TREFFER"
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Die Zeilen mit `#` sind Kommentare für Menschen. Die erste Anweisung speichert die Zahl `1` unter einem Namen. Ein solcher Name mit gespeichertem Inhalt heißt Variable. Die zweite Anweisung nimmt den bisherigen Punktestand, addiert den Trefferwert und speichert das Ergebnis wieder als `punkte`. Der Kommentar hilft beim Lesen, löst das Addieren aber nicht aus. Außerhalb des Python-Teils sehen Kommentare anders aus: HTML verwendet `<!-- Notiz -->`.",
+            "en": "Lines beginning with # are comments for people. The first instruction stores 1 under a name. Such a name with stored contents is called a variable. The second instruction takes the previous score, adds the value per hit and stores the result as punkte again. The comment helps you read; it does not cause the addition. Outside the Python section comments look different: HTML uses `<!-- note -->`."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": {
+            "de": "Einrückungen gehören zum Python-Code",
+            "en": "Indentation belongs to Python code"
+          },
+          "text": {
+            "de": "Zeilen innerhalb einer Funktion oder Bedingung sind eingerückt. Dadurch erkennt Python, welche Anweisungen zusammengehören. Verschiebe beim Kopieren nicht versehentlich diese Leerzeichen. Du musst die ganze Funktion noch nicht erklären können, um eine einzelne Regel darin zu untersuchen.",
+            "en": "Lines inside a function or condition are indented. Python uses this to recognise which instructions belong together. Do not accidentally move those spaces when copying. You do not need to explain the entire function to investigate one rule within it."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "title": {
+            "de": "Dein nächster Schritt",
+            "en": "Your next step"
+          },
+          "text": {
+            "de": "Sage zuerst voraus: Was würde ein Treffer bringen, wenn `PUNKTE_PRO_TREFFER = 2` wäre? Erkläre die Rechnung einem Partner, bevor du etwas änderst.",
+            "en": "Predict first: what would a hit award if PUNKTE_PRO_TREFFER were 2? Explain the calculation to a partner before changing anything."
+          }
+        }
+      ]
+    },
+    {
+      "key": "zahlen-und-einheiten",
+      "title": {
+        "de": "4. 480 – aber 480 was?",
+        "en": "4. 480, but 480 what?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "In deinem Code stehen Breite und Höhe, aber keine Zentimeter. Woher weißt du, was die Zahlen bedeuten? Gute Programmierer raten nicht einfach: Sie verfolgen, wo ein Wert später benutzt wird.",
+            "en": "Your code contains width and height, but no centimetres. How can you tell what the numbers mean? Good programmers do not just guess: they follow where a value is used later."
+          }
+        },
+        {
+          "kind": "code",
+          "caption": {
+            "de": "In unserem Beispiel werden die Einheiten sichtbar",
+            "en": "Our example makes the units visible"
+          },
+          "text": {
+            "de": "# Maximale Spielfeldbreite in CSS-Pixeln.\nBREITE = 480\nHOEHE = 300\n\n# Die Einheit px wird beim Gestalten der Webseite angehängt.\nspielfeld.style.maxWidth = f\"{BREITE}px\"\nspielfeld.style.height = f\"{HOEHE}px\"",
+            "en": "# Maximale Spielfeldbreite in CSS-Pixeln.\nBREITE = 480\nHOEHE = 300\n\n# Die Einheit px wird beim Gestalten der Webseite angehängt.\nspielfeld.style.maxWidth = f\"{BREITE}px\"\nspielfeld.style.height = f\"{HOEHE}px\""
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Ein Pixel ist eine kleine Bildeinheit. Auf Webseiten gibt es CSS-Pixel: Maßeinheiten für die Darstellung, nicht einfach immer genau ein Leuchtpunkt deines Displays. Im Beispiel wird aus der Breite `480` später der Wert `480px`; daher kennen wir die Einheit. `maxWidth` begrenzt die größte Breite. Auf einem schmalen Handy kann das Feld trotzdem schmaler erscheinen.",
+            "en": "A pixel is a small picture unit. Web pages use CSS pixels, units for layout that are not always exactly one physical dot on your display. Here 480 becomes 480px later, which tells us the unit. maxWidth limits the maximum width. On a narrow phone the field can still appear narrower."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "note",
+          "title": {
+            "de": "Nicht jede Zahl meint Pixel",
+            "en": "Not every number means pixels"
+          },
+          "text": {
+            "de": "Die Zahl `300` könnte in einem anderen Programm auch Millisekunden, Punkte oder etwas anderes bedeuten. In einem Zeichenfeld können außerdem interne Zeichenmaße und die sichtbare Größe verschieden sein. Entscheidend sind die Verwendung und die Erklärung im konkreten Programm, nicht der Variablenname allein.",
+            "en": "In another program, 300 might mean milliseconds, points or something else. A drawing area can also have different internal drawing dimensions and visible size. The usage and explanation in that specific program matter, not just the variable name."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "title": {
+            "de": "Dein nächster Schritt",
+            "en": "Your next step"
+          },
+          "text": {
+            "de": "Finde zwei Zahlen in deinem Spiel. Notiere ihre Bedeutung oder formuliere eine gezielte Frage, wenn die Einheit noch unklar ist. Du darfst ausdrücklich „Das weiß ich noch nicht“ festhalten.",
+            "en": "Find two numbers in your game. Write down what they mean, or formulate a precise question if a unit is unclear. It is fine to record 'I do not know yet'."
+          }
+        }
+      ]
+    },
+    {
+      "key": "mit-ki-verstehen",
+      "title": {
+        "de": "5. Frage nach einem kleinen Ausschnitt",
+        "en": "5. Ask about one small section"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Du verstehst einen Abschnitt trotz Kommentar nicht? Genau dafür kannst du SchoolBuddy fragen. Gib nicht nur „Was heißt 480?“ ein. Mit dem umgebenden Code kann die KI besser unterscheiden, ob es um Pixel, Punkte oder eine Wartezeit geht.",
+            "en": "Still unsure about a section despite its comments? That is a good question for SchoolBuddy. Do not just ask 'what does 480 mean?' With the surrounding code, AI can better tell whether it refers to pixels, points or a delay."
+          }
+        },
+        {
+          "kind": "code",
+          "caption": {
+            "de": "Eine kopierbare Frage zum Code",
+            "en": "A copyable question about code"
+          },
+          "text": {
+            "de": "Ich lerne gerade mein eigenes Python-Spiel in einer HTML-Datei zu verstehen. Erkläre nur den folgenden Ausschnitt, ändere noch nichts.\n\n[kleinen Codeausschnitt samt Kommentaren und Verwendung hier einfügen]\n\nWas passiert hier? Welche Einheit haben die Zahlen, und woran erkennst du das im Code? Erkläre neue Fachwörter. Sage deutlich, falls Kontext fehlt. Gib ein kleines Beispiel und stelle mir danach eine Verständnisfrage.",
+            "en": "I am learning to understand my own Python game inside an HTML file. Explain only the following section; do not change anything yet.\n\n[paste the small code section, its comments and how it is used]\n\nWhat happens here? What units do the numbers have, and what in the code tells you that? Explain new terms. Say clearly if context is missing. Give a small example and then ask me a comprehension question."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Eine Funktion ist ein benannter Ablauf, zum Beispiel `stern_versetzen()`. Eine Bedingung ist eine Prüfung, zum Beispiel ob das Punkteziel erreicht ist. Solche Begriffe darfst du dir immer am eigenen Code erklären lassen. Vergleiche die Antwort anschließend mit dem Programm: Passt sie zu den Zeilen und zu deinem Spieltest? Die KI kann sich irren, auch wenn ihre Erklärung sicher klingt.",
+            "en": "A function is a named procedure, such as stern_versetzen(). A condition is a check, for example whether the score goal has been reached. Ask for such terms to be explained using your own code. Then compare the answer with the program: does it match the lines and your playtest? AI can be wrong even when it sounds confident."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "title": {
+            "de": "Dein nächster Schritt",
+            "en": "Your next step"
+          },
+          "text": {
+            "de": "Wähle fünf bis zehn zusammengehörige Zeilen. Lass sie erklären und fasse den Sinn danach ohne Abschreiben in eigenen Worten zusammen. Frage weiter, bis du eine konkrete Wirkung vorhersagen kannst.",
+            "en": "Choose five to ten related lines. Ask for an explanation, then summarise their purpose in your own words without copying. Keep asking until you can predict a specific effect."
+          }
+        }
+      ]
+    },
+    {
+      "key": "gezielte-aenderung",
+      "title": {
+        "de": "6. Vorhersagen, ändern, prüfen",
+        "en": "6. Predict, change and check"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Wann gehört dir dein KI-Spiel wirklich ein Stück mehr? Wenn du eine Stelle nicht nur ändern lassen, sondern ihre Wirkung erklären kannst. Eine kleine, verstandene Änderung ist dafür wertvoller als zehn Funktionen, die dich nur verwirren.",
+            "en": "When does your AI-made game become a little more your own? When you can not only request a change but explain its effect. One small change you understand is more valuable than ten confusing features."
+          }
+        },
+        {
+          "kind": "steps",
+          "items": [
+            {
+              "title": {
+                "de": "Eine Vorhersage notieren",
+                "en": "Write a prediction"
+              },
+              "text": {
+                "de": "Nimm die Kopie. Im Beispiel änderst du nur `PUNKTE_PRO_TREFFER` von `1` auf `2`. Notiere vorher, wie viele Punkte nach einem und nach drei Treffern angezeigt werden sollten.",
+                "en": "Use the copy. In the example change only PUNKTE_PRO_TREFFER from 1 to 2. First predict the score after one hit and after three hits."
+              }
+            },
+            {
+              "title": {
+                "de": "Speichern und neu laden",
+                "en": "Save and reload"
+              },
+              "text": {
+                "de": "Speichere im Editor mit Strg+S. Wechsle zum Browser und lade genau diese Kopie mit Strg+R neu. Das bloße Öffnen einer anderen Datei ändert dein altes Browserfenster nicht. Warte gegebenenfalls auf Python und starte eine neue Runde.",
+                "en": "Save in the editor with Ctrl+S. Switch to the browser and reload that exact copy with Ctrl+R. Opening another file does not update the old browser tab. Wait for Python if needed and start a new round."
+              }
+            },
+            {
+              "title": {
+                "de": "Wirkung und Erklärung vergleichen",
+                "en": "Compare effect and explanation"
+              },
+              "text": {
+                "de": "Teste dieselbe Handlung wie vorher. Passe den Kommentar an, falls er noch einen Punkt verspricht. Bei einem Fehler: alte Version verwenden oder den genauen Fehler mit dem Ausschnitt an SchoolBuddy schicken.",
+                "en": "Test the same action as before. Update the comment if it still promises one point. If something fails, use the old version or send SchoolBuddy the exact error and relevant section."
+              }
+            }
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "fact",
+          "title": {
+            "de": "Du darfst gezielte Hilfe anfordern",
+            "en": "You can request targeted help"
+          },
+          "text": {
+            "de": "Zum Beispiel: „Ändere nur die Punktregel in der Funktion `treffer`. Alles andere bleibt gleich. Erkläre zuerst, welche Zeilen betroffen sind.“ So wird aus einem vagen Wunsch ein überprüfbarer Auftrag.",
+            "en": "For example: 'Change only the scoring rule in the treffer function. Keep everything else. First explain which lines are affected.' A vague wish becomes a request you can check."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "title": {
+            "de": "Dein nächster Schritt",
+            "en": "Your next step"
+          },
+          "text": {
+            "de": "Zeige einem Partner deine Vorhersage und das Ergebnis. Lass ihn nachfragen. Kannst du die Änderung erklären, ohne dich auf „Die KI sagt das“ zu verlassen?",
+            "en": "Show a partner your prediction and result. Let them ask questions. Can you explain the change without relying on 'the AI says so'?"
+          }
+        },
+        {
+          "kind": "sources",
+          "items": [
+            {
+              "label": {
+                "de": "Python: Kommentare und erste Anweisungen",
+                "en": "Python: comments and first instructions"
+              },
+              "url": "https://docs.python.org/3/tutorial/introduction.html"
+            },
+            {
+              "label": {
+                "de": "PyScript: Python in einer Webseite",
+                "en": "PyScript: Python in a web page"
+              },
+              "url": "https://docs.pyscript.net/2026.1.1/"
+            },
+            {
+              "label": {
+                "de": "MDN: CSS-Pixel und andere Längen",
+                "en": "MDN: CSS pixels and other lengths"
+              },
+              "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Styling_basics/Values_and_units"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "kind": "cloze",
+      "title": {
+        "de": "1. Die wichtigsten Ideen",
+        "en": "1. The key ideas"
+      },
+      "intro": {
+        "de": "Setze passende Fachwörter aus dem Lernpfad ein. Du darfst nachlesen.",
+        "en": "Fill in suitable terms from this path. You may look back."
+      },
+      "text": {
+        "de": "Den geschriebenen Dateiinhalt sehe ich im ___. Eine Markierung in spitzen Klammern heißt ___. In unserem Beispiel beginnt Python bei ___. Eine erklärende Notiz mit `#` heißt ___. Ein Name mit gespeichertem Inhalt ist eine ___. Ein benannter Ablauf heißt ___. Die Einheit `px` steht hier für ___. Vor dem Ändern sichere ich eine ___.",
+        "en": "I see the written file contents in an ___. A marker in angle brackets is called a ___. In our example Python begins at ___. An explanatory note starting with # is a ___. A name with stored contents is a ___. A named procedure is a ___. Here px stands for ___. Before editing I save a ___."
+      }
+    },
+    {
+      "kind": "compare",
+      "title": {
+        "de": "2. Kommentar oder Anweisung?",
+        "en": "2. Comment or instruction?"
+      },
+      "intro": {
+        "de": "Begründe mit dem Beispielspiel.",
+        "en": "Use the example game to justify your answer."
+      },
+      "text": {
+        "de": "Eine Person ändert nur den Kommentar von „ein Punkt“ zu „zwei Punkte“. Eine andere ändert `PUNKTE_PRO_TREFFER = 1` zu `PUNKTE_PRO_TREFFER = 2`. Vergleiche die Wirkung. Erkläre in drei bis vier Sätzen, was nach einem Treffer passiert und warum ein Kommentar danach trotzdem angepasst werden sollte.",
+        "en": "One person changes only the comment from 'one point' to 'two points'. Another changes PUNKTE_PRO_TREFFER from 1 to 2. Compare the effect. In three or four sentences explain what happens after one hit and why the comment should still be updated afterwards."
+      }
+    },
+    {
+      "kind": "reflect",
+      "title": {
+        "de": "3. Vom fertigen Spiel zum eigenen Verständnis",
+        "en": "3. From a finished game to your own understanding"
+      },
+      "intro": {
+        "de": "Untersuche, erkläre und gestalte.",
+        "en": "Investigate, explain and design."
+      },
+      "text": {
+        "de": "Öffne dein KI-Spiel oder das Beispiel im Editor. Untersuche zwei kleine Codeabschnitte mit SchoolBuddy: etwa Punktregel und Spielfeldgröße. Halte pro Abschnitt eine eigene Erklärung und eine geklärte Frage fest. Wähle anschließend eine Änderung, die dein gewünschtes Spielerlebnis verbessert. Begründe deine Wahl und vergleiche Vorhersage und Test in drei bis vier Sätzen. Ohne KI-Zugang arbeitest du mit Kommentaren und einem Partner.",
+        "en": "Open your AI-made game or the example in an editor. Investigate two small sections with SchoolBuddy, such as scoring and field size. Record your own explanation and one resolved question per section. Then choose a change improving your intended player experience. Justify it and compare prediction with test in three or four sentences. Without AI access, use comments and a partner."
+      }
+    }
+  ]
+}

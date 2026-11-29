@@ -1,0 +1,27 @@
+{
+ "pathFile":"02-c1-f-02.json", "title":"Woran merkst du, ob eine Erklärung wirklich geprüft wurde?",
+ "coverage":{"screens":["Ist eine Vermutung schon ein Ergebnis?","Wie wird ein Vergleich fair?","Was hast du gesehen und was erklärst du?","Was gehört in ein Protokoll?","Was kannst du jetzt erklären?"],"cloze":["Hypothese","Frage","Beobachtung","Variable","Kontrolle","Deutung","Protokoll","Einheiten"],"compare":"Die beobachtete Blaufärbung von der begründungsbedürftigen Deutung eines neuen Stoffes unterscheiden.","reflect":"Einen faireren Vergleich mit Kontrolle planen, wenn Temperatur und Stoffmenge zugleich geändert wurden."},
+ "thinkingAfter":[6,13,19],
+ "turns":[
+  "Ein Video zeigt einen überraschenden Effekt. Ist die Erklärung dazu schon bewiesen, nur weil wir den Effekt sehen?",
+  "Nein. Eine Hypothese ist eine überprüfbare Vermutung, noch kein feststehendes Ergebnis. Eine gute Frage macht den Vergleich konkret.",
+  "Zum Beispiel: Verändert sich die Farbe einer Lösung, wenn nur die Temperatur verändert wird? Wir betrachten das hier gedanklich.",
+  "Welche Größe wird verändert, und welche Beobachtung könnte die Frage beantworten? Andere Bedingungen sollen dabei vergleichbar bleiben.",
+  "Ein fairer Vergleich verändert möglichst eine Variable. Eine Kontrolle zeigt, was ohne den untersuchten Einfluss geschieht.",
+  "Wiederholungen helfen, zufällige Schwankungen einzuschätzen. Viele Wiederholungen machen aber ein schlecht geplantes Verfahren nicht automatisch sinnvoll.",
+  "Warum wäre es schwierig, eine Farbänderung nur auf Temperatur zurückzuführen, wenn gleichzeitig die Stoffmenge verändert wurde?",
+  "Beobachtung und Deutung sind verschiedene Ebenen. Die Aussage, eine Lösung werde blau, beschreibt zunächst eine beobachtbare Veränderung.",
+  "Die Aussage, ein neuer Stoff sei entstanden, deutet diese Beobachtung. Dafür braucht es eine Begründung und gegebenenfalls weitere geeignete Befunde.",
+  "Ohne geeignetes Verfahren ist der Satz, man sehe neue Teilchen, keine direkte Beobachtung. Eine plausible Erklärung muss geprüft werden.",
+  "Was gehört in ein Protokoll? Frage, Bedingungen, Vorgehen, Beobachtungen und Auswertung sollten nachvollziehbar festgehalten werden.",
+  "Messwerte brauchen Einheiten. Auch Abweichungen und unerwartete Ergebnisse werden dokumentiert statt versteckt.",
+  "Ein Befund kann eine Hypothese stützen, begrenzen oder gegen sie sprechen. Warum kann gerade ein unerwartetes Ergebnis hilfreich sein?",
+  "Ein anderes Team verändert in unserem Gedankenbeispiel Temperatur und Stoffmenge zugleich und erklärt das Ergebnis nur mit Wärme.",
+  "Diese Schlussfolgerung ist nicht ausreichend gestützt. Entwirf einen Vergleich, bei dem möglichst nur die Temperatur variiert und die Stoffmenge vergleichbar bleibt.",
+  "Nenne außerdem eine geeignete Kontrolle und überlege, welche Beobachtung die Hypothese stützen oder infrage stellen würde.",
+  "Beantworte die Einstiegsfrage mit zwei Fachbegriffen und ergänze ein eigenes gedankliches Beispiel oder eine offene Frage.",
+  "Im Lückentext helfen Hypothese, Frage, Beobachtung und Variable sowie Kontrolle, Deutung, Protokoll und Einheiten.",
+  "Vergleiche nun die blaue Farbe mit der Behauptung eines neuen Stoffes. Warum ist die zweite Aussage mehr als das unmittelbar Gesehene?",
+  "Unsere Aufgabe ist ein Plan auf Papier. Tatsächliche Experimente brauchen geeignete Materialien, Sicherheitsvorgaben und Aufsicht."
+ ]
+}

@@ -1,0 +1,52 @@
+{
+  "pathFile": "01-b1-p-01.json",
+  "title": "Wie wird aus Luft ein Stück Baum?",
+  "thinkingAfter": [
+    6,
+    13,
+    19
+  ],
+  "coverage": {
+    "screens": [
+      "Woher kommt das Material eines Baums?",
+      "Wo geschieht diese Umwandlung?",
+      "Was geht hinein, was kommt heraus?",
+      "Warum betrifft das auch dein Pausenbrot?",
+      "Was kannst du jetzt erklären?"
+    ],
+    "cloze": [
+      "Fotosynthese",
+      "Kohlenstoffdioxid",
+      "Chloroplasten",
+      "Chlorophyll",
+      "Wortgleichung",
+      "Glucose",
+      "Biomasse",
+      "Nahrungsketten"
+    ],
+    "compare": "Die Behauptung verbessern, die gesamte Holzmasse komme aus dem Boden.",
+    "reflect": "Eine verständliche Erklärung für ein Schulhofschild zum Stoffweg eines Baums entwerfen."
+  },
+  "turns": [
+    "Ein Baum wächst über viele Jahre. Woher kommt das Material für sein Holz: vollständig aus dem Boden?",
+    "Nein. Bei der Fotosynthese bauen grüne Pflanzenteile aus Kohlenstoffdioxid und Wasser energiereiche Stoffe auf.",
+    "Das Kohlenstoffdioxid stammt aus der Luft. Sein Kohlenstoff kann über weitere Stoffumwandlungen später in Holz enthalten sein.",
+    "Licht liefert die notwendige Energie. Mineralstoffe aus dem Boden bleiben trotzdem wichtig; der Baum besteht nicht einfach nur aus Luft.",
+    "Warum kann Erde allein also die Herkunft der Holzmasse nicht erklären? Versuche, den Weg des Kohlenstoffs zu beschreiben.",
+    "Fotosynthese findet in Chloroplasten statt. Das sind Zellbestandteile, die typische grüne Pflanzenzellen besitzen.",
+    "Chlorophyll ist ein Farbstoff, der Licht aufnimmt. Spaltöffnungen ermöglichen den Gasaustausch des Blatts.",
+    "Wasser gelangt über Wurzeln und Leitbahnen zu den Pflanzenteilen. Verschiedene Strukturen arbeiten also zusammen.",
+    "Ein Blatt ist nicht bloß ein Sonnensegel. Welche Struktur verbindest du mit Lichtaufnahme, welche mit Gasaustausch und Wassertransport?",
+    "Die vereinfachte Wortgleichung lautet: Kohlenstoffdioxid und Wasser werden unter Nutzung von Lichtenergie zu Glucose und Sauerstoff.",
+    "Glucose ist ein Zucker und Ausgangsstoff für weitere Stoffe. Sauerstoff wird bei der Fotosynthese frei.",
+    "Licht ist dabei kein zusätzlicher Ausgangsstoff wie Wasser. Lichtenergie wird in chemische Energie umgewandelt.",
+    "Fotosynthese erzeugt Materie nicht aus dem Nichts. Vorhandene Atome werden in neuen Stoffen angeordnet.",
+    "Verfolge in der Wortgleichung den Kohlenstoff aus dem Kohlenstoffdioxid. Wie könnte er später in einem Stück Holz landen?",
+    "Pflanzliche Biomasse liefert direkt oder über Nahrungsketten die Grundlage vieler Lebensmittel. Auch freigesetzter Sauerstoff ist für viele Lebewesen wichtig.",
+    "Überlege dir ein frei gewähltes Lebensmittel. Wie könnte seine Geschichte mit Fotosynthese und pflanzlicher Biomasse zusammenhängen?",
+    "Für den Lückentext helfen Fotosynthese, Kohlenstoffdioxid, Chloroplasten, Chlorophyll, Wortgleichung, Glucose, Biomasse und Nahrungsketten.",
+    "Verbessere nun die Behauptung, die ganze Holzmasse komme aus dem Boden. Nenne Luft, Wasser und die weiterhin wichtigen Mineralstoffe.",
+    "Entwirf eine kurze Erklärung für ein Schulhofschild. Wie kannst du Stoffwege und Lichtenergie verständlich unterscheiden?",
+    "Beantworte die Einstiegsfrage mit zwei Fachbegriffen. Welche eigene Frage zur Herkunft des Baumaterials bleibt noch offen?"
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "pathFile": "06-spannung.json",
+  "title": "Was bedeuten die Volt auf der Batterie?",
+  "thinkingAfter": [8, 18],
+  "coverage": {
+    "screens": ["Spannung zwischen Punkten und Höhenmodell", "Energie je Ladung, Joule pro Coulomb", "Offener Kreis und Abgrenzung zum Tempo", "Betriebsbedingungen, Schaltplan und sichere Quellenwahl"],
+    "cloze": ["Punkte", "Ladung", "Volt", "Joule", "Energie", "Stromkreis", "Ampere", "Stromstärke"],
+    "compare": "Offene/geschlossene Taschenlampe: Spannung, Strom und Energie",
+    "reflect": "Paket-/Höhenmodell samt Warnhinweis gegen falsche Deutung"
+  },
+  "turns": [
+    "Auf einer Batterie steht eine Voltzahl. Aber gerade ist gar kein Gerät angeschlossen. Was kann diese Angabe bedeuten, wenn noch überhaupt kein Strom dauerhaft fließt?",
+    "Chemische Vorgänge halten zwischen den Batteriepolen einen elektrischen Unterschied aufrecht. Diesen Unterschied nennen wir Spannung. Sie gehört immer zu zwei Punkten, nicht zu einer einzelnen Stelle allein.",
+    "Ein Vergleich hilft: Ein Ball liegt ruhig auf einem Regal. Trotzdem kann er beim Herunterfallen Energie abgeben. Dafür muss er nicht schon die ganze Zeit rollen.",
+    "Ähnlich kann eine offene Batterie Spannung haben, obwohl sie keinen dauernden Strom durch eine Lampe liefert. Eine Batterie ist deshalb kein Behälter voller fertigem Strom.",
+    "Spannung beschreibt, wie viel Energie pro Ladungsmenge zwischen zwei Punkten übertragen werden kann. Die chemische Energiequelle macht den Unterschied möglich. Die Elektronen im Draht sind bereits vorhanden.",
+    "Das Formelzeichen für Spannung ist U. Die Einheit heißt Volt, abgekürzt V. Energie wird in Joule gemessen, elektrische Ladung in Coulomb.",
+    "Ein Volt bedeutet ein Joule pro Coulomb. Du teilst also die übertragbare Energie durch die betrachtete Ladungsmenge. So wird aus Energie eine Angabe je Ladung.",
+    "Stell dir gleich große Ladungspakete vor. Welche Frage gehört dann zur Spannung: Wie viele Pakete kommen pro Sekunde oder wie viel Energie ist je Paket übertragbar?",
+    "Die Energie je Paket gehört zur Spannung. Die Pakete pro Sekunde gehören zur Stromstärke. Diese misst du in Ampere, nicht in Volt.",
+    "Bei drei Volt können beim Transport von einem Coulomb durch diesen Spannungsunterschied drei Joule übertragen werden. Die Ladung verschwindet dabei nicht. Energie wird im Gerät umgewandelt.",
+    "Das Paketbild ist nur ein Vergleich. Elektronen tragen keine sichtbaren Rucksäcke. Vor allem ist Spannung nicht das Tempo oder das Hippeligsein einzelner Elektronen.",
+    "Auch die Geschwindigkeit von Autos ist deshalb kein gutes Spannungsmodell. Langsame Elektronendrift kann mit schneller Energieübertragung zusammengehen. Das elektromagnetische Feld vermittelt die elektrische Wirkung.",
+    "Denke nun an einen offenen Taschenlampenschalter. Zwischen den Batteriepolen kann weiter Spannung liegen. Für einen anhaltenden Lampenstrom fehlt aber der geschlossene leitende Weg.",
+    "Schließt du den passenden Kreis, kann die Quelle elektrische Energie zur Lampe übertragen. Diese wandelt sie in Licht und Erwärmung um. Spannung allein ersetzt den Stromweg nicht.",
+    "Spannung und Stromstärke sind verschieden, aber nicht beliebig unabhängig. Bei einem festen ohmschen Widerstand und gleicher Temperatur führt mehr Spannung zu entsprechend größerer Stromstärke.",
+    "Ohmsch bedeutet hier, dass sich Spannung und Stromstärke im selben Verhältnis ändern. Ob ein Bauteil das tatsächlich tut, muss geprüft werden. Nicht jedes Bauteil verhält sich so.",
+    "Für deine Zeichnung heißt das: Markiere zwei Punkte für eine Spannungsangabe. Die Stromstärke ordnest du einer Stelle zu, durch die Ladung transportiert wird.",
+    "Jemand sagt: Wenn kein Strom fließt, ist immer auch die Spannung weg. Findest du mit unserer offenen Batterie ein Gegenbeispiel? Begründe es kurz.",
+    "Die Batterie widerlegt die Behauptung. Ihre Pole können weiter einen Spannungsunterschied haben. Es fehlt nur die geschlossene Verbindung für den dauernden Strom durch die Lampe.",
+    "Eine Voltzahl auf einem Bauteil beschreibt außerdem vorgesehene Betriebsbedingungen. Mehr Spannung ist nicht automatisch besser. Zu hohe Spannung kann das Bauteil beschädigen.",
+    "Passende Quellen, Bauteile und Strombegrenzung wählt die Lehrkraft. Auch Kleinspannung verhindert nicht jede Überhitzung. Wir planen im Bild und messen niemals an Steckdosen.",
+    "Ein Voltmeter wird später zwischen zwei Vergleichspunkten parallel zum Bauteil angeschlossen. Es misst nicht, wie viele Elektronen pro Sekunde durch die Lampe kommen.",
+    "Die Merkhilfe lautet: Punkte vergleichen, Energie pro Ladung, Einheit Volt. Energie heißt Joule; Stromstärke heißt Ampere. Für dauernden Strom brauchst du zusätzlich einen geschlossenen Stromkreis.",
+    "Entwirf jetzt ein Höhen- oder Paketmodell. Welchen Zusammenhang zeigt es gut? Ergänze einen Warnhinweis, damit niemand Spannung mit Geschwindigkeit verwechselt oder dein Bild für ein echtes Elektronenfoto hält."
+  ]
+}

@@ -1,0 +1,286 @@
+{
+  "key": "nt-k01-mein-koerper-veraendert-sich-fragen-sind-erlaubt",
+  "title": {
+    "de": "Mein Körper verändert sich – Fragen sind erlaubt",
+    "en": "My body is changing: questions are welcome"
+  },
+  "summary": {
+    "de": "Manche wachsen früher, andere später. Warum ist dein Körper kein Wettbewerb – und wie gehst du respektvoll mit Fragen und Grenzen um?",
+    "en": "Some people grow earlier, others later. Why is your body not a competition, and how can you respect questions and boundaries?"
+  },
+  "icon": "💬",
+  "accent": "rose",
+  "minutes": 20,
+  "screens": [
+    {
+      "key": "entdecken-1",
+      "title": {
+        "de": "Müssen alle zur gleichen Zeit wachsen?",
+        "en": "Must everyone grow at the same time?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Manche wachsen früher, andere später. Warum ist dein Körper kein Wettbewerb – und wie gehst du respektvoll mit Fragen und Grenzen um? Entwicklung verläuft nicht bei allen Menschen gleichzeitig. Pubertät bringt körperliche Veränderungen und kann auch Gefühle verändern. Ein Vergleich mit anderen beweist keine Krankheit. Du musst hier keine privaten Fragen beantworten. Wir nutzen erfundene Beispiele und sprechen respektvoll.",
+            "en": "Some people grow earlier, others later. Why is your body not a competition, and how can you respect questions and boundaries? Development does not happen at one time for everyone. Puberty changes bodies and can affect feelings. Comparisons do not diagnose illness. Use fictional examples without sharing private information."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Warum beweisen unterschiedliche Entwicklungsgeschwindigkeiten nicht, dass etwas falsch ist? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "Why do different development speeds not prove something is wrong? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-2",
+      "title": {
+        "de": "Was darf privat bleiben?",
+        "en": "What may remain private?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Grenzen zeigen, was jemand möchte und was nicht. Persönliche Bilder und Informationen gehören nicht einfach anderen. Zustimmung muss freiwillig sein. Ein Nein wird respektiert. Auch wenn du neugierig bist, musst du niemanden über seinen Körper oder seine Erfahrungen ausfragen.",
+            "en": "Boundaries describe what someone wants or refuses. Personal images and information are not automatically others’ property. Agreement must be voluntary. Respect refusal and do not pressure people for personal details."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Wie antwortest du freundlich auf „Das möchte ich nicht erzählen“? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "How can you respond kindly to “I do not want to talk about that”? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-3",
+      "title": {
+        "de": "Woher kommt eine gute Erklärung?",
+        "en": "Where can a useful explanation come from?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Information ist nicht automatisch richtig, weil ein Video viele Likes hat. Eine verlässliche Quelle erklärt Begriffe und Grenzen. Werbung will häufig etwas verkaufen. Für persönliche Gesundheitsfragen helfen fachkundige Erwachsene. Ein Chat kann Grundlagen erklären, aber keine Untersuchung ersetzen.",
+            "en": "Popularity does not establish accuracy. A reliable source explains terms and limits. Advertising often aims to sell. Qualified adults help with personal health questions; chat cannot replace examination."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Warum sind viele Likes kein Beweis für eine richtige Erklärung? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "Why do many likes not prove an explanation is correct? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-4",
+      "title": {
+        "de": "Wie könntest du freundlich reagieren?",
+        "en": "How could you respond kindly?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Respekt bedeutet, Menschen nicht wegen ihrer Entwicklung abzuwerten. Du kannst einen verletzenden Kommentar stoppen und Unterstützung anbieten. Hilfe holen ist erlaubt, wenn etwas belastet. Niemand muss eine private Geschichte öffentlich erzählen, um ernst genommen zu werden.",
+            "en": "Respect means not judging people for development. You can challenge hurtful comments and offer support. Seeking help is allowed. Nobody must disclose a private story to deserve being taken seriously."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Eine erfundene Person wird wegen ihrer Entwicklung ausgelacht. Was könntest du sagen, ohne sie bloßzustellen? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "A fictional person is mocked for their development. What could you say without embarrassing them? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "zusammenhaenge",
+      "title": {
+        "de": "Was kannst du jetzt erklären?",
+        "en": "What can you explain now?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Zurück zur Einstiegsfrage: „Mein Körper verändert sich – Fragen sind erlaubt“ Die Merktabelle verbindet die vier Erklärungen. Wähle zwei davon und zeige, wie sie dir beim Beantworten helfen.",
+            "en": "Return to the opening question: “My body is changing: questions are welcome” The memory table connects four explanations. Choose two and show how they help you answer it."
+          }
+        },
+        {
+          "kind": "table",
+          "caption": {
+            "de": "Vier Zusammenhänge zum Merken",
+            "en": "Four connections to remember"
+          },
+          "head": [
+            {
+              "de": "Deine Frage",
+              "en": "Your question"
+            },
+            {
+              "de": "Die wichtige Idee",
+              "en": "The important idea"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "de": "Müssen alle zur gleichen Zeit wachsen?",
+                "en": "Must everyone grow at the same time?"
+              },
+              {
+                "de": "Entwicklung verläuft nicht bei allen Menschen gleichzeitig.",
+                "en": "Development does not happen at one time for everyone."
+              }
+            ],
+            [
+              {
+                "de": "Was darf privat bleiben?",
+                "en": "What may remain private?"
+              },
+              {
+                "de": "Grenzen zeigen, was jemand möchte und was nicht.",
+                "en": "Boundaries describe what someone wants or refuses."
+              }
+            ],
+            [
+              {
+                "de": "Woher kommt eine gute Erklärung?",
+                "en": "Where can a useful explanation come from?"
+              },
+              {
+                "de": "Information ist nicht automatisch richtig, weil ein Video viele Likes hat.",
+                "en": "Popularity does not establish accuracy."
+              }
+            ],
+            [
+              {
+                "de": "Wie könntest du freundlich reagieren?",
+                "en": "How could you respond kindly?"
+              },
+              {
+                "de": "Respekt bedeutet, Menschen nicht wegen ihrer Entwicklung abzuwerten.",
+                "en": "Respect means not judging people for development."
+              }
+            ]
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "🧩",
+          "title": {
+            "de": "Dein nächster Schritt",
+            "en": "Your next step"
+          },
+          "text": {
+            "de": "Beantworte die Einstiegsfrage mit zwei passenden Fachbegriffen. Ergänze ein eigenes Beispiel oder eine Frage, die noch offen ist. Danach kommen die drei Abschlussaufgaben.",
+            "en": "Answer the opening question using two relevant terms. Add your own example or an unresolved question. The three final activities follow next."
+          }
+        },
+        {
+          "kind": "sources",
+          "items": [
+            {
+              "label": {
+                "de": "Hamburg: Naturwissenschaften/Technik 5–6",
+                "en": "Hamburg: science and technology, years 5–6"
+              },
+              "url": "https://dokumente.hamburg.de/resource/blob/798520/700d66232c2d07bad97d72b6e107e083/naturwissenschaften-technik-data.pdf"
+            },
+            {
+              "label": {
+                "de": "Hamburg: Sexualerziehung und Gesundheitsförderung",
+                "en": "Hamburg: development and health education"
+              },
+              "url": "https://dokumente.hamburg.de/resource/blob/798498/3db5aa5a0f94b1d0512cdb83882c1b57/aufgabengebiete-data.pdf"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "kind": "cloze",
+      "title": {
+        "de": "1. Lückentext",
+        "en": "1. Fill in the blanks"
+      },
+      "intro": {
+        "de": "Ergänze die acht Lücken mit passenden Begriffen aus den Erklärungen. Du darfst zurückblättern.",
+        "en": "Complete the eight gaps using terms from the explanations. You may look back."
+      },
+      "text": {
+        "de": "Zur Erinnerung: ___ verläuft nicht bei allen Menschen gleichzeitig. ___ bringt körperliche Veränderungen und kann auch Gefühle verändern. ___ zeigen, was jemand möchte und was nicht. ___ muss freiwillig sein. ___ ist nicht automatisch richtig, weil ein Video viele Likes hat. Eine verlässliche ___ erklärt Begriffe und Grenzen. ___ bedeutet, Menschen nicht wegen ihrer Entwicklung abzuwerten. Du kannst einen verletzenden Kommentar stoppen und ___ anbieten.",
+        "en": "Remember: ___ does not happen at one time for everyone. ___ changes bodies and can affect feelings. Use fictional examples without sharing private ___. ___ describe what someone wants or refuses. ___ must be voluntary. ___ refusal and do not pressure people for personal details. A reliable ___ explains terms and limits. You can challenge hurtful comments and offer ___."
+      }
+    },
+    {
+      "kind": "compare",
+      "title": {
+        "de": "2. Erklären und vergleichen",
+        "en": "2. Explain and compare"
+      },
+      "intro": {
+        "de": "Erkläre den Zusammenhang in drei bis fünf Sätzen. Nutze passende Begriffe und begründe deine Antwort.",
+        "en": "Explain the connection in three to five sentences. Use relevant terms and justify your answer."
+      },
+      "text": {
+        "de": "Zwei erfundene Kinder wachsen unterschiedlich schnell. Erkläre freundlich, warum das kein Wettbewerb ist und niemand allein deshalb ausgelacht werden darf.",
+        "en": "Two fictional children grow at different rates. Explain kindly why this is not a competition and neither should be mocked for it."
+      }
+    },
+    {
+      "kind": "reflect",
+      "title": {
+        "de": "3. Deine Idee für den Alltag",
+        "en": "3. Your idea for everyday life"
+      },
+      "intro": {
+        "de": "Entwickle eine eigene Idee und begründe sie. Mehrere Antworten sind möglich; entscheidend ist deine nachvollziehbare Erklärung.",
+        "en": "Develop and justify your own idea. Several answers are possible; what matters is your reasoning."
+      },
+      "text": {
+        "de": "Auf dem Pausenhof sagt jemand: „Du bist kleiner, mit dir stimmt etwas nicht.“ Formuliere eine respektvolle Antwort, die die betroffene Person unterstützt, ohne private Fragen zu stellen.",
+        "en": "In the playground someone says: “You are smaller, something is wrong with you.” Write a respectful reply supporting the person without asking private questions."
+      }
+    }
+  ]
+}

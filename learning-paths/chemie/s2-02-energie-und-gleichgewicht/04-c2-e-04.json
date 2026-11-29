@@ -1,0 +1,279 @@
+{
+  "key": "c2-e04-warum-reagiert-dieselbe-stoffkombination-manchmal-viel-schneller",
+  "title": {
+    "de": "Warum reagiert dieselbe Stoffkombination manchmal viel schneller?",
+    "en": "Why can the same reactants react at different speeds?"
+  },
+  "summary": {
+    "de": "Warum reagiert Pulver oft schneller als ein großes Stück desselben Stoffes? Verknüpfe Teilchenkontakte mit fairen Messvergleichen.",
+    "en": "Why does powder often react faster than a large piece of the same substance? Connect particle contact with fair comparisons."
+  },
+  "icon": "📈",
+  "accent": "amber",
+  "minutes": 25,
+  "screens": [
+    {
+      "key": "entdecken-1",
+      "title": {
+        "de": "Was zeigt eine Konzentrationskurve?",
+        "en": "What does a concentration curve show?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Warum reagiert Pulver oft schneller als ein großes Stück desselben Stoffes? Verknüpfe Teilchenkontakte mit fairen Messvergleichen. Reaktionsgeschwindigkeit beschreibt Konzentrationsänderung pro Zeit unter festgelegten Bedingungen. Eine Konzentrations-Zeit-Kurve zeigt nicht unmittelbar jeden molekularen Schritt. Steigung und Achsenskalierung müssen gemeinsam gelesen werden. Ein früher Farbumschlag ist ohne Vergleich keine vollständige Geschwindigkeitsmessung.",
+            "en": "Why does powder often react faster than a large piece of the same substance? Connect particle contact with fair comparisons. Reaction rate relates concentration change to time. A concentration-time graph does not reveal every molecular step. Read slope and scale together rather than inferring everything from colour."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Was beschreibt die Steigung einer Konzentrations-Zeit-Kurve? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "What does the slope of a concentration–time curve describe? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-2",
+      "title": {
+        "de": "Warum zählen nicht alle Zusammenstöße gleich?",
+        "en": "Why are not all collisions equally effective?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Die Stoßtheorie berücksichtigt geeignete Energie und Orientierung. Ein Übergangszustand ist keine dauerhaft isolierbare Produktportion. Mehr Zusammenstöße können helfen, aber deren Eignung bleibt wichtig. Das Modell erklärt bestimmte Trends, nicht jede komplexe Reaktion mit einem einzigen Kugelbild.",
+            "en": "Collision theory considers suitable energy and orientation. A transition state is not a stable product portion. More collisions can help, but suitability matters; the model has limits."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Warum führt nicht jeder Zusammenstoß zu einer Reaktion? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "Why does not every collision cause a reaction? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-3",
+      "title": {
+        "de": "Welche Größen beeinflussen die Geschwindigkeit?",
+        "en": "Which factors affect rate?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Konzentration, Temperatur und Zerteilungsgrad können die Reaktionsgeschwindigkeit verändern. Eine größere Oberfläche bietet bei passenden Systemen mehr Kontaktmöglichkeiten. RGT heißt Reaktionsgeschwindigkeit-Temperatur: Die RGT-Regel beschreibt eine häufig beobachtete Beschleunigung beim Erwärmen, aber nur näherungsweise in einem begrenzten Bereich. Sie ist kein Gesetz für jede Reaktion. Ändere für einen fairen Vergleich nicht unbemerkt mehrere Einflüsse zugleich.",
+            "en": "Concentration, temperature and particle size can change reaction rate. In suitable systems, a larger surface offers more contact opportunities. RGT is the German abbreviation for reaction-rate–temperature: the RGT rule describes a commonly observed acceleration on warming, but only approximately over a limited range. It is not a law for every reaction. Do not unknowingly change several factors in a fair comparison."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Warum darfst du beim Prüfen des Zerteilungsgrads nicht zugleich die Temperatur ändern? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "Why should temperature not also change when testing particle size? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-4",
+      "title": {
+        "de": "Warum sind Katalysatoren technisch interessant?",
+        "en": "Why are catalysts useful in industry?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Katalyse ermöglicht andere Reaktionswege und kann mildere Bedingungen unterstützen. Das verändert nicht automatisch die Gleichgewichtskonstante oder die gesamte Reaktionsenthalpie. Nachhaltigkeit braucht zusätzlich Energie-, Rohstoff- und Nebenproduktbetrachtung. Schnell ist nicht dasselbe wie insgesamt besser.",
+            "en": "Catalysis offers alternative pathways and potentially milder conditions, not an automatically changed equilibrium constant. Sustainability also needs energy, resource and by-product assessment. Faster does not always mean better."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Warum verändert ein Katalysator nicht automatisch die Gleichgewichtslage? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "Why does a catalyst not automatically change the equilibrium position? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "zusammenhaenge",
+      "title": {
+        "de": "Was kannst du jetzt erklären?",
+        "en": "What can you explain now?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Zurück zur Einstiegsfrage: „Warum reagiert dieselbe Stoffkombination manchmal viel schneller?“ Die Merktabelle verbindet die vier Erklärungen. Wähle zwei davon und zeige, wie sie dir beim Beantworten helfen.",
+            "en": "Return to the opening question: “Why can the same reactants react at different speeds?” The memory table connects four explanations. Choose two and show how they help you answer it."
+          }
+        },
+        {
+          "kind": "table",
+          "caption": {
+            "de": "Vier Zusammenhänge zum Merken",
+            "en": "Four connections to remember"
+          },
+          "head": [
+            {
+              "de": "Deine Frage",
+              "en": "Your question"
+            },
+            {
+              "de": "Die wichtige Idee",
+              "en": "The important idea"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "de": "Was zeigt eine Konzentrationskurve?",
+                "en": "What does a concentration curve show?"
+              },
+              {
+                "de": "Reaktionsgeschwindigkeit beschreibt Konzentrationsänderung pro Zeit unter festgelegten Bedingungen.",
+                "en": "Reaction rate relates concentration change to time."
+              }
+            ],
+            [
+              {
+                "de": "Warum zählen nicht alle Zusammenstöße gleich?",
+                "en": "Why are not all collisions equally effective?"
+              },
+              {
+                "de": "Die Stoßtheorie berücksichtigt geeignete Energie und Orientierung.",
+                "en": "Collision theory considers suitable energy and orientation."
+              }
+            ],
+            [
+              {
+                "de": "Welche Größen beeinflussen die Geschwindigkeit?",
+                "en": "Which factors affect rate?"
+              },
+              {
+                "de": "Konzentration, Temperatur und Zerteilungsgrad können Reaktionen unterschiedlich beeinflussen.",
+                "en": "Concentration, temperature and surface area can affect rate."
+              }
+            ],
+            [
+              {
+                "de": "Warum sind Katalysatoren technisch interessant?",
+                "en": "Why are catalysts useful in industry?"
+              },
+              {
+                "de": "Katalyse ermöglicht andere Reaktionswege und kann mildere Bedingungen unterstützen.",
+                "en": "Catalysis offers alternative pathways and potentially milder conditions, not an automatically changed equilibrium constant."
+              }
+            ]
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "🧩",
+          "title": {
+            "de": "Dein nächster Schritt",
+            "en": "Your next step"
+          },
+          "text": {
+            "de": "Beantworte die Einstiegsfrage mit zwei passenden Fachbegriffen. Ergänze ein eigenes Beispiel oder eine Frage, die noch offen ist. Danach kommen die drei Abschlussaufgaben.",
+            "en": "Answer the opening question using two relevant terms. Add your own example or an unresolved question. The three final activities follow next."
+          }
+        },
+        {
+          "kind": "sources",
+          "items": [
+            {
+              "label": {
+                "de": "Hamburg: Chemie, Studienstufe",
+                "en": "Hamburg: chemistry, upper secondary"
+              },
+              "url": "https://dokumente.hamburg.de/resource/blob/123042/e19828c45238e198fc9cfc2a73777685/chemie-gyo-2022-data.pdf#page=22"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "kind": "cloze",
+      "title": {
+        "de": "1. Lückentext",
+        "en": "1. Fill in the blanks"
+      },
+      "intro": {
+        "de": "Ergänze die acht Lücken mit passenden Begriffen aus den Erklärungen. Du darfst zurückblättern.",
+        "en": "Complete the eight gaps using terms from the explanations. You may look back."
+      },
+      "text": {
+        "de": "Zur Erinnerung: ___ beschreibt Konzentrationsänderung pro Zeit unter festgelegten Bedingungen. ___ und Achsenskalierung müssen gemeinsam gelesen werden. Die ___ berücksichtigt geeignete Energie und Orientierung. Ein ___ ist keine dauerhaft isolierbare Produktportion. ___, Temperatur und Zerteilungsgrad können Reaktionen unterschiedlich beeinflussen. Größere ___ schafft bei geeigneten Systemen mehr Kontaktmöglichkeiten. ___ ermöglicht andere Reaktionswege und kann mildere Bedingungen unterstützen. Das verändert nicht automatisch die ___ oder die gesamte Reaktionsenthalpie.",
+        "en": "Remember: ___ relates ___ change to time. Read ___ and scale together rather than inferring everything from colour. ___ considers suitable energy and orientation. A ___ is not a stable product portion. Concentration, temperature and ___ can affect rate. ___ offers alternative pathways and potentially milder conditions, not an automatically changed ___."
+      }
+    },
+    {
+      "kind": "compare",
+      "title": {
+        "de": "2. Erklären und vergleichen",
+        "en": "2. Explain and compare"
+      },
+      "intro": {
+        "de": "Erkläre den Zusammenhang in drei bis fünf Sätzen. Nutze passende Begriffe und begründe deine Antwort.",
+        "en": "Explain the connection in three to five sentences. Use relevant terms and justify your answer."
+      },
+      "text": {
+        "de": "Erkläre eine Parameteränderung mechanistisch.",
+        "en": "Explain a rate change using collision theory rather than simply saying more reaction happens."
+      }
+    },
+    {
+      "kind": "reflect",
+      "title": {
+        "de": "3. Deine Idee für den Alltag",
+        "en": "3. Your idea for everyday life"
+      },
+      "intro": {
+        "de": "Entwickle eine eigene Idee und begründe sie. Mehrere Antworten sind möglich; entscheidend ist deine nachvollziehbare Erklärung.",
+        "en": "Develop and justify your own idea. Several answers are possible; what matters is your reasoning."
+      },
+      "text": {
+        "de": "Ein Team vermutet, dass entweder Temperatur oder Konzentration eine Reaktion beschleunigt hat. Entwirf einen gedanklichen Vergleich, der beide Einflüsse getrennt prüft. Lege Messgröße und gleiche Bedingungen fest.",
+        "en": "A team suspects either temperature or concentration accelerated a reaction. Design a thought comparison testing each separately. Specify the measurement and conditions kept equal."
+      }
+    }
+  ]
+}

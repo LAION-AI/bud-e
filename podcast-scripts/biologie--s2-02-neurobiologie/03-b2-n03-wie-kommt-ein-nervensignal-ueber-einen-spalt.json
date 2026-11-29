@@ -1,0 +1,22 @@
+{"pathFile":"03-b2-n-03.json","title":"Wie kommt ein Nervensignal über einen Spalt?","coverage":{"screens":["Warum braucht eine Synapse mehrere Schritte?","Wie kommt die Nachricht zur nächsten Zelle?","Warum hört die Wirkung wieder auf?","Was kann eine blockierte Stelle bewirken?","Was kannst du jetzt erklären?"],"cloze":["Synapse","Calciumionen","Vesikel","Rezeptoren","Rückaufnahme","Muskelzelle","Rezeptorbindung","Kontrollen"],"compare":"Folgen einer blockierten Rezeptorbindung für die postsynaptische Signalübertragung begründen.","reflect":"Für verlängerte Botenstoffwirkung zwei mögliche Erklärungen und eine ungefährliche Untersuchung mit simulierten Daten entwerfen."},"thinkingAfter":[5,12,18],"turns":[
+"Eine Nervenzelle endet vor der nächsten. Wie erreicht eine Nachricht trotzdem die Zelle auf der anderen Seite?",
+"Eine chemische Synapse verbindet Zellen ohne durchgehendes Kabel. Dort folgen elektrische und chemische Schritte in einer bestimmten Reihenfolge.",
+"Ein ankommendes Aktionspotenzial verändert die Bedingungen am Endknöpfchen. Calciumkanäle werden beeinflusst und Calciumionen können einströmen.",
+"Das einströmende Calcium löst die Ausschüttung von Transmitter aus. Welche Verbindung bildet es damit zwischen elektrischem Signal und chemischer Übertragung?",
+"Vesikel sind kleine Membranbläschen. Sie geben den Botenstoff in den synaptischen Spalt zwischen den Zellen ab.",
+"Transmitter sind Botenstoffe. Ihre Moleküle gelangen zur Zielzelle und binden dort an geeignete Rezeptoren.",
+"Dadurch kann sich die Durchlässigkeit der Zielmembran und damit ihr postsynaptisches Potenzial verändern. Die Wirkung hängt vom jeweiligen System ab.",
+"Der Name des Transmitters allein verrät also nicht jede Wirkung. Entscheidend sind unter anderem die passenden Rezeptoren der Zielzelle.",
+"Wie hört das Signal wieder auf? Abbau, Rückaufnahme und andere Transportwege begrenzen die Anwesenheit des Transmitters.",
+"Ohne eine solche Beendigung wäre eine saubere neue Signalfolge nicht möglich. An der neuromuskulären Synapse ist die Zielzelle eine Muskelzelle.",
+"Die Signalübertragung und eine anschließende Muskelbewegung sind dabei verschiedene Vorgänge. Wir sollten die Schritte nicht zu einem einzigen Pfeil zusammenziehen.",
+"Was könnte passieren, wenn die passende Rezeptorbindung blockiert ist? Begründe, was das für die nachfolgende Wirkung bedeutet.",
+"Wenn der Botenstoff nicht passend bindet, kann die betreffende rezeptorvermittelte Potenzialänderung ausbleiben oder vermindert sein. Das hängt vom betrachteten System ab.",
+"Aus einem ausbleibenden Signal folgt aber nicht automatisch eine Rezeptorblockade. Auch die Ausschüttung oder der Abbau können verändert sein.",
+"Ein Gedankenmodell zeigt einen länger wirkenden Botenstoff. Nenne zwei mögliche Erklärungen und überlege, welche Kontrollen sie unterscheiden könnten.",
+"Plane ausschließlich eine ungefährliche Untersuchung mit simulierten Daten. Das ist keine Anleitung zum Einsatz von Medikamenten oder Giften.",
+"Wie würden etwa Daten über Transmitter im Spalt und über Rezeptorwirkung helfen, die vorgeschlagenen Erklärungen zu vergleichen?",
+"Kehre zur Eingangsfrage zurück und verwende zwei Fachbegriffe. Ergänze ein Beispiel oder eine offene Frage.",
+"Für den Lückentext helfen Synapse, Calciumionen, Vesikel, Rezeptoren, Rückaufnahme, Muskelzelle, Rezeptorbindung und Kontrollen.",
+"Vom elektrischen Eingang über Botenstoff und Rezeptor bis zur Beendigung entsteht eine Abfolge. Jeder Schritt kann getrennt untersucht werden."
+]}

@@ -1,0 +1,28 @@
+{
+  "pathFile":"02-b1-v-02.json",
+  "title":"Warum werden manche Bakterien gegen ein Mittel unempfindlich?",
+  "coverage":{"screens":["Sind Individuen einer Art identisch?","Was verändert die Umwelt?","Warum sieht es nach Absicht aus?","Lässt sich das auf andere Arten übertragen?","Was kannst du jetzt erklären?"],"cloze":["Variation","Population","Vorteil","Selektion","Nachkommen","Anpassung","Resistenz","Vererbung"],"compare":"Selektion über Generationen von zielgerichteter Gewöhnung unterscheiden.","reflect":"Eine irreführende Überschrift über angeblich absichtlichen Bakterienschutz ersetzen und begründen."},
+  "thinkingAfter":[5,12,18],
+  "turns":[
+    "Ein Mittel wirkt nicht mehr gegen manche Bakterien. Haben sie etwa bemerkt, dass sie Schutz brauchen?",
+    "Nein, diese Vorstellung unterstellt Absicht. Schauen wir stattdessen auf Unterschiede und darauf, welche Varianten sich vermehren.",
+    "Variation bedeutet Unterschiede innerhalb einer Population. Mutationen können neue Varianten erzeugen, und viele Unterschiede sind vererbbar.",
+    "Eine Variante ist nicht überall im Vorteil. Ob sie sich ausbreitet, hängt unter anderem von den jeweiligen Bedingungen ab.",
+    "Ein einzelnes Tier kann im Laufe seines Lebens etwas lernen. Eine Veränderung der Population über Generationen ist etwas anderes.",
+    "Was unterscheidet also ein gelerntes Verhalten eines Tieres von einer Häufigkeitsänderung vererbbarer Varianten in einer Population?",
+    "Selektion beschreibt unterschiedlichen Fortpflanzungserfolg unter bestimmten Bedingungen. Die Umwelt bestellt keine gezielt benötigte Veränderung.",
+    "Wenn eine vorhandene Variante zu mehr überlebenden Nachkommen beiträgt, kann sie über Generationen in der Population häufiger werden.",
+    "Betrachten wir nun Resistenz gegen ein Antibiotikum: Manche Bakterienvarianten sind weniger empfindlich als andere.",
+    "Unter dem Einfluss des Mittels können diese Varianten eher überleben und sich vermehren. Ihr Anteil kann dadurch zunehmen.",
+    "Das bedeutet nicht, dass jedes Bakterium sich absichtlich umgebaut hat. Erklärt wird eine Veränderung der Häufigkeiten in der Population.",
+    "Die biologische Erklärung ist keine Anleitung zur Medikamentenanwendung. Entscheidungen über eine Behandlung gehören zu medizinischen Fachleuten.",
+    "Wie würdest du den Satz verbessern, Bakterien hätten gemerkt, dass sie eine Resistenz brauchen?",
+    "Solche Zusammenhänge gibt es auch bei anderen Arten: Vererbung, Unterschiede und Fortpflanzung verbinden viele Evolutionsbeispiele.",
+    "Welche Merkmale günstig sind, hängt von der Umgebung ab. Ändern sich Bedingungen, kann ein bisheriger Vorteil verschwinden.",
+    "Evolution ist keine moralische Rangordnung und keine allgemeine Leiter vom schlechteren zum besseren Lebewesen.",
+    "Eine Schlagzeile behauptet, Bakterien bauten absichtlich Schutz gegen Medikamente. Formuliere eine kurze fachlich richtige Alternative und begründe sie.",
+    "Für den Vergleich unterscheide Selektion von zielgerichteter Gewöhnung. Denk besonders daran, was sich über Generationen verändert.",
+    "Kehre zur Ausgangsfrage zurück und nutze zwei Fachbegriffe. Ergänze ein Beispiel oder eine offene Frage.",
+    "Für den Lückentext helfen Variation, Population, Vorteil, Selektion, Nachkommen, Anpassung, Resistenz und Vererbung."
+  ]
+}

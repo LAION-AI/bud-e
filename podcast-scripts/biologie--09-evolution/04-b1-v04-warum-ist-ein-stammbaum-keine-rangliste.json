@@ -1,0 +1,33 @@
+{
+  "pathFile": "04-b1-v-04.json",
+  "title": "Warum ist ein Stammbaum keine Rangliste?",
+  "coverage": {
+    "screens": ["Stammen Menschen von heutigen Schimpansen ab?", "Welche Merkmale helfen beim Ordnen?", "Was bedeutet Nähe im Bild?", "Darf man daraus eine Menschenrangliste machen?", "Was kannst du jetzt erklären?"],
+    "cloze": ["Vorfahren", "Stammbaum", "Abstammung", "Abgeleitete", "Ursprüngliche", "Verzweigungspunkte", "Fossilien", "Hierarchie"],
+    "compare": "Begründen, warum die bloße Nachbarschaft im Bild keine Verwandtschaft misst.",
+    "reflect": "Eine Menschenrangliste mit gemeinsamer Abstammung und verzweigter Entwicklung widerlegen."
+  },
+  "thinkingAfter": [6, 13, 19],
+  "turns": [
+    "Stammen Menschen von heutigen Schimpansen ab? Ein Blick auf einen Stammbaum kann helfen, diese Frage genauer zu stellen.",
+    "Menschen und Schimpansen haben gemeinsame Vorfahren. Heutige Schimpansen sind aber nicht die Vorfahren heutiger Menschen.",
+    "Ein Stammbaum zeigt verzweigte Abstammung. Er ist keine Leiter zu einem Endziel, auf der heutige Arten verschiedene Rangstufen einnehmen.",
+    "Heutige Arten stehen an verschiedenen Zweigen. Keine heutige Art ist allein deshalb der unveränderte Vorfahr einer anderen.",
+    "Warum ist gemeinsamer Vorfahr etwas anderes als ein heutiger Schimpanse? Halte kurz inne und erkläre den Unterschied.",
+    "Für die Einordnung betrachten Forschende Merkmale. Abgeleitet nennt man einen Zustand, der gegenüber einem früheren Zustand neu entstanden ist.",
+    "Gemeinsam abgeleitete Merkmale können eine Verwandtschaftsgruppe stützen. Ursprüngliche Merkmale sind für die betrachtete Gruppe ältere Zustände.",
+    "Was ursprünglich oder abgeleitet heißt, hängt vom Vergleich und der betrachteten Gruppe ab. Das ist kein Urteil über Wert.",
+    "Nun zum Bild: Entscheidend sind gemeinsame Verzweigungspunkte und ihre Reihenfolge, nicht die zufällige Nachbarschaft auf dem Papier.",
+    "Man kann Zweige an einem Verzweigungspunkt drehen, ohne die dargestellte Verwandtschaft zu verändern. Die Zeichenfläche bestimmt keine Abstammung.",
+    "Ergänzend zu Merkmalen helfen molekulare Daten und Fossilien beim Prüfen solcher Zusammenhänge. Ein Stammbaum ist eine begründete Hypothese.",
+    "Er ist kein Foto der Vergangenheit. Neue Befunde können dazu führen, eine Einordnung erneut zu untersuchen.",
+    "Stell dir zwei gedrehte Zweige vor: Welche Verbindung bleibt gleich, auch wenn die Enden jetzt anders angeordnet sind?",
+    "Darf man aus Abstammung eine Rangliste von Menschen machen? Nein, biologische Abstammung begründet keine gesellschaftliche Hierarchie.",
+    "Unterschiede zwischen Menschen sind keine höheren oder niedrigeren Evolutionsstufen. Naturwissenschaftliche Aussagen und diskriminierende Wertbehauptungen müssen getrennt werden.",
+    "Beantworte die Einstiegsfrage mit zwei Fachbegriffen und füge ein Beispiel oder eine offene Frage hinzu.",
+    "Im Lückentext helfen Vorfahren, Stammbaum, Abstammung, abgeleitete und ursprüngliche Merkmale, Verzweigungspunkte, Fossilien und Hierarchie.",
+    "Beim Vergleich begründe, warum räumliche Nachbarschaft im Bild allein keine Verwandtschaft misst. Nutze dazu die gedrehten Zweige.",
+    "In der letzten Aufgabe widerlege die Behauptung höherer und niedrigerer menschlicher Evolutionsstufen mit gemeinsamer Abstammung und verzweigter Entwicklung.",
+    "Ein korrekt gelesener Stammbaum ordnet Beziehungen als überprüfbare Hypothese. Er ordnet weder Lebewesen noch Menschen nach ihrem Wert."
+  ]
+}

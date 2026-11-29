@@ -1,0 +1,59 @@
+{
+  "pathFile": "01-licht-schatten-spiegel.json",
+  "title": "Warum dein Schatten mitwandert",
+  "thinkingAfter": [
+    7,
+    15,
+    23
+  ],
+  "coverage": {
+    "screens": [
+      "Sehen beginnt mit Licht in deinem Auge",
+      "Ein Schatten ist fehlendes Licht einer Quelle",
+      "Ein Winkel braucht eine Bezugsrichtung",
+      "Das Spiegelbild steht nicht hinter Glas herum",
+      "Sichtbar sein ist eine technische Aufgabe"
+    ],
+    "cloze": [
+      "Licht",
+      "Lichtquelle",
+      "Strahlenmodell",
+      "Schatten",
+      "Halbschatten",
+      "Reflexionswinkel",
+      "Lot",
+      "Bild",
+      "Beleuchtung"
+    ],
+    "compare": "Raue helle Wand und ebenen Spiegel mit Strahlen und Lot vergleichen.",
+    "reflect": "Eine Schulecke mit Lichtweg, Sichtbarkeit und begrenzter Blendung auf Papier planen."
+  },
+  "turns": [
+    "Warum siehst du ein ausgeschaltetes Handy in einem hellen Zimmer, obwohl es selbst gerade kein Licht erzeugt?",
+    "Es reflektiert Licht anderer Quellen in dein Auge. Eine leuchtende Lampe ist dagegen eine Lichtquelle.",
+    "Ohne Licht, das dein Auge erreicht, siehst du den Gegenstand nicht. Dein Blick sendet keine Sehstrahlen aus, die Dinge abtasten.",
+    "Im Strahlenmodell zeichnen wir Lichtwege als Linien mit Pfeilen. In einem gleichmäßigen durchsichtigen Medium verlaufen sie näherungsweise geradlinig.",
+    "Das Modell erklärt Sichtlinien und Schatten, aber nicht alle Lichtphänomene. Für Beugung und Interferenz braucht man später ein Wellenmodell.",
+    "Zeichne eine schwache gewöhnliche Lampe und ein Buch: Welche Pfeilfolge führt von der Lampe über das Buch bis zum Auge?",
+    "Für die Überlegung genügen Zeichnung oder Simulation. Schau niemals direkt in die Sonne, in Laser oder besonders helle Leuchten.",
+    "Ein undurchsichtiger Gegenstand blockiert bestimmte Lichtwege. Hinter ihm liegt ein Schattenbereich, den die Lichtquelle nicht direkt beleuchtet.",
+    "Bei einer nahezu punktförmigen Quelle ist der Schattenrand vergleichsweise scharf. Eine ausgedehnte Quelle kann zusätzlich Halbschatten erzeugen.",
+    "Dort erreichen manche Bereiche der Quelle den Ort noch, andere nicht. Halbschatten bedeutet deshalb nicht grundsätzlich genau halbe Helligkeit.",
+    "Bei zwei Lampen liegt Kernschatten dort, wo beide direkten Lichtwege blockiert sind. Im Halbschatten erreicht nur eine der beiden Lampen den Ort.",
+    "Auch in den Kernschatten kann Licht von Wänden oder anderen Quellen gelangen. Der Schatten ist kein Stoff, sondern ein Bereich mit weniger Beleuchtung.",
+    "Randstrahlen führen von den Rändern der Quelle knapp am Gegenstand vorbei zum Schirm. Rückt der Gegenstand bei gleicher Lampe und Wand zur Lampe, wird sein Schatten größer.",
+    "Warum zeigt eine helle Wand kein deutliches Spiegelbild? Schauen wir zuerst auf das Reflexionsgesetz am ebenen Spiegel.",
+    "Der Einfallswinkel ist gleich dem Reflexionswinkel. Beide werden zum Lot gemessen, einer gedachten Senkrechten auf der Oberfläche am Auftreffpunkt.",
+    "Bei dreißig Grad zum Lot beträgt auch der Reflexionswinkel dreißig Grad zum Lot. Zur Spiegelfläche sind es jeweils sechzig Grad.",
+    "Eine glatte Fläche hat dieselbe Lotrichtung und reflektiert paralleles Licht geordnet. Auf einer rauen Wand sind viele kleine Flächen unterschiedlich geneigt.",
+    "Dort gilt das Reflexionsgesetz an jeder kleinen Fläche ebenfalls. Insgesamt wird das Licht in verschiedene Richtungen verteilt: diffuse Reflexion.",
+    "Auch Nebel kann Licht seitlich sichtbar machen: Kleine Wassertropfen streuen es unterwegs. Dabei sammelt sich kein leuchtender Belag an.",
+    "Im ebenen Spiegel scheint dein Bild ebenso weit hinter dem Spiegel zu liegen wie du davor. Es ist ein virtuelles Bild.",
+    "Reflektierte Strahlen gelangen wirklich ins Auge. Erst ihre gedachte geradlinige Verlängerung nach hinten führt zum scheinbaren Bildort.",
+    "Ein Spiegel vertauscht nicht einfach immer links und rechts: Er kehrt die Richtung senkrecht zur Fläche um; der Seitenvergleich hängt von deiner gedachten Drehung ab.",
+    "Zeichne den Lichtweg von einer Tür über einen passenden Spiegel bis zum Auge. Nur eine Skizze des Auges beweist noch keine Sichtbarkeit.",
+    "Ein Fahrradreflektor leuchtet nicht selbst. Er kann passend einfallendes Licht in Richtung der Quelle zurücksenden; ohne geeignete Beleuchtung hilft er weniger.",
+    "Plane auf Papier eine beleuchtete Schulecke. Zeige einen Lichtweg und prüfe an zwei Augenpositionen, wie Sichtbarkeit verbessert und Blendung begrenzt werden können.",
+    "Matte helle Flächen verteilen Licht breiter, abgeschirmte Lampen können es nach unten lenken. Das hilft auch, unnötiges Licht in Fenstern und am Nachthimmel zu begrenzen."
+  ]
+}

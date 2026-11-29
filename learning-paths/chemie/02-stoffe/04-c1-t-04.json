@@ -1,0 +1,336 @@
+{
+  "key": "c1-t04-wie-wird-aus-einem-gemisch-wieder-etwas-brauchbares",
+  "title": {
+    "de": "Wie wird aus einem Gemisch wieder etwas Brauchbares?",
+    "en": "How can a mixture become useful materials again?"
+  },
+  "summary": {
+    "de": "Vom Kaffeefilter bis zum Recycling: Trennen klappt, wenn sich Bestandteile unterscheiden. Welche Eigenschaft hilft bei welchem Schritt?",
+    "en": "From coffee filters to recycling, separation works when components differ. Which property helps in which step?"
+  },
+  "icon": "🧪",
+  "accent": "sky",
+  "minutes": 20,
+  "screens": [
+    {
+      "key": "entdecken-1",
+      "title": {
+        "de": "Welche Eigenschaft hilft beim Trennen?",
+        "en": "Which property helps separation?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Vom Kaffeefilter bis zum Recycling: Trennen klappt, wenn sich Bestandteile unterscheiden. Welche Eigenschaft hilft bei welchem Schritt? Ein Trennverfahren nutzt Unterschiede zwischen Bestandteilen. Teilchengröße, Dichte, Löslichkeit oder Siedeverhalten können entscheidend sein. Du erzeugst nicht allein durch Trennung neue Elemente. Für einen Plan brauchst du zuerst Informationen über das Gemisch, nicht einfach eine Liste beliebiger Geräte.",
+            "en": "From coffee filters to recycling, separation works when components differ. Which property helps in which step? Separation exploits differences in size, density, solubility or boiling behaviour. It does not create elements. Understand the mixture before selecting equipment."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Welche Stoffinformation brauchst du vor der Wahl eines Trennverfahrens? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "What substance information do you need before choosing a separation method? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-2",
+      "title": {
+        "de": "Was können Sieb und Filter leisten?",
+        "en": "What can sieves and filters do?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Sieben und Filtrieren nutzen passende Größenunterschiede. Sedimentieren lässt geeignete Teilchen absinken; Dekantieren trennt danach durch vorsichtiges Abgießen. Gelöste Teilchen passieren viele gewöhnliche Filter. Sichtbar klareres Wasser ist deshalb nicht automatisch trinkbar oder frei von allen Stoffen.",
+            "en": "Sieving and filtration exploit size differences; sedimentation and decanting separate settled material. Ordinary filters may not remove dissolved substances. Clearer water is not necessarily safe to drink."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Warum entfernt ein gewöhnlicher Papierfilter kein gelöstes Salz? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "Why does an ordinary paper filter not remove dissolved salt? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-3",
+      "title": {
+        "de": "Warum helfen unterschiedliche Siedebedingungen?",
+        "en": "How can boiling differences help?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Destillation verbindet Verdampfen und anschließendes Kondensieren. Eindampfen gewinnt dagegen beispielsweise einen nichtflüchtigen gelösten Stoff zurück. Chromatografie nutzt unterschiedliche Wechselwirkungen mit zwei Phasen. Jedes Verfahren braucht passende Bedingungen und kann Grenzen oder Verluste haben.",
+            "en": "Distillation combines evaporation and condensation; evaporation can recover a nonvolatile solute. Chromatography uses interactions with two phases. All methods have conditions and limitations."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Was wird bei Destillation zusätzlich zum Verdampfen benötigt? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "What is needed in distillation besides evaporation? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-4",
+      "title": {
+        "de": "Wie entsteht eine sinnvolle Prozesskette?",
+        "en": "How do you design a sensible process chain?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Wasseraufbereitung und Recycling kombinieren oft mehrere Schritte. Begründe die Reihenfolge mit Stoffeigenschaften und gewünschtem Ergebnis. Ein Filter kann grobe Teile entfernen, ohne alle gelösten Stoffe zu beseitigen. Untersuche nur Bilder oder betreute Schulversuche; improvisierte Destillation zu Hause gehört nicht dazu.",
+            "en": "Water treatment and recycling combine processes. Justify order by properties and goals. Removing coarse material does not remove every solute. Use supplied examples or supervised experiments, not improvised home distillation."
+          }
+        },
+        {
+          "kind": "table",
+          "caption": {
+            "de": "Fiktives Trennproblem: Sand und Kochsalz in Wasser",
+            "en": "Fictional separation problem: sand and salt in water"
+          },
+          "head": [
+            {
+              "de": "Bestandteil",
+              "en": "Component"
+            },
+            {
+              "de": "Gegebene Eigenschaft",
+              "en": "Given property"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "de": "Sand",
+                "en": "Sand"
+              },
+              {
+                "de": "hier ungelöst; geeigneter Filter hält ihn zurück",
+                "en": "undissolved; a suitable filter retains it"
+              }
+            ],
+            [
+              {
+                "de": "Kochsalz",
+                "en": "Salt"
+              },
+              {
+                "de": "gelöst; passiert gewöhnlichen Papierfilter",
+                "en": "dissolved; passes ordinary paper filter"
+              }
+            ],
+            [
+              {
+                "de": "Wasser",
+                "en": "Water"
+              },
+              {
+                "de": "kann verdampfen und wieder kondensieren",
+                "en": "can evaporate and condense"
+              }
+            ]
+          ],
+          "highlightFirst": true
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Warum kann eine Wasseraufbereitung mehrere Verfahren hintereinander brauchen? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "Why might water treatment need several methods in sequence? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "zusammenhaenge",
+      "title": {
+        "de": "Was kannst du jetzt erklären?",
+        "en": "What can you explain now?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Zurück zur Einstiegsfrage: „Wie wird aus einem Gemisch wieder etwas Brauchbares?“ Die Merktabelle verbindet die vier Erklärungen. Wähle zwei davon und zeige, wie sie dir beim Beantworten helfen.",
+            "en": "Return to the opening question: “How can a mixture become useful materials again?” The memory table connects four explanations. Choose two and show how they help you answer it."
+          }
+        },
+        {
+          "kind": "table",
+          "caption": {
+            "de": "Vier Zusammenhänge zum Merken",
+            "en": "Four connections to remember"
+          },
+          "head": [
+            {
+              "de": "Deine Frage",
+              "en": "Your question"
+            },
+            {
+              "de": "Die wichtige Idee",
+              "en": "The important idea"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "de": "Welche Eigenschaft hilft beim Trennen?",
+                "en": "Which property helps separation?"
+              },
+              {
+                "de": "Ein Trennverfahren nutzt Unterschiede zwischen Bestandteilen.",
+                "en": "Separation exploits differences in size, density, solubility or boiling behaviour."
+              }
+            ],
+            [
+              {
+                "de": "Was können Sieb und Filter leisten?",
+                "en": "What can sieves and filters do?"
+              },
+              {
+                "de": "Sieben und Filtrieren nutzen passende Größenunterschiede.",
+                "en": "Sieving and filtration exploit size differences; sedimentation and decanting separate settled material."
+              }
+            ],
+            [
+              {
+                "de": "Warum helfen unterschiedliche Siedebedingungen?",
+                "en": "How can boiling differences help?"
+              },
+              {
+                "de": "Destillation verbindet Verdampfen und anschließendes Kondensieren.",
+                "en": "Distillation combines evaporation and condensation; evaporation can recover a nonvolatile solute."
+              }
+            ],
+            [
+              {
+                "de": "Wie entsteht eine sinnvolle Prozesskette?",
+                "en": "How do you design a sensible process chain?"
+              },
+              {
+                "de": "Wasseraufbereitung und Recycling kombinieren oft mehrere Schritte.",
+                "en": "Water treatment and recycling combine processes."
+              }
+            ]
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "🧩",
+          "title": {
+            "de": "Dein nächster Schritt",
+            "en": "Your next step"
+          },
+          "text": {
+            "de": "Beantworte die Einstiegsfrage mit zwei passenden Fachbegriffen. Ergänze ein eigenes Beispiel oder eine Frage, die noch offen ist. Danach kommen die drei Abschlussaufgaben.",
+            "en": "Answer the opening question using two relevant terms. Add your own example or an unresolved question. The three final activities follow next."
+          }
+        },
+        {
+          "kind": "sources",
+          "items": [
+            {
+              "label": {
+                "de": "Hamburg: Chemie, Gymnasium",
+                "en": "Hamburg: chemistry curriculum"
+              },
+              "url": "https://dokumente.hamburg.de/resource/blob/798504/525ea40e785e1788a07082bfd216a72d/chemie-data.pdf#page=26"
+            },
+            {
+              "label": {
+                "de": "Hamburg: Chemie, Stadtteilschule",
+                "en": "Hamburg: comprehensive school chemistry"
+              },
+              "url": "https://dokumente.hamburg.de/resource/blob/798370/d2ebe12ab087b60136959e18fc89074a/chemie-data.pdf#page=29"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "kind": "cloze",
+      "title": {
+        "de": "1. Lückentext",
+        "en": "1. Fill in the blanks"
+      },
+      "intro": {
+        "de": "Ergänze die acht Lücken mit passenden Begriffen aus den Erklärungen. Du darfst zurückblättern.",
+        "en": "Complete the eight gaps using terms from the explanations. You may look back."
+      },
+      "text": {
+        "de": "Zur Erinnerung: Ein ___ nutzt Unterschiede zwischen Bestandteilen. Teilchengröße, ___, Löslichkeit oder Siedeverhalten können entscheidend sein. Sieben und ___ nutzen passende Größenunterschiede. ___ lässt geeignete Teilchen absinken; Dekantieren trennt danach durch vorsichtiges Abgießen. ___ verbindet Verdampfen und anschließendes Kondensieren. ___ nutzt unterschiedliche Wechselwirkungen mit zwei Phasen. Wasseraufbereitung und ___ kombinieren oft mehrere Schritte. Begründe die Reihenfolge mit ___ und gewünschtem Ergebnis.",
+        "en": "Remember: ___ exploits differences in size, ___, solubility or boiling behaviour. Sieving and ___ exploit size differences; ___ and decanting separate settled material. ___ combines evaporation and condensation; evaporation can recover a nonvolatile solute. ___ uses interactions with two phases. Water treatment and ___ combine processes. Justify order by ___ and goals."
+      }
+    },
+    {
+      "kind": "compare",
+      "title": {
+        "de": "2. Erklären und vergleichen",
+        "en": "2. Explain and compare"
+      },
+      "intro": {
+        "de": "Erkläre den Zusammenhang in drei bis fünf Sätzen. Nutze passende Begriffe und begründe deine Antwort.",
+        "en": "Explain the connection in three to five sentences. Use relevant terms and justify your answer."
+      },
+      "text": {
+        "de": "Erkläre, warum ein Filter gelöste Stoffe nicht automatisch entfernt.",
+        "en": "Explain why filtering does not automatically remove dissolved substances."
+      }
+    },
+    {
+      "kind": "reflect",
+      "title": {
+        "de": "3. Deine Idee für den Alltag",
+        "en": "3. Your idea for everyday life"
+      },
+      "intro": {
+        "de": "Entwickle eine eigene Idee und begründe sie. Mehrere Antworten sind möglich; entscheidend ist deine nachvollziehbare Erklärung.",
+        "en": "Develop and justify your own idea. Several answers are possible; what matters is your reasoning."
+      },
+      "text": {
+        "de": "Ein erfundenes Gemisch enthält Sand und gelöstes Salz in Wasser. Wähle zwei passende Trennschritte und begründe ihre Reihenfolge. Erkläre, ob du Salz oder Wasser zurückgewinnen möchtest. Plane nur, führe nichts aus.",
+        "en": "A fictional mixture contains sand and dissolved salt in water. Choose two separation steps and justify their order. Explain whether you aim to recover salt or water. Plan only; do not perform the process."
+      }
+    }
+  ]
+}

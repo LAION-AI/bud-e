@@ -1,0 +1,59 @@
+{
+  "pathFile": "03-sonne-und-sternleben.json",
+  "title": "Kann ein Stern alt werden?",
+  "thinkingAfter": [
+    6,
+    14,
+    22
+  ],
+  "coverage": {
+    "screens": [
+      "Die Sonne ist kein brennendes Holzfeuer",
+      "Woher kommt ein neuer Stern?",
+      "Rot heißt bei Sternen nicht heißer",
+      "Nicht jeder Stern endet gleich"
+    ],
+    "cloze": [
+      "Kernfusion",
+      "Helium",
+      "Schwerkraft",
+      "Protostern",
+      "Planeten",
+      "Oberflächentemperatur",
+      "Leuchtkraft",
+      "Riesen",
+      "Zwerg"
+    ],
+    "compare": "Sonnenähnliche und massereiche Sterne, Fusionsverbrauch und unterschiedliche Endstadien vergleichen.",
+    "reflect": "Eine Ausstellung über Sternenmaterial und Planeten mit einer erklärten Vereinfachung entwerfen."
+  },
+  "turns": [
+    "Kann ein Stern eigentlich alt werden? Unsere Sonne begleitet uns so selbstverständlich, dass ihre Geschichte leicht unsichtbar bleibt.",
+    "Sie ist eine riesige Kugel aus heißem Gas und Plasma. Im Plasma sind viele Elektronen von Atomkernen getrennt.",
+    "Im heißen, dichten Zentrum läuft Kernfusion ab. Dabei wird vor allem Wasserstoff in mehreren Schritten zu Helium umgewandelt.",
+    "Dabei wird Energie frei, die schließlich nach außen gelangt. Die Sonne benötigt für diesen Vorgang keinen Sauerstoff wie eine Kerze.",
+    "Schwerkraft zieht Materie nach innen, während der Druck im heißen Inneren nach außen wirkt. In einer langen stabilen Phase halten sich beide Wirkungen ungefähr die Waage.",
+    "Ein Teil der abgestrahlten Energie erreicht die Erde und treibt unter anderem Wetter und Pflanzenwachstum an. Vergleiche Kerze und Sonne: Welche zwei Unterschiede fallen dir ein?",
+    "Wie entsteht aber überhaupt ein neuer Stern? Zuerst betrachten wir eine große kalte Wolke aus Gas und Staub.",
+    "Wird ein Bereich dicht genug, kann seine eigene Schwerkraft ihn weiter zusammenziehen. Dabei steigt die Temperatur im Inneren.",
+    "Ein solcher werdender Stern heißt Protostern. Erst unter passenden Bedingungen im Zentrum setzt eine länger anhaltende Wasserstofffusion ein.",
+    "Nicht jeder Wolkenklumpen wird ein Stern. Die verfügbare Masse, also die Menge an Materie, ist dafür entscheidend.",
+    "Um junge Sterne kann eine rotierende Scheibe aus übrigem Material liegen. Daraus können Planeten entstehen, die keine dauerhafte Wasserstofffusion wie gewöhnliche Sterne betreiben.",
+    "Bilder zeigen oft verschiedene Entstehungsstadien nebeneinander. Sie sind kein Minutenfilm, in dem ein einzelner Stern plötzlich eingeschaltet wird.",
+    "Welche Bildunterschriften würdest du für Gaswolke, Protostern und stabil leuchtenden Stern wählen? Beschreibe auch, was sich zwischen den Stadien verändert.",
+    "Nun zur Farbe: Rötliche Sterne sind an der Oberfläche kühler als bläuliche. Das ist anders als bei manchen Farbcodes am Wasserhahn.",
+    "Alle senden Licht über viele Wellenlängen aus. Die Farbmischung und die Beobachtungsbedingungen beeinflussen, welche Farbe wir wahrnehmen.",
+    "Helligkeit am Himmel ist nicht dasselbe wie Oberflächentemperatur. Ein großer kühlerer Stern kann insgesamt mehr Energie aussenden als ein kleiner heißerer.",
+    "Ein naher Stern kann auch heller erscheinen als ein entfernter, obwohl er weniger Energie abgibt. Entfernung ist beim Vergleich deshalb wichtig.",
+    "Leuchtkraft bezeichnet die gesamte abgegebene Strahlungsleistung. Scheinbare Helligkeit beschreibt dagegen, wie hell uns ein Stern erscheint.",
+    "Stell dir zwei gleich hell erscheinende Sterne vor, einer deutlich weiter entfernt. Was vermutest du ohne störenden Staub über ihre Leuchtkraft?",
+    "Für Beobachtungen nutzen wir Sternbilder oder Messdaten. Schau niemals direkt in die Sonne, denn das kann die Augen schädigen.",
+    "Wird unsere Sonne später ein Schwarzes Loch? Nein, ihr weiterer Lebensweg unterscheidet sich von dem besonders massereicher Sterne.",
+    "Geht der Wasserstoffvorrat für die bisherige Fusion im Zentrum zur Neige, verändert sich der Stern. Ein sonnenähnlicher Stern dehnt seine äußeren Schichten zum Roten Riesen aus.",
+    "Das bedeutet nicht, dass sein gesamtes Inneres kalt wird. Später gibt er äußere Schichten ab und hinterlässt einen heißen dichten Weißen Zwerg.",
+    "Dieser kühlt über sehr lange Zeit ab. Viel massereichere Sterne können als Supernova explodieren und einen Neutronenstern oder ein Schwarzes Loch hinterlassen.",
+    "Mehr Masse bedeutet nicht automatisch längeres Leuchten: Massereiche Sterne verbrauchen ihren Fusionsvorrat wesentlich schneller. Welche Anfangseigenschaft gehört also zu deiner Zeichnung?",
+    "Sterne bilden viele schwerere Elemente und geben Material ins All zurück. Daraus können spätere Sterne und Planeten entstehen.",
+    "Gestalte eine Ausstellung über Sternenmaterial im Alltag. Welche Verbindung zu Planeten zeigst du, und welche Vereinfachung deiner Darstellung benennst du?"
+  ]
+}

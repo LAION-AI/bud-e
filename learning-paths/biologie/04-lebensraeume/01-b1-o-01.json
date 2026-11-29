@@ -1,0 +1,366 @@
+{
+  "key": "b1-o01-wie-viel-wildnis-steckt-zwischen-schulhofplatten",
+  "title": {
+    "de": "Wie viel Wildnis steckt zwischen Schulhofplatten?",
+    "en": "How much wildlife lives between paving stones?"
+  },
+  "summary": {
+    "de": "Zwischen Schulhofplatten steckt mehr Leben, als du beim Vorbeigehen siehst – finde einen Weg, es fair zu erkunden.",
+    "en": "There is more life between paving stones than a quick glance reveals: investigate it fairly."
+  },
+  "icon": "🐝",
+  "accent": "teal",
+  "minutes": 20,
+  "screens": [
+    {
+      "key": "entdecken-1",
+      "title": {
+        "de": "Ist der Schulhof nur Beton?",
+        "en": "Is a school yard only concrete?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Zwischen Schulhofplatten steckt mehr Leben, als du beim Vorbeigehen siehst – finde einen Weg, es fair zu erkunden. Ein Ökosystem besteht aus Lebensraum und Lebensgemeinschaft. Die Hecke neben einer Mauer kann vielen Arten Nahrung und Schutz bieten. Unbelebte Bedingungen wie Licht und Feuchtigkeit heißen abiotisch. Einflüsse durch andere Lebewesen heißen biotisch. Beides wirkt zusammen, auch auf kleinen Flächen.",
+            "en": "There is more life between paving stones than a quick glance reveals: investigate it fairly. An ecosystem combines habitat and community. A hedge offers food and shelter. Abiotic conditions include light and moisture; biotic influences come from other organisms. Both interact even in small spaces."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Nenne auf dem Schulhof einen unbelebten Einfluss und einen Einfluss durch andere Lebewesen. Ein Satz oder eine kleine Skizze reicht.",
+            "en": "Identify one physical influence and one influence from organisms in the school grounds. One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-2",
+      "title": {
+        "de": "Wie findest du einen Namen heraus?",
+        "en": "How can you identify an organism?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Ein Bestimmungsschlüssel führt über erkennbare Merkmale zu einer Zuordnung. Prüfe zum Beispiel Blattform oder Zahl der Beine. Ein Foto oder eine App kann helfen, aber Unsicherheit bleibt möglich. Notiere lieber eine unsichere Zuordnung, als eine Vermutung als sichere Artbestimmung auszugeben.",
+            "en": "An identification key uses visible features such as leaf shape or leg number. Photographs and apps can help, but uncertainty remains. Record uncertain identifications honestly."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Welche zwei sichtbaren Merkmale würdest du zum Bestimmen eines unbekannten Krabbeltiers prüfen? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "Which two visible features would you check to identify an unfamiliar small animal? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-3",
+      "title": {
+        "de": "Was macht Beobachtungen vergleichbar?",
+        "en": "What makes observations comparable?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Dokumentation verbindet Fund, Zeitpunkt und untersuchte Fläche. Vergleiche nicht eine sonnige Wiese im Sommer mit einer dunklen Ecke im Winter, ohne diese Unterschiede zu beachten. Eine kleine Stichprobe zeigt nur einen Ausschnitt. Fehlende Sichtung bedeutet nicht, dass eine Art sicher nicht vorkommt.",
+            "en": "Documentation connects findings, time and area. Do not ignore seasonal or site differences. A sample represents only part of a habitat. Failure to observe a species does not prove absence."
+          }
+        },
+        {
+          "kind": "table",
+          "caption": {
+            "de": "Fiktive Standortdaten: gleiche Flächengröße und Beobachtungszeit",
+            "en": "Fictional sites: equal areas and observation time"
+          },
+          "head": [
+            {
+              "de": "Beobachtung",
+              "en": "Observation"
+            },
+            {
+              "de": "Standort A",
+              "en": "Site A"
+            },
+            {
+              "de": "Standort B",
+              "en": "Site B"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "de": "Licht während der Beobachtung",
+                "en": "Light during observation"
+              },
+              {
+                "de": "sonnig",
+                "en": "sunny"
+              },
+              {
+                "de": "schattig",
+                "en": "shaded"
+              }
+            ],
+            [
+              {
+                "de": "Bodenoberfläche",
+                "en": "Ground surface"
+              },
+              {
+                "de": "trocken",
+                "en": "dry"
+              },
+              {
+                "de": "feucht",
+                "en": "moist"
+              }
+            ],
+            [
+              {
+                "de": "Erfasste Pflanzenarten",
+                "en": "Recorded plant species"
+              },
+              {
+                "de": "5",
+                "en": "5"
+              },
+              {
+                "de": "3",
+                "en": "3"
+              }
+            ],
+            [
+              {
+                "de": "Zulässiger Schluss",
+                "en": "Valid conclusion"
+              },
+              {
+                "de": "Unterschiede beschreiben, Ursache noch prüfen",
+                "en": "describe differences; test the cause"
+              },
+              {
+                "de": "nicht allein aus Artenzahl bewerten",
+                "en": "do not judge from species count alone"
+              }
+            ]
+          ],
+          "highlightFirst": true
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Vergleiche Standort A und B aus der Tabelle: Was wurde beobachtet, was noch nicht bewiesen? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "Compare sites A and B in the table: what is observed and what remains unproven? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-4",
+      "title": {
+        "de": "Wie schaust du genau hin, ohne zu stören?",
+        "en": "How can you observe without disturbance?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Untersuchungen sollen den Lebensraum möglichst wenig verändern. Beobachte Tiere, statt sie wahllos einzusammeln; beschädige keine Pflanzen. Ein Vergleich zweier Flächen kann zeigen, welche Strukturen Vielfalt unterstützen. Daraus entstehen begründete Verbesserungsideen. Ein einzelnes schönes Naturfoto ersetzt jedoch keinen nachvollziehbaren Vergleich.",
+            "en": "Investigations should minimise disturbance. Observe animals and avoid damaging plants. Comparing sites can suggest which structures support diversity. One attractive nature photograph does not replace systematic comparison."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Wie könntest du dieselbe kleine Fläche wiederholt untersuchen, ohne sie dabei zu beschädigen? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "How could you repeatedly study one small area without damaging it? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "zusammenhaenge",
+      "title": {
+        "de": "Was kannst du jetzt erklären?",
+        "en": "What can you explain now?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Zurück zur Einstiegsfrage: „Wie viel Wildnis steckt zwischen Schulhofplatten?“ Die Merktabelle verbindet die vier Erklärungen. Wähle zwei davon und zeige, wie sie dir beim Beantworten helfen.",
+            "en": "Return to the opening question: “How much wildlife lives between paving stones?” The memory table connects four explanations. Choose two and show how they help you answer it."
+          }
+        },
+        {
+          "kind": "table",
+          "caption": {
+            "de": "Vier Zusammenhänge zum Merken",
+            "en": "Four connections to remember"
+          },
+          "head": [
+            {
+              "de": "Deine Frage",
+              "en": "Your question"
+            },
+            {
+              "de": "Die wichtige Idee",
+              "en": "The important idea"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "de": "Ist der Schulhof nur Beton?",
+                "en": "Is a school yard only concrete?"
+              },
+              {
+                "de": "Ein Ökosystem besteht aus Lebensraum und Lebensgemeinschaft.",
+                "en": "An ecosystem combines habitat and community."
+              }
+            ],
+            [
+              {
+                "de": "Wie findest du einen Namen heraus?",
+                "en": "How can you identify an organism?"
+              },
+              {
+                "de": "Ein Bestimmungsschlüssel führt über erkennbare Merkmale zu einer Zuordnung.",
+                "en": "An identification key uses visible features such as leaf shape or leg number."
+              }
+            ],
+            [
+              {
+                "de": "Was macht Beobachtungen vergleichbar?",
+                "en": "What makes observations comparable?"
+              },
+              {
+                "de": "Dokumentation verbindet Fund, Zeitpunkt und untersuchte Fläche.",
+                "en": "Documentation connects findings, time and area."
+              }
+            ],
+            [
+              {
+                "de": "Wie schaust du genau hin, ohne zu stören?",
+                "en": "How can you observe without disturbance?"
+              },
+              {
+                "de": "Untersuchungen sollen den Lebensraum möglichst wenig verändern.",
+                "en": "Investigations should minimise disturbance."
+              }
+            ]
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "🧩",
+          "title": {
+            "de": "Dein nächster Schritt",
+            "en": "Your next step"
+          },
+          "text": {
+            "de": "Beantworte die Einstiegsfrage mit zwei passenden Fachbegriffen. Ergänze ein eigenes Beispiel oder eine Frage, die noch offen ist. Danach kommen die drei Abschlussaufgaben.",
+            "en": "Answer the opening question using two relevant terms. Add your own example or an unresolved question. The three final activities follow next."
+          }
+        },
+        {
+          "kind": "sources",
+          "items": [
+            {
+              "label": {
+                "de": "Hamburg: Biologie, Gymnasium",
+                "en": "Hamburg: biology curriculum"
+              },
+              "url": "https://dokumente.hamburg.de/resource/blob/798502/841e2c216f485a6f79d3e6705a65294d/biologie-data.pdf#page=23"
+            },
+            {
+              "label": {
+                "de": "Hamburg: Biologie, Stadtteilschule",
+                "en": "Hamburg: comprehensive school biology"
+              },
+              "url": "https://dokumente.hamburg.de/resource/blob/798368/4a4ae47a31b14fb40d06d07b4ebfe405/biologie-data.pdf#page=26"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "kind": "cloze",
+      "title": {
+        "de": "1. Lückentext",
+        "en": "1. Fill in the blanks"
+      },
+      "intro": {
+        "de": "Ergänze die acht Lücken mit passenden Begriffen aus den Erklärungen. Du darfst zurückblättern.",
+        "en": "Complete the eight gaps using terms from the explanations. You may look back."
+      },
+      "text": {
+        "de": "Zur Erinnerung: Ein ___ besteht aus ___ und ___. Ein ___ führt über erkennbare ___ zu einer Zuordnung. ___ verbindet Fund, Zeitpunkt und untersuchte Fläche. Eine kleine ___ zeigt nur einen Ausschnitt. Ein ___ zweier Flächen kann zeigen, welche Strukturen Vielfalt unterstützen.",
+        "en": "Remember: An ___ combines ___ and ___. An ___ uses visible ___ such as leaf shape or leg number. ___ connects findings, time and area. A ___ represents only part of a habitat. One attractive nature photograph does not replace systematic ___."
+      }
+    },
+    {
+      "kind": "compare",
+      "title": {
+        "de": "2. Erklären und vergleichen",
+        "en": "2. Explain and compare"
+      },
+      "intro": {
+        "de": "Erkläre den Zusammenhang in drei bis fünf Sätzen. Nutze passende Begriffe und begründe deine Antwort.",
+        "en": "Explain the connection in three to five sentences. Use relevant terms and justify your answer."
+      },
+      "text": {
+        "de": "Vergleiche die beiden fiktiven Standorte aus der Tabelle. Unterscheide beobachtete Unterschiede von einer noch zu prüfenden Erklärung dafür.",
+        "en": "Compare the two fictional sites in the table. Distinguish observed differences from an explanation that still needs testing."
+      }
+    },
+    {
+      "kind": "reflect",
+      "title": {
+        "de": "3. Deine Idee für den Alltag",
+        "en": "3. Your idea for everyday life"
+      },
+      "intro": {
+        "de": "Entwickle eine eigene Idee und begründe sie. Mehrere Antworten sind möglich; entscheidend ist deine nachvollziehbare Erklärung.",
+        "en": "Develop and justify your own idea. Several answers are possible; what matters is your reasoning."
+      },
+      "text": {
+        "de": "Plane eine kurze Beobachtungsroute über einen erfundenen Schulhof. Wähle zwei unterschiedliche Standorte und erkläre, wie du vergleichbar beobachtest, ohne Tiere oder Pflanzen zu stören.",
+        "en": "Plan a short observation route across a fictional schoolyard. Choose two different sites and explain how to compare them without disturbing organisms."
+      }
+    }
+  ]
+}

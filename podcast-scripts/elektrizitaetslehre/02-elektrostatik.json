@@ -1,0 +1,37 @@
+{
+  "pathFile": "02-elektrostatik-und-ladung.json",
+  "title": "Warum dein Pulli knistert",
+  "thinkingAfter": [8, 18],
+  "coverage": {
+    "screens": ["Elektronenübertragung und Ladungserhaltung", "Ballons und faire Kraftvergleiche", "Neutrale Wand, Polarisation und Influenz", "Wassermolekül, Dipol und Sicherheitsgrenze"],
+    "cloze": ["Elektronen", "Ladungserhaltung", "Abstoßung", "Neutralität", "Ion", "Polarisation", "Abstand", "Dipol"],
+    "compare": "Gleiche Ballonladungen versus neutrale polarisierte Wand",
+    "reflect": "Zwei Bilder zur Wasserablenkung, Wasser insgesamt neutral darstellen"
+  },
+  "turns": [
+    "Du ziehst einen Pulli aus, und plötzlich knistert es. Oder deine Haare stehen ab. Was ist da passiert, obwohl du keinen Schalter gedrückt hast?",
+    "Beim Kontakt verschiedener Stoffe und beim anschließenden Trennen können Elektronen den Besitzer wechseln. Elektronen sind winzige Teilchen mit negativer elektrischer Ladung.",
+    "Reiben bringt die Stoffe oft miteinander in Kontakt. Dabei wird keine neue Ladung aus dem Nichts gemacht. Vorhandene Ladung verteilt sich nur anders.",
+    "Nimmt ein Körper Elektronen auf, bekommt er einen Elektronenüberschuss und wird negativ. Verliert er Elektronen, bleibt ein Überschuss positiver Ladung zurück.",
+    "Die positiv geladenen Protonen bleiben dabei in den Atomkernen. Sie wandern nicht vom Pullover zum Ballon. Insgesamt gilt die Ladungserhaltung: Keine Ladung geht verloren.",
+    "Neutralität bedeutet, dass sich positive und negative Ladung insgesamt ausgleichen. Ein einzelnes geladenes Atom oder Molekül heißt Ion. Ein geladener Ballon ist nicht einfach ein einziges Ion.",
+    "Stell dir zwei frei hängende Ballons vor. Beide haben Elektronen aufgenommen. Würdest du erwarten, dass sie zusammenrücken oder auseinanderweichen? Begründe deine Vermutung.",
+    "Gleiche Ladungszeichen führen zur Abstoßung. Unterschiedliche Ladungszeichen führen zur Anziehung. Deshalb können zwei negativ geladene Ballons voneinander wegschwingen.",
+    "Und wenn ein Ballon stärker ausschlägt: Hat er dann sicher mehr Ladung? Oder könnte noch etwas anderes die Beobachtung verändern?",
+    "Auch der Abstand zählt. Bei kleinerem Abstand kann die elektrische Kraft größer werden. Für einen fairen Vergleich musst du außerdem Ladungsmenge, Fadenlänge und Luftbewegung beachten.",
+    "Jetzt der überraschende Fall: Ein negativer Ballon bleibt an einer vorher neutralen Wand hängen. Müsste die Wand dafür nicht erst vollständig positiv werden?",
+    "Nein. In der Wand verschieben sich Ladungsanteile ein kleines Stück gegeneinander oder richten sich aus. Im Isolator nennen wir diese Veränderung Polarisation.",
+    "Die positive Seite liegt etwas näher am negativen Ballon. Die nähere Anziehung kann die fernere Abstoßung überwiegen. Die Wand bleibt insgesamt neutral.",
+    "In einem Leiter können bewegliche Elektronen sich über größere Strecken umverteilen. Diese Ladungsumverteilung heißt Influenz. Das ist ein verwandter Vorgang, aber nicht dasselbe Bild.",
+    "Ein weiterer Alltagsstar ist Wasser. Auf einem Bild biegt sich ein dünner Wasserstrahl zu einem geladenen Stab. Ist das Wasser plötzlich positiv geladen?",
+    "Ein Wassermolekül ist insgesamt neutral. Beim Sauerstoff liegt ein negativer Teilladungsbereich, bei den Wasserstoffatomen ein positiver. Diese räumliche Trennung macht das Molekül zum Dipol.",
+    "Die Teilchen drehen sich so, dass die entgegengesetzte Seite näher am Stab liegt. Deshalb kann die Anziehung überwiegen. Die Moleküle werden dafür nicht zu Ionen.",
+    "Überleg kurz: Könnte auch ein positiv geladener Stab den Wasserstrahl anziehen? Welche Seite der Wassermoleküle müsste dann näher zu ihm zeigen?",
+    "Die negative Seite würde sich zum positiven Stab ausrichten. Anziehung allein verrät dir also nicht immer, ob zwei ganze Körper entgegengesetzt geladen sind.",
+    "Wir erklären hier Bilder und Simulationen. Wasser gehört nicht neben Stromquellen oder Messgeräte. Absichtlich starke Funken zu erzeugen ist keine Aufgabe dieses Lernpfads.",
+    "Für deinen Vergleich denkst du an zwei Mechanismen: Die Ballons stoßen sich wegen gleicher Gesamtladung ab. Die Wand zieht wegen einer veränderten inneren Ladungsverteilung an.",
+    "Damit kannst du auch die Fachwörter verbinden: Elektronen werden übertragen, Ladungserhaltung bleibt gültig, gleiche Ladungen bedeuten Abstoßung, und ausgeglichene Gesamtladung heißt Neutralität.",
+    "Ein Ion ist insgesamt geladen. Ein Dipol kann insgesamt neutral sein. Polarisation verändert Ladungsverteilungen. Und der Abstand gehört zu jeder fairen Aussage über elektrische Kräfte.",
+    "Entwirf jetzt zwei Bilder zur Wasserablenkung. Zeichne beide Teilladungsseiten ein und zeige ihre Ausrichtung. Wie verhinderst du, dass dein Bild das ganze Wasser fälschlich positiv macht?"
+  ]
+}

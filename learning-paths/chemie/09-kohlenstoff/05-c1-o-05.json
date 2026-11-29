@@ -1,0 +1,286 @@
+{
+  "key": "c1-o05-warum-ist-plastik-nicht-einfach-immer-dasselbe-material",
+  "title": {
+    "de": "Warum ist Plastik nicht einfach immer dasselbe Material?",
+    "en": "Why is plastic not just one material?"
+  },
+  "summary": {
+    "de": "Folie ist biegsam, ein Gehäuse fest und ein Gummiband dehnbar. Warum steckt hinter „Plastik“ nicht ein einziges Material?",
+    "en": "Film bends, a casing is rigid and a rubber band stretches. Why is “plastic” not one single material?"
+  },
+  "icon": "🧩",
+  "accent": "emerald",
+  "minutes": 20,
+  "screens": [
+    {
+      "key": "entdecken-1",
+      "title": {
+        "de": "Warum unterscheiden sich Folie und Gummiband?",
+        "en": "Why do film and rubber differ?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Folie ist biegsam, ein Gehäuse fest und ein Gummiband dehnbar. Warum steckt hinter „Plastik“ nicht ein einziges Material? Kunststoffe bestehen aus unterschiedlichen Polymeren und Zusätzen. Ein Polymer ist ein großes Molekül mit wiederkehrenden Baueinheiten. Aufbau und Verarbeitung beeinflussen Eigenschaften. Plastik ist deshalb kein einzelner Stoff mit einer einzigen Schmelztemperatur oder überall gleichem Verhalten.",
+            "en": "Film bends, a casing is rigid and a rubber band stretches. Why is “plastic” not one single material? Plastics contain different polymers and additives. A polymer is a large molecule with repeated units. Structure and processing affect properties; plastic is not one substance."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Was ist ein Polymer in Alltagssprache? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "What is a polymer in everyday language? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-2",
+      "title": {
+        "de": "Wie entsteht eine lange Kette?",
+        "en": "How does a long chain form?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Monomere sind Ausgangsbausteine für Polymere. Chemische Verknüpfung ist nicht dasselbe wie kleine Perlen bloß aneinanderzulegen. Art der Bindungen und räumlicher Aufbau sind wichtig. Ein Bausteinmodell hilft, solange diese Grenzen der Analogie erklärt werden.",
+            "en": "Monomers are starting units chemically joined into polymers. Joining is not merely placing beads together; bonds and spatial structure matter. A bead analogy has limits."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Warum reicht ein Perlenmodell nicht aus, um die chemische Verknüpfung ganz zu erklären? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "Why does a bead model not fully explain chemical bonding? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-3",
+      "title": {
+        "de": "Warum passt nicht jeder Kunststoff zu jeder Aufgabe?",
+        "en": "Why does each use need different properties?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Kettenlänge, Vernetzung und Wechselwirkungen prägen Festigkeit und Beweglichkeit. Eine Regenjacke und ein starrer Gehäuseteil brauchen unterschiedliche Eigenschaften. Materialien werden deshalb nach Anforderungen ausgewählt, nicht allein nach der Bezeichnung Kunststoff. Unbekannte Plastikgegenstände werden nicht zum Test erhitzt.",
+            "en": "Chain length, crosslinking and interactions affect strength and flexibility. Jackets and rigid housings need different properties. Do not heat unknown plastic objects to investigate them."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Welche unterschiedlichen Anforderungen haben Regenjacke und Gehäuse? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "What different requirements do a raincoat and casing have? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-4",
+      "title": {
+        "de": "Was bedeutet Verwertung?",
+        "en": "What does recovery mean?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Wiederverwendung, werkstoffliches Recycling, rohstoffliche Verwertung und Verbrennung sind verschiedene Wege. Sammlung allein garantiert keinen geschlossenen Kreislauf. Verunreinigung und Materialmischungen beeinflussen Möglichkeiten. Eine gute Entscheidung betrachtet Nutzung, Haltbarkeit und tatsächliche Entsorgungswege.",
+            "en": "Reuse, mechanical recycling, chemical recovery and combustion differ. Collection does not guarantee a closed loop. Contamination and mixtures affect options; consider actual use and disposal routes."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Warum garantiert getrennte Sammlung noch kein erfolgreiches Recycling? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "Why does separate collection not guarantee successful recycling? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "zusammenhaenge",
+      "title": {
+        "de": "Was kannst du jetzt erklären?",
+        "en": "What can you explain now?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Zurück zur Einstiegsfrage: „Warum ist Plastik nicht einfach immer dasselbe Material?“ Die Merktabelle verbindet die vier Erklärungen. Wähle zwei davon und zeige, wie sie dir beim Beantworten helfen.",
+            "en": "Return to the opening question: “Why is plastic not just one material?” The memory table connects four explanations. Choose two and show how they help you answer it."
+          }
+        },
+        {
+          "kind": "table",
+          "caption": {
+            "de": "Vier Zusammenhänge zum Merken",
+            "en": "Four connections to remember"
+          },
+          "head": [
+            {
+              "de": "Deine Frage",
+              "en": "Your question"
+            },
+            {
+              "de": "Die wichtige Idee",
+              "en": "The important idea"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "de": "Warum unterscheiden sich Folie und Gummiband?",
+                "en": "Why do film and rubber differ?"
+              },
+              {
+                "de": "Kunststoffe bestehen aus unterschiedlichen Polymeren und Zusätzen.",
+                "en": "Plastics contain different polymers and additives."
+              }
+            ],
+            [
+              {
+                "de": "Wie entsteht eine lange Kette?",
+                "en": "How does a long chain form?"
+              },
+              {
+                "de": "Monomere sind Ausgangsbausteine für Polymere.",
+                "en": "Monomers are starting units chemically joined into polymers."
+              }
+            ],
+            [
+              {
+                "de": "Warum passt nicht jeder Kunststoff zu jeder Aufgabe?",
+                "en": "Why does each use need different properties?"
+              },
+              {
+                "de": "Kettenlänge, Vernetzung und Wechselwirkungen prägen Festigkeit und Beweglichkeit.",
+                "en": "Chain length, crosslinking and interactions affect strength and flexibility."
+              }
+            ],
+            [
+              {
+                "de": "Was bedeutet Verwertung?",
+                "en": "What does recovery mean?"
+              },
+              {
+                "de": "Wiederverwendung, werkstoffliches Recycling, rohstoffliche Verwertung und Verbrennung sind verschiedene Wege.",
+                "en": "Reuse, mechanical recycling, chemical recovery and combustion differ."
+              }
+            ]
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "🧩",
+          "title": {
+            "de": "Dein nächster Schritt",
+            "en": "Your next step"
+          },
+          "text": {
+            "de": "Beantworte die Einstiegsfrage mit zwei passenden Fachbegriffen. Ergänze ein eigenes Beispiel oder eine Frage, die noch offen ist. Danach kommen die drei Abschlussaufgaben.",
+            "en": "Answer the opening question using two relevant terms. Add your own example or an unresolved question. The three final activities follow next."
+          }
+        },
+        {
+          "kind": "sources",
+          "items": [
+            {
+              "label": {
+                "de": "Hamburg: Chemie, Gymnasium",
+                "en": "Hamburg: chemistry curriculum"
+              },
+              "url": "https://dokumente.hamburg.de/resource/blob/798504/525ea40e785e1788a07082bfd216a72d/chemie-data.pdf#page=26"
+            },
+            {
+              "label": {
+                "de": "Hamburg: Chemie, Stadtteilschule",
+                "en": "Hamburg: comprehensive school chemistry"
+              },
+              "url": "https://dokumente.hamburg.de/resource/blob/798370/d2ebe12ab087b60136959e18fc89074a/chemie-data.pdf#page=29"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "kind": "cloze",
+      "title": {
+        "de": "1. Lückentext",
+        "en": "1. Fill in the blanks"
+      },
+      "intro": {
+        "de": "Ergänze die acht Lücken mit passenden Begriffen aus den Erklärungen. Du darfst zurückblättern.",
+        "en": "Complete the eight gaps using terms from the explanations. You may look back."
+      },
+      "text": {
+        "de": "Zur Erinnerung: ___ bestehen aus unterschiedlichen Polymeren und Zusätzen. Ein ___ ist ein großes Molekül mit wiederkehrenden Baueinheiten. Aufbau und Verarbeitung beeinflussen ___. ___ sind Ausgangsbausteine für Polymere. Art der ___ und räumlicher Aufbau sind wichtig. Kettenlänge, ___ und Wechselwirkungen prägen Festigkeit und Beweglichkeit. Wiederverwendung, werkstoffliches ___, rohstoffliche Verwertung und Verbrennung sind verschiedene Wege. ___ und Materialmischungen beeinflussen Möglichkeiten.",
+        "en": "Remember: ___ contain different polymers and additives. A ___ is a large molecule with repeated units. Structure and processing affect ___; plastic is not one substance. ___ are starting units chemically joined into polymers. Joining is not merely placing beads together; ___ and spatial structure matter. Chain length, ___ and interactions affect strength and flexibility. Reuse, mechanical ___, chemical recovery and combustion differ. ___ and mixtures affect options; consider actual use and disposal routes."
+      }
+    },
+    {
+      "kind": "compare",
+      "title": {
+        "de": "2. Erklären und vergleichen",
+        "en": "2. Explain and compare"
+      },
+      "intro": {
+        "de": "Erkläre den Zusammenhang in drei bis fünf Sätzen. Nutze passende Begriffe und begründe deine Antwort.",
+        "en": "Explain the connection in three to five sentences. Use relevant terms and justify your answer."
+      },
+      "text": {
+        "de": "Vergleiche eine biegsame Regenjacke mit einem starren Gerätegehäuse. Welche unterschiedlichen Materialanforderungen erklären, warum derselbe Kunststoff nicht für beides ideal sein muss?",
+        "en": "Compare a flexible raincoat with a rigid device casing. Which different requirements explain why one plastic need not be ideal for both?"
+      }
+    },
+    {
+      "kind": "reflect",
+      "title": {
+        "de": "3. Deine Idee für den Alltag",
+        "en": "3. Your idea for everyday life"
+      },
+      "intro": {
+        "de": "Entwickle eine eigene Idee und begründe sie. Mehrere Antworten sind möglich; entscheidend ist deine nachvollziehbare Erklärung.",
+        "en": "Develop and justify your own idea. Several answers are possible; what matters is your reasoning."
+      },
+      "text": {
+        "de": "Begründe eine Verpackungsentscheidung anhand mehrerer Kriterien.",
+        "en": "Choose a packaging approach using several criteria, including likely disposal."
+      }
+    }
+  ]
+}

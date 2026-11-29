@@ -1,0 +1,401 @@
+{
+  "key": "c2-o01-wie-erkennst-du-an-einer-struktur-zu-welcher-stoffklasse-sie-gehoert",
+  "title": {
+    "de": "Wie erkennst du an einer Struktur, zu welcher Stoffklasse sie gehört?",
+    "en": "How can a structure reveal its substance class?"
+  },
+  "summary": {
+    "de": "Ein kleiner Unterschied im Molekül kann Geruch, Löslichkeit und Reaktion verändern. Welche funktionellen Gruppen geben dir erste Hinweise?",
+    "en": "A small structural difference can change smell, solubility and reactions. Which functional groups offer initial clues?"
+  },
+  "icon": "🧬",
+  "accent": "emerald",
+  "minutes": 25,
+  "screens": [
+    {
+      "key": "entdecken-1",
+      "title": {
+        "de": "Was macht eine funktionelle Gruppe aus?",
+        "en": "What defines a functional group?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Ein kleiner Unterschied im Molekül kann Geruch, Löslichkeit und Reaktion verändern. Welche funktionellen Gruppen geben dir erste Hinweise? Eine funktionelle Gruppe ist ein charakteristischer Strukturbereich, der viele Eigenschaften beeinflusst. Alkohole, Aldehyde, Ketone, Carbonsäuren und Amine besitzen unterschiedliche Gruppen. Kohlenwasserstoffe wie Alkane und Alkene bilden eine wichtige Grundlage. Die Klassifikation ordnet Moleküle, garantiert aber keine identische Wirkung aller Vertreter.",
+            "en": "A small structural difference can change smell, solubility and reactions. Which functional groups offer initial clues? A functional group is a characteristic structural region. Alcohols, aldehydes, ketones, carboxylic acids and amines differ. Alkanes and alkenes provide a foundation, but class membership does not guarantee identical effects."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Was bezeichnet eine funktionelle Gruppe, und warum sagt sie nicht jede Eigenschaft voraus? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "What is a functional group, and why does it not predict every property? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-2",
+      "title": {
+        "de": "Wie unterscheiden sich ähnliche Strukturen?",
+        "en": "How do similar structures differ?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Hydroxygruppe, Carbonylgruppe, Carboxygruppe und Aminogruppe müssen an ihrer tatsächlichen Einbindung erkannt werden. Eine einzelne Buchstabenfolge reicht nicht immer. Nomenklatur verbindet Namen und Aufbau. Prüfe Bindungen und benachbarte Atome, bevor du ein Molekül vorschnell einer Stoffklasse zuordnest.",
+            "en": "Recognise hydroxyl, carbonyl, carboxyl and amino groups in context. Nomenclature connects names and structures. Check bonds and neighbouring atoms, not isolated letters."
+          }
+        },
+        {
+          "kind": "table",
+          "caption": {
+            "de": "Organische Stoffklassen erkennen: vereinfachte Strukturmuster",
+            "en": "Identify organic classes: simplified patterns"
+          },
+          "head": [
+            {
+              "de": "Stoffklasse",
+              "en": "Class"
+            },
+            {
+              "de": "Erkennbares Muster",
+              "en": "Recognisable pattern"
+            },
+            {
+              "de": "Beispiel",
+              "en": "Example"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "de": "Alkan",
+                "en": "Alkane"
+              },
+              {
+                "de": "C–C-Einfachbindungen, nur C und H",
+                "en": "C–C single bonds; C and H only"
+              },
+              {
+                "de": "Ethan",
+                "en": "Ethane"
+              }
+            ],
+            [
+              {
+                "de": "Alken",
+                "en": "Alkene"
+              },
+              {
+                "de": "mindestens eine C=C-Doppelbindung",
+                "en": "at least one C=C bond"
+              },
+              {
+                "de": "Ethen",
+                "en": "Ethene"
+              }
+            ],
+            [
+              {
+                "de": "Alkohol",
+                "en": "Alcohol"
+              },
+              {
+                "de": "C–OH in passendem Aufbau",
+                "en": "C–OH in suitable structure"
+              },
+              {
+                "de": "Ethanol",
+                "en": "Ethanol"
+              }
+            ],
+            [
+              {
+                "de": "Aldehyd",
+                "en": "Aldehyde"
+              },
+              {
+                "de": "–CHO",
+                "en": "–CHO"
+              },
+              {
+                "de": "Ethanal",
+                "en": "Ethanal"
+              }
+            ],
+            [
+              {
+                "de": "Keton",
+                "en": "Ketone"
+              },
+              {
+                "de": "C=O zwischen zwei C-Resten",
+                "en": "C=O between two carbon groups"
+              },
+              {
+                "de": "Propanon",
+                "en": "Propanone"
+              }
+            ],
+            [
+              {
+                "de": "Carbonsäure",
+                "en": "Carboxylic acid"
+              },
+              {
+                "de": "–COOH",
+                "en": "–COOH"
+              },
+              {
+                "de": "Ethansäure",
+                "en": "Ethanoic acid"
+              }
+            ],
+            [
+              {
+                "de": "Primäres Amin",
+                "en": "Primary amine"
+              },
+              {
+                "de": "–NH₂ an organischem Rest",
+                "en": "–NH₂ on an organic group"
+              },
+              {
+                "de": "Ethylamin",
+                "en": "Ethylamine"
+              }
+            ]
+          ],
+          "highlightFirst": true
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Vergleiche in der Tabelle Hydroxy-, Carbonyl- und Carboxygruppe. Ein Satz oder eine kleine Skizze reicht.",
+            "en": "Compare hydroxyl, carbonyl and carboxyl groups in the table. One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-3",
+      "title": {
+        "de": "Was verbindet Oxidationsprodukte?",
+        "en": "What connects oxidation products?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Oxidation kann organische Strukturen und funktionelle Gruppen verändern. Aus der Stoffklasse allein folgt jedoch keine beliebige sichere Reaktionsfolge. Produkte hängen von Bedingungen und Molekülbau ab. Reaktionsschema und Beobachtung müssen zusammenpassen; ein Merkpfeil ist keine vollständige Laboranleitung.",
+            "en": "Oxidation can change organic functional groups. Products depend on structure and conditions; class labels do not establish every pathway. A mnemonic arrow is not a laboratory protocol."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Warum braucht eine Vorhersage von Oxidationsprodukten auch die Reaktionsbedingungen? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "Why must oxidation-product predictions also consider conditions? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-4",
+      "title": {
+        "de": "Was beweist ein Nachweis?",
+        "en": "What does a detection test prove?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Nachweisreaktionen können bestimmte Strukturhypothesen stützen. Kontrollen und mögliche Störungen gehören dazu. Mehrere passende Befunde sind stärker als ein einziges Farbsignal. Die reale Durchführung bleibt beaufsichtigt und sicherheitsgeprüft. Vergleiche hier vorgegebene Prinzipien statt unbekannte Substanzen selbst zu mischen.",
+            "en": "Chemical tests support structural hypotheses when controls and interference are considered. Several findings are stronger than one colour. Practical work needs approved supervision, not independent mixing."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Warum sind mehrere passende Nachweisbefunde stärker als ein einzelnes Farbsignal? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "Why are several matching test findings stronger than one colour signal? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "zusammenhaenge",
+      "title": {
+        "de": "Was kannst du jetzt erklären?",
+        "en": "What can you explain now?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Zurück zur Einstiegsfrage: „Wie erkennst du an einer Struktur, zu welcher Stoffklasse sie gehört?“ Die Merktabelle verbindet die vier Erklärungen. Wähle zwei davon und zeige, wie sie dir beim Beantworten helfen.",
+            "en": "Return to the opening question: “How can a structure reveal its substance class?” The memory table connects four explanations. Choose two and show how they help you answer it."
+          }
+        },
+        {
+          "kind": "table",
+          "caption": {
+            "de": "Vier Zusammenhänge zum Merken",
+            "en": "Four connections to remember"
+          },
+          "head": [
+            {
+              "de": "Deine Frage",
+              "en": "Your question"
+            },
+            {
+              "de": "Die wichtige Idee",
+              "en": "The important idea"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "de": "Was macht eine funktionelle Gruppe aus?",
+                "en": "What defines a functional group?"
+              },
+              {
+                "de": "Eine funktionelle Gruppe ist ein charakteristischer Strukturbereich, der viele Eigenschaften beeinflusst.",
+                "en": "A functional group is a characteristic structural region."
+              }
+            ],
+            [
+              {
+                "de": "Wie unterscheiden sich ähnliche Strukturen?",
+                "en": "How do similar structures differ?"
+              },
+              {
+                "de": "Hydroxygruppe, Carbonylgruppe, Carboxygruppe und Aminogruppe müssen an ihrer tatsächlichen Einbindung erkannt werden.",
+                "en": "Recognise hydroxyl, carbonyl, carboxyl and amino groups in context."
+              }
+            ],
+            [
+              {
+                "de": "Was verbindet Oxidationsprodukte?",
+                "en": "What connects oxidation products?"
+              },
+              {
+                "de": "Oxidation kann organische Strukturen und funktionelle Gruppen verändern.",
+                "en": "Oxidation can change organic functional groups."
+              }
+            ],
+            [
+              {
+                "de": "Was beweist ein Nachweis?",
+                "en": "What does a detection test prove?"
+              },
+              {
+                "de": "Nachweisreaktionen können bestimmte Strukturhypothesen stützen.",
+                "en": "Chemical tests support structural hypotheses when controls and interference are considered."
+              }
+            ]
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "🧩",
+          "title": {
+            "de": "Dein nächster Schritt",
+            "en": "Your next step"
+          },
+          "text": {
+            "de": "Beantworte die Einstiegsfrage mit zwei passenden Fachbegriffen. Ergänze ein eigenes Beispiel oder eine Frage, die noch offen ist. Danach kommen die drei Abschlussaufgaben.",
+            "en": "Answer the opening question using two relevant terms. Add your own example or an unresolved question. The three final activities follow next."
+          }
+        },
+        {
+          "kind": "sources",
+          "items": [
+            {
+              "label": {
+                "de": "Hamburg: Chemie, Studienstufe",
+                "en": "Hamburg: chemistry, upper secondary"
+              },
+              "url": "https://dokumente.hamburg.de/resource/blob/123042/e19828c45238e198fc9cfc2a73777685/chemie-gyo-2022-data.pdf#page=22"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "kind": "cloze",
+      "title": {
+        "de": "1. Lückentext",
+        "en": "1. Fill in the blanks"
+      },
+      "intro": {
+        "de": "Ergänze die acht Lücken mit passenden Begriffen aus den Erklärungen. Du darfst zurückblättern.",
+        "en": "Complete the eight gaps using terms from the explanations. You may look back."
+      },
+      "text": {
+        "de": "Zur Erinnerung: Eine ___ ist ein charakteristischer Strukturbereich, der viele Eigenschaften beeinflusst. ___, Aldehyde, Ketone, Carbonsäuren und Amine besitzen unterschiedliche Gruppen. ___, Carbonylgruppe, Carboxygruppe und Aminogruppe müssen an ihrer tatsächlichen Einbindung erkannt werden. ___ verbindet Namen und Aufbau. ___ kann organische Strukturen und funktionelle Gruppen verändern. ___ hängen von Bedingungen und Molekülbau ab. ___ können bestimmte Strukturhypothesen stützen. ___ und mögliche Störungen gehören dazu.",
+        "en": "Remember: A ___ is a characteristic structural region. ___, aldehydes, ketones, carboxylic acids and amines differ. Recognise ___, carbonyl, carboxyl and amino groups in context. ___ connects names and structures. ___ can change organic functional groups. ___ depend on structure and conditions; class labels do not establish every pathway. ___ support structural hypotheses when ___ and interference are considered."
+      }
+    },
+    {
+      "kind": "compare",
+      "title": {
+        "de": "2. Erklären und vergleichen",
+        "en": "2. Explain and compare"
+      },
+      "intro": {
+        "de": "Erkläre den Zusammenhang in drei bis fünf Sätzen. Nutze passende Begriffe und begründe deine Antwort.",
+        "en": "Explain the connection in three to five sentences. Use relevant terms and justify your answer."
+      },
+      "text": {
+        "de": "Vergleiche die Strukturmuster von Ethanal und Propanon in der Tabelle. Wo liegt die Carbonylgruppe, und zu welchen Stoffklassen gehören beide?",
+        "en": "Compare the patterns for ethanal and propanone in the table. Where is the carbonyl group, and which classes do they belong to?"
+      }
+    },
+    {
+      "kind": "reflect",
+      "title": {
+        "de": "3. Deine Idee für den Alltag",
+        "en": "3. Your idea for everyday life"
+      },
+      "intro": {
+        "de": "Entwickle eine eigene Idee und begründe sie. Mehrere Antworten sind möglich; entscheidend ist deine nachvollziehbare Erklärung.",
+        "en": "Develop and justify your own idea. Several answers are possible; what matters is your reasoning."
+      },
+      "text": {
+        "de": "Für einen unbekannten Stoff liegt nur ein positives Farbsignal vor. Entwirf einen gedanklichen Prüfplan mit Vergleichsprobe und einer weiteren unabhängigen Strukturinformation. Warum reicht das erste Signal allein nicht?",
+        "en": "An unknown substance gives only one positive colour signal. Design a thought-based checking plan using a comparison sample and independent structural information. Why is the first signal insufficient?"
+      }
+    }
+  ]
+}

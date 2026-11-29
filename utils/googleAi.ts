@@ -1,4 +1,6 @@
 import type { Feature } from "./classroomStore.ts";
+import { isThinkingParameterError, unsupportedThinking } from "./personalThinking.ts";
+import { speechRetryAfter } from "./speechQueue.ts";
 
 const BASE = "https://generativelanguage.googleapis.com/v1beta";
 const CATALOG_TTL = 30 * 60_000;
@@ -56,23 +58,61 @@ export function googleError(status: number): string {
     : `Google hat die Anfrage abgelehnt (${status}).`;
 }
 
-async function googleResponseError(response: Response): Promise<Error> {
+export async function googleResponseError(response: Response): Promise<Error> {
+  let retryAfterMs = speechRetryAfter(response.headers.get("Retry-After"));
+  const failure = (message: string, retryable = true) =>
+    Object.assign(new Error(message), { status: response.status, retryable, retryAfterMs });
+  if ([400, 401, 403].includes(response.status)) {
+    const data = await response.json().catch(() => ({}));
+    const message = String(data?.error?.message ?? "");
+    const details = Array.isArray(data?.error?.details)
+      ? data.error.details.map((entry: { reason?: string }) => entry?.reason ?? "").join(" ")
+      : "";
+    if (/\bAPI_KEY_(?:INVALID|EXPIRED)\b|api key (?:(?:is )?(?:not valid|invalid|expired)|has expired)|invalid api key/i.test(message + " " + details)) {
+      return Object.assign(failure(
+        "Google akzeptiert diesen API-Key nicht. Öffne ⚙ Einstellungen, wähle „API-Key ersetzen“ und speichere einen gültigen Google-AI-Studio-Key.",
+        false,
+      ), { code: "google_api_key" });
+    }
+    if (/no matching (?:speaker )?voice|voice (?:not found|is not supported)|(?:unknown|unsupported|invalid) (?:speaker )?voice/i.test(message)) {
+      return Object.assign(failure(
+        "Diese Stimme ist für das gewählte Google-Vorlesemodell nicht verfügbar. Wähle eine passende Stimme, zum Beispiel Zephyr oder Kore, und spiele die Hörprobe ab.",
+        false,
+      ), { code: "google_voice" });
+    }
+    if (isThinkingParameterError(message)) return new Error(unsupportedThinking);
+    if (/response.?json.?schema|response.?schema|response.?mime.?type|json schema/i.test(String(data?.error?.message ?? ""))) {
+      return new Error("Google unterstützt dieses Antwortschema nicht.");
+    }
+  }
   if (response.status === 429) {
     const body = await response.json().catch(() => ({}));
+    for (const entry of Array.isArray(body?.error?.details) ? body.error.details : []) {
+      const match = typeof entry?.retryDelay === "string" &&
+        /^(\d+(?:\.\d+)?)s$/.exec(entry.retryDelay);
+      if (match) retryAfterMs = Math.max(retryAfterMs ?? 0, Number(match[1]) * 1000);
+    }
     const details = JSON.stringify(body?.error?.details ?? []) + " " +
       String(body?.error?.message ?? "");
+    if (/monthly.{0,35}spend(?:ing)?[ _-]?(?:limit|cap)|project_spend_cap/i.test(details)) {
+      return failure(
+        "Das monatliche Ausgabenlimit dieses Google-Projekts ist erreicht. Prüfe das Projekt in Google AI Studio unter „Spend“. Ein neuer Key im selben Projekt ändert das Limit nicht.",
+        false,
+      );
+    }
     if (/PerDay|per.day|daily/i.test(details)) {
-      return new Error(
+      return failure(
         "Das Tageslimit dieses Google-Modells ist erreicht. Die Limits gelten pro Google-Projekt, nicht pro Gerät oder Hotspot. Prüfe die Limits in Google AI Studio.",
+        false,
       );
     }
     if (/PerMinute|per.minute|minute/i.test(details)) {
-      return new Error(
+      return failure(
         "Das Minutenlimit dieses Google-Modells ist erreicht. Warte kurz und versuche es erneut.",
       );
     }
   }
-  return new Error(googleError(response.status));
+  return failure(googleError(response.status));
 }
 
 export async function googleFetch(
@@ -80,6 +120,7 @@ export async function googleFetch(
   path: string,
   body?: Record<string, unknown>,
   timeoutMs = 30_000,
+  stop?: AbortSignal,
 ): Promise<Response> {
   if (!path.startsWith("/") || path.startsWith("//")) {
     throw new Error("Ungültiger Google-Pfad.");
@@ -88,12 +129,21 @@ export async function googleFetch(
     method: body ? "POST" : "GET",
     headers: {
       "x-goog-api-key": key,
-      "Accept": "application/json",
+      "Accept": path === "/interactions" && body?.stream === true ? "text/event-stream" : "application/json",
       ...(body ? { "Content-Type": "application/json" } : {}),
     },
     ...(body ? { body: JSON.stringify(body) } : {}),
-    signal: AbortSignal.timeout(timeoutMs),
+    signal: stop
+      ? AbortSignal.any([stop, AbortSignal.timeout(timeoutMs)])
+      : AbortSignal.timeout(timeoutMs),
   });
+}
+
+/** Test a replacement key without generating any text, image or audio. */
+export async function validateGoogleApiKey(key: string): Promise<void> {
+  const response = await googleFetch(key, "/models?pageSize=1", undefined, 12_000);
+  if (!response.ok) throw await googleResponseError(response);
+  await response.body?.cancel();
 }
 
 function classify(
@@ -217,6 +267,7 @@ export async function googleGenerateContent(
   modelId: string,
   body: Record<string, unknown>,
   timeoutMs = 70_000,
+  stop?: AbortSignal,
 ): Promise<Record<string, unknown>> {
   if (!/^[A-Za-z0-9._-]{1,160}$/.test(modelId)) {
     throw new Error("Ungültiges Google-Modell.");
@@ -226,6 +277,7 @@ export async function googleGenerateContent(
     `/models/${modelId}:generateContent`,
     body,
     timeoutMs,
+    stop,
   );
   if (!response.ok) throw await googleResponseError(response);
   return await response.json();
@@ -315,9 +367,10 @@ export async function googleDeleteFile(
 
 export function googleText(data: Record<string, unknown>): string {
   const candidates = data.candidates as
-    | Array<{ content?: { parts?: Array<{ text?: string }> } }>
+    | Array<{ content?: { parts?: Array<{ text?: string; thought?: boolean }> } }>
     | undefined;
-  return (candidates?.[0]?.content?.parts ?? []).map((part) => part.text ?? "")
+  return (candidates?.[0]?.content?.parts ?? []).filter((part) => !part.thought)
+    .map((part) => part.text ?? "")
     .join("").trim();
 }
 

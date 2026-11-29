@@ -58,6 +58,13 @@
   "icon": "🪞",
   "key": "spiegel-im-spiegel",
   "minutes": 19,
+  "podcast": {
+    "src": "/learning-audio/lernweg-06e4fed0-spiegel-im-spiegel-de-qddf24325df.mp3",
+    "language": "de",
+    "filename": "spiegel-im-spiegel.mp3",
+    "transcript": "/learning-audio/lernweg-06e4fed0-spiegel-im-spiegel-de-qddf24325df.txt",
+    "durationSeconds": 242.016
+  },
   "screens": [
     {
       "blocks": [

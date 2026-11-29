@@ -1,0 +1,57 @@
+{
+  "pathFile": "01-felder-speichern-und-zeit.json",
+  "title": "Kann ein leerer Zwischenraum Energie speichern?",
+  "thinkingAfter": [
+    8,
+    16,
+    24
+  ],
+  "coverage": {
+    "screens": [
+      "Eine Karte für unsichtbare Kräfte",
+      "Höhenlinien ohne wirkliche Höhe",
+      "Zwei Platten und ein veränderter Raum",
+      "Warum elektrisches Reagieren Zeit braucht"
+    ],
+    "cloze": [
+      "elektrische Feld",
+      "Probeladung",
+      "Potenzial",
+      "Spannung",
+      "Kondensator",
+      "Kapazität",
+      "Dielektrikum",
+      "Strom"
+    ],
+    "compare": "Feldkarte und Potenzialkarte sowie zeitlich verlangsamtes Laden eines Kondensators über einen Widerstand vergleichen.",
+    "reflect": "Eine Zustandsanzeige für einen erfundenen Speicher begründen, ohne reale Elektronik zu öffnen."
+  },
+  "turns": [
+    "Ein Papierschnipsel bewegt sich zu einem geladenen Gegenstand, bevor er ihn berührt. Wie beschreiben wir die Wirkung am Ort des Schnipsels?",
+    "Ein elektrisches Feld beschreibt die Kraft auf eine Ladung an jedem Ort. Die Feldstärke E ist Kraft F geteilt durch eine positive Probeladung q.",
+    "Der Feldpfeil zeigt die Kraftrichtung für positive Ladung. Die Feldstärke kann in Newton pro Coulomb oder Volt pro Meter angegeben werden.",
+    "Auf eine negative Ladung wirkt die Kraft entgegengesetzt. Im neutralen Schnipsel können sich Ladungen verschieben: Diese Polarisation kann Anziehung erklären.",
+    "Um eine einzelne kugelsymmetrische Ladung verlaufen Feldlinien radial. Zwei entgegengesetzte Ladungen bilden einen Dipol.",
+    "Für eine Punktladung im Vakuum ist der Betrag der Feldstärke gleich Coulomb-Konstante mal Ladungsbetrag geteilt durch den Abstand zum Quadrat.",
+    "Zwischen großen parallelen Platten ist das Feld fern der Ränder ungefähr homogen: Seine Richtung und Stärke sind dort gleich.",
+    "Felder mehrerer Quellen werden als Vektoren mit ihren Richtungen addiert. Feldlinien sind keine Teilchenbahnen; auch die Eintrittsgeschwindigkeit zählt.",
+    "Ein Volt entspricht einem Joule pro Coulomb. Elektrisches Potenzial ordnet einem Ort potenzielle Energie pro positiver Ladung zu.",
+    "Spannung ist ein Potenzialunterschied zwischen zwei Punkten. Der Nullpunkt darf gewählt werden, ohne dass sich die Unterschiede ändern.",
+    "Im homogenen Plattenfeld gilt für die Beträge: Feldstärke gleich Spannung geteilt durch Plattenabstand.",
+    "Bei gleicher Spannung erzeugt ein kleinerer Abstand ein stärkeres Feld. Die gleiche Probeladung erfährt dann eine größere Kraft.",
+    "Flächen gleichen Potenzials heißen Äquipotenzialflächen. Im elektrostatischen Feld stehen sie senkrecht auf den Feldlinien.",
+    "Eine positive Ladung wird ohne weitere Kräfte zu niedrigerem Potenzial beschleunigt; eine negative zu höherem. Das Vorzeichen gehört zur Erklärung.",
+    "Ein Kondensator besitzt zwei leitende Flächen mit isolierendem Zwischenraum. Beim Laden werden Ladungen getrennt, nicht neu erzeugt.",
+    "Eine Fläche hat Elektronenüberschuss, die andere Elektronenmangel. Die Gesamtladung beider Flächen kann null bleiben, während das elektrische Feld Energie speichert.",
+    "Kapazität C ist die getrennte Ladungsmenge Q geteilt durch Spannung U und wird in Farad angegeben. Beim idealen Plattenkondensator ist C gleich Epsilon mal Fläche A geteilt durch Abstand d.",
+    "Größere Fläche oder kleinerer Abstand erhöht die Kapazität. Epsilon beschreibt den Einfluss des isolierenden Dielektrikums und seiner Polarisation.",
+    "Die gespeicherte Energie beträgt ein Halb mal C mal U zum Quadrat. Ein Finger kann die Kapazität eines Touchsensors verändern, ohne leitenden Kontakt durch das Glas.",
+    "Beim Laden über einen Widerstand steigt die Kondensatorspannung. Anfangs ist sie klein und der Ladestrom vergleichsweise groß.",
+    "Mit zunehmender Kondensatorspannung bleibt weniger Spannung am Widerstand und der Strom nimmt ab. Die Spannung nähert sich immer langsamer der Quellenspannung.",
+    "Beim Entladen sinken Spannung und Ladungstrennung; gespeicherte Energie wird im Widerstand in thermische Energie umgewandelt.",
+    "Ein größerer Widerstand verlangsamt die Änderung. Größere Kapazität verlangt mehr Ladung für dieselbe Spannungsänderung und verlängert ebenfalls den Vorgang.",
+    "Ein voll geladener idealer Kondensator kann Spannung halten, obwohl im idealen Gleichstromkreis kein Ladestrom mehr fließt.",
+    "Vergleiche Feldkarte und Potenzialkarte: Welche Frage beantwortet jede? Warum lädt ein Kondensator zuerst schneller und später langsamer?",
+    "Entwirf eine Zustandsanzeige für einen erfundenen Speicher. Warum könnte ein bloßes Ein-Aus-Zeichen irreführen? Öffne dafür keine reale Elektronik."
+  ]
+}

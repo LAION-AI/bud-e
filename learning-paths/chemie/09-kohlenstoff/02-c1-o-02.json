@@ -1,0 +1,326 @@
+{
+  "key": "c1-o02-was-verraet-ein-molekuelname-ueber-seinen-aufbau",
+  "title": {
+    "de": "Was verrät ein Molekülname über seinen Aufbau?",
+    "en": "What can a molecule's name reveal?"
+  },
+  "summary": {
+    "de": "Molekülnamen sind mehr als schwierige Wörter. Sie können verraten, wie Kohlenstoffketten aufgebaut und verknüpft sind.",
+    "en": "Molecule names are more than difficult words. They can reveal how carbon chains are built and connected."
+  },
+  "icon": "🧩",
+  "accent": "emerald",
+  "minutes": 20,
+  "screens": [
+    {
+      "key": "entdecken-1",
+      "title": {
+        "de": "Was bedeutet gesättigt?",
+        "en": "What does saturated mean?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Molekülnamen sind mehr als schwierige Wörter. Sie können verraten, wie Kohlenstoffketten aufgebaut und verknüpft sind. Alkane besitzen im einfachen Kohlenwasserstoffmodell nur Einfachbindungen zwischen Kohlenstoffatomen. Alkene enthalten mindestens eine Kohlenstoff-Doppelbindung. Gesättigt und ungesättigt beschreiben diesen Bindungszusammenhang, nicht die Sättigung nach einer Mahlzeit. Die Struktur ist wichtiger als ein ähnlich klingender Name.",
+            "en": "Molecule names are more than difficult words. They can reveal how carbon chains are built and connected. Alkanes have carbon single bonds; alkenes include a carbon double bond. Saturated and unsaturated describe bonding, not feeling full after a meal."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Was unterscheidet ein Alkan von einem Alken? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "What distinguishes an alkane from an alkene? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-2",
+      "title": {
+        "de": "Was ist eine homologe Reihe?",
+        "en": "What is a homologous series?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "In einer homologen Reihe folgen Verbindungen einem gemeinsamen Grundmuster. Benachbarte Alkane unterscheiden sich vereinfacht durch eine CH₂-Einheit. Nomenklatur ordnet Namen nach dem Aufbau. Grundregeln helfen, Kettenlänge und wichtige Bindungen wiederzuerkennen; sie ersetzen keine Prüfung der gezeichneten Struktur.",
+            "en": "A homologous series shares a structural pattern; neighbouring alkanes differ by CH₂. Nomenclature connects names to chain length and bonding, but structures still need checking."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Welche Baueinheit kommt zwischen benachbarten Alkanen der homologen Reihe hinzu? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "Which unit is added between neighbouring alkanes in the homologous series? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-3",
+      "title": {
+        "de": "Kann dieselbe Summenformel anderes bedeuten?",
+        "en": "Can one molecular formula describe different structures?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Isomerie bedeutet unterschiedliche Anordnung bei gleicher Summenformel. Verzweigte und unverzweigte Ketten können deshalb dieselben Atomzahlen besitzen. Eine Strukturformel liefert mehr Information als die bloße Zählformel. Verwechsle ein anders gedrehtes Bild nicht automatisch mit einem neuen Isomer.",
+            "en": "Isomerism involves different arrangements with one molecular formula. Branched and unbranched chains may share atom counts. Rotating a drawing alone does not create a new isomer."
+          }
+        },
+        {
+          "kind": "table",
+          "caption": {
+            "de": "Zwei Isomere mit derselben Summenformel C₄H₁₀",
+            "en": "Two isomers sharing the formula C₄H₁₀"
+          },
+          "head": [
+            {
+              "de": "Name",
+              "en": "Name"
+            },
+            {
+              "de": "Vereinfachte Struktur",
+              "en": "Simplified structure"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "de": "Butan",
+                "en": "Butane"
+              },
+              {
+                "de": "CH₃–CH₂–CH₂–CH₃",
+                "en": "CH₃–CH₂–CH₂–CH₃"
+              }
+            ],
+            [
+              {
+                "de": "2-Methylpropan",
+                "en": "2-Methylpropane"
+              },
+              {
+                "de": "CH₃–CH(CH₃)–CH₃",
+                "en": "CH₃–CH(CH₃)–CH₃"
+              }
+            ]
+          ],
+          "highlightFirst": true
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Warum sind gedrehte Zeichnungen nicht automatisch verschiedene Isomere? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "Why are rotated drawings not automatically different isomers? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-4",
+      "title": {
+        "de": "Warum ändern sich Stoffeigenschaften?",
+        "en": "Why do material properties change?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Zwischenmolekulare Kräfte hängen unter anderem von Größe und Form ab. Kettenlänge und Verzweigung können das Siedeverhalten beeinflussen. Der Zusammenhang braucht konkrete Beispiele und Bedingungen. Eine Summenformel allein erklärt deshalb nicht jede Verwendung oder jede Gefahr eines Stoffes.",
+            "en": "Intermolecular forces depend on size and shape. Chain length and branching can affect boiling behaviour. Concrete examples and conditions matter; composition alone cannot predict every use or hazard."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Warum kann gleiche Summenformel verschiedene Eigenschaften zulassen? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "Why can the same molecular formula allow different properties? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "zusammenhaenge",
+      "title": {
+        "de": "Was kannst du jetzt erklären?",
+        "en": "What can you explain now?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Zurück zur Einstiegsfrage: „Was verrät ein Molekülname über seinen Aufbau?“ Die Merktabelle verbindet die vier Erklärungen. Wähle zwei davon und zeige, wie sie dir beim Beantworten helfen.",
+            "en": "Return to the opening question: “What can a molecule's name reveal?” The memory table connects four explanations. Choose two and show how they help you answer it."
+          }
+        },
+        {
+          "kind": "table",
+          "caption": {
+            "de": "Vier Zusammenhänge zum Merken",
+            "en": "Four connections to remember"
+          },
+          "head": [
+            {
+              "de": "Deine Frage",
+              "en": "Your question"
+            },
+            {
+              "de": "Die wichtige Idee",
+              "en": "The important idea"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "de": "Was bedeutet gesättigt?",
+                "en": "What does saturated mean?"
+              },
+              {
+                "de": "Alkane besitzen im einfachen Kohlenwasserstoffmodell nur Einfachbindungen zwischen Kohlenstoffatomen.",
+                "en": "Alkanes have carbon single bonds; alkenes include a carbon double bond."
+              }
+            ],
+            [
+              {
+                "de": "Was ist eine homologe Reihe?",
+                "en": "What is a homologous series?"
+              },
+              {
+                "de": "In einer homologen Reihe folgen Verbindungen einem gemeinsamen Grundmuster.",
+                "en": "A homologous series shares a structural pattern; neighbouring alkanes differ by CH₂."
+              }
+            ],
+            [
+              {
+                "de": "Kann dieselbe Summenformel anderes bedeuten?",
+                "en": "Can one molecular formula describe different structures?"
+              },
+              {
+                "de": "Isomerie bedeutet unterschiedliche Anordnung bei gleicher Summenformel.",
+                "en": "Isomerism involves different arrangements with one molecular formula."
+              }
+            ],
+            [
+              {
+                "de": "Warum ändern sich Stoffeigenschaften?",
+                "en": "Why do material properties change?"
+              },
+              {
+                "de": "Zwischenmolekulare Kräfte hängen unter anderem von Größe und Form ab.",
+                "en": "Intermolecular forces depend on size and shape."
+              }
+            ]
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "🧩",
+          "title": {
+            "de": "Dein nächster Schritt",
+            "en": "Your next step"
+          },
+          "text": {
+            "de": "Beantworte die Einstiegsfrage mit zwei passenden Fachbegriffen. Ergänze ein eigenes Beispiel oder eine Frage, die noch offen ist. Danach kommen die drei Abschlussaufgaben.",
+            "en": "Answer the opening question using two relevant terms. Add your own example or an unresolved question. The three final activities follow next."
+          }
+        },
+        {
+          "kind": "sources",
+          "items": [
+            {
+              "label": {
+                "de": "Hamburg: Chemie, Gymnasium",
+                "en": "Hamburg: chemistry curriculum"
+              },
+              "url": "https://dokumente.hamburg.de/resource/blob/798504/525ea40e785e1788a07082bfd216a72d/chemie-data.pdf#page=26"
+            },
+            {
+              "label": {
+                "de": "Hamburg: Chemie, Stadtteilschule",
+                "en": "Hamburg: comprehensive school chemistry"
+              },
+              "url": "https://dokumente.hamburg.de/resource/blob/798370/d2ebe12ab087b60136959e18fc89074a/chemie-data.pdf#page=29"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "kind": "cloze",
+      "title": {
+        "de": "1. Lückentext",
+        "en": "1. Fill in the blanks"
+      },
+      "intro": {
+        "de": "Ergänze die acht Lücken mit passenden Begriffen aus den Erklärungen. Du darfst zurückblättern.",
+        "en": "Complete the eight gaps using terms from the explanations. You may look back."
+      },
+      "text": {
+        "de": "Zur Erinnerung: ___ besitzen im einfachen Kohlenwasserstoffmodell nur Einfachbindungen zwischen Kohlenstoffatomen. ___ enthalten mindestens eine Kohlenstoff-Doppelbindung. In einer ___ folgen Verbindungen einem gemeinsamen Grundmuster. ___ ordnet Namen nach dem Aufbau. Grundregeln helfen, ___ und wichtige Bindungen wiederzuerkennen; sie ersetzen keine Prüfung der gezeichneten Struktur. ___ bedeutet unterschiedliche Anordnung bei gleicher ___. Kettenlänge und Verzweigung können das ___ beeinflussen.",
+        "en": "Remember: ___ have carbon single bonds; ___ include a carbon double bond. A ___ shares a structural pattern; neighbouring alkanes differ by CH₂. ___ connects names to ___ and bonding, but structures still need checking. ___ involves different arrangements with one ___. Chain length and branching can affect ___."
+      }
+    },
+    {
+      "kind": "compare",
+      "title": {
+        "de": "2. Erklären und vergleichen",
+        "en": "2. Explain and compare"
+      },
+      "intro": {
+        "de": "Erkläre den Zusammenhang in drei bis fünf Sätzen. Nutze passende Begriffe und begründe deine Antwort.",
+        "en": "Explain the connection in three to five sentences. Use relevant terms and justify your answer."
+      },
+      "text": {
+        "de": "Vergleiche eine unverzweigte Viererkette von Kohlenstoffatomen mit einer verzweigten Anordnung derselben vier Atome, jeweils mit passenden Wasserstoffbindungen. Warum können beide dieselbe Summenformel, aber andere Struktur haben?",
+        "en": "Compare a straight four-carbon chain with a branched arrangement of the same four carbons, each with suitable hydrogen bonds. Why can they share a formula but differ in structure?"
+      }
+    },
+    {
+      "kind": "reflect",
+      "title": {
+        "de": "3. Deine Idee für den Alltag",
+        "en": "3. Your idea for everyday life"
+      },
+      "intro": {
+        "de": "Entwickle eine eigene Idee und begründe sie. Mehrere Antworten sind möglich; entscheidend ist deine nachvollziehbare Erklärung.",
+        "en": "Develop and justify your own idea. Several answers are possible; what matters is your reasoning."
+      },
+      "text": {
+        "de": "Ein Steckbrief behauptet: „Gleiche Summenformel heißt immer gleicher Stoff.“ Verbessere ihn mit dem Begriff Isomerie und einem Hinweis auf Strukturformeln.",
+        "en": "A profile claims: “The same molecular formula always means the same substance.” Improve it using isomerism and structural formulas."
+      }
+    }
+  ]
+}

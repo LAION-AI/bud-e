@@ -1,0 +1,294 @@
+{
+  "key": "c1-a02-was-verraet-dir-die-adresse-eines-elements-im-periodensystem",
+  "title": {
+    "de": "Was verrät dir die Adresse eines Elements im Periodensystem?",
+    "en": "What does an element's periodic-table address reveal?"
+  },
+  "summary": {
+    "de": "Das Periodensystem sieht wie eine große Adressliste aus. Welche Informationen kannst du aus der Position eines Elements lesen?",
+    "en": "The periodic table looks like a huge address list. What can an element's position tell you?"
+  },
+  "icon": "⚛️",
+  "accent": "violet",
+  "minutes": 20,
+  "screens": [
+    {
+      "key": "entdecken-1",
+      "title": {
+        "de": "Wodurch wird ein Element festgelegt?",
+        "en": "What defines an element?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Das Periodensystem sieht wie eine große Adressliste aus. Welche Informationen kannst du aus der Position eines Elements lesen? Protonen besitzen positive Ladung, Elektronen gleich große negative Ladung. Neutronen sind ungeladen. Die Protonenzahl legt das Element fest. Ein neutrales Atom besitzt ebenso viele Elektronen wie Protonen. Elektrische Ladung und Masse sind verschiedene Eigenschaften; ein Proton ist viel massereicher als ein Elektron.",
+            "en": "The periodic table looks like a huge address list. What can an element's position tell you? Protons are positive, electrons equally negative, neutrons neutral. Proton number defines an element. A neutral atom has equal proton and electron counts. Charge and mass differ."
+          }
+        },
+        {
+          "kind": "diagram",
+          "id": "atom",
+          "caption": {
+            "de": "Ein Heliumatom als Beispiel: zwei Protonen, zwei Neutronen und zwei Elektronen. Kern stark vergrößert, keine festen Kreisbahnen.",
+            "en": "Example helium atom: two protons, two neutrons and two electrons. Nucleus enlarged; no fixed circular orbits."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Wie viele Elektronen braucht ein neutrales Atom mit sechs Protonen? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "How many electrons does a neutral atom with six protons need? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-2",
+      "title": {
+        "de": "Warum sind nicht alle Atome eines Elements gleich schwer?",
+        "en": "Why can atoms of one element have different masses?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Isotope unterscheiden sich in der Neutronenzahl, nicht in der definierenden Protonenzahl. Ein Elementsymbol bezeichnet das Element. Massenangaben im Periodensystem beziehen häufig die natürliche Isotopenmischung ein. Verwechsle deshalb die Ordnungszahl nicht mit jeder sichtbaren Massezahl.",
+            "en": "Isotopes differ in neutron number. Element symbols identify elements, while periodic-table masses often reflect isotope mixtures. Atomic number and mass number are different."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Warum bleiben zwei Isotope trotz verschiedener Masse dasselbe Element? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "Why are two isotopes still the same element despite different masses? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-3",
+      "title": {
+        "de": "Was zeigen Perioden und Hauptgruppen?",
+        "en": "What do periods and main groups show?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Die Zeilen im Periodensystem heißen Perioden, die entsprechenden Spalten Hauptgruppen. Im einfachen Schalenmodell stellt man Elektronen in verschiedenen Energiebereichen um den Kern dar. Bei vielen Hauptgruppenelementen zeigt die Periode die Zahl besetzter Schalen, die Hauptgruppe die Zahl der Außenelektronen. Diese Außenelektronen sind für viele Reaktionen wichtig. Die Schalen sind ein Modell, keine fotografierten Kreisbahnen.",
+            "en": "Rows in the periodic table are periods; the corresponding columns are main groups. The simple shell model places electrons in different energy regions around the nucleus. For many main-group elements, the period indicates occupied shells and the main group indicates outer-electron count. Outer electrons matter in many reactions. Shells are a model, not photographed circular orbits."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Welche Rolle spielen Außenelektronen bei Ähnlichkeiten innerhalb einer Hauptgruppe? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "What role do outer electrons play in similarities within a main group? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-4",
+      "title": {
+        "de": "Wollen Atome glücklich werden?",
+        "en": "Do atoms want to become happy?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Edelgaskonfiguration und Oktettregel beschreiben häufig günstige Zustände im einfachen Modell. Atome verfolgen jedoch kein Ziel. Die Regel besitzt Ausnahmen und ersetzt keine Energiebeschreibung. Formuliere deshalb erklären statt wollen: Unter passenden Bedingungen sind bestimmte Verbindungen stabiler als andere.",
+            "en": "Noble-gas configurations and the octet rule describe common patterns, not atomic intentions. Exceptions exist. Stability depends on conditions and energy, not atoms wanting happiness."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Verbessere: „Atome wollen glücklich werden.“ Ein Satz oder eine kleine Skizze reicht.",
+            "en": "Improve: “Atoms want to be happy.” One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "zusammenhaenge",
+      "title": {
+        "de": "Was kannst du jetzt erklären?",
+        "en": "What can you explain now?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Zurück zur Einstiegsfrage: „Was verrät dir die Adresse eines Elements im Periodensystem?“ Die Merktabelle verbindet die vier Erklärungen. Wähle zwei davon und zeige, wie sie dir beim Beantworten helfen.",
+            "en": "Return to the opening question: “What does an element's periodic-table address reveal?” The memory table connects four explanations. Choose two and show how they help you answer it."
+          }
+        },
+        {
+          "kind": "table",
+          "caption": {
+            "de": "Vier Zusammenhänge zum Merken",
+            "en": "Four connections to remember"
+          },
+          "head": [
+            {
+              "de": "Deine Frage",
+              "en": "Your question"
+            },
+            {
+              "de": "Die wichtige Idee",
+              "en": "The important idea"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "de": "Wodurch wird ein Element festgelegt?",
+                "en": "What defines an element?"
+              },
+              {
+                "de": "Protonen besitzen positive Ladung, Elektronen gleich große negative Ladung.",
+                "en": "Protons are positive, electrons equally negative, neutrons neutral."
+              }
+            ],
+            [
+              {
+                "de": "Warum sind nicht alle Atome eines Elements gleich schwer?",
+                "en": "Why can atoms of one element have different masses?"
+              },
+              {
+                "de": "Isotope unterscheiden sich in der Neutronenzahl, nicht in der definierenden Protonenzahl.",
+                "en": "Isotopes differ in neutron number."
+              }
+            ],
+            [
+              {
+                "de": "Was zeigen Perioden und Hauptgruppen?",
+                "en": "What do periods and main groups show?"
+              },
+              {
+                "de": "Perioden sind Zeilen; Hauptgruppen sind entsprechende Spalten. Das Schalenmodell verbindet sie mit Elektronenverteilungen.",
+                "en": "Periods are rows and main groups are corresponding columns. The shell model relates them to electron arrangements."
+              }
+            ],
+            [
+              {
+                "de": "Wollen Atome glücklich werden?",
+                "en": "Do atoms want to become happy?"
+              },
+              {
+                "de": "Edelgaskonfiguration und Oktettregel beschreiben häufig günstige Zustände im einfachen Modell.",
+                "en": "Noble-gas configurations and the octet rule describe common patterns, not atomic intentions."
+              }
+            ]
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "🧩",
+          "title": {
+            "de": "Dein nächster Schritt",
+            "en": "Your next step"
+          },
+          "text": {
+            "de": "Beantworte die Einstiegsfrage mit zwei passenden Fachbegriffen. Ergänze ein eigenes Beispiel oder eine Frage, die noch offen ist. Danach kommen die drei Abschlussaufgaben.",
+            "en": "Answer the opening question using two relevant terms. Add your own example or an unresolved question. The three final activities follow next."
+          }
+        },
+        {
+          "kind": "sources",
+          "items": [
+            {
+              "label": {
+                "de": "Hamburg: Chemie, Gymnasium",
+                "en": "Hamburg: chemistry curriculum"
+              },
+              "url": "https://dokumente.hamburg.de/resource/blob/798504/525ea40e785e1788a07082bfd216a72d/chemie-data.pdf#page=26"
+            },
+            {
+              "label": {
+                "de": "Hamburg: Chemie, Stadtteilschule",
+                "en": "Hamburg: comprehensive school chemistry"
+              },
+              "url": "https://dokumente.hamburg.de/resource/blob/798370/d2ebe12ab087b60136959e18fc89074a/chemie-data.pdf#page=29"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "kind": "cloze",
+      "title": {
+        "de": "1. Lückentext",
+        "en": "1. Fill in the blanks"
+      },
+      "intro": {
+        "de": "Ergänze die acht Lücken mit passenden Begriffen aus den Erklärungen. Du darfst zurückblättern.",
+        "en": "Complete the eight gaps using terms from the explanations. You may look back."
+      },
+      "text": {
+        "de": "Zur Erinnerung: ___ besitzen positive Ladung, ___ gleich große negative Ladung. ___ unterscheiden sich in der Neutronenzahl, nicht in der definierenden Protonenzahl. Verwechsle deshalb die ___ nicht mit jeder sichtbaren Massezahl. Im ___ werden Elektronen auf Energiezustände beziehungsweise vereinfachte Schalen verteilt. ___ sind besonders wichtig für viele Reaktionen. ___ und ___ beschreiben häufig günstige Zustände im einfachen Modell.",
+        "en": "Remember: ___ are positive, ___ equally negative, neutrons neutral. ___ differ in neutron number. ___ and mass number are different. A ___ organises electrons. ___ affect many reactions; shells are not photographs of fixed orbits. ___ and the ___ describe common patterns, not atomic intentions."
+      }
+    },
+    {
+      "kind": "compare",
+      "title": {
+        "de": "2. Erklären und vergleichen",
+        "en": "2. Explain and compare"
+      },
+      "intro": {
+        "de": "Erkläre den Zusammenhang in drei bis fünf Sätzen. Nutze passende Begriffe und begründe deine Antwort.",
+        "en": "Explain the connection in three to five sentences. Use relevant terms and justify your answer."
+      },
+      "text": {
+        "de": "Natrium und Kalium stehen in derselben Hauptgruppe. Erkläre, welche Gemeinsamkeit ihrer Außenelektronen im einfachen Modell zu ähnlichem Reaktionsverhalten beiträgt.",
+        "en": "Sodium and potassium occupy the same main group. Explain which outer-electron similarity in the simple model contributes to related reaction behaviour."
+      }
+    },
+    {
+      "kind": "reflect",
+      "title": {
+        "de": "3. Deine Idee für den Alltag",
+        "en": "3. Your idea for everyday life"
+      },
+      "intro": {
+        "de": "Entwickle eine eigene Idee und begründe sie. Mehrere Antworten sind möglich; entscheidend ist deine nachvollziehbare Erklärung.",
+        "en": "Develop and justify your own idea. Several answers are possible; what matters is your reasoning."
+      },
+      "text": {
+        "de": "Ein Merksatz lautet: „Alle Atome eines Elements haben immer dieselbe Masse.“ Verbessere ihn mit dem Begriff Isotop und der Bedeutung der Protonenzahl.",
+        "en": "A mnemonic says: “All atoms of an element always have the same mass.” Improve it using isotopes and the significance of proton number."
+      }
+    }
+  ]
+}

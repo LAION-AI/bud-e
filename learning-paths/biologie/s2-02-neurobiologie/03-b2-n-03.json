@@ -1,0 +1,324 @@
+{
+  "key": "b2-n03-wie-kommt-ein-nervensignal-ueber-einen-spalt",
+  "title": {
+    "de": "Wie kommt ein Nervensignal über einen Spalt?",
+    "en": "How can a signal cross a gap between cells?"
+  },
+  "summary": {
+    "de": "Eine Nervenzelle endet vor der nächsten – trotzdem kommt die Nachricht an. Wie überbrücken Botenstoffe den winzigen Spalt?",
+    "en": "One nerve cell ends before the next, yet the message gets across. How do chemical messengers bridge the tiny gap?"
+  },
+  "icon": "🧠",
+  "accent": "violet",
+  "minutes": 25,
+  "screens": [
+    {
+      "key": "entdecken-1",
+      "title": {
+        "de": "Warum braucht eine Synapse mehrere Schritte?",
+        "en": "Why does a synapse need several steps?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Eine Nervenzelle endet vor der nächsten – trotzdem kommt die Nachricht an. Wie überbrücken Botenstoffe den winzigen Spalt? Eine chemische Synapse verbindet Zellen ohne durchgehendes Kabel. Ein ankommendes Aktionspotenzial verändert Bedingungen am Endknöpfchen. Calciumionen können einströmen und die Ausschüttung von Transmitter auslösen. Diese Abfolge verbindet ein elektrisches Signal mit einer chemischen Übertragung.",
+            "en": "One nerve cell ends before the next, yet the message gets across. How do chemical messengers bridge the tiny gap? A chemical synapse is not a continuous cable. An arriving action potential can cause calcium entry and transmitter release, linking electrical signalling to chemical transmission."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Welche Rolle spielt einströmendes Calcium am Endknöpfchen? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "What role does incoming calcium play at the nerve terminal? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-2",
+      "title": {
+        "de": "Wie kommt die Nachricht zur nächsten Zelle?",
+        "en": "How does the signal reach the next cell?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Vesikel geben Transmitter in den synaptischen Spalt ab. Die Moleküle binden an geeignete Rezeptoren der Zielzelle. Dadurch kann sich die Durchlässigkeit und damit das postsynaptische Potenzial verändern. Die Wirkung hängt vom System ab, nicht nur vom Namen des Transmitters.",
+            "en": "Vesicles release transmitter into the gap. Binding to target receptors can change permeability and postsynaptic potential. The effect depends on the system, not merely the transmitter’s name."
+          }
+        },
+        {
+          "kind": "steps",
+          "items": [
+            {
+              "title": {
+                "de": "Ankunft und Calcium",
+                "en": "Arrival and calcium"
+              },
+              "text": {
+                "de": "Ein Aktionspotenzial kann Calciumkanäle beeinflussen.",
+                "en": "An action potential can affect calcium channels."
+              }
+            },
+            {
+              "title": {
+                "de": "Ausschüttung",
+                "en": "Release"
+              },
+              "text": {
+                "de": "Vesikel geben Transmitter in den Spalt ab.",
+                "en": "Vesicles release transmitter into the gap."
+              }
+            },
+            {
+              "title": {
+                "de": "Bindung",
+                "en": "Binding"
+              },
+              "text": {
+                "de": "Passende Rezeptoren der Zielzelle binden Transmitter.",
+                "en": "Suitable target receptors bind transmitter."
+              }
+            },
+            {
+              "title": {
+                "de": "Wirkung und Beendigung",
+                "en": "Effect and termination"
+              },
+              "text": {
+                "de": "Potenzialänderung sowie Abbau oder Rückaufnahme begrenzen die Signalwirkung.",
+                "en": "Potential changes, breakdown or reuptake shape and limit the response."
+              }
+            }
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Transmitter sind Botenstoffe, Vesikel kleine Membranbläschen. Wie erreicht der Botenstoff die Zielzelle? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "Transmitters are messengers and vesicles are small membrane sacs. How does a messenger reach the target cell? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-3",
+      "title": {
+        "de": "Warum hört die Wirkung wieder auf?",
+        "en": "Why does the effect end?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Abbau, Rückaufnahme und andere Transportwege begrenzen die Anwesenheit des Transmitters. Ohne Beendigung wäre keine saubere neue Signalfolge möglich. An der neuromuskulären Synapse wirkt die Übertragung auf eine Muskelzelle. Signalübertragung und anschließende Muskelbewegung sind dabei verschiedene Vorgänge.",
+            "en": "Breakdown and reuptake limit transmitter presence. Termination allows new signals. At a neuromuscular synapse the target is a muscle cell; transmission and contraction remain distinct processes."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Warum muss ein Transmittersignal auch wieder beendet werden? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "Why must a transmitter signal also be brought to an end? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-4",
+      "title": {
+        "de": "Was kann eine blockierte Stelle bewirken?",
+        "en": "What can a blocked step cause?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Stoffeinwirkung kann Ausschüttung, Rezeptorbindung oder Abbau verändern. Aus einer beobachteten Wirkung folgt nicht automatisch derselbe Angriffspunkt. Vergleiche zwei mögliche Erklärungen und passende Kontrollen. Das ist eine Modellaufgabe, keine Anleitung zum Einsatz von Medikamenten oder Giften.",
+            "en": "Substances can alter release, receptor binding or breakdown. Similar effects may have different targets. Compare hypotheses and controls; this is not an instruction to use drugs or poisons."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Ein Signal bleibt aus. Warum beweist das allein noch nicht, dass der Rezeptor blockiert ist? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "A signal fails. Why does that alone not prove the receptor is blocked? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "zusammenhaenge",
+      "title": {
+        "de": "Was kannst du jetzt erklären?",
+        "en": "What can you explain now?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Zurück zur Einstiegsfrage: „Wie kommt ein Nervensignal über einen Spalt?“ Die Merktabelle verbindet die vier Erklärungen. Wähle zwei davon und zeige, wie sie dir beim Beantworten helfen.",
+            "en": "Return to the opening question: “How can a signal cross a gap between cells?” The memory table connects four explanations. Choose two and show how they help you answer it."
+          }
+        },
+        {
+          "kind": "table",
+          "caption": {
+            "de": "Vier Zusammenhänge zum Merken",
+            "en": "Four connections to remember"
+          },
+          "head": [
+            {
+              "de": "Deine Frage",
+              "en": "Your question"
+            },
+            {
+              "de": "Die wichtige Idee",
+              "en": "The important idea"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "de": "Warum braucht eine Synapse mehrere Schritte?",
+                "en": "Why does a synapse need several steps?"
+              },
+              {
+                "de": "Eine chemische Synapse verbindet Zellen ohne durchgehendes Kabel.",
+                "en": "A chemical synapse is not a continuous cable."
+              }
+            ],
+            [
+              {
+                "de": "Wie kommt die Nachricht zur nächsten Zelle?",
+                "en": "How does the signal reach the next cell?"
+              },
+              {
+                "de": "Vesikel geben Transmitter in den synaptischen Spalt ab.",
+                "en": "Vesicles release transmitter into the gap."
+              }
+            ],
+            [
+              {
+                "de": "Warum hört die Wirkung wieder auf?",
+                "en": "Why does the effect end?"
+              },
+              {
+                "de": "Abbau, Rückaufnahme und andere Transportwege begrenzen die Anwesenheit des Transmitters.",
+                "en": "Breakdown and reuptake limit transmitter presence."
+              }
+            ],
+            [
+              {
+                "de": "Was kann eine blockierte Stelle bewirken?",
+                "en": "What can a blocked step cause?"
+              },
+              {
+                "de": "Stoffeinwirkung kann Ausschüttung, Rezeptorbindung oder Abbau verändern.",
+                "en": "Substances can alter release, receptor binding or breakdown."
+              }
+            ]
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "🧩",
+          "title": {
+            "de": "Dein nächster Schritt",
+            "en": "Your next step"
+          },
+          "text": {
+            "de": "Beantworte die Einstiegsfrage mit zwei passenden Fachbegriffen. Ergänze ein eigenes Beispiel oder eine Frage, die noch offen ist. Danach kommen die drei Abschlussaufgaben.",
+            "en": "Answer the opening question using two relevant terms. Add your own example or an unresolved question. The three final activities follow next."
+          }
+        },
+        {
+          "kind": "sources",
+          "items": [
+            {
+              "label": {
+                "de": "Hamburg: Biologie, Studienstufe",
+                "en": "Hamburg: biology, upper secondary"
+              },
+              "url": "https://dokumente.hamburg.de/resource/blob/123038/52efc40f9172394cea670444018b89a3/biologie-gyo-2022-data.pdf#page=20"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "kind": "cloze",
+      "title": {
+        "de": "1. Lückentext",
+        "en": "1. Fill in the blanks"
+      },
+      "intro": {
+        "de": "Ergänze die acht Lücken mit passenden Begriffen aus den Erklärungen. Du darfst zurückblättern.",
+        "en": "Complete the eight gaps using terms from the explanations. You may look back."
+      },
+      "text": {
+        "de": "Zur Erinnerung: Eine chemische ___ verbindet Zellen ohne durchgehendes Kabel. ___ können einströmen und die Ausschüttung von Transmitter auslösen. ___ geben Transmitter in den synaptischen Spalt ab. Die Moleküle binden an geeignete ___ der Zielzelle. Abbau, ___ und andere Transportwege begrenzen die Anwesenheit des Transmitters. An der neuromuskulären Synapse wirkt die Übertragung auf eine ___. Stoffeinwirkung kann Ausschüttung, ___ oder Abbau verändern. Vergleiche zwei mögliche Erklärungen und passende ___.",
+        "en": "Remember: A chemical ___ is not a continuous cable. An arriving action potential can cause ___ entry and transmitter release, linking electrical signalling to chemical transmission. ___ release transmitter into the gap. Binding to target ___ can change permeability and postsynaptic potential. Breakdown and ___ limit transmitter presence. At a neuromuscular synapse the target is a ___; transmission and contraction remain distinct processes. Substances can alter release, ___ or breakdown. Compare hypotheses and ___; this is not an instruction to use drugs or poisons."
+      }
+    },
+    {
+      "kind": "compare",
+      "title": {
+        "de": "2. Erklären und vergleichen",
+        "en": "2. Explain and compare"
+      },
+      "intro": {
+        "de": "Erkläre den Zusammenhang in drei bis fünf Sätzen. Nutze passende Begriffe und begründe deine Antwort.",
+        "en": "Explain the connection in three to five sentences. Use relevant terms and justify your answer."
+      },
+      "text": {
+        "de": "Begründe die Folge einer blockierten Rezeptorbindung.",
+        "en": "Explain the expected consequence of blocked transmitter-receptor binding."
+      }
+    },
+    {
+      "kind": "reflect",
+      "title": {
+        "de": "3. Deine Idee für den Alltag",
+        "en": "3. Your idea for everyday life"
+      },
+      "intro": {
+        "de": "Entwickle eine eigene Idee und begründe sie. Mehrere Antworten sind möglich; entscheidend ist deine nachvollziehbare Erklärung.",
+        "en": "Develop and justify your own idea. Several answers are possible; what matters is your reasoning."
+      },
+      "text": {
+        "de": "In einem Gedankenmodell wirkt ein Botenstoff länger als üblich. Entwirf zwei mögliche Erklärungen und eine ungefährliche Untersuchungsidee mit simulierten Daten, die zwischen ihnen unterscheiden könnte.",
+        "en": "In a thought model, a transmitter acts longer than usual. Propose two explanations and a safe investigation using simulated data that could distinguish them."
+      }
+    }
+  ]
+}

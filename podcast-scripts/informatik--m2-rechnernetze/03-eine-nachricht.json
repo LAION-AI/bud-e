@@ -1,0 +1,33 @@
+{
+  "pathFile": "01-eine-nachricht.json",
+  "title": "Eine Nachricht, die niemand ganz gesehen hat",
+  "thinkingAfter": [7, 15],
+  "coverage": {
+    "screens": ["Protokolle als gemeinsame Regeln; historische Telefonleitung und Internet/Web unterscheiden", "Pakete, Absender/Empfänger, Reihenfolge und Wiederholung bei zuverlässiger Übertragung", "Verteilte Weiterleitung, mögliche Ausweichwege und Grenzen der Ausfallsicherheit", "Foto, Videokonferenz, Datenvolumen und Grenzen des Paketmodells"],
+    "cloze": ["Protokolle", "Datenpakete", "Empfänger", "nummeriert", "sortiert", "angefordert", "Leitung", "Weg", "Dienst"],
+    "compare": "Reservierte Leitung und gemeinsam genutzte Paketwege nach Auslastung, Ausfall und Verwaltungsaufwand vergleichen",
+    "reflect": "Freiwillige gemeinsame Regeln im eigenen Leben und Folgen gebrochener Absprachen untersuchen"
+  },
+  "turns": [
+    "Du schickst ein Foto und auf einem anderen Handy erscheint das ganze Bild. Unterwegs reist es meistens nicht als ein unteilbares Stück. Kleine Datenpakete übernehmen die Reise. Wie daraus wieder ein vollständiges Bild wird, kannst du sogar mit Papierzetteln nachspielen.",
+    "Zuerst brauchen die beteiligten Programme gemeinsame Regeln. Solche Regeln heißen Protokolle. Sie legen fest, wie Anfragen und Antworten aufgebaut sind und was bestimmte Angaben bedeuten. Ohne diese Vereinbarung wären passende Kabel allein noch keine verständliche Unterhaltung.",
+    "Im Alltag helfen ähnliche Absprachen: beim Bestellen, beim Telefonieren oder wenn alle nacheinander zu Wort kommen sollen. Die genaue technische Regel ist natürlich anders. Der Vergleich zeigt nur, warum beide Seiten wissen müssen, wie der Ablauf gemeint ist.",
+    "Ein Blick zurück hilft: Telegraf und Telefon machten Nachrichten viel schneller als reisende Boten. Bei der klassischen leitungsvermittelten Telefonie wurde für ein Gespräch Kapazität reserviert, auch während einer Sprechpause. Heutige Telefonate können dagegen selbst über Paketnetze laufen.",
+    "Das frühe ARPANET war ein wichtiger Vorläufer des Internets. Das World Wide Web kam später als einer der Dienste hinzu. Internet bezeichnet das verbundene Netz vieler Netze. Webseiten und E-Mail sind unterschiedliche Angebote, die dieses Netz benutzen können.",
+    "In einem Paketnetz teilen sich viele Übertragungen dieselben Verbindungen. Ein großes Datenstück wird aufgeteilt. Die Pakete enthalten Informationen für ihre Zustellung, etwa Absender- und Zieladresse. Das ist zunächst ein Transportmodell, noch kein Schutz gegen neugierige Mitleser.",
+    "Stell dir einen Satz auf mehreren nummerierten Zetteln vor. Sie wandern über verschiedene Personen zum Ziel. Einige kommen früher an als andere. Welche Zusatzinformation braucht die empfangende Person, um daraus wieder den ursprünglichen Satz zu machen?",
+    "Bei einer zuverlässigen Übertragung helfen Reihenfolgeangaben, Bestätigungen und das erneute Anfordern fehlender Daten. Ein bekanntes Transportprotokoll dafür ist TCP. Nicht jedes einzelne IP-Paket erledigt all diese Aufgaben selbst; mehrere technische Schichten arbeiten dafür zusammen.",
+    "Das ist eine wichtige Grenze unseres einfachen Bildes. Es gibt auch Übertragungen, bei denen eine verspätete Wiederholung wenig nützt, etwa bei einem laufenden Gespräch. Die beteiligten Verfahren können deshalb unterschiedlich mit Verlusten und Wartezeiten umgehen.",
+    "Für einen Klassenversuch schreibt ihr einen kurzen Satz auf mehrere Zettel und nummeriert sie. Mischt die Zettel vor dem Zustellen. Am Ziel sortiert ihr nach den Nummern. Fehlt ein Zettel, erkennt ihr daran, dass noch ein Teil gebraucht wird.",
+    "Warum nicht einfach eine Verbindung nur für dieses eine Foto freihalten? Weil in gemeinsamen Leitungen auch andere Übertragungen Platz finden können. In Pausen muss nicht die ganze Kapazität für einen gerade schweigenden Teilnehmer reserviert bleiben. Gleichzeitig braucht das Teilen gute Regeln.",
+    "Unterwegs reichen Router die Pakete weiter. Dafür brauchen sie passende Informationen zum nächsten Wegabschnitt, nicht zwingend einen vollständigen Reiseplan durch jedes einzelne Netz. Mehrere mögliche Verbindungen können helfen, bei einem Ausfall einen anderen Weg zu benutzen.",
+    "Aber Pakete suchen nicht von selbst magisch einen Weg. Die Netze und ihre Weiterleitungsregeln müssen dafür eingerichtet sein. Fehlt jede passende Ersatzverbindung oder dauert die Umstellung zu lange, kann eine Übertragung trotzdem scheitern. Verteilte Bauweise ist keine Garantie gegen jeden Ausfall.",
+    "Auch der Titel braucht diese Einschränkung: Pakete bedeuten nicht, dass niemand deine vollständige Nachricht sehen könnte. Ein empfangender Dienst setzt sie zusammen. Ohne geeignete Verschlüsselung können Inhalte außerdem unterwegs lesbar sein. Aufteilung und Vertraulichkeit sind verschiedene Dinge.",
+    "Vergleiche nun zwei Städte: In einer wird Kapazität fest für jedes Gespräch reserviert, in der anderen werden gemeinsame Wege geteilt. Was passiert bei plötzlich sehr vielen Gesprächen? Und was müsstest du über Ersatzwege wissen, bevor du einen Ausfall beurteilst?",
+    "Für die Vergleichsaufgabe nennst du nicht nur den Vorteil des Teilens. Dazu kommt Verwaltungsarbeit: Daten zuordnen, Reihenfolgen beachten, gegebenenfalls Fehlendes nachfordern. Bei hoher Auslastung können Pakete warten. Eine gute Begründung betrachtet Nutzen und Aufwand zusammen.",
+    "Ein Foto kann bei schlechtem Empfang länger brauchen oder eine Übertragung kann abbrechen. Daraus kannst du nicht ablesen, welches konkrete Paket gefehlt hat. Die Anwendung kann Daten erneut übertragen. Ein vollständiges Ergebnis braucht die dafür vorgesehenen Prüfungen und Verfahren.",
+    "Bei Videokonferenzen kommen zusätzlich laufend neue Bild- und Tondaten an. Viele Dienste verteilen diese über zentrale Server, nicht einfach immer von jedem direkt an alle. Ruckeln kann verschiedene Ursachen haben, etwa zu wenig Kapazität, Verluste oder ein überlastetes Gerät.",
+    "Dein Datenzähler zeigt dir die insgesamt übertragenen Datenmengen. Große Videos können viel mehr Platz brauchen als kurze Texte. Vergleiche Qualität, Dauer und Dateigröße, wenn du mit begrenztem Datenvolumen planst. Nutze dafür erlaubte Einstellungen, nicht fremde private Testnachrichten.",
+    "Das Internet verbindet viele Netze mit unterschiedlichen Betreibern. Gemeinsame Protokolle ermöglichen die Zusammenarbeit; trotzdem betreiben Menschen und Organisationen die einzelnen Teile. Wo kennst du aus deinem Alltag ebenfalls Regeln, auf die sich viele verlassen? Erkläre, was bei einem Regelbruch verloren ginge."
+  ]
+}

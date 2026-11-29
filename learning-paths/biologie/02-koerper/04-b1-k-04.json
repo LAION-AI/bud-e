@@ -1,0 +1,337 @@
+{
+  "key": "b1-k04-warum-ist-gesund-mehr-als-eine-zahl-auf-der-packung",
+  "title": {
+    "de": "Warum ist „gesund“ mehr als eine Zahl auf der Packung?",
+    "en": "Why is healthy eating more than a number on a packet?"
+  },
+  "summary": {
+    "de": "Ein auffälliges Verpackungsversprechen erzählt nicht die ganze Geschichte: Prüfe ein Essen aus mehreren Blickwinkeln.",
+    "en": "A bold packaging claim is not the whole story: examine food from several perspectives."
+  },
+  "icon": "🫀",
+  "accent": "rose",
+  "minutes": 20,
+  "screens": [
+    {
+      "key": "entdecken-1",
+      "title": {
+        "de": "Reicht eine Kalorienzahl als Urteil?",
+        "en": "Is one calorie number enough?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Ein auffälliges Verpackungsversprechen erzählt nicht die ganze Geschichte: Prüfe ein Essen aus mehreren Blickwinkeln. Ein Nährwert beschreibt nur einen Teil eines Lebensmittels. Energiegehalt sagt nicht, welche Vitamine, Mineralstoffe oder Ballaststoffe enthalten sind. Bedürfnisse unterscheiden sich nach Alltag und körperlichen Bedingungen. Aus einem einzelnen Wert lässt sich daher kein vollständiges Urteil über ein Essen oder einen Menschen ableiten.",
+            "en": "A bold packaging claim is not the whole story: examine food from several perspectives. A nutrient value describes one aspect of food. Energy content does not identify vitamins, minerals or fibre. Needs differ. One number cannot fully judge a meal or a person."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Welche wichtige Information fehlt dir, wenn du nur den Energiegehalt kennst? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "What important information is missing if you know only the energy content? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-2",
+      "title": {
+        "de": "Was ist Information und was Werbung?",
+        "en": "What is information and what is advertising?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Eine Zutatenliste nennt verwendete Zutaten in einer geregelten Reihenfolge. Werbung möchte dagegen Aufmerksamkeit und Kaufinteresse erzeugen. Beide können richtige Angaben enthalten, erfüllen aber verschiedene Zwecke. Prüfe, worauf sich eine Behauptung bezieht und welche Belege fehlen. Ein schönes Verpackungsbild ist kein Untersuchungsbericht.",
+            "en": "An ingredients list identifies ingredients in a regulated order. Advertising aims to attract buyers. Both may contain facts but serve different purposes. Check the claim and its evidence."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Vergleiche Zutatenliste und Werbespruch: Welche Frage beantwortet jeweils die eine oder der andere? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "Compare an ingredients list with a slogan: what question does each address? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-3",
+      "title": {
+        "de": "Warum können Menschen unterschiedlich entscheiden?",
+        "en": "Why might people choose differently?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Kosten, Kultur, Verfügbarkeit und Nachhaltigkeit beeinflussen Essensentscheidungen. Nachhaltigkeit betrachtet längerfristige ökologische und soziale Folgen. Ein Angebot kann günstig und gut verfügbar sein, aber viel Verpackung verursachen. Mehrere Kriterien helfen bei einer fairen Abwägung, statt Menschen wegen einer Mahlzeit abzuwerten.",
+            "en": "Cost, culture, availability and sustainability influence choices. Sustainability considers longer-term environmental and social consequences. Multiple criteria enable fair evaluation rather than judging people from one meal."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Nenne zwei Kriterien, die bei einer Essenswahl miteinander in Konflikt geraten könnten. Ein Satz oder eine kleine Skizze reicht.",
+            "en": "Name two food-choice criteria that could conflict with each other. One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-4",
+      "title": {
+        "de": "Wie wird daraus eine begründete Idee?",
+        "en": "How can you develop a reasoned proposal?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Vergleiche zwei erfundene Angebote anhand derselben Kriterien. Nenne einen Vorteil, einen Nachteil und fehlende Informationen. Eine Entscheidung wird nachvollziehbar, wenn du ihre Gründe offenlegst. Du brauchst dafür weder dein Gewicht anzugeben noch ein persönliches Ernährungstagebuch hochzuladen. Arbeite mit den fiktiven Beispielen.",
+            "en": "Compare fictional meals using the same criteria. State a benefit, a drawback and missing information. A decision becomes understandable when reasons are explicit. Use fictional examples, not personal weight or diet records."
+          }
+        },
+        {
+          "kind": "table",
+          "caption": {
+            "de": "Zwei erfundene Angebote für ein Schulfest",
+            "en": "Two fictional school-fair offers"
+          },
+          "head": [
+            {
+              "de": "Angebot",
+              "en": "Offer"
+            },
+            {
+              "de": "Preis und Verpackung",
+              "en": "Price and packaging"
+            },
+            {
+              "de": "Das weißt du noch nicht",
+              "en": "Still unknown"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "de": "Vollkornbrot mit Aufstrich, Gurke und Wasser",
+                "en": "Wholegrain bread with spread, cucumber and water"
+              },
+              {
+                "de": "2,50 €; Mehrweggeschirr",
+                "en": "€2.50; reusable dishes"
+              },
+              {
+                "de": "Zutaten des Aufstrichs und Allergene",
+                "en": "Spread ingredients and allergens"
+              }
+            ],
+            [
+              {
+                "de": "Reis mit Gemüse und Linsen, dazu Wasser",
+                "en": "Rice with vegetables and lentils, with water"
+              },
+              {
+                "de": "2,00 €; Einwegschale",
+                "en": "€2.00; disposable bowl"
+              },
+              {
+                "de": "Herkunft der Zutaten und Portionsgröße",
+                "en": "Ingredient origins and portion size"
+              }
+            ]
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Vergleiche die beiden Beispielangebote. Welches wäre für eine Schulveranstaltung sinnvoller – und warum? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "Compare the two sample meals. Which might suit a school event better, and why? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "zusammenhaenge",
+      "title": {
+        "de": "Was kannst du jetzt erklären?",
+        "en": "What can you explain now?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Zurück zur Einstiegsfrage: „Warum ist „gesund“ mehr als eine Zahl auf der Packung?“ Die Merktabelle verbindet die vier Erklärungen. Wähle zwei davon und zeige, wie sie dir beim Beantworten helfen.",
+            "en": "Return to the opening question: “Why is healthy eating more than a number on a packet?” The memory table connects four explanations. Choose two and show how they help you answer it."
+          }
+        },
+        {
+          "kind": "table",
+          "caption": {
+            "de": "Vier Zusammenhänge zum Merken",
+            "en": "Four connections to remember"
+          },
+          "head": [
+            {
+              "de": "Deine Frage",
+              "en": "Your question"
+            },
+            {
+              "de": "Die wichtige Idee",
+              "en": "The important idea"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "de": "Reicht eine Kalorienzahl als Urteil?",
+                "en": "Is one calorie number enough?"
+              },
+              {
+                "de": "Ein Nährwert beschreibt nur einen Teil eines Lebensmittels.",
+                "en": "A nutrient value describes one aspect of food."
+              }
+            ],
+            [
+              {
+                "de": "Was ist Information und was Werbung?",
+                "en": "What is information and what is advertising?"
+              },
+              {
+                "de": "Eine Zutatenliste nennt verwendete Zutaten in einer geregelten Reihenfolge.",
+                "en": "An ingredients list identifies ingredients in a regulated order."
+              }
+            ],
+            [
+              {
+                "de": "Warum können Menschen unterschiedlich entscheiden?",
+                "en": "Why might people choose differently?"
+              },
+              {
+                "de": "Kosten, Kultur, Verfügbarkeit und Nachhaltigkeit beeinflussen Essensentscheidungen.",
+                "en": "Cost, culture, availability and sustainability influence choices."
+              }
+            ],
+            [
+              {
+                "de": "Wie wird daraus eine begründete Idee?",
+                "en": "How can you develop a reasoned proposal?"
+              },
+              {
+                "de": "Eine begründete Auswahl verbindet mehrere Kriterien und benennt fehlende Angaben.",
+                "en": "A reasoned choice combines several criteria and names missing information."
+              }
+            ]
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "🧩",
+          "title": {
+            "de": "Dein nächster Schritt",
+            "en": "Your next step"
+          },
+          "text": {
+            "de": "Beantworte die Einstiegsfrage mit zwei passenden Fachbegriffen. Ergänze ein eigenes Beispiel oder eine Frage, die noch offen ist. Danach kommen die drei Abschlussaufgaben.",
+            "en": "Answer the opening question using two relevant terms. Add your own example or an unresolved question. The three final activities follow next."
+          }
+        },
+        {
+          "kind": "sources",
+          "items": [
+            {
+              "label": {
+                "de": "Hamburg: Biologie, Gymnasium",
+                "en": "Hamburg: biology curriculum"
+              },
+              "url": "https://dokumente.hamburg.de/resource/blob/798502/841e2c216f485a6f79d3e6705a65294d/biologie-data.pdf#page=23"
+            },
+            {
+              "label": {
+                "de": "Hamburg: Biologie, Stadtteilschule",
+                "en": "Hamburg: comprehensive school biology"
+              },
+              "url": "https://dokumente.hamburg.de/resource/blob/798368/4a4ae47a31b14fb40d06d07b4ebfe405/biologie-data.pdf#page=26"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "kind": "cloze",
+      "title": {
+        "de": "1. Lückentext",
+        "en": "1. Fill in the blanks"
+      },
+      "intro": {
+        "de": "Ergänze die acht Lücken mit passenden Begriffen aus den Erklärungen. Du darfst zurückblättern.",
+        "en": "Complete the eight gaps using terms from the explanations. You may look back."
+      },
+      "text": {
+        "de": "Zur Erinnerung: Ein ___ beschreibt nur einen Teil eines Lebensmittels. ___ sagt nicht, welche Vitamine, Mineralstoffe oder Ballaststoffe enthalten sind. Eine ___ nennt verwendete Zutaten in einer geregelten Reihenfolge. ___ möchte dagegen Aufmerksamkeit und Kaufinteresse erzeugen. ___, Kultur, Verfügbarkeit und ___ beeinflussen Essensentscheidungen. Mehrere ___ helfen bei einer fairen Abwägung, statt Menschen wegen einer Mahlzeit abzuwerten. Eine ___ wird nachvollziehbar, wenn du ihre Gründe offenlegst.",
+        "en": "Remember: A ___ describes one aspect of food. ___ does not identify vitamins, minerals or fibre. An ___ identifies ingredients in a regulated order. ___ aims to attract buyers. ___, culture, availability and ___ influence choices. Multiple ___ enable fair evaluation rather than judging people from one meal. A ___ becomes understandable when reasons are explicit."
+      }
+    },
+    {
+      "kind": "compare",
+      "title": {
+        "de": "2. Erklären und vergleichen",
+        "en": "2. Explain and compare"
+      },
+      "intro": {
+        "de": "Erkläre den Zusammenhang in drei bis fünf Sätzen. Nutze passende Begriffe und begründe deine Antwort.",
+        "en": "Explain the connection in three to five sentences. Use relevant terms and justify your answer."
+      },
+      "text": {
+        "de": "Erkläre, warum ein einzelner Nährwert kein vollständiges Urteil erlaubt.",
+        "en": "Explain why one nutritional value cannot provide a complete judgement."
+      }
+    },
+    {
+      "kind": "reflect",
+      "title": {
+        "de": "3. Deine Idee für den Alltag",
+        "en": "3. Your idea for everyday life"
+      },
+      "intro": {
+        "de": "Entwickle eine eigene Idee und begründe sie. Mehrere Antworten sind möglich; entscheidend ist deine nachvollziehbare Erklärung.",
+        "en": "Develop and justify your own idea. Several answers are possible; what matters is your reasoning."
+      },
+      "text": {
+        "de": "Wähle eines der zwei erfundenen Schulangebote von Seite 4. Begründe mit zwei Kriterien, zum Beispiel Preis, Verpackung oder Vielfalt. Nenne auch eine Angabe, die vor einer echten Entscheidung fehlt. Es gibt nicht nur eine richtige Wahl.",
+        "en": "Choose one fictional school offer from page 4. Use two criteria such as price, packaging or variety. Name one missing detail needed for a real decision. There is more than one defensible choice."
+      }
+    }
+  ]
+}

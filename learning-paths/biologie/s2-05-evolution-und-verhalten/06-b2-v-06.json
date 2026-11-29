@@ -1,0 +1,279 @@
+{
+  "key": "b2-v06-was-veraendert-kultur-an-unserer-evolution",
+  "title": {
+    "de": "Was verändert Kultur an unserer Evolution?",
+    "en": "What does culture change about evolution?"
+  },
+  "summary": {
+    "de": "Ein neuer Trick verbreitet sich in einer Gruppe, ohne dass ihre Gene sich ändern. Wie unterscheiden sich Lernen, Kultur und biologische Evolution?",
+    "en": "A new trick spreads through a group without changing its genes. How do learning, culture and biological evolution differ?"
+  },
+  "icon": "🦴",
+  "accent": "amber",
+  "minutes": 25,
+  "screens": [
+    {
+      "key": "entdecken-1",
+      "title": {
+        "de": "Kann sich Verhalten ohne neues Gen verbreiten?",
+        "en": "Can behaviour spread without a new gene?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Ein neuer Trick verbreitet sich in einer Gruppe, ohne dass ihre Gene sich ändern. Wie unterscheiden sich Lernen, Kultur und biologische Evolution? Kulturelle Weitergabe nutzt Lernen und soziale Übertragung. Eine neue Technik kann sich so verbreiten, ohne dass zuerst eine Genvariante häufiger werden muss. Biologische Evolution und kulturelle Veränderung sind verbunden, aber keine identischen Prozesse mit derselben Geschwindigkeit.",
+            "en": "A new trick spreads through a group without changing its genes. How do learning, culture and biological evolution differ? Cultural transmission involves learning and social transfer. A technique can spread without a new variant becoming common. Biological evolution and cultural change are connected but distinct."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Wie kann eine Technik weitergegeben werden, ohne eine neue Genvariante? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "How can a technique spread without a new genetic variant? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-2",
+      "title": {
+        "de": "Was zeigen Werkzeuge und Sprache?",
+        "en": "What do tools and language reveal?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Werkzeuggebrauch und Sprachentwicklung liefern Forschungsfragen zur menschlichen Geschichte. Ein Werkzeugfund ist ein Beleg für bestimmte Tätigkeiten, nicht automatisch für jede angenommene Denkfähigkeit. Weitere Daten und Vergleiche begrenzen Deutungen. Kulturelle Geschichte darf nicht als einfache Rangordnung aller Gesellschaften erzählt werden.",
+            "en": "Tool use and language development offer evidence about human history. One tool does not prove every presumed cognitive ability. Further comparisons constrain interpretations, not rankings of societies."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Was belegt ein Werkzeugfund – und was nicht automatisch? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "What does a tool find establish, and what does it not establish automatically? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-3",
+      "title": {
+        "de": "Was beeinflusst Primatenverhalten?",
+        "en": "What influences primate behaviour?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Exogene Ursachen kommen aus der Umgebung; endogene aus inneren Bedingungen. Sozialverhalten und Fortpflanzungsverhalten hängen von mehreren Einflüssen ab. Ein beobachteter Gruppenunterschied beweist deshalb nicht allein genetische Festlegung. Erfahrung, Ressourcen und soziale Beziehungen können ebenfalls beitragen.",
+            "en": "Exogenous causes involve surroundings; endogenous causes involve internal conditions. Primate social and reproductive behaviour has multiple influences. Group differences alone do not establish genetic determination."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Ordne Nahrungsangebot und inneren Hormonstatus als äußeren oder inneren Einfluss ein. Ein Satz oder eine kleine Skizze reicht.",
+            "en": "Classify food availability and internal hormone state as external or internal influences. One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-4",
+      "title": {
+        "de": "Wie vermeidest du einfache Kurzschlüsse?",
+        "en": "How can oversimplifications be avoided?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Eine Behauptung über angeborene Rollen braucht mehr als ein Tierbeispiel. Vergleiche alternative Hypothesen und unterscheide unmittelbare Ursache, kulturelle Weitergabe und evolutionäre Geschichte. Wissenschaftliche Erklärung ist keine Rechtfertigung von Ungleichbehandlung. Gute Fragen machen mehrere mögliche Einflüsse sichtbar.",
+            "en": "Claims about innate roles need more than an animal example. Compare hypotheses and distinguish immediate causes, cultural transmission and evolutionary history. Explanation does not justify discrimination."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Warum beweist ein Gruppenunterschied allein keine angeborene Rolle? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "Why does a group difference alone not prove an innate role? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "zusammenhaenge",
+      "title": {
+        "de": "Was kannst du jetzt erklären?",
+        "en": "What can you explain now?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Zurück zur Einstiegsfrage: „Was verändert Kultur an unserer Evolution?“ Die Merktabelle verbindet die vier Erklärungen. Wähle zwei davon und zeige, wie sie dir beim Beantworten helfen.",
+            "en": "Return to the opening question: “What does culture change about evolution?” The memory table connects four explanations. Choose two and show how they help you answer it."
+          }
+        },
+        {
+          "kind": "table",
+          "caption": {
+            "de": "Vier Zusammenhänge zum Merken",
+            "en": "Four connections to remember"
+          },
+          "head": [
+            {
+              "de": "Deine Frage",
+              "en": "Your question"
+            },
+            {
+              "de": "Die wichtige Idee",
+              "en": "The important idea"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "de": "Kann sich Verhalten ohne neues Gen verbreiten?",
+                "en": "Can behaviour spread without a new gene?"
+              },
+              {
+                "de": "Kulturelle Weitergabe nutzt Lernen und soziale Übertragung.",
+                "en": "Cultural transmission involves learning and social transfer."
+              }
+            ],
+            [
+              {
+                "de": "Was zeigen Werkzeuge und Sprache?",
+                "en": "What do tools and language reveal?"
+              },
+              {
+                "de": "Werkzeuggebrauch und Sprachentwicklung liefern Forschungsfragen zur menschlichen Geschichte.",
+                "en": "Tool use and language development offer evidence about human history."
+              }
+            ],
+            [
+              {
+                "de": "Was beeinflusst Primatenverhalten?",
+                "en": "What influences primate behaviour?"
+              },
+              {
+                "de": "Exogene Ursachen kommen aus der Umgebung; endogene aus inneren Bedingungen.",
+                "en": "Exogenous causes involve surroundings; endogenous causes involve internal conditions."
+              }
+            ],
+            [
+              {
+                "de": "Wie vermeidest du einfache Kurzschlüsse?",
+                "en": "How can oversimplifications be avoided?"
+              },
+              {
+                "de": "Eine Behauptung über angeborene Rollen braucht mehr als ein Tierbeispiel.",
+                "en": "Claims about innate roles need more than an animal example."
+              }
+            ]
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "🧩",
+          "title": {
+            "de": "Dein nächster Schritt",
+            "en": "Your next step"
+          },
+          "text": {
+            "de": "Beantworte die Einstiegsfrage mit zwei passenden Fachbegriffen. Ergänze ein eigenes Beispiel oder eine Frage, die noch offen ist. Danach kommen die drei Abschlussaufgaben.",
+            "en": "Answer the opening question using two relevant terms. Add your own example or an unresolved question. The three final activities follow next."
+          }
+        },
+        {
+          "kind": "sources",
+          "items": [
+            {
+              "label": {
+                "de": "Hamburg: Biologie, Studienstufe",
+                "en": "Hamburg: biology, upper secondary"
+              },
+              "url": "https://dokumente.hamburg.de/resource/blob/123038/52efc40f9172394cea670444018b89a3/biologie-gyo-2022-data.pdf#page=20"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "kind": "cloze",
+      "title": {
+        "de": "1. Lückentext",
+        "en": "1. Fill in the blanks"
+      },
+      "intro": {
+        "de": "Ergänze die acht Lücken mit passenden Begriffen aus den Erklärungen. Du darfst zurückblättern.",
+        "en": "Complete the eight gaps using terms from the explanations. You may look back."
+      },
+      "text": {
+        "de": "Zur Erinnerung: Kulturelle ___ nutzt ___ und soziale Übertragung. ___ und ___ liefern Forschungsfragen zur menschlichen Geschichte. ___ Ursachen kommen aus der Umgebung; ___ aus inneren Bedingungen. Vergleiche alternative ___ und unterscheide unmittelbare ___, kulturelle Weitergabe und evolutionäre Geschichte.",
+        "en": "Remember: Cultural ___ involves ___ and social transfer. ___ and ___ offer evidence about human history. ___ ___ involve surroundings; ___ causes involve internal conditions. Compare ___ and distinguish immediate causes, cultural transmission and evolutionary history."
+      }
+    },
+    {
+      "kind": "compare",
+      "title": {
+        "de": "2. Erklären und vergleichen",
+        "en": "2. Explain and compare"
+      },
+      "intro": {
+        "de": "Erkläre den Zusammenhang in drei bis fünf Sätzen. Nutze passende Begriffe und begründe deine Antwort.",
+        "en": "Explain the connection in three to five sentences. Use relevant terms and justify your answer."
+      },
+      "text": {
+        "de": "Vergleiche die Weitergabe einer erlernten Werkzeugtechnik mit der Weitergabe einer Genvariante bei Fortpflanzung. Erkläre je einen Unterschied im Weg und im möglichen Tempo.",
+        "en": "Compare transmission of a learned tool technique with inheritance of a genetic variant. Explain one difference in pathway and possible speed."
+      }
+    },
+    {
+      "kind": "reflect",
+      "title": {
+        "de": "3. Deine Idee für den Alltag",
+        "en": "3. Your idea for everyday life"
+      },
+      "intro": {
+        "de": "Entwickle eine eigene Idee und begründe sie. Mehrere Antworten sind möglich; entscheidend ist deine nachvollziehbare Erklärung.",
+        "en": "Develop and justify your own idea. Several answers are possible; what matters is your reasoning."
+      },
+      "text": {
+        "de": "Prüfe eine populäre Behauptung über „angeborene Rollen“ mit mehreren möglichen Erklärungen.",
+        "en": "Critically examine a claim about innate social roles using several possible explanations."
+      }
+    }
+  ]
+}

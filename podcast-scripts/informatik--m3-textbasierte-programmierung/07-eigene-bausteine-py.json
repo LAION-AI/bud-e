@@ -1,0 +1,52 @@
+{
+  "pathFile": "07-eigene-bausteine.json",
+  "title": "Eigene Bausteine, und wofür das alles gut ist",
+  "thinkingAfter": [
+    8,
+    18
+  ],
+  "coverage": {
+    "screens": [
+      "Wer dreimal dasselbe schreibt",
+      "Wofür man das dann benutzt",
+      "Was bleibt, wenn du nie wieder Python schreibst",
+      "Deine eigene Werkzeugkiste"
+    ],
+    "cloze": [
+      "Funktion",
+      "def",
+      "Einrückung",
+      "Klammern",
+      "Parameter",
+      "return",
+      "len",
+      "häufig",
+      "letzten",
+      "Programmierer"
+    ],
+    "compare": "Such dir zehn echte Werte - Noten, Temperaturen, Wegzeiten, Trainingsergebnisse - und schreib ein Programm, das Mittelwert, größten und kleinsten Wert ausgibt. Bau danach eine Funktion `auswerten(werte)` daraus, die du mit einer zweiten Zahlenreihe noch einmal aufrufen kannst. Prüf beides zuerst mit drei Zahlen, deren Ergebnis du im Kopf kennst. Beschreibe zum Schluss, wie lange du für dieselbe Auswertung von Hand gebraucht hättest, und nenne eine Aufgabe aus deinem Alltag, bei der sich ein Programm ausdrücklich **nicht** lohnt.",
+    "reflect": "Programme entscheiden inzwischen mit: welche Videos dir vorgeschlagen werden, welche Bewerbung zuerst gelesen wird, wie ein Auto in einer Gefahrensituation lenkt. Geschrieben hat sie jemand, der Bedingungen formuliert hat - genau solche Zeilen, wie du sie jetzt schreiben kannst. Überlege, was es bedeutet, dass hinter jeder automatischen Entscheidung ein Mensch steht, der sie so und nicht anders aufgeschrieben hat. Ändert das etwas daran, wem gegenüber man sich beschweren kann - und wüsstest du, an wen du dich wenden würdest?"
+  },
+  "turns": [
+    "Du rechnest dreimal fast dasselbe aus und änderst jedes Mal nur zwei Zahlen. Wäre es nicht praktischer, dafür einen eigenen Baustein zu haben? Genau dafür kannst du Funktionen schreiben.",
+    "Eine Funktion fasst einen benannten Ablauf zusammen. Du definierst, was passieren soll, und rufst den Baustein später auf. Definition und Ausführung sind also zwei verschiedene Schritte.",
+    "In Python beginnt die Definition mit def. Danach folgen Name, Klammern und Doppelpunkt. Die eingerückten Zeilen beschreiben den Inhalt. Die genaue Form steht im Beispiel, damit du sie beim Ausprobieren nachsehen kannst.",
+    "Beim Definieren läuft der Funktionsinhalt noch nicht los. Erst der spätere Aufruf mit Klammern führt ihn aus. So kannst du denselben Baustein an mehreren Stellen benutzen.",
+    "Parameter sind die benannten Eingänge der Funktion. Eine Flächenfunktion bekommt etwa Länge und Breite. Beim Aufruf gibst du konkrete Werte mit, und der Baustein arbeitet damit.",
+    "Für drei mal vier liefert sie dann zwölf. Beim nächsten Aufruf können andere Maße hinein. Du brauchst keine neue Funktion für jedes einzelne Rechteck.",
+    "Mit return gibt die Funktion einen Wert an die aufrufende Stelle zurück. Diesen Wert kannst du speichern und weiterverwenden. Print zeigt dagegen etwas an. Anzeigen und Zurückgeben sind nicht dasselbe.",
+    "Du möchtest mit einer berechneten Fläche anschließend den Teppichpreis bestimmen. Brauchst du nur einen sichtbaren Satz oder einen weiterverwendbaren Zahlenwert? Überlege, warum return hier einen Unterschied macht.",
+    "Eine Funktion ohne ausdrückliches return gibt in Python den besonderen Wert None zurück. Sie kann trotzdem etwas tun, etwa einen Text anzeigen. Du solltest ihre Aufgabe und ihr Ergebnis klar auseinanderhalten.",
+    "Gute Namen verraten die Absicht. durchschnitt beschreibt eine Berechnung, zeichne eine Handlung. Wenn du nicht sagen kannst, was die Funktion tut, stecken vielleicht mehrere verschiedene Aufgaben darin.",
+    "Eine echte Auswertung kann den Mittelwert, den größten und den kleinsten Wert einer Zahlenliste bestimmen. Für den Mittelwert teilst du die Summe durch die Anzahl. Eine leere Liste braucht eine Sonderbehandlung.",
+    "Sum berechnet die Summe, len die Anzahl. Max und min finden die beiden Randwerte. Damit ersetzt du nicht das Nachdenken über die Messwerte, sondern wiederholte Rechenarbeit.",
+    "Teste deine Funktion zuerst mit drei Zahlen, deren Ergebnis du selbst kennst. Danach probierst du zehn unkritische Werte aus deinem Alltag. Eine zweite Zahlenreihe zeigt, ob der Baustein wirklich wiederverwendbar ist.",
+    "Im Lernpfad begegnest du außerdem einer Funktion für Caesar-Verschlüsselung. Dabei werden Buchstaben verschoben. Das ist ein übersichtliches Lernverfahren, aber kein sicherer Schutz für echte Geheimnisse.",
+    "Auch automatisch getestete Beispiele sind kein allgemeiner Beweis. Ein Programm kann viele Zahlen prüfen und trotzdem einen Sonderfall übersehen. Bei mathematischen Aussagen bleibt diese Unterscheidung besonders wichtig.",
+    "Lohnt sich ein eigenes Programm überhaupt? Rechne die Zeit fürs Schreiben und Prüfen mit. Eine täglich wiederkehrende Auswertung ist etwas anderes als eine einmalige Zwei-Minuten-Aufgabe.",
+    "Wenn etwas scheitert, lies die Fehlermeldung. Bei langen Python-Meldungen steht die Fehlerart meist ganz unten. Ergänze deinen Code in kleinen Schritten, statt erst am Ende ein großes Rätsel zu lösen.",
+    "Wo begegnet dir eine automatische Entscheidung über Menschen? Wer hat die Regeln, Daten oder Ziele gewählt? Überlege, wen du nach einer unpassenden Entscheidung um Erklärung und Korrektur bitten würdest.",
+    "Nicht jede Entscheidung wurde als einfache Wenn-dann-Regel ausgeschrieben. Bei lernenden Systemen kommen Trainingsdaten und Modelle dazu. Trotzdem tragen Menschen Verantwortung für Entwicklung, Auswahl und Einsatz.",
+    "Eine eigene Werkzeugdatei mit kleinen verständlichen Funktionen kann mit dir wachsen. Du sammelst nicht bloß Code, sondern geprüfte Ideen: klare Eingänge, eine nachvollziehbare Aufgabe und ein Ergebnis, das du erklären kannst."
+  ]
+}

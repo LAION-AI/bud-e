@@ -11,6 +11,13 @@
   "icon": "👋",
   "accent": "indigo",
   "minutes": 12,
+  "podcast": {
+    "src": "/learning-audio/lernweg-16df38e4-hallo-welt-de-qef8dcd40b0.mp3",
+    "language": "de",
+    "filename": "hallo-welt.mp3",
+    "transcript": "/learning-audio/lernweg-16df38e4-hallo-welt-de-qef8dcd40b0.txt",
+    "durationSeconds": 230.664
+  },
   "screens": [
     {
       "key": "eine-zeile",

@@ -1,0 +1,52 @@
+{
+  "pathFile": "02-b1-s-02.json",
+  "title": "Wie beginnt ein neues Leben – und welche Informationen braucht man dafür?",
+  "thinkingAfter": [
+    6,
+    13,
+    19
+  ],
+  "coverage": {
+    "screens": [
+      "Sind Keimzellen halbe Menschen?",
+      "Was geschieht bei der Befruchtung?",
+      "Wie wird Wachstum möglich?",
+      "Gibt es Fortpflanzung ohne zwei Keimzellen?",
+      "Was kannst du jetzt erklären?"
+    ],
+    "cloze": [
+      "Keimzellen",
+      "Chromosomensatz",
+      "Befruchtung",
+      "Zygote",
+      "Differenzierung",
+      "Plazenta",
+      "Ungeschlechtliche",
+      "Ableger"
+    ],
+    "compare": "Befruchtung und Zellteilung unterscheiden: genetische Beiträge werden verbunden beziehungsweise Zellen vermehrt.",
+    "reflect": "Die Vorstellung eines winzigen fertigen Menschen in einer Keimzelle mit Befruchtung, Zellteilung und Entwicklung sachlich korrigieren."
+  },
+  "turns": [
+    "Eine Keimzelle trägt Erbinformation. Bedeutet das, dass darin bereits ein winziger fertiger Mensch sitzt?",
+    "Nein. Keimzellen sind Ei- und Samenzellen. Sie enthalten einen einfachen statt eines doppelten Chromosomensatzes.",
+    "Chromosomen tragen Erbinformation. Der einfache Satz macht eine Keimzelle nicht zu einem halben Menschen.",
+    "Bei der Befruchtung vereinigen sich Ei- und Samenzelle beziehungsweise ihre genetischen Beiträge. Dabei entsteht eine Zygote.",
+    "In dieser ersten Zelle ist die Erbinformation neu kombiniert. Viele weitere Schritte und Zellteilungen folgen erst danach.",
+    "Befruchtung und spätere Einnistung sind verschiedene Schritte. Eine einzige Verschmelzung ist noch nicht die ganze Schwangerschaft.",
+    "Was wird bei der Befruchtung verbunden, und wie heißt die dabei entstehende erste Zelle?",
+    "Nachfolgende Zellteilungen vermehren die Zellen. Zellteilung ist damit nicht dasselbe wie die Vereinigung genetischer Beiträge bei der Befruchtung.",
+    "Differenzierung bedeutet, dass Zellen unterschiedliche Aufgaben entwickeln. Dadurch können verschiedene Strukturen und später Organe entstehen.",
+    "Warum reichen immer mehr gleichartige Zellen allein nicht aus, um verschiedene Organe zu erklären?",
+    "In der Schwangerschaft ermöglicht die Plazenta einen Austausch mit dem mütterlichen Körper. Dabei werden die beiden Blutkreisläufe nicht einfach zusammengeschüttet.",
+    "Eine Zeichnung vereinfacht diese komplexe Entwicklung. Sie kann einzelne Stationen zeigen, aber nicht jeden Vorgang vollständig abbilden.",
+    "Bei vielen Lebewesen gibt es auch ungeschlechtliche Fortpflanzung, etwa durch Teilung oder durch Ableger.",
+    "Ein Ableger einer Pflanze entsteht nicht durch die Vereinigung zweier Keimzellen. Dabei werden also nicht wie bei geschlechtlicher Fortpflanzung deren genetische Beiträge neu vereinigt.",
+    "Biologische Vorgänge sagen nicht, welche Familienform wertvoll ist. Für Vergleiche genügen erfundene Beispiele; private Familiengeschichten sind nicht nötig.",
+    "Ein erfundener Kommentar spricht von einem winzigen fertigen Menschen in einer Keimzelle. Wie würdest du das verständlich richtigstellen?",
+    "Verbinde in deiner Erklärung Befruchtung, Zellteilung und Entwicklung. Welche Rolle spielt dabei die Differenzierung?",
+    "Für den Lückentext helfen Keimzellen, Chromosomensatz, Befruchtung, Zygote, Differenzierung, Plazenta, ungeschlechtliche Fortpflanzung und Ableger.",
+    "Vergleiche noch einmal Befruchtung und Zellteilung: Was wird beim einen verbunden, was beim anderen vermehrt?",
+    "Beantworte die Einstiegsfrage mit zwei Fachbegriffen. Welche allgemeine Frage zur Entwicklung möchtest du noch offenlassen?"
+  ]
+}

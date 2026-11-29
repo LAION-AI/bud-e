@@ -1,0 +1,57 @@
+{
+  "pathFile": "06-geheimnisse-teilen.json",
+  "title": "Geheimnisse teilen",
+  "thinkingAfter": [
+    8,
+    18
+  ],
+  "coverage": {
+    "screens": [
+      "Drei Schlüssel, zwei genügen",
+      "Macht teilen",
+      "Krumme Kurven, krumme Regeln"
+    ],
+    "cloze": [
+      "Anteilen",
+      "zwei",
+      "Gerade",
+      "Punkte",
+      "Wert",
+      "null",
+      "Gerade",
+      "nichts",
+      "Geraden",
+      "Alleinmacht",
+      "Zusammenarbeit",
+      "kopiert",
+      "verteilt"
+    ],
+    "compare": "Drei Freunde teilen einen Tresorcode: einmal als drei Kopien, einmal als drei Anteile, von denen zwei genügen. Vergleiche beide Varianten, wenn einer bestochen wird – und erkläre, warum Teilen stärker ist als Kopieren.",
+    "reflect": "Was würdest du so aufteilen, dass kein Einzelner es allein öffnen kann – Tagebuch, Ersparnisse, ein Geheimnis? Und wem gäbest du die Anteile – und warum genau diesen?"
+  },
+  "editorialSources": [
+    "https://dspace.mit.edu/entities/publication/91c51bfc-5678-409c-80c5-44ce8fcdbadf"
+  ],
+  "turns": [
+    "Drei Personen sollen einen gemeinsamen Zugang sichern, aber keine darf allein öffnen können. Drei vollständige Kopien des Codes lösen das Problem nicht. Wie könntest du stattdessen echte Teilstücke verteilen?",
+    "Das Ziel heißt Geheimnisteilung, auch Secret Sharing. Ein Geheimnis wird so in Anteile aufgeteilt, dass erst eine bestimmte Mindestzahl gemeinsam zur Rekonstruktion reicht.",
+    "Bei zwei von drei genügen beliebige zwei passende Anteile. Ein einzelner reicht nicht. Geht ein Anteil verloren, können die beiden übrigen das Geheimnis trotzdem wiederherstellen.",
+    "Eine Gerade bietet dafür ein anschauliches Bild. Das Geheimnis liegt als Wert bei der Stelle null. Andere Punkte auf der Geraden werden auf verschiedene Personen verteilt.",
+    "Im Papierbeispiel lautet die Gerade: drei mal x plus sieben. Die Punkte eins und zehn sowie zwei und dreizehn liegen darauf. Mit beiden Punkten kannst du die Gerade und den Anfangswert sieben bestimmen.",
+    "Der dritte Punkt bei vier und neunzehn ermöglicht eine weitere Kombination. Jeweils zwei der drei Punkte führen zur gleichen Geraden. Diese Rechnung macht das Prinzip der gemeinsamen Rekonstruktion sichtbar.",
+    "Ein einzelner Punkt passt zu vielen unterschiedlichen Geraden. Er bestimmt den Anfangswert noch nicht eindeutig. Für ein wirklich sicheres Verfahren reicht diese gewöhnliche Zeichnung allerdings nicht als vollständige Begründung.",
+    "Was weiß eine bestochene Person bei drei vollständigen Kopien? Und was bei einem geeigneten Zwei-von-drei-Verfahren mit einem Anteil? Überlege, welche Macht durch bloßes Kopieren gerade nicht begrenzt wird.",
+    "Bei drei Kopien kennt jede Person das gesamte Geheimnis. Bei einem korrekt konstruierten Teilungsverfahren sollen weniger als die nötigen Anteile keine Information darüber verraten.",
+    "Shamirs Verfahren erreicht das mit zufällig gewählten Koeffizienten und Rechnung in einem endlichen Zahlenbereich mit passenden Rechenregeln. Du musst diese Mathematik hier nicht beherrschen, solltest das sichere Verfahren aber vom Papierbild unterscheiden.",
+    "Insbesondere darf man nicht einfach kleine bekannte Steigungen wählen und daraus perfekte Sicherheit ableiten. Ungeeignete Zufallswahl oder verräterische Grenzen können Informationen preisgeben. Echte Geheimnisse gehören nicht in ein selbst gebasteltes Übungssystem.",
+    "Für eine höhere Schwelle verwendet das Verfahren passende Polynome mit mehr Koeffizienten. Für drei benötigte Anteile kann das Bild einer Parabel helfen. Die Anzahl unabhängiger Vorgaben ist dabei entscheidend.",
+    "Zwei-von-drei ist nur eine mögliche Verteilung. Drei-von-fünf erlaubt zwei Ausfälle, solange drei gültige Anteile erreichbar bleiben. Mehr Ausfallsicherheit und mehr gemeinsame Kontrolle müssen zusammen geplant werden.",
+    "Gegen alles schützt die Aufteilung nicht. Wenn genügend Personen zusammenarbeiten oder ihre Anteile auf demselben unsicheren Gerät speichern, ist die gewünschte Trennung möglicherweise verloren.",
+    "Auch gefälschte oder beschädigte Anteile sind ein eigenes Problem. Verlässliche Verfahren brauchen passende Prüfungen und sichere Abläufe. Mathematik ersetzt nicht die gesamte Organisation.",
+    "In der Vergleichsaufgabe beschreibst du konkret den Bestechungsfall. Was kann eine einzelne Person herausgeben? Reicht das zum Öffnen? Begründe, warum ein Anteil nicht bloß eine anders beschriftete vollständige Kopie ist.",
+    "Für ein ungefährliches Klassenspiel verwendet ihr ein erfundenes Geheimnis. Niemals Telefonnummern, Passwörter oder private Tagebücher. Das Lernziel ist die Verteilung von Wissen und Befugnissen.",
+    "Wofür wäre gemeinsame Freigabe in deinem Alltag sinnvoll? Überlege zugleich, was passiert, wenn jemand umzieht, krank ist oder seinen Anteil verliert. Eine gute Idee berücksichtigt auch solche normalen Fälle.",
+    "Wem würdest du Anteile geben, und warum nicht alle an dieselbe Stelle? Vertraulichkeit und Verfügbarkeit können sich widersprechen. Begründe, welche Mindestzahl zu deinem erfundenen Beispiel passt.",
+    "Der Kern lautet: Kopieren vermehrt vollständiges Wissen, Teilen kann Alleinmacht begrenzen. Mit einer geeigneten Schwelle müssen Menschen zusammenarbeiten, während ein einzelner verlorener Anteil noch nicht alles zerstört."
+  ]
+}

@@ -1,0 +1,27 @@
+{
+ "pathFile":"01-c1-s-01.json", "title":"Warum ist „sauer“ kein verlässlicher Sicherheitstest?",
+ "coverage":{"screens":["Was ist sauer und was alkalisch?","Was zeigt die pH-Skala?","Ist niedriger pH dasselbe wie starke Säure?","Wie bleibt ein Vergleich sicher?","Was kannst du jetzt erklären?"],"cloze":["Lösungen","Indikator","pH-Wert","Konzentration","Säurestärke","Kennzeichnung","Messwerte","Schutzmaßnahmen"],"compare":"Eine saure Indikatorreaktion bei passenden Bedingungen einordnen und ihre Grenzen für Gefahrenbewertung erklären.","reflect":"Eine sichere Informationskarte für einen fiktiven Haushalt gestalten."},
+ "thinkingAfter":[6,13,19],
+ "turns":[
+  "Das Wort sauer kennen wir von Lebensmitteln. Ist Geschmack im Chemieraum ein geeigneter Sicherheitstest?",
+  "Nein. Unbekannte Chemikalien werden niemals probiert, auch wenn sie an ein bekanntes Alltagsprodukt erinnern.",
+  "Saure und alkalische Lösungen unterscheiden sich in ihrem Reaktionsverhalten. Ein Indikator kann durch Farbe Hinweise auf den Zustand geben.",
+  "Für verdünnte wässrige Lösungen bei etwa fünfundzwanzig Grad Celsius gilt eine häufig genutzte Einordnung.",
+  "Ein pH-Wert unter sieben ist sauer, sieben neutral und über sieben alkalisch, also basisch. Die Bedingungen gehören zu dieser Aussage.",
+  "Der pH hängt unter anderem von Stoff und Konzentration ab. Die häufig gezeichnete Skala von null bis vierzehn deckt viele Schulbeispiele ab.",
+  "Sie ist jedoch keine Grenze für alle möglichen Lösungen. Was würde ein saurer Indikator unter den genannten Bedingungen zunächst anzeigen?",
+  "Er gibt einen Hinweis auf einen pH-Bereich unter sieben. Daraus folgt noch keine vollständige Aussage über alle Gefahren einer unbekannten Lösung.",
+  "Ist niedriger pH dasselbe wie starke Säure? Säurestärke beschreibt eine Stoffeigenschaft im betrachteten Reaktionsmodell.",
+  "Der pH hängt zusätzlich von der Konzentration ab. Eine schwache Säure ist deshalb nicht automatisch ungefährlich.",
+  "Ein einziges Farbkästchen ersetzt keine Gefahrenbeurteilung. Kennzeichnung, vorgesehene Verwendung und Schutzmaßnahmen müssen mit betrachtet werden.",
+  "Nutze für Vergleiche vorgegebene Messwerte oder freigegebene betreute Untersuchungen. Wir probieren keine unbekannten Stoffe.",
+  "Reiniger werden nicht gemischt, um ihre Farbe zu vergleichen. Ein Hinweis auf natürliche Zutaten ist ebenfalls keine automatische Sicherheitsgarantie.",
+  "Warum sind Gefahrensymbole und konkrete Schutzregeln wichtiger als ein vorschneller Schluss aus Geschmack oder einer einzigen Farbe?",
+  "Beantworte die Eingangsfrage mit zwei Fachbegriffen und ergänze eine offene Frage oder ein gedankliches Beispiel.",
+  "Im Lückentext helfen Lösungen, Indikator, pH-Wert und Konzentration sowie Säurestärke, Kennzeichnung, Messwerte und Schutzmaßnahmen.",
+  "Eine unbekannte Lösung zeigt mit einem Indikator eine saure Reaktion. Was darfst du unter den genannten Bedingungen über ihren pH-Bereich sagen?",
+  "Erkläre anschließend, welche Angaben zur Gefahr fehlen. Die Indikatorfarbe ist kein Freibrief für Berührung, Probieren oder Mischen.",
+  "Gestalte eine Informationskarte für einen fiktiven Haushalt. Welche sicheren Hinweise zu Kennzeichnung und Nichtmischen gehören darauf?",
+  "Eine sorgfältige Karte nennt sowohl die Aussagekraft als auch die Grenzen eines pH-Werts. Sie ersetzt keine konkrete Sicherheitsanweisung."
+ ]
+}

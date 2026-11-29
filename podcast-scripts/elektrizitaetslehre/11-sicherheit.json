@@ -1,0 +1,39 @@
+{
+  "pathFile": "11-sicherheit-und-blitz.json",
+  "title": "Was schützt Leitungen und Menschen?",
+  "thinkingAfter": [8, 20],
+  "coverage": {
+    "screens": ["Keine persönliche sichere Berührungsgrenze und Schulregeln", "Überlast, Kurzschluss und Überstromschutz", "FI/RCD-Bilanz, Unterschied und Grenzen", "Blitz, Donner, Schutzraum und Faradayscher Käfig"],
+    "cloze": ["Überlast", "Kurzschluss", "Schmelzsicherung", "Leitungsschutzschalter", "FI", "Fehlerstrom", "Donner", "Käfig"],
+    "compare": "Leitungsschutz und FI erkennen verschiedene Fehler, keine Berührungserlaubnis",
+    "reflect": "Konkrete Sicherheitskarte mit Schutzhandlung und zuständiger Person"
+  },
+  "turns": [
+    "Ein Kabel hat eine kaputte Hülle. Würdest du es weiter benutzen, weil die Spannung auf dem Gerät klein klingt? Genau diese Schlussfolgerung kann gefährlich sein.",
+    "Elektrische Gefahr hängt unter anderem von Stromstärke, Stromweg, Dauer und Stromart ab. Feuchtigkeit und Kontaktbedingungen verändern die Situation zusätzlich. Eine einzelne Zahl ist deshalb keine Entwarnung.",
+    "Leite daraus niemals eine persönliche sichere Berührungsgrenze ab. Beschädigte Geräte bleiben außer Betrieb. Halte Abstand und informiere eine zuständige erwachsene Person. Reparaturen gehören in fachkundige Hände.",
+    "Trockene Haut schützt nicht zuverlässig. Batterien werden nicht am Körper getestet. Auch eine kleine Quelle kann bei falscher Verbindung gefährliche Wärme erzeugen. Wir prüfen mit Modellen, nicht durch Anfassen.",
+    "Für Schulversuche werden geprüfte, strombegrenzte Kleinspannungsquellen benutzt. Zum Planen und Ändern bleibt die Quelle getrennt. Erst nach Prüfung und Freigabe der Lehrkraft wird eingeschaltet.",
+    "Hände und Tisch bleiben trocken, Getränke stehen anderswo. Leitungen mit Schäden werden nicht benutzt. Netzgeräte und elektrische Verteiler bleiben geschlossen. Diese Regeln verhindern Fehler, bevor sie unter Strom auftreten.",
+    "Eine Sicherung soll einen Stromkreis im Fehlerfall absichtlich öffnen. Bei Überlast fließt mehr Strom, als die Leitung verträgt, etwa durch zu viele gleichzeitig betriebene Geräte.",
+    "Ein Kurzschluss ist dagegen ein unerwünschter Weg mit sehr kleinem Widerstand. Was können Überlast und Kurzschluss gemeinsam bewirken, obwohl ihre Ursachen verschieden sind? Überleg kurz.",
+    "Beide können Leitungen durch zu große Stromstärke gefährlich erwärmen. Überstromschutz soll den Kreis rechtzeitig unterbrechen. Er muss zur jeweiligen Leitung und zur vorgesehenen Anlage passen.",
+    "In einer Schmelzsicherung schmilzt bei ausreichendem Überstrom ein dafür vorgesehenes Element. Der leitende Weg wird unterbrochen. Dieses Prinzip ist etwas anderes als ein normaler Bedienungsschalter.",
+    "Ein Leitungsschutzschalter öffnet mechanische Kontakte. Seine Auslöser reagieren auf Erwärmung oder eine starke magnetische Wirkung des Stroms. Nach einer Auslösung muss die Ursache geklärt werden.",
+    "Du überbrückst niemals eine Sicherung und setzt nicht einfach eine stärkere ein. Das könnte den Schutz der Leitung aufheben. Auswahl, Prüfung und Reparatur übernimmt Fachpersonal.",
+    "Leitungsschutz schützt aber nicht zuverlässig gegen jeden gefährlichen Strom durch einen Körper. Dafür gibt es weitere Schutzmaßnahmen. Eine wichtige ist der Fehlerstromschutzschalter, oft FI oder RCD genannt.",
+    "Ein FI vergleicht die Ströme in den zugehörigen hinführenden und zurückführenden Leitern. Eine Differenz kann zeigen, dass Strom über einen unerwünschten anderen Weg fließt.",
+    "Ein geeignetes Gerät kann dann schnell abschalten. FI steht für Fehlerstrom. RCD ist die englische Abkürzung für diese Schutzgeräteart. Das Gerät erkennt eine Strombilanz, keinen Menschen.",
+    "Fließt gefährlicher Strom zwischen zwei überwachten Leitern, kann die gemessene Differenz fehlen. Ein FI schützt deshalb nicht bei jedem Kontakt. Sein Auslösewert ist keine harmlose Körperstromgrenze.",
+    "Ein reiner FI ersetzt auch keinen Überlastschutz. Manche Geräte kombinieren beide Aufgaben. Mehrere Schutzmaßnahmen ergänzen einander; keine davon erlaubt dir, gefährliche Kontakte einfach auszuprobieren.",
+    "Jetzt der Ausflug: Du hörst Donner. Dann suchst du rechtzeitig ein geeignetes festes Gebäude oder ein geschlossenes Fahrzeug mit Metallkarosserie auf. Du wartest nicht erst auf einen nahen Blitz.",
+    "Bäume und offene Unterstände bieten keinen gleichwertigen Schutz. Amtliche Warnungen und Anweisungen verantwortlicher Personen haben Vorrang. Eine geschätzte Blitzentfernung erklärt keinen Ort automatisch für sicher.",
+    "Warum schützt die Metallkarosserie eines geeigneten Autos eher als seine Reifen? Welche Eigenschaft könnte den Blitzstrom überwiegend außen herumführen? Denk kurz an die Hülle.",
+    "Das beschreibt der Faradaysche Käfig. Die leitende Metallhülle verteilt und führt den Blitzstrom überwiegend außen. Nicht die Gummireifen sind der entscheidende Schutz. Sturmgefahren bleiben trotzdem bestehen.",
+    "Ein Blitz gleicht getrennte Ladungen aus. Sein heißer Luftkanal dehnt sich rasch aus. Dadurch entsteht der Donner. Die beiden Beobachtungen gehören also zum selben Ereignis.",
+    "Im Gebäude hältst du Abstand zu Fenstern, elektrischen Geräten und Wasserinstallationen. Ein guter Ausflugsplan nennt schon vorher einen erreichbaren Schutzraum. Eine konkrete Handlung hilft mehr als nur Vorsicht.",
+    "Für den Vergleich unterscheide also Überstrom und Fehlerstrom. Leitungsschutz reagiert auf zu viel Strom; der FI beobachtet die Differenz. Beide ersetzen keine sichere Planung oder fachkundige Entscheidung.",
+    "Für die Wörter im Lernpfad merke dir außerdem Überlast, Kurzschluss, Schmelzsicherung und Leitungsschutzschalter. Bei Gewitter gehören Blitz, Donner und Faradayscher Käfig zur Erklärung, aber nicht zu Experimenten.",
+    "Entwirf jetzt deine Sicherheitskarte. Nenne eine klare Schutzhandlung und eine zuständige Person bei Unsicherheit. Begründe, warum diese Handlung hilft, statt nur ein Warnzeichen aufzumalen."
+  ]
+}

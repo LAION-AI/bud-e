@@ -11,6 +11,13 @@
   "icon": "📦",
   "accent": "sky",
   "minutes": 18,
+  "podcast": {
+    "src": "/learning-audio/lernweg-003-eine-nachricht-in-teilen-de-q06a7ba3f7c.mp3",
+    "language": "de",
+    "filename": "eine-nachricht-in-teilen.mp3",
+    "transcript": "/learning-audio/lernweg-003-eine-nachricht-in-teilen-de-q06a7ba3f7c.txt",
+    "durationSeconds": 308.616
+  },
   "screens": [
     {
       "key": "eine-sekunde",

@@ -58,6 +58,13 @@
   "icon": "🔐",
   "key": "geheimnisse-teilen",
   "minutes": 16,
+  "podcast": {
+    "src": "/learning-audio/lernweg-53f5b2b6-geheimnisse-teilen-de-q3d53cdbed8.mp3",
+    "language": "de",
+    "filename": "geheimnisse-teilen.mp3",
+    "transcript": "/learning-audio/lernweg-53f5b2b6-geheimnisse-teilen-de-q3d53cdbed8.txt",
+    "durationSeconds": 248.208
+  },
   "screens": [
     {
       "blocks": [

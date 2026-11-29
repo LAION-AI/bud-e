@@ -11,6 +11,13 @@
   "icon": "🌱",
   "accent": "emerald",
   "minutes": 12,
+  "podcast": {
+    "src": "/learning-audio/lernweg-b0ca9e8b-nwt-was-ist-leben-de-qed3b95bbc7.mp3",
+    "language": "de",
+    "filename": "nwt-was-ist-leben.mp3",
+    "transcript": "/learning-audio/lernweg-b0ca9e8b-nwt-was-ist-leben-de-qed3b95bbc7.txt",
+    "durationSeconds": 211.488
+  },
   "screens": [
     {
       "key": "entdecken-1",

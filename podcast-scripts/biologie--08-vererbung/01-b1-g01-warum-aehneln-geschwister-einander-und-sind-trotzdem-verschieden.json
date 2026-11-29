@@ -1,0 +1,52 @@
+{
+  "pathFile": "01-b1-g-01.json",
+  "title": "Warum ähneln Geschwister einander – und sind trotzdem verschieden?",
+  "thinkingAfter": [
+    6,
+    13,
+    19
+  ],
+  "coverage": {
+    "screens": [
+      "Was trägt die biologische Information?",
+      "Warum gibt es Varianten?",
+      "Welche Rolle spielt die Umgebung?",
+      "Was lässt sich aus Ähnlichkeit schließen?",
+      "Was kannst du jetzt erklären?"
+    ],
+    "cloze": [
+      "DNA",
+      "Chromosomen",
+      "Allele",
+      "Genprodukten",
+      "Umwelt",
+      "Licht",
+      "Ähnlichkeit",
+      "Verwandtschaft"
+    ],
+    "compare": "DNA, Gen und Chromosom verbinden und anhand fiktiver Pflanzen den Einfluss der Umwelt erläutern.",
+    "reflect": "Eine sichere Sporttalentvorhersage durch einen Gentest mit genetischen Einflüssen, Umwelt und Übung kritisch beurteilen."
+  },
+  "turns": [
+    "Geschwister können ähnlich aussehen und trotzdem verschieden sein. Ist Erbinformation deshalb ein fertiger Bauplan für jeden Zug eines Menschen?",
+    "DNA ist ein Molekül, das Erbinformation trägt. Ein Gen ist ein bestimmter Abschnitt dieser DNA.",
+    "Chromosomen organisieren die Erbinformation in Zellen. Gen, DNA und Chromosom bezeichnen unterschiedliche Ebenen und sind keine austauschbaren Namen.",
+    "Ein Merkmal entsteht nicht dadurch, dass ein winziger fertiger Körperteil irgendwo gespeichert wäre. Wie würdest du Gen und DNA miteinander verbinden?",
+    "Varianten eines Gens heißen Allele. Unterschiedliche Varianten können zu unterschiedlichen Genprodukten beitragen.",
+    "Auch Menschen mit ähnlicher Erbinformation sind nicht in jeder Hinsicht gleich. Ein Gen gleich ein Merkmal ist für viele Eigenschaften zu einfach.",
+    "Welchen Unterschied würdest du zwischen einem Gen und seinen Allelen erklären? Nutze dafür eine sachliche Skizze.",
+    "Auch die Umwelt beeinflusst, wie sich viele Merkmale entwickeln. Genetische Einflüsse und Lebensbedingungen wirken zusammen.",
+    "Stell dir zwei fiktive Pflanzen mit ähnlichen Anlagen vor. Sie wachsen bei unterschiedlichem Licht oder Wasserangebot möglicherweise verschieden.",
+    "Ein solcher Unterschied beweist nicht, dass ihre Gene verschieden sind. Umgekehrt bedeutet der Einfluss der Umwelt nicht, dass Gene unwichtig wären.",
+    "Warum wäre eine Entweder-oder-Erklärung hier zu einfach? Welche Bedingungen müsstest du bei einem Vergleich berücksichtigen?",
+    "Ähnlichkeit kann auf Verwandtschaft hindeuten. Sie ist aber kein sicherer Abstammungstest.",
+    "Komplexe Eigenschaften entstehen durch viele Einflüsse. Aus einem sichtbaren Merkmal folgt nicht zuverlässig ein vollständiges Bild eines Menschen.",
+    "Eine erfundene Werbung verspricht: Ein Gentest sagt sicher, in welchem Sport du erfolgreich wirst. Welche Belege und weiteren Informationen fehlen?",
+    "Neben genetischen Einflüssen können Umwelt und Übung wichtig sein. Ein einzelnes Ergebnis ist keine sichere Vorhersage für ein komplexes Talent.",
+    "Für die Übungen verwenden wir fiktive Pflanzen und Beispiele. Persönliche Familienmerkmale oder genetische Schülerdaten sind nicht nötig.",
+    "Für den Lückentext helfen DNA, Chromosomen, Allele, Genprodukte, Umwelt, Licht, Ähnlichkeit und Verwandtschaft.",
+    "Verbinde DNA, Gen und Chromosom in einer kurzen Erklärung. Zeige mit dem Pflanzenbeispiel, warum ein Merkmal nicht allein von einem Gen abhängen muss.",
+    "Formuliere eine begründete Antwort auf die Talentwerbung. Nenne genetische Einflüsse, Umwelt und Übung, ohne eine Person zu bewerten.",
+    "Beantworte die Einstiegsfrage mit zwei Fachbegriffen. Welche allgemeine Frage zur Entstehung von Merkmalen bleibt noch offen?"
+  ]
+}

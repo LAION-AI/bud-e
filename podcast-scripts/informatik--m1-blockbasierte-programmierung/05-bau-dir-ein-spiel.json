@@ -1,0 +1,35 @@
+{
+  "pathFile": "05-bau-dir-ein-spiel.json",
+  "title": "Bau dir ein Spiel",
+  "thinkingAfter": [8, 18],
+  "coverage": {
+    "screens": ["Spielerlebnis in zwei Sätzen; Entwurf mit Variablen, Schleifen und Verzweigungen", "Korbsteuerung, fallender Apfel, Treffer, Verpassen, Zurücksetzen und Tempo", "Debugging durch Anzeigen, Zwischenmeldungen, langsame Schritte und Einzeländerungen", "Fangspiel, Ausweichspiel und Labyrinth; Highscore-Speicherung, Gegner und Feedback"],
+    "cloze": ["passieren", "Variable", "Schleife", "Verzweigung", "Punkte", "verpasst", "oben", "Tempo", "sichtbar", "eine"],
+    "compare": "Eigenes Spiel entwerfen, bauen und Variable/Schleife/Verzweigung darin erklären",
+    "reflect": "Einen konkreten Fehler untersuchen und die Haltung Beobachten statt Vermuten auf Alltag übertragen"
+  },
+  "turns": [
+    "Du hast eine Spielidee und möchtest sofort loslegen. Eine Minute Planung kann dir später viel Sucherei sparen. Stell dir zuerst die spielende Person vor: Was kann sie tun, was möchte sie erreichen und woran merkt sie, dass das Spiel vorbei ist?",
+    "Ein kleines Fangspiel reicht völlig. Ein Apfel fällt von oben. Du bewegst unten einen Korb und versuchst, ihn zu fangen. Für einen gefangenen Apfel gibt es einen Punkt. Nach drei verpassten Äpfeln endet diese Runde.",
+    "Schreib diesen Ablauf in zwei Sätzen auf. Danach fragst du: Was muss sich das Programm merken? Das sind zunächst die Punkte und die Zahl der verpassten Äpfel. Diese Informationen passen in Variablen mit verständlichen Namen.",
+    "Was wiederholt sich? Der Apfel bewegt sich immer wieder ein Stück nach unten. Was wird geprüft? Ob er den Korb berührt, ob er unten angekommen ist und ob genug Fehler für das Rundenende zusammengekommen sind. Daraus werden Schleifen und Verzweigungen.",
+    "Du brauchst für den Anfang nur zwei Figuren und eine leere Bühne. Wähle den Korb aus und lasse ihn fortlaufend seine waagerechte Position an die Maus anpassen. Die senkrechte Position bleibt unten. Teste erst diese Steuerung, bevor der Apfel dazukommt.",
+    "Die waagerechte Richtung wird mit dem Buchstaben x beschrieben, die senkrechte mit y. Im Scratch-Bühnenmodell liegen größere y-Werte weiter oben. Eine negative Änderung von y bewegt den Apfel nach unten. Die Zahlen beschreiben Positionen auf der Bühne, keine Zentimeter.",
+    "Setze den Apfel oben an eine geeignete Position und ändere y in einer Schleife immer wieder um minus fünf. Damit fällt er zunächst nur herunter. Das ist ein sinnvoller Zwischenstand: Du kannst sehen, ob die Grundbewegung stimmt, bevor du Punkte zählst.",
+    "Wenn der Apfel den Korb berührt, soll der Punktestand steigen. Was muss direkt danach außerdem passieren, damit dieselbe Berührung nicht immer wieder einen neuen Punkt auslöst? Denk an die Position des Apfels und daran, dass die Schleife weiterläuft.",
+    "Setze den Apfel nach einem Fang wieder nach oben. Eine zufällige x-Position macht den nächsten Versuch abwechslungsreicher. So kannst du dieselbe Figur wiederverwenden. Du brauchst nicht für jeden gefangenen Apfel eine neue Figur zu zeichnen.",
+    "Verpasst der Apfel den Korb und erreicht den unteren Bereich, erhöhst du stattdessen verpasst um eins. Auch dann geht der Apfel für den nächsten Versuch zurück nach oben. Achte darauf, einen einzelnen Fall nicht mehrfach zählen zu lassen.",
+    "Prüfe außerdem die Endbedingung deiner Runde. Ab drei verpassten Äpfeln soll sie enden. Zeige eine verständliche Meldung und halte die vorgesehenen Abläufe an. Setze beim nächsten Start Punkte, Fehlerzahl und Positionen wieder auf ihre Anfangswerte.",
+    "Wie wird es schwieriger? Eine Variable tempo kann bestimmen, wie groß die Bewegung pro Durchgang ist. Wird sie bei jedem Fang etwas erhöht, fällt der nächste Apfel schneller. Erhöhe vorsichtig und teste, ob das Spiel noch fair steuerbar bleibt.",
+    "Und wenn es nicht funktioniert? Das gehört zum Entwickeln. Zuerst machst du den aktuellen Zustand sichtbar. Zeige die Variablen auf der Bühne. Springt verpasst sofort stark hoch, wird wahrscheinlich ein Ereignis mehrmals gezählt oder der Apfel nicht richtig zurückgesetzt.",
+    "Eine kurze Sprechblase an einer verdächtigen Stelle zeigt dir, ob der Ablauf dort ankommt. Ein kleiner Warteblock kann eine sehr schnelle Wiederholung beobachtbar machen. Beides sind Hilfen beim Suchen, die du später wieder entfernen oder anpassen kannst.",
+    "Ändere möglichst nur eine Sache und teste sofort neu. Wenn du drei Stellen gleichzeitig umbaust, kann das Spiel zwar plötzlich laufen, aber du weißt noch nicht warum. Eine verstandene Reparatur hilft dir beim nächsten ähnlichen Fehler.",
+    "Erkläre den Ablauf einer anderen Person: Was sollte passieren und was hast du tatsächlich gesehen? Oft bemerkst du beim Erzählen schon die fehlende Verbindung. Dafür braucht niemand über deinen Fehler zu lachen. Genaues Fragen und Beobachten sind echte Programmierfähigkeiten.",
+    "Der Bauplan passt auch zu anderen Spielen. Im Ausweichspiel vermeidest du eine Berührung, im Labyrinth suchst du einen Ausgang. Steuerung, Zustände und Prüfungen bleiben wichtig. Du veränderst die Regeln und damit das Erlebnis, nicht unbedingt alle Bausteine.",
+    "Entwirf jetzt eine eigene kleine Variante. Welche Handlung soll Spaß machen? Wann gibt es Punkte und wann endet die Runde? Benenne dafür je eine Variable, eine Wiederholung und eine Bedingung. Prüfe, ob deine drei Ideen zusammen wirklich das gewünschte Verhalten ergeben.",
+    "Ein Gegner könnte sich zur Spielfigur ausrichten und dann ein kleines Stück vorwärtsgehen. Wiederholt ergibt das eine einfache Verfolgung. Das ist noch keine denkende Figur, sondern ein nachvollziehbarer Ablauf, dessen Schwierigkeit du über wenige Werte verändern kannst.",
+    "Eine Bestenliste ist eine weitere mögliche Erweiterung. Für den Unterricht reichen erfundene Namen. Überlege außerdem, wo du den Stand speicherst: Eine Projektdatei kann Daten beim Speichern enthalten. Dass sie während des Spiels sichtbar sind, garantiert allein noch keine dauerhafte Sicherung.",
+    "Lass jemand dein Spiel ausprobieren, ohne jeden Schritt vorzusagen. Wo bleibt die Person hängen? Welche Meldung fehlt? Sammle wenige konkrete Rückmeldungen und ändere gezielt. So entsteht eine zweite Version, die nicht nur dir selbst verständlich ist.",
+    "Für deine Aufgaben beschreibst du anschließend, wo Variablen, Schleifen und Verzweigungen zusammenarbeiten. Und erinnere dich an einen echten Fehler: Was hast du beobachtet und wie bist du weitergekommen? Genau daraus wächst die Fähigkeit, eigene Ideen Schritt für Schritt umzusetzen."
+  ]
+}

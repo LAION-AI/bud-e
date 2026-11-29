@@ -1,0 +1,279 @@
+{
+  "key": "b2-g06-wie-gezielt-laesst-sich-genetische-information-veraendern",
+  "title": {
+    "de": "Wie gezielt lässt sich genetische Information verändern?",
+    "en": "How precisely can genetic information be changed?"
+  },
+  "summary": {
+    "de": "Eine gezielte Änderung im Erbgut klingt wie eine einfache Textkorrektur. Warum müssen Wirkung und mögliche Nebenfolgen trotzdem geprüft werden?",
+    "en": "A targeted genetic change sounds like a simple text correction. Why must effects and possible side effects still be checked?"
+  },
+  "icon": "🧬",
+  "accent": "indigo",
+  "minutes": 25,
+  "screens": [
+    {
+      "key": "entdecken-1",
+      "title": {
+        "de": "Reicht ein gewünschtes Merkmal als Bauanleitung?",
+        "en": "Is a desired trait enough to specify an edit?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Eine gezielte Änderung im Erbgut klingt wie eine einfache Textkorrektur. Warum müssen Wirkung und mögliche Nebenfolgen trotzdem geprüft werden? Gentechnik verändert oder überträgt genetische Information. Ein gewünschter Effekt kann aber von mehreren Genen und Bedingungen abhängen. Ziel und Wirklichkeit müssen deshalb geprüft werden. Ein versprochener Nutzen ist noch kein Beleg, dass ein Eingriff tatsächlich nur diesen Effekt erzeugt.",
+            "en": "A targeted genetic change sounds like a simple text correction. Why must effects and possible side effects still be checked? Genetic engineering changes or transfers information. Desired traits can depend on several genes and conditions. A promised benefit is not proof that an intervention produces only that effect."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Warum ist ein gewünschtes Merkmal allein noch keine vollständige Bauanleitung? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "Why is a desired trait alone not a complete instruction? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-2",
+      "title": {
+        "de": "Was unterscheidet Veränderung und Übertragung?",
+        "en": "How do editing and transfer differ?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Genome Editing ermöglicht bestimmte gezielte Veränderungen an DNA. Andere Verfahren bringen zusätzliche Sequenzen ein. Auswahl und Prüfung bleiben wichtig. Zielgenau bedeutet nicht automatisch folgenlos. Ein Modell zeigt Ablauf und Prüfpunkte, nicht eine vollständige Anleitung zur praktischen Veränderung von Organismen.",
+            "en": "Genome editing makes targeted DNA changes; other methods introduce sequences. Selection and checking remain essential. Targeted does not mean consequence-free. This is a conceptual model, not a laboratory protocol."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Was unterscheidet das Verändern einer vorhandenen Sequenz vom Einfügen zusätzlicher DNA? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "How does changing an existing sequence differ from inserting additional DNA? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-3",
+      "title": {
+        "de": "Ist jede Anwendung gleich zu beurteilen?",
+        "en": "Should every application be judged identically?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Ein genetisch veränderter Organismus in der Landwirtschaft und eine somatische Gentherapie verfolgen unterschiedliche Ziele. Somatisch betrifft Körperzellen, nicht automatisch vererbbare Änderungen der Keimbahn. Verfahren, Exposition und mögliche Folgen unterscheiden sich. Beurteile deshalb den konkreten Fall statt nur das Techniketikett.",
+            "en": "A modified crop and somatic gene therapy have different aims. Somatic concerns body cells, not automatically heritable germline change. Evaluate the particular method and exposure."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Warum ist eine Behandlung von Körperzellen nicht automatisch an Nachkommen vererbbar? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "Why is treatment of body cells not automatically inherited by descendants? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-4",
+      "title": {
+        "de": "Welche Kriterien tragen ein Urteil?",
+        "en": "Which criteria support a judgement?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Wirksamkeit, Sicherheit, ökologische Folgen, Zugang und Selbstbestimmung sind mögliche Kriterien. Sie können miteinander in Konflikt geraten. Eine begründete Empfehlung nennt offene Fragen und erforderliche Kontrollen. Das ist weder ein allgemeines Heilsversprechen noch ein pauschales Verbot jeder neuen Methode.",
+            "en": "Effectiveness, safety, ecology, access and autonomy are relevant criteria with possible trade-offs. Recommendations should state uncertainties and controls, avoiding both universal promises and blanket rejection."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Welche zwei Kriterien würdest du außer Wirksamkeit für einen erfundenen Forschungsantrag prüfen? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "Which two criteria besides effectiveness would you check for a fictional research proposal? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "zusammenhaenge",
+      "title": {
+        "de": "Was kannst du jetzt erklären?",
+        "en": "What can you explain now?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Zurück zur Einstiegsfrage: „Wie gezielt lässt sich genetische Information verändern?“ Die Merktabelle verbindet die vier Erklärungen. Wähle zwei davon und zeige, wie sie dir beim Beantworten helfen.",
+            "en": "Return to the opening question: “How precisely can genetic information be changed?” The memory table connects four explanations. Choose two and show how they help you answer it."
+          }
+        },
+        {
+          "kind": "table",
+          "caption": {
+            "de": "Vier Zusammenhänge zum Merken",
+            "en": "Four connections to remember"
+          },
+          "head": [
+            {
+              "de": "Deine Frage",
+              "en": "Your question"
+            },
+            {
+              "de": "Die wichtige Idee",
+              "en": "The important idea"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "de": "Reicht ein gewünschtes Merkmal als Bauanleitung?",
+                "en": "Is a desired trait enough to specify an edit?"
+              },
+              {
+                "de": "Gentechnik verändert oder überträgt genetische Information.",
+                "en": "Genetic engineering changes or transfers information."
+              }
+            ],
+            [
+              {
+                "de": "Was unterscheidet Veränderung und Übertragung?",
+                "en": "How do editing and transfer differ?"
+              },
+              {
+                "de": "Genome Editing ermöglicht bestimmte gezielte Veränderungen an DNA.",
+                "en": "Genome editing makes targeted DNA changes; other methods introduce sequences."
+              }
+            ],
+            [
+              {
+                "de": "Ist jede Anwendung gleich zu beurteilen?",
+                "en": "Should every application be judged identically?"
+              },
+              {
+                "de": "Ein genetisch veränderter Organismus in der Landwirtschaft und eine somatische Gentherapie verfolgen unterschiedliche Ziele.",
+                "en": "A modified crop and somatic gene therapy have different aims."
+              }
+            ],
+            [
+              {
+                "de": "Welche Kriterien tragen ein Urteil?",
+                "en": "Which criteria support a judgement?"
+              },
+              {
+                "de": "Wirksamkeit, Sicherheit, ökologische Folgen, Zugang und Selbstbestimmung sind mögliche Kriterien.",
+                "en": "Effectiveness, safety, ecology, access and autonomy are relevant criteria with possible trade-offs."
+              }
+            ]
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "🧩",
+          "title": {
+            "de": "Dein nächster Schritt",
+            "en": "Your next step"
+          },
+          "text": {
+            "de": "Beantworte die Einstiegsfrage mit zwei passenden Fachbegriffen. Ergänze ein eigenes Beispiel oder eine Frage, die noch offen ist. Danach kommen die drei Abschlussaufgaben.",
+            "en": "Answer the opening question using two relevant terms. Add your own example or an unresolved question. The three final activities follow next."
+          }
+        },
+        {
+          "kind": "sources",
+          "items": [
+            {
+              "label": {
+                "de": "Hamburg: Biologie, Studienstufe",
+                "en": "Hamburg: biology, upper secondary"
+              },
+              "url": "https://dokumente.hamburg.de/resource/blob/123038/52efc40f9172394cea670444018b89a3/biologie-gyo-2022-data.pdf#page=20"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "kind": "cloze",
+      "title": {
+        "de": "1. Lückentext",
+        "en": "1. Fill in the blanks"
+      },
+      "intro": {
+        "de": "Ergänze die acht Lücken mit passenden Begriffen aus den Erklärungen. Du darfst zurückblättern.",
+        "en": "Complete the eight gaps using terms from the explanations. You may look back."
+      },
+      "text": {
+        "de": "Zur Erinnerung: ___ verändert oder überträgt genetische Information. Ein gewünschter Effekt kann aber von mehreren ___ und Bedingungen abhängen. ___ ermöglicht bestimmte gezielte Veränderungen an DNA. Andere Verfahren bringen zusätzliche ___ ein. Ein genetisch veränderter Organismus in der Landwirtschaft und eine somatische ___ verfolgen unterschiedliche Ziele. Somatisch betrifft ___, nicht automatisch vererbbare Änderungen der Keimbahn. ___, Sicherheit, ökologische Folgen, Zugang und Selbstbestimmung sind mögliche ___.",
+        "en": "Remember: ___ changes or transfers information. Desired traits can depend on several ___ and conditions. ___ makes targeted DNA changes; other methods introduce ___. A modified crop and somatic ___ have different aims. Somatic concerns ___, not automatically heritable germline change. ___, safety, ecology, access and autonomy are relevant ___ with possible trade-offs."
+      }
+    },
+    {
+      "kind": "compare",
+      "title": {
+        "de": "2. Erklären und vergleichen",
+        "en": "2. Explain and compare"
+      },
+      "intro": {
+        "de": "Erkläre den Zusammenhang in drei bis fünf Sätzen. Nutze passende Begriffe und begründe deine Antwort.",
+        "en": "Explain the connection in three to five sentences. Use relevant terms and justify your answer."
+      },
+      "text": {
+        "de": "Vergleiche zwei Ziele: einen DNA-Abschnitt in einer Pflanze gezielt verändern und eine zusätzliche Sequenz übertragen. Welche Prüfungen bleiben in beiden Fällen nötig?",
+        "en": "Compare two aims: targeting an existing plant DNA section for change and transferring an additional sequence. Which checks remain necessary in both cases?"
+      }
+    },
+    {
+      "kind": "reflect",
+      "title": {
+        "de": "3. Deine Idee für den Alltag",
+        "en": "3. Your idea for everyday life"
+      },
+      "intro": {
+        "de": "Entwickle eine eigene Idee und begründe sie. Mehrere Antworten sind möglich; entscheidend ist deine nachvollziehbare Erklärung.",
+        "en": "Develop and justify your own idea. Several answers are possible; what matters is your reasoning."
+      },
+      "text": {
+        "de": "Schreibe eine begründete Empfehlung für einen fiktiven Forschungsantrag.",
+        "en": "Write a conditional recommendation for a fictional research proposal."
+      }
+    }
+  ]
+}

@@ -11,6 +11,13 @@
   "icon": "⚙️",
   "accent": "amber",
   "minutes": 12,
+  "podcast": {
+    "src": "/learning-audio/elektrizitaetslehre-induktion-und-generator-de.mp3",
+    "language": "de",
+    "filename": "induktion-und-generator.mp3",
+    "transcript": "/learning-audio/elektrizitaetslehre-induktion-und-generator-de.txt",
+    "durationSeconds": 298.08
+  },
   "screens": [
     {
       "key": "aenderung",

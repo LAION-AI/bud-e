@@ -1,0 +1,279 @@
+{
+  "key": "c2-x04-wie-kann-strom-eine-chemische-reaktion-erzwingen",
+  "title": {
+    "de": "Wie kann Strom eine chemische Reaktion erzwingen?",
+    "en": "How can electricity force a chemical reaction?"
+  },
+  "summary": {
+    "de": "Mit elektrischer Energie lassen sich Stoffe verändern, die sonst nicht so reagieren würden. Wie kehrt Elektrolyse den Energiefluss einer galvanischen Nutzung um?",
+    "en": "Electrical energy can drive chemical changes that would not otherwise proceed that way. How does electrolysis reverse energy flow compared with a galvanic process?"
+  },
+  "icon": "🔋",
+  "accent": "teal",
+  "minutes": 25,
+  "screens": [
+    {
+      "key": "entdecken-1",
+      "title": {
+        "de": "Was wird bei Elektrolyse zugeführt?",
+        "en": "What does electrolysis receive?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Mit elektrischer Energie lassen sich Stoffe verändern, die sonst nicht so reagieren würden. Wie kehrt Elektrolyse den Energiefluss einer galvanischen Nutzung um? Elektrolyse nutzt elektrische Energie, um passende Reaktionen anzutreiben. Eine äußere Spannungsquelle gehört zum System. Das ist nicht einfach eine galvanische Zelle mit einem neuen Namen. Richtung und Energieaustausch müssen anhand der tatsächlich ablaufenden Reaktion beschrieben werden.",
+            "en": "Electrical energy can drive chemical changes that would not otherwise proceed that way. How does electrolysis reverse energy flow compared with a galvanic process? Electrolysis uses an external electrical supply to drive reactions. It is not merely a renamed galvanic cell; reaction direction and energy exchange differ."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Welche zusätzliche Energiequelle gehört zur Elektrolyse? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "Which additional energy source belongs in electrolysis? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-2",
+      "title": {
+        "de": "Bleiben Anode und Kathode gleich definiert?",
+        "en": "Do anode and cathode keep their definitions?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Oxidation findet an der Anode statt, Reduktion an der Kathode. Die Vorzeichen unterscheiden sich vom entsprechenden galvanischen Betrieb. Elektronenweg und Ionenbewegung sind weiterhin getrennt zu betrachten. Ein Lernbild sollte deshalb mehr als nur Plus und Minus beschriften.",
+            "en": "Oxidation occurs at the anode and reduction at the cathode. Signs differ from galvanic operation. Distinguish external electrons and ionic motion; label more than plus and minus."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Warum solltest du Anode und Kathode über Reaktionen statt über Vorzeichen lernen? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "Why should anode and cathode be learned through reactions rather than signs? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-3",
+      "title": {
+        "de": "Warum braucht Rohstoffgewinnung viel Aufwand?",
+        "en": "Why can extraction require substantial energy?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Industrielle Elektrolysen können Aluminium gewinnen oder Kupfer verarbeiten und reinigen. Ausgangsstoffe, Temperatur und Verfahren unterscheiden sich. Energiebedarf ist ein wichtiger Teil des Vergleichs. Ein Symbolbild erklärt ein Prinzip, nicht den vollständigen Aufbau einer Industrieanlage.",
+            "en": "Industrial electrolysis extracts aluminium or processes copper. Materials and conditions differ. Energy demand matters; a schematic is not a complete industrial installation."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Warum kann Recycling die Energiebilanz einer Metallnutzung verändern? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "Why can recycling change the energy balance of metal use? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-4",
+      "title": {
+        "de": "Warum ist das kein unbegleiteter Heimversuch?",
+        "en": "Why is this not a home experiment?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Produkte hängen von Lösung, Elektroden und Bedingungen ab. Auch unerwartete gefährliche Stoffe können entstehen. Elektrolysiere deshalb keine unbekannten oder salzhaltigen Lösungen zu Hause. Hier vergleichst du Modelle und Daten; reale Versuche brauchen fachliche Freigabe und Aufsicht.",
+            "en": "Products depend on solution, electrodes and conditions, and may be hazardous. Do not electrolyse unknown or salty solutions at home. Real work requires approval and supervision."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Warum sind unbekannte oder salzhaltige Haushaltslösungen kein geeignetes Experimentiermaterial? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "Why are unknown or salty household solutions unsuitable for unsupervised experiments? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "zusammenhaenge",
+      "title": {
+        "de": "Was kannst du jetzt erklären?",
+        "en": "What can you explain now?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Zurück zur Einstiegsfrage: „Wie kann Strom eine chemische Reaktion erzwingen?“ Die Merktabelle verbindet die vier Erklärungen. Wähle zwei davon und zeige, wie sie dir beim Beantworten helfen.",
+            "en": "Return to the opening question: “How can electricity force a chemical reaction?” The memory table connects four explanations. Choose two and show how they help you answer it."
+          }
+        },
+        {
+          "kind": "table",
+          "caption": {
+            "de": "Vier Zusammenhänge zum Merken",
+            "en": "Four connections to remember"
+          },
+          "head": [
+            {
+              "de": "Deine Frage",
+              "en": "Your question"
+            },
+            {
+              "de": "Die wichtige Idee",
+              "en": "The important idea"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "de": "Was wird bei Elektrolyse zugeführt?",
+                "en": "What does electrolysis receive?"
+              },
+              {
+                "de": "Elektrolyse nutzt elektrische Energie, um passende Reaktionen anzutreiben.",
+                "en": "Electrolysis uses an external electrical supply to drive reactions."
+              }
+            ],
+            [
+              {
+                "de": "Bleiben Anode und Kathode gleich definiert?",
+                "en": "Do anode and cathode keep their definitions?"
+              },
+              {
+                "de": "Oxidation findet an der Anode statt, Reduktion an der Kathode.",
+                "en": "Oxidation occurs at the anode and reduction at the cathode."
+              }
+            ],
+            [
+              {
+                "de": "Warum braucht Rohstoffgewinnung viel Aufwand?",
+                "en": "Why can extraction require substantial energy?"
+              },
+              {
+                "de": "Industrielle Elektrolysen können Aluminium gewinnen oder Kupfer verarbeiten und reinigen.",
+                "en": "Industrial electrolysis extracts aluminium or processes copper."
+              }
+            ],
+            [
+              {
+                "de": "Warum ist das kein unbegleiteter Heimversuch?",
+                "en": "Why is this not a home experiment?"
+              },
+              {
+                "de": "Produkte hängen von Lösung, Elektroden und Bedingungen ab.",
+                "en": "Products depend on solution, electrodes and conditions, and may be hazardous."
+              }
+            ]
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "🧩",
+          "title": {
+            "de": "Dein nächster Schritt",
+            "en": "Your next step"
+          },
+          "text": {
+            "de": "Beantworte die Einstiegsfrage mit zwei passenden Fachbegriffen. Ergänze ein eigenes Beispiel oder eine Frage, die noch offen ist. Danach kommen die drei Abschlussaufgaben.",
+            "en": "Answer the opening question using two relevant terms. Add your own example or an unresolved question. The three final activities follow next."
+          }
+        },
+        {
+          "kind": "sources",
+          "items": [
+            {
+              "label": {
+                "de": "Hamburg: Chemie, Studienstufe",
+                "en": "Hamburg: chemistry, upper secondary"
+              },
+              "url": "https://dokumente.hamburg.de/resource/blob/123042/e19828c45238e198fc9cfc2a73777685/chemie-gyo-2022-data.pdf#page=22"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "kind": "cloze",
+      "title": {
+        "de": "1. Lückentext",
+        "en": "1. Fill in the blanks"
+      },
+      "intro": {
+        "de": "Ergänze die acht Lücken mit passenden Begriffen aus den Erklärungen. Du darfst zurückblättern.",
+        "en": "Complete the eight gaps using terms from the explanations. You may look back."
+      },
+      "text": {
+        "de": "Zur Erinnerung: ___ nutzt elektrische Energie, um passende Reaktionen anzutreiben. Eine äußere ___ gehört zum System. ___ findet an der Anode statt, Reduktion an der ___. Industrielle Elektrolysen können ___ gewinnen oder Kupfer verarbeiten und reinigen. ___ ist ein wichtiger Teil des Vergleichs. Produkte hängen von Lösung, ___ und Bedingungen ab. Hier vergleichst du Modelle und Daten; reale Versuche brauchen fachliche Freigabe und ___.",
+        "en": "Remember: ___ uses an external ___ to drive reactions. ___ occurs at the anode and reduction at the ___. Industrial electrolysis extracts ___ or processes copper. ___ matters; a schematic is not a complete industrial installation. Products depend on solution, ___ and conditions, and may be hazardous. Real work requires approval and ___."
+      }
+    },
+    {
+      "kind": "compare",
+      "title": {
+        "de": "2. Erklären und vergleichen",
+        "en": "2. Explain and compare"
+      },
+      "intro": {
+        "de": "Erkläre den Zusammenhang in drei bis fünf Sätzen. Nutze passende Begriffe und begründe deine Antwort.",
+        "en": "Explain the connection in three to five sentences. Use relevant terms and justify your answer."
+      },
+      "text": {
+        "de": "Begründe Anoden-/Kathodenreaktion.",
+        "en": "Explain electrode reaction roles in electrolysis and compare them with galvanic operation."
+      }
+    },
+    {
+      "kind": "reflect",
+      "title": {
+        "de": "3. Deine Idee für den Alltag",
+        "en": "3. Your idea for everyday life"
+      },
+      "intro": {
+        "de": "Entwickle eine eigene Idee und begründe sie. Mehrere Antworten sind möglich; entscheidend ist deine nachvollziehbare Erklärung.",
+        "en": "Develop and justify your own idea. Several answers are possible; what matters is your reasoning."
+      },
+      "text": {
+        "de": "Ein fiktiver Betrieb kann Aluminium neu gewinnen oder geeignetes Altmetall zurückgewinnen. Entwirf drei Prüffragen zu Energiebedarf, Rohstoffaufwand und Produktanforderungen. Welche Daten fehlen für eine begründete Entscheidung?",
+        "en": "A fictional company can extract aluminium or recover suitable scrap. Design three questions about energy, material inputs and product requirements. What evidence is missing for a reasoned choice?"
+      }
+    }
+  ]
+}

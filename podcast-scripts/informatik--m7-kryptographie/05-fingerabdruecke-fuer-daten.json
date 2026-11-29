@@ -1,0 +1,58 @@
+{
+  "pathFile": "05-fingerabdruecke-fuer-daten.json",
+  "title": "Fingerabdrücke für Daten",
+  "thinkingAfter": [
+    8,
+    18
+  ],
+  "coverage": {
+    "screens": [
+      "Der Fingerabdruck",
+      "Passwörter, die niemand kennt",
+      "Kurz unterschreiben, alles sichern",
+      "Der Alltag prüft mit"
+    ],
+    "cloze": [
+      "Hash",
+      "Hashwert",
+      "Zeichen",
+      "anderen",
+      "Hashwert",
+      "verändert",
+      "Passwörter",
+      "Hashwerte",
+      "zurückrechnen",
+      "Zufall",
+      "Salt",
+      "anders",
+      "Hashwert"
+    ],
+    "compare": "Zwei Shops werden gehackt: Einer speicherte Passwörter im Klartext, einer Hashes mit Salt. Vergleiche, was die Diebe jeweils erbeuten – und erkläre, warum beim zweiten trotzdem Eile geboten ist.",
+    "reflect": "Dein wichtigstes Passwort: Wie sähe eines aus, das stark ist und das du dir trotzdem merken kannst? Denke an die Satz-Methode – und erkläre, warum sie funktioniert."
+  },
+  "editorialSources": [
+    "https://pages.nist.gov/800-63-4/sp800-63b.html"
+  ],
+  "turns": [
+    "Du lädst eine Datei herunter und möchtest wissen, ob sie unverändert angekommen ist. Musst du dafür jeden einzelnen Buchstaben oder Bildpunkt vergleichen? Ein digitaler Fingerabdruck kann diese Prüfung erleichtern.",
+    "Eine Hashfunktion berechnet aus Daten einen Hashwert. Bei einer gewählten Funktion hat er eine festgelegte Länge. Derselbe Inhalt ergibt bei derselben Funktion wieder denselben Wert.",
+    "Eine kleine Inhaltsänderung erzeugt bei einer guten kryptographischen Hashfunktion normalerweise einen deutlich anderen Wert. So können Unterschiede auffallen, obwohl zwei Dateien äußerlich fast gleich aussehen.",
+    "Der Fingerabdruck ist nicht der ganze Inhalt. Verschiedene mögliche Dateien treffen auf eine begrenzte Anzahl möglicher Hashwerte. Theoretisch können deshalb unterschiedliche Daten denselben Wert haben; das nennt man Kollision.",
+    "Gute kryptographische Verfahren machen das gezielte Finden solcher passenden Kollisionen sehr schwierig. Das ist etwas anderes als eine mathematische Garantie, dass sie niemals existieren.",
+    "Für einen Downloadvergleich brauchst du außerdem eine vertrauenswürdige Angabe des erwarteten Hashwerts. Wenn ein Angreifer Datei und Vergleichswert austauscht, hilft bloßes Vergleichen der beiden falschen Dinge nicht.",
+    "Ein abweichender Wert zeigt: Die Dateien stimmen nicht überein. Das beweist noch nicht, ob ein Übertragungsfehler, eine neue Version oder ein Angriff die Ursache ist. Nutze zunächst keine unklare Datei.",
+    "Ein Anbieter speichert dein Passwort nur als Hash. Bedeutet das automatisch, dass ein Dieb es nach einem Datenleck nicht mehr herausfinden kann? Denk an ein sehr leicht zu ratendes Passwort.",
+    "Ein Hash ist keine gewöhnliche rückgängig machbare Verschlüsselung. Angreifer können aber mögliche Passwörter durchprobieren, deren Hashwerte berechnen und mit dem gestohlenen Wert vergleichen.",
+    "Darum bleiben kurze bekannte Passwörter schwach. Dass niemand den Hash bequem rückwärts ausrechnen kann, verhindert dieses Vorwärtsraten nicht. Genau dieser Unterschied ist bei Passwortsicherheit wichtig.",
+    "Ein Salt ist ein zusätzlicher zufälliger Wert pro gespeichertem Passwort. Er muss nicht selbst geheim sein. Er sorgt dafür, dass gleiche Passwörter nicht einfach überall denselben gespeicherten Prüfwert liefern.",
+    "Für Passwörter braucht es außerdem geeignete spezielle Hashverfahren mit einstellbarem Rechenaufwand. Ein bloßer schneller Datei-Hash mit Salt ist noch keine gute Passwortspeicherung.",
+    "Der zusätzliche Aufwand soll viele Rateversuche teuer machen. Er macht ein schwaches Passwort nicht magisch stark, verbessert aber den Schutz der gespeicherten Prüfdaten.",
+    "Eine Signatur kann einen Hashwert als Teil ihres Verfahrens verwenden. Dadurch lässt sich auch eine lange Nachricht effizient auf Unverändertheit prüfen. Die Details unterscheiden sich nach Signaturverfahren.",
+    "Der Hashwert allein sagt nicht, wer die Nachricht erstellt hat. Für Echtheit brauchst du zusätzliche Mechanismen wie eine richtig geprüfte digitale Signatur. Fingerabdruck und Unterschrift erfüllen unterschiedliche Aufgaben.",
+    "Für die Vergleichsaufgabe stellst du Klartextspeicherung und geeignete gesalzene Passwort-Hashes gegenüber. Was erhält ein Dieb unmittelbar? Was müsste er zusätzlich raten oder berechnen?",
+    "Auch beim zweiten Anbieter kann rasches Reagieren nötig sein. Ändere ein betroffenes Passwort und prüfe Wiederverwendung bei anderen Diensten. Ein einzigartiges Passwort verhindert, dass derselbe Fund mehrere Konten öffnet.",
+    "Wie könnte ein starkes und gut benutzbares Passwort aussehen, ohne es hier zu verraten? Denk an eine lange einmalige Passphrase oder einen Passwortmanager. Eine bekannte Liedzeile allein ist leicht vorhersehbar.",
+    "Für diese Aufgabe schreibst du niemals dein echtes wichtigstes Passwort auf. Beschreibe nur die Methode. Zusätzliche Anmeldefaktoren können Konten weiter schützen, ersetzen aber nicht jede andere Schutzmaßnahme.",
+    "Du kannst jetzt erklären, was ein Hash zeigt und was nicht. Er hilft beim Vergleichen und beim sicheren Prüfen, aber weder Identität noch Passwortschutz entstehen allein durch das Wort Fingerabdruck."
+  ]
+}

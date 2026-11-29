@@ -1,0 +1,55 @@
+{
+  "pathFile": "08-kette-der-alle-trauen.json",
+  "title": "Die Kette, der alle trauen",
+  "thinkingAfter": [
+    8,
+    18
+  ],
+  "coverage": {
+    "screens": [
+      "Das Kassenbuch für alle",
+      "Der Strompreis der Wahrheit",
+      "Wahrheit ohne Mitte"
+    ],
+    "cloze": [
+      "Kassenbuch",
+      "prüfen",
+      "unbemerkt ändern",
+      "Hashwert",
+      "Kette",
+      "ändert",
+      "Nachfolger",
+      "Übereinkunft",
+      "Rechner",
+      "Energie",
+      "Länder",
+      "Misstrauen",
+      "Zertifikate"
+    ],
+    "compare": "Eine Bank und eine Blockchain verwalten beide Geld. Vergleiche, wo jeweils die Wahrheit steht – und erkläre, was passiert, wenn dort jemand schummelt.",
+    "reflect": "Dein Zeugnis als Eintrag, den niemand fälschen kann – gut oder gruselig? Wer dürfte es lesen, wer nie – und wer entscheidet das?"
+  },
+  "editorialSources": [],
+  "turns": [
+    "Mehrere fremde Personen wollen ein gemeinsames Kassenbuch führen, ohne einer einzigen zentralen Stelle alle Macht zu geben. Wie können sie sich darauf einigen, welche Einträge zur gültigen Geschichte gehören?",
+    "Eine Blockchain ordnet Daten in verketteten Blöcken. Ein Block verweist mit einem kryptographischen Hash auf den vorherigen. Damit entsteht eine überprüfbare Verbindung entlang der gespeicherten Geschichte.",
+    "Verändert sich ein älterer Block, passt sein bisheriger Fingerabdruck nicht mehr. Die nachfolgenden Verweise müssten angepasst werden. Das macht Manipulationen erkennbar, aber die Hashkette allein bestimmt noch keine gemeinsame Wahrheit.",
+    "Dafür braucht das Netzwerk zusätzlich ein Konsensverfahren. Es legt fest, welche gültige Folge die Beteiligten akzeptieren. Regeln und Annahmen dieses Verfahrens sind ein wesentlicher Teil der Sicherheit.",
+    "Mehrere Rechner können Kopien prüfen und weitergeben. Viele Kopien allein verhindern aber noch keinen Angriff. Entscheidend ist, wie widersprüchliche Vorschläge behandelt werden und wer welche Einflussmöglichkeiten hat.",
+    "Bitcoin verwendet dafür unter anderem Proof of Work. Das bedeutet Rechenarbeitsnachweis. Beim Erstellen neuer Blöcke wird ein aufwendiger Suchprozess benutzt, dessen Ergebnis vergleichsweise leicht überprüfbar ist.",
+    "Dieser Aufwand kostet elektrische Energie. Seine Höhe verändert sich mit Technik und Teilnahme. Für eine konkrete Verbrauchszahl brauchst du deshalb einen datierten, nachvollziehbaren Beleg statt einer zeitlosen Vergleichszahl.",
+    "Wenn ein Eintrag fälschlich behauptet, ein Paket sei geliefert worden: Beweist seine unveränderte Speicherung, dass die Lieferung wirklich stattgefunden hat? Überlege den Unterschied zwischen zuverlässigem Aufbewahren und richtiger Eingabe.",
+    "Eine Blockchain kann falsche Angaben unverändert aufbewahren. Für Ereignisse außerhalb des Systems brauchst du verlässliche Erfassung und Kontrolle. Eine fälschungserschwerende Geschichte macht nicht jede Behauptung in ihr wahr.",
+    "Auch Rückabwicklungen, Mehrheitsangriffe oder Fehler in Anwendungen müssen betrachtet werden. Unmöglich zu fälschen wäre zu absolut. Die Sicherheit gilt unter bestimmten technischen und organisatorischen Annahmen.",
+    "Andere Systeme nutzen beispielsweise Proof of Stake. Dabei spielen hinterlegte Einsätze und Regeln für Beteiligte eine Rolle. Nicht jede Blockchain benötigt denselben energieaufwendigen Suchprozess wie Bitcoin.",
+    "Ein Vergleich muss daher das konkrete Verfahren nennen. Energieverbrauch, Dezentralität, Kosten und Einflussverteilung können unterschiedlich ausfallen. Ein einziges Werbewort beantwortet diese Fragen nicht.",
+    "Eine zentrale Datenbank kann für viele Aufgaben einfacher und sinnvoller sein. Wenn eine zuständige vertrauenswürdige Stelle ohnehin alle Einträge freigibt, braucht es nicht automatisch eine öffentliche Kette.",
+    "Bei einer Bank ist Verantwortung an Institutionen und Regeln gebunden. In einem Blockchain-System hängt sie anders verteilt von Software, Teilnehmern und Konsens ab. Vertrauen verschwindet nicht, seine Grundlagen verändern sich.",
+    "Für die Vergleichsaufgabe beschreibst du, wo jeweils Buchungen festgehalten und Änderungen kontrolliert werden. Was passiert bei einem fehlerhaften Eintrag? Wer kann ihn erkennen und wie wird eine Korrektur sichtbar?",
+    "Lieferketten und Zeugnisnachweise sind denkbare Anwendungen. Dabei musst du weiterhin nach Herkunft, Zugang und Korrektur fragen. Ein Hash kann einen Nachweis prüfen helfen, ohne dass der ganze Inhalt öffentlich gespeichert werden muss.",
+    "Gerade persönliche Daten sollten nicht leichtfertig unveränderlich veröffentlicht werden. Zugriffsbeschränkung und Verschlüsselung lösen nicht automatisch jede spätere Löschungs- oder Datenschutzfrage.",
+    "Dein Zeugnis bleibt als Nachweis verfügbar, aber eine Bewertung war falsch. Wie sollte eine Korrektur funktionieren, wer darf sie sehen und wer nicht? Entwirf eine nachvollziehbare Regel für diesen Konflikt.",
+    "Auch Wahlen werden durch eine Blockchain nicht automatisch sicher. Geheime Stimmabgabe, freie Entscheidung und Schutz vor Manipulation sind zusätzliche anspruchsvolle Aufgaben. Sichtbare Einträge allein garantieren keine faire Abstimmung.",
+    "Du kannst nun die spannende Idee und ihre Grenzen erklären: verknüpfte Daten, gemeinsame Prüfregeln und verteilte Aufzeichnung. Eine Blockchain kann bestimmte Probleme lösen, aber weder perfekte Wahrheit noch grenzenlose Sicherheit herbeizaubern."
+  ]
+}

@@ -1,0 +1,1476 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-11-08",
+  "scope": "Hamburg: 140 Fachpfade plus zwei NWT-Ergänzungen; fünf Inhaltsseiten und eine Abschlussseite je Pfad. Konzeptuelle Einführung, kein Ersatz für praktischen Unterricht oder zusätzliche Rechenübungen.",
+  "plan": "docs/biologie-chemie-lernpfadplan-hamburg-20261108.md",
+  "expected": {
+    "biologie": 77,
+    "chemie": 63,
+    "nwtAdditions": 2,
+    "contentScreensPerPath": 5,
+    "totalPagesPerPath": 6
+  },
+  "verification": {
+    "date": "2026-11-08",
+    "catalogue": {
+      "buddy": {
+        "biology": 77,
+        "chemistry": 63,
+        "nwt": 20,
+        "errors": 0,
+        "warnings": 0
+      },
+      "schoolBuddy": {
+        "biology": 77,
+        "chemistry": 63,
+        "nwt": 20,
+        "errors": 0,
+        "warnings": 0
+      }
+    },
+    "browser": {
+      "desktopPathsPerApp": 142,
+      "pagesPerPath": 6,
+      "mobileSamples": [
+        "B1-Z03",
+        "C2-O01",
+        "C2-S03",
+        "NT-K01"
+      ],
+      "javascriptErrors": 0
+    },
+    "regressionTestsPerApp": 21
+  },
+  "readabilityReview": {
+    "date": "2026-11-08",
+    "report": "docs/biologie-chemie-readability-review-20261108.json",
+    "pathsReviewed": 142,
+    "contentSpecificThinkPrompts": 568,
+    "finalActivitiesRevised": 259,
+    "memoryTableCellsImproved": 27,
+    "browserCheckedInBothApps": true,
+    "previousVersionBackedUpLocally": true
+  },
+  "paths": [
+    {
+      "id": "B1-Z01",
+      "key": "b1-z01-was-haben-deine-haut-und-ein-blatt-gemeinsam",
+      "subject": "biologie",
+      "module": "01-zellen",
+      "file": "learning-paths/biologie/01-zellen/01-b1-z-01.json",
+      "title": "Was haben deine Haut und ein Blatt gemeinsam?",
+      "level": "sek1",
+      "pages": 6
+    },
+    {
+      "id": "B1-Z02",
+      "key": "b1-z02-wie-machst-du-etwas-sichtbar-das-du-nicht-sehen-kannst",
+      "subject": "biologie",
+      "module": "01-zellen",
+      "file": "learning-paths/biologie/01-zellen/02-b1-z-02.json",
+      "title": "Wie machst du etwas sichtbar, das du nicht sehen kannst?",
+      "level": "sek1",
+      "pages": 6
+    },
+    {
+      "id": "B1-Z03",
+      "key": "b1-z03-warum-kann-eine-pflanzenzelle-mehr-als-eine-hautzelle",
+      "subject": "biologie",
+      "module": "01-zellen",
+      "file": "learning-paths/biologie/01-zellen/03-b1-z-03.json",
+      "title": "Warum kann eine Pflanzenzelle mehr als eine Hautzelle?",
+      "level": "sek1",
+      "pages": 6
+    },
+    {
+      "id": "B1-Z04",
+      "key": "b1-z04-wie-arbeitet-die-kleine-stadt-in-deiner-zelle",
+      "subject": "biologie",
+      "module": "01-zellen",
+      "file": "learning-paths/biologie/01-zellen/04-b1-z-04.json",
+      "title": "Wie arbeitet die kleine Stadt in deiner Zelle?",
+      "level": "sek1",
+      "pages": 6
+    },
+    {
+      "id": "B1-Z05",
+      "key": "b1-z05-warum-wird-ein-salatblatt-in-salz-weich",
+      "subject": "biologie",
+      "module": "01-zellen",
+      "file": "learning-paths/biologie/01-zellen/05-b1-z-05.json",
+      "title": "Warum wird ein Salatblatt in Salz weich?",
+      "level": "sek1",
+      "pages": 6
+    },
+    {
+      "id": "B1-K01",
+      "key": "b1-k01-wohin-verschwindet-dein-pausenbrot",
+      "subject": "biologie",
+      "module": "02-koerper",
+      "file": "learning-paths/biologie/02-koerper/01-b1-k-01.json",
+      "title": "Wohin verschwindet dein Pausenbrot?",
+      "level": "sek1",
+      "pages": 6
+    },
+    {
+      "id": "B1-K02",
+      "key": "b1-k02-warum-atmest-du-nach-dem-sprint-schneller",
+      "subject": "biologie",
+      "module": "02-koerper",
+      "file": "learning-paths/biologie/02-koerper/02-b1-k-02.json",
+      "title": "Warum atmest du nach dem Sprint schneller?",
+      "level": "sek1",
+      "pages": 6
+    },
+    {
+      "id": "B1-K03",
+      "key": "b1-k03-wie-kommt-sauerstoff-bis-in-deinen-kleinen-zeh",
+      "subject": "biologie",
+      "module": "02-koerper",
+      "file": "learning-paths/biologie/02-koerper/03-b1-k-03.json",
+      "title": "Wie kommt Sauerstoff bis in deinen kleinen Zeh?",
+      "level": "sek1",
+      "pages": 6
+    },
+    {
+      "id": "B1-K04",
+      "key": "b1-k04-warum-ist-gesund-mehr-als-eine-zahl-auf-der-packung",
+      "subject": "biologie",
+      "module": "02-koerper",
+      "file": "learning-paths/biologie/02-koerper/04-b1-k-04.json",
+      "title": "Warum ist „gesund“ mehr als eine Zahl auf der Packung?",
+      "level": "sek1",
+      "pages": 6
+    },
+    {
+      "id": "B1-P01",
+      "key": "b1-p01-wie-wird-aus-luft-ein-stueck-baum",
+      "subject": "biologie",
+      "module": "03-pflanzen-und-energie",
+      "file": "learning-paths/biologie/03-pflanzen-und-energie/01-b1-p-01.json",
+      "title": "Wie wird aus Luft ein Stück Baum?",
+      "level": "sek1",
+      "pages": 6
+    },
+    {
+      "id": "B1-P02",
+      "key": "b1-p02-warum-brauchen-auch-pflanzen-eine-energieversorgung",
+      "subject": "biologie",
+      "module": "03-pflanzen-und-energie",
+      "file": "learning-paths/biologie/03-pflanzen-und-energie/02-b1-p-02.json",
+      "title": "Warum brauchen auch Pflanzen eine Energieversorgung?",
+      "level": "sek1",
+      "pages": 6
+    },
+    {
+      "id": "B1-P03",
+      "key": "b1-p03-wie-findest-du-heraus-was-eine-pflanze-wirklich-braucht",
+      "subject": "biologie",
+      "module": "03-pflanzen-und-energie",
+      "file": "learning-paths/biologie/03-pflanzen-und-energie/03-b1-p-03.json",
+      "title": "Wie findest du heraus, was eine Pflanze wirklich braucht?",
+      "level": "sek1",
+      "pages": 6
+    },
+    {
+      "id": "B1-P04",
+      "key": "b1-p04-warum-geht-ein-hefeteig-auf",
+      "subject": "biologie",
+      "module": "03-pflanzen-und-energie",
+      "file": "learning-paths/biologie/03-pflanzen-und-energie/04-b1-p-04.json",
+      "title": "Warum geht ein Hefeteig auf?",
+      "level": "sek1",
+      "pages": 6
+    },
+    {
+      "id": "B1-O01",
+      "key": "b1-o01-wie-viel-wildnis-steckt-zwischen-schulhofplatten",
+      "subject": "biologie",
+      "module": "04-lebensraeume",
+      "file": "learning-paths/biologie/04-lebensraeume/01-b1-o-01.json",
+      "title": "Wie viel Wildnis steckt zwischen Schulhofplatten?",
+      "level": "sek1",
+      "pages": 6
+    },
+    {
+      "id": "B1-O02",
+      "key": "b1-o02-warum-sind-insekten-mehr-als-nervige-krabbeltiere",
+      "subject": "biologie",
+      "module": "04-lebensraeume",
+      "file": "learning-paths/biologie/04-lebensraeume/02-b1-o-02.json",
+      "title": "Warum sind Insekten mehr als nervige Krabbeltiere?",
+      "level": "sek1",
+      "pages": 6
+    },
+    {
+      "id": "B1-O03",
+      "key": "b1-o03-warum-kann-eine-beziehung-beiden-helfen-oder-nur-einem",
+      "subject": "biologie",
+      "module": "04-lebensraeume",
+      "file": "learning-paths/biologie/04-lebensraeume/03-b1-o-03.json",
+      "title": "Warum kann eine Beziehung beiden helfen – oder nur einem?",
+      "level": "sek1",
+      "pages": 6
+    },
+    {
+      "id": "B1-O04",
+      "key": "b1-o04-wer-raeumt-das-laub-weg-wenn-niemand-fegt",
+      "subject": "biologie",
+      "module": "04-lebensraeume",
+      "file": "learning-paths/biologie/04-lebensraeume/04-b1-o-04.json",
+      "title": "Wer räumt das Laub weg, wenn niemand fegt?",
+      "level": "sek1",
+      "pages": 6
+    },
+    {
+      "id": "B1-O05",
+      "key": "b1-o05-warum-waechst-dieselbe-pflanze-nicht-ueberall-gleich-gut",
+      "subject": "biologie",
+      "module": "04-lebensraeume",
+      "file": "learning-paths/biologie/04-lebensraeume/05-b1-o-05.json",
+      "title": "Warum wächst dieselbe Pflanze nicht überall gleich gut?",
+      "level": "sek1",
+      "pages": 6
+    },
+    {
+      "id": "B1-O06",
+      "key": "b1-o06-kann-ein-schulessen-etwas-mit-artenvielfalt-zu-tun-haben",
+      "subject": "biologie",
+      "module": "04-lebensraeume",
+      "file": "learning-paths/biologie/04-lebensraeume/06-b1-o-06.json",
+      "title": "Kann ein Schulessen etwas mit Artenvielfalt zu tun haben?",
+      "level": "sek1",
+      "pages": 6
+    },
+    {
+      "id": "B1-I01",
+      "key": "b1-i01-warum-ist-nicht-jeder-schnupfen-derselbe-gegner",
+      "subject": "biologie",
+      "module": "05-blut-und-abwehr",
+      "file": "learning-paths/biologie/05-blut-und-abwehr/01-b1-i-01.json",
+      "title": "Warum ist nicht jeder Schnupfen derselbe Gegner?",
+      "level": "sek1",
+      "pages": 6
+    },
+    {
+      "id": "B1-I02",
+      "key": "b1-i02-woher-weiss-dein-koerper-was-nicht-zu-ihm-gehoert",
+      "subject": "biologie",
+      "module": "05-blut-und-abwehr",
+      "file": "learning-paths/biologie/05-blut-und-abwehr/02-b1-i-02.json",
+      "title": "Woher weiß dein Körper, was nicht zu ihm gehört?",
+      "level": "sek1",
+      "pages": 6
+    },
+    {
+      "id": "B1-I03",
+      "key": "b1-i03-wie-kann-eine-vorbereitung-schuetzen-bevor-etwas-passiert",
+      "subject": "biologie",
+      "module": "05-blut-und-abwehr",
+      "file": "learning-paths/biologie/05-blut-und-abwehr/03-b1-i-03.json",
+      "title": "Wie kann eine Vorbereitung schützen, bevor etwas passiert?",
+      "level": "sek1",
+      "pages": 6
+    },
+    {
+      "id": "B1-I04",
+      "key": "b1-i04-warum-kann-blutspenden-nicht-einfach-irgendwie-passen",
+      "subject": "biologie",
+      "module": "05-blut-und-abwehr",
+      "file": "learning-paths/biologie/05-blut-und-abwehr/04-b1-i-04.json",
+      "title": "Warum kann Blutspenden nicht einfach „irgendwie passen“?",
+      "level": "sek1",
+      "pages": 6
+    },
+    {
+      "id": "B1-I05",
+      "key": "b1-i05-wie-wird-aus-vielen-informationen-eine-faire-gesundheitsentscheidung",
+      "subject": "biologie",
+      "module": "05-blut-und-abwehr",
+      "file": "learning-paths/biologie/05-blut-und-abwehr/05-b1-i-05.json",
+      "title": "Wie wird aus vielen Informationen eine faire Gesundheitsentscheidung?",
+      "level": "sek1",
+      "pages": 6
+    },
+    {
+      "id": "B1-N01",
+      "key": "b1-n01-sieht-dein-gehirn-wirklich-alles-was-dein-auge-sieht",
+      "subject": "biologie",
+      "module": "06-sinne-und-regulation",
+      "file": "learning-paths/biologie/06-sinne-und-regulation/01-b1-n-01.json",
+      "title": "Sieht dein Gehirn wirklich alles, was dein Auge sieht?",
+      "level": "sek1",
+      "pages": 6
+    },
+    {
+      "id": "B1-N02",
+      "key": "b1-n02-wie-stellt-dein-auge-auf-die-tafel-scharf",
+      "subject": "biologie",
+      "module": "06-sinne-und-regulation",
+      "file": "learning-paths/biologie/06-sinne-und-regulation/02-b1-n-02.json",
+      "title": "Wie stellt dein Auge auf die Tafel scharf?",
+      "level": "sek1",
+      "pages": 6
+    },
+    {
+      "id": "B1-N03",
+      "key": "b1-n03-warum-ziehst-du-die-hand-manchmal-schneller-weg-als-du-nachdenkst",
+      "subject": "biologie",
+      "module": "06-sinne-und-regulation",
+      "file": "learning-paths/biologie/06-sinne-und-regulation/03-b1-n-03.json",
+      "title": "Warum ziehst du die Hand manchmal schneller weg, als du nachdenkst?",
+      "level": "sek1",
+      "pages": 6
+    },
+    {
+      "id": "B1-N04",
+      "key": "b1-n04-warum-bleibt-dein-blutzucker-nicht-einfach-immer-gleich",
+      "subject": "biologie",
+      "module": "06-sinne-und-regulation",
+      "file": "learning-paths/biologie/06-sinne-und-regulation/04-b1-n-04.json",
+      "title": "Warum bleibt dein Blutzucker nicht einfach immer gleich?",
+      "level": "sek1",
+      "pages": 6
+    },
+    {
+      "id": "B1-N05",
+      "key": "b1-n05-warum-macht-gewohnheit-noch-lange-nicht-frei",
+      "subject": "biologie",
+      "module": "06-sinne-und-regulation",
+      "file": "learning-paths/biologie/06-sinne-und-regulation/05-b1-n-05.json",
+      "title": "Warum macht Gewohnheit noch lange nicht frei?",
+      "level": "sek1",
+      "pages": 6
+    },
+    {
+      "id": "B1-S01",
+      "key": "b1-s01-warum-veraendert-sich-nicht-jeder-koerper-zur-gleichen-zeit",
+      "subject": "biologie",
+      "module": "07-koerper-und-entwicklung",
+      "file": "learning-paths/biologie/07-koerper-und-entwicklung/01-b1-s-01.json",
+      "title": "Warum verändert sich nicht jeder Körper zur gleichen Zeit?",
+      "level": "sek1",
+      "pages": 6
+    },
+    {
+      "id": "B1-S02",
+      "key": "b1-s02-wie-beginnt-ein-neues-leben-und-welche-informationen-braucht-man-dafue",
+      "subject": "biologie",
+      "module": "07-koerper-und-entwicklung",
+      "file": "learning-paths/biologie/07-koerper-und-entwicklung/02-b1-s-02.json",
+      "title": "Wie beginnt ein neues Leben – und welche Informationen braucht man dafür?",
+      "level": "sek1",
+      "pages": 6
+    },
+    {
+      "id": "B1-S03",
+      "key": "b1-s03-warum-schuetzt-nicht-jedes-verhuetungsmittel-vor-allem",
+      "subject": "biologie",
+      "module": "07-koerper-und-entwicklung",
+      "file": "learning-paths/biologie/07-koerper-und-entwicklung/03-b1-s-03.json",
+      "title": "Warum schützt nicht jedes Verhütungsmittel vor allem?",
+      "level": "sek1",
+      "pages": 6
+    },
+    {
+      "id": "B1-S04",
+      "key": "b1-s04-wie-passen-wissen-ueber-den-koerper-und-respekt-zusammen",
+      "subject": "biologie",
+      "module": "07-koerper-und-entwicklung",
+      "file": "learning-paths/biologie/07-koerper-und-entwicklung/04-b1-s-04.json",
+      "title": "Wie passen Wissen über den Körper und Respekt zusammen?",
+      "level": "sek1",
+      "pages": 6
+    },
+    {
+      "id": "B1-G01",
+      "key": "b1-g01-warum-aehneln-geschwister-einander-und-sind-trotzdem-verschieden",
+      "subject": "biologie",
+      "module": "08-vererbung",
+      "file": "learning-paths/biologie/08-vererbung/01-b1-g-01.json",
+      "title": "Warum ähneln Geschwister einander – und sind trotzdem verschieden?",
+      "level": "sek1",
+      "pages": 6
+    },
+    {
+      "id": "B1-G02",
+      "key": "b1-g02-wie-wachsen-deine-zellen-ohne-die-anleitung-zu-verlieren",
+      "subject": "biologie",
+      "module": "08-vererbung",
+      "file": "learning-paths/biologie/08-vererbung/02-b1-g-02.json",
+      "title": "Wie wachsen deine Zellen, ohne die Anleitung zu verlieren?",
+      "level": "sek1",
+      "pages": 6
+    },
+    {
+      "id": "B1-G03",
+      "key": "b1-g03-warum-wird-bei-jeder-generation-nicht-alles-einfach-doppelt",
+      "subject": "biologie",
+      "module": "08-vererbung",
+      "file": "learning-paths/biologie/08-vererbung/03-b1-g-03.json",
+      "title": "Warum wird bei jeder Generation nicht alles einfach doppelt?",
+      "level": "sek1",
+      "pages": 6
+    },
+    {
+      "id": "B1-G04",
+      "key": "b1-g04-warum-ist-eine-wahrscheinlichkeit-kein-versprechen",
+      "subject": "biologie",
+      "module": "08-vererbung",
+      "file": "learning-paths/biologie/08-vererbung/04-b1-g-04.json",
+      "title": "Warum ist eine Wahrscheinlichkeit kein Versprechen?",
+      "level": "sek1",
+      "pages": 6
+    },
+    {
+      "id": "B1-G05",
+      "key": "b1-g05-wie-kopiert-eine-zelle-ihre-dna",
+      "subject": "biologie",
+      "module": "08-vererbung",
+      "file": "learning-paths/biologie/08-vererbung/05-b1-g-05.json",
+      "title": "Wie kopiert eine Zelle ihre DNA?",
+      "level": "sek1",
+      "pages": 6
+    },
+    {
+      "id": "B1-G06",
+      "key": "b1-g06-wie-wird-aus-einer-dna-information-ein-protein",
+      "subject": "biologie",
+      "module": "08-vererbung",
+      "file": "learning-paths/biologie/08-vererbung/06-b1-g-06.json",
+      "title": "Wie wird aus einer DNA-Information ein Protein?",
+      "level": "sek1",
+      "pages": 6
+    },
+    {
+      "id": "B1-G07",
+      "key": "b1-g07-was-bedeutet-ein-veraenderter-bauplan-und-was-nicht",
+      "subject": "biologie",
+      "module": "08-vererbung",
+      "file": "learning-paths/biologie/08-vererbung/07-b1-g-07.json",
+      "title": "Was bedeutet ein veränderter Bauplan – und was nicht?",
+      "level": "sek1",
+      "pages": 6
+    },
+    {
+      "id": "B1-V01",
+      "key": "b1-v01-woher-wissen-wir-dass-arten-nicht-immer-gleich-waren",
+      "subject": "biologie",
+      "module": "09-evolution",
+      "file": "learning-paths/biologie/09-evolution/01-b1-v-01.json",
+      "title": "Woher wissen wir, dass Arten nicht immer gleich waren?",
+      "level": "sek1",
+      "pages": 6
+    },
+    {
+      "id": "B1-V02",
+      "key": "b1-v02-warum-werden-manche-bakterien-gegen-ein-mittel-unempfindlich",
+      "subject": "biologie",
+      "module": "09-evolution",
+      "file": "learning-paths/biologie/09-evolution/02-b1-v-02.json",
+      "title": "Warum werden manche Bakterien gegen ein Mittel unempfindlich?",
+      "level": "sek1",
+      "pages": 6
+    },
+    {
+      "id": "B1-V03",
+      "key": "b1-v03-wie-koennen-aus-verwandten-verschiedene-arten-werden",
+      "subject": "biologie",
+      "module": "09-evolution",
+      "file": "learning-paths/biologie/09-evolution/03-b1-v-03.json",
+      "title": "Wie können aus Verwandten verschiedene Arten werden?",
+      "level": "sek1",
+      "pages": 6
+    },
+    {
+      "id": "B1-V04",
+      "key": "b1-v04-warum-ist-ein-stammbaum-keine-rangliste",
+      "subject": "biologie",
+      "module": "09-evolution",
+      "file": "learning-paths/biologie/09-evolution/04-b1-v-04.json",
+      "title": "Warum ist ein Stammbaum keine Rangliste?",
+      "level": "sek1",
+      "pages": 6
+    },
+    {
+      "id": "B1-V05",
+      "key": "b1-v05-was-wissen-wir-ueber-die-ersten-lebewesen-und-was-bleibt-offen",
+      "subject": "biologie",
+      "module": "09-evolution",
+      "file": "learning-paths/biologie/09-evolution/05-b1-v-05.json",
+      "title": "Was wissen wir über die ersten Lebewesen – und was bleibt offen?",
+      "level": "sek1",
+      "pages": 6
+    },
+    {
+      "id": "B2-E01",
+      "key": "b2-e01-warum-arbeitet-ein-enzym-nicht-bei-jeder-temperatur-gleich-gut",
+      "subject": "biologie",
+      "module": "s2-01-stoffwechsel",
+      "file": "learning-paths/biologie/s2-01-stoffwechsel/01-b2-e-01.json",
+      "title": "Warum arbeitet ein Enzym nicht bei jeder Temperatur gleich gut?",
+      "level": "sek2",
+      "pages": 6
+    },
+    {
+      "id": "B2-E02",
+      "key": "b2-e02-wie-bezahlt-eine-zelle-ihre-arbeit",
+      "subject": "biologie",
+      "module": "s2-01-stoffwechsel",
+      "file": "learning-paths/biologie/s2-01-stoffwechsel/02-b2-e-02.json",
+      "title": "Wie bezahlt eine Zelle ihre Arbeit?",
+      "level": "sek2",
+      "pages": 6
+    },
+    {
+      "id": "B2-E03",
+      "key": "b2-e03-warum-sieht-ein-blatt-gruen-aus-obwohl-es-licht-braucht",
+      "subject": "biologie",
+      "module": "s2-01-stoffwechsel",
+      "file": "learning-paths/biologie/s2-01-stoffwechsel/03-b2-e-03.json",
+      "title": "Warum sieht ein Blatt grün aus, obwohl es Licht braucht?",
+      "level": "sek2",
+      "pages": 6
+    },
+    {
+      "id": "B2-E04",
+      "key": "b2-e04-wie-wird-aus-licht-eine-nutzbare-energieuebertragung",
+      "subject": "biologie",
+      "module": "s2-01-stoffwechsel",
+      "file": "learning-paths/biologie/s2-01-stoffwechsel/04-b2-e-04.json",
+      "title": "Wie wird aus Licht eine nutzbare Energieübertragung?",
+      "level": "sek2",
+      "pages": 6
+    },
+    {
+      "id": "B2-E05",
+      "key": "b2-e05-wie-wird-aus-kohlenstoffdioxid-pflanzliche-biomasse",
+      "subject": "biologie",
+      "module": "s2-01-stoffwechsel",
+      "file": "learning-paths/biologie/s2-01-stoffwechsel/05-b2-e-05.json",
+      "title": "Wie wird aus Kohlenstoffdioxid pflanzliche Biomasse?",
+      "level": "sek2",
+      "pages": 6
+    },
+    {
+      "id": "B2-E06",
+      "key": "b2-e06-wie-wird-energie-aus-nahrung-fuer-zellen-nutzbar",
+      "subject": "biologie",
+      "module": "s2-01-stoffwechsel",
+      "file": "learning-paths/biologie/s2-01-stoffwechsel/06-b2-e-06.json",
+      "title": "Wie wird Energie aus Nahrung für Zellen nutzbar?",
+      "level": "sek2",
+      "pages": 6
+    },
+    {
+      "id": "B2-E07",
+      "key": "b2-e07-warum-kann-stoffwechsel-auch-ohne-sauerstoff-weitergehen",
+      "subject": "biologie",
+      "module": "s2-01-stoffwechsel",
+      "file": "learning-paths/biologie/s2-01-stoffwechsel/07-b2-e-07.json",
+      "title": "Warum kann Stoffwechsel auch ohne Sauerstoff weitergehen?",
+      "level": "sek2",
+      "pages": 6
+    },
+    {
+      "id": "B2-N01",
+      "key": "b2-n01-wie-entsteht-eine-elektrische-nachricht-in-einer-zelle",
+      "subject": "biologie",
+      "module": "s2-02-neurobiologie",
+      "file": "learning-paths/biologie/s2-02-neurobiologie/01-b2-n-01.json",
+      "title": "Wie entsteht eine elektrische Nachricht in einer Zelle?",
+      "level": "sek2",
+      "pages": 6
+    },
+    {
+      "id": "B2-N02",
+      "key": "b2-n02-warum-kommen-manche-nervensignale-schneller-an",
+      "subject": "biologie",
+      "module": "s2-02-neurobiologie",
+      "file": "learning-paths/biologie/s2-02-neurobiologie/02-b2-n-02.json",
+      "title": "Warum kommen manche Nervensignale schneller an?",
+      "level": "sek2",
+      "pages": 6
+    },
+    {
+      "id": "B2-N03",
+      "key": "b2-n03-wie-kommt-ein-nervensignal-ueber-einen-spalt",
+      "subject": "biologie",
+      "module": "s2-02-neurobiologie",
+      "file": "learning-paths/biologie/s2-02-neurobiologie/03-b2-n-03.json",
+      "title": "Wie kommt ein Nervensignal über einen Spalt?",
+      "level": "sek2",
+      "pages": 6
+    },
+    {
+      "id": "B2-N04",
+      "key": "b2-n04-wie-wird-aus-licht-oder-druck-ein-nervensignal",
+      "subject": "biologie",
+      "module": "s2-02-neurobiologie",
+      "file": "learning-paths/biologie/s2-02-neurobiologie/04-b2-n-04.json",
+      "title": "Wie wird aus Licht oder Druck ein Nervensignal?",
+      "level": "sek2",
+      "pages": 6
+    },
+    {
+      "id": "B2-N05",
+      "key": "b2-n05-warum-veraendert-uebung-dein-gehirn",
+      "subject": "biologie",
+      "module": "s2-02-neurobiologie",
+      "file": "learning-paths/biologie/s2-02-neurobiologie/05-b2-n-05.json",
+      "title": "Warum verändert Übung dein Gehirn?",
+      "level": "sek2",
+      "pages": 6
+    },
+    {
+      "id": "B2-N06",
+      "key": "b2-n06-warum-wirkt-stress-gleichzeitig-schnell-und-lange",
+      "subject": "biologie",
+      "module": "s2-02-neurobiologie",
+      "file": "learning-paths/biologie/s2-02-neurobiologie/06-b2-n-06.json",
+      "title": "Warum wirkt Stress gleichzeitig schnell und lange?",
+      "level": "sek2",
+      "pages": 6
+    },
+    {
+      "id": "B2-O01",
+      "key": "b2-o01-warum-ist-eine-art-nicht-ueberall-dort-wo-sie-leben-koennte",
+      "subject": "biologie",
+      "module": "s2-03-oekologie",
+      "file": "learning-paths/biologie/s2-03-oekologie/01-b2-o-01.json",
+      "title": "Warum ist eine Art nicht überall dort, wo sie leben könnte?",
+      "level": "sek2",
+      "pages": 6
+    },
+    {
+      "id": "B2-O02",
+      "key": "b2-o02-wann-hilft-ein-nachbar-und-wann-wird-er-zum-konkurrenten",
+      "subject": "biologie",
+      "module": "s2-03-oekologie",
+      "file": "learning-paths/biologie/s2-03-oekologie/02-b2-o-02.json",
+      "title": "Wann hilft ein Nachbar – und wann wird er zum Konkurrenten?",
+      "level": "sek2",
+      "pages": 6
+    },
+    {
+      "id": "B2-O03",
+      "key": "b2-o03-warum-kreist-kohlenstoff-aber-nicht-die-nutzbare-energie",
+      "subject": "biologie",
+      "module": "s2-03-oekologie",
+      "file": "learning-paths/biologie/s2-03-oekologie/03-b2-o-03.json",
+      "title": "Warum kreist Kohlenstoff, aber nicht die nutzbare Energie?",
+      "level": "sek2",
+      "pages": 6
+    },
+    {
+      "id": "B2-O04",
+      "key": "b2-o04-warum-waechst-keine-population-fuer-immer-exponentiell",
+      "subject": "biologie",
+      "module": "s2-03-oekologie",
+      "file": "learning-paths/biologie/s2-03-oekologie/04-b2-o-04.json",
+      "title": "Warum wächst keine Population für immer exponentiell?",
+      "level": "sek2",
+      "pages": 6
+    },
+    {
+      "id": "B2-O05",
+      "key": "b2-o05-wie-pruefst-du-ob-eine-wiese-wirklich-artenreicher-geworden-ist",
+      "subject": "biologie",
+      "module": "s2-03-oekologie",
+      "file": "learning-paths/biologie/s2-03-oekologie/05-b2-o-05.json",
+      "title": "Wie prüfst du, ob eine Wiese wirklich artenreicher geworden ist?",
+      "level": "sek2",
+      "pages": 6
+    },
+    {
+      "id": "B2-O06",
+      "key": "b2-o06-wie-wird-aus-klimawissen-eine-gute-entscheidung-fuer-ein-oekosystem",
+      "subject": "biologie",
+      "module": "s2-03-oekologie",
+      "file": "learning-paths/biologie/s2-03-oekologie/06-b2-o-06.json",
+      "title": "Wie wird aus Klimawissen eine gute Entscheidung für ein Ökosystem?",
+      "level": "sek2",
+      "pages": 6
+    },
+    {
+      "id": "B2-G01",
+      "key": "b2-g01-warum-ist-ein-gen-nicht-einfach-ein-fertiges-merkmal",
+      "subject": "biologie",
+      "module": "s2-04-molekulargenetik",
+      "file": "learning-paths/biologie/s2-04-molekulargenetik/01-b2-g-01.json",
+      "title": "Warum ist ein Gen nicht einfach ein fertiges Merkmal?",
+      "level": "sek2",
+      "pages": 6
+    },
+    {
+      "id": "B2-G02",
+      "key": "b2-g02-wie-koennen-zellen-denselben-text-unterschiedlich-lesen",
+      "subject": "biologie",
+      "module": "s2-04-molekulargenetik",
+      "file": "learning-paths/biologie/s2-04-molekulargenetik/02-b2-g-02.json",
+      "title": "Wie können Zellen denselben Text unterschiedlich lesen?",
+      "level": "sek2",
+      "pages": 6
+    },
+    {
+      "id": "B2-G03",
+      "key": "b2-g03-wann-veraendert-ein-kleiner-dna-fehler-die-wirkung-eines-proteins",
+      "subject": "biologie",
+      "module": "s2-04-molekulargenetik",
+      "file": "learning-paths/biologie/s2-04-molekulargenetik/03-b2-g-03.json",
+      "title": "Wann verändert ein kleiner DNA-Fehler die Wirkung eines Proteins?",
+      "level": "sek2",
+      "pages": 6
+    },
+    {
+      "id": "B2-G04",
+      "key": "b2-g04-was-kann-ein-gentest-sagen-und-was-kann-er-nicht-entscheiden",
+      "subject": "biologie",
+      "module": "s2-04-molekulargenetik",
+      "file": "learning-paths/biologie/s2-04-molekulargenetik/04-b2-g-04.json",
+      "title": "Was kann ein Gentest sagen – und was kann er nicht entscheiden?",
+      "level": "sek2",
+      "pages": 6
+    },
+    {
+      "id": "B2-G05",
+      "key": "b2-g05-wie-macht-man-winzige-dna-spuren-vergleichbar",
+      "subject": "biologie",
+      "module": "s2-04-molekulargenetik",
+      "file": "learning-paths/biologie/s2-04-molekulargenetik/05-b2-g-05.json",
+      "title": "Wie macht man winzige DNA-Spuren vergleichbar?",
+      "level": "sek2",
+      "pages": 6
+    },
+    {
+      "id": "B2-G06",
+      "key": "b2-g06-wie-gezielt-laesst-sich-genetische-information-veraendern",
+      "subject": "biologie",
+      "module": "s2-04-molekulargenetik",
+      "file": "learning-paths/biologie/s2-04-molekulargenetik/06-b2-g-06.json",
+      "title": "Wie gezielt lässt sich genetische Information verändern?",
+      "level": "sek2",
+      "pages": 6
+    },
+    {
+      "id": "B2-G07",
+      "key": "b2-g07-warum-ist-krebs-mehr-als-eine-zelle-teilt-sich-zu-schnell",
+      "subject": "biologie",
+      "module": "s2-04-molekulargenetik",
+      "file": "learning-paths/biologie/s2-04-molekulargenetik/07-b2-g-07.json",
+      "title": "Warum ist Krebs mehr als „eine Zelle teilt sich zu schnell“?",
+      "level": "sek2",
+      "pages": 6
+    },
+    {
+      "id": "B2-V01",
+      "key": "b2-v01-wie-rekonstruierst-du-verwandtschaft-aus-molekuelen",
+      "subject": "biologie",
+      "module": "s2-05-evolution-und-verhalten",
+      "file": "learning-paths/biologie/s2-05-evolution-und-verhalten/01-b2-v-01.json",
+      "title": "Wie rekonstruierst du Verwandtschaft aus Molekülen?",
+      "level": "sek2",
+      "pages": 6
+    },
+    {
+      "id": "B2-V02",
+      "key": "b2-v02-warum-gewinnt-nicht-immer-die-staerkste-variante",
+      "subject": "biologie",
+      "module": "s2-05-evolution-und-verhalten",
+      "file": "learning-paths/biologie/s2-05-evolution-und-verhalten/02-b2-v-02.json",
+      "title": "Warum gewinnt nicht immer die stärkste Variante?",
+      "level": "sek2",
+      "pages": 6
+    },
+    {
+      "id": "B2-V03",
+      "key": "b2-v03-wann-werden-aus-populationen-verschiedene-arten",
+      "subject": "biologie",
+      "module": "s2-05-evolution-und-verhalten",
+      "file": "learning-paths/biologie/s2-05-evolution-und-verhalten/03-b2-v-03.json",
+      "title": "Wann werden aus Populationen verschiedene Arten?",
+      "level": "sek2",
+      "pages": 6
+    },
+    {
+      "id": "B2-V04",
+      "key": "b2-v04-warum-kann-teilen-evolutionaer-sinnvoll-sein",
+      "subject": "biologie",
+      "module": "s2-05-evolution-und-verhalten",
+      "file": "learning-paths/biologie/s2-05-evolution-und-verhalten/04-b2-v-04.json",
+      "title": "Warum kann Teilen evolutionär sinnvoll sein?",
+      "level": "sek2",
+      "pages": 6
+    },
+    {
+      "id": "B2-V05",
+      "key": "b2-v05-warum-ist-die-geschichte-des-menschen-kein-gerader-weg",
+      "subject": "biologie",
+      "module": "s2-05-evolution-und-verhalten",
+      "file": "learning-paths/biologie/s2-05-evolution-und-verhalten/05-b2-v-05.json",
+      "title": "Warum ist die Geschichte des Menschen kein gerader Weg?",
+      "level": "sek2",
+      "pages": 6
+    },
+    {
+      "id": "B2-V06",
+      "key": "b2-v06-was-veraendert-kultur-an-unserer-evolution",
+      "subject": "biologie",
+      "module": "s2-05-evolution-und-verhalten",
+      "file": "learning-paths/biologie/s2-05-evolution-und-verhalten/06-b2-v-06.json",
+      "title": "Was verändert Kultur an unserer Evolution?",
+      "level": "sek2",
+      "pages": 6
+    },
+    {
+      "id": "C1-F01",
+      "key": "c1-f01-warum-beginnt-ein-gutes-experiment-nicht-mit-dem-einschalten",
+      "subject": "chemie",
+      "module": "01-sicher-forschen",
+      "file": "learning-paths/chemie/01-sicher-forschen/01-c1-f-01.json",
+      "title": "Warum beginnt ein gutes Experiment nicht mit dem Einschalten?",
+      "level": "sek1",
+      "pages": 6
+    },
+    {
+      "id": "C1-F02",
+      "key": "c1-f02-woran-merkst-du-ob-eine-erklaerung-wirklich-geprueft-wurde",
+      "subject": "chemie",
+      "module": "01-sicher-forschen",
+      "file": "learning-paths/chemie/01-sicher-forschen/02-c1-f-02.json",
+      "title": "Woran merkst du, ob eine Erklärung wirklich geprüft wurde?",
+      "level": "sek1",
+      "pages": 6
+    },
+    {
+      "id": "C1-F03",
+      "key": "c1-f03-wie-weist-du-etwas-nach-das-du-nicht-sehen-kannst",
+      "subject": "chemie",
+      "module": "01-sicher-forschen",
+      "file": "learning-paths/chemie/01-sicher-forschen/03-c1-f-03.json",
+      "title": "Wie weist du etwas nach, das du nicht sehen kannst?",
+      "level": "sek1",
+      "pages": 6
+    },
+    {
+      "id": "C1-T01",
+      "key": "c1-t01-warum-eignet-sich-nicht-jedes-material-fuer-dieselbe-aufgabe",
+      "subject": "chemie",
+      "module": "02-stoffe",
+      "file": "learning-paths/chemie/02-stoffe/01-c1-t-01.json",
+      "title": "Warum eignet sich nicht jedes Material für dieselbe Aufgabe?",
+      "level": "sek1",
+      "pages": 6
+    },
+    {
+      "id": "C1-T02",
+      "key": "c1-t02-wohin-ist-das-wasser-in-der-pfuetze-verschwunden",
+      "subject": "chemie",
+      "module": "02-stoffe",
+      "file": "learning-paths/chemie/02-stoffe/02-c1-t-02.json",
+      "title": "Wohin ist das Wasser in der Pfütze verschwunden?",
+      "level": "sek1",
+      "pages": 6
+    },
+    {
+      "id": "C1-T03",
+      "key": "c1-t03-ist-klares-wasser-automatisch-ein-reinstoff",
+      "subject": "chemie",
+      "module": "02-stoffe",
+      "file": "learning-paths/chemie/02-stoffe/03-c1-t-03.json",
+      "title": "Ist klares Wasser automatisch ein Reinstoff?",
+      "level": "sek1",
+      "pages": 6
+    },
+    {
+      "id": "C1-T04",
+      "key": "c1-t04-wie-wird-aus-einem-gemisch-wieder-etwas-brauchbares",
+      "subject": "chemie",
+      "module": "02-stoffe",
+      "file": "learning-paths/chemie/02-stoffe/04-c1-t-04.json",
+      "title": "Wie wird aus einem Gemisch wieder etwas Brauchbares?",
+      "level": "sek1",
+      "pages": 6
+    },
+    {
+      "id": "C1-R01",
+      "key": "c1-r01-was-ist-anders-wenn-etwas-schmilzt-oder-verbrennt",
+      "subject": "chemie",
+      "module": "03-reaktionen",
+      "file": "learning-paths/chemie/03-reaktionen/01-c1-r-01.json",
+      "title": "Was ist anders, wenn etwas schmilzt oder verbrennt?",
+      "level": "sek1",
+      "pages": 6
+    },
+    {
+      "id": "C1-R02",
+      "key": "c1-r02-warum-ist-nach-einer-reaktion-nicht-einfach-masse-weg",
+      "subject": "chemie",
+      "module": "03-reaktionen",
+      "file": "learning-paths/chemie/03-reaktionen/02-c1-r-02.json",
+      "title": "Warum ist nach einer Reaktion nicht einfach Masse weg?",
+      "level": "sek1",
+      "pages": 6
+    },
+    {
+      "id": "C1-R03",
+      "key": "c1-r03-warum-braucht-feuer-einen-anfangsschubs",
+      "subject": "chemie",
+      "module": "03-reaktionen",
+      "file": "learning-paths/chemie/03-reaktionen/03-c1-r-03.json",
+      "title": "Warum braucht Feuer einen Anfangsschubs?",
+      "level": "sek1",
+      "pages": 6
+    },
+    {
+      "id": "C1-R04",
+      "key": "c1-r04-warum-brennt-nicht-alles-in-der-luft-einfach-weiter",
+      "subject": "chemie",
+      "module": "03-reaktionen",
+      "file": "learning-paths/chemie/03-reaktionen/04-c1-r-04.json",
+      "title": "Warum brennt nicht alles in der Luft einfach weiter?",
+      "level": "sek1",
+      "pages": 6
+    },
+    {
+      "id": "C1-A01",
+      "key": "c1-a01-wie-findest-du-heraus-wie-etwas-unsichtbares-aufgebaut-ist",
+      "subject": "chemie",
+      "module": "04-atome-und-pse",
+      "file": "learning-paths/chemie/04-atome-und-pse/01-c1-a-01.json",
+      "title": "Wie findest du heraus, wie etwas Unsichtbares aufgebaut ist?",
+      "level": "sek1",
+      "pages": 6
+    },
+    {
+      "id": "C1-A02",
+      "key": "c1-a02-was-verraet-dir-die-adresse-eines-elements-im-periodensystem",
+      "subject": "chemie",
+      "module": "04-atome-und-pse",
+      "file": "learning-paths/chemie/04-atome-und-pse/02-c1-a-02.json",
+      "title": "Was verrät dir die Adresse eines Elements im Periodensystem?",
+      "level": "sek1",
+      "pages": 6
+    },
+    {
+      "id": "C1-A03",
+      "key": "c1-a03-warum-reagieren-manche-elemente-aehnlich-aber-nicht-gleich-stark",
+      "subject": "chemie",
+      "module": "04-atome-und-pse",
+      "file": "learning-paths/chemie/04-atome-und-pse/03-c1-a-03.json",
+      "title": "Warum reagieren manche Elemente ähnlich, aber nicht gleich stark?",
+      "level": "sek1",
+      "pages": 6
+    },
+    {
+      "id": "C1-I01",
+      "key": "c1-i01-warum-leitet-kupfer-strom-und-laesst-sich-biegen",
+      "subject": "chemie",
+      "module": "05-metalle-und-salze",
+      "file": "learning-paths/chemie/05-metalle-und-salze/01-c1-i-01.json",
+      "title": "Warum leitet Kupfer Strom und lässt sich biegen?",
+      "level": "sek1",
+      "pages": 6
+    },
+    {
+      "id": "C1-I02",
+      "key": "c1-i02-wie-wird-aus-reaktiven-elementen-ein-salz",
+      "subject": "chemie",
+      "module": "05-metalle-und-salze",
+      "file": "learning-paths/chemie/05-metalle-und-salze/02-c1-i-02.json",
+      "title": "Wie wird aus reaktiven Elementen ein Salz?",
+      "level": "sek1",
+      "pages": 6
+    },
+    {
+      "id": "C1-I03",
+      "key": "c1-i03-warum-ist-rost-chemisch-mit-einer-batterie-verwandt",
+      "subject": "chemie",
+      "module": "05-metalle-und-salze",
+      "file": "learning-paths/chemie/05-metalle-und-salze/03-c1-i-03.json",
+      "title": "Warum ist Rost chemisch mit einer Batterie verwandt?",
+      "level": "sek1",
+      "pages": 6
+    },
+    {
+      "id": "C1-I04",
+      "key": "c1-i04-warum-kann-salzwasser-leiten-und-eine-batterie-spannung-liefern",
+      "subject": "chemie",
+      "module": "05-metalle-und-salze",
+      "file": "learning-paths/chemie/05-metalle-und-salze/04-c1-i-04.json",
+      "title": "Warum kann Salzwasser leiten und eine Batterie Spannung liefern?",
+      "level": "sek1",
+      "pages": 6
+    },
+    {
+      "id": "C1-M01",
+      "key": "c1-m01-wie-koennen-atome-elektronen-gemeinsam-nutzen",
+      "subject": "chemie",
+      "module": "06-molekuele",
+      "file": "learning-paths/chemie/06-molekuele/01-c1-m-01.json",
+      "title": "Wie können Atome Elektronen gemeinsam nutzen?",
+      "level": "sek1",
+      "pages": 6
+    },
+    {
+      "id": "C1-M02",
+      "key": "c1-m02-warum-ist-wasser-elektrisch-neutral-und-trotzdem-ein-dipol",
+      "subject": "chemie",
+      "module": "06-molekuele",
+      "file": "learning-paths/chemie/06-molekuele/02-c1-m-02.json",
+      "title": "Warum ist Wasser elektrisch neutral und trotzdem ein Dipol?",
+      "level": "sek1",
+      "pages": 6
+    },
+    {
+      "id": "C1-M03",
+      "key": "c1-m03-warum-schwimmt-eis-und-warum-mischen-sich-oel-und-wasser-schlecht",
+      "subject": "chemie",
+      "module": "06-molekuele",
+      "file": "learning-paths/chemie/06-molekuele/03-c1-m-03.json",
+      "title": "Warum schwimmt Eis und warum mischen sich Öl und Wasser schlecht?",
+      "level": "sek1",
+      "pages": 6
+    },
+    {
+      "id": "C1-Q01",
+      "key": "c1-q01-wie-zaehlst-du-teilchen-die-viel-zu-klein-zum-zaehlen-sind",
+      "subject": "chemie",
+      "module": "07-stoffmengen",
+      "file": "learning-paths/chemie/07-stoffmengen/01-c1-q-01.json",
+      "title": "Wie zählst du Teilchen, die viel zu klein zum Zählen sind?",
+      "level": "sek1",
+      "pages": 6
+    },
+    {
+      "id": "C1-Q02",
+      "key": "c1-q02-warum-wiegt-ein-mol-wasser-anders-als-ein-mol-kohlenstoffdioxid",
+      "subject": "chemie",
+      "module": "07-stoffmengen",
+      "file": "learning-paths/chemie/07-stoffmengen/02-c1-q-02.json",
+      "title": "Warum wiegt ein Mol Wasser anders als ein Mol Kohlenstoffdioxid?",
+      "level": "sek1",
+      "pages": 6
+    },
+    {
+      "id": "C1-Q03",
+      "key": "c1-q03-warum-kannst-du-eine-reaktionsgleichung-nicht-beliebig-veraendern",
+      "subject": "chemie",
+      "module": "07-stoffmengen",
+      "file": "learning-paths/chemie/07-stoffmengen/03-c1-q-03.json",
+      "title": "Warum kannst du eine Reaktionsgleichung nicht beliebig verändern?",
+      "level": "sek1",
+      "pages": 6
+    },
+    {
+      "id": "C1-S01",
+      "key": "c1-s01-warum-ist-sauer-kein-verlaesslicher-sicherheitstest",
+      "subject": "chemie",
+      "module": "08-saeuren-und-basen",
+      "file": "learning-paths/chemie/08-saeuren-und-basen/01-c1-s-01.json",
+      "title": "Warum ist „sauer“ kein verlässlicher Sicherheitstest?",
+      "level": "sek1",
+      "pages": 6
+    },
+    {
+      "id": "C1-S02",
+      "key": "c1-s02-was-wird-bei-einer-saeure-base-reaktion-weitergegeben",
+      "subject": "chemie",
+      "module": "08-saeuren-und-basen",
+      "file": "learning-paths/chemie/08-saeuren-und-basen/02-c1-s-02.json",
+      "title": "Was wird bei einer Säure-Base-Reaktion weitergegeben?",
+      "level": "sek1",
+      "pages": 6
+    },
+    {
+      "id": "C1-S03",
+      "key": "c1-s03-warum-ist-zusammenschuetten-noch-keine-sichere-neutralisation",
+      "subject": "chemie",
+      "module": "08-saeuren-und-basen",
+      "file": "learning-paths/chemie/08-saeuren-und-basen/03-c1-s-03.json",
+      "title": "Warum ist „zusammenschütten“ noch keine sichere Neutralisation?",
+      "level": "sek1",
+      "pages": 6
+    },
+    {
+      "id": "C1-O01",
+      "key": "c1-o01-warum-steckt-derselbe-kohlenstoff-in-brot-holz-und-benzin",
+      "subject": "chemie",
+      "module": "09-kohlenstoff",
+      "file": "learning-paths/chemie/09-kohlenstoff/01-c1-o-01.json",
+      "title": "Warum steckt derselbe Kohlenstoff in Brot, Holz und Benzin?",
+      "level": "sek1",
+      "pages": 6
+    },
+    {
+      "id": "C1-O02",
+      "key": "c1-o02-was-verraet-ein-molekuelname-ueber-seinen-aufbau",
+      "subject": "chemie",
+      "module": "09-kohlenstoff",
+      "file": "learning-paths/chemie/09-kohlenstoff/02-c1-o-02.json",
+      "title": "Was verrät ein Molekülname über seinen Aufbau?",
+      "level": "sek1",
+      "pages": 6
+    },
+    {
+      "id": "C1-O03",
+      "key": "c1-o03-wohin-geht-der-kohlenstoff-beim-verbrennen-eines-treibstoffs",
+      "subject": "chemie",
+      "module": "09-kohlenstoff",
+      "file": "learning-paths/chemie/09-kohlenstoff/03-c1-o-03.json",
+      "title": "Wohin geht der Kohlenstoff beim Verbrennen eines Treibstoffs?",
+      "level": "sek1",
+      "pages": 6
+    },
+    {
+      "id": "C1-O04",
+      "key": "c1-o04-warum-ist-nicht-jeder-alkohol-trinkalkohol",
+      "subject": "chemie",
+      "module": "09-kohlenstoff",
+      "file": "learning-paths/chemie/09-kohlenstoff/04-c1-o-04.json",
+      "title": "Warum ist nicht jeder Alkohol Trinkalkohol?",
+      "level": "sek1",
+      "pages": 6
+    },
+    {
+      "id": "C1-O05",
+      "key": "c1-o05-warum-ist-plastik-nicht-einfach-immer-dasselbe-material",
+      "subject": "chemie",
+      "module": "09-kohlenstoff",
+      "file": "learning-paths/chemie/09-kohlenstoff/05-c1-o-05.json",
+      "title": "Warum ist Plastik nicht einfach immer dasselbe Material?",
+      "level": "sek1",
+      "pages": 6
+    },
+    {
+      "id": "C1-O06",
+      "key": "c1-o06-warum-steckt-in-deinem-essen-auch-molekuelarchitektur",
+      "subject": "chemie",
+      "module": "09-kohlenstoff",
+      "file": "learning-paths/chemie/09-kohlenstoff/06-c1-o-06.json",
+      "title": "Warum steckt in deinem Essen auch Molekülarchitektur?",
+      "level": "sek1",
+      "pages": 6
+    },
+    {
+      "id": "C2-O01",
+      "key": "c2-o01-wie-erkennst-du-an-einer-struktur-zu-welcher-stoffklasse-sie-gehoert",
+      "subject": "chemie",
+      "module": "s2-01-organik",
+      "file": "learning-paths/chemie/s2-01-organik/01-c2-o-01.json",
+      "title": "Wie erkennst du an einer Struktur, zu welcher Stoffklasse sie gehört?",
+      "level": "sek2",
+      "pages": 6
+    },
+    {
+      "id": "C2-O02",
+      "key": "c2-o02-warum-reagieren-alkane-anders-als-alkene",
+      "subject": "chemie",
+      "module": "s2-01-organik",
+      "file": "learning-paths/chemie/s2-01-organik/02-c2-o-02.json",
+      "title": "Warum reagieren Alkane anders als Alkene?",
+      "level": "sek2",
+      "pages": 6
+    },
+    {
+      "id": "C2-O03",
+      "key": "c2-o03-warum-ist-benzol-nicht-einfach-ein-ring-mit-drei-normalen-doppelbindun",
+      "subject": "chemie",
+      "module": "s2-01-organik",
+      "file": "learning-paths/chemie/s2-01-organik/03-c2-o-03.json",
+      "title": "Warum ist Benzol nicht einfach ein Ring mit drei normalen Doppelbindungen?",
+      "level": "sek2",
+      "pages": 6
+    },
+    {
+      "id": "C2-O04",
+      "key": "c2-o04-warum-ist-ein-fett-fest-und-ein-anderes-fluessig",
+      "subject": "chemie",
+      "module": "s2-01-organik",
+      "file": "learning-paths/chemie/s2-01-organik/04-c2-o-04.json",
+      "title": "Warum ist ein Fett fest und ein anderes flüssig?",
+      "level": "sek2",
+      "pages": 6
+    },
+    {
+      "id": "C2-O05",
+      "key": "c2-o05-was-verraten-kennzahlen-ueber-ein-fett",
+      "subject": "chemie",
+      "module": "s2-01-organik",
+      "file": "learning-paths/chemie/s2-01-organik/05-c2-o-05.json",
+      "title": "Was verraten Kennzahlen über ein Fett?",
+      "level": "sek2",
+      "pages": 6
+    },
+    {
+      "id": "C2-O06",
+      "key": "c2-o06-warum-kann-dieselbe-aminosaeure-je-nach-umgebung-anders-geladen-sein",
+      "subject": "chemie",
+      "module": "s2-01-organik",
+      "file": "learning-paths/chemie/s2-01-organik/06-c2-o-06.json",
+      "title": "Warum kann dieselbe Aminosäure je nach Umgebung anders geladen sein?",
+      "level": "sek2",
+      "pages": 6
+    },
+    {
+      "id": "C2-O07",
+      "key": "c2-o07-warum-kann-ein-protein-durch-hitze-seine-funktion-verlieren",
+      "subject": "chemie",
+      "module": "s2-01-organik",
+      "file": "learning-paths/chemie/s2-01-organik/07-c2-o-07.json",
+      "title": "Warum kann ein Protein durch Hitze seine Funktion verlieren?",
+      "level": "sek2",
+      "pages": 6
+    },
+    {
+      "id": "C2-E01",
+      "key": "c2-e01-wie-misst-du-die-energie-einer-reaktion-ohne-sie-zu-sehen",
+      "subject": "chemie",
+      "module": "s2-02-energie-und-gleichgewicht",
+      "file": "learning-paths/chemie/s2-02-energie-und-gleichgewicht/01-c2-e-01.json",
+      "title": "Wie misst du die Energie einer Reaktion, ohne sie „zu sehen“?",
+      "level": "sek2",
+      "pages": 6
+    },
+    {
+      "id": "C2-E02",
+      "key": "c2-e02-warum-kannst-du-eine-reaktionsenthalpie-aus-anderen-wegen-bestimmen",
+      "subject": "chemie",
+      "module": "s2-02-energie-und-gleichgewicht",
+      "file": "learning-paths/chemie/s2-02-energie-und-gleichgewicht/02-c2-e-02.json",
+      "title": "Warum kannst du eine Reaktionsenthalpie aus anderen Wegen bestimmen?",
+      "level": "sek2",
+      "pages": 6
+    },
+    {
+      "id": "C2-E03",
+      "key": "c2-e03-warum-laeuft-nicht-einfach-jede-waermeabgebende-reaktion-freiwillig-ab",
+      "subject": "chemie",
+      "module": "s2-02-energie-und-gleichgewicht",
+      "file": "learning-paths/chemie/s2-02-energie-und-gleichgewicht/03-c2-e-03.json",
+      "title": "Warum läuft nicht einfach jede wärmeabgebende Reaktion freiwillig ab?",
+      "level": "sek2",
+      "pages": 6
+    },
+    {
+      "id": "C2-E04",
+      "key": "c2-e04-warum-reagiert-dieselbe-stoffkombination-manchmal-viel-schneller",
+      "subject": "chemie",
+      "module": "s2-02-energie-und-gleichgewicht",
+      "file": "learning-paths/chemie/s2-02-energie-und-gleichgewicht/04-c2-e-04.json",
+      "title": "Warum reagiert dieselbe Stoffkombination manchmal viel schneller?",
+      "level": "sek2",
+      "pages": 6
+    },
+    {
+      "id": "C2-E05",
+      "key": "c2-e05-warum-kann-eine-reaktion-weiterlaufen-obwohl-sich-scheinbar-nichts-meh",
+      "subject": "chemie",
+      "module": "s2-02-energie-und-gleichgewicht",
+      "file": "learning-paths/chemie/s2-02-energie-und-gleichgewicht/05-c2-e-05.json",
+      "title": "Warum kann eine Reaktion weiterlaufen, obwohl sich scheinbar nichts mehr ändert?",
+      "level": "sek2",
+      "pages": 6
+    },
+    {
+      "id": "C2-E06",
+      "key": "c2-e06-warum-loest-sich-nicht-unbegrenzt-viel-salz-im-wasser",
+      "subject": "chemie",
+      "module": "s2-02-energie-und-gleichgewicht",
+      "file": "learning-paths/chemie/s2-02-energie-und-gleichgewicht/06-c2-e-06.json",
+      "title": "Warum löst sich nicht unbegrenzt viel Salz im Wasser?",
+      "level": "sek2",
+      "pages": 6
+    },
+    {
+      "id": "C2-S01",
+      "key": "c2-s01-warum-ist-der-ph-wert-mehr-als-eine-bunte-skala",
+      "subject": "chemie",
+      "module": "s2-03-saeure-base",
+      "file": "learning-paths/chemie/s2-03-saeure-base/01-c2-s-01.json",
+      "title": "Warum ist der pH-Wert mehr als eine bunte Skala?",
+      "level": "sek2",
+      "pages": 6
+    },
+    {
+      "id": "C2-S02",
+      "key": "c2-s02-warum-hat-eine-schwache-saeure-nicht-einfach-immer-einen-hohen-ph",
+      "subject": "chemie",
+      "module": "s2-03-saeure-base",
+      "file": "learning-paths/chemie/s2-03-saeure-base/02-c2-s-02.json",
+      "title": "Warum hat eine schwache Säure nicht einfach immer einen hohen pH?",
+      "level": "sek2",
+      "pages": 6
+    },
+    {
+      "id": "C2-S03",
+      "key": "c2-s03-woher-weisst-du-beim-titrieren-wann-genug-zugegeben-wurde",
+      "subject": "chemie",
+      "module": "s2-03-saeure-base",
+      "file": "learning-paths/chemie/s2-03-saeure-base/03-c2-s-03.json",
+      "title": "Woher weißt du beim Titrieren, wann genug zugegeben wurde?",
+      "level": "sek2",
+      "pages": 6
+    },
+    {
+      "id": "C2-S04",
+      "key": "c2-s04-warum-aendert-ein-puffer-den-ph-nicht-sofort-stark",
+      "subject": "chemie",
+      "module": "s2-03-saeure-base",
+      "file": "learning-paths/chemie/s2-03-saeure-base/04-c2-s-04.json",
+      "title": "Warum ändert ein Puffer den pH nicht sofort stark?",
+      "level": "sek2",
+      "pages": 6
+    },
+    {
+      "id": "C2-X01",
+      "key": "c2-x01-woher-kommt-die-spannung-einer-batterie",
+      "subject": "chemie",
+      "module": "s2-04-elektrochemie",
+      "file": "learning-paths/chemie/s2-04-elektrochemie/01-c2-x-01.json",
+      "title": "Woher kommt die Spannung einer Batterie?",
+      "level": "sek2",
+      "pages": 6
+    },
+    {
+      "id": "C2-X02",
+      "key": "c2-x02-warum-haengt-eine-zellspannung-auch-von-der-konzentration-ab",
+      "subject": "chemie",
+      "module": "s2-04-elektrochemie",
+      "file": "learning-paths/chemie/s2-04-elektrochemie/02-c2-x-02.json",
+      "title": "Warum hängt eine Zellspannung auch von der Konzentration ab?",
+      "level": "sek2",
+      "pages": 6
+    },
+    {
+      "id": "C2-X03",
+      "key": "c2-x03-was-passiert-im-akku-wenn-du-dein-handy-laedst",
+      "subject": "chemie",
+      "module": "s2-04-elektrochemie",
+      "file": "learning-paths/chemie/s2-04-elektrochemie/03-c2-x-03.json",
+      "title": "Was passiert im Akku, wenn du dein Handy lädst?",
+      "level": "sek2",
+      "pages": 6
+    },
+    {
+      "id": "C2-X04",
+      "key": "c2-x04-wie-kann-strom-eine-chemische-reaktion-erzwingen",
+      "subject": "chemie",
+      "module": "s2-04-elektrochemie",
+      "file": "learning-paths/chemie/s2-04-elektrochemie/04-c2-x-04.json",
+      "title": "Wie kann Strom eine chemische Reaktion erzwingen?",
+      "level": "sek2",
+      "pages": 6
+    },
+    {
+      "id": "C2-X05",
+      "key": "c2-x05-wie-viel-stoff-kann-elektrischer-strom-veraendern",
+      "subject": "chemie",
+      "module": "s2-04-elektrochemie",
+      "file": "learning-paths/chemie/s2-04-elektrochemie/05-c2-x-05.json",
+      "title": "Wie viel Stoff kann elektrischer Strom verändern?",
+      "level": "sek2",
+      "pages": 6
+    },
+    {
+      "id": "C2-X06",
+      "key": "c2-x06-warum-schuetzt-ein-unedleres-metall-manchmal-ein-wertvolleres",
+      "subject": "chemie",
+      "module": "s2-04-elektrochemie",
+      "file": "learning-paths/chemie/s2-04-elektrochemie/06-c2-x-06.json",
+      "title": "Warum schützt ein unedleres Metall manchmal ein wertvolleres?",
+      "level": "sek2",
+      "pages": 6
+    },
+    {
+      "id": "C2-X07",
+      "key": "c2-x07-ist-wasserstoff-eine-energiequelle-oder-ein-energiespeicher",
+      "subject": "chemie",
+      "module": "s2-04-elektrochemie",
+      "file": "learning-paths/chemie/s2-04-elektrochemie/07-c2-x-07.json",
+      "title": "Ist Wasserstoff eine Energiequelle oder ein Energiespeicher?",
+      "level": "sek2",
+      "pages": 6
+    },
+    {
+      "id": "C2-X08",
+      "key": "c2-x08-koennen-pflanzen-die-treibstoffe-der-zukunft-liefern",
+      "subject": "chemie",
+      "module": "s2-04-elektrochemie",
+      "file": "learning-paths/chemie/s2-04-elektrochemie/08-c2-x-08.json",
+      "title": "Können Pflanzen die Treibstoffe der Zukunft liefern?",
+      "level": "sek2",
+      "pages": 6
+    },
+    {
+      "id": "C2-W01",
+      "key": "c2-w01-warum-wird-eine-pet-flasche-anders-weich-als-ein-gummiband",
+      "subject": "chemie",
+      "module": "s2-05-werkstoffe",
+      "file": "learning-paths/chemie/s2-05-werkstoffe/01-c2-w-01.json",
+      "title": "Warum wird eine PET-Flasche anders weich als ein Gummiband?",
+      "level": "sek2",
+      "pages": 6
+    },
+    {
+      "id": "C2-W02",
+      "key": "c2-w02-wie-wird-aus-kleinen-molekuelen-eine-lange-kette",
+      "subject": "chemie",
+      "module": "s2-05-werkstoffe",
+      "file": "learning-paths/chemie/s2-05-werkstoffe/02-c2-w-02.json",
+      "title": "Wie wird aus kleinen Molekülen eine lange Kette?",
+      "level": "sek2",
+      "pages": 6
+    },
+    {
+      "id": "C2-W03",
+      "key": "c2-w03-warum-entstehen-kunststoffe-auf-unterschiedlichen-reaktionswegen",
+      "subject": "chemie",
+      "module": "s2-05-werkstoffe",
+      "file": "learning-paths/chemie/s2-05-werkstoffe/03-c2-w-03.json",
+      "title": "Warum entstehen Kunststoffe auf unterschiedlichen Reaktionswegen?",
+      "level": "sek2",
+      "pages": 6
+    },
+    {
+      "id": "C2-W04",
+      "key": "c2-w04-warum-ist-gesammelt-noch-nicht-im-kreislauf",
+      "subject": "chemie",
+      "module": "s2-05-werkstoffe",
+      "file": "learning-paths/chemie/s2-05-werkstoffe/04-c2-w-04.json",
+      "title": "Warum ist gesammelt noch nicht im Kreislauf?",
+      "level": "sek2",
+      "pages": 6
+    },
+    {
+      "id": "C2-W05",
+      "key": "c2-w05-warum-kann-dieselbe-substanz-winzig-klein-anders-wirken",
+      "subject": "chemie",
+      "module": "s2-05-werkstoffe",
+      "file": "learning-paths/chemie/s2-05-werkstoffe/05-c2-w-05.json",
+      "title": "Warum kann dieselbe Substanz winzig klein anders wirken?",
+      "level": "sek2",
+      "pages": 6
+    },
+    {
+      "id": "NT-L01",
+      "key": "nt-l01-von-der-bluete-zum-samen-und-warum-menschen-sorten-zuechten",
+      "subject": "natur-und-technik",
+      "module": "leben-und-lebensraeume",
+      "file": "learning-paths/natur-und-technik/02-leben-und-lebensraeume/01-nt-l-01.json",
+      "title": "Von der Blüte zum Samen – und warum Menschen Sorten züchten",
+      "level": "klasse56",
+      "pages": 6
+    },
+    {
+      "id": "NT-K01",
+      "key": "nt-k01-mein-koerper-veraendert-sich-fragen-sind-erlaubt",
+      "subject": "natur-und-technik",
+      "module": "koerper-und-ernaehrung",
+      "file": "learning-paths/natur-und-technik/06-koerper-und-ernaehrung/01-nt-k-01.json",
+      "title": "Mein Körper verändert sich – Fragen sind erlaubt",
+      "level": "klasse56",
+      "pages": 6
+    }
+  ]
+}

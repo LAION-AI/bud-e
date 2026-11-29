@@ -1,0 +1,64 @@
+{
+  "version": 1,
+  "language": "de",
+  "purpose": "Vorhandene Lernpodcasts auf skriptfremde Enden und unbeabsichtigte lange Ruhephasen prüfen; Originale und alte URLs behalten.",
+  "inventory": {
+    "episodeVariants": 97,
+    "contributions": 2089,
+    "alreadyPublishedEpisodes": 42,
+    "includesHistoricalSupersededEpisodes": true,
+    "allBestOfCandidatesAvailable": false
+  },
+  "asr": {
+    "model": "istupakov/parakeet-tdt-0.6b-v3-onnx",
+    "revision": "8f23f0c03c8761650bdb5b40aaf3e40d2c15f1ce",
+    "onnxAsrVersion": "0.12.0",
+    "quantization": "int8",
+    "provider": "CPUExecutionProvider",
+    "intraOpThreads": 2,
+    "interOpThreads": 1,
+    "spinning": false,
+    "existingIndependentAsr": "faster-whisper small; vorhandene wortgenaue Prüfstände",
+    "tokenTimesAreNotPreciseWordEnds": true,
+    "audioUploadedForAsr": false
+  },
+  "benchmark": {
+    "audioSeconds": [17.04, 16.24, 12.87],
+    "asrSeconds": [1.948, 1.411, 1.127],
+    "threads": 2,
+    "environment": "Lokaler CPU-Test, keine sichtbare NVIDIA-GPU"
+  },
+  "cutPolicy": {
+    "finalPhrase": "Beide ASR müssen das vollständige Textende zeitlich passend lokalisieren.",
+    "fadeOutSeconds": 0.1,
+    "fadeMustBeInsideMeasuredQuiet": true,
+    "quietThresholdDb": -42,
+    "minimumQuietWindowSeconds": 0.12,
+    "trimUnintendedQuietAboveSeconds": 1,
+    "shortenedInternalQuietSeconds": 0.32,
+    "explicitThinkingPausesPreserved": true,
+    "neverCutVoicedContentJustBecauseAsrIsMissing": true,
+    "oldCutMayOnlyExtendIntoVerifiedSilence": true,
+    "numbersNegationsAndPolarityProtected": true,
+    "changedClipsRequireNewPostEditAsr": true
+  },
+  "retakes": {
+    "bestOf": 8,
+    "scriptChangesAllowed": false,
+    "originalRecordingsPreserved": true,
+    "unresolvedOrRepeatedOutputNotAdopted": true
+  },
+  "recovery": {
+    "privateWorkDirectory": "/mnt/md3/spirit/bude-podcast-production/audio-cleanup-20261115",
+    "workerUnit": "bude-podcast-cleanup-20261115.service",
+    "workerCpuQuotaPercent": 150,
+    "allowedCpus": [4, 5],
+    "nice": 15,
+    "status": "progress.json und summary.json im privaten Arbeitsverzeichnis; Prüfergebnisse sind keine Hörfreigabe.",
+    "resume": "Die Modi audit --asr, verify und render verwenden Hash-gebundene Zwischenstände. Einzelne Auditfehler werden unter errors gesichert; andere Beiträge laufen weiter.",
+    "staging": "stage erzeugt neue versionierte Audio-URLs und einen Metadaten-Patch. Keine automatische Veröffentlichung und keine Freigabe neuer, bisher unveröffentlichter Folgen.",
+    "rollback": "Alte öffentliche Audios und Transkripte bleiben erhalten. Vorherige Lernpfad-Metadaten stehen unter backups. Ein publizierter Prüfstand wird nicht durch inventory überschrieben."
+  },
+  "privacy": "Nur öffentliche Unterrichtsskripte und generierte Audios, keine Schülerarbeiten oder Zugangsdaten.",
+  "humanListeningReview": false
+}

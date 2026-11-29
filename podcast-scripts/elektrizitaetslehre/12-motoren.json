@@ -1,0 +1,39 @@
+{
+  "pathFile": "12-magnete-und-motoren.json",
+  "title": "Vom Kühlschrankmagneten zum Elektromotor",
+  "thinkingAfter": [8, 20],
+  "coverage": {
+    "screens": ["Material, Pole und magnetische Bereiche", "Feldlinien und Kompass", "Strom, Spule, Eisenkern und Steuerung", "Motorprinzip, Kommutator und Energie", "Alltagshelfer mit Nutzen und Grenze"],
+    "cloze": ["Südpol", "Abstoßung", "Magnetfeld", "Feldlinien", "Spule", "Verstärkung", "Elektromagnet", "Energie", "Kommutator"],
+    "compare": "Permanent- und Elektromagnet für Sortierkran; Energiebedarf des Motors",
+    "reflect": "Ungefährlichen magnetischen Modellhelfer mit Steuerung und Grenze skizzieren"
+  },
+  "turns": [
+    "Ein Kühlschrankmagnet hält an der einen Fläche fest und fällt von einer anderen herunter. Ist Metall also doch nicht gleich Metall? Und wie wird daraus ein Motor?",
+    "Eisen und viele Stähle werden stark magnetisch angezogen. Aluminium und Kupfer reagieren im Alltag nicht auf dieselbe Weise. Das Material ist wichtiger als das allgemeine Wort Metall.",
+    "Ein Permanentmagnet, also Dauermagnet, hat Nordpol und Südpol. Gleichnamige Pole bewirken Abstoßung, ungleichnamige Anziehung. Diese Pole sind keine elektrischen Plus- und Minusladungen.",
+    "Teilst du einen Stabmagneten gedanklich, erhältst du nicht einen einzelnen Nordpol und einen einzelnen Südpol. Die kleineren Stücke besitzen wieder jeweils beide Pole.",
+    "Ein einfaches Modell beschreibt magnetische Bereiche im Eisen. Sind viele passend ausgerichtet, wirkt das Material nach außen stärker magnetisch. Es sind keine sichtbaren winzigen Stabmagnete darin.",
+    "Wir betrachten Bilder oder Simulationen. Starke kleine Magnete gehören nicht in den Mund oder nahe an medizinische Implantate. Sie können auch Finger einklemmen. Ein Verstehensmodell braucht keine Kraftprobe.",
+    "Ein Kompass kann sich nahe einem Magneten ohne Berührung drehen. Das Magnetfeld beschreibt, welche magnetische Wirkung an verschiedenen Orten zu erwarten ist. Die Nadel zeigt eine bevorzugte Richtung.",
+    "Feldlinien sind eine gezeichnete Landkarte dieser Wirkung. Sind sie wirkliche Fäden im Raum? Und bedeuten sie, dass kleine Teilchen vom Nordpol zum Südpol wandern?",
+    "Nein. Außerhalb eines Stabmagneten zeichnen wir sie vom Nordpol zum Südpol. Im Inneren führen sie zurück. Feldlinien bilden geschlossene Schleifen, keine materiellen Fäden.",
+    "Ihre Dichte kann die Feldstärke andeuten. Auch die Erde hat ein Magnetfeld. Stahl oder weitere Magnete in der Nähe können eine Kompassnadel aber zusätzlich ablenken.",
+    "Nun zum Schrottplatzkran. Ein Magnet soll Metallteile aufnehmen und später loslassen. Wäre ein Magnet praktisch, dessen Wirkung du mit einem elektrischen Strom steuern kannst?",
+    "Ein Strom erzeugt ein Magnetfeld. Um einen geraden Leiter verläuft seine Richtung kreisförmig. Wickelst du den Leiter zu vielen Windungen, entsteht eine Spule.",
+    "Die magnetischen Wirkungen der Windungen überlagern sich. Außerhalb einer längeren Spule ähnelt das Feld dem eines Stabmagneten. Ein geeigneter Eisenkern kann eine zusätzliche Verstärkung bewirken.",
+    "So entsteht ein Elektromagnet. Er ist durch den Strom schaltbar. Änderst du die Stromrichtung, können seine Pole tauschen. Das unterscheidet ihn von einem einfachen Dauermagneten.",
+    "Bei sonst gleichen Bedingungen können mehr Windungen oder eine größere Stromstärke die Wirkung verstärken. Auch Form, Länge und Eisenkern zählen. Für einen fairen Vergleich musst du sie kontrollieren.",
+    "Mehr Stärke ist nicht automatisch besser. Eine Spule kann wärmer werden. Wir ändern deshalb Werte in der Simulation und bauen keinen eigenen Hebekran mit starken Stromquellen.",
+    "Wie wird daraus die Drehung eines Ventilators? Auf einen stromdurchflossenen Leiter kann in einem äußeren Magnetfeld eine Kraft wirken. Der Strom allein erklärt noch nicht jede Bewegung.",
+    "Bei einer drehbaren Spule können die Kräfte an verschiedenen Seiten zusammen eine Drehwirkung erzeugen. Das ist die Grundidee des Elektromotors: magnetische Wechselwirkung bewegt ein Bauteil.",
+    "Ein Motor wandelt elektrische Energie in mechanische Energie um, hier Energie der Bewegung. Die Energie kommt aus der elektrischen Quelle, nicht kostenlos aus den Magneten.",
+    "Ein einfacher Gleichstrommotor würde ohne passende Änderung nicht einfach immer weiterdrehen. Was müsste während der Drehung mit der Stromrichtung in seiner Spule geschehen? Überleg kurz.",
+    "Sie muss passend umkehren. Das übernimmt beim einfachen Modell ein Kommutator, ein mitdrehender Stromwender. Andere Motoren erledigen die passende Steuerung elektronisch.",
+    "Reibung und Erwärmung geben außerdem Energie an die Umgebung ab. Echte Geräte bleiben geschlossen. Finger, Haare und Kleidung gehören nicht an rotierende Wellen. Wir nutzen das Motorschema.",
+    "Nicht jede Aufgabe braucht einen Elektromagneten. Eine Türhalterung kann mit einem Dauermagneten ohne dauernden Strom halten. Ein Sortierkran braucht dagegen kontrolliertes Loslassen und deshalb oft Schaltbarkeit.",
+    "Ein Lautsprecher nutzt ebenfalls eine stromdurchflossene Spule im Magnetfeld. Sie bewegt eine Membran hin und her. Hier ist nicht dauernde Drehung, sondern gezielt gesteuerte Bewegung erwünscht.",
+    "Für deinen Vergleich zählen also Aufgabe, Material, Energiebedarf und Steuerung. Überlege auch, was bei Stromausfall passiert. Magnetische Stärke allein ist keine vollständige Entscheidungshilfe.",
+    "Entwirf jetzt einen ungefährlichen magnetischen Helfer auf Papier. Zeige Quelle, Spule und bewegtes Teil. Begründe die Steuerung und nenne eine Grenze, etwa Erwärmung, Materialauswahl oder Verhalten bei Stromausfall."
+  ]
+}

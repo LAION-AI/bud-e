@@ -1,0 +1,59 @@
+{
+  "feature": "Optionaler Lernpodcast je Lernpfad",
+  "currentRollout": "Seit 10.11.2026: neue Aufnahmen Best-of-8, nur Deutsch auf deutschen Seiten, Informatische Grundbildung zuerst. Vollständige Liste docs/podcast-rollout-de.json; Startpaket docs/podcast-grundbildung-de.json. Die folgenden Best-of-4-Werte dokumentieren unverändert den älteren Pilotlauf.",
+  "pilot": "physik/elektrizitaetslehre/atommodell",
+  "title": "Was steckt in einem Stück Holz?",
+  "script": {
+    "language": "de",
+    "words": 743,
+    "speechTurns": 33,
+    "thinkingPauses": 3,
+    "draftedBy": "Terra agent, anschließend gegen alle vier Inhaltsseiten und drei Aufgaben geprüft",
+    "coverage": ["Leukipp/Demokrit, atomos, Vermutung statt Beweis", "Atome, Moleküle und Grenzen des Teil-Gedankens", "Kern, Hülle, Protonen, Neutronen, Elektronen, Wasserstoff-Ausnahme", "Ladung, neutrale Atome und Ionen durch Elektronenübertragung", "Alphateilchen, Goldfolie, Beobachtungen und Folgerungen", "Größenmodell und Massenzusammenhang", "Bohr, Schalen, Wahrscheinlichkeiten und Modellgrenzen", "Lückentext, Vergleich der Erkenntniswege und begründetes Museumsschild"],
+    "storage": "Skript, ausführlicher Abgleich, Synthesis-Receipt und Berichte liegen außerhalb Git. Keine Job-Tokens im Browser oder Katalog."
+  },
+  "synthesis": {
+    "serviceRepository": "https://github.com/LAION-AI/Humaneness-Podcast-Server",
+    "guide": "https://github.com/LAION-AI/Humaneness-Podcast-Server/blob/main/docs/PODCAST_SCRIPT_WRITING_GUIDE.md",
+    "options": { "best_of": 4, "temperature": 1, "cfg": 2.5, "seed": 42 },
+    "voiceIds": ["reference_s1", "reference_s2"],
+    "requiredReview": "Echte Ausgabe auf MP3-Integrität, Abschluss aller Beiträge, ASR-/Trunkierungswarnungen und inhaltliche Verständlichkeit prüfen, bevor die Podcast-Metadaten live gesetzt werden.",
+    "caveat": "Erfolgreicher Player-Test mit synthetischem Audiosignal ist kein Nachweis der TTS-Sprachqualität. Bei GPU-Wartephase keine fertige MP3 behaupten und keine andere GPU-Anwendung beenden."
+  },
+  "pilotResult": {
+    "status": "Veröffentlichter KI-Pilot, keine menschliche Hörabnahme",
+    "durationSeconds": 320.136,
+    "bytes": 5122649,
+    "sha256": "7499ffb76ad1074c8073c2d88891cec6a0cdd4151424d44dc9b5fbe34ee44daf",
+    "format": "MP3, 48 kHz, mono, 128 kbit/s",
+    "editorialReview": "Vier Beiträge durch explizite Neuaufnahmen ersetzt; bei drei Originalbeiträgen ausschließlich zusätzliche Wörter nach dem vollständigen Skriptende entfernt. Wortgrenzen unabhängig mit lokaler faster-whisper-small-Erkennung geprüft, bei einer Stelle zusätzlich den stillen Schnittbereich gemessen. Ursprüngliche Rankings und alle Aufträge privat unverändert aufbewahrt.",
+    "fullAudioAudit": "Fertige Datei erneut vollständig mit unabhängiger lokaler CPU-Spracherkennung transkribiert und mit dem Skript verglichen. Keine zusätzlichen Satzteile mehr erkannt. Abweichungen bei Eigennamen, Wortformen und Zahlenschreibweisen bleiben im privaten Prüfbericht sichtbar; ASR ist kein Beweis perfekter Aussprache.",
+    "limitation": "Vor Unterrichtseinsatz menschliche Hörprobe empfohlen. Der Synthesedienst erzeugte wiederholte Sätze und zusätzliche Wörter, teils ohne eigene Warnung. Weitere Lernpfade nicht ohne gesonderte Inhaltskontrolle automatisiert veröffentlichen.",
+    "scope": "Vorproduzierte Datei für diesen einen Lernpfad. Beim Abspielen wird keine neue Synthese gestartet."
+  },
+  "catalogueExample": {
+    "podcast": {
+      "src": "/learning-audio/atommodell-de.mp3",
+      "language": "de",
+      "filename": "was-steckt-in-einem-stueck-holz.mp3",
+      "transcript": "/learning-audio/atommodell-de.txt"
+    }
+  },
+  "publication": {
+    "folderEnvironmentVariable": "LEARNING_AUDIO_DIR",
+    "defaultFolder": "/var/lib/bude-learning-audio",
+    "folderPurpose": "Nur ausdrücklich öffentliche Unterrichtsaufnahmen, nicht den privaten Job-Store des Synthesedienstes verwenden.",
+    "route": "/learning-audio/[file]",
+    "formats": ["mp3", "txt"],
+    "streaming": "Lokale Datei, HTTP Range für Springen/Spulen, HEAD und korrekte MIME-Typen; keine Abhängigkeit vom temporären Tunnel beim Hören.",
+    "cache": "Eine Stunde; bei einer geänderten Veröffentlichung vorzugsweise neuen Dateinamen vergeben."
+  },
+  "ui": {
+    "header": "Kopfhörer-Symbol neben Drucken, direkter MP3-Download",
+    "player": "Unter den Leseseiten, bleibt auf Inhalts- und Aufgabenseiten erhalten",
+    "privacy": "Kein Autoplay, preload=none, keine neue KI-Anfrage durch Öffnen oder Abspielen",
+    "accessibility": "Native Audio-Bedienung, Download, Hörskript, klare Sprachkennzeichnung und Hinweis auf KI-Erzeugung",
+    "failure": "Sichtbare Fehlermeldung, Verbindung/Download-Hinweis und Erneut-laden-Knopf",
+    "cleanup": "Verlassen oder Schließen des Readers beendet die Wiedergabe; kein fremder Podcast in einem anderen Lernpfad."
+  }
+}

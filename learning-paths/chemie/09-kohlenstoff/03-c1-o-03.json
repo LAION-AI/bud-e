@@ -1,0 +1,286 @@
+{
+  "key": "c1-o03-wohin-geht-der-kohlenstoff-beim-verbrennen-eines-treibstoffs",
+  "title": {
+    "de": "Wohin geht der Kohlenstoff beim Verbrennen eines Treibstoffs?",
+    "en": "Where does carbon go when fuel burns?"
+  },
+  "summary": {
+    "de": "Ein Tank wird leer, aber seine Atome verschwinden nicht. Wohin gehen sie, und was gehört zu einer ehrlichen Klimabilanz?",
+    "en": "A fuel tank empties, but its atoms do not vanish. Where do they go, and what belongs in an honest climate assessment?"
+  },
+  "icon": "🧩",
+  "accent": "emerald",
+  "minutes": 20,
+  "screens": [
+    {
+      "key": "entdecken-1",
+      "title": {
+        "de": "Verschwindet der Treibstoff?",
+        "en": "Does fuel disappear?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Ein Tank wird leer, aber seine Atome verschwinden nicht. Wohin gehen sie, und was gehört zu einer ehrlichen Klimabilanz? Bei vollständiger Verbrennung eines Kohlenwasserstoffs entstehen Kohlenstoffdioxid und Wasser. Die Atome werden neu angeordnet, nicht vernichtet. Sauerstoff kommt als Reaktionspartner hinzu. Die Produkte können gasförmig entweichen und deshalb auf den ersten Blick unsichtbar sein.",
+            "en": "A fuel tank empties, but its atoms do not vanish. Where do they go, and what belongs in an honest climate assessment? Complete hydrocarbon combustion produces carbon dioxide and water. Atoms rearrange with incoming oxygen rather than disappearing. Gaseous products may leave invisibly."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Welche Produkte entstehen bei vollständiger Verbrennung eines Kohlenwasserstoffs? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "Which products form during complete hydrocarbon combustion? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-2",
+      "title": {
+        "de": "Wie wird das ausgeglichen?",
+        "en": "How is the equation balanced?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Für Methan lautet ein Beispiel CH₄ + 2 O₂ → CO₂ + 2 H₂O. Links und rechts stehen ein Kohlenstoffatom, vier Wasserstoffatome und vier Sauerstoffatome. Die Koeffizienten sichern das Verhältnis. Stoffformeln werden zum Ausgleichen nicht beliebig verändert.",
+            "en": "Methane combustion is CH₄ + 2 O₂ → CO₂ + 2 H₂O. Both sides contain the same atom counts. Coefficients balance ratios without changing substances."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Zähle im Methanbeispiel die Sauerstoffatome auf beiden Seiten. Ein Satz oder eine kleine Skizze reicht.",
+            "en": "Count the oxygen atoms on both sides of the methane equation. One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-3",
+      "title": {
+        "de": "Woher stammt nutzbare Energie?",
+        "en": "Where does usable energy come from?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Die Energiebilanz ergibt sich aus dem gesamten Reaktionsweg und den beteiligten Zuständen. Energie wird umgewandelt, nicht zusätzlich erzeugt. Wärme kann einen Antrieb oder eine andere Nutzung ermöglichen. Bindungsbruch allein setzt nicht einfach gespeicherte Energie frei: Dafür muss auch Bindungsbildung betrachtet werden.",
+            "en": "Energy balance concerns the whole reaction and states. Energy is transformed, not created. Breaking bonds alone does not release stored energy; forming new bonds also matters."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Warum muss man Bindungsbruch und Bindungsbildung gemeinsam betrachten? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "Why must breaking and forming bonds be considered together? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-4",
+      "title": {
+        "de": "Ist die Auspuffbetrachtung schon die ganze Bilanz?",
+        "en": "Is the exhaust the whole assessment?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Eine Lebenswegbetrachtung umfasst Gewinnung, Verarbeitung und Nutzung. Fossile und andere Ausgangsstoffe unterscheiden sich in Herkunft und Folgen. Unvollständige Verbrennung kann gefährliche Produkte liefern. Prüfe Mobilitätsbehauptungen deshalb mit klaren Systemgrenzen, ohne selbst Verbrennungsversuche durchzuführen.",
+            "en": "Life-cycle assessment includes extraction, processing and use. Origins matter; incomplete combustion may be hazardous. Evaluate mobility claims with explicit boundaries, not home combustion experiments."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Was fehlt einer Bilanz, die nur den Auspuff betrachtet? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "What is missing from an assessment looking only at the exhaust? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "zusammenhaenge",
+      "title": {
+        "de": "Was kannst du jetzt erklären?",
+        "en": "What can you explain now?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Zurück zur Einstiegsfrage: „Wohin geht der Kohlenstoff beim Verbrennen eines Treibstoffs?“ Die Merktabelle verbindet die vier Erklärungen. Wähle zwei davon und zeige, wie sie dir beim Beantworten helfen.",
+            "en": "Return to the opening question: “Where does carbon go when fuel burns?” The memory table connects four explanations. Choose two and show how they help you answer it."
+          }
+        },
+        {
+          "kind": "table",
+          "caption": {
+            "de": "Vier Zusammenhänge zum Merken",
+            "en": "Four connections to remember"
+          },
+          "head": [
+            {
+              "de": "Deine Frage",
+              "en": "Your question"
+            },
+            {
+              "de": "Die wichtige Idee",
+              "en": "The important idea"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "de": "Verschwindet der Treibstoff?",
+                "en": "Does fuel disappear?"
+              },
+              {
+                "de": "Bei vollständiger Verbrennung eines Kohlenwasserstoffs entstehen Kohlenstoffdioxid und Wasser.",
+                "en": "Complete hydrocarbon combustion produces carbon dioxide and water."
+              }
+            ],
+            [
+              {
+                "de": "Wie wird das ausgeglichen?",
+                "en": "How is the equation balanced?"
+              },
+              {
+                "de": "Für Methan lautet ein Beispiel CH₄ + 2 O₂ → CO₂ + 2 H₂O.",
+                "en": "Methane combustion is CH₄ + 2 O₂ → CO₂ + 2 H₂O."
+              }
+            ],
+            [
+              {
+                "de": "Woher stammt nutzbare Energie?",
+                "en": "Where does usable energy come from?"
+              },
+              {
+                "de": "Die Energiebilanz ergibt sich aus dem gesamten Reaktionsweg und den beteiligten Zuständen.",
+                "en": "Energy balance concerns the whole reaction and states."
+              }
+            ],
+            [
+              {
+                "de": "Ist die Auspuffbetrachtung schon die ganze Bilanz?",
+                "en": "Is the exhaust the whole assessment?"
+              },
+              {
+                "de": "Eine Lebenswegbetrachtung umfasst Gewinnung, Verarbeitung und Nutzung.",
+                "en": "Life-cycle assessment includes extraction, processing and use."
+              }
+            ]
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "🧩",
+          "title": {
+            "de": "Dein nächster Schritt",
+            "en": "Your next step"
+          },
+          "text": {
+            "de": "Beantworte die Einstiegsfrage mit zwei passenden Fachbegriffen. Ergänze ein eigenes Beispiel oder eine Frage, die noch offen ist. Danach kommen die drei Abschlussaufgaben.",
+            "en": "Answer the opening question using two relevant terms. Add your own example or an unresolved question. The three final activities follow next."
+          }
+        },
+        {
+          "kind": "sources",
+          "items": [
+            {
+              "label": {
+                "de": "Hamburg: Chemie, Gymnasium",
+                "en": "Hamburg: chemistry curriculum"
+              },
+              "url": "https://dokumente.hamburg.de/resource/blob/798504/525ea40e785e1788a07082bfd216a72d/chemie-data.pdf#page=26"
+            },
+            {
+              "label": {
+                "de": "Hamburg: Chemie, Stadtteilschule",
+                "en": "Hamburg: comprehensive school chemistry"
+              },
+              "url": "https://dokumente.hamburg.de/resource/blob/798370/d2ebe12ab087b60136959e18fc89074a/chemie-data.pdf#page=29"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "kind": "cloze",
+      "title": {
+        "de": "1. Lückentext",
+        "en": "1. Fill in the blanks"
+      },
+      "intro": {
+        "de": "Ergänze die acht Lücken mit passenden Begriffen aus den Erklärungen. Du darfst zurückblättern.",
+        "en": "Complete the eight gaps using terms from the explanations. You may look back."
+      },
+      "text": {
+        "de": "Zur Erinnerung: Bei vollständiger ___ eines Kohlenwasserstoffs entstehen Kohlenstoffdioxid und Wasser. ___ kommt als Reaktionspartner hinzu. Für ___ lautet ein Beispiel CH₄ + 2 O₂ → CO₂ + 2 H₂O. Die ___ sichern das Verhältnis. Die ___ ergibt sich aus dem gesamten Reaktionsweg und den beteiligten Zuständen. ___ allein setzt nicht einfach gespeicherte Energie frei: Dafür muss auch Bindungsbildung betrachtet werden. Eine ___ umfasst Gewinnung, Verarbeitung und Nutzung. Prüfe Mobilitätsbehauptungen deshalb mit klaren ___, ohne selbst Verbrennungsversuche durchzuführen.",
+        "en": "Remember: Complete hydrocarbon ___ produces carbon dioxide and water. Atoms rearrange with incoming ___ rather than disappearing. ___ combustion is CH₄ + 2 O₂ → CO₂ + 2 H₂O. ___ balance ratios without changing substances. ___ concerns the whole reaction and states. ___ alone does not release stored energy; forming new bonds also matters. ___ includes extraction, processing and use. Evaluate mobility claims with explicit ___, not home combustion experiments."
+      }
+    },
+    {
+      "kind": "compare",
+      "title": {
+        "de": "2. Erklären und vergleichen",
+        "en": "2. Explain and compare"
+      },
+      "intro": {
+        "de": "Erkläre den Zusammenhang in drei bis fünf Sätzen. Nutze passende Begriffe und begründe deine Antwort.",
+        "en": "Explain the connection in three to five sentences. Use relevant terms and justify your answer."
+      },
+      "text": {
+        "de": "Prüfe die Methanverbrennung von Seite 2, indem du alle Atome zählst. Erkläre dann, warum die Luft als Sauerstoffquelle zur Massenbilanz gehört.",
+        "en": "Check the methane combustion equation on page 2 by counting all atoms. Explain why air as the oxygen source belongs in the mass balance."
+      }
+    },
+    {
+      "kind": "reflect",
+      "title": {
+        "de": "3. Deine Idee für den Alltag",
+        "en": "3. Your idea for everyday life"
+      },
+      "intro": {
+        "de": "Entwickle eine eigene Idee und begründe sie. Mehrere Antworten sind möglich; entscheidend ist deine nachvollziehbare Erklärung.",
+        "en": "Develop and justify your own idea. Several answers are possible; what matters is your reasoning."
+      },
+      "text": {
+        "de": "Vergleiche „Das Fahrzeug hat keinen Auspuff“ und „Seine ganze Nutzung verursacht keine Emissionen“. Welche zusätzlichen Wege von Energie und Rohstoffen müsste die zweite Aussage berücksichtigen?",
+        "en": "Compare “The vehicle has no exhaust pipe” and “Its entire use produces no emissions”. Which additional energy and material pathways must the second claim consider?"
+      }
+    }
+  ]
+}

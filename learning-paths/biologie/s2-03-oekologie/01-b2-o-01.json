@@ -1,0 +1,339 @@
+{
+  "key": "b2-o01-warum-ist-eine-art-nicht-ueberall-dort-wo-sie-leben-koennte",
+  "title": {
+    "de": "Warum ist eine Art nicht überall dort, wo sie leben könnte?",
+    "en": "Why is a species not everywhere it could survive?"
+  },
+  "summary": {
+    "de": "Warum wächst dieselbe Pflanze im Schulgarten, aber nicht auf jeder scheinbar passenden Wiese? Lebensbedingungen, Nachbarn und Erreichbarkeit wirken zusammen.",
+    "en": "Why does a plant grow in a school garden but not every apparently suitable meadow? Conditions, neighbours and accessibility work together."
+  },
+  "icon": "🌍",
+  "accent": "teal",
+  "minutes": 25,
+  "screens": [
+    {
+      "key": "entdecken-1",
+      "title": {
+        "de": "Was gehört zu einem Ökosystem?",
+        "en": "What belongs to an ecosystem?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Warum wächst dieselbe Pflanze im Schulgarten, aber nicht auf jeder scheinbar passenden Wiese? Lebensbedingungen, Nachbarn und Erreichbarkeit wirken zusammen. Biotop bezeichnet die unbelebten Bedingungen eines Lebensraums, Biozönose seine Lebensgemeinschaft. Temperatur und Feuchtigkeit sind abiotische Faktoren; andere Organismen wirken biotisch. Die Trennung hilft beim Ordnen, aber beide Seiten beeinflussen sich. Eine Art lebt nie nur in einer einzigen isolierten Umweltzahl.",
+            "en": "Why does a plant grow in a school garden but not every apparently suitable meadow? Conditions, neighbours and accessibility work together. A biotope includes physical habitat conditions; a community includes organisms. Abiotic and biotic influences interact. A species never experiences only one isolated environmental number."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Ordne Feuchtigkeit und Konkurrenz durch andere Pflanzen als abiotisch oder biotisch ein. Ein Satz oder eine kleine Skizze reicht.",
+            "en": "Classify moisture and competition from plants as abiotic or biotic. One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-2",
+      "title": {
+        "de": "Was zeigt eine Toleranzkurve?",
+        "en": "What does a tolerance curve show?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Toleranzkurven verbinden einen Umweltfaktor mit einer gemessenen Leistung. Optimum, Minimum und Maximum beziehen sich auf bestimmte Bedingungen. Euryök bedeutet gegenüber diesem Faktor breit tolerant, stenök eng tolerant. Derselbe Organismus kann gegenüber unterschiedlichen Faktoren unterschiedlich empfindlich sein.",
+            "en": "Tolerance curves relate an environmental factor to performance. Eurytopic means broadly tolerant; stenotopic narrowly tolerant toward that factor. Sensitivity differs between factors and conditions."
+          }
+        },
+        {
+          "kind": "table",
+          "caption": {
+            "de": "Fiktive Leistung derselben Art, weitere Bedingungen konstant",
+            "en": "Fictional performance for one species; other conditions constant"
+          },
+          "head": [
+            {
+              "de": "Temperatur in °C",
+              "en": "Temperature in °C"
+            },
+            {
+              "de": "Relative Leistung",
+              "en": "Relative performance"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "de": "10",
+                "en": "10"
+              },
+              {
+                "de": "1",
+                "en": "1"
+              }
+            ],
+            [
+              {
+                "de": "20",
+                "en": "20"
+              },
+              {
+                "de": "6",
+                "en": "6"
+              }
+            ],
+            [
+              {
+                "de": "30",
+                "en": "30"
+              },
+              {
+                "de": "8",
+                "en": "8"
+              }
+            ],
+            [
+              {
+                "de": "40",
+                "en": "40"
+              },
+              {
+                "de": "0",
+                "en": "0"
+              }
+            ]
+          ],
+          "highlightFirst": true
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Warum muss „breit tolerant“ immer einen bestimmten Umweltfaktor nennen? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "Why must “broadly tolerant” refer to a particular environmental factor? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-3",
+      "title": {
+        "de": "Warum unterscheidet sich Labor von Freiland?",
+        "en": "Why can field results differ from laboratory results?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Ökologische Potenz berücksichtigt Bedingungen mit Konkurrenz. Unter vereinfachten Laborbedingungen kann eine Art einen weiteren Bereich nutzen. Dieser Unterschied beweist keinen Messfehler. Er zeigt, dass Wechselwirkungen die tatsächlich mögliche Lebensweise mitbestimmen. Vergleiche deshalb Versuchsbedingungen, bevor du Kurven als widersprüchlich bezeichnest.",
+            "en": "Ecological tolerance includes competition. Laboratory conditions may allow a wider range. This difference need not be a measurement error: interactions change what is possible."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Eine Art verträgt im Labor mehr Temperaturen als im Freiland. Welche zusätzliche Wirkung könnte das erklären? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "A species tolerates more temperatures in the lab than outdoors. What additional influence could explain this? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-4",
+      "title": {
+        "de": "Ist eine Nische ein Wohnort?",
+        "en": "Is a niche simply a location?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Die ökologische Nische beschreibt Ansprüche und Beziehungen, nicht bloß einen Ort. Fundamentalnische meint vereinfacht mögliche Nutzung, Realnische die unter tatsächlichen Wechselwirkungen verwirklichte. Verbreitung hängt zusätzlich von Erreichbarkeit und Geschichte ab. Eine günstige Temperatur allein garantiert deshalb kein Vorkommen.",
+            "en": "An ecological niche describes requirements and relationships. A fundamental niche concerns possibilities; a realised niche includes actual interactions. Accessibility and history also affect distribution."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Warum ist die ökologische Nische mehr als die Adresse eines Lebewesens? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "Why is an ecological niche more than an organism's address? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "zusammenhaenge",
+      "title": {
+        "de": "Was kannst du jetzt erklären?",
+        "en": "What can you explain now?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Zurück zur Einstiegsfrage: „Warum ist eine Art nicht überall dort, wo sie leben könnte?“ Die Merktabelle verbindet die vier Erklärungen. Wähle zwei davon und zeige, wie sie dir beim Beantworten helfen.",
+            "en": "Return to the opening question: “Why is a species not everywhere it could survive?” The memory table connects four explanations. Choose two and show how they help you answer it."
+          }
+        },
+        {
+          "kind": "table",
+          "caption": {
+            "de": "Vier Zusammenhänge zum Merken",
+            "en": "Four connections to remember"
+          },
+          "head": [
+            {
+              "de": "Deine Frage",
+              "en": "Your question"
+            },
+            {
+              "de": "Die wichtige Idee",
+              "en": "The important idea"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "de": "Was gehört zu einem Ökosystem?",
+                "en": "What belongs to an ecosystem?"
+              },
+              {
+                "de": "Biotop bezeichnet die unbelebten Bedingungen eines Lebensraums, Biozönose seine Lebensgemeinschaft.",
+                "en": "A biotope includes physical habitat conditions; a community includes organisms."
+              }
+            ],
+            [
+              {
+                "de": "Was zeigt eine Toleranzkurve?",
+                "en": "What does a tolerance curve show?"
+              },
+              {
+                "de": "Toleranzkurven verbinden einen Umweltfaktor mit einer gemessenen Leistung.",
+                "en": "Tolerance curves relate an environmental factor to performance."
+              }
+            ],
+            [
+              {
+                "de": "Warum unterscheidet sich Labor von Freiland?",
+                "en": "Why can field results differ from laboratory results?"
+              },
+              {
+                "de": "Ökologische Potenz berücksichtigt Bedingungen mit Konkurrenz.",
+                "en": "Ecological tolerance includes competition."
+              }
+            ],
+            [
+              {
+                "de": "Ist eine Nische ein Wohnort?",
+                "en": "Is a niche simply a location?"
+              },
+              {
+                "de": "Die ökologische Nische beschreibt Ansprüche und Beziehungen, nicht bloß einen Ort.",
+                "en": "An ecological niche describes requirements and relationships."
+              }
+            ]
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "🧩",
+          "title": {
+            "de": "Dein nächster Schritt",
+            "en": "Your next step"
+          },
+          "text": {
+            "de": "Beantworte die Einstiegsfrage mit zwei passenden Fachbegriffen. Ergänze ein eigenes Beispiel oder eine Frage, die noch offen ist. Danach kommen die drei Abschlussaufgaben.",
+            "en": "Answer the opening question using two relevant terms. Add your own example or an unresolved question. The three final activities follow next."
+          }
+        },
+        {
+          "kind": "sources",
+          "items": [
+            {
+              "label": {
+                "de": "Hamburg: Biologie, Studienstufe",
+                "en": "Hamburg: biology, upper secondary"
+              },
+              "url": "https://dokumente.hamburg.de/resource/blob/123038/52efc40f9172394cea670444018b89a3/biologie-gyo-2022-data.pdf#page=20"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "kind": "cloze",
+      "title": {
+        "de": "1. Lückentext",
+        "en": "1. Fill in the blanks"
+      },
+      "intro": {
+        "de": "Ergänze die acht Lücken mit passenden Begriffen aus den Erklärungen. Du darfst zurückblättern.",
+        "en": "Complete the eight gaps using terms from the explanations. You may look back."
+      },
+      "text": {
+        "de": "Zur Erinnerung: ___ bezeichnet die unbelebten Bedingungen eines Lebensraums, ___ seine Lebensgemeinschaft. ___ verbinden einen Umweltfaktor mit einer gemessenen Leistung. Euryök bedeutet gegenüber diesem Faktor breit tolerant, ___ eng tolerant. Ökologische Potenz berücksichtigt Bedingungen mit ___. Unter vereinfachten ___ kann eine Art einen weiteren Bereich nutzen. Die ökologische ___ beschreibt Ansprüche und Beziehungen, nicht bloß einen Ort. Fundamentalnische meint vereinfacht mögliche Nutzung, ___ die unter tatsächlichen Wechselwirkungen verwirklichte.",
+        "en": "Remember: A ___ includes physical habitat conditions; a ___ includes organisms. ___ relate an environmental factor to performance. Eurytopic means broadly tolerant; ___ narrowly tolerant toward that factor. Ecological tolerance includes ___. ___ may allow a wider range. An ecological ___ describes requirements and relationships. A fundamental niche concerns possibilities; a ___ includes actual interactions."
+      }
+    },
+    {
+      "kind": "compare",
+      "title": {
+        "de": "2. Erklären und vergleichen",
+        "en": "2. Explain and compare"
+      },
+      "intro": {
+        "de": "Erkläre den Zusammenhang in drei bis fünf Sätzen. Nutze passende Begriffe und begründe deine Antwort.",
+        "en": "Explain the connection in three to five sentences. Use relevant terms and justify your answer."
+      },
+      "text": {
+        "de": "Eine fiktive Pflanzenart wächst im Labor von 10 bis 30 °C, im Freiland wird sie nur von 15 bis 22 °C gefunden. Erkläre mit Konkurrenz und weiteren Bedingungen, warum sich die Befunde nicht widersprechen müssen.",
+        "en": "A fictional plant grows in the lab from 10 to 30°C but is found outdoors only from 15 to 22°C. Use competition and other conditions to explain why the findings need not conflict."
+      }
+    },
+    {
+      "kind": "reflect",
+      "title": {
+        "de": "3. Deine Idee für den Alltag",
+        "en": "3. Your idea for everyday life"
+      },
+      "intro": {
+        "de": "Entwickle eine eigene Idee und begründe sie. Mehrere Antworten sind möglich; entscheidend ist deine nachvollziehbare Erklärung.",
+        "en": "Develop and justify your own idea. Several answers are possible; what matters is your reasoning."
+      },
+      "text": {
+        "de": "Formuliere eine Prognose zur Ausbreitung einer Art mit Unsicherheiten.",
+        "en": "Make a qualified prediction about range expansion, stating a missing condition."
+      }
+    }
+  ]
+}

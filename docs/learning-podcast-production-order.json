@@ -1,0 +1,11 @@
+{
+  "currentRollout": "Seit10.11.2026 neue Aufnahmen nurDeutsch/Best-of-8. Seit11.11.2026 gesamter fehlender Katalog fortgesetzt; Registry docs/podcast-rollout-de.json und Ausbauprotokoll docs/podcast-expansion-20261111.json. Die bisherigen N4-Angaben unten dokumentieren den alten Pilotauftrag, keine Einstellung für neue Jobs.",
+  "requestedOrder": [
+    {"subject":"physik","module":"elektrizitaetslehre","additionalPodcasts":12,"status":"Abgeschlossen: alle zwölf neuen Folgen und der Atommodell-Pilot live auf beiden Domains; vollständige Browser-Tests bestanden."},
+    {"subject":"informatik","module":"m3-vibe-coding","additionalPodcasts":5,"status":"Abgeschlossen: alle fünf Folgen live und vollständige reale MP3-Browsertests auf beiden Domains bestanden."},
+    {"subject":"physik","module":"energieversorgung","moduleTitle":"Energieformen und Versorgung","additionalPodcasts":5,"status":"Alle fünf Skripte und Aufgabenabdeckung geprüft. Erst nach Abschluss der Vibe-Reihe erfolgreich zur Produktion eingereicht; Veröffentlichung erst nach Audio-/Textprüfung."}
+  ],
+  "requirements":"Jeweils Alltagseinstieg, verständliche Begriffe, zwei Stimmen, Denkpausen und inhaltliche Vorbereitung auf alle Aufgaben. Hörskript, geprüfte vorproduzierte MP3, dauerhaft sichtbarer Player und Download wie beim Atom-Pilot.",
+  "quality":"Skript gegen Originalpfad prüfen; N4/Temperatur1/CFG2,5 des vorhandenen Dienstes beibehalten. Jede Aufnahme unabhängig transkribieren, zusätzliche Wörter/Wiederholungen gezielt redaktionell beheben, ganze MP3 erneut prüfen. Erst dann freischalten; keine menschliche Hörprüfung behaupten.",
+  "publication":"Auf Buddy und SchoolBuddy. Kein zusätzlicher Anbieteraufruf beim Abspielen. Audioassets separat außerhalb Git unter /var/lib/bude-learning-audio sichern."
+}

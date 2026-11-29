@@ -1,0 +1,66 @@
+{
+  "pathFile": "02-schluessel-ohne-uebergabe.json",
+  "title": "Schlüssel ohne Übergabe",
+  "thinkingAfter": [
+    8,
+    18
+  ],
+  "coverage": {
+    "screens": [
+      "Zwei Schlüssel statt einem",
+      "Farben mischen",
+      "Nachgerechnet",
+      "Multiplizieren ist leicht, Teilen schwer",
+      "Unterschrift, Ausweis, Umschlag"
+    ],
+    "cloze": [
+      "symmetrischen",
+      "Schlüssel",
+      "asymmetrischen",
+      "öffentlichen",
+      "privaten",
+      "Briefkasten",
+      "Besitzer",
+      "Diffie",
+      "geheime",
+      "nicht",
+      "gleiche",
+      "zwei",
+      "RSA",
+      "Primzahlen",
+      "Faktorisieren",
+      "Universum",
+      "Signatur",
+      "privaten",
+      "öffentlichen",
+      "symmetrisch"
+    ],
+    "compare": "Ein Klassenchat mit 30 Leuten soll abhörsicher werden. Vergleiche: Wie viele geheime Schlüssel müssen bei symmetrischer Verschlüsselung übergeben werden – und wie viele bei asymmetrischer? Erkläre, wo jeweils die Arbeit steckt.",
+    "reflect": "Dein öffentlicher Schlüssel darf jeder haben – aber woher weißt du, dass die Bank-App wirklich den Schlüssel der Bank benutzt und nicht den eines Betrügers? Wem vertraust du dabei, und warum?"
+  },
+  "editorialSources": [
+    "https://www.rfc-editor.org/rfc/rfc8446"
+  ],
+  "turns": [
+    "Du kennst eine Person nur über das Internet und möchtest verschlüsselt schreiben. Einen gemeinsamen geheimen Schlüssel konntet ihr vorher nicht persönlich austauschen. Wie lässt sich dieses Anfangsproblem lösen?",
+    "Symmetrische Verschlüsselung verwendet ein gemeinsames Geheimnis für die geschützte Kommunikation. Das ist effizient. Die sichere Vereinbarung dieses Geheimnisses bleibt aber eine eigene Aufgabe.",
+    "Asymmetrische Verfahren arbeiten mit einem zusammengehörigen Schlüsselpaar. Ein Teil ist öffentlich, der andere privat. Welche Aufgabe welcher Teil erfüllt, hängt vom konkreten Verfahren ab.",
+    "Für Verschlüsselung hilft das Briefkastenbild: Andere können mit deinem öffentlichen Schlüssel eine Nachricht für dich schützen. Den privaten Schlüssel zum Entschlüsseln behältst du für dich.",
+    "Ein Schlüsselaustausch wie Diffie-Hellman ist etwas anderes als direktes Verschlüsseln einer langen Nachricht. Beide Seiten berechnen aus öffentlichen Werten und eigenen Geheimnissen ein gemeinsames Ergebnis.",
+    "Die Idee kannst du dir mit Farben vorstellen. Öffentlich wird eine Grundfarbe vereinbart, jede Seite ergänzt ihre geheime Farbe. Die ausgetauschten Mischungen führen danach zu derselben gemeinsamen Mischung.",
+    "Das ist nur eine Anschauungshilfe. Tatsächliche Sicherheit beruht auf geeigneten mathematischen Problemen, großen Parametern und sorgfältiger Umsetzung, nicht darauf, dass reale Farbe grundsätzlich nicht getrennt werden könnte.",
+    "Wenn alle öffentlichen Zwischenwerte mitgelesen werden dürfen: Was muss trotzdem geheim bleiben? Und welche zusätzliche Frage ist noch offen, wenn du nicht weißt, mit wem du die Werte tatsächlich austauschst?",
+    "Geheim bleiben die privaten Ausgangswerte. Außerdem brauchst du eine Prüfung des Gegenübers. Ein nicht authentisierter Austausch kann einen Angreifer in der Mitte übersehen, obwohl die Rechnungen korrekt sind.",
+    "Im kleinen Rechenbeispiel sind die öffentlichen Zahlen dreiundzwanzig und fünf. Mit den privaten Beispielzahlen sechs und fünfzehn entstehen öffentliche Werte acht und neunzehn. Beide Seiten erhalten als gemeinsames Ergebnis zwei.",
+    "Diese winzigen Zahlen dienen ausschließlich zum Nachrechnen. Sie sind leicht angreifbar. Der Lernwert besteht darin, dass verschiedene Wege tatsächlich zum gleichen Restwert führen.",
+    "Ein anderes asymmetrisches Verfahren heißt RSA. Dabei spielen große Primzahlen und die Schwierigkeit des Faktorisierens eine Rolle. Kleine Zahlen kannst du schnell zerlegen, geeignet große sind mit bekannten klassischen Verfahren sehr aufwendig.",
+    "Sicherheit ist dabei keine zeitlose Garantie für jede Schlüssellänge. Verfahren, Parameter und Angriffe müssen geprüft werden. Formulierungen wie für immer unmöglich wären deshalb unangebracht.",
+    "Digitale Signaturen erfüllen eine weitere Aufgabe. Mit einem privaten Signaturschlüssel wird unterschrieben, mit dem passenden öffentlichen Schlüssel geprüft. Damit lassen sich Unverändertheit und Zuordnung zu diesem Schlüssel überprüfen.",
+    "Ob der Schlüssel wirklich zur erwarteten Person oder Domain gehört, ist wieder eine Identitätsfrage. Zertifikate können eine solche Zuordnung bestätigen. Der Browser prüft dafür unter anderem eine Vertrauenskette.",
+    "Bei einer gesicherten Webverbindung werden unterschiedliche Verfahren kombiniert. Ein authentisierter Schlüsselaustausch vereinbart Geheimnisse, schnelle symmetrische Verfahren schützen anschließend die Nutzdaten. Nicht jeder geheime Schlüssel wird dabei einfach offen oder fertig übertragen.",
+    "Im Klassenvergleich müsst ihr zuerst die Annahme klären. Für getrennte Geheimnisse zwischen jedem Paar von dreißig Personen wären vierhundertfünfunddreißig Paarschlüssel nötig. Eine Gruppe mit einem gemeinsamen Gruppenschlüssel ist ein anderes Modell.",
+    "Woher weiß deine Bank-App, dass ein Schlüssel wirklich zum richtigen Dienst gehört? Überlege, welchen Stellen und Prüfmechanismen du dabei vertraust und was eine Warnung an dieser Stelle bedeuten könnte.",
+    "Bei asymmetrischen Verfahren kann jede Person ihr öffentliches Material teilen und ihr privates behalten. Trotzdem brauchen sichere Gruppenchats zusätzliche Protokolle, Zugangsregeln und Schlüsselwechsel. Das Schlüsselpaar allein löst nicht alles.",
+    "Du hast jetzt drei verschiedene Aufgaben kennengelernt: Vertraulich verschlüsseln, ein gemeinsames Geheimnis vereinbaren und die Echtheit prüfen. Sichere Kommunikation verbindet sie, statt sie miteinander zu verwechseln."
+  ]
+}

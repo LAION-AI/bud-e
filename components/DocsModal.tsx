@@ -15,6 +15,7 @@
 
 import { useEffect, useRef, useState } from "preact/hooks";
 import { docsContent } from "../internalization/content.ts";
+import ClassroomMaterialFiles from "./ClassroomMaterialFiles.tsx";
 import {
   deleteDoc,
   type DocMeta,
@@ -62,10 +63,11 @@ interface Props {
   incoming?: { name: string; bytes: Uint8Array } | null;
   /** Opened straight away: a document already in the store. */
   openId?: string;
+  classroomSlug?: string;
 }
 
 export default function DocsModal(
-  { lang = "en", onClose, onDocOpen, revision = 0, incoming, openId }: Props,
+  { lang = "en", onClose, onDocOpen, revision = 0, incoming, openId, classroomSlug }: Props,
 ) {
   const t = (key: string) =>
     (docsContent[lang]?.[key] ?? docsContent.en[key] ?? key) as string;
@@ -86,7 +88,7 @@ export default function DocsModal(
   // a sliver, and it slides in over the page instead when asked for.
   const [sidebarOpen, setSidebarOpen] = useState(
     () =>
-      typeof globalThis.matchMedia === "function"
+      classroomSlug ? true : typeof globalThis.matchMedia === "function"
         ? globalThis.matchMedia("(min-width: 768px)").matches
         : true,
   );
@@ -315,6 +317,7 @@ export default function DocsModal(
   const importFile = async (file: File) => {
     setBusy(true);
     try {
+      if (dirty && !await autosave()) return false;
       let html: string;
       if (/\.docx$/i.test(file.name)) {
         html = await docxToHtml(new Uint8Array(await file.arrayBuffer()));
@@ -333,21 +336,26 @@ export default function DocsModal(
           ).join("");
       } else {
         setStatus(t("unsupportedFile"));
-        return;
+        return false;
       }
       const docName = await freeName(file.name.replace(/\.[^.]+$/, ""));
       const fresh = newDocId();
+      if (!await saveDoc({ id: fresh, name: docName, html })) {
+        setStatus(t("saveFailed"));
+        return false;
+      }
       setId(fresh);
       setName(docName);
       setCreated(undefined);
       setHtml(html);
       savedHtml.current = html;
-      await saveDoc({ id: fresh, name: docName, html });
       await refresh();
       setDirty(false);
       setStatus(t("imported"));
+      return true;
     } catch (err) {
       setStatus(`${t("openFailed")}: ${String(err).slice(0, 120)}`);
+      return false;
     } finally {
       setBusy(false);
     }
@@ -782,6 +790,14 @@ export default function DocsModal(
                     <h3 class="text-xs font-semibold uppercase tracking-wide text-slate-500">
                       {t("fileSection")}
                     </h3>
+                    {classroomSlug && (
+                      <ClassroomMaterialFiles slug={classroomSlug} kind="docx" disabled={busy}
+                        onOpen={async (file) => {
+                          if (await importFile(file) && globalThis.matchMedia?.("(max-width: 767px)").matches) {
+                            setSidebarOpen(false);
+                          }
+                        }} />
+                    )}
                     <button
                       onClick={() => fileRef.current?.click()}
                       class="w-full text-left px-2.5 py-2 border border-slate-200 rounded-lg

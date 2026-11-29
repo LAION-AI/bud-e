@@ -1,0 +1,286 @@
+{
+  "key": "c1-r04-warum-brennt-nicht-alles-in-der-luft-einfach-weiter",
+  "title": {
+    "de": "Warum brennt nicht alles in der Luft einfach weiter?",
+    "en": "Why does not everything in air keep burning?"
+  },
+  "summary": {
+    "de": "Luft enthält Sauerstoff – trotzdem brennt dein Tisch nicht einfach los. Welche Bedingungen müssen für eine Verbrennung zusammenkommen?",
+    "en": "Air contains oxygen, yet your desk does not simply ignite. Which conditions must come together for combustion?"
+  },
+  "icon": "✨",
+  "accent": "amber",
+  "minutes": 20,
+  "screens": [
+    {
+      "key": "entdecken-1",
+      "title": {
+        "de": "Ist Luft ein einziger Stoff?",
+        "en": "Is air one substance?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Luft enthält Sauerstoff – trotzdem brennt dein Tisch nicht einfach los. Welche Bedingungen müssen für eine Verbrennung zusammenkommen? Luft ist ein Gasgemisch, hauptsächlich aus Stickstoff und Sauerstoff. Auch andere Bestandteile wie Kohlenstoffdioxid kommen vor. Für viele Verbrennungen ist der Sauerstoff entscheidend, nicht das Gemisch als ununterscheidbarer Einzelstoff. Eine Formel steht daher nicht für die ganze Luft.",
+            "en": "Air contains oxygen, yet your desk does not simply ignite. Which conditions must come together for combustion? Air is a gas mixture, mainly nitrogen and oxygen, with other components. Oxygen supports many combustions; air is not one substance with one molecular formula."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Warum ist Luft ein Gemisch und kein einzelner Stoff? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "Why is air a mixture rather than one substance? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-2",
+      "title": {
+        "de": "Was muss für Verbrennung zusammenkommen?",
+        "en": "What must come together for combustion?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Brennstoff, geeignete Sauerstoffversorgung und Zündbedingungen müssen passen. Das Verbrennungsdreieck ordnet diese Voraussetzungen. Nicht jede mögliche Reaktion startet bei Raumtemperatur. Das Modell vereinfacht, hilft aber beim Verstehen von Brandschutz und Reaktionsbeginn.",
+            "en": "Fuel, oxygen supply and ignition conditions must suit one another. The fire triangle organises these requirements and helps explain prevention, while simplifying real fires."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Welche drei Bedingungen ordnet das Verbrennungsdreieck? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "Which three conditions make up the fire triangle? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-3",
+      "title": {
+        "de": "Was entsteht dabei?",
+        "en": "What forms during burning?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Oxidation kann im Einstiegsmodell eine Reaktion mit Sauerstoff bezeichnen. Ein Reaktionsschema verbindet Ausgangsstoffe und Produkte. Verschiedene Brennstoffe ergeben verschiedene Stoffe; unvollständige Verbrennung kann gefährliche Produkte liefern. Geruch oder Flammenfarbe allein beweisen keine Sicherheit.",
+            "en": "Oxidation initially describes reaction with oxygen. Reaction schemes connect reactants and products. Different fuels and incomplete combustion produce different substances; colour or smell cannot establish safety."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Warum lässt eine Flammenfarbe allein keine sichere Aussage über alle Produkte zu? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "Why does flame colour alone not identify all products safely? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-4",
+      "title": {
+        "de": "Warum ist Löschen nicht immer gleich?",
+        "en": "Why does extinguishing depend on the fire?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Brandschutz kann an verschiedenen Voraussetzungen ansetzen. Nicht jede Löschmethode eignet sich für jeden Brand. Bei einem echten Vorfall Abstand halten, Alarm auslösen und nach schulischen Abläufen Hilfe holen. Dieser Lernpfad ist keine Aufforderung zu Feuer- oder Löschversuchen.",
+            "en": "Fire prevention targets different requirements. Extinguishing methods are not universal. Keep away, raise the alarm and follow school procedures during an incident; do not conduct fire experiments independently."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Was ist bei einem echten Brand wichtiger als eigene Löschversuche? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "What is more important than attempting to extinguish a real fire yourself? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "zusammenhaenge",
+      "title": {
+        "de": "Was kannst du jetzt erklären?",
+        "en": "What can you explain now?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Zurück zur Einstiegsfrage: „Warum brennt nicht alles in der Luft einfach weiter?“ Die Merktabelle verbindet die vier Erklärungen. Wähle zwei davon und zeige, wie sie dir beim Beantworten helfen.",
+            "en": "Return to the opening question: “Why does not everything in air keep burning?” The memory table connects four explanations. Choose two and show how they help you answer it."
+          }
+        },
+        {
+          "kind": "table",
+          "caption": {
+            "de": "Vier Zusammenhänge zum Merken",
+            "en": "Four connections to remember"
+          },
+          "head": [
+            {
+              "de": "Deine Frage",
+              "en": "Your question"
+            },
+            {
+              "de": "Die wichtige Idee",
+              "en": "The important idea"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "de": "Ist Luft ein einziger Stoff?",
+                "en": "Is air one substance?"
+              },
+              {
+                "de": "Luft ist ein Gasgemisch, hauptsächlich aus Stickstoff und Sauerstoff.",
+                "en": "Air is a gas mixture, mainly nitrogen and oxygen, with other components."
+              }
+            ],
+            [
+              {
+                "de": "Was muss für Verbrennung zusammenkommen?",
+                "en": "What must come together for combustion?"
+              },
+              {
+                "de": "Brennstoff, geeignete Sauerstoffversorgung und Zündbedingungen müssen passen.",
+                "en": "Fuel, oxygen supply and ignition conditions must suit one another."
+              }
+            ],
+            [
+              {
+                "de": "Was entsteht dabei?",
+                "en": "What forms during burning?"
+              },
+              {
+                "de": "Oxidation kann im Einstiegsmodell eine Reaktion mit Sauerstoff bezeichnen.",
+                "en": "Oxidation initially describes reaction with oxygen."
+              }
+            ],
+            [
+              {
+                "de": "Warum ist Löschen nicht immer gleich?",
+                "en": "Why does extinguishing depend on the fire?"
+              },
+              {
+                "de": "Brandschutz kann an verschiedenen Voraussetzungen ansetzen.",
+                "en": "Fire prevention targets different requirements."
+              }
+            ]
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "🧩",
+          "title": {
+            "de": "Dein nächster Schritt",
+            "en": "Your next step"
+          },
+          "text": {
+            "de": "Beantworte die Einstiegsfrage mit zwei passenden Fachbegriffen. Ergänze ein eigenes Beispiel oder eine Frage, die noch offen ist. Danach kommen die drei Abschlussaufgaben.",
+            "en": "Answer the opening question using two relevant terms. Add your own example or an unresolved question. The three final activities follow next."
+          }
+        },
+        {
+          "kind": "sources",
+          "items": [
+            {
+              "label": {
+                "de": "Hamburg: Chemie, Gymnasium",
+                "en": "Hamburg: chemistry curriculum"
+              },
+              "url": "https://dokumente.hamburg.de/resource/blob/798504/525ea40e785e1788a07082bfd216a72d/chemie-data.pdf#page=26"
+            },
+            {
+              "label": {
+                "de": "Hamburg: Chemie, Stadtteilschule",
+                "en": "Hamburg: comprehensive school chemistry"
+              },
+              "url": "https://dokumente.hamburg.de/resource/blob/798370/d2ebe12ab087b60136959e18fc89074a/chemie-data.pdf#page=29"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "kind": "cloze",
+      "title": {
+        "de": "1. Lückentext",
+        "en": "1. Fill in the blanks"
+      },
+      "intro": {
+        "de": "Ergänze die acht Lücken mit passenden Begriffen aus den Erklärungen. Du darfst zurückblättern.",
+        "en": "Complete the eight gaps using terms from the explanations. You may look back."
+      },
+      "text": {
+        "de": "Zur Erinnerung: ___ ist ein Gasgemisch, hauptsächlich aus ___ und Sauerstoff. ___, geeignete Sauerstoffversorgung und Zündbedingungen müssen passen. Das ___ ordnet diese Voraussetzungen. Nicht jede mögliche Reaktion startet bei Raumtemperatur. Das Modell vereinfacht, hilft aber beim Verstehen von ___ und Reaktionsbeginn. ___ kann im Einstiegsmodell eine Reaktion mit Sauerstoff bezeichnen. Ein Reaktionsschema verbindet Ausgangsstoffe und ___. Nicht jede ___ eignet sich für jeden Brand.",
+        "en": "Remember: ___ is a gas mixture, mainly ___ and oxygen, with other components. ___, oxygen supply and ignition conditions must suit one another. The ___ organises these requirements and helps explain prevention, while simplifying real fires. ___ initially describes reaction with oxygen. Reaction schemes connect reactants and ___. ___ targets different requirements. ___ are not universal."
+      }
+    },
+    {
+      "kind": "compare",
+      "title": {
+        "de": "2. Erklären und vergleichen",
+        "en": "2. Explain and compare"
+      },
+      "intro": {
+        "de": "Erkläre den Zusammenhang in drei bis fünf Sätzen. Nutze passende Begriffe und begründe deine Antwort.",
+        "en": "Explain the connection in three to five sentences. Use relevant terms and justify your answer."
+      },
+      "text": {
+        "de": "Eine betreute Demonstration wird nur beschrieben: Einer Flamme wird die Sauerstoffzufuhr entzogen; sie erlischt. Erkläre das mit dem Verbrennungsdreieck, ohne selbst einen Versuch durchzuführen.",
+        "en": "A supervised demonstration is described: a flame loses its oxygen supply and goes out. Explain this using the fire triangle without doing an experiment yourself."
+      }
+    },
+    {
+      "kind": "reflect",
+      "title": {
+        "de": "3. Deine Idee für den Alltag",
+        "en": "3. Your idea for everyday life"
+      },
+      "intro": {
+        "de": "Entwickle eine eigene Idee und begründe sie. Mehrere Antworten sind möglich; entscheidend ist deine nachvollziehbare Erklärung.",
+        "en": "Develop and justify your own idea. Several answers are possible; what matters is your reasoning."
+      },
+      "text": {
+        "de": "Eine fiktive Infokarte rät: „Bei jedem Brand hilft Wasser.“ Weise diese Pauschalaussage zurück und entwirf eine sichere Alternative mit Abstand, Alarm und Hilfe nach schulischen Regeln.",
+        "en": "A fictional safety card says: “Water helps with every fire.” Reject the blanket claim and write a safe alternative using distance, alarm and help under school procedures."
+      }
+    }
+  ]
+}

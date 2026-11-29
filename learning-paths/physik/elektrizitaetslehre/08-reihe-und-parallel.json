@@ -11,6 +11,13 @@
   "icon": "⚡",
   "accent": "amber",
   "minutes": 12,
+  "podcast": {
+    "src": "/learning-audio/elektrizitaetslehre-reihe-und-parallel-de.mp3",
+    "language": "de",
+    "filename": "reihe-und-parallel.mp3",
+    "transcript": "/learning-audio/elektrizitaetslehre-reihe-und-parallel-de.txt",
+    "durationSeconds": 249.552
+  },
   "screens": [
     {
       "key": "reihe",

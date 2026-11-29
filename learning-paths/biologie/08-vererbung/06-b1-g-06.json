@@ -1,0 +1,331 @@
+{
+  "key": "b1-g06-wie-wird-aus-einer-dna-information-ein-protein",
+  "title": {
+    "de": "Wie wird aus einer DNA-Information ein Protein?",
+    "en": "How does DNA information become a protein?"
+  },
+  "summary": {
+    "de": "Von der DNA zum sichtbaren Merkmal gibt es keinen Zaubersprung. Verfolge, wie eine Zelle Information nutzt, um ein Protein herzustellen.",
+    "en": "There is no magic jump from DNA to a visible trait. Follow how a cell uses information to make a protein."
+  },
+  "icon": "🧬",
+  "accent": "indigo",
+  "minutes": 20,
+  "screens": [
+    {
+      "key": "entdecken-1",
+      "title": {
+        "de": "Ist ein Gen schon ein fertiges Protein?",
+        "en": "Is a gene already a finished protein?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Von der DNA zum sichtbaren Merkmal gibt es keinen Zaubersprung. Verfolge, wie eine Zelle Information nutzt, um ein Protein herzustellen. Ein Gen enthält Information, nicht das fertige Protein. Genexpression umfasst die Nutzung genetischer Information. In einem einfachen Modell führen Transkription und Translation zu einem Proteinprodukt. Zwischen Information und beobachtetem Merkmal liegen weitere Schritte. Darum ist ein Gen kein winziger direkt sichtbarer Charakterzug.",
+            "en": "There is no magic jump from DNA to a visible trait. Follow how a cell uses information to make a protein. A gene contains information, not a finished protein. Gene expression uses that information through transcription and translation. Further steps connect a gene to an observable trait."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Warum liegt in einem Gen nicht schon ein fertiges Protein? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "Why does a gene not contain a ready-made protein? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-2",
+      "title": {
+        "de": "Was wird bei der Transkription hergestellt?",
+        "en": "What is made during transcription?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Bei der Transkription entsteht RNA nach einem DNA-Abschnitt als Vorlage. Nicht die gesamte DNA wird immer gleichzeitig abgeschrieben. Die RNA kann anschließend weiterverarbeitet werden. In eukaryotischen Zellen liegen dieser Schritt und die spätere Proteinsynthese in unterschiedlichen Bereichen.",
+            "en": "Transcription makes RNA from a DNA template region. Not all DNA is transcribed simultaneously. RNA may be processed before protein synthesis, which occurs in a different location in eukaryotes."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Was dient als Vorlage, und was entsteht bei der Transkription? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "What is the template, and what is made during transcription? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-3",
+      "title": {
+        "de": "Wie wird die Information übersetzt?",
+        "en": "How is information translated?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Bei der Translation wird eine RNA-Abschrift, die mRNA, am Ribosom gelesen. Das Ribosom ist die Proteinwerkstatt der Zelle. Je drei RNA-Basen bilden ein Codon, also ein Lesepaket. Transportmoleküle namens tRNA bringen passende Aminosäuren. Das sind die Bausteine von Proteinen. Das Ribosom verknüpft sie zu einer Kette, die sich anschließend passend falten muss.",
+            "en": "During translation, an RNA copy called mRNA is read at a ribosome, the cell's protein workshop. Three RNA bases form a codon—a reading unit. Transport molecules called tRNA bring matching amino acids, the building blocks of proteins. The ribosome joins them into a chain, which then needs to fold into a suitable shape."
+          }
+        },
+        {
+          "kind": "steps",
+          "items": [
+            {
+              "title": {
+                "de": "DNA: Information",
+                "en": "DNA: information"
+              },
+              "text": {
+                "de": "Ein geeigneter Abschnitt dient als Vorlage; DNA ist nicht schon ein Protein.",
+                "en": "A suitable region is a template; DNA is not a protein."
+              }
+            },
+            {
+              "title": {
+                "de": "RNA: übertragene Information",
+                "en": "RNA: transferred information"
+              },
+              "text": {
+                "de": "Transkription liefert RNA; Verarbeitung und Transport können folgen.",
+                "en": "Transcription supplies RNA; processing and transport may follow."
+              }
+            },
+            {
+              "title": {
+                "de": "Ribosom: Übersetzung",
+                "en": "Ribosome: translation"
+              },
+              "text": {
+                "de": "Eine passende mRNA wird gelesen; Aminosäuren werden verknüpft.",
+                "en": "Suitable mRNA is read and amino acids are joined."
+              }
+            },
+            {
+              "title": {
+                "de": "Protein: mögliche Funktion",
+                "en": "Protein: possible function"
+              },
+              "text": {
+                "de": "Faltung und Zellumgebung beeinflussen die tatsächliche Wirkung.",
+                "en": "Folding and cellular conditions influence actual effects."
+              }
+            }
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Verbinde die Aufgaben: Ribosom liest, tRNA liefert, Aminosäuren werden verknüpft. Ein Satz oder eine kleine Skizze reicht.",
+            "en": "Connect the roles: ribosome reads, tRNA delivers, amino acids join together. One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-4",
+      "title": {
+        "de": "Warum ist der Weg nicht immer gleich einfach?",
+        "en": "Why is the pathway not always simple?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Proteine erfüllen unterschiedliche Funktionen, etwa als Enzym oder Strukturbaustein. Zellumgebung und Regulation beeinflussen ihre Wirkung. Eine ähnliche Sequenz muss daher nicht unter allen Bedingungen denselben sichtbaren Effekt haben. Prüfe immer, ob eine Aussage Information, Herstellung oder tatsächliche Funktion beschreibt.",
+            "en": "Proteins have roles such as enzyme or structural component. Cellular conditions and regulation affect their function. Distinguish information, production and actual effects rather than assuming one inevitable visible outcome."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Warum reicht die Proteinherstellung allein noch nicht, um jedes sichtbare Merkmal sicher vorherzusagen? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "Why is protein production alone not enough to predict every visible trait? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "zusammenhaenge",
+      "title": {
+        "de": "Was kannst du jetzt erklären?",
+        "en": "What can you explain now?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Zurück zur Einstiegsfrage: „Wie wird aus einer DNA-Information ein Protein?“ Die Merktabelle verbindet die vier Erklärungen. Wähle zwei davon und zeige, wie sie dir beim Beantworten helfen.",
+            "en": "Return to the opening question: “How does DNA information become a protein?” The memory table connects four explanations. Choose two and show how they help you answer it."
+          }
+        },
+        {
+          "kind": "table",
+          "caption": {
+            "de": "Vier Zusammenhänge zum Merken",
+            "en": "Four connections to remember"
+          },
+          "head": [
+            {
+              "de": "Deine Frage",
+              "en": "Your question"
+            },
+            {
+              "de": "Die wichtige Idee",
+              "en": "The important idea"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "de": "Ist ein Gen schon ein fertiges Protein?",
+                "en": "Is a gene already a finished protein?"
+              },
+              {
+                "de": "Ein Gen enthält Information, nicht das fertige Protein.",
+                "en": "A gene contains information, not a finished protein."
+              }
+            ],
+            [
+              {
+                "de": "Was wird bei der Transkription hergestellt?",
+                "en": "What is made during transcription?"
+              },
+              {
+                "de": "Bei der Transkription entsteht RNA nach einem DNA-Abschnitt als Vorlage.",
+                "en": "Transcription makes RNA from a DNA template region."
+              }
+            ],
+            [
+              {
+                "de": "Wie wird die Information übersetzt?",
+                "en": "How is information translated?"
+              },
+              {
+                "de": "Das Ribosom liest mRNA-Codons; tRNA bringt passende Aminosäuren für die Proteinkette.",
+                "en": "The ribosome reads mRNA codons; tRNA delivers matching amino acids for the protein chain."
+              }
+            ],
+            [
+              {
+                "de": "Warum ist der Weg nicht immer gleich einfach?",
+                "en": "Why is the pathway not always simple?"
+              },
+              {
+                "de": "Proteine erfüllen unterschiedliche Funktionen, etwa als Enzym oder Strukturbaustein.",
+                "en": "Proteins have roles such as enzyme or structural component."
+              }
+            ]
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "🧩",
+          "title": {
+            "de": "Dein nächster Schritt",
+            "en": "Your next step"
+          },
+          "text": {
+            "de": "Beantworte die Einstiegsfrage mit zwei passenden Fachbegriffen. Ergänze ein eigenes Beispiel oder eine Frage, die noch offen ist. Danach kommen die drei Abschlussaufgaben.",
+            "en": "Answer the opening question using two relevant terms. Add your own example or an unresolved question. The three final activities follow next."
+          }
+        },
+        {
+          "kind": "sources",
+          "items": [
+            {
+              "label": {
+                "de": "Hamburg: Biologie, Gymnasium",
+                "en": "Hamburg: biology curriculum"
+              },
+              "url": "https://dokumente.hamburg.de/resource/blob/798502/841e2c216f485a6f79d3e6705a65294d/biologie-data.pdf#page=23"
+            },
+            {
+              "label": {
+                "de": "Hamburg: Biologie, Stadtteilschule",
+                "en": "Hamburg: comprehensive school biology"
+              },
+              "url": "https://dokumente.hamburg.de/resource/blob/798368/4a4ae47a31b14fb40d06d07b4ebfe405/biologie-data.pdf#page=26"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "kind": "cloze",
+      "title": {
+        "de": "1. Lückentext",
+        "en": "1. Fill in the blanks"
+      },
+      "intro": {
+        "de": "Ergänze die acht Lücken mit passenden Begriffen aus den Erklärungen. Du darfst zurückblättern.",
+        "en": "Complete the eight gaps using terms from the explanations. You may look back."
+      },
+      "text": {
+        "de": "Zur Erinnerung: ___ umfasst die Nutzung genetischer Information. In einem einfachen Modell führen ___ und Translation zu einem ___. Bei der Transkription entsteht RNA nach einem DNA-Abschnitt als ___. Bei der Translation liest ein ___ die mRNA. Jeweils drei Basen bilden ein ___. ___ erfüllen unterschiedliche Funktionen, etwa als Enzym oder Strukturbaustein. Zellumgebung und ___ beeinflussen ihre Wirkung.",
+        "en": "Remember: A gene contains information, not a finished ___. ___ uses that information through ___ and translation. Transcription makes RNA from a DNA ___ region. During translation, a ___ reads mRNA codons, each containing three bases. The resulting chain must form a functional structure; a ___ does not specify a whole trait. ___ have roles such as enzyme or structural component. Cellular conditions and ___ affect their function."
+      }
+    },
+    {
+      "kind": "compare",
+      "title": {
+        "de": "2. Erklären und vergleichen",
+        "en": "2. Explain and compare"
+      },
+      "intro": {
+        "de": "Erkläre den Zusammenhang in drei bis fünf Sätzen. Nutze passende Begriffe und begründe deine Antwort.",
+        "en": "Explain the connection in three to five sentences. Use relevant terms and justify your answer."
+      },
+      "text": {
+        "de": "Vergleiche Ort, Vorlage und Produkt beider Schritte.",
+        "en": "Compare transcription and translation by template, place and product."
+      }
+    },
+    {
+      "kind": "reflect",
+      "title": {
+        "de": "3. Deine Idee für den Alltag",
+        "en": "3. Your idea for everyday life"
+      },
+      "intro": {
+        "de": "Entwickle eine eigene Idee und begründe sie. Mehrere Antworten sind möglich; entscheidend ist deine nachvollziehbare Erklärung.",
+        "en": "Develop and justify your own idea. Several answers are possible; what matters is your reasoning."
+      },
+      "text": {
+        "de": "Jemand erklärt: „Ein Gen ist ein fertiges Merkmal, das die Zelle nur auspacken muss.“ Schreibe eine bessere Erklärung mit RNA, Protein und Zellumgebung.",
+        "en": "Someone says: “A gene is a ready-made trait the cell just unwraps.” Improve the explanation using RNA, protein and cellular context."
+      }
+    }
+  ]
+}

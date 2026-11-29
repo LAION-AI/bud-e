@@ -72,10 +72,8 @@ export function parseClassroomArchive(
       !message || typeof message !== "object" ||
       (message.role !== "user" && message.role !== "assistant") ||
       typeof message.content !== "string" ||
-      message.content.length > 1_000_000 ||
       (message.display !== undefined &&
-        (typeof message.display !== "string" ||
-          message.display.length > 4000)) ||
+        typeof message.display !== "string") ||
       (message.attachmentName !== undefined &&
         (typeof message.attachmentName !== "string" ||
           message.attachmentName.length > 120)) ||

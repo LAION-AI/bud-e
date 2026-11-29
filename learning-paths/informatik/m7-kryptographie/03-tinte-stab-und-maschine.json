@@ -58,6 +58,13 @@
   "icon": "🫧",
   "key": "tinte-stab-und-maschine",
   "minutes": 19,
+  "podcast": {
+    "src": "/learning-audio/lernweg-0e2ed8b0-tinte-stab-und-maschine-de-q7bb0e7d945.mp3",
+    "language": "de",
+    "filename": "tinte-stab-und-maschine.mp3",
+    "transcript": "/learning-audio/lernweg-0e2ed8b0-tinte-stab-und-maschine-de-q7bb0e7d945.txt",
+    "durationSeconds": 238.2
+  },
   "screens": [
     {
       "blocks": [

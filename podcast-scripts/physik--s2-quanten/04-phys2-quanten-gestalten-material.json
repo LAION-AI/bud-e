@@ -1,0 +1,31 @@
+{
+ "pathFile":"04-quanten-gestalten-material.json", "title":"Warum kann ein winziges Bauteil seine Farbe ändern?",
+ "coverage":{"screens":["Eine Begrenzung wählt Zustände aus","Viele Elektronen können nicht alle denselben Platz im Modell wählen","Ein Röntgenspektrum erzählt zwei Energiegeschichten","Erlaubte Bänder machen Technik steuerbar"],"cloze":["Randbedingungen","Energiewerte","Pauli-Prinzip","Spin","Bremsstrahlung","Linien","Energiebänder","Dotierung"],"compare":"Atomniveaus und Energiebänder als ausgewählte Zustände sowie Bremsstrahlung und charakteristische Linien nach ihrer Entstehung vergleichen.","reflect":"Eine Materialidee für Lichtaufnahme oder Lichtabgabe mit Nutzen und einem Zielkonflikt entwerfen."},
+ "thinkingAfter":[6,13,20],
+ "turns":[
+  "Warum können winzige Teilchen desselben Materials unterschiedlich leuchten? Eine räumliche Begrenzung verändert die möglichen Quantenzustände.",
+  "Eine Saite zwischen festen Enden unterstützt bestimmte stehende Muster. Ein einfacher eindimensionaler Potenzialtopf verwendet eine verwandte mathematische Idee.",
+  "Gedachte Wände begrenzen den zugänglichen Bereich; nur passende Zustandsfunktionen erfüllen die Randbedingungen. Daraus ergeben sich ausgewählte Energiewerte.",
+  "Der Topf ist kein kleines Gefäß mit gewöhnlichen Steinwänden. Die Zustandswelle ist auch keine seitlich schwingende winzige Schnur.",
+  "Im unendlich hohen eindimensionalen Modell gilt: Energie gleich n Quadrat mal h Quadrat, geteilt durch das gesamte Produkt acht mal Masse mal Breite Quadrat.",
+  "Die Zustandsnummer n beginnt bei eins und nimmt ganze positive Werte an. Eine engere Begrenzung vergrößert im Modell die Energieabstände.",
+  "Das hilft, größenabhängige Farben von Quantenpunkten zu verstehen. Wirkliche Materialien sind allerdings komplizierter als dieser einfache Topf.",
+  "Bei endlich hohen Barrieren kann die Zustandsfunktion hineinreichen und ein Durchtritt möglich sein. Energie wird dabei nicht kurz ausgeliehen.",
+  "Wie könnten unterschiedliche Größen gleichartiger Quantenpunkte ihre Energieabstände und damit ihre Lichtfarbe beeinflussen?",
+  "Das Pauli-Prinzip verbietet identischen Elektronen denselben vollständigen Quantenzustand. Dazu gehört auch der Spin, eine intrinsische Quanteneigenschaft.",
+  "Spin ist nicht einfach eine klassisch rotierende Kugel. Ein räumliches Orbital kann höchstens zwei Elektronen mit verschiedenen passenden Spinzuständen aufnehmen.",
+  "Gleiche räumliche Form bedeutet deshalb nicht denselben vollständigen Zustand. Weitere Elektronen müssen andere Zustände besetzen.",
+  "In Festkörpern liegen viele mögliche Energien dicht beieinander und bilden Energiebänder. Benachbarte freie Zustände beeinflussen die Leitfähigkeit.",
+  "Ein Röntgenspektrum kann einen breiten Untergrund und scharfe Linien zeigen. Dahinter stehen zwei unterschiedliche Entstehungswege.",
+  "Abgebremste schnelle Elektronen können Bremsstrahlung mit einem kontinuierlichen Spektralbereich erzeugen. Die Photonenenergie stammt aus zuvor zugeführter Elektronenenergie.",
+  "Ein durch Spannung U beschleunigtes Elektron erhält zusätzlich die Energie e mal U. Ein einzelnes Bremsphoton hat höchstens diese Energie.",
+  "Werden innere Atomzustände frei und andere Elektronen rücken nach, entstehen charakteristische Linien mit bestimmten Übergangsenergien.",
+  "Ihre Muster hängen vom Anodenmaterial ab. Die Spannung begrenzt dagegen die obere mögliche Photonenenergie im beschriebenen Modell.",
+  "In Halbleitern trennen Bandlücken erlaubte Zustandsbereiche. Passende Energie kann ein Elektron in einen für Transport geeigneten Zustand bringen.",
+  "Die unbesetzte Stelle lässt sich als Loch beschreiben; es ist kein neu aus dem Nichts entstandenes Stück positiver Materie.",
+  "Dotierung bringt gezielt geringe Mengen anderer Atome ein und verändert verfügbare Ladungsträger. Eine LED kann bei Rekombination Licht abgeben.",
+  "Eine Solarzelle nimmt dagegen Lichtenergie auf und trennt erzeugte Ladungsträger. Rekombination und thermische Verluste begrenzen die nutzbare Ausbeute.",
+  "Vergleiche Atomniveaus mit Energiebändern und erkläre die zwei Röntgenanteile. Für den Lückentext helfen Randbedingungen, Energiewerte, Pauli-Prinzip und Spin.",
+  "Dazu kommen Bremsstrahlung, Linien, Energiebänder und Dotierung. Entwirf eine Materialidee mit Nutzen und einem Zielkonflikt wie Reparierbarkeit."
+ ]
+}

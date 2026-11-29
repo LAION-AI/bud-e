@@ -1,0 +1,49 @@
+{
+  "pathFile": "schiffe-und-wasser.json",
+  "title": "Warum schwimmt ein schweres Schiff?",
+  "thinkingAfter": [
+    8,
+    18
+  ],
+  "coverage": {
+    "screens": [
+      "Schwer allein entscheidet nicht",
+      "Gleicher Platz, andere Masse",
+      "Wasser hat noch einen anderen Trick"
+    ],
+    "cloze": [
+      "Auftrieb",
+      "verdrängen",
+      "Rumpf",
+      "Gewichtskraft",
+      "Dichte",
+      "Luft",
+      "Oberflächenspannung",
+      "Modell"
+    ],
+    "compare": "Warum kann ein hohles Metallschiff schwimmen, obwohl ein Metallklotz sinkt? Verbinde Form, verdrängtes Wasser und Auftrieb in deiner Erklärung.",
+    "reflect": "Entwirf auf Papier ein kleines Transportboot. Wie müsste seine Form sein, und warum darf man es nicht beliebig beladen?"
+  },
+  "turns": [
+    "Ein kleiner Metallklotz sinkt, ein riesiges Schiff schwimmt. Wie kann das zusammenpassen? Offenbar reicht die Frage schwer oder leicht noch nicht, um Schwimmen zu erklären.",
+    "Wasser übt auf eingetauchte Gegenstände Druck aus. Daraus entsteht insgesamt eine nach oben gerichtete Kraft, der Auftrieb. Sie wirkt der nach unten gerichteten Gewichtskraft entgegen.",
+    "Beim ruhigen Schwimmen sind beide Kräfte im Gleichgewicht. Das Schiff fällt nicht weiter nach unten und steigt nicht weiter auf. Es liegt auf einer passenden Höhe im Wasser.",
+    "Dafür verdrängt es Wasser. Verdrängen bedeutet: Der Schiffskörper nimmt einen Platz ein, an dem vorher Wasser war. Die Menge des verdrängten Wassers ist wichtig für den Auftrieb.",
+    "Ein großer hohler Rumpf kann viel Wasser verdrängen, ohne selbst vollständig aus Metall gefüllt zu sein. Darum musst du das ganze Schiff betrachten, einschließlich seiner Hohlräume.",
+    "Wird mehr geladen, liegt es tiefer im Wasser. Dadurch wird zunächst mehr Wasser verdrängt. Beliebig viel Zuladung geht aber nicht: Sonst kann Wasser eindringen und das Schiff gefährden.",
+    "Das ist keine Aufforderung für einen eigenen Schwimmversuch an einem Gewässer. Für diesen Lernpfad reichen Zeichnungen und Gedanken. Am Wasser gelten sichere Abstände und die vereinbarten Regeln.",
+    "Zwei gleich große Würfel haben verschiedene Massen. Was sagt dir das über ihre Materialien? Überlege, warum gleicher Platz nicht automatisch gleich schwer bedeutet.",
+    "Die Dichte beschreibt Masse pro Volumen. Masse misst du etwa in Gramm, Volumen etwa in Millilitern. Hohe Dichte bedeutet viel Masse im gleichen Raum.",
+    "Bei einem Schiff zählt die mittlere Dichte des ganzen Körpers einschließlich eingeschlossener Luft. Diese kann kleiner sein als die Dichte von Wasser, obwohl das Metall allein dichter ist.",
+    "Läuft der Rumpf voll Wasser, ist die bisherige günstige Situation verändert. Die Konstruktion muss deshalb dicht und passend beladen sein. Das Metall besitzt keine besondere Zauberfähigkeit zum Schwimmen.",
+    "Vergleiche einen kompakten Metallklotz mit einer großen hohlen Schale aus derselben Metallmenge. Welche Form kann mehr Wasser verdrängen, bevor Wasser über den Rand hineinläuft?",
+    "Damit kannst du Form, verdrängtes Wasser und Auftrieb zusammenbringen. Es reicht nicht, nur ein schwerer Gegenstand schwimmt zu staunen. Deine Erklärung nennt die entscheidenden Zusammenhänge.",
+    "Ein Wasserläufer zeigt noch eine andere Besonderheit. Das kleine Tier nutzt die Wirkung an der Wasseroberfläche. Diese nennen wir Oberflächenspannung.",
+    "Wasserteilchen ziehen einander an. An der Oberfläche ergibt sich dadurch eine besondere Wirkung. Das Bild einer gespannten Haut hilft, aber es liegt dort keine wirkliche Haut aus einem anderen Material.",
+    "Die Beine des Wasserläufers verteilen seine geringe Last passend. Das ist nicht dieselbe Hauptidee wie beim großen Schiffsrumpf. Zwei schwimmähnliche Beobachtungen können unterschiedliche Erklärungen brauchen.",
+    "Spülmittel verändert die Oberflächenspannung. Es gehört deshalb nicht als Experiment in einen Teich. Beobachte kleine Wassertiere lieber vom sicheren Rand, ohne sie zu fangen oder ihren Lebensraum zu verändern.",
+    "Wie würdest du ein kleines Transportboot auf Papier entwerfen? Welche Form schafft Platz und einen stabilen Rand? Überlege zugleich, warum die Ladung nicht beliebig groß werden darf.",
+    "Beschrifte deine Zeichnung mit Rumpf, Wasserlinie, Gewichtskraft und Auftrieb. Erkläre in einem Satz, was bei zusätzlicher Ladung passiert. Die Skizze soll deine Idee zeigen, nicht einen realen Bootsbau anleiten.",
+    "Du verstehst jetzt das scheinbare Rätsel: Nicht nur Material und Masse zählen, sondern das ganze verdrängende Gebilde. Mit dieser Frage kannst du Klotz, Schiff und Wasserläufer genauer auseinanderhalten."
+  ]
+}

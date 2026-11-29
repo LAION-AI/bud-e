@@ -1,0 +1,33 @@
+{
+ "pathFile":"04-wellen-als-massstab.json", "title":"Wie messen Wellen, was kein Lineal zeigt?",
+ "coverage":{"screens":["Ein Lichtstrahl wird zu zwei Wegen","Ein Signal braucht Gegenproben","Bewegung verändert den ankommenden Takt","Ein Stern verrät sein Wackeln"],"cloze":["Strahlteiler","Teilstrahlen","Phasen","Rückweg","Raumzeit","Dopplereffekt","Vergleichsmaßstab","Begleiter"],"compare":"Interferometer und Dopplermessung nach ausgewerteter Welleneigenschaft und Grenzen einzelner Helligkeits- oder Farbwerte vergleichen.","reflect":"Eine Wellenmethode für einen Messzweck auswählen und eine Gegenprobe für eine falsche Deutung nennen."},
+ "thinkingAfter":[6,13,20],
+ "turns":[
+  "Wie messen Forschende eine Verschiebung, die auf einem gewöhnlichen Lineal unsichtbar wäre? Ein Interferometer nutzt die Überlagerung von Wellen.",
+  "Beim Michelson-Interferometer teilt ein Strahlteiler Licht auf. Zwei Teilstrahlen laufen zu Spiegeln, kehren zurück und werden wieder zusammengeführt.",
+  "Die Helligkeit am Ausgang hängt vom Phasenunterschied ab. Eine kleine Wegänderung kann deshalb eine gut messbare Helligkeitsänderung verursachen.",
+  "Bewegt sich ein Spiegel um eine Strecke, ändert sich der Hin- und Rückweg zusammen um das Doppelte dieser Strecke.",
+  "Ändert sich der Wegunterschied um eine Wellenlänge, durchläuft die Helligkeit einen vollständigen Zyklus. Ein einzelner Helligkeitswert ist deshalb keine eindeutige Entfernung.",
+  "Auch ein Material mit anderem Brechungsindex ändert den optischen Weg und damit die Phase. Die Lichtquelle braucht genügend stabile Phasenbeziehungen, also Kohärenz.",
+  "Warum zählt eine Spiegelverschiebung doppelt, und warum könnte dieselbe Helligkeit zu mehr als einem Wegunterschied passen?",
+  "LIGO nutzt große Interferometer für Wirkungen von Gravitationswellen. Das sind wandernde Änderungen der Raumzeit, kein Schall aus dem Weltall.",
+  "Sie beeinflussen Abstände zwischen frei beweglichen Testmassen. Zwei senkrechte Lichtwege reagieren unterschiedlich, und ihre Überlagerung liefert ein auswertbares Signal.",
+  "Auch Erschütterungen, Temperaturänderungen und Schwankungen der Lichtquelle können Signale beeinflussen. Eine einzelne Ausschlagkurve beweist keine ferne Kollision.",
+  "Mehrere weit getrennte Detektoren helfen beim Vergleich. Ähnliche Verläufe mit plausibler Zeitverschiebung und passende Gegenproben stärken eine Deutung.",
+  "Modelle liefern erwartete Signalformen, etwa für verschmelzende kompakte Objekte. Diese Vorhersagen werden mit Messdaten verglichen.",
+  "Welche zwei Gegenproben könntest du für einen auffälligen Ausschlag verlangen? Was müsste an zwei Detektoren zusammenpassen?",
+  "Eine vorbeifahrende Sirene zeigt einen anderen Effekt. Nähert sich eine Quelle, treffen Wellenberge bei einer ruhenden Person häufiger ein.",
+  "Entfernt sie sich, ist die empfangene Frequenz niedriger. Die ausgesendete Frequenz muss sich dabei nicht ändern: Das ist der Dopplereffekt.",
+  "Für eine ruhende Person und direkt näherkommende Quelle gilt im klassischen Modell: Empfangsfrequenz gleich Quellfrequenz mal Schallgeschwindigkeit, geteilt durch die gesamte Differenz Schallgeschwindigkeit minus Quellgeschwindigkeit.",
+  "Die Quellgeschwindigkeit ist dabei relativ zur Luft und kleiner als die Schallgeschwindigkeit. Rein seitliche Bewegung hat in diesem klassischen Moment keinen radialen Anteil.",
+  "Auch eine bewegte empfangende Person verändert den Takt. Bei Schall sind Quelle und Empfänger jeweils relativ zum Medium zu betrachten.",
+  "Lautstärke und Tonhöhe sind verschieden: Ein ruhender, entfernter Ton kann leiser sein, ohne deswegen tiefer zu werden.",
+  "Bei Sternen liefern bekannte Spektrallinien einen Vergleich. Bewegung von uns weg verschiebt Linien zu längeren, Annäherung zu kürzeren Wellenlängen.",
+  "Für kleine Geschwindigkeiten gegenüber Licht gilt näherungsweise: Wellenlängenänderung geteilt durch Laborwellenlänge gleich Radialgeschwindigkeit geteilt durch Lichtgeschwindigkeit; Entfernen zählt positiv.",
+  "Stern und Planet umkreisen ihren gemeinsamen Schwerpunkt. Wiederkehrende Linienverschiebungen können einen Begleiter anzeigen, doch Sternaktivität und Messfehler bleiben Alternativen.",
+  "Licht braucht keine Luft als Medium. Seine genaue Dopplerbeschreibung ist relativistisch; kosmologische Rotverschiebung durch Expansion ist nochmals zu unterscheiden.",
+  "Vergleiche Interferenzphase und Dopplerverschiebung. Warum genügt weder ein einzelner Helligkeitswert noch die rote Farbe eines Bildpunkts als eindeutiger Beweis?",
+  "Im Lückentext helfen Strahlteiler, Teilstrahlen, Phasen, Rückweg, Raumzeit, Dopplereffekt, Vergleichsmaßstab und Begleiter.",
+  "Wähle einen Messzweck und eine passende Wellenmethode. Welche Gegenprobe könnte eine falsche Deutung deines Signals aufdecken?"
+ ]
+}

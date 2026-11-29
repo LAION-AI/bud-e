@@ -1,0 +1,974 @@
+{
+  "key": "exponential-growth",
+  "title": {
+    "de": "Exponentielles Wachstum",
+    "en": "Exponential growth"
+  },
+  "summary": {
+    "de": "Warum Computer nicht ein bisschen schneller werden, sondern immer wieder doppelt so schnell - und was das mit Taschenrechnern, Mondlandungen und KI zu tun hat.",
+    "en": "Why computers do not get a bit faster but keep getting twice as fast - and what that has to do with pocket calculators, Moon landings and AI."
+  },
+  "icon": "🚀",
+  "accent": "rose",
+  "minutes": 18,
+  "podcast": {
+    "src": "/learning-audio/grundbildung-exponential-growth-de.mp3",
+    "language": "de",
+    "filename": "exponential-growth.mp3",
+    "transcript": "/learning-audio/grundbildung-exponential-growth-de.txt",
+    "durationSeconds": 378.408
+  },
+  "screens": [
+    {
+      "key": "moore",
+      "title": {
+        "de": "Gordon Moore und die Verdopplung",
+        "en": "Gordon Moore and the doubling"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Nimm ein Blatt Papier und falte es in der Mitte. Dann noch einmal. Und noch einmal. Wenn du es 42-mal falten könntest - was leider physikalisch nicht geht - wäre der Stapel hoch genug, um den Mond zu erreichen. Aus einem Blatt Papier. Willkommen beim exponentiellen Wachstum.",
+            "en": "Take a sheet of paper and fold it in half. Then again. And again. If you could fold it 42 times - which sadly is physically impossible - the stack would be tall enough to reach the Moon. From one sheet of paper. Welcome to exponential growth."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Unser Kopf ist schlecht darin, so etwas vorherzusehen. Wir denken in Schritten: gestern 10, heute 11, morgen 12. Exponentielles Wachstum denkt in Verdopplungen: 1, 2, 4, 8, 16, 32 - und plötzlich, nach ein paar unspektakulären Runden, explodiert die Zahl. Genau das ist der Grund, warum dein Handy leistungsfähiger ist als der teuerste Supercomputer, den es zu deiner Geburt gab.",
+            "en": "Our minds are bad at foreseeing this. We think in steps: 10 yesterday, 11 today, 12 tomorrow. Exponential growth thinks in doublings: 1, 2, 4, 8, 16, 32 - and suddenly, after a few unspectacular rounds, the number explodes. That is exactly why your phone is more capable than the most expensive supercomputer that existed when you were born."
+          }
+        },
+        {
+          "kind": "heading",
+          "text": {
+            "de": "Ein Aufsatz von 1965, der alles veränderte",
+            "en": "A 1965 article that changed everything"
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Gordon Moore war Forschungsleiter bei einer Halbleiterfirma namens Fairchild und schrieb am 19. April 1965 in der Fachzeitschrift Electronics einen Aufsatz mit dem sperrigen Titel \"Cramming more components onto integrated circuits\" - also etwa \"Mehr Bauteile auf integrierte Schaltkreise quetschen\". Darin hielt er etwas fest, das er in seinen Daten sah: Die Anzahl der Bauteile, die man kostengünstig auf einen Chip packen kann, hatte sich bis dahin ungefähr jedes Jahr verdoppelt.",
+            "en": "Gordon Moore was head of research at a semiconductor company called Fairchild, and on 19 April 1965 he wrote an article in the trade journal Electronics with the cumbersome title \"Cramming more components onto integrated circuits\". In it he recorded something he saw in his data: the number of components you could economically fit onto a chip had so far roughly doubled every year."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Dann wagte er eine Hochrechnung, die damals kühn wirkte: Wenn das so weitergeht, sitzen 1975 rund 65.000 Bauteile auf einem Chip. Diese Beobachtung wurde später als \"Mooresches Gesetz\" bekannt - obwohl sie kein Gesetz ist, sondern eine Beobachtung, die sich erstaunlich lange gehalten hat.",
+            "en": "Then he ventured an extrapolation that looked bold at the time: if this continues, around 65,000 components will sit on a chip by 1975. This observation later became known as \"Moore's law\" - although it is not a law but an observation that held up for a remarkably long time."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "warn",
+          "icon": "🔍",
+          "title": {
+            "de": "Drei Zahlen, die oft durcheinandergeraten",
+            "en": "Three numbers people mix up"
+          },
+          "text": {
+            "de": "1965 sprach Moore von einer Verdopplung pro Jahr. 1975 korrigierte er sich auf dem Fachkongress IEDM auf etwa alle zwei Jahre. Die berühmten \"18 Monate\" stammen gar nicht von ihm, sondern werden dem Intel-Manager David House zugeschrieben - und sie meinen nicht die Anzahl der Transistoren, sondern die Rechenleistung, weil Transistoren nicht nur mehr, sondern auch schneller wurden. Wer die drei Zahlen auseinanderhalten kann, weiß mehr als die meisten Erwachsenen.",
+            "en": "In 1965 Moore spoke of a doubling per year. In 1975, at the IEDM conference, he corrected himself to roughly every two years. The famous \"18 months\" did not come from him at all but is attributed to Intel manager David House - and it refers not to the number of transistors but to performance, because transistors did not only get more numerous but also faster. Anyone who can keep those three apart knows more than most adults."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Und es funktionierte. Nicht ein paar Jahre, sondern Jahrzehnte. 1971 saßen rund 2.300 Transistoren auf einem Mikroprozessor. 2021 waren es bei Spitzenchips über 58 Milliarden. Über diesen ganzen Zeitraum entspricht das einer Verdopplung ungefähr alle zwei Jahre - über fünfzig Jahre lang.",
+            "en": "And it worked. Not for a few years but for decades. In 1971 around 2,300 transistors sat on a microprocessor. By 2021 top chips had more than 58 billion. Across that whole period this corresponds to a doubling roughly every two years - for over fifty years."
+          }
+        },
+        {
+          "kind": "quote",
+          "text": {
+            "de": "Dass so etwas 50 Jahre lang funktioniert hat, ist wirklich erstaunlich.",
+            "en": "The fact that something has gone on for 50 years is truly amazing."
+          },
+          "source": {
+            "de": "Gordon Moore beim Festakt zum 50. Jahrestag seines Aufsatzes, San Francisco, Mai 2015",
+            "en": "Gordon Moore at the 50th anniversary event for his article, San Francisco, May 2015"
+          }
+        },
+        {
+          "kind": "heading",
+          "text": {
+            "de": "Ist das Mooresche Gesetz tot?",
+            "en": "Is Moore's law dead?"
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Irgendwann stieß das Schrumpfen an physikalische Grenzen. Ein Transistor ist heute so klein, dass man seine Bauteile in Atomen zählen kann - viel weiter geht es nicht. Etwa ab 2005 hörte außerdem eine bequeme Nebenwirkung auf: Bis dahin brauchten kleinere Transistoren auch automatisch weniger Strom. Seither wird jeder Fortschritt mit Wärme bezahlt.",
+            "en": "At some point shrinking hit physical limits. A transistor today is so small that you can count its parts in atoms - it does not go much further. From around 2005 a convenient side effect also stopped: until then, smaller transistors automatically needed less power. Since then every advance is paid for in heat."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Seither streiten sich die Fachleute öffentlich. NVIDIA-Chef Jensen Huang erklärte 2022 in einer Pressekonferenz kurz und knapp: \"Moore's Law is dead.\" Intel-Chef Pat Gelsinger antwortete 2024 ebenso knapp: \"Anders als Jensen dich glauben machen will, ist das Mooresche Gesetz quicklebendig.\" Der Chiphersteller TSMC titelte schon 2019 einen Blogbeitrag mit \"Moore's Law is not Dead\". Bemerkenswert dabei: Jeder von ihnen verkauft etwas, das von seiner Antwort profitiert.",
+            "en": "Ever since, the experts have argued in public. NVIDIA boss Jensen Huang declared bluntly at a 2022 press conference: \"Moore's Law is dead.\" Intel boss Pat Gelsinger replied just as bluntly in 2024: \"Unlike what Jensen might have you believe, Moore's Law is alive and well.\" Chip maker TSMC headlined a blog post \"Moore's Law is not Dead\" back in 2019. Worth noticing: each of them sells something that benefits from their answer."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "note",
+          "icon": "🧩",
+          "title": {
+            "de": "Die ehrliche Zwischenbilanz",
+            "en": "The honest interim verdict"
+          },
+          "text": {
+            "de": "Die Zahl der Transistoren steigt weiter - aber nicht mehr, weil sie einfach kleiner werden, sondern weil Ingenieurinnen und Ingenieure Chips stapeln, aus mehreren Kacheln zusammensetzen und die Stromversorgung auf die Rückseite verlegen. Was wirklich gestorben ist, ist nicht das Wachstum, sondern seine Bequemlichkeit.",
+            "en": "Transistor counts keep rising - but no longer simply because transistors get smaller; rather because engineers stack chips, assemble them from several tiles and move the power supply to the back side. What really died is not the growth but its convenience."
+          }
+        }
+      ]
+    },
+    {
+      "key": "kurzweil",
+      "title": {
+        "de": "Ray Kurzweil: erst der Mensch, dann die Kurve",
+        "en": "Ray Kurzweil: first the person, then the curve"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Bevor wir über seine berühmte Kurve reden, lohnt sich ein Blick auf den Menschen dahinter - denn Ray Kurzweil ist einer der ungewöhnlichsten Erfinder der letzten Jahrzehnte.",
+            "en": "Before we talk about his famous curve, the person behind it is worth a look - because Ray Kurzweil is one of the most unusual inventors of recent decades."
+          }
+        },
+        {
+          "kind": "timeline",
+          "entries": [
+            {
+              "year": "1970er",
+              "title": {
+                "de": "Der erste Flachbettscanner",
+                "en": "The first flat-bed scanner"
+              },
+              "text": {
+                "de": "Kurzweil gilt als Haupterfinder des ersten CCD-Flachbettscanners - jenes Geräts, auf das man ein Blatt Papier legt und einen Deckel zuklappt. Er brauchte ihn als Baustein für eine viel größere Idee.",
+                "en": "Kurzweil is credited as the principal inventor of the first CCD flat-bed scanner - the device you lay a sheet of paper on and close a lid over. He needed it as a building block for a much larger idea."
+              }
+            },
+            {
+              "year": "1976",
+              "title": {
+                "de": "Eine Maschine, die Blinden vorliest",
+                "en": "A machine that reads aloud to blind people"
+              },
+              "text": {
+                "de": "Die Kurzweil Reading Machine verband drei Erfindungen: einen Scanner, eine Texterkennung, die beliebige Schriftarten lesen konnte, und eine Sprachsynthese. Man legte ein Buch auf - und die Maschine las es vor. Sieben blinde Ingenieure des amerikanischen Blindenverbands arbeiteten daran mit. Der Musiker Stevie Wonder sah das Gerät im Fernsehen und kaufte das erste Exemplar aus der Serienfertigung.",
+                "en": "The Kurzweil Reading Machine combined three inventions: a scanner, text recognition that could read arbitrary typefaces, and speech synthesis. You put a book on it - and the machine read it out. Seven blind engineers from the American federation of the blind worked on it. The musician Stevie Wonder saw the device on television and bought the first unit off the production line."
+              }
+            },
+            {
+              "year": "1984",
+              "title": {
+                "de": "Ein Synthesizer, der wie ein Konzertflügel klingt",
+                "en": "A synthesizer that sounds like a grand piano"
+              },
+              "text": {
+                "de": "Aus der Freundschaft mit Stevie Wonder entstand eine Firma für Musikinstrumente. Der Kurzweil K250 konnte die Klänge echter Instrumente so überzeugend nachbilden, dass Profimusiker sie im Blindtest kaum vom Original unterschieden.",
+                "en": "The friendship with Stevie Wonder led to a musical instrument company. The Kurzweil K250 could reproduce the sounds of real instruments so convincingly that professional musicians could barely tell them from the original in blind tests."
+              }
+            },
+            {
+              "year": "1999 / 2002",
+              "title": {
+                "de": "Auszeichnungen",
+                "en": "Awards"
+              },
+              "text": {
+                "de": "Kurzweil erhielt die National Medal of Technology des Jahres 1999, überreicht im März 2000 im Weißen Haus, und wurde 2002 in die National Inventors Hall of Fame aufgenommen. Dazu kommen mehr als zwanzig Ehrendoktorwürden.",
+                "en": "Kurzweil received the 1999 National Medal of Technology, presented at the White House in March 2000, and was inducted into the National Inventors Hall of Fame in 2002. On top of that come more than twenty honorary doctorates."
+              }
+            }
+          ]
+        },
+        {
+          "kind": "heading",
+          "text": {
+            "de": "Seine Beobachtung: die Kurve ist älter als der Transistor",
+            "en": "His observation: the curve is older than the transistor"
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Kurzweil interessierte sich nicht nur für Transistoren, sondern für eine größere Frage: Wie viel Rechenleistung bekommt man eigentlich für einen Dollar? Und er stellte fest, dass diese Kurve nach oben zeigt, seit es überhaupt Rechenmaschinen gibt - lange bevor jemand den Transistor erfand.",
+            "en": "Kurzweil was interested not only in transistors but in a bigger question: how much computing power do you actually get for one dollar? And he found that this curve has pointed upwards for as long as calculating machines have existed - long before anyone invented the transistor."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "In seinem Aufsatz \"The Law of Accelerating Returns\" von 2001 - auf Deutsch: das Gesetz der beschleunigten Erträge - beschreibt er fünf Generationen von Rechentechnik, die sich nahtlos ablösen: elektromechanische Zählmaschinen wie bei der US-Volkszählung 1890, Relaisrechner wie die Maschinen der Codeknacker, Vakuumröhren, Transistoren und schließlich integrierte Schaltkreise. Jedes Mal, wenn eine Technik an ihre Grenze kam, übernahm die nächste - und die Kurve machte einfach weiter.",
+            "en": "In his 2001 essay \"The Law of Accelerating Returns\" he describes five generations of computing technology that hand over seamlessly: electromechanical tabulators as used in the 1890 US census, relay computers like the codebreakers' machines, vacuum tubes, transistors and finally integrated circuits. Every time one technology reached its limit, the next took over - and the curve simply carried on."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "note",
+          "icon": "📈",
+          "title": {
+            "de": "Wie schnell verdoppelt sich das?",
+            "en": "How fast does it double?"
+          },
+          "text": {
+            "de": "Kurzweil nennt bewusst keine einzelne Zahl. In seinem Aufsatz schreibt er, die Rechenleistung pro Geldeinheit habe sich zwischen 1910 und 1950 etwa alle drei Jahre verdoppelt, zwischen 1950 und 1966 etwa alle zwei Jahre - und zum Zeitpunkt seines Textes ungefähr jedes Jahr. Sein eigentlicher Punkt ist also: Nicht nur die Leistung wächst exponentiell, sondern auch das Tempo des Wachstums. Die oft zitierten \"18 Monate\" stammen nicht von ihm.",
+            "en": "Kurzweil deliberately gives no single number. In his essay he writes that computing power per unit of money doubled roughly every three years between 1910 and 1950, roughly every two years between 1950 and 1966 - and about every year at the time of writing. So his real point is: not only does performance grow exponentially, so does the speed of that growth. The frequently quoted \"18 months\" is not his figure."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Wichtig ist: Das ist kein Naturgesetz wie die Schwerkraft. Niemand kann daraus ableiten, dass es weitergehen muss. Es ist eine Beobachtung über einen erstaunlich langen Zeitraum - und Beobachtungen können enden.",
+            "en": "Important: this is not a law of nature like gravity. Nobody can conclude from it that things must continue. It is an observation over a remarkably long period - and observations can end."
+          }
+        },
+        {
+          "kind": "heading",
+          "text": {
+            "de": "Wie gut waren seine Vorhersagen wirklich?",
+            "en": "How good were his predictions really?"
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Kurzweil hat aus seiner Kurve Vorhersagen abgeleitet, und einige davon klangen in den 1990er Jahren nach Science-Fiction. Er sagte voraus, dass ein Computer den amtierenden Schachweltmeister bis zum Ende der 1990er Jahre schlagen würde - 1997 gewann Deep Blue gegen Garri Kasparow. Und er schrieb 1999, dass Menschen um 2009 herum drahtlos ins Internet gehen würden, über tragbare Computer. Wer heute mit Kopfhörern und Handy unterwegs ist, lebt in dieser Vorhersage.",
+            "en": "Kurzweil derived predictions from his curve, and some of them sounded like science fiction in the 1990s. He predicted a computer would beat the reigning world chess champion by the end of the 1990s - in 1997 Deep Blue beat Garry Kasparov. And in 1999 he wrote that around 2009 people would go online wirelessly, through wearable computers. Anyone out and about with headphones and a phone today is living inside that prediction."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "warn",
+          "icon": "🚗",
+          "title": {
+            "de": "Und jetzt der ehrliche Teil",
+            "en": "And now the honest part"
+          },
+          "text": {
+            "de": "Selbstfahrende Autos gehören ausdrücklich nicht zu seinen Treffern: In seiner eigenen Bilanz von 2010 bewertete Kurzweil seine Vorhersage dazu als falsch. Außerdem hat der frühere Chefredakteur der Zeitschrift Scientific American, John Rennie, 2010 in der IEEE Spectrum kritisiert, viele Vorhersagen Kurzweils seien so dehnbar formuliert, dass man kaum entscheiden könne, ob sie eingetroffen sind. Das gehört zur Geschichte dazu - eine gute Kurve macht noch keine sichere Zukunft.",
+            "en": "Self driving cars are expressly not among his hits: in his own 2010 assessment Kurzweil rated that prediction as wrong. Moreover, in 2010 the former editor in chief of Scientific American, John Rennie, criticised in IEEE Spectrum that many of Kurzweil's predictions are worded so elastically that it is hard to decide whether they came true. That belongs to the story - a good curve does not make a certain future."
+          }
+        }
+      ]
+    },
+    {
+      "key": "the-calculation",
+      "title": {
+        "de": "Die Rechnung: wie viele Erden voller Menschen?",
+        "en": "The calculation: how many Earths full of people?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Jetzt wird es konkret - und keine Sorge, wir bleiben bei Zahlen, die man sich vorstellen kann. Wir nehmen drei Grafikkarten, die viele von euch aus Gaming-Videos kennen, und rechnen aus, was ihre Leistung eigentlich bedeutet.",
+            "en": "Now it gets concrete - and do not worry, we stay with numbers you can picture. We take three graphics cards many of you know from gaming videos, and work out what their performance actually means."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "icon": "🧮",
+          "title": {
+            "de": "Was ist ein FLOP?",
+            "en": "What is a FLOP?"
+          },
+          "text": {
+            "de": "FLOPS steht für \"floating point operations per second\", also Rechenoperationen mit Kommazahlen pro Sekunde. Eine solche Operation ist ungefähr das, was passiert, wenn du 3,7 mal 2,4 in einen Taschenrechner tippst und auf Gleich drückst. Ein einziges Mal. Merk dir dieses Bild - gleich brauchen wir es.",
+            "en": "FLOPS stands for \"floating point operations per second\", calculations with decimal numbers per second. One such operation is roughly what happens when you type 3.7 times 2.4 into a pocket calculator and press equals. Once. Remember that picture - we will need it in a moment."
+          }
+        },
+        {
+          "kind": "table",
+          "highlightFirst": true,
+          "caption": {
+            "de": "Alle Angaben sind Herstellerangaben aus den offiziellen Architektur-Whitepapers von NVIDIA. Die Rechenleistung ist die Spitzenleistung der Shader-Einheiten bei einfacher Genauigkeit (FP32) - die fairste Vergleichszahl zwischen den drei Karten.",
+            "en": "All figures come from NVIDIA's official architecture whitepapers. The compute figure is the peak shader throughput at single precision (FP32) - the fairest comparison between the three cards."
+          },
+          "head": [
+            {
+              "de": "Grafikkarte",
+              "en": "Graphics card"
+            },
+            {
+              "de": "Marktstart",
+              "en": "Launch"
+            },
+            {
+              "de": "Preis (UVP)",
+              "en": "Price (MSRP)"
+            },
+            {
+              "de": "Rechenleistung",
+              "en": "Compute"
+            },
+            {
+              "de": "Transistoren",
+              "en": "Transistors"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "de": "RTX 3090",
+                "en": "RTX 3090"
+              },
+              {
+                "de": "24.09.2020",
+                "en": "24 Sep 2020"
+              },
+              {
+                "de": "1.499 $",
+                "en": "$1,499"
+              },
+              {
+                "de": "35,6 Billionen/s",
+                "en": "35.6 trillion/s"
+              },
+              {
+                "de": "28,3 Mrd.",
+                "en": "28.3 bn"
+              }
+            ],
+            [
+              {
+                "de": "RTX 4090",
+                "en": "RTX 4090"
+              },
+              {
+                "de": "12.10.2022",
+                "en": "12 Oct 2022"
+              },
+              {
+                "de": "1.599 $",
+                "en": "$1,599"
+              },
+              {
+                "de": "82,6 Billionen/s",
+                "en": "82.6 trillion/s"
+              },
+              {
+                "de": "76,3 Mrd.",
+                "en": "76.3 bn"
+              }
+            ],
+            [
+              {
+                "de": "RTX 5090",
+                "en": "RTX 5090"
+              },
+              {
+                "de": "30.01.2025",
+                "en": "30 Jan 2025"
+              },
+              {
+                "de": "1.999 $",
+                "en": "$1,999"
+              },
+              {
+                "de": "104,8 Billionen/s",
+                "en": "104.8 trillion/s"
+              },
+              {
+                "de": "92,2 Mrd.",
+                "en": "92.2 bn"
+              }
+            ]
+          ]
+        },
+        {
+          "kind": "heading",
+          "text": {
+            "de": "Der Taschenrechner-Vergleich",
+            "en": "The pocket calculator comparison"
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Stell dir vor, jeder Mensch auf der Erde bekommt einen Taschenrechner - alle rund 8,3 Milliarden von uns, vom Baby bis zur Urgroßmutter. Und jeder schafft eine vollständige Rechnung pro Sekunde: Zahl eintippen, mal, zweite Zahl, gleich. Das ist unrealistisch schnell, aber nehmen wir es an. Dann schafft die gesamte Menschheit 8,3 Milliarden Rechnungen pro Sekunde.",
+            "en": "Imagine every person on Earth gets a pocket calculator - all roughly 8.3 billion of us, from babies to great grandmothers. And each manages one complete calculation per second: type a number, times, second number, equals. That is unrealistically fast, but let us assume it. Then all of humanity manages 8.3 billion calculations per second."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Eine einzelne RTX 5090 schafft 104,8 Billionen Rechnungen pro Sekunde. Teilt man das eine durch das andere, kommt heraus: Man bräuchte etwa 12.600 komplette Erden voller tippender Menschen, um mit einer einzigen Grafikkarte mitzuhalten. Einer Grafikkarte, die man in einen normalen Computer schrauben kann.",
+            "en": "A single RTX 5090 manages 104.8 trillion calculations per second. Divide one by the other and you get: you would need about 12,600 complete Earths full of typing people to keep up with a single graphics card. A graphics card you can screw into an ordinary computer."
+          }
+        },
+        {
+          "kind": "stats",
+          "entries": [
+            {
+              "value": "≈ 4.300",
+              "label": {
+                "de": "Erden für eine 3090",
+                "en": "Earths for a 3090"
+              },
+              "hint": {
+                "de": "35,6 Billionen geteilt durch 8,3 Milliarden",
+                "en": "35.6 trillion divided by 8.3 billion"
+              }
+            },
+            {
+              "value": "≈ 9.950",
+              "label": {
+                "de": "Erden für eine 4090",
+                "en": "Earths for a 4090"
+              },
+              "hint": {
+                "de": "zwei Jahre später - mehr als doppelt so viel",
+                "en": "two years later - more than twice as many"
+              }
+            },
+            {
+              "value": "≈ 12.600",
+              "label": {
+                "de": "Erden für eine 5090",
+                "en": "Earths for a 5090"
+              },
+              "hint": {
+                "de": "und das für rund 2.000 Dollar",
+                "en": "and that for about 2,000 dollars"
+              }
+            }
+          ]
+        },
+        {
+          "kind": "caption",
+          "text": {
+            "de": "Gerechnet mit einer Weltbevölkerung von rund 8,3 Milliarden Menschen (Schätzung der Vereinten Nationen für Mitte 2026) und den Spitzenwerten aus den NVIDIA-Whitepapers. Nachrechnen ausdrücklich erwünscht: Rechenleistung geteilt durch Weltbevölkerung.",
+            "en": "Calculated with a world population of about 8.3 billion (United Nations estimate for mid 2026) and the peak figures from the NVIDIA whitepapers. Checking the maths is expressly encouraged: compute divided by world population."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "fact",
+          "icon": "⏳",
+          "title": {
+            "de": "Dieselbe Zahl, andersherum erzählt",
+            "en": "The same number, told the other way round"
+          },
+          "text": {
+            "de": "Man kann es auch so sagen: Für das, was eine RTX 5090 in einer einzigen Sekunde ausrechnet, bräuchte die gesamte Menschheit mit Taschenrechnern rund dreieinhalb Stunden. Ohne Pause, ohne Tippfehler, alle 8,3 Milliarden gleichzeitig.",
+            "en": "You can also put it this way: for what an RTX 5090 works out in a single second, all of humanity with pocket calculators would need about three and a half hours. Without a break, without typos, all 8.3 billion at once."
+          }
+        },
+        {
+          "kind": "heading",
+          "text": {
+            "de": "Passt das zu Kurzweils Kurve?",
+            "en": "Does that fit Kurzweil's curve?"
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Kurzweils Aussage war ja nicht \"Karten werden schneller\", sondern: Man bekommt für einen Dollar immer mehr Rechenleistung. Rechnen wir das nach - und zwar ehrlich, auch wenn das Ergebnis nicht ganz so glatt ist, wie man es gern hätte.",
+            "en": "Kurzweil's claim was not \"cards get faster\" but: you get more and more computing power for one dollar. Let us check that - honestly, even if the result is not quite as neat as one might wish."
+          }
+        },
+        {
+          "kind": "table",
+          "highlightFirst": true,
+          "caption": {
+            "de": "Rechenleistung geteilt durch Preis. Die Preise sind nicht inflationsbereinigt - rechnet man die Teuerung heraus, fällt das Ergebnis für die neueren Karten etwas günstiger aus.",
+            "en": "Compute divided by price. Prices are not adjusted for inflation - correcting for it makes the newer cards look somewhat better."
+          },
+          "head": [
+            {
+              "de": "Karte",
+              "en": "Card"
+            },
+            {
+              "de": "Rechnungen pro Sekunde je Dollar",
+              "en": "Calculations per second per dollar"
+            },
+            {
+              "de": "Zuwachs",
+              "en": "Increase"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "de": "RTX 3090",
+                "en": "RTX 3090"
+              },
+              {
+                "de": "rund 24 Milliarden",
+                "en": "about 24 billion"
+              },
+              {
+                "de": "-",
+                "en": "-"
+              }
+            ],
+            [
+              {
+                "de": "RTX 4090",
+                "en": "RTX 4090"
+              },
+              {
+                "de": "rund 52 Milliarden",
+                "en": "about 52 billion"
+              },
+              {
+                "de": "gut verdoppelt in gut zwei Jahren",
+                "en": "a good doubling in a good two years"
+              }
+            ],
+            [
+              {
+                "de": "RTX 5090",
+                "en": "RTX 5090"
+              },
+              {
+                "de": "rund 52 Milliarden",
+                "en": "about 52 billion"
+              },
+              {
+                "de": "praktisch unverändert",
+                "en": "practically unchanged"
+              }
+            ]
+          ]
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Das ist ein spannendes Ergebnis: Von der 3090 zur 4090 hat sich die Leistung pro Dollar mehr als verdoppelt - fast genau im Takt, den Kurzweil beschreibt. Von der 4090 zur 5090 dagegen kaum. Der Grund ist der, den du auf dem ersten Bildschirm gelesen hast: Beide Karten werden im gleichen Fertigungsverfahren gebaut. Die 5090 ist nicht feiner, sondern schlicht größer und stromhungriger.",
+            "en": "That is an interesting result: from the 3090 to the 4090 performance per dollar more than doubled - almost exactly at the pace Kurzweil describes. From the 4090 to the 5090, however, barely at all. The reason is the one you read on the first screen: both cards are built on the same manufacturing process. The 5090 is not finer, just bigger and more power hungry."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "warn",
+          "icon": "⚠️",
+          "title": {
+            "de": "Vorsicht bei den Werbezahlen",
+            "en": "Careful with the marketing numbers"
+          },
+          "text": {
+            "de": "NVIDIA wirbt für die 5090 mit \"3352 AI TOPS\" - eine viel größere Zahl. Sie stimmt auch, misst aber etwas anderes: Rechnungen mit stark vereinfachten Zahlen, die für KI reichen, aber nicht für Physik oder Wissenschaft. Bei jeder Kartengeneration wurde die Genauigkeit weiter reduziert, also darf man diese Zahlen nicht direkt vergleichen. Wer Kurven vergleicht, muss immer prüfen, ob wirklich dasselbe gemessen wird.",
+            "en": "NVIDIA advertises the 5090 with \"3352 AI TOPS\" - a much bigger number. It is accurate, but it measures something else: calculations with heavily simplified numbers that are good enough for AI but not for physics or science. With each card generation the precision was reduced further, so these figures must not be compared directly. Whenever you compare curves, always check whether the same thing is being measured."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Die Kurve wird also nicht mehr allein dadurch gehalten, dass Transistoren schrumpfen. Sie wird gehalten, weil Chips größer werden, weil sie auf KI zugeschnitten werden - und weil gerade unfassbar viel Geld in genau diese Technik fließt. Wie viel genau, siehst du auf der letzten Seite.",
+            "en": "So the curve is no longer sustained by shrinking transistors alone. It is sustained because chips get bigger, because they are tailored to AI - and because an astonishing amount of money is flowing into precisely this technology right now. Exactly how much is on the final screen."
+          }
+        }
+      ]
+    },
+    {
+      "key": "ai-investment",
+      "title": {
+        "de": "Das größte Bauprojekt der Menschheitsgeschichte",
+        "en": "The biggest building project in human history"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Während du diesen Text liest, werden weltweit Hallen gebaut, in denen nichts steht außer Rechnern. Sie brauchen Strom wie Kleinstädte und Kühlung wie Eisstadien. Und es sind sehr, sehr viele.",
+            "en": "As you read this, halls are being built around the world that contain nothing but computers. They need power like small towns and cooling like ice rinks. And there are very, very many of them."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Das Marktforschungsunternehmen Dell'Oro zählt die Investitionen in Rechenzentren weltweit. 2024 waren es rund 455 Milliarden Dollar. 2025 wuchs diese Summe um 57 Prozent. Und für 2026 erwartet Dell'Oro, dass die Marke von einer Billion Dollar überschritten wird - also von tausend Milliarden. In einem einzigen Jahr.",
+            "en": "The market research firm Dell'Oro tracks investment in data centres worldwide. In 2024 it came to around 455 billion dollars. In 2025 that sum grew by 57 percent. And for 2026 Dell'Oro expects the one trillion dollar mark to be passed - a thousand billion. In a single year."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "warn",
+          "icon": "📏",
+          "title": {
+            "de": "Warum die Zahlen so weit auseinandergehen",
+            "en": "Why the numbers differ so much"
+          },
+          "text": {
+            "de": "Wenn du zu diesem Thema recherchierst, wirst du völlig unterschiedliche Zahlen finden - und alle können stimmen. Es kommt darauf an, was mitgezählt wird: nur die KI-Chips und Server (das Marktforschungsunternehmen IDC kommt so auf 318 Milliarden Dollar für 2025), oder auch Gebäude, Stromversorgung und Kühlung, oder sogar Handys und Notebooks mit KI-Funktionen. Wer Zahlen vergleicht, muss immer zuerst fragen: Was genau wurde da gezählt?",
+            "en": "If you research this topic you will find wildly different numbers - and all of them can be correct. It depends on what is counted: only the AI chips and servers (on that basis the research firm IDC arrives at 318 billion dollars for 2025), or buildings, power supply and cooling as well, or even phones and laptops with AI features. Whenever you compare figures, always ask first: what exactly was counted here?"
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Allein die vier großen amerikanischen Technologiekonzerne - Alphabet (Google), Amazon, Microsoft und Meta - gaben 2025 zusammen etwa 410 Milliarden Dollar für Anlagen und Ausrüstung aus. Für 2026 haben sie zusammen rund 700 Milliarden angekündigt. Zum Vergleich: Das ist mehr, als die meisten Länder der Welt in einem Jahr an Steuern einnehmen.",
+            "en": "The four big American technology companies alone - Alphabet (Google), Amazon, Microsoft and Meta - together spent about 410 billion dollars on property and equipment in 2025. For 2026 they have jointly announced around 700 billion. For comparison: that is more than most countries in the world collect in taxes in a year."
+          }
+        },
+        {
+          "kind": "heading",
+          "text": {
+            "de": "Zwei Vergleiche, die das Ausmaß greifbar machen",
+            "en": "Two comparisons that make the scale tangible"
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Um solche Summen einzuordnen, hilft es, sie neben die größten Projekte der Geschichte zu stellen - Projekte, für die ganze Nationen alles gaben, was sie hatten.",
+            "en": "To make sense of such sums it helps to place them next to the largest projects in history - projects for which entire nations gave everything they had."
+          }
+        },
+        {
+          "kind": "timeline",
+          "entries": [
+            {
+              "year": "1942-1946",
+              "title": {
+                "de": "Das Manhattan-Projekt",
+                "en": "The Manhattan Project"
+              },
+              "text": {
+                "de": "Das geheime Programm der USA zum Bau der ersten Atombombe. Auf dem Höhepunkt arbeiteten rund 130.000 Menschen daran, insgesamt durchliefen es über eine halbe Million. Die berühmte Forschungsstadt lag in Los Alamos im US-Bundesstaat New Mexico; das meiste Geld floss aber in riesige Fabriken in Oak Ridge (Tennessee) und Hanford (Washington). Kosten damals: knapp 2 Milliarden Dollar - je nach Umrechnungsmethode heute etwa 30 bis 35 Milliarden.",
+                "en": "The secret United States programme to build the first atomic bomb. At its peak around 130,000 people worked on it; more than half a million passed through it in total. The famous research town was Los Alamos in the US state of New Mexico; most of the money, however, went into vast factories at Oak Ridge (Tennessee) and Hanford (Washington). Cost at the time: just under 2 billion dollars - roughly 30 to 35 billion today, depending on the conversion method."
+              }
+            },
+            {
+              "year": "1961-1972",
+              "title": {
+                "de": "Das Apollo-Programm",
+                "en": "The Apollo programme"
+              },
+              "text": {
+                "de": "Menschen auf den Mond zu bringen und lebend zurück. Über 400.000 Menschen arbeiteten daran, in Behörden, Universitäten und tausenden Zulieferbetrieben. Kosten damals: rund 25,8 Milliarden Dollar - nach der Umrechnung der Planetary Society etwa 309 Milliarden Dollar in heutigem Geld, verteilt über dreizehn Jahre.",
+                "en": "Putting humans on the Moon and bringing them back alive. Over 400,000 people worked on it, in agencies, universities and thousands of supplier firms. Cost at the time: around 25.8 billion dollars - by the Planetary Society's conversion about 309 billion dollars in today's money, spread over thirteen years."
+              }
+            }
+          ]
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Und jetzt der Vergleich: Was 2026 weltweit in einem einzigen Jahr in Rechenzentren gesteckt wird, entspricht ungefähr drei Apollo-Programmen - oder fast dreißig Manhattan-Projekten. Nur dass Apollo dreizehn Jahre dauerte und das Manhattan-Projekt vier.",
+            "en": "And now the comparison: what goes into data centres worldwide in the single year 2026 corresponds to roughly three Apollo programmes - or nearly thirty Manhattan Projects. Except that Apollo took thirteen years and the Manhattan Project four."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "note",
+          "icon": "⚖️",
+          "title": {
+            "de": "Fair bleiben beim Vergleichen",
+            "en": "Staying fair when comparing"
+          },
+          "text": {
+            "de": "Zwei Einschränkungen gehören dazu. Erstens: Apollo und Manhattan waren staatliche Projekte mit einem einzigen Ziel, die heutigen Summen sind Investitionen vieler Firmen mit vielen Zielen. Zweitens: Wie viel eine alte Summe heute wert ist, hängt stark von der Umrechnungsmethode ab - rechnet man Apollo mit den normalen Verbraucherpreisen um statt mit einem Luftfahrt-Index, landet man eher bei 190 Milliarden. Der Größenunterschied bleibt trotzdem beeindruckend.",
+            "en": "Two caveats belong here. First: Apollo and Manhattan were state projects with a single goal, while today's sums are investments by many companies with many goals. Second: what an old sum is worth today depends heavily on the conversion method - convert Apollo using ordinary consumer prices instead of an aerospace index and you end up nearer 190 billion. The difference in scale is still striking."
+          }
+        },
+        {
+          "kind": "heading",
+          "text": {
+            "de": "Wofür das alles - außer für Chatbots?",
+            "en": "And all this for what - besides chatbots?"
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Der sichtbarste Teil dieser Entwicklung sind Programme, mit denen man sich unterhalten kann, oder solche, die Bilder und Videos erzeugen. Spannender ist, was in der Wissenschaft passiert.",
+            "en": "The most visible part of this development are programs you can hold a conversation with, or ones that generate images and videos. What is happening in science is more exciting."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Proteine sind die Werkzeuge des Lebens, und ihre Funktion hängt davon ab, wie sie sich zusammenfalten. Diese Faltung vorherzusagen galt fünfzig Jahre lang als eines der größten ungelösten Probleme der Biologie - für ein einziges Protein brauchten Forschende oft Jahre im Labor. Das Programm AlphaFold von Google DeepMind kann diese Struktur vorhersagen. In einer frei zugänglichen Datenbank stehen inzwischen über 200 Millionen vorhergesagte Proteinstrukturen, die von Millionen Forschenden in über 190 Ländern genutzt werden. 2024 gab es dafür den Nobelpreis für Chemie: eine Hälfte an David Baker, die andere gemeinsam an Demis Hassabis und John Jumper.",
+            "en": "Proteins are the tools of life, and their function depends on how they fold up. Predicting that folding was regarded for fifty years as one of the great unsolved problems of biology - for a single protein researchers often needed years in the lab. Google DeepMind's AlphaFold program can predict this structure. A freely accessible database now holds more than 200 million predicted protein structures, used by millions of researchers in over 190 countries. In 2024 this earned the Nobel Prize in Chemistry: one half to David Baker, the other jointly to Demis Hassabis and John Jumper."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Auch in der Mathematik geht etwas voran. Bei der Internationalen Mathematik-Olympiade 2024 löste ein System von DeepMind vier von sechs Aufgaben und erreichte damit Silbermedaillen-Niveau - allerdings brauchte es für manche Aufgaben bis zu drei Tage, während Menschen zweimal viereinhalb Stunden haben. Ein Jahr später schaffte ein Modell namens Gemini Deep Think 35 von 42 Punkten innerhalb der regulären Zeit; die Olympiade selbst bestätigte, dass das Goldmedaillen-Niveau entspricht.",
+            "en": "Mathematics is moving too. At the International Mathematical Olympiad in 2024, a DeepMind system solved four of six problems, reaching silver medal level - though it needed up to three days for some problems, while humans get two sessions of four and a half hours. A year later a model called Gemini Deep Think managed 35 out of 42 points within the regular time limit; the Olympiad itself confirmed that this corresponds to gold medal standard."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "warn",
+          "icon": "🔬",
+          "title": {
+            "de": "Genau hinschauen lohnt sich",
+            "en": "Looking closely pays off"
+          },
+          "text": {
+            "de": "Diese Spitzenergebnisse stammen von besonders aufwendigen Spezialsystemen. Als unabhängige Fachleute normale, öffentlich verfügbare KI-Modelle dieselben Olympiade-Aufgaben rechnen ließen, kam das beste davon auf 13 von 42 Punkten - nicht einmal Bronze. Beides ist wahr, und beides gehört in dieselbe Geschichte.",
+            "en": "These headline results come from particularly elaborate specialist systems. When independent experts gave ordinary, publicly available AI models the same olympiad problems, the best of them scored 13 out of 42 - not even bronze. Both are true, and both belong in the same story."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "In der Medizin gibt es die vielleicht handfestesten Ergebnisse. In einer großen schwedischen Studie mit rund 104.000 Frauen wurde die Brustkrebs-Früherkennung einmal mit und einmal ohne KI-Unterstützung durchgeführt. Mit KI wurden mehr Krebserkrankungen gefunden - 80,5 statt 73,8 Prozent - ohne dass es mehr Fehlalarme gab. Das ist kein Versprechen für die Zukunft, das ist gemessen, an echten Menschen, und 2026 in der Fachzeitschrift The Lancet veröffentlicht.",
+            "en": "Medicine offers perhaps the most solid results. In a large Swedish study with around 104,000 women, breast cancer screening was carried out once with and once without AI support. With AI more cancers were found - 80.5 instead of 73.8 percent - without any increase in false alarms. That is not a promise about the future, it was measured, on real people, and published in 2026 in the journal The Lancet."
+          }
+        },
+        {
+          "kind": "heading",
+          "text": {
+            "de": "Und was heißt das jetzt für dich?",
+            "en": "So what does this mean for you?"
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Ob das Geld, das gerade in diese Technik fließt, sich lohnt, weiß heute niemand sicher. Rechenzentren brauchen sehr viel Strom und Wasser, es gibt berechtigte Kritik daran, und einige Fachleute halten die Investitionen für eine Blase. Andere halten sie für den Beginn einer neuen industriellen Revolution. Beide Lager bestehen aus klugen Menschen, und beide könnten teilweise recht haben.",
+            "en": "Whether the money now flowing into this technology will pay off, nobody knows for certain today. Data centres need a great deal of power and water, there is legitimate criticism of that, and some experts consider the investment a bubble. Others consider it the start of a new industrial revolution. Both camps consist of clever people, and both may be partly right."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Sicher ist etwas anderes: Die Kurve, die Gordon Moore 1965 in seinen Daten sah und die Ray Kurzweil Jahrzehnte weiter zurückverfolgte, zeigt weiter nach oben - inzwischen getrieben von größeren Chips, neuen Bauweisen und sehr viel Geld. Und die Werkzeuge, die daraus entstehen, landen nicht nur in Rechenzentren, sondern in Laboren, Kliniken, Klassenzimmern und auf deinem Handy.",
+            "en": "Something else is certain: the curve that Gordon Moore saw in his data in 1965, and that Ray Kurzweil traced decades further back, still points upwards - now driven by bigger chips, new construction methods and a great deal of money. And the tools that come out of it end up not only in data centres but in laboratories, clinics, classrooms and on your phone."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "icon": "🌱",
+          "title": {
+            "de": "Der eigentliche Punkt",
+            "en": "The actual point"
+          },
+          "text": {
+            "de": "Du lernst diese Dinge in einem Moment, in dem sich viel bewegt und noch längst nicht entschieden ist, wohin es geht. Wer versteht, wie ein Transistor schaltet, was ein Byte ist und warum eine Verdopplung so mächtig wird, kann bei diesen Fragen mitreden - und mitentscheiden. Genau dafür lohnt sich Neugier.",
+            "en": "You are learning these things at a moment when a great deal is in motion and it is far from settled where it leads. Anyone who understands how a transistor switches, what a byte is and why doubling becomes so powerful can join these conversations - and help decide them. That is exactly what curiosity is good for."
+          }
+        },
+        {
+          "kind": "sources",
+          "items": [
+            {
+              "label": {
+                "de": "Gordon Moore, \"Cramming more components onto integrated circuits\" (1965), Computer History Museum",
+                "en": "Gordon Moore, \"Cramming more components onto integrated circuits\" (1965), Computer History Museum"
+              },
+              "url": "https://www.computerhistory.org/collections/catalog/102770822"
+            },
+            {
+              "label": {
+                "de": "Gordon Moore, \"Progress in Digital Integrated Electronics\" (IEDM 1975)",
+                "en": "Gordon Moore, \"Progress in Digital Integrated Electronics\" (IEDM 1975)"
+              },
+              "url": "https://www.eng.auburn.edu/~agrawvd/COURSE/E7770_Spr07/READ/Gordon_Moore_1975_Speech.pdf"
+            },
+            {
+              "label": {
+                "de": "Our World in Data: Transistoren pro Mikroprozessor seit 1971",
+                "en": "Our World in Data: transistors per microprocessor since 1971"
+              },
+              "url": "https://ourworldindata.org/grapher/transistors-per-microprocessor"
+            },
+            {
+              "label": {
+                "de": "Our World in Data: Das Mooresche Gesetz erklärt",
+                "en": "Our World in Data: Moore's law explained"
+              },
+              "url": "https://ourworldindata.org/moores-law"
+            },
+            {
+              "label": {
+                "de": "Ray Kurzweil, \"The Law of Accelerating Returns\" (2001)",
+                "en": "Ray Kurzweil, \"The Law of Accelerating Returns\" (2001)"
+              },
+              "url": "https://www.writingsbyraykurzweil.com/the-law-of-accelerating-returns"
+            },
+            {
+              "label": {
+                "de": "National Inventors Hall of Fame: Ray Kurzweil",
+                "en": "National Inventors Hall of Fame: Ray Kurzweil"
+              },
+              "url": "https://www.invent.org/inductees/raymond-kurzweil"
+            },
+            {
+              "label": {
+                "de": "John Rennie, \"Ray Kurzweil's Slippery Futurism\", IEEE Spectrum (2010)",
+                "en": "John Rennie, \"Ray Kurzweil's Slippery Futurism\", IEEE Spectrum (2010)"
+              },
+              "url": "https://spectrum.ieee.org/ray-kurzweils-slippery-futurism"
+            },
+            {
+              "label": {
+                "de": "NVIDIA: Ampere-GA102-Whitepaper (RTX 3090: 35,6 TFLOPS, 28,3 Mrd. Transistoren)",
+                "en": "NVIDIA: Ampere GA102 whitepaper (RTX 3090: 35.6 TFLOPS, 28.3bn transistors)"
+              },
+              "url": "https://www.nvidia.com/content/PDF/nvidia-ampere-ga-102-gpu-architecture-whitepaper-v2.pdf"
+            },
+            {
+              "label": {
+                "de": "NVIDIA: Ada-Lovelace-Whitepaper (RTX 4090: 82,6 TFLOPS)",
+                "en": "NVIDIA: Ada Lovelace whitepaper (RTX 4090: 82.6 TFLOPS)"
+              },
+              "url": "https://images.nvidia.com/aem-dam/Solutions/geforce/ada/nvidia-ada-gpu-architecture.pdf"
+            },
+            {
+              "label": {
+                "de": "NVIDIA: RTX-Blackwell-Whitepaper (RTX 5090: 104,8 TFLOPS)",
+                "en": "NVIDIA: RTX Blackwell whitepaper (RTX 5090: 104.8 TFLOPS)"
+              },
+              "url": "https://images.nvidia.com/aem-dam/Solutions/geforce/blackwell/nvidia-rtx-blackwell-gpu-architecture.pdf"
+            },
+            {
+              "label": {
+                "de": "NVIDIA-Pressemitteilung zum Marktstart der RTX 5090 (1.999 $, 30.01.2025)",
+                "en": "NVIDIA press release on the RTX 5090 launch ($1,999, 30 Jan 2025)"
+              },
+              "url": "https://nvidianews.nvidia.com/news/nvidia-blackwell-geforce-rtx-50-series-opens-new-world-of-ai-computer-graphics"
+            },
+            {
+              "label": {
+                "de": "Dell'Oro Group: Investitionen in Rechenzentren 2025 und Ausblick 2026",
+                "en": "Dell'Oro Group: data centre capex 2025 and outlook for 2026"
+              },
+              "url": "https://www.delloro.com/news/data-center-capex-surges-57-percent-in-2025-as-ai-deployments-accelerate/"
+            },
+            {
+              "label": {
+                "de": "IDC: Ausgaben für KI-Infrastruktur (318 Mrd. $ im Jahr 2025)",
+                "en": "IDC: AI infrastructure spending ($318bn in 2025)"
+              },
+              "url": "https://www.idc.com/resource-center/blog/ai-infrastructure-spending-caps-historic-year-at-90-billion-in-q4-2025-2029-spending-to-eclipse-1-trillion/"
+            },
+            {
+              "label": {
+                "de": "Brookings Institution: die Kosten des Manhattan-Projekts",
+                "en": "Brookings Institution: the costs of the Manhattan Project"
+              },
+              "url": "https://www.brookings.edu/the-costs-of-the-manhattan-project/"
+            },
+            {
+              "label": {
+                "de": "US-Energieministerium: Hintergrund zum Manhattan-Projekt",
+                "en": "US Department of Energy: Manhattan Project background"
+              },
+              "url": "https://www.energy.gov/lm/manhattan-project-background-information-and-preservation-work"
+            },
+            {
+              "label": {
+                "de": "The Planetary Society: Was das Apollo-Programm gekostet hat",
+                "en": "The Planetary Society: how much Apollo cost"
+              },
+              "url": "https://www.planetary.org/space-policy/cost-of-apollo"
+            },
+            {
+              "label": {
+                "de": "Nobelpreis für Chemie 2024 (Baker, Hassabis, Jumper)",
+                "en": "Nobel Prize in Chemistry 2024 (Baker, Hassabis, Jumper)"
+              },
+              "url": "https://www.nobelprize.org/prizes/chemistry/2024/summary/"
+            },
+            {
+              "label": {
+                "de": "Google DeepMind: AlphaFold-Datenbank mit über 200 Millionen Strukturen",
+                "en": "Google DeepMind: AlphaFold database with over 200 million structures"
+              },
+              "url": "https://deepmind.google/blog/putting-the-power-of-alphafold-into-the-worlds-hands/"
+            },
+            {
+              "label": {
+                "de": "Google DeepMind: Silbermedaillen-Niveau bei der Mathematik-Olympiade 2024",
+                "en": "Google DeepMind: silver medal level at the 2024 Mathematical Olympiad"
+              },
+              "url": "https://deepmind.google/blog/ai-solves-imo-problems-at-silver-medal-level/"
+            },
+            {
+              "label": {
+                "de": "Google DeepMind: Goldmedaillen-Niveau bei der Mathematik-Olympiade 2025",
+                "en": "Google DeepMind: gold medal standard at the 2025 Mathematical Olympiad"
+              },
+              "url": "https://deepmind.google/blog/advanced-version-of-gemini-with-deep-think-officially-achieves-gold-medal-standard-at-the-international-mathematical-olympiad/"
+            },
+            {
+              "label": {
+                "de": "MathArena: unabhängiger Test öffentlicher Modelle an denselben Aufgaben",
+                "en": "MathArena: independent test of public models on the same problems"
+              },
+              "url": "https://matharena.ai/imo/"
+            },
+            {
+              "label": {
+                "de": "The Lancet (2026): MASAI-Studie zur KI-gestützten Brustkrebs-Früherkennung",
+                "en": "The Lancet (2026): MASAI trial on AI supported breast cancer screening"
+              },
+              "url": "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(25)02464-X/abstract"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "kind": "cloze",
+      "title": {
+        "de": "1. Lückentext: zwei Kurven und sehr viel Geld",
+        "en": "1. Fill in the blanks: two curves and a great deal of money"
+      },
+      "intro": {
+        "de": "Setze die fehlenden Wörter ein. Bei den Zahlen darfst du zurückblättern.",
+        "en": "Fill in the missing words. You may page back for the numbers."
+      },
+      "text": {
+        "de": "Im Jahr 1965 beobachtete Gordon ___, dass sich die Zahl der ___ auf einem Chip regelmäßig verdoppelt; daraus wurde das Mooresche ___. 1975 korrigierte er den Takt auf etwa ___ Jahre. Ray ___ schaute auf eine andere Größe: darauf, wie viel Rechenleistung man für einen ___ bekommt. Seine Beobachtung nannte er das Gesetz der beschleunigten ___ - und sie begann schon vor der Erfindung des Transistors. Rechenleistung misst man in ___, also Rechenoperationen mit Kommazahlen pro Sekunde. Um die Leistung einer einzigen RTX 5090 zu erreichen, bräuchte man rund 12.600 ___ voller tippender Menschen. Was heute jährlich weltweit in ___ investiert wird, entspricht ungefähr drei ___-Programmen.",
+        "en": "In 1965 Gordon ___ observed that the number of ___ on a chip doubles at regular intervals; this became known as Moore's ___. In 1975 he corrected the pace to about ___ years. Ray ___ looked at a different quantity: how much computing power you get for one ___. He called his observation the law of accelerating ___ - and it began before the transistor was even invented. Computing power is measured in ___, that is floating point operations per second. To match a single RTX 5090 you would need around 12,600 ___ full of people typing. What is invested worldwide in ___ each year today amounts to roughly three ___ programmes."
+      }
+    },
+    {
+      "kind": "compare",
+      "title": {
+        "de": "2. Vergleiche: gilt die Kurve noch?",
+        "en": "2. Compare: does the curve still hold?"
+      },
+      "intro": {
+        "de": "Hier musst du zwei Zahlenpaare gegeneinanderhalten und daraus etwas schließen.",
+        "en": "Here you have to hold two pairs of numbers against each other and draw a conclusion."
+      },
+      "text": {
+        "de": "Von der RTX 3090 zur 4090 hat sich die Rechenleistung pro Dollar mehr als verdoppelt. Von der 4090 zur 5090 hat sie sich kaum verändert. Gleichzeitig steigt die Zahl der Transistoren pro Chip weiter. Was folgt daraus für Kurzweils Behauptung, man bekomme für einen Dollar immer mehr Rechenleistung? Begründe, ob du eine einzelne Generation für einen ausreichenden Beleg hältst - und was du bräuchtest, um die Frage wirklich zu beantworten.",
+        "en": "From the RTX 3090 to the 4090, computing power per dollar more than doubled. From the 4090 to the 5090 it barely moved. At the same time the number of transistors per chip keeps rising. What follows from this for Kurzweil's claim that a dollar buys ever more computing power? Argue whether you consider a single generation sufficient evidence - and what you would need in order to answer the question properly."
+      },
+      "hint": {
+        "de": "Eine Beobachtung über Jahrzehnte und eine Messung zwischen zwei Produkten sind nicht dasselbe.",
+        "en": "An observation spanning decades and a measurement between two products are not the same thing."
+      }
+    },
+    {
+      "kind": "reflect",
+      "title": {
+        "de": "3. Zum Nachdenken: drei Apollo-Programme pro Jahr",
+        "en": "3. Something to think about: three Apollo programmes a year"
+      },
+      "intro": {
+        "de": "Eine Frage ohne richtige Antwort - aber mit vielen guten Begründungen.",
+        "en": "A question with no right answer - but plenty of good reasons on every side."
+      },
+      "text": {
+        "de": "Für Rechenzentren wird gerade in einem einzigen Jahr ungefähr so viel Geld ausgegeben wie für drei Mondlandeprogramme. Dafür gibt es beeindruckende Ergebnisse - etwa bei der Vorhersage von Proteinstrukturen oder in der Brustkrebs-Früherkennung -, aber auch hohen Strom- und Wasserverbrauch. Wenn du entscheiden dürftest: Wofür würdest du dieses Geld einsetzen, und woran würdest du in zehn Jahren messen, ob es sich gelohnt hat? Nenne mindestens einen Grund, der gegen deine eigene Meinung spricht.",
+        "en": "In a single year, roughly as much money now goes into data centres as into three moon landing programmes. There are impressive results to show for it - predicting protein structures, or spotting breast cancer earlier - but also a great deal of electricity and water consumed. If the decision were yours: what would you spend this money on, and what would you measure in ten years to decide whether it was worth it? Name at least one reason that argues against your own view."
+      }
+    }
+  ]
+}

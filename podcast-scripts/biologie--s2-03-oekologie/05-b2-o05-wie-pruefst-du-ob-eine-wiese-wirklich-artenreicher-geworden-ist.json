@@ -1,0 +1,27 @@
+{
+ "pathFile":"05-b2-o-05.json", "title":"Wie prüfst du, ob eine Wiese wirklich artenreicher geworden ist?",
+ "coverage":{"screens":["Reicht ein schönes Foto als Nachweis?","Wie werden Flächen vergleichbar?","Was ergänzt Zählen?","Wie bleibt die Untersuchung schonend?","Was kannst du jetzt erklären?"],"cloze":["Artenzahl","Stichprobenplan","Transekt","Qualitative","Quantitative","Wiederholungen","Feldarbeit","Dokumentation"],"compare":"Unterschiedliche Jahreszeiten und Beobachtungsdauern im Wiesenvergleich verbessern und begründen.","reflect":"Eine schonende Untersuchung der Wirkung einer Schulhofmaßnahme planen."},
+ "thinkingAfter":[6,13,19],
+ "turns":[
+  "Eine neue Blühwiese sieht bunt aus. Reicht ein besonders schönes Foto, um eine höhere Artenvielfalt nachzuweisen?",
+  "Nein. Zuerst muss die Untersuchungsfrage klären, was mit mehr Vielfalt gemeint ist. Artenzahl und Häufigkeit sind unterschiedliche Größen.",
+  "Nehmen wir fiktive gleich große Flächen und dieselbe Beobachtungszeit. Fläche A hat acht Individuen von Art X, zwei von Y und eines von Z.",
+  "Fläche B hat zwölf Individuen von Art X, aber keine von Y oder Z. Welche Fläche hat mehr erfasste Arten?",
+  "Fläche A hat drei erfasste Arten, Fläche B eine. Mehr Individuen einer Art bedeuten nicht automatisch mehr erfasste Arten.",
+  "Jahreszeit und Beobachtungsdauer können Ergebnisse verändern. Ein nachvollziehbarer Stichprobenplan macht Vergleiche besser überprüfbar als zwei ausgewählte Fotos.",
+  "Ein Transekt ist eine festgelegte Untersuchungsstrecke. Probeflächenquadrate begrenzen dagegen die Flächen, innerhalb derer beobachtet wird.",
+  "Umweltfaktoren und Bestimmungsverfahren sollten dokumentiert werden. Die gewählte Methode beeinflusst, welche Organismen überhaupt bemerkt werden.",
+  "Qualitative Erfassung nennt vorkommende Arten. Quantitative Erfassung betrachtet dagegen zum Beispiel Anzahl, Dichte oder Häufigkeit.",
+  "Wiederholungen helfen, Schwankungen abzuschätzen. Eine unsichere Bestimmung wird als unsicher markiert, statt sie einfach als sichere Art mitzuzählen.",
+  "Eine App kann unterstützen, ersetzt aber nicht die Prüfung erkennbarer Merkmale. Was müsste im Protokoll stehen, damit andere den Vergleich verstehen?",
+  "Bei der Feldarbeit soll der Lebensraum möglichst wenig verändert werden. Keine seltenen Arten entnehmen und Tiere nicht unnötig stören.",
+  "Beobachten und dokumentieren kann ohne Mitnehmen auskommen. Ein einzelner begeisterter Besuch belegt noch keinen dauerhaften Managementerfolg.",
+  "Geeignete Daten über Zeit helfen dabei, Entscheidungen und ihre Grenzen nachzuvollziehen. Auch unvollständige oder unsichere Beobachtungen gehören ins Protokoll.",
+  "Beantworte die Einstiegsfrage mit zwei Fachbegriffen und ergänze ein eigenes Beispiel oder eine offene Frage.",
+  "Im Lückentext helfen Artenzahl, Stichprobenplan, Transekt und qualitative sowie quantitative Erfassung, Wiederholungen, Feldarbeit und Dokumentation.",
+  "Ein Team beobachtet die neue Fläche im Juni dreißig Minuten, die alte im November nur fünf. Was ist daran schwer vergleichbar?",
+  "Verbessere den Plan mit vergleichbarer Jahreszeit und gleicher Beobachtungsdauer. Begründe beide Änderungen und berücksichtige weitere Bedingungen.",
+  "Entwirf schließlich eine schonende Untersuchung für eine Schulhofmaßnahme. Was wird wo und wann wiederholt beobachtet und dokumentiert?",
+  "Eine faire Untersuchung zeigt nicht nur ein gewünschtes Ergebnis. Sie macht sichtbar, was die Daten tatsächlich stützen und was offenbleibt."
+ ]
+}

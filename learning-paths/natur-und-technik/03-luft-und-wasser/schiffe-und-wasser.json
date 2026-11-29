@@ -11,6 +11,13 @@
   "icon": "💧",
   "accent": "teal",
   "minutes": 12,
+  "podcast": {
+    "src": "/learning-audio/lernweg-6b5ca22e-nwt-schiffe-und-wasser-de-q2bfe6fb04e.mp3",
+    "language": "de",
+    "filename": "nwt-schiffe-und-wasser.mp3",
+    "transcript": "/learning-audio/lernweg-6b5ca22e-nwt-schiffe-und-wasser-de-q2bfe6fb04e.txt",
+    "durationSeconds": 214.92
+  },
   "screens": [
     {
       "key": "entdecken-1",

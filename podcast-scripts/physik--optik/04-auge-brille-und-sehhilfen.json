@@ -1,0 +1,56 @@
+{
+  "pathFile": "04-auge-brille-und-sehhilfen.json",
+  "title": "Warum eine Brille nicht einfach alles vergrößert",
+  "thinkingAfter": [
+    7,
+    14,
+    21
+  ],
+  "coverage": {
+    "screens": [
+      "Wo muss der Buchstabe scharf werden?",
+      "Die Pupille ist kein Schärferegler",
+      "Welche Linse verändert welchen Lichtweg?",
+      "Größer, kontrastreicher oder vorgelesen?"
+    ],
+    "cloze": [
+      "Netzhaut",
+      "Augenlinse",
+      "Akkommodation",
+      "Pupille",
+      "Iris",
+      "Zerstreuungslinse",
+      "Sammellinse",
+      "Kontrast",
+      "Sehwinkel"
+    ],
+    "compare": "Brille, größere Bildschirmschrift und hellere Beleuchtung in ihren unterschiedlichen Möglichkeiten und Grenzen vergleichen.",
+    "reflect": "Eine Lernkarte mit zwei Gestaltungsentscheidungen und einem anderen Informationsweg entwerfen."
+  },
+  "turns": [
+    "Warum kann dein Blick zwischen einem nahen Buch und einer entfernten Tafel wechseln? Scharfstellen ist nicht dasselbe wie heller machen.",
+    "Licht wird an Hornhaut und Augenlinse gebrochen. Hinten im Auge liegt die Netzhaut mit lichtempfindlichen Zellen.",
+    "Für ein scharfes Bild müssen Strahlen von einem Gegenstandspunkt dort möglichst eng zusammentreffen. Verteilen sie sich über eine größere Fläche, erscheint der Punkt unscharf.",
+    "Die Augenlinse kann ihre Form und damit ihre Brechwirkung verändern. Dieses Scharfstellen heißt Akkommodation.",
+    "Für nahe Gegenstände wird mehr Brechwirkung gebraucht als für weit entfernte. Die Netzhaut wird dabei nicht wie ein Bildschirm nach hinten verschoben.",
+    "Anschließend verarbeitet das Nervensystem die Lichtsignale. Das optische Bild allein erklärt noch nicht alles, was du erkennst.",
+    "Die Pupille ist die dunkle Öffnung im Auge. Die Iris, der farbige Ring darum, verändert ihre Größe und damit die einfallende Lichtmenge.",
+    "Das ist etwas anderes als die Formänderung der Linse. Eine kleinere Pupille kann die Schärfentiefe vergrößern, ersetzt aber nicht grundsätzlich eine passende Brille.",
+    "Schärfentiefe bedeutet, dass Dinge in einem größeren Entfernungsbereich gleichzeitig einigermaßen scharf wirken. Bei sehr wenig Licht fehlen dagegen wichtige Informationen.",
+    "Ein helleres Bild ist nicht automatisch besser: Blendung kann Einzelheiten verdecken. Gute Lesebeleuchtung vermeidet helle Spiegelungen und verteilt Licht möglichst gleichmäßig.",
+    "Schaue niemals zur Pupillenbeobachtung in starke Lampen oder in die Sonne. Eine Zeichnung von Iris, Pupille und Linse genügt.",
+    "Wenn eine Leselampe auf dem Tablet blendet, was würdest du zuerst verändern: ihren Ort, ihre Helligkeit oder die Neigung des Bildschirms?",
+    "Bei Kurzsichtigkeit entsteht das Bild weit entfernter Dinge im entspannten Augenmodell vor der Netzhaut.",
+    "Eine passende Zerstreuungslinse lenkt das einfallende Licht so um, dass es auf der Netzhaut zusammentreffen kann. Sie ist nicht einfach eine Lupe.",
+    "Bei Weitsichtigkeit kann dem entspannten Auge Brechwirkung fehlen. Eine passende Sammellinse kann diese ergänzen.",
+    "Jüngere Augen können manches durch Akkommodation ausgleichen, was anstrengend sein kann. Eine genaue Korrektur bestimmt eine Augenuntersuchung.",
+    "Mit zunehmendem Alter wird die Linse weniger verformbar und nahes Scharfstellen kann schwerer fallen. Alterssichtigkeit ist nicht dasselbe wie Weitsichtigkeit.",
+    "Brillen und Kontaktlinsen verändern Lichtwege. Das Ausprobieren fremder Brillen ersetzt keine Untersuchung und bestimmt nicht zuverlässig die passende Korrektur.",
+    "Auch Zeichengröße, Kontrast und Spiegelungen beeinflussen, ob du etwas erkennst. Kontrast meint hier den Unterschied zwischen hellen und dunklen Bereichen.",
+    "Eine Lupe vergrößert den Sehwinkel: Der Gegenstand nimmt für dein Auge einen größeren Winkel ein.",
+    "Digitale Vergrößerung macht Schrift und Bilder größer, korrigiert aber nicht automatisch die Brechwirkung des Auges. Eine Vorlesefunktion nutzt einen anderen Informationsweg.",
+    "Diese Hilfen können sich ergänzen. Vergleiche Brille, größere Bildschirmschrift und hellere Beleuchtung: Welches Problem löst jede, und was ersetzt sie nicht?",
+    "Nicht alle Menschen sehen Farben gleich. Wichtige Hinweise sollten deshalb nicht allein durch Rot oder Grün unterscheidbar sein.",
+    "Entwirf eine gut lesbare Lernkarte. Begründe zwei Entscheidungen zu Licht, Bildgröße oder Kontrast und ergänze einen anderen Informationsweg."
+  ]
+}

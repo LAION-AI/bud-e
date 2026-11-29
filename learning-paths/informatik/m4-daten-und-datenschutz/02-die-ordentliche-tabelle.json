@@ -11,6 +11,13 @@
   "icon": "📇",
   "accent": "rose",
   "minutes": 20,
+  "podcast": {
+    "src": "/learning-audio/lernweg-cbd5984b-die-ordentliche-tabelle-de-q9ca55ba022.mp3",
+    "language": "de",
+    "filename": "die-ordentliche-tabelle.mp3",
+    "transcript": "/learning-audio/lernweg-cbd5984b-die-ordentliche-tabelle-de-q9ca55ba022.txt",
+    "durationSeconds": 228.024
+  },
   "screens": [
     {
       "key": "zeilen-und-spalten",

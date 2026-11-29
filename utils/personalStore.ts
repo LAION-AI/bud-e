@@ -1,7 +1,7 @@
 import { DatabaseSync } from "node:sqlite";
 import { createHash, timingSafeEqual } from "node:crypto";
 import { roomDatabase, validSlug } from "./classroomStore.ts";
-import { PERSONAL_MAX_OBJECT, PERSONAL_QUOTA } from "./personalCrypto.ts";
+import { personalObjectLimit, PERSONAL_QUOTA } from "./personalCrypto.ts";
 
 export class PersonalError extends Error {
   constructor(message: string, public status = 400) {
@@ -16,8 +16,10 @@ const token = () =>
     (b) => b.toString(16).padStart(2, "0"),
   ).join("");
 const validId = (id: string) =>
-  id === "index" || /^(?:chat|img):[a-f0-9-]{36}$/.test(id);
+  id === "index" || /^(?:chat|img|file):[a-f0-9-]{36}$/.test(id);
 export type PersonalWrite = { id: string; revision: number; value: Uint8Array };
+const SESSION_SECONDS = 12 * 60 * 60;
+const DEVICE_SESSION_SECONDS = 90 * 24 * 60 * 60;
 export class PersonalStore {
   constructor(private db: DatabaseSync, private quota = PERSONAL_QUOTA) {
     db.exec("PRAGMA busy_timeout=5000");
@@ -25,6 +27,7 @@ export class PersonalStore {
       `CREATE TABLE IF NOT EXISTS personal_rooms(slug TEXT PRIMARY KEY,salt TEXT NOT NULL,verifier TEXT NOT NULL,failures INTEGER NOT NULL DEFAULT 0,lock_until INTEGER NOT NULL DEFAULT 0,created_at INTEGER NOT NULL);
       CREATE TABLE IF NOT EXISTS personal_objects(slug TEXT NOT NULL,id TEXT NOT NULL,revision INTEGER NOT NULL,value BLOB NOT NULL,updated_at INTEGER NOT NULL,PRIMARY KEY(slug,id));
       CREATE TABLE IF NOT EXISTS personal_sessions(token_hash TEXT PRIMARY KEY,slug TEXT NOT NULL,expires_at INTEGER NOT NULL);
+      CREATE TABLE IF NOT EXISTS personal_device_sessions(token_hash TEXT PRIMARY KEY,slug TEXT NOT NULL,expires_at INTEGER NOT NULL);
       CREATE TABLE IF NOT EXISTS personal_limits(bucket TEXT PRIMARY KEY,count INTEGER NOT NULL,until INTEGER NOT NULL);
       CREATE TRIGGER IF NOT EXISTS personal_name_guard BEFORE INSERT ON personal_rooms WHEN EXISTS(SELECT 1 FROM classrooms WHERE slug=NEW.slug) BEGIN SELECT RAISE(ABORT,'UNIQUE constraint: room name'); END;
       CREATE TRIGGER IF NOT EXISTS classroom_personal_name_guard BEFORE INSERT ON classrooms WHEN EXISTS(SELECT 1 FROM personal_rooms WHERE slug=NEW.slug) BEGIN SELECT RAISE(ABORT,'UNIQUE constraint: room name'); END;`,
@@ -80,7 +83,7 @@ export class PersonalStore {
       throw error;
     }
   }
-  login(slug: string, auth: string): string {
+  login(slug: string, auth: string, rememberDevice = false): string {
     const row = this.db.prepare("SELECT * FROM personal_rooms WHERE slug=?")
       .get(slug) as
         | { verifier: string; failures: number; lock_until: number }
@@ -110,13 +113,26 @@ export class PersonalStore {
     this.db.prepare("DELETE FROM personal_sessions WHERE expires_at<?").run(
       now,
     );
+    this.db.prepare("DELETE FROM personal_device_sessions WHERE expires_at<?")
+      .run(now);
     const session = token();
-    this.db.prepare("INSERT INTO personal_sessions VALUES(?,?,?)").run(
+    this.db.prepare(rememberDevice
+      ? "INSERT INTO personal_device_sessions VALUES(?,?,?)"
+      : "INSERT INTO personal_sessions VALUES(?,?,?)").run(
       digest(session),
       slug,
-      now + 12 * 60 * 60 * 1000,
+      now + (rememberDevice ? DEVICE_SESSION_SECONDS : SESSION_SECONDS) * 1000,
     );
     return session;
+  }
+  renewDevice(session: string, slug: string) {
+    const now = Date.now();
+    const result = this.db.prepare(
+      "UPDATE personal_device_sessions SET expires_at=? WHERE token_hash=? AND slug=? AND expires_at>?",
+    ).run(now + DEVICE_SESSION_SECONDS * 1000, digest(session), slug, now);
+    if (!result.changes) {
+      throw new PersonalError("Bitte den persönlichen Raum erneut entsperren.", 401);
+    }
   }
   authenticate(session: string, slug: string) {
     if (!/^[a-f0-9]{64}$/.test(session)) {
@@ -125,9 +141,11 @@ export class PersonalStore {
         401,
       );
     }
+    const hash = digest(session), now = Date.now();
     const row = this.db.prepare(
-      "SELECT slug FROM personal_sessions WHERE token_hash=? AND expires_at>?",
-    ).get(digest(session), Date.now()) as { slug: string } | undefined;
+      "SELECT slug FROM personal_sessions WHERE token_hash=? AND expires_at>?" +
+        " UNION ALL SELECT slug FROM personal_device_sessions WHERE token_hash=? AND expires_at>?",
+    ).get(hash, now, hash, now) as { slug: string } | undefined;
     if (row?.slug !== slug) {
       throw new PersonalError(
         "Bitte den persönlichen Raum erneut entsperren.",
@@ -136,9 +154,11 @@ export class PersonalStore {
     }
   }
   logout(session: string) {
+    const hash = digest(session);
     this.db.prepare("DELETE FROM personal_sessions WHERE token_hash=?").run(
-      digest(session),
+      hash,
     );
+    this.db.prepare("DELETE FROM personal_device_sessions WHERE token_hash=?").run(hash);
   }
   manifest(slug: string) {
     const records = this.db.prepare(
@@ -167,7 +187,7 @@ export class PersonalStore {
     if (
       !validId(write.id) || !Number.isSafeInteger(write.revision) ||
       write.revision < 0 || write.value.length < 29 ||
-      write.value.length > PERSONAL_MAX_OBJECT || write.value[0] !== 1
+      write.value.length > personalObjectLimit(write.id) || write.value[0] !== 1
     ) throw new PersonalError("Ungültige oder zu große verschlüsselte Datei.");
   }
   save(
@@ -244,9 +264,9 @@ export function personalStore(): Promise<PersonalStore> {
   );
 }
 export const PERSONAL_COOKIE = "__Host-bude-personal";
-export function personalCookie(session: string) {
+export function personalCookie(session: string, rememberDevice = false) {
   return `${PERSONAL_COOKIE}=${session}; Path=/; Max-Age=${
-    session ? 43200 : 0
+    !session ? 0 : rememberDevice ? DEVICE_SESSION_SECONDS : SESSION_SECONDS
   }; Secure; HttpOnly; SameSite=Strict`;
 }
 export function personalSession(req: Request) {

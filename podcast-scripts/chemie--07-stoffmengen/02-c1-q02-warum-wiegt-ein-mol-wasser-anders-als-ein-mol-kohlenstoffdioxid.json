@@ -1,0 +1,22 @@
+{"pathFile":"02-c1-q-02.json","title":"Warum wiegt ein Mol Wasser anders als ein Mol Kohlenstoffdioxid?","coverage":{"screens":["Was bedeutet molare Masse?","Wie nutzt du die Summenformel?","Was ist ein nachvollziehbarer Rechenweg?","Hat ein Mol Gas immer dasselbe Volumen?","Was kannst du jetzt erklären?"],"cloze":["molare Masse","Stoffmenge","Summenformel","Index","Einheiten","Ergebnis","Temperatur","Druck"],"compare":"Molare Masse in Gramm pro Mol von der Masse einer konkreten Portion in Gramm unterscheiden.","reflect":"Neun Gramm Wasser bei rund achtzehn Gramm pro Mol mit einem Mol vergleichen und benötigte Angaben nennen."},"thinkingAfter":[5,12,18],"turns":[
+"Gleich viele Tennisbälle und Tischtennisbälle wiegen verschieden viel. Was zeigt dieser Vergleich über ein Mol verschiedener Stoffe?",
+"Ein Mol zählt jeweils gleich viele benannte Teilchen. Weil unterschiedliche Teilchen verschiedene Massen haben, gibt es keine feste Grammzahl für alle Stoffe.",
+"Die molare Masse M verbindet Masse m und Stoffmenge n: Masse gleich Stoffmenge mal molare Masse.",
+"Eine passende Einheit für molare Masse ist Gramm pro Mol. Gramm allein bezeichnet dagegen eine Masse einer konkreten Portion.",
+"Eine Summenformel zeigt Atomzahlen. Ein Wassermolekül enthält zwei Wasserstoffatome und ein Sauerstoffatom.",
+"Der Index gehört zur Stoffbeschreibung und darf bei der Rechnung nicht willkürlich verändert werden. Passende Beiträge aus dem Periodensystem werden berücksichtigt.",
+"Gerundet beträgt die molare Masse von Wasser achtzehn Gramm pro Mol, von Kohlenstoffdioxid vierundvierzig Gramm pro Mol.",
+"Ein Mol Wasser hat dann etwa achtzehn Gramm Masse, ein Mol Kohlenstoffdioxid etwa vierundvierzig Gramm. Beide Portionen enthalten gleich viele Moleküle.",
+"Für Kohlenstoff als Element gibt das Vergleichsmodell gerundet zwölf Gramm pro Mol an. Die Teilchenart muss dabei klar benannt sein.",
+"Jemand schreibt als molare Masse nur achtzehn Gramm. Was fehlt an dieser Einheit, und was könnte die Grammangabe stattdessen beschreiben?",
+"Für die Stoffmenge teilen wir Masse durch molare Masse. Achtzehn Gramm geteilt durch achtzehn Gramm pro Mol ergibt ein Mol.",
+"Die Einheiten helfen beim Prüfen: Gramm kürzt sich, und Mol bleibt. Ein Zahlenwert ohne passende Einheit ist kein vollständiges Ergebnis.",
+"Stell dir neun Gramm Wasser vor; die molare Masse beträgt rund achtzehn Gramm pro Mol. Ist das mehr oder weniger als ein Mol?",
+"Neun ist die Hälfte von achtzehn. Unter diesen Angaben entspricht die Portion daher etwa einem halben Mol Wassermolekülen.",
+"Der Rechenweg braucht die Masse der Portion und die zum Stoff passende molare Masse. Ein falscher Stoffwert würde das Ergebnis verändern.",
+"Hat ein Mol Gas immer dasselbe Volumen? Nein. Das molare Volumen gilt nur unter angegebenen Temperatur- und Druckbedingungen.",
+"Ändern sich diese Bedingungen, kann sich das Gasvolumen ändern. Flüssigkeiten und Feststoffe benötigen zudem andere stoffbezogene Angaben.",
+"Beantworte die Einstiegsfrage mit zwei Fachbegriffen und ergänze ein Beispiel oder eine offene Frage.",
+"Im Lückentext helfen molare Masse, Stoffmenge, Summenformel, Index, Einheiten, Ergebnis, Temperatur und Druck.",
+"Eine nachvollziehbare Rechnung nennt also Stoff, Größe und Einheit. Welche Angabe würdest du bei einem Gas zusätzlich prüfen?"
+]}

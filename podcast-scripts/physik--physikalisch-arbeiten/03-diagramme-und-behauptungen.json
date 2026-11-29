@@ -1,0 +1,52 @@
+{
+  "pathFile": "03-diagramme-und-behauptungen.json",
+  "title": "Kann ein Diagramm dich täuschen?",
+  "thinkingAfter": [
+    6,
+    13,
+    20
+  ],
+  "coverage": {
+    "screens": [
+      "Erst die Achsen, dann die Geschichte",
+      "Ein kleiner Ausschnitt kann riesig wirken",
+      "Gleichzeitig heißt nicht automatisch Ursache",
+      "Dein kurzer Faktencheck"
+    ],
+    "cloze": [
+      "Achse",
+      "Skala",
+      "Einheit",
+      "Quelle",
+      "Ausschnitt",
+      "Korrelation",
+      "Ursache",
+      "Modell"
+    ],
+    "compare": "Akkuwerte achtzig bis zweiundachtzig Prozent auf Gesamtskala und vergrößerter Skala vergleichen.",
+    "reflect": "Eine ehrliche Infografik mit Achsenbeschriftung und zusätzlicher Kontextinformation planen."
+  },
+  "turns": [
+    "Ein Video zeigt eine steil steigende Kurve und ruft unglaublicher Anstieg. Würdest du allein wegen der Form zustimmen?",
+    "Schau zuerst auf die Achsen: Welche Größen werden dargestellt, und welche Einheit gehört jeweils dazu?",
+    "Die Skala legt fest, welche Zahlenabstände dargestellt werden. Dieselben Werte können dadurch dramatisch oder unspektakulär wirken.",
+    "Die Zahlen werden dadurch nicht automatisch falsch, aber der Eindruck ändert sich. Lies auch Titel, Zeitraum und ursprüngliche Quelle.",
+    "Zwei Akkuanzeigen zeigen denselben Anstieg von achtzig auf zweiundachtzig Prozent. Eine Skala reicht von null bis hundert Prozent.",
+    "Die andere zeigt nur neunundsiebzig bis dreiundachtzig Prozent. Dort wirkt derselbe Unterschied viel größer.",
+    "Ein vergrößerter Ausschnitt ist nicht automatisch Täuschung: Er kann kleine Veränderungen sichtbar machen, muss aber klar beschriftet sein.",
+    "Besonders bei Balken können abgeschnittene Achsen Größenverhältnisse irreführend erscheinen lassen. Prüfe auch, ob gleiche Zeitabstände gleich weit auseinanderliegen.",
+    "Welche Zahlen bleiben in beiden Akkudiagrammen gleich? Wie würdest du den vergrößerten Ausschnitt deutlich kennzeichnen?",
+    "An warmen Tagen werden mehr Eisportionen verkauft und Freibäder sind voller. Machen die Eisportionen die Menschen nass?",
+    "Nein. Die Temperatur kann beide Beobachtungen beeinflussen. Ein gemeinsames Schwanken zweier Größen heißt Zusammenhang oder Korrelation.",
+    "Eine Korrelation allein beweist keine Ursache. Vielleicht wirkt eine dritte Größe auf beide, oder nur ein passender Ausschnitt wurde gewählt.",
+    "Viele Messpunkte ersetzen die Ursachenprüfung nicht. Hilfreich sind ein nachvollziehbarer Mechanismus und geeignete Vergleiche.",
+    "Wie kannst du auf eine Grafik im Gruppenchat reagieren, ohne einfach nur Fake zu rufen? Stelle konkrete, freundliche Rückfragen.",
+    "Frage nach der ursprünglichen Quelle, dem vollständigen Zeitraum und dem Messverfahren. Welche Daten könnten in der Abbildung fehlen?",
+    "Unterscheide Messwerte von einer Modellvorhersage. Ein Modell berechnet einen möglichen Verlauf unter bestimmten Annahmen.",
+    "Eine Linie durch Punkte ist nicht automatisch ein Naturgesetz. Fehlende Angaben benennst du, ohne alles blind zu glauben oder sofort zu verwerfen.",
+    "Welche zwei Fragen würdest du zu einem Diagramm ohne Achsenbeschriftung stellen? Denke an Größe, Einheit und Zeitraum.",
+    "Vergleiche noch einmal beide Akkuskalen: Was bleibt an den Zahlen gleich, was ändert sich am Eindruck, und wann hilft der Ausschnitt?",
+    "Plane eine ehrliche Infografik zu Schulweg, Sport oder Raumtemperatur. Welche Achsenbeschriftungen und welche zusätzliche Kontextinformation nimmst du auf?",
+    "Eine sorgfältige Darstellung erlaubt anderen, Zahlen und Schlussfolgerung auseinanderzuhalten. Das ist hilfreicher als allein eine eindrucksvolle Kurve."
+  ]
+}

@@ -1,0 +1,286 @@
+{
+  "key": "b1-n03-warum-ziehst-du-die-hand-manchmal-schneller-weg-als-du-nachdenkst",
+  "title": {
+    "de": "Warum ziehst du die Hand manchmal schneller weg, als du nachdenkst?",
+    "en": "Why can you pull your hand away before consciously deciding?"
+  },
+  "summary": {
+    "de": "Eine schnelle Reaktion kann dich schützen. Aber läuft Wegziehen genauso ab wie eine bewusste Entscheidung? Vergleiche die Wege der Nervensignale – ohne schmerzhafte Versuche.",
+    "en": "A quick response can protect you. But does pulling away work like a conscious decision? Compare signal pathways without painful experiments."
+  },
+  "icon": "👁️",
+  "accent": "violet",
+  "minutes": 20,
+  "screens": [
+    {
+      "key": "entdecken-1",
+      "title": {
+        "de": "Muss jede Reaktion auf Nachdenken warten?",
+        "en": "Must every response wait for conscious thought?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Eine schnelle Reaktion kann dich schützen. Aber läuft Wegziehen genauso ab wie eine bewusste Entscheidung? Vergleiche die Wege der Nervensignale – ohne schmerzhafte Versuche. Ein Reflex ist eine schnelle, relativ festgelegte Reaktion auf einen Reiz. Manche Verschaltungen erfolgen über das Rückenmark. Das Gehirn kann trotzdem Informationen erhalten. Schnell bedeutet also nicht, dass irgendwo im Körper ein eigener kleiner Entscheider sitzt.",
+            "en": "A quick response can protect you. But does pulling away work like a conscious decision? Compare signal pathways without painful experiments. A reflex is a rapid, relatively stereotyped response. Some pathways involve the spinal cord, while the brain still receives information. Speed does not imply a separate conscious decision-maker."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Warum kann eine Reaktion schon beginnen, bevor du bewusst darüber nachdenkst? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "Why can a response begin before you consciously think about it? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-2",
+      "title": {
+        "de": "Welche Stationen gehören zusammen?",
+        "en": "Which stations are connected?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Eine Sinneszelle nimmt einen Einfluss auf. Eine sensorische Nervenzelle leitet Informationen zur Verschaltung. Über eine motorische Nervenzelle erreicht ein Signal den Muskel. Das vereinfachte Schema heißt Reflexbogen. Es zeigt Aufgaben, nicht jede beteiligte Zelle im Detail.",
+            "en": "A sensory cell detects an influence. Sensory and motor neurons connect processing to a muscle. This simplified pathway is a reflex arc, not a complete map of every cell."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Zeichne den Reflexbogen mit Sinneszelle, sensorischer Nervenzelle, Verschaltung, motorischer Nervenzelle und Muskel. Ein Satz oder eine kleine Skizze reicht.",
+            "en": "Sketch the reflex arc using a sensory cell, sensory neuron, relay, motor neuron and muscle. One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-3",
+      "title": {
+        "de": "Ist eine bewusste Reaktion dasselbe?",
+        "en": "Is a voluntary response the same?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Eine bewusste Reaktion berücksichtigt Wahrnehmung, Erfahrung und Entscheidung. Ihre Reaktionszeit kann stärker schwanken. Eine einfache Zeitmessung trennt diese Prozesse nicht vollständig. Messwerte brauchen deshalb eine klar formulierte Aufgabe und vergleichbare Bedingungen, bevor du Menschen oder Situationen vergleichst.",
+            "en": "Voluntary responses involve perception and decisions. Reaction time can vary. A timing task does not fully separate these processes; comparisons need clear instructions and comparable conditions."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Warum kann dieselbe Person bei einem Reaktionsspiel unterschiedlich schnell reagieren? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "Why might the same person respond at different speeds in a reaction game? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-4",
+      "title": {
+        "de": "Wie könntest du sicher untersuchen?",
+        "en": "How could you investigate safely?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Eine Untersuchung muss ohne Schmerz, Hitze oder Erschrecken auskommen. Ein geeignetes betreutes Reaktionsspiel liefert wiederholbare Beobachtungen. Notiere auch Streuung statt nur den schnellsten Versuch. Ein Modell erklärt einen Weg, aber nicht jede individuelle Leistung.",
+            "en": "Investigate without pain, heat or startling people. A supervised reaction game can provide repeated observations. Record variability, not just the fastest attempt. A model does not explain every individual difference."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Bei einem sicheren Reaktionsspiel misst du fünf Zeiten. Warum ist nur der schnellste Wert wenig aussagekräftig? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "You measure five times in a safe reaction game. Why is the fastest one alone not very informative? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "zusammenhaenge",
+      "title": {
+        "de": "Was kannst du jetzt erklären?",
+        "en": "What can you explain now?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Zurück zur Einstiegsfrage: „Warum ziehst du die Hand manchmal schneller weg, als du nachdenkst?“ Die Merktabelle verbindet die vier Erklärungen. Wähle zwei davon und zeige, wie sie dir beim Beantworten helfen.",
+            "en": "Return to the opening question: “Why can you pull your hand away before consciously deciding?” The memory table connects four explanations. Choose two and show how they help you answer it."
+          }
+        },
+        {
+          "kind": "table",
+          "caption": {
+            "de": "Vier Zusammenhänge zum Merken",
+            "en": "Four connections to remember"
+          },
+          "head": [
+            {
+              "de": "Deine Frage",
+              "en": "Your question"
+            },
+            {
+              "de": "Die wichtige Idee",
+              "en": "The important idea"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "de": "Muss jede Reaktion auf Nachdenken warten?",
+                "en": "Must every response wait for conscious thought?"
+              },
+              {
+                "de": "Ein Reflex ist eine schnelle, relativ festgelegte Reaktion auf einen Reiz.",
+                "en": "A reflex is a rapid, relatively stereotyped response."
+              }
+            ],
+            [
+              {
+                "de": "Welche Stationen gehören zusammen?",
+                "en": "Which stations are connected?"
+              },
+              {
+                "de": "Eine Sinneszelle nimmt einen Einfluss auf.",
+                "en": "A sensory cell detects an influence."
+              }
+            ],
+            [
+              {
+                "de": "Ist eine bewusste Reaktion dasselbe?",
+                "en": "Is a voluntary response the same?"
+              },
+              {
+                "de": "Eine bewusste Reaktion berücksichtigt Wahrnehmung, Erfahrung und Entscheidung.",
+                "en": "Voluntary responses involve perception and decisions."
+              }
+            ],
+            [
+              {
+                "de": "Wie könntest du sicher untersuchen?",
+                "en": "How could you investigate safely?"
+              },
+              {
+                "de": "Eine Untersuchung muss ohne Schmerz, Hitze oder Erschrecken auskommen.",
+                "en": "Investigate without pain, heat or startling people."
+              }
+            ]
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "🧩",
+          "title": {
+            "de": "Dein nächster Schritt",
+            "en": "Your next step"
+          },
+          "text": {
+            "de": "Beantworte die Einstiegsfrage mit zwei passenden Fachbegriffen. Ergänze ein eigenes Beispiel oder eine Frage, die noch offen ist. Danach kommen die drei Abschlussaufgaben.",
+            "en": "Answer the opening question using two relevant terms. Add your own example or an unresolved question. The three final activities follow next."
+          }
+        },
+        {
+          "kind": "sources",
+          "items": [
+            {
+              "label": {
+                "de": "Hamburg: Biologie, Gymnasium",
+                "en": "Hamburg: biology curriculum"
+              },
+              "url": "https://dokumente.hamburg.de/resource/blob/798502/841e2c216f485a6f79d3e6705a65294d/biologie-data.pdf#page=23"
+            },
+            {
+              "label": {
+                "de": "Hamburg: Biologie, Stadtteilschule",
+                "en": "Hamburg: comprehensive school biology"
+              },
+              "url": "https://dokumente.hamburg.de/resource/blob/798368/4a4ae47a31b14fb40d06d07b4ebfe405/biologie-data.pdf#page=26"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "kind": "cloze",
+      "title": {
+        "de": "1. Lückentext",
+        "en": "1. Fill in the blanks"
+      },
+      "intro": {
+        "de": "Ergänze die acht Lücken mit passenden Begriffen aus den Erklärungen. Du darfst zurückblättern.",
+        "en": "Complete the eight gaps using terms from the explanations. You may look back."
+      },
+      "text": {
+        "de": "Zur Erinnerung: Ein ___ ist eine schnelle, relativ festgelegte Reaktion auf einen Reiz. Manche Verschaltungen erfolgen über das ___. Über eine motorische Nervenzelle erreicht ein Signal den ___. Das vereinfachte Schema heißt ___. Eine bewusste Reaktion berücksichtigt Wahrnehmung, Erfahrung und Entscheidung. Ihre ___ kann stärker schwanken. ___ brauchen deshalb eine klar formulierte Aufgabe und vergleichbare Bedingungen, bevor du Menschen oder Situationen vergleichst. Eine ___ muss ohne Schmerz, Hitze oder Erschrecken auskommen. Notiere auch ___ statt nur den schnellsten Versuch.",
+        "en": "Remember: A ___ is a rapid, relatively stereotyped response. Some pathways involve the ___, while the brain still receives information. Sensory and motor neurons connect processing to a ___. This simplified pathway is a ___, not a complete map of every cell. ___ can vary. A timing task does not fully separate these processes; ___ need clear instructions and comparable conditions. ___ without pain, heat or startling people. Record ___, not just the fastest attempt."
+      }
+    },
+    {
+      "kind": "compare",
+      "title": {
+        "de": "2. Erklären und vergleichen",
+        "en": "2. Explain and compare"
+      },
+      "intro": {
+        "de": "Erkläre den Zusammenhang in drei bis fünf Sätzen. Nutze passende Begriffe und begründe deine Antwort.",
+        "en": "Explain the connection in three to five sentences. Use relevant terms and justify your answer."
+      },
+      "text": {
+        "de": "Zeichne zwei beschriftete Wege vom Reiz zum Muskel: einen vereinfachten Reflexbogen und eine bewusste Reaktion. Erkläre einen Unterschied.",
+        "en": "Draw two labelled stimulus-to-muscle pathways: a simplified reflex arc and a conscious response. Explain one difference."
+      }
+    },
+    {
+      "kind": "reflect",
+      "title": {
+        "de": "3. Deine Idee für den Alltag",
+        "en": "3. Your idea for everyday life"
+      },
+      "intro": {
+        "de": "Entwickle eine eigene Idee und begründe sie. Mehrere Antworten sind möglich; entscheidend ist deine nachvollziehbare Erklärung.",
+        "en": "Develop and justify your own idea. Several answers are possible; what matters is your reasoning."
+      },
+      "text": {
+        "de": "Plane einen sicheren Versuch zur Messung einer Reaktionszeit und nenne seine Grenzen.",
+        "en": "Plan a safe reaction-time study and state a limitation."
+      }
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "key": "05-blut-und-abwehr",
+  "title": {
+    "de": "Blut, Erreger und Schutz",
+    "en": "Blood, pathogens and protection"
+  },
+  "description": {
+    "de": "Wie dein Körper Stoffe transportiert und sich gegen Krankheitserreger wehrt.",
+    "en": "How your body transports materials and responds to pathogens."
+  },
+  "icon": "🩸",
+  "accent": "rose",
+  "level": "sek1"
+}

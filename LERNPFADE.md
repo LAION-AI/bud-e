@@ -211,6 +211,40 @@ nicht unbemerkt so bleibt:
 
 ---
 
+## Links zu Lernpfaden teilen
+
+Das Link-Symbol im Lernpfad kopiert eine Adresse, die den aktuellen Raum
+beibehält. Aus `/schuhmann` wird beispielsweise
+`/schuhmann?lernpfad=informatik/m2-rechnernetze/woher-kommen-webseiten`;
+auf der öffentlichen Startseite beginnt der Link weiterhin mit `/?lernpfad=`.
+Er öffnet immer Seite 1 des gerade angezeigten Pfads. Andere URL-Parameter
+und Sprungmarken werden nicht mitgeteilt. Auch bei blockierter Zwischenablage
+zeigt das Feld zum manuellen Kopieren dieselbe raumbezogene Adresse.
+Die Zustimmung zu den Nutzungsbedingungen erhält Raum und Lernpfad;
+bestehende Raumfreigaben und Zugriffsbeschränkungen bleiben unverändert.
+
+## Optional: ein Lernpodcast
+
+Der deutsche Ausbau ist in `docs/podcast-rollout-de.json` erfasst. Neue
+Aufnahmen verwenden seit 10.11.2026 Best-of-8; die sechs Pfade der
+informatischen Grundbildung kommen zuerst. Ein vorgemerkter Pfad ist noch
+keine fertige Aufnahme. Die Metadaten werden erst nach gesonderter Prüfung
+aktiviert. Der Reader zeigt Audio und Download nur zur passenden Seitensprache.
+
+Ein fertig produzierter Podcast kann als Feld `podcast` am Lernpfad ergänzt
+werden. Beispiel und Veröffentlichungsregeln: `docs/learning-podcasts.json`.
+Pflichtfelder sind `src` (etwa `/learning-audio/atommodell-de.mp3`), `language`
+(`de` oder `en`) und ein sicherer `.mp3`-Dateiname unter `filename`. Optional
+sind `transcript` als `/learning-audio/name.txt` und die tatsächlich gemessene
+`durationSeconds`. Es werden keine fremden URLs oder Job-Tokens angenommen.
+
+Die Dateien liegen im öffentlichen, getrennten Ordner `LEARNING_AUDIO_DIR`
+(Standard `/var/lib/bude-learning-audio`). Erst fertiges Audio prüfen und
+bereitstellen, dann Metadaten setzen. Im Reader erscheinen Kopfhörer-Download
+und ein Player unter den Seiten. Er bleibt beim Blättern erhalten und stoppt
+beim Schließen. Kein Autoplay, kein automatischer KI-Aufruf. Sprachlabel und
+Hörskript vermeiden, dass etwa ein deutscher Podcast als englisch erscheint.
+
 ## Bildschirme
 
 Ein Bildschirm ist eine Seite, durch die geblättert wird. Vier bis fünf sind
@@ -458,7 +492,7 @@ Lücke.
 
 | Feld | | |
 |---|---|---|
-| `example` | Pflicht | Schlüssel eines Beispiel-Notizbuchs: `hello`, `chat`, `loops`, `guessing`, `packages`, `adventure`, `bubblesort`, `hangman` |
+| `example` | Pflicht | Schlüssel eines Beispiel-Notizbuchs: `hello`, `chat`, `loops`, `guessing`, `packages`, `adventure`, `bubblesort`, `hangman`, `vibe-lab` |
 | `cell` | optional | Zu welcher **Codezelle** gesprungen wird, ab 1 gezählt. Markdown-Zellen zählen nicht mit. |
 | `title` | optional | Überschrift des Kastens; ohne sie steht dort „Probier es im Notizbuch“. |
 | `text` | Pflicht | Was dort zu tun ist. |
@@ -467,6 +501,17 @@ Beim Prüfen wird nachgesehen, ob es das Beispiel gibt — ein Tippfehler im
 Schlüssel ist ein Fehler und keine stumme Schaltfläche ins Leere. Die
 Zellennummern stehen in `utils/notebookExamples.ts`; wer dort Zellen
 einfügt, sollte die Verweise durchsehen.
+
+Die Ergänzungsreihe `informatik/m3-vibe-coding` hat drei Kernpfade zum
+Python-Browserspiel, klaren KI-Aufträgen und Codeverständnis. Danach kommen
+Jupyter-Notebooks und `.py`/Terminal als zwei Zusatzpfade. Je fünf bis sechs
+Inhaltsseiten plus Abschlussaufgaben, ohne künstliches Wortminimum. Kommentare
+und neue Begriffe werden am konkreten Beispiel erklärt. Python in HTML braucht
+eine zusätzliche Laufzeit; die kommentierte Einzeldatei unter
+`/api/download-vibe` verwendet festgelegtes PyScript und braucht Internet zum
+Laden. `vibe-lab` ist ein Drei-Codezellen-Experiment ohne zusätzliche Pakete.
+Reihenfolge, Lernprodukte, Sicherheitsgrenzen und Quellen stehen in
+`docs/vibe-coding-plan-20261109.json`.
 
 Auf dem gedruckten Arbeitsblatt wird daraus ein Hinweis in eckigen Klammern,
 denn Papier kann man nicht anklicken.

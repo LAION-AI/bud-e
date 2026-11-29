@@ -58,6 +58,13 @@
   "icon": "🎯",
   "key": "enge-und-breite-ki",
   "minutes": 18,
+  "podcast": {
+    "src": "/learning-audio/lernweg-25751c3e-enge-und-breite-ki-de-q48ddfd6080.mp3",
+    "language": "de",
+    "filename": "enge-und-breite-ki.mp3",
+    "transcript": "/learning-audio/lernweg-25751c3e-enge-und-breite-ki-de-q48ddfd6080.txt",
+    "durationSeconds": 241.296
+  },
   "screens": [
     {
       "blocks": [

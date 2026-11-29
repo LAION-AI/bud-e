@@ -1,0 +1,466 @@
+{
+  "key": "so-versteht-die-ki-deine-spielidee",
+  "title": {
+    "de": "So versteht die KI deine Spielidee",
+    "en": "Help AI understand your game idea"
+  },
+  "summary": {
+    "de": "Sag nicht nur „Mach ein Spiel“: Beschreibe das Erlebnis, fordere verständliche Kommentare an und verbessere dein Ergebnis Schritt für Schritt.",
+    "en": "Go beyond 'make a game': describe the experience, request clear comments and improve your result step by step."
+  },
+  "icon": "💬",
+  "accent": "violet",
+  "minutes": 25,
+  "podcast": {
+    "src": "/learning-audio/vibe-coding-so-versteht-die-ki-deine-spielidee-de.mp3",
+    "language": "de",
+    "filename": "so-versteht-die-ki-deine-spielidee.mp3",
+    "transcript": "/learning-audio/vibe-coding-so-versteht-die-ki-deine-spielidee-de.txt",
+    "durationSeconds": 290.544
+  },
+  "screens": [
+    {
+      "key": "spielerlebnis",
+      "title": {
+        "de": "1. Erst das Erlebnis, dann der Code",
+        "en": "1. Experience first, code second"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Stell dir vor, eine andere Person soll dein Traumspiel bauen. Woher weiß sie, ob du ein gemütliches Rätsel oder ein hektisches Ausweichspiel möchtest? Ein KI-Assistent kann deine Vorstellung ebenso wenig erraten wie ein menschlicher Programmierer.",
+            "en": "Imagine someone else building your dream game. How would they know whether you want a relaxed puzzle or a frantic dodging game? An AI assistant cannot guess your vision any more than a human programmer can."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Überlege zuerst, was die Spielenden erleben sollen: sich geschickt fühlen, etwas entdecken oder gemeinsam lachen? Beschreibe dann beobachtbare Handlungen. „Es soll cool sein“ sagt wenig. „Ich bewege ein Raumschiff nach links und rechts, weiche langsamen Felsen aus und bekomme für jeden vorbeigeflogenen Felsen einen Punkt“ hilft viel mehr.",
+            "en": "First decide what players should experience: feeling skilful, discovering something or laughing together? Then describe observable actions. 'Make it cool' says little. 'I move a spaceship left and right, dodge slow rocks and get a point for each rock that passes' helps much more."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "fact",
+          "title": {
+            "de": "Du bestimmst die Richtung",
+            "en": "You set the direction"
+          },
+          "text": {
+            "de": "Ein Prompt ist dein Auftrag an die KI. Ein guter Prompt beschreibt nicht nur das Thema, sondern auch die gewünschte Wirkung und wichtige Regeln. Du musst dafür noch keine komplizierten Fachwörter kennen.",
+            "en": "A prompt is your request to AI. A good prompt describes the topic, the intended experience and important rules. You do not need advanced technical vocabulary."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "title": {
+            "de": "Dein nächster Schritt",
+            "en": "Your next step"
+          },
+          "text": {
+            "de": "Vervollständige: „Die Spielenden sollen sich … fühlen. Dafür tun sie … . Wenn … passiert, zeigt das Spiel … .“ Entscheide dich zunächst für nur eine zentrale Spielhandlung.",
+            "en": "Complete: 'Players should feel … . To do that they … . When … happens, the game shows … .' Start with just one central action."
+          }
+        }
+      ]
+    },
+    {
+      "key": "klare-regeln",
+      "title": {
+        "de": "2. Aus Wünschen werden klare Regeln",
+        "en": "2. Turn wishes into clear rules"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Woran würdest du merken, dass die KI deinen Wunsch richtig verstanden hat? Du brauchst Regeln, die man ausprobieren kann. Dann kannst du dem Ergebnis zustimmen oder gezielt sagen, was noch nicht passt.",
+            "en": "How would you know whether AI understood your wish? You need rules you can try out. Then you can accept the result or explain precisely what is still wrong."
+          }
+        },
+        {
+          "kind": "table",
+          "head": [
+            {
+              "de": "Frage",
+              "en": "Question"
+            },
+            {
+              "de": "Beispiel für eine klare Angabe",
+              "en": "Example of a clear requirement"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "de": "Wer spielt?",
+                "en": "Who plays?"
+              },
+              {
+                "de": "Einsteiger; langsam starten, gut lesbare Schrift",
+                "en": "Beginners; a slow start and easy-to-read text"
+              }
+            ],
+            [
+              {
+                "de": "Wie steuert man?",
+                "en": "How are controls used?"
+              },
+              {
+                "de": "Pfeiltasten links/rechts; alternativ zwei große Knöpfe",
+                "en": "Left/right arrow keys, or two large buttons"
+              }
+            ],
+            [
+              {
+                "de": "Wann gibt es Punkte?",
+                "en": "When are points awarded?"
+              },
+              {
+                "de": "Ein Punkt pro erfolgreich ausgewichenem Felsen",
+                "en": "One point per successfully dodged rock"
+              }
+            ],
+            [
+              {
+                "de": "Wann endet die Runde?",
+                "en": "When does the round end?"
+              },
+              {
+                "de": "Nach drei Zusammenstößen; danach Neustart anbieten",
+                "en": "After three collisions; offer a restart afterwards"
+              }
+            ],
+            [
+              {
+                "de": "Was soll nicht passieren?",
+                "en": "What must not happen?"
+              },
+              {
+                "de": "Keine Anmeldung und keine echten persönlichen Daten",
+                "en": "No accounts or real personal information"
+              }
+            ]
+          ]
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Die KI kennt nur das, was du beschreibst und was im Gespräch steht. Lässt du eine wichtige Regel offen, erfindet sie vielleicht eine eigene. Du kannst ausdrücklich um Rückfragen bitten. Ein kleiner erster Entwurf ist meist leichter zu verstehen und zu verbessern als ein riesiger Auftrag mit zehn neuen Funktionen.",
+            "en": "AI only knows what you describe and what is in the conversation. If an important rule is missing, it may invent one. You can explicitly ask it to clarify. A small first version is usually easier to understand and improve than a huge request with ten new features."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "title": {
+            "de": "Dein nächster Schritt",
+            "en": "Your next step"
+          },
+          "text": {
+            "de": "Notiere zu deiner Idee Steuerung, Punktregel und Ende. Lies die Angaben einer anderen Person vor. Kann sie sich vorstellen, wie die erste Spielminute abläuft? Ergänze eine fehlende Information.",
+            "en": "Write down controls, scoring and ending for your idea. Read them to someone else. Can they imagine the first minute of play? Add one missing detail."
+          }
+        }
+      ]
+    },
+    {
+      "key": "kommentare",
+      "title": {
+        "de": "3. Lass dir den Code erklären",
+        "en": "3. Ask for code you can understand"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Was wäre, wenn du in vier Wochen nicht mehr weißt, wofür eine Zahl im Programm steht? Kommentare sind Notizen im Code. Sie helfen dir und anderen im Team, später den Sinn einer Stelle wiederzufinden.",
+            "en": "What if, four weeks from now, you no longer remember what a number means? Comments are notes inside code. They help you and your team rediscover the purpose of a section later."
+          }
+        },
+        {
+          "kind": "code",
+          "caption": {
+            "de": "Python: Erklärung und ausgeführte Anweisung",
+            "en": "Python: explanation and executed instruction"
+          },
+          "text": {
+            "de": "# Ein gefangener Stern bringt genau einen Punkt.\npunkte = punkte + 1",
+            "en": "# Catching a star adds exactly one point.\nscore = score + 1"
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "In Python beginnt ein Kommentar mit `#` und reicht bis zum Zeilenende. Der Python-Interpreter führt diesen Kommentar nicht als Anweisung aus. Ein Interpreter ist die Software, die das Python-Programm ausführt. Du kannst ihn dir als ausführenden Helfer vorstellen: Er arbeitet mit den Python-Anweisungen; deine Notizen sind für Menschen. Ein `#` innerhalb eines Textes in Anführungszeichen bleibt dagegen Teil dieses Textes.",
+            "en": "In Python a comment begins with `#` and continues to the end of the line. The Python interpreter does not execute it as an instruction. An interpreter is the software running the Python program. Think of it as the helper carrying out instructions; your notes are for people. A `#` inside quoted text remains part of that text."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": {
+            "de": "Mehr als „hier steht eine Zahl“",
+            "en": "More than 'there is a number here'"
+          },
+          "text": {
+            "de": "Bitte die KI, jede wichtige Codezeile anfängergerecht zu kommentieren: Was bewirkt sie, warum wird sie gebraucht und welche Einheit hat eine Zahl? Ein Kommentar kann auch falsch sein oder nach einer Änderung veralten. Prüfe ihn am tatsächlichen Verhalten des Spiels.",
+            "en": "Ask AI to comment every important line for a beginner: what does it do, why is it needed and what units does a number use? Comments can be wrong or become outdated after changes. Check them against what the game actually does."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "title": {
+            "de": "Dein nächster Schritt",
+            "en": "Your next step"
+          },
+          "text": {
+            "de": "Erkläre einem Partner, welche der beiden Zeilen oben den Punktestand verändert. Formuliere dann einen hilfreichen Kommentar für die Regel „Bei drei Treffern ist die Runde vorbei“.",
+            "en": "Tell a partner which of the two lines above changes the score. Then write a useful comment for the rule 'the round ends after three hits'."
+          }
+        }
+      ]
+    },
+    {
+      "key": "vollstaendiger-auftrag",
+      "title": {
+        "de": "4. Dein vollständiger KI-Auftrag",
+        "en": "4. Your complete AI request"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Wie sieht ein Auftrag aus, den du wirklich benutzen kannst? Hier ist eine Vorlage. Die eckigen Klammern sind Stellen für deine eigenen Angaben. Du kannst auch ein kleines Quiz oder eine Lern-App statt eines Spiels beschreiben.",
+            "en": "What does a request you can actually use look like? Here is a template. Replace the square brackets with your own details. You can describe a small quiz or learning app instead of a game."
+          }
+        },
+        {
+          "kind": "code",
+          "caption": {
+            "de": "Kopieren, die Klammern ersetzen, dann an SchoolBuddy senden",
+            "en": "Copy, replace the brackets, then send to SchoolBuddy"
+          },
+          "text": {
+            "de": "Ich möchte ein kleines Spiel für Menschen bauen, die zum ersten Mal spielen.\nSpielidee: [deine Idee]. Die Spielenden sollen [gewünschtes Erlebnis].\nSteuerung: [Tasten, Klicken oder Tippen]. Ziel: [woran erkennt man den Erfolg?].\nRegeln: [Punkte, Hindernisse, Ende]. Nach dem Ende soll ein Neustart möglich sein.\nBeginne mit einer kleinen, spielbaren Grundversion, nicht mit einem riesigen Spiel.\nTechnik: echtes Python in einer vollständigen HTML-Datei; Python direkt in <script type=\"py\">, PyScript 2026.1.1 von der offiziellen Quelle. Keine separate .py-Datei, kein Server, kein pygame. Doppelklick auf die gespeicherte HTML-Datei soll reichen; Internet zum Laden der Laufzeit ist erlaubt. Zeige eine verständliche Ladeanzeige.\nKommentiere den gesamten Python-Code Zeile für Zeile so genau, dass ein Programmiereinsteiger ihn verstehen kann. Erkläre bei jeder Anweisung Zweck, Einheiten und Zusammenhänge, nicht nur die Schreibweise. Erkläre zusätzlich jede Funktion und Regel und kommentiere die HTML-Bereiche. Verwende keine Passwörter, API-Keys, Anmeldungen oder Datensammlungen.\nGib den gesamten fertigen Code in einem einzigen Markdown-Codeblock mit der Sprachangabe html aus. Keine Auslassungen oder Platzhalter im fertigen Code. Falls du eine wichtige Regel nicht kennst, frage vorher kurz nach.\nNenne danach drei einfache Tests, mit denen ich selbst prüfen kann, ob das Spiel funktioniert.",
+            "en": "I want to build a small game for first-time players.\nGame idea: [your idea]. Players should experience [desired experience].\nControls: [keys, clicking or tapping]. Goal: [how can success be recognised?].\nRules: [points, obstacles, ending]. Allow restarting after the game ends.\nStart with a small playable version, not a huge game.\nTechnology: real Python in one complete HTML file; inline Python inside <script type=\"py\">, PyScript 2026.1.1 from its official source. No separate .py file, server or pygame. Double-clicking the saved HTML file should be enough; internet to load the runtime is allowed. Show clear loading feedback.\nComment the entire Python program line by line in enough detail for a programming beginner. For each instruction explain purpose, units and relationships, not just syntax. Explain each function and rule as well, and comment the HTML sections. Do not use passwords, API keys, accounts or data collection.\nReturn the entire finished code in a single fenced Markdown code block labelled html. No missing sections or placeholders in the final code. Ask a brief question first if an important rule is unclear.\nThen give me three simple tests to check the game myself."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "note",
+          "title": {
+            "de": "Warum die Technik so ausdrücklich?",
+            "en": "Why specify the technology?"
+          },
+          "text": {
+            "de": "„In Python“ allein kann zu einer `.py`-Datei führen, die dein Browser nicht startet. Darum verlangst du zusätzlich eine HTML-Datei mit eingebetteter Laufzeit. „Alles in einer Datei“ heißt hier: keine zusätzlichen eigenen Projektdateien. Die Laufzeit selbst wird trotzdem aus dem Internet geladen.",
+            "en": "'In Python' alone may produce a .py file that your browser cannot run. Request an HTML file with an embedded runtime too. 'Everything in one file' here means no extra project files of your own. The runtime itself is still downloaded from the internet."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "title": {
+            "de": "Dein nächster Schritt",
+            "en": "Your next step"
+          },
+          "text": {
+            "de": "Ersetze alle eckigen Klammern, bevor du den Auftrag abschickst. Markiere für dich die drei Teile: Spielregeln, technische Verpackung und verständliche Kommentare.",
+            "en": "Replace every square-bracket placeholder before sending. Identify the three parts: game rules, technical packaging and understandable comments."
+          }
+        }
+      ]
+    },
+    {
+      "key": "sprechen-statt-tippen",
+      "title": {
+        "de": "5. Du kannst deinen Auftrag auch sprechen",
+        "en": "5. You can speak your request too"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Du hast eine genaue Vorstellung, aber Tippen bremst dich? Du kannst deinen Auftrag auch diktieren. Laut erklären hilft manchmal sogar dabei, eine unklare Idee zu sortieren. Entscheidend bleibt, was die KI am Ende als Text erhält.",
+            "en": "Have a clear idea but find typing slow? You can dictate your request. Explaining it aloud can even help organise a fuzzy idea. What matters is the text the AI eventually receives."
+          }
+        },
+        {
+          "kind": "steps",
+          "items": [
+            {
+              "title": {
+                "de": "Spracheingabe wählen",
+                "en": "Choose voice input"
+              },
+              "text": {
+                "de": "Nutze das Mikrofon von SchoolBuddy, wenn es in deinem Raum freigegeben ist, oder die Spracheingabe einer anderen erlaubten KI. Fehlt das Mikrofon, tippe den Auftrag oder frage die Lehrkraft. Vorlesen und Spracheingabe sind verschieden: Vorlesen macht Text hörbar; Spracheingabe wandelt Gesprochenes in Text um.",
+                "en": "Use SchoolBuddy's microphone if enabled in your room, or another permitted AI's voice input. If there is no microphone, type or ask your teacher. Reading aloud and voice input are different: one makes text audible; the other turns speech into text."
+              }
+            },
+            {
+              "title": {
+                "de": "In drei Teilen erklären",
+                "en": "Explain in three parts"
+              },
+              "text": {
+                "de": "Sage zuerst, wie sich das Spiel anfühlen soll. Beschreibe dann Steuerung, Punkte und Ende. Fordere zuletzt eine vollständige HTML-Datei mit echtem Python, passender Laufzeit und ausführlichen Anfänger-Kommentaren an.",
+                "en": "First describe the intended experience. Then explain controls, scoring and ending. Finally request one complete HTML file with real Python, an appropriate runtime and detailed beginner comments."
+              }
+            },
+            {
+              "title": {
+                "de": "Vor dem Senden prüfen",
+                "en": "Check before sending"
+              },
+              "text": {
+                "de": "Bei SchoolBuddy fügt „Stopp · Text einfügen“ die erkannte Sprache ins Textfeld ein, ohne sie sofort zu senden. Lies sie durch: Wurde aus „drei Leben“ vielleicht etwas anderes? Korrigiere Zahlen und Namen von Knöpfen. Andere Anbieter können andere Bedienknöpfe haben.",
+                "en": "In SchoolBuddy, 'Stop · insert text' places the recognised words in the text field without immediately sending. Read them: did 'three lives' become something else? Correct numbers and button names. Other providers may use different controls."
+              }
+            }
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "title": {
+            "de": "Dein nächster Schritt",
+            "en": "Your next step"
+          },
+          "text": {
+            "de": "Erkläre deine Spielidee probeweise in 30 Sekunden – per Mikrofon oder einem Partner. Überprüfe danach, ob Steuerung, Ziel und Dateiformat wirklich enthalten sind.",
+            "en": "Explain your idea in 30 seconds, using a microphone or a partner. Afterwards check that controls, goal and file format were included."
+          }
+        }
+      ]
+    },
+    {
+      "key": "verbessern",
+      "title": {
+        "de": "6. Du bleibst am Steuer",
+        "en": "6. Stay in control"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Die erste Version läuft, aber sie ist viel zu schwer. Musst du alles neu anfangen? Meist reicht ein genauer Änderungswunsch. Gute Zusammenarbeit mit KI ist ein Gespräch, kein einziger magischer Satz.",
+            "en": "The first version runs, but it is far too hard. Do you have to start over? Usually a precise change request is enough. Working well with AI is a conversation, not one magical sentence."
+          }
+        },
+        {
+          "kind": "code",
+          "caption": {
+            "de": "Eine gezielte Verbesserung anfordern",
+            "en": "Request one targeted improvement"
+          },
+          "text": {
+            "de": "Behalte die funktionierende HTML-Version bei. Ändere nur Folgendes: Die Felsen sollen halb so schnell fallen. Alle anderen Regeln bleiben gleich. Erkläre mir die betroffene Stelle und passe die Kommentare an. Gib danach die vollständige aktualisierte HTML-Datei aus.",
+            "en": "Keep the working HTML version. Change only this: rocks should fall at half their current speed. Keep all other rules. Explain the affected section and update its comments. Then return the complete updated HTML file."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Sichere die bisherige Datei zum Beispiel als `spiel-v1.html`. Teste danach `spiel-v2.html` mit derselben Handlung. So erkennst du, ob die Änderung wirklich hilft. Wenn etwas schiefgeht, hast du eine funktionierende Version zum Zurückkehren. Teile beim Fragen nur nötige Codeausschnitte und keine Passwörter, Schlüssel oder Daten anderer Personen.",
+            "en": "Save the previous file, for example as `game-v1.html`. Then test `game-v2.html` with the same action. You can tell whether the change actually helps. If something fails, a working version remains available. Share only necessary code when asking for help, not passwords, keys or other people's information."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "fact",
+          "title": {
+            "de": "Hilfe ist kein Schummeln – Verstehen zählt",
+            "en": "Help is not cheating – understanding matters"
+          },
+          "text": {
+            "de": "Du musst nicht behaupten, alles allein geschrieben zu haben. Sage ehrlich, wo KI geholfen hat, und beachte die Aufgabenregeln deiner Lehrkraft. Dein eigener Beitrag ist, das Ziel zu gestalten, kritisch zu testen und immer mehr Code erklären zu können.",
+            "en": "You do not need to pretend you wrote everything alone. Be honest about AI help and follow your teacher's assignment rules. Your contribution is designing the goal, testing critically and becoming able to explain more of the code."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "title": {
+            "de": "Dein nächster Schritt",
+            "en": "Your next step"
+          },
+          "text": {
+            "de": "Wähle genau eine Verbesserung. Begründe, für welche Spielenden sie hilfreich wäre. Ändere nicht gleichzeitig Farben, Regeln und Steuerung – sonst weißt du nicht mehr, was die Wirkung ausgelöst hat.",
+            "en": "Choose exactly one improvement. Explain which players it would help. Do not change colours, rules and controls together, or you will not know what caused the effect."
+          }
+        },
+        {
+          "kind": "sources",
+          "items": [
+            {
+              "label": {
+                "de": "Python: Kommentare und erste Anweisungen",
+                "en": "Python: comments and first instructions"
+              },
+              "url": "https://docs.python.org/3/tutorial/introduction.html"
+            },
+            {
+              "label": {
+                "de": "PyScript: Python in einer Webseite",
+                "en": "PyScript: Python in a web page"
+              },
+              "url": "https://docs.pyscript.net/2026.1.1/"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "kind": "cloze",
+      "title": {
+        "de": "1. Die wichtigsten Ideen",
+        "en": "1. The key ideas"
+      },
+      "intro": {
+        "de": "Setze passende Fachwörter aus dem Lernpfad ein. Du darfst nachlesen.",
+        "en": "Fill in suitable terms from this path. You may look back."
+      },
+      "text": {
+        "de": "Mein Auftrag an eine KI heißt ___. Vor dem Programmieren überlege ich mir das gewünschte ___. Ich beschreibe konkrete Regeln und die ___. Erklärende Notizen im Code heißen ___. In Python beginnen sie mit dem Zeichen ___. Der ___ führt diese Notizen nicht als Anweisungen aus. Gesprochenes wird bei der ___ in Text umgewandelt. Vor einer Änderung sichere ich eine funktionierende ___.",
+        "en": "My request to AI is called a ___. Before programming I consider the intended ___. I describe clear rules and ___. Explanatory notes in code are called ___. In Python they start with the symbol ___. The ___ does not execute those notes as instructions. With ___, speech becomes text. Before making changes I save a working ___."
+      }
+    },
+    {
+      "kind": "compare",
+      "title": {
+        "de": "2. Welcher Auftrag hilft mehr?",
+        "en": "2. Which request helps more?"
+      },
+      "intro": {
+        "de": "Vergleiche und verbessere.",
+        "en": "Compare and improve."
+      },
+      "text": {
+        "de": "Vergleiche „Mach ein cooles Spiel“ mit „Baue ein langsames Ausweichspiel: Pfeiltasten, ein Punkt je ausgewichenem Felsen, Ende nach drei Treffern; als kommentierte HTML-Datei mit Python-Laufzeit“. Erkläre in drei bis vier Sätzen, warum der zweite Auftrag besser überprüfbar ist. Ergänze eine eigene Angabe zur Spielerfahrung.",
+        "en": "Compare 'make a cool game' with 'make a slow dodging game: arrow keys, a point per dodged rock, ending after three collisions; as a commented HTML file with a Python runtime'. In three or four sentences explain why the second request can be checked more easily. Add one detail about the player experience."
+      }
+    },
+    {
+      "kind": "reflect",
+      "title": {
+        "de": "3. Dein Auftrag, dein Spielerlebnis",
+        "en": "3. Your request, your player experience"
+      },
+      "intro": {
+        "de": "Probiere den vollständigen Entwicklungsweg im Kleinen.",
+        "en": "Try the development process on a small scale."
+      },
+      "text": {
+        "de": "Entwirf oder verbessere mit SchoolBuddy ein kleines Spiel beziehungsweise eine App für eine bestimmte Personengruppe. Fordere eine vollständige HTML-Datei und hilfreiche Kommentare an. Teste eine Regel und lass genau eine Sache verbessern. Halte in drei bis vier Sätzen fest, welches Erlebnis du erreichen wolltest, welche Angabe der KI besonders geholfen hat und was du selbst geprüft hast. Ohne KI-Zugang tauschst du Auftrag und Testplan mit einem Partner.",
+        "en": "Use SchoolBuddy to design or improve a small game or app for a particular audience. Request a complete HTML file and helpful comments. Test a rule and ask for exactly one improvement. In three or four sentences record the intended experience, which detail helped the AI most and what you checked yourself. Without AI access, exchange requests and test plans with a partner."
+      }
+    }
+  ]
+}

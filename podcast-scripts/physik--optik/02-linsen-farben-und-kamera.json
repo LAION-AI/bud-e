@@ -1,0 +1,57 @@
+{
+  "pathFile": "02-linsen-farben-und-kamera.json",
+  "title": "Wie entstehen scharfe Fotos und bunte Bilder?",
+  "thinkingAfter": [
+    7,
+    15,
+    22
+  ],
+  "coverage": {
+    "screens": [
+      "Der Knick steckt im Lichtweg",
+      "Eine Linse verändert viele Strahlen zugleich",
+      "Wann ein Bild auf einen Schirm passt",
+      "Farben hängen auch von der Beleuchtung ab"
+    ],
+    "cloze": [
+      "Brechung",
+      "Lot",
+      "Brennpunkt",
+      "Brennweite",
+      "Bild",
+      "Sensor",
+      "Bild",
+      "Spektrum",
+      "Farbmischung"
+    ],
+    "compare": "Kamera und Lupe nahe am Gegenstand hinsichtlich realer und virtueller Bilder, Schärfe und Vergrößerung vergleichen.",
+    "reflect": "Eine sichere Kamera-, Ausstellungs- oder Bühnenidee mit Bildlage beziehungsweise Brennweite und Lichtfarbe oder Material entwerfen."
+  },
+  "turns": [
+    "Ein gerader Strohhalm wirkt im Wasser geknickt. Ist der Strohhalm selbst verbogen oder verändert sich der Lichtweg?",
+    "Licht vom eingetauchten Teil ändert beim Übergang von Wasser zu Luft seine Richtung. Diese Richtungsänderung heißt Brechung.",
+    "Dein Auge ordnet das Licht entlang einer gedachten geraden Rückverlängerung ein. So erscheint der Teil des Strohhalms an einem anderen Ort.",
+    "In verschiedenen durchsichtigen Stoffen breitet sich Licht unterschiedlich schnell aus. Das Lot ist die gedachte Senkrechte auf der Grenzfläche.",
+    "Beim schrägen Übergang in ein optisch dichteres Medium wird der Strahl gewöhnlich zum Lot hin gebrochen; beim umgekehrten Übergang läuft der durchgelassene Strahl vom Lot weg.",
+    "Optisch dichter bedeutet größere Brechzahl und nicht unbedingt größere Massendichte. Bei senkrechtem Einfall bleibt die Richtung unverändert.",
+    "Ein Teil des Lichts kann gleichzeitig reflektiert werden. Eine Simulation zeigt die unterschiedlichen Wege, ohne stark gebündelte Lichtquellen zu verwenden.",
+    "Eine Sammellinse ist im einfachen Modell in der Mitte dicker. Parallel zur optischen Achse einfallende Strahlen treffen sich hinter ihr ungefähr im Brennpunkt.",
+    "Der Abstand zwischen Linse und Brennpunkt heißt Brennweite. Eine Zerstreuungslinse lässt parallel einfallende Strahlen dagegen auseinanderlaufen.",
+    "Ihre gedachten Rückverlängerungen treffen sich an einem virtuellen Brennpunkt. Eine Zeichnung kann beide Lichtwege unterscheiden.",
+    "Für eine dünne Sammellinse läuft ein achsenparalleler Strahl durch den Brennpunkt. Ein Strahl durch die Linsenmitte verläuft näherungsweise geradlinig.",
+    "Ihr Treffpunkt bestimmt einen Bildpunkt im Modell. Tatsächlich gehen viele Strahlen von jedem Gegenstandspunkt aus, und das einfache Modell vernachlässigt manche Abbildungsfehler.",
+    "Bündelung kann Licht und Wärme gefährlich konzentrieren. Niemals mit einer Lupe in die Sonne sehen oder Sonnenlicht auf Menschen und brennbare Materialien bündeln.",
+    "Für diesen Pfad genügen virtuelle Linsen und sichere Zeichnungen. Markiere darin Brennpunkt und Brennweite, ohne Licht selbst zu bündeln.",
+    "Liegt ein Gegenstand außerhalb der Brennweite, können die gebrochenen Strahlen hinter der Sammellinse tatsächlich zusammentreffen.",
+    "Ein Schirm an passender Stelle zeigt dann ein reelles Bild, das in der einfachen Abbildung umgekehrt ist. Eine Kamera platziert ihren Sensor in der passenden Bildebene.",
+    "Liegt der Sensor davor oder dahinter, verteilt sich Licht eines Gegenstandspunkts auf eine größere Fläche. Das Bild wirkt unscharf.",
+    "Beim Fokussieren wird die Lage der Linse oder der Bildaufnahme angepasst. Auch der Abstand zum Gegenstand spielt eine Rolle.",
+    "Eine Lupe nahe am Gegenstand kann ein vergrößertes virtuelles Bild erzeugen. Dieses lässt sich nicht einfach auf einem dahinterstehenden Schirm auffangen.",
+    "Vergrößerung und Schärfe sind verschiedene Fragen. Welche Strahlen treffen sich tatsächlich, wenn du Kamera und Lupe vergleichst?",
+    "Weißes Licht kann viele Wellenlängen enthalten. Ein Prisma lenkt unterschiedliche Wellenlängen verschieden stark ab und macht ein Spektrum sichtbar.",
+    "Rotes, grünes und blaues Licht können bei geeigneter additiver Mischung einen weißen Eindruck ergeben. Bildschirme nutzen kleine leuchtende Teilflächen.",
+    "Pigmente absorbieren bestimmte Anteile des einfallenden Lichts und reflektieren andere. Malfarben mischen sich daher nicht wie Lichtfarben.",
+    "Ein rotes Plakat kann unter Beleuchtung ohne geeignete rote Anteile dunkel erscheinen. Farbe hängt auch von Lichtquelle und Beobachtung ab.",
+    "Entwirf eine sichere Kamera-, Ausstellungs- oder Bühnenidee. Begründe eine Entscheidung mit Bildlage oder Brennweite und eine zweite mit Lichtfarbe oder Material."
+  ]
+}

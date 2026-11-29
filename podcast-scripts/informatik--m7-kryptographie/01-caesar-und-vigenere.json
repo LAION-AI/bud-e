@@ -1,0 +1,63 @@
+{
+  "pathFile": "01-caesar-und-vigenere.json",
+  "title": "Von Caesar bis Vigenère",
+  "thinkingAfter": [
+    8,
+    18
+  ],
+  "coverage": {
+    "screens": [
+      "Geheimtinte für Anfänger",
+      "Ein Alphabet, ein Schlüssel",
+      "Das unknackbare Rezept",
+      "Das wichtigste Prinzip"
+    ],
+    "cloze": [
+      "Julius",
+      "Buchstaben",
+      "A",
+      "D",
+      "Spiegel",
+      "Originaltext",
+      "monoalphabetisch",
+      "Häufigkeit",
+      "E",
+      "Vigenère",
+      "Schlüsselwort",
+      "polyalphabetisch",
+      "sicher",
+      "Schlüssel",
+      "Kerckhoffs",
+      "Schlüssel",
+      "sichere",
+      "Algorithmus"
+    ],
+    "compare": "Verschlüssle das Wort ANGRIFF einmal mit Caesar (+3) und einmal mit Vigenère und dem Schlüsselwort GEHEIM. Erkläre, warum beim zweiten Mal derselbe Buchstabe verschieden herauskommt – und was das für die Häufigkeitsanalyse bedeutet.",
+    "reflect": "Erfinde mit einem Freund eine Geheimschrift für Zettel in der Klasse. Was ist euer Schlüssel, was euer Verfahren – und was passiert, wenn ein Zettel gefunden wird?"
+  },
+  "editorialSources": [
+    "https://www.rfc-editor.org/rfc/rfc8446"
+  ],
+  "turns": [
+    "Du möchtest eine Nachricht verschicken, die unterwegs nicht jeder mitlesen kann. Was müsste sich verändern: der Inhalt, der Übertragungsweg oder beides? Eine einfache historische Idee beginnt mit verschobenen Buchstaben.",
+    "Bei der Caesar-Verschlüsselung wird jeder Buchstabe im Alphabet um dieselbe Anzahl weitergeschoben. Mit der Verschiebung drei wird aus A ein D. Nach Z beginnt das Alphabet wieder bei A.",
+    "Der ursprüngliche Text heißt Klartext, die veränderte Fassung Geheimtext. Die Verschiebungszahl ist hier der Schlüssel. Das Verfahren beschreibt dagegen die Regel, wie du mit diesem Schlüssel arbeitest.",
+    "Zum Entschlüsseln verschiebst du in die andere Richtung. Wer Verfahren und Schlüssel kennt, kann den ursprünglichen Text zurückgewinnen. Für echte vertrauliche Nachrichten reicht dieses Verfahren heute nicht.",
+    "Es gibt beim üblichen Alphabet nur wenige verschiedene Verschiebungen. Ein Programm kann sie einfach durchprobieren. Eine lesbare Nachricht macht oft sichtbar, welcher Versuch passt.",
+    "Eine besondere Verschiebung ist dreizehn. Bei sechsundzwanzig Buchstaben führt zweimaliges Anwenden wieder zum Original. Das ist ein anschaulicher Trick, aber keine zusätzliche Sicherheit.",
+    "Wenn jeder Klartextbuchstabe immer demselben Geheimtextbuchstaben entspricht, heißt das monoalphabetisch. Dabei bleiben wiederkehrende Muster erhalten, auch wenn die Zeichen anders aussehen.",
+    "Welchen Hinweis könnte ein sehr häufiges Zeichen geben? Denk an die Verteilung deutscher Buchstaben. Würdest du aus einem einzigen kurzen Wort schon eine sichere Schlussfolgerung ziehen können?",
+    "Bei längeren deutschen Texten ist das E häufig. Eine Häufigkeitsanalyse vergleicht solche Muster. Sie liefert Hinweise, keine Garantie, besonders wenn der Text kurz ist oder ungewöhnliche Wörter verwendet.",
+    "Vigenère verändert die Verschiebung entlang der Nachricht. Dafür wird ein Schlüsselwort wiederholt. Jeder seiner Buchstaben bestimmt die Verschiebung an der jeweiligen Stelle.",
+    "So kann derselbe Klartextbuchstabe an verschiedenen Positionen verschieden verschlüsselt werden. Man spricht von polyalphabetischer Verschlüsselung. Die einfache Häufigkeitsanalyse wird dadurch schwieriger.",
+    "Unknackbar ist das klassische Verfahren trotzdem nicht. Wiederholte Schlüssel erzeugen wiederkehrende Strukturen, die sich ausnutzen lassen. Historisch interessant bedeutet also nicht für heutige Geheimnisse geeignet.",
+    "Im Vergleich verschlüsselst du ANGRIFF einmal mit Caesar und einmal mit dem vorgegebenen Schlüsselwort. Lege Klartext und wiederholtes Schlüsselwort ordentlich untereinander, damit keine Stelle verrutscht.",
+    "Achte besonders auf die beiden gleichen Buchstaben am Wortende. Welche Verschiebung gehört jeweils dazu? Erkläre anschließend, warum eine starre Ersetzung dort anders wirkt als wechselnde Verschiebungen.",
+    "Eine sichere Methode sollte nicht davon abhängen, dass niemand ihre Grundidee kennt. Dieser Gedanke wird mit dem Namen Kerckhoffs verbunden: Geprüfte Verfahren dürfen öffentlich bekannt sein.",
+    "Geheim bleiben muss der passende Schlüssel. Das ermöglicht es vielen Fachleuten, die Methode zu untersuchen. Ein versteckter selbst erfundener Trick bietet nicht automatisch besseren Schutz.",
+    "Bei symmetrischer Verschlüsselung brauchen beide Seiten dasselbe Geheimnis. Daraus entsteht eine wichtige neue Frage: Wie bekommen sie den Schlüssel sicher zueinander, bevor sie vertraulich schreiben können?",
+    "Erfindet für eine harmlose Übungsnachricht eine gemeinsame Geheimschrift. Was ist euer Verfahren und was euer Schlüssel? Was erfährt jemand, der einen Zettel findet, und was bei einem zweiten gefundenen Zettel?",
+    "Verwendet dabei keine echten Passwörter oder persönlichen Geheimnisse. Das Ziel ist, Stärken und Grenzen zu verstehen. Moderne sichere Kommunikation sollte auf bewährter Software beruhen, nicht auf solchen Klassenexperimenten.",
+    "Du kannst nun Schlüssel und Verfahren unterscheiden und erklären, warum Muster verräterisch sind. Die spannende Erkenntnis lautet: Eine unlesbare Oberfläche allein beweist noch lange keine verlässliche Verschlüsselung."
+  ]
+}

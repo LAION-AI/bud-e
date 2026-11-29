@@ -1,0 +1,43 @@
+{
+  "pathFile": "05-doppler-echo-und-ultraschall.json",
+  "title": "Was verrät dir ein vorbeifahrendes Martinshorn?",
+  "thinkingAfter": [7, 16, 25],
+  "coverage": {
+    "screens": ["Quelle und Ohr müssen nicht dasselbe hören", "Die Abstände zwischen den Wellen ändern sich", "Ein Echo liefert Zeit, nicht sofort ein fertiges Bild", "Unsichtbares hören – ohne Zauberei"],
+    "cloze": ["empfangene Frequenz", "Doppler-Effekt", "Frequenz der Quelle", "Laufzeit", "Hin- und Rückweg", "Medium", "Ultraschall", "Signalen"],
+    "compare": "Längere Echolaufzeit und fehlende Doppler-Verschiebung als unterschiedliche Hinweise auf Abstand und Bewegung entlang der Verbindung vergleichen; Grenzen einzelner Merkmale erklären.",
+    "reflect": "Eine Schall nutzende Alltagshilfe mit Nutzen, notwendiger Modellannahme und einer Möglichkeit zum Sichtbarmachen von Fehlinterpretationen entwerfen."
+  },
+  "turns": [
+    "Ein Martinshorn fährt vorbei, und sein Ton scheint sich zu verändern. Woran liegt das, wenn die Sirene selbst gleichmäßig tönt?",
+    "Wir unterscheiden zuerst den Ton der Quelle und das, was am Ohr ankommt. Die Quelle erzeugt Druckänderungen, die sich als Schallwellen ausbreiten.",
+    "Bewegt sich die Quelle dabei, entstehen aufeinanderfolgende Wellenfronten an verschiedenen Orten. Eine Skizze kann zeigen, wo jede Front ausgesandt wurde.",
+    "Die Frequenz beschreibt, wie viele Schwingungen pro Sekunde erzeugt oder empfangen werden. Sie hängt mit der wahrgenommenen Tonhöhe zusammen.",
+    "Lautstärke und Tonhöhe sind nicht dasselbe. Eine Sirene kann leiser werden, ohne tiefer zu klingen; die Frequenz muss sich dabei nicht ändern.",
+    "Für unsere Untersuchung reicht eine Animation oder eine gewöhnlich leise Aufnahme. Du musst keine laute Sirene erzeugen oder nachahmen.",
+    "Stell dir eine gleichmäßig tönende Quelle vor, die auf dich zukommt. Wie verändern sich die Abstände der Wellenfronten vor ihr?",
+    "Jeder neue Schwingungsabschnitt startet von einem etwas näheren Ort. Vor der Quelle liegen die Wellenfronten deshalb enger zusammen.",
+    "An deinem Ohr treffen dann mehr Schwingungen pro Zeit ein: Die empfangene Frequenz ist höher. Entfernt sich die Quelle, klingt der empfangene Ton tiefer.",
+    "Diese Veränderung heißt Doppler-Effekt. Dafür muss die Quelle ihre eigene Schwingungsfrequenz nicht verändern; erzeugte und empfangene Frequenz können verschieden sein.",
+    "Eine Person, die mit der Quelle mitfährt, kann deshalb etwas anderes hören als eine ruhende Person. Beide beschreiben dieselbe bewegte Situation aus verschiedenen Positionen.",
+    "Auch ein bewegtes Ohr kann Wellenfronten entgegenkommen oder mit ihnen mitlaufen. Bei Schall ist die Bewegung gegenüber dem Medium wichtig.",
+    "Bewegte Quelle und bewegter Empfänger sind daher nicht in jeder Hinsicht derselbe Fall. Die Lautstärkeänderung durch den Abstand verursacht den Doppler-Effekt nicht.",
+    "Im gleichen ruhenden Medium wird Schall auch nicht schneller, nur weil die Quelle fährt. Wie könnten Wellenfronten vor und hinter ihr aussehen?",
+    "Jetzt zu einem anderen Hinweis: Ein Parksensor sendet einen kurzen Schallimpuls und empfängt einen Teil, der vom Hindernis zurückgeworfen wird.",
+    "Die Zeit zwischen Aussenden und Empfang heißt Laufzeit. Wie kommst du daraus auf einen Abstand, wenn du die Schallgeschwindigkeit im Medium annimmst?",
+    "Der Impuls legt einen Hinweg und einen Rückweg zurück. Für den einfachen Abstand ist deshalb nicht die gesamte zurückgelegte Strecke einzusetzen.",
+    "Bei bekanntem, gleich langem Hin- und Rückweg berechnest du die Gesamtstrecke aus Geschwindigkeit mal Laufzeit und teilst sie für den Abstand durch zwei.",
+    "Die Geschwindigkeit hängt vom Medium und seinen Bedingungen ab. Eine schräge Fläche kann den Schall am Empfänger vorbeilenken; mehrere Flächen können mehrere Echos erzeugen.",
+    "Ein schwaches oder fehlendes Echo beweist daher nicht, dass dort nichts ist. Auch Sonar und die Echoortung von Tieren nutzen zurückkehrenden Schall.",
+    "Die Laufzeit kann Hinweise auf Entfernung geben. Eine Doppler-Verschiebung liefert dagegen Hinweise auf Bewegung entlang der Verbindung zwischen Quelle und Empfänger.",
+    "Wenn sich etwas seitlich bewegt, kann seine Entfernung in einem Moment gleich bleiben. Eine unveränderte Doppler-Verschiebung beweist dann nicht vollständigen Stillstand.",
+    "Vergleiche längere Echolaufzeit mit fehlender Doppler-Verschiebung. Welche verschiedenen Hinweise liefern beide, und warum ergibt ein einzelnes Merkmal keine vollständige Bewegungsgeschichte?",
+    "Ultraschall ist Schall oberhalb des üblichen menschlichen Hörbereichs, ungefähr oberhalb von zwanzig Kilohertz. Die persönliche Hörgrenze kann unterschiedlich sein.",
+    "Ultraschall bleibt eine mechanische Welle und braucht ein Medium. Er ist keine Röntgenstrahlung, und unhörbar bedeutet nicht automatisch ungefährlich.",
+    "Bei der Ultraschallbildgebung sendet ein Gerät kurze Impulse. An Grenzen zwischen unterschiedlichen Materialien wird jeweils ein Teil des Schalls zurückgeworfen.",
+    "Aus vielen gemessenen Signalen rekonstruiert das Gerät ein Bild; es fotografiert nicht einfach durch den Körper. Laufzeiten, Richtung und Materialannahmen beeinflussen die Zuordnung.",
+    "Doppler-Verfahren können zusätzlich Hinweise auf Bewegung geben, etwa bei strömenden Flüssigkeiten. Ein Modell hilft beim Deuten, ersetzt aber nicht alle weiteren Informationen.",
+    "Schreibe eine kurze Museumserklärung für ein Gerät, das Echos auswertet. Nenne eine gemessene Information und eine Annahme, die für ihre Deutung nötig ist.",
+    "Erfinde schließlich eine Alltagshilfe mit Schall. Beschreibe ihren Nutzen, eine notwendige Modellannahme und wie du mögliche Fehlinterpretationen sichtbar machen würdest."
+  ]
+}

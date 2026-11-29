@@ -1,0 +1,52 @@
+{
+  "pathFile": "04-b1-p-04.json",
+  "title": "Warum geht ein Hefeteig auf?",
+  "thinkingAfter": [
+    6,
+    13,
+    19
+  ],
+  "coverage": {
+    "screens": [
+      "Sind die Blasen ein Zeichen von Leben?",
+      "Was bedeutet Gärung?",
+      "Warum hängt die Wirkung von Bedingungen ab?",
+      "Warum sind Mikroorganismen nicht nur Krankheitserreger?",
+      "Was kannst du jetzt erklären?"
+    ],
+    "cloze": [
+      "Hefe",
+      "Pilz",
+      "Zellen",
+      "Gärung",
+      "Ethanol",
+      "Temperatur",
+      "Lebensmittelherstellung",
+      "Mikroorganismen"
+    ],
+    "compare": "Hefe und Backpulver als unterschiedliche mögliche Ursachen eines gelockerten Teigs vergleichen.",
+    "reflect": "Ein sachliches Etikett für ein fiktives Backprojekt ohne Anleitung zur Getränkeherstellung verfassen."
+  },
+  "turns": [
+    "Im Hefeteig entstehen Gasblasen und der Teig wird locker. Was könnte eine winzige Zelle damit zu tun haben?",
+    "Hefe ist ein einzelliger Pilz. Ihre Zellen können Zucker umsetzen und dabei Kohlenstoffdioxid bilden.",
+    "Dieses Gas lockert den Teig. Doch allein die sichtbaren Blasen beweisen noch keine lebende Hefe.",
+    "Auch Backpulver kann Gas freisetzen. Ein ähnlicher sichtbarer Effekt belegt also nicht automatisch denselben Vorgang.",
+    "Welche zweite Erklärung würdest du nennen, wenn jemand behauptet, alle Blasen müssten von lebender Hefe stammen?",
+    "Bei der alkoholischen Gärung entstehen aus Zucker unter anderem Ethanol und Kohlenstoffdioxid.",
+    "Dabei gewinnen Hefezellen eine begrenzte Menge nutzbarer Energie. Diese Stoffumwandlung kann ohne Sauerstoff weiterlaufen.",
+    "Gärung ist nicht dasselbe wie vollständige Zellatmung. Unter vergleichbaren Bedingungen liefert sie weniger Energie pro umgesetztem Zucker.",
+    "Welches Produkt erklärt die Gasblasen im Teig, und aus welchem Ausgangsstoff kann es beim Hefevorgang entstehen?",
+    "Temperatur und Stoffangebot beeinflussen lebende Zellen. Sehr ungünstige Bedingungen können ihre Arbeit vermindern oder sie schädigen.",
+    "Schnellere Gasbildung allein beweist nicht immer gesünderes Wachstum. Ein Messsignal und seine Erklärung sind unterschiedliche Dinge.",
+    "Wer Bedingungen vergleichen möchte, sollte sie systematisch betrachten. Für reale Untersuchungen gelten schulische Hygiene- und Sicherheitsregeln.",
+    "Hier betrachten wir das Prinzip anhand eines Modells oder bereitgestellter Beobachtungen. Eine Anleitung zur Herstellung alkoholischer Getränke ist nicht Teil der Aufgabe.",
+    "Mikroorganismen sind nicht nur Krankheitserreger. Manche werden bei der Herstellung von Brot oder anderen fermentierten Lebensmitteln genutzt.",
+    "Andere Mikroorganismen können Lebensmittel verderben. Ob ein Zusammenhang nützlich oder problematisch ist, hängt von Art und Situation ab.",
+    "Nenne einen nützlichen und einen problematischen Zusammenhang mit Mikroorganismen in Lebensmitteln. Was müsste man jeweils genauer wissen?",
+    "Für den Lückentext helfen Hefe, Pilz, Zellen, Gärung, Ethanol, Temperatur, Lebensmittelherstellung und Mikroorganismen.",
+    "Vergleiche Hefe und Backpulver: Beide können einen Teig lockern. Warum reicht diese Ähnlichkeit nicht als Beweis für denselben Prozess?",
+    "Schreibe ein sachliches Etikett für ein fiktives Backprojekt. Welche beobachtbare Wirkung und welcher Vorgang ließen sich verständlich unterscheiden?",
+    "Beantworte die Einstiegsfrage mit zwei Fachbegriffen. Welche offene Frage zur Wirkung von Bedingungen auf Hefezellen bleibt noch?"
+  ]
+}

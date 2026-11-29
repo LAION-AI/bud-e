@@ -1,0 +1,58 @@
+{
+  "pathFile": "04-der-mann-in-der-mitte.json",
+  "title": "Der Mann in der Mitte",
+  "thinkingAfter": [
+    8,
+    18
+  ],
+  "coverage": {
+    "screens": [
+      "Der Postbote liest mit",
+      "Wie man ihn entlarvt",
+      "Der Kreis schließt sich",
+      "Angriff zum Nachspielen"
+    ],
+    "cloze": [
+      "hört",
+      "nichts",
+      "Vermittler",
+      "Bob",
+      "Alice",
+      "Man-in-the-Middle",
+      "Echtheitsnachweis",
+      "Bob",
+      "Signatur",
+      "Zertifikat",
+      "bestätigt",
+      "Domain",
+      "Täuschung"
+    ],
+    "compare": "Du bestellst Sneaker für 120 Euro – einmal per Nachricht ohne Unterschrift, einmal digital unterschrieben. Der Shop behauptet später, du hättest 12 Paar bestellt. Vergleiche beide Fälle: Was kannst du jeweils beweisen – und wem?",
+    "reflect": "Wem vertraust du online blind – Shop, Bank, Messenger? Und was müsste passieren, damit du misstrauisch würdest?"
+  },
+  "editorialSources": [
+    "https://www.rfc-editor.org/rfc/rfc8446"
+  ],
+  "turns": [
+    "Du schickst einer Person eine Nachricht und glaubst, direkt mit ihr zu sprechen. Tatsächlich leitet jemand dazwischen alles weiter und verändert es vielleicht sogar. Wie könnte dir das auffallen?",
+    "Ein Angreifer in der Mitte wird häufig Man-in-the-Middle genannt. Er täuscht beiden Seiten vor, das erwartete Gegenüber zu sein. Verschlüsselung allein verhindert das nicht in jedem Protokoll.",
+    "Beim ungeschützten Austausch von Schlüsselinformationen kann er sich mit jeder Seite auf ein anderes Geheimnis einigen. Jede Seite hat dann eine verschlüsselte Verbindung, aber jeweils zum Angreifer.",
+    "Dieser kann Nachrichten entschlüsseln, verändern und erneut verschlüsseln. Das Problem ist also nicht zwingend eine gebrochene Rechenregel. Es fehlt die zuverlässige Zuordnung zum echten Gegenüber.",
+    "Authentisierung bedeutet, die behauptete Identität oder Zugehörigkeit zu prüfen. Du willst nicht nur einen beliebigen funktionierenden Schlüssel, sondern den Schlüssel des richtigen Dienstes oder Menschen.",
+    "Eine digitale Signatur kann dabei helfen. Die Prüfung mit dem passenden öffentlichen Schlüssel zeigt, ob die signierten Daten seitdem verändert wurden und zum zugehörigen privaten Signaturschlüssel passen.",
+    "Die Signatur allein sagt noch nicht, wie der öffentliche Schlüssel ursprünglich geprüft wurde. Wenn du auch diesen vom Angreifer bekommst, beginnt das Identitätsproblem wieder von vorne.",
+    "Wie kannst du die Identität über einen anderen Weg prüfen? Denk an eine bekannte Telefonnummer oder einen persönlich verglichenen Sicherheitscode. Warum ist ein zweiter unabhängiger Weg hilfreicher als dieselbe ungeprüfte Nachricht?",
+    "Bei Webdiensten können Zertifikate die Zuordnung von Domain und öffentlichem Schlüssel bestätigen. Dein Browser prüft dafür mehrere Bedingungen. Eine Warnung ist kein lästiges Dekor, das du blind wegklicken solltest.",
+    "Achte auch auf den genauen Domainnamen. Eine verschlüsselte Verbindung zu einer täuschend ähnlichen Adresse ist immer noch eine Verbindung zur falschen Adresse. Verschlüsselt bedeutet nicht automatisch ehrlicher Shop.",
+    "Eine gültige Webverbindung kombiniert verschiedene Aufgaben: den Gegenüber prüfen, Schlüsselmaterial vereinbaren und die eigentlichen Daten geschützt übertragen. Jede dieser Aufgaben braucht passende Regeln.",
+    "Für das Nachspielen reichen drei Personen und erfundene Nachrichten auf Papier. Zwei wollen miteinander sprechen, eine leitet die Zettel weiter. Vereinbart vorher klar, dass es nur ein offenes Modellspiel ist.",
+    "Spielt zunächst ohne Echtheitsprüfung. Darf die mittlere Person einen Inhalt ändern, ohne dass es bemerkt wird? Danach ergänzt ihr einen vorher gemeinsam vereinbarten und überprüften Bestätigungsweg.",
+    "Nutzt dabei keine echten Konten, Passwörter oder fremden Netzwerke. Der Versuch erklärt eine Schutzidee und ist keine Aufforderung, tatsächliche Verbindungen anderer Menschen abzufangen.",
+    "Im Sneakervergleich geht es um eine Bestellung und ihre spätere Beweisbarkeit. Eine richtig geprüfte Signatur kann zeigen, welcher genaue Inhalt signiert wurde. Dafür müssen Daten und Prüfmaterial erhalten bleiben.",
+    "Wenn zwölf Paar behauptet werden, du aber ein Paar signiert hast, ist der Unterschied nachvollziehbar. Ohne verlässlichen Originalbeleg kann die spätere Klärung schwieriger sein.",
+    "Daraus folgt trotzdem keine pauschale Rechtsgarantie. Die rechtliche Bewertung hängt von weiteren Umständen ab. Hier untersucht ihr zunächst den technischen Nachweis von Inhalt und Schlüsselzuordnung.",
+    "Wem vertraust du online besonders schnell? Welches unerwartete Ereignis würde dich zum Nachprüfen bringen? Formuliere eine konkrete Unterbrechungsregel, etwa bei einer neuen Zahlungsadresse oder einer Zertifikatswarnung.",
+    "Ein guter Sicherheitsweg muss benutzbar sein. Verständliche Hinweise helfen mehr als ständig gleiche Warnfenster. Frage deshalb auch, wie Menschen die richtige Prüfung praktisch erkennen und durchführen können.",
+    "Die wichtigste neue Frage lautet nicht nur: Kann jemand mitlesen? Sondern auch: Spreche ich wirklich mit dem erwarteten Gegenüber? Erst zusammen ergeben Vertraulichkeit und überprüfte Echtheit einen brauchbaren Schutz."
+  ]
+}

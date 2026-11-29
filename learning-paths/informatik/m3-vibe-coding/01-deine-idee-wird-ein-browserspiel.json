@@ -1,0 +1,448 @@
+{
+  "key": "deine-idee-wird-ein-python-browserspiel",
+  "title": {
+    "de": "Deine Idee wird ein Python-Browserspiel",
+    "en": "Turn your idea into a Python browser game"
+  },
+  "summary": {
+    "de": "Entwirf ein kleines Spiel, hole dir Hilfe von SchoolBuddy und öffne deine eigene HTML-Datei. Du musst dafür noch kein Python können.",
+    "en": "Design a small game, get help from SchoolBuddy and open your own HTML file. No Python knowledge is required yet."
+  },
+  "icon": "🎮",
+  "accent": "violet",
+  "minutes": 25,
+  "podcast": {
+    "src": "/learning-audio/vibe-coding-deine-idee-wird-ein-python-browserspiel-de.mp3",
+    "language": "de",
+    "filename": "deine-idee-wird-ein-python-browserspiel.mp3",
+    "transcript": "/learning-audio/vibe-coding-deine-idee-wird-ein-python-browserspiel-de.txt",
+    "durationSeconds": 269.904
+  },
+  "screens": [
+    {
+      "key": "deine-idee",
+      "title": {
+        "de": "1. Was würdest du gern spielen?",
+        "en": "1. What would you like to play?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Welches kleine Spiel würdest du selbst gern ausprobieren – und was müsste daran Spaß machen? Du kannst mit SchoolBuddy aus einer Idee ein Programm machen. Dabei beschreibst du dein Ziel in Alltagssprache, statt jede Codezeile selbst zu tippen.",
+            "en": "What small game would you enjoy trying, and what would make it fun? SchoolBuddy can help turn your idea into a program. You describe your goal in everyday language instead of typing every line yourself."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Das wird oft Vibe Coding genannt. Die KI schlägt Code vor; du gibst die Richtung an, probierst aus und verbesserst. Code ist der Text mit den Anweisungen für ein Programm. Hilfe zu benutzen ist völlig okay. Wichtig ist, nach und nach zu verstehen, was dein Programm tut.",
+            "en": "This is often called vibe coding. AI proposes code; you set the direction, try it and improve it. Code is the text containing a program's instructions. Getting help is fine. What matters is gradually understanding what your program does."
+          }
+        },
+        {
+          "kind": "table",
+          "head": [
+            {
+              "de": "Zu groß für den Anfang",
+              "en": "Too large to start"
+            },
+            {
+              "de": "Ein guter erster Schritt",
+              "en": "A good first step"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "de": "Ein ganzes Weltraum-Abenteuer mit 50 Leveln",
+                "en": "A whole space adventure with 50 levels"
+              },
+              {
+                "de": "Einen Stern anklicken und Punkte sammeln",
+                "en": "Click a star and collect points"
+              }
+            ],
+            [
+              {
+                "de": "Eine riesige Lern-App für alle Fächer",
+                "en": "A huge learning app for every subject"
+              },
+              {
+                "de": "Drei Quizfragen zu deinem Lieblingsthema",
+                "en": "Three quiz questions on your favourite topic"
+              }
+            ]
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "title": {
+            "de": "Dein nächster Schritt",
+            "en": "Your next step"
+          },
+          "text": {
+            "de": "Entscheide dich für ein Spiel oder eine kleine App. Schreibe zwei Sätze: Was macht die Person vor dem Bildschirm? Woran merkt sie, dass etwas geklappt hat? Noch brauchst du keinen Code.",
+            "en": "Choose a game or small app. Write two sentences: what does the person at the screen do, and how do they know something worked? No code is needed yet."
+          }
+        }
+      ]
+    },
+    {
+      "key": "html-datei",
+      "title": {
+        "de": "2. Eine Webseite in einer Datei",
+        "en": "2. A web page in one file"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Warum öffnet sich eine Webseite im Browser, ein Brief aber in einem Schreibprogramm? Unter anderem hilft die Dateiendung: der kleine Zusatz hinter dem Punkt, zum Beispiel `.html` oder `.docx`.",
+            "en": "Why does a web page open in a browser while a letter opens in a writing app? One clue is the filename extension: the small ending after the dot, such as `.html` or `.docx`."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Eine HTML-Datei ist eine Textdatei mit Markierungen für eine Webseite. HTML legt zum Beispiel fest: Hier steht eine Überschrift, dort ein Knopf. Der Browser – etwa Firefox, Chrome oder Edge – liest diese Markierungen und baut die sichtbare Seite daraus. In einem Texteditor siehst du dagegen den geschriebenen Inhalt. Ein Editor ist ein Programm zum Bearbeiten von Text, nicht zum Ausführen des Spiels.",
+            "en": "An HTML file is a text file with markers for a web page. HTML defines things such as a heading here and a button there. A browser, such as Firefox, Chrome or Edge, reads the markers and builds the visible page. A text editor shows the written contents instead. An editor edits text; it does not run the game."
+          }
+        },
+        {
+          "kind": "code",
+          "caption": {
+            "de": "Ein sehr kleiner HTML-Ausschnitt – noch kein Spiel",
+            "en": "A tiny HTML fragment – not a game yet"
+          },
+          "text": {
+            "de": "<!DOCTYPE html>\n<html lang=\"de\">\n  <body>\n    <h1>Mein Spiel</h1>\n    <button>Start</button>\n  </body>\n</html>",
+            "en": "<!DOCTYPE html>\n<html lang=\"en\">\n  <body>\n    <h1>My game</h1>\n    <button>Start</button>\n  </body>\n</html>"
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "note",
+          "title": {
+            "de": "Gleiche Datei, zwei Ansichten",
+            "en": "Same file, two views"
+          },
+          "text": {
+            "de": "Doppelklick beziehungsweise „Öffnen mit → Browser“ zeigt die Seite. „Öffnen mit → Editor“ zeigt ihren Text. Das ist kein Widerspruch: Du schaust dieselbe Datei auf zwei Arten an.",
+            "en": "Double-clicking, or Open with → browser, shows the page. Open with → text editor shows its text. These are two views of the same file."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "title": {
+            "de": "Dein nächster Schritt",
+            "en": "Your next step"
+          },
+          "text": {
+            "de": "Erkläre einer anderen Person: Warum wollen wir später eine Datei namens `mein-spiel.html` und nicht nur einen Screenshot des Spiels?",
+            "en": "Explain to someone else why we want a file called `my-game.html`, not just a screenshot of the game."
+          }
+        }
+      ]
+    },
+    {
+      "key": "python-im-browser",
+      "title": {
+        "de": "3. Wie kommt Python in die Webseite?",
+        "en": "3. How does Python get into the page?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Kann der Browser dein Python-Spiel einfach so verstehen? Nein. Er braucht dafür zusätzliche Software. Das ist ähnlich wie bei einer Konsole: Das Spiel braucht die passende Umgebung, damit es laufen kann.",
+            "en": "Can a browser understand your Python game by itself? No. It needs extra software. Like a console game, it needs the right environment in order to run."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Python ist eine Programmiersprache: Mit ihren Anweisungen beschreibst du, was ein Programm tun soll. In dieser Reihe verwenden wir dafür PyScript. Diese Zusatzsoftware lädt eine Python-Laufzeit für den Browser. Die Laufzeit führt die Python-Anweisungen aus. PyScript kann dafür Pyodide verwenden – Python, das für den Browser vorbereitet wurde. Du brauchst dabei keine eigene Python-Installation auf dem Schulcomputer. Allerdings muss die Laufzeit aus dem Internet geladen werden dürfen.",
+            "en": "Python is a programming language: its instructions describe what a program should do. In this series we use PyScript to run it. This extra software loads a Python runtime for the browser. The runtime carries out the Python instructions. PyScript can use Pyodide, Python prepared for the browser. You do not need your own Python installation on the school computer, but downloading the runtime from the internet must be allowed."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "fact",
+          "title": {
+            "de": "Ein Erkennungszeichen für später",
+            "en": "A marker for later"
+          },
+          "text": {
+            "de": "Bei unserem PyScript-Weg steht Python innerhalb von `<script type=\"py\">` und `</script>`. Diese Markierungen allein reichen nicht: Die HTML-Datei muss auch PyScript laden. Andere Lösungen können anders aussehen. HTML und Python sind nicht dieselbe Sprache.",
+            "en": "In our PyScript approach, Python sits between `<script type=\"py\">` and `</script>`. Those markers alone are not enough: the HTML file must load PyScript too. Other approaches can look different. HTML and Python are not the same language."
+          }
+        },
+        {
+          "kind": "code",
+          "caption": {
+            "de": "Dein erster kopierbarer Auftrag an SchoolBuddy",
+            "en": "Your first copyable request to SchoolBuddy"
+          },
+          "text": {
+            "de": "Erstelle ein kleines Sterne-Fangspiel in Python als eine vollständige HTML-Datei. Bette den Python-Code direkt in <script type=\"py\"> ein und lade PyScript 2026.1.1 von der offiziellen Quelle. Keine zusätzliche .py-Datei, kein pygame, kein Server. Nach dem Herunterladen soll ich die HTML-Datei per Doppelklick im Browser öffnen können; Internet zum Laden der Laufzeit ist erlaubt. Zeige eine Ladeanzeige, Punkte, einen Stern zum Anklicken und einen Neustartknopf. Erkläre die wichtigen Codezeilen mit anfängergerechten Kommentaren. Gib den vollständigen Code in genau einem Codeblock mit der Sprachangabe html aus, ohne Auslassungen.",
+            "en": "Create a small star-catching game in Python as one complete HTML file. Put the Python code directly inside <script type=\"py\"> and load PyScript 2026.1.1 from its official source. No extra .py file, pygame or server. I want to download the HTML file and open it by double-clicking in my browser; internet to load the runtime is allowed. Show loading feedback, points, a clickable star and a restart button. Explain important lines with beginner-friendly comments. Return the complete code in exactly one fenced code block labelled html, without omissions."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "title": {
+            "de": "Dein nächster Schritt",
+            "en": "Your next step"
+          },
+          "text": {
+            "de": "Kopiere den Auftrag in SchoolBuddy oder eine andere erlaubte KI. Fordere wirklich eine vollständige HTML-Datei an – nicht nur Python-Code. Falls kein KI-Zugang freigegeben ist, verwende gleich die Beispieldatei auf der nächsten Seite.",
+            "en": "Copy the request into SchoolBuddy or another permitted AI. Ask for a complete HTML file, not just Python code. If no AI access is enabled, use the example file on the next page."
+          }
+        }
+      ]
+    },
+    {
+      "key": "speichern-starten",
+      "title": {
+        "de": "4. Speichern, öffnen, ausprobieren",
+        "en": "4. Save, open and try it"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Wie kommt das Spiel aus dem Chat auf deinen Computer? Du brauchst den vollständigen Code als Datei. Ein abgeschnittener Ausschnitt ist wie ein Kartenspiel ohne die Hälfte der Karten: Damit kannst du nicht zuverlässig spielen.",
+            "en": "How does the game move from the chat onto your computer? You need the complete code as a file. A cut-off fragment is like a card game missing half its cards: it will not work reliably."
+          }
+        },
+        {
+          "kind": "steps",
+          "items": [
+            {
+              "title": {
+                "de": "Am einfachsten: herunterladen",
+                "en": "Easiest: download"
+              },
+              "text": {
+                "de": "Klicke im HTML-Codefenster der KI auf das Download-Symbol, falls es angeboten wird. Speichere die Datei als `mein-spiel.html` in einem eigenen Ordner. Sie darf nicht `mein-spiel.html.txt` heißen.",
+                "en": "Use the download icon in the AI's HTML code window if available. Save the file as `my-game.html` in your own folder. It must not be called `my-game.html.txt`."
+              }
+            },
+            {
+              "title": {
+                "de": "Oder: Code kopieren und als HTML speichern",
+                "en": "Or: copy the code and save it as HTML"
+              },
+              "text": {
+                "de": "Kopiere nur den gesamten Code, ohne die drei Backticks drumherum. Unter Windows: Windows-Taste → „Editor“ suchen und öffnen → Strg+V → Datei → Speichern unter. Dateityp „Alle Dateien“, Name `mein-spiel.html`, wenn angeboten Codierung UTF-8. Menüs unterscheiden sich: Frage SchoolBuddy mit dem genauen Namen deines Editors, falls du die Option nicht findest.",
+                "en": "Copy the complete code without the surrounding triple backticks. On Windows: Windows key → search for Notepad and open it → Ctrl+V → File → Save as. Choose All files, name it `my-game.html` and use UTF-8 if offered. Menus differ: ask SchoolBuddy using your editor's exact name if you cannot find the option."
+              }
+            },
+            {
+              "title": {
+                "de": "Eine geprüfte Alternative",
+                "en": "A tested alternative"
+              },
+              "text": {
+                "de": "Hier kannst du ein vollständig kommentiertes Python-Spiel herunterladen. Es ist eine Starthilfe, kein Beweis, dass jede KI-Ausgabe funktioniert.",
+                "en": "Download a fully commented Python game here. It is a starting aid, not proof that every AI-generated program works."
+              },
+              "download": {
+                "label": {
+                  "de": "Kommentiertes Python-Spiel herunterladen",
+                  "en": "Download the commented Python game"
+                },
+                "url": "/api/download-vibe",
+                "filename": "sternenfaenger.html"
+              }
+            },
+            {
+              "title": {
+                "de": "Im Browser starten",
+                "en": "Start in the browser"
+              },
+              "text": {
+                "de": "Öffne die gespeicherte HTML-Datei per Doppelklick. Falls sie im Editor landet: Rechtsklick → Öffnen mit → Browser auswählen. Warte beim ersten Start auf die Python-Laufzeit. Öffne keine unbekannten Dateien und erlaube keine merkwürdigen Zusatzinstallationen.",
+                "en": "Double-click the saved HTML file. If it opens in an editor, right-click → Open with → choose a browser. Allow time for Python to load on the first start. Do not open unknown files or approve unexpected additional installations."
+              }
+            }
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "title": {
+            "de": "Dein nächster Schritt",
+            "en": "Your next step"
+          },
+          "text": {
+            "de": "Teste einen Klick oder eine Eingabe. Beschreibe einem Partner, was wirklich passiert – nicht nur, was die KI versprochen hat.",
+            "en": "Try one click or input. Tell a partner what really happens, not just what the AI promised."
+          }
+        }
+      ]
+    },
+    {
+      "key": "testen-hilfe",
+      "title": {
+        "de": "5. Dein erster Spieltest zählt",
+        "en": "5. Your first playtest matters"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Würdest du ein Spiel Freunden geben, ohne einmal selbst zu spielen? Du bist jetzt die erste Testperson. Testen heißt: eine Handlung ausführen und nachsehen, ob das beobachtete Ergebnis zur Regel passt.",
+            "en": "Would you give friends a game you had never tried? You are its first tester. Testing means performing an action and checking whether the observed result matches the rule."
+          }
+        },
+        {
+          "kind": "table",
+          "head": [
+            {
+              "de": "Was du prüfst",
+              "en": "What to check"
+            },
+            {
+              "de": "Worauf du achtest",
+              "en": "What to look for"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "de": "Start",
+                "en": "Starting"
+              },
+              {
+                "de": "Kommt nach dem Laden eine verständliche Spielansicht?",
+                "en": "Does a clear game view appear after loading?"
+              }
+            ],
+            [
+              {
+                "de": "Regel",
+                "en": "Rule"
+              },
+              {
+                "de": "Bringt ein Treffer die angekündigten Punkte?",
+                "en": "Does a hit award the promised points?"
+              }
+            ],
+            [
+              {
+                "de": "Ende und Neustart",
+                "en": "Ending and restart"
+              },
+              {
+                "de": "Wird der Sieg angezeigt und beginnt die neue Runde wirklich bei null?",
+                "en": "Is winning shown, and does restarting really reset the round?"
+              }
+            ]
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "title": {
+            "de": "Wenn etwas nicht klappt",
+            "en": "If something fails"
+          },
+          "text": {
+            "de": "Eine Ladeanzeige kann an einer gesperrten Internetquelle liegen, nicht an deiner Spielidee. Frage die Lehrkraft, statt Sicherheitssperren zu umgehen. Bei einer Fehlermeldung kopierst du ihren Wortlaut zusammen mit deinem Ziel zu SchoolBuddy: „Ich wollte …; ich habe … gemacht; stattdessen passiert …“. Sage auch, dass du eine HTML-Datei per Doppelklick öffnest.",
+            "en": "A loading message may mean an internet source is blocked, not that your idea is wrong. Ask your teacher rather than bypassing safeguards. Copy an error message exactly into SchoolBuddy together with your goal: 'I wanted …; I did …; instead … happened.' Mention that you open an HTML file by double-clicking."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Eine HTML-Datei ist nicht automatisch ungefährlich. Programmcode kann Dinge tun, die du nicht erwartet hast. Verwende bekannte Beispiele, keine echten Namen oder Passwörter und keine Spielversion, die plötzlich einen API-Key verlangt. Ein API-Key ist ein geheimer Zugangsschlüssel zu einem Dienst; er gehört nicht in dein Spiel. Im nächsten Pfad lernst du, deinen Auftrag genauer zu machen.",
+            "en": "An HTML file is not automatically harmless. Code may do things you did not expect. Use known examples, no real names or passwords, and no game version that unexpectedly requests an API key. An API key is a secret access key to a service; it does not belong in your game. The next path helps you improve your request."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "title": {
+            "de": "Dein nächster Schritt",
+            "en": "Your next step"
+          },
+          "text": {
+            "de": "Notiere einen bestandenen Test und eine Verbesserungsidee. Dein Mindestziel ist eine laufende kleine Version – nicht sofort das perfekte Lieblingsspiel.",
+            "en": "Record one passed test and one improvement idea. Your minimum goal is a small working version, not your perfect dream game at once."
+          }
+        },
+        {
+          "kind": "sources",
+          "items": [
+            {
+              "label": {
+                "de": "MDN: Dateien und Dateiendungen",
+                "en": "MDN: files and filename extensions"
+              },
+              "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Getting_started/Environment_setup/Dealing_with_files"
+            },
+            {
+              "label": {
+                "de": "PyScript: Python in einer Webseite",
+                "en": "PyScript: Python in a web page"
+              },
+              "url": "https://docs.pyscript.net/2026.1.1/"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "kind": "cloze",
+      "title": {
+        "de": "1. Die wichtigsten Ideen",
+        "en": "1. The key ideas"
+      },
+      "intro": {
+        "de": "Setze passende Fachwörter aus dem Lernpfad ein. Du darfst nachlesen.",
+        "en": "Fill in suitable terms from this path. You may look back."
+      },
+      "text": {
+        "de": "Beim Vibe Coding beschreibe ich der KI meine ___. Die geschriebenen Programmanweisungen heißen ___. Eine Webseite kann in einer Datei mit der Endung ___ stehen. Ihre sichtbare Ansicht zeigt der ___. Den geschriebenen Inhalt bearbeite ich im ___. Python braucht im Browser eine zusätzliche ___. Unser Beispiel nutzt dafür ___. Ob das Spiel seine Regeln einhält, prüfe ich mit einem ___.",
+        "en": "In vibe coding I describe my ___ to AI. Written program instructions are called ___. A web page can be stored in a file ending in ___. Its visual version is shown by the ___. I edit the written contents in an ___. Python needs an additional ___ in the browser. Our example uses ___. I check whether the game follows its rules with a ___."
+      }
+    },
+    {
+      "kind": "compare",
+      "title": {
+        "de": "2. Gleiche Datei – andere Ansicht",
+        "en": "2. Same file, different view"
+      },
+      "intro": {
+        "de": "Erkläre in drei bis vier Sätzen.",
+        "en": "Explain in three or four sentences."
+      },
+      "text": {
+        "de": "Eine Person öffnet `mein-spiel.html` im Browser, die andere im Editor. Was sehen beide? Warum ist nur Python-Code ohne Laufzeit noch kein startbares HTML-Spiel? Nutze die Beispiele im Pfad.",
+        "en": "One person opens `my-game.html` in a browser, another in a text editor. What does each see? Why is Python code without a runtime not yet a runnable HTML game? Use examples from the path."
+      }
+    },
+    {
+      "kind": "reflect",
+      "title": {
+        "de": "3. Deine erste eigene Version",
+        "en": "3. Your first version"
+      },
+      "intro": {
+        "de": "Baue etwas Kleines und halte deine Entscheidung fest.",
+        "en": "Build something small and record your decision."
+      },
+      "text": {
+        "de": "Lass dir ein Mini-Spiel oder eine Mini-App zu einer eigenen Idee erstellen; alternativ ändere den Titel des Beispiels mit KI-Hilfe. Speichere eine lauffähige HTML-Version. Beschreibe in drei bis vier Sätzen, für wen sie gedacht ist, was daran Spaß machen soll und wie du eine Regel getestet hast. Bei technischen Sperren entwirfst du stattdessen Auftrag und Testplan.",
+        "en": "Ask AI to create a mini-game or app based on your idea, or use AI to change the example's title. Save a working HTML version. In three or four sentences describe its audience, intended enjoyment and how you tested a rule. If technical restrictions prevent execution, design the request and test plan instead."
+      }
+    }
+  ]
+}

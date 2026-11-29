@@ -1,0 +1,37 @@
+{
+  "pathFile": "07-strom-und-spannung-messen.json",
+  "title": "Wo gehört das Messgerät hin?",
+  "thinkingAfter": [8, 18],
+  "coverage": {
+    "screens": ["Messfrage, Einheit und Freigabe", "Amperemeter in Reihe und kleiner Innenwiderstand", "Voltmeter parallel und großer Innenwiderstand", "Protokoll, Messauflösung und sichere Reihenfolge"],
+    "cloze": ["Ampere", "Volt", "Amperemeter", "Reihe", "Voltmeter", "parallel", "Kurzschluss", "Freigabe"],
+    "compare": "Anschluss und Innenwiderstand begründen; Vertauschen ist gefährlich",
+    "reflect": "Warnkarte mit zwei begründeten Prüfungen"
+  },
+  "turns": [
+    "Eine Lampe leuchtet schwächer als erwartet. Du möchtest wissen, warum. Aber bevor du ein Messgerät anschließt: Welche Frage möchtest du überhaupt beantworten?",
+    "Willst du die Stromstärke durch die Lampe wissen? Oder die Spannung zwischen ihren beiden Anschlüssen? Die Wörter durch und zwischen helfen dir bei dieser Entscheidung.",
+    "Stromstärke ist Ladung pro Zeit. Ihre Einheit heißt Ampere. Spannung ist übertragbare Energie pro Ladung zwischen zwei Punkten. Ihre Einheit heißt Volt.",
+    "Ein Multimeter kann verschiedene Größen messen. Dafür müssen aber Einstellung, Buchsen, Messbereich und Anschlussart passen. Es ist nicht einfach ein Gerät, das irgendwie Strom anzeigt.",
+    "Wir beginnen mit einer Simulation oder Zeichnung. Echte Schulversuche brauchen eine geprüfte, strombegrenzte Kleinspannungsquelle. Keine Steckdosen, keine Körperkontakte und keine selbst geöffneten Geräte.",
+    "Zum Planen und Umstecken bleibt die Quelle getrennt. Die Lehrkraft prüft Kabel, Anschlüsse und Kurzschlusswege. Erst nach ihrer Freigabe wird der Aufbau eingeschaltet.",
+    "Ein Strommessgerät heißt Amperemeter. Wenn der Lampenstrom gemessen werden soll, muss dieser Strom auch durch das Messgerät fließen. Dafür gehört es in Reihe zur Lampe.",
+    "Stell dir den Stromweg als Weg durch eine Tür vor. Wo müsste deine Zählstelle liegen, damit du wirklich alle Teilchen im untersuchten Weg erfasst?",
+    "Direkt in diesem Weg. Im spannungsfreien Modell öffnest du dafür eine Verbindung und zeichnest das Amperemeter dazwischen. Quelle, Messgerät, Lampe und Rückweg bilden weiterhin einen Kreis.",
+    "Ein Amperemeter hat einen kleinen Innenwiderstand. Es soll den untersuchten Strom möglichst wenig verändern. Innenwiderstand beschreibt dabei die strombegrenzende Wirkung des Messgeräts selbst.",
+    "Direkt zwischen den Quellenpolen wäre genau das gefährlich. Der kleine Widerstand könnte einen Kurzschluss erzeugen. Auch eine kleine Quelle kann dabei stark heiß werden.",
+    "Diese falsche Verbindung probierst du nicht aus. Du erkennst sie im Plan. Ein Messgerät einzuschalten ersetzt weder die Kurzschlusskontrolle noch die Freigabe der Lehrkraft.",
+    "Ein Spannungsmessgerät heißt Voltmeter. Es vergleicht zwei Punkte. Seine Leitungen gehören deshalb an die beiden Lampenanschlüsse: parallel zur Lampe, nicht mitten in ihren einzigen Weg.",
+    "Die Lampe bleibt dabei im ursprünglichen Stromkreis. Das Voltmeter hat einen großen Innenwiderstand, sodass durch den zusätzlichen Messzweig nur sehr wenig Strom fließt.",
+    "So verändert es die Schaltung möglichst wenig. Ein ideales Voltmeter würde überhaupt keinen Strom aufnehmen. Das ist ein Modell; ein echtes Gerät kommt diesem Ideal nur näher.",
+    "Vertauschst du bei einer Gleichspannung die beiden Messleitungen, kann ein Minuszeichen erscheinen. Dann vergleichst du dieselben zwei Punkte in der umgekehrten Richtung.",
+    "Auch dafür wird ein echter Schulaufbau zuerst abgeschaltet und getrennt. Leitungen werden nach Anleitung umgesteckt. Bei Wärme, ungewöhnlichem Geruch oder beschädigten Kabeln stoppst du und informierst die Lehrkraft.",
+    "Warum wäre ein sehr großer Innenwiderstand im einzigen Lampenweg ungünstig, während er beim Spannungsmessen erwünscht ist? Nimm dir kurz Zeit für die Begründung.",
+    "Im einzigen Weg würde er den Lampenstrom stark verändern. Im parallelen Messzweig soll dagegen möglichst wenig zusätzlicher Strom fließen. Die Anschlussart und der Innenwiderstand gehören zusammen.",
+    "Zwei unterschiedliche Anzeigen bedeuten nicht automatisch, dass eine Gruppe falsch gemessen hat. Vielleicht waren Messstelle, Betriebszustand oder sogar die gemessene Größe unterschiedlich.",
+    "Ein Messprotokoll nennt deshalb Schaltung, Messstelle, Messfunktion, Einheit und Bedingungen. Auch die Anzeigeauflösung ist wichtig. Viele Nachkommastellen machen einen Wert nicht automatisch genauer.",
+    "Die sichere Reihenfolge bleibt: ohne angeschlossene Quelle planen, Anschlüsse und Kurzschlusswege prüfen lassen, Freigabe abwarten, dann einschalten. Vor jeder Änderung wieder ausschalten und trennen.",
+    "Deine Merkhilfe lautet: Ampere mit dem Amperemeter in Reihe. Volt mit dem Voltmeter parallel. Geräte zu vertauschen ist nicht bloß eine andere Art, dieselbe Zahl zu bekommen.",
+    "Gestalte nun eine Warnkarte für den Messplatz. Welche zwei Prüfungen willst du besonders hervorheben? Begründe, welchen Fehler jede Prüfung verhindern soll, statt nur Vorsicht auf die Karte zu schreiben."
+  ]
+}

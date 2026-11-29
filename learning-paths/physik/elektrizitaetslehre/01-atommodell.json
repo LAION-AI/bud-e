@@ -11,6 +11,13 @@
   "icon": "⚡",
   "accent": "amber",
   "minutes": 12,
+  "podcast": {
+    "src": "/learning-audio/atommodell-de.mp3",
+    "language": "de",
+    "filename": "was-steckt-in-einem-stueck-holz.mp3",
+    "transcript": "/learning-audio/atommodell-de.txt",
+    "durationSeconds": 320.136
+  },
   "screens": [
     {
       "key": "teilen",

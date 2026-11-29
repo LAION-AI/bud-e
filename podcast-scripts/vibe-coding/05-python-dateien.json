@@ -1,0 +1,35 @@
+{
+  "pathFile": "05-python-dateien-und-terminal-als-zusatzweg.json",
+  "title": "Python-Dateien und Terminal: ein Zusatzweg",
+  "thinkingAfter": [8, 18],
+  "coverage": {
+    "screens": ["HTML, ipynb und py unterscheiden und passend auswählen", "Interpreter, Laufzeit, Kommentare und optional Compiler/Bytecode", "IDLE-Editor statt Shell, speichern, F5 und Ausgabe", "Windows CMD öffnen, Version, cd mit Laufwerkwechsel und Datei starten", "macOS/Ubuntu kurz, Doppelklick hängt von Einrichtung ab und bewusste Werkzeugwahl"],
+    "cloze": [".py", "Interpreter", "Shell", "Terminal", "cmd", "cd", "Datei", ".ipynb"],
+    "compare": "IDLE und Terminal nutzen Python; Start und Darstellung unterscheiden sich, Umbenennen ersetzt keine Laufzeit",
+    "reflect": "Für eigenes Ziel HTML, Notebook oder Python-Datei mit Voraussetzung und Hilfeweg begründet wählen"
+  },
+  "turns": [
+    "Dein Spiel öffnet sich im Browser. Neben dir startet jemand eine Python-Datei mit Textbefehlen. Ist eine Methode nur für Profis? Nein. Verschiedene Verpackungen passen zu verschiedenen Zielen.",
+    "Eine HTML-Datei ist eine Webseite. In unserem Spiel enthält sie Python und lädt eine Browser-Laufzeit. Ein Notebook enthält dagegen Zellen, Erklärungen und Ausgaben. Seine Endung wird Punkt i p y n b geschrieben.",
+    "Eine reine Python-Datei hat eine kurze Dateiendung. Du schreibst einen Punkt, dann ein kleines p wie Paket und ein kleines y wie Yoga. Im Lernpfad siehst du ein Beispiel. Zum Ausführen muss Python auf dem Computer eingerichtet sein.",
+    "Bloßes Umbenennen macht daraus keine Webseite und kein fertiges Windows-Programm. Eine Kochanleitung wird auch nicht zum Ofen, wenn du Ofen auf den Umschlag schreibst. Programmtext und ausführende Software sind verschieden.",
+    "Der Interpreter ist die Software, die mit den Python-Anweisungen arbeitet und ihre Ausführung ermöglicht. Bedingungen entscheiden, welche Schritte laufen. Schleifen wiederholen Schritte. Nicht jede geschriebene Zeile läuft einfach genau einmal.",
+    "Kommentare sind Notizen für Menschen und keine auszuführenden Aufträge. Im Browser stellt die geladene Zusatzsoftware die Umgebung bereit. Bei einer normalen Python-Datei kann diese Umgebung auf dem Rechner installiert sein.",
+    "Ein genauerer Blick ist freiwillig: Ein Compiler übersetzt Programmcode in eine andere Form. Das verbreitete Python namens CPython erzeugt zunächst Bytecode, einen Zwischencode. Die Python-Laufzeit führt diesen aus.",
+    "Warum wäre deshalb der Satz zu einfach, jede Python-Textzeile werde direkt in Maschinencode übersetzt? Überleg mit dem Unterschied zwischen Anleitung, Übersetzung und ausführender Software. Du musst die inneren Schritte noch nicht auswendig lernen.",
+    "Wichtig ist zunächst: Python-Code braucht eine geeignete Ausführung. Der Prozessor arbeitet letztlich mit Maschinenbefehlen der ausführenden Software. Du wählst eine Umgebung, statt nur eine Dateiendung umzuschreiben.",
+    "Wenn Python auf dem Schulcomputer eingerichtet ist, kannst du IDLE verwenden. IDLE verbindet einen Texteditor mit Python-Ausführung. Frage zuerst die Lehrkraft und installiere auf dem Schulcomputer nichts auf eigene Faust.",
+    "Suche unter Windows nach IDLE. Wähle dort File und New File. Es öffnet sich ein leeres Editorfenster. Mehrere Codezeilen gehören hier hinein, nicht gemeinsam hinter die drei Winkelzeichen der interaktiven Shell.",
+    "Die Shell ist das interaktive Python-Fenster für Eingaben und Ausgaben. Unser kleines Beispiel setzt vier Treffer, multipliziert mit zwei und zeigt den Punktestand acht. Den kopierbaren Code findest du im Lernpfad.",
+    "Speichere das Programm als Python-Datei in deinem eigenen Ordner. In IDLE startest du das gespeicherte Programm mit der Taste F fünf. Die Ausgabe erscheint in der Python-Shell.",
+    "Ohne eingerichtetes IDLE kannst du dieselben Zeilen im SchoolBuddy-Notebook ausprobieren. Das ist ein gleichwertiger Lernweg für dieses kleine Beispiel. Du musst keine Sicherheitseinstellung ändern, damit eine Aufgabe irgendwie weitergeht.",
+    "Eine zweite Startmöglichkeit ist ein Terminal: ein Fenster für Textbefehle an Programme. Dort sprichst du nicht mit einer KI. Genaue Schreibweisen bestimmen, welcher Befehl tatsächlich ausgeführt wird.",
+    "Unter Windows suchst du mit der Windows-Taste nach cmd und öffnest die Eingabeaufforderung. Zuerst prüfst du mit dem Versionsbefehl aus dem Lernpfad, ob der Python-Starter vorhanden ist. Er zeigt nur die Version an.",
+    "Danach wählst du den Ordner deiner Datei. Der Befehl cd bedeutet Verzeichnis wechseln. Unter Windows kann der Zusatz Schrägstrich d gleichzeitig das Laufwerk wechseln. Der angegebene Pfad muss zu deinem echten Speicherort passen.",
+    "Du startest danach den Python-Starter mit dem Dateinamen. Welche zwei Angaben braucht er hier: dein Spielthema und deine Lieblingsfarbe, oder ein vorhandenes Programm und die richtige Datei? Überleg kurz.",
+    "Du brauchst Python und die richtige Datei am richtigen Ort. Der vollständige Befehl steht kopierbar im Lernpfad. Eine unbekannte Versionsabfrage ist ein Hinweis auf fehlende Einrichtung, keine Aufforderung zu fremden Installationen.",
+    "Auf dem Mac suchst du mit Befehl und Leertaste nach Terminal. Auf Ubuntu öffnet häufig Steuerung, Alt und T ein Terminal. Dort heißt der übliche Python-Aufruf python drei; die genauen Befehle stehen daneben.",
+    "Ein Doppelklick auf eine Python-Datei kann je nach Einrichtung starten, den Editor öffnen oder scheitern. Manchmal verschwindet die Ausgabe sofort. IDLE und Terminal machen sie leichter sichtbar. Auch Anfänger dürfen beide Wege kennenlernen.",
+    "Wähle jetzt für dein nächstes Ziel eine Verpackung: Browser-Spiel teilen, Rechnungen im Notebook untersuchen oder eine Python-Datei weiterentwickeln. Begründe die benötigte Umgebung und einen sicheren Hilfeweg. Du darfst bewusst beim Notebook bleiben."
+  ]
+}

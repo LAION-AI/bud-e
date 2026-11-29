@@ -1,0 +1,14 @@
+{
+  "key": "01-zellen",
+  "title": {
+    "de": "Zellen und ihre Aufgaben",
+    "en": "Cells and their jobs"
+  },
+  "description": {
+    "de": "Was dich mit Pflanzen und Bakterien verbindet.",
+    "en": "What connects you with plants and bacteria."
+  },
+  "icon": "🔬",
+  "accent": "emerald",
+  "level": "sek1"
+}

@@ -1,0 +1,52 @@
+{
+  "pathFile": "02-b1-g-02.json",
+  "title": "Wie wachsen deine Zellen, ohne die Anleitung zu verlieren?",
+  "thinkingAfter": [
+    6,
+    13,
+    19
+  ],
+  "coverage": {
+    "screens": [
+      "Woher kommen neue Hautzellen?",
+      "Warum wird zuerst kopiert?",
+      "Was geschieht bei der Mitose?",
+      "Warum braucht Wachstum Kontrolle?",
+      "Was kannst du jetzt erklären?"
+    ],
+    "cloze": [
+      "Zellteilung",
+      "Zellzyklus",
+      "Wachstum",
+      "Verdopplung",
+      "Schwesterchromatiden",
+      "Mitose",
+      "Verteilung",
+      "Kontrollmechanismen"
+    ],
+    "compare": "Erklären, warum DNA vor einer normalen Zellteilung kopiert und anschließend geordnet verteilt wird.",
+    "reflect": "Drei verbesserte Bilder zu Wachstum, DNA-Kopie und geordneter Verteilung entwerfen."
+  },
+  "turns": [
+    "Eine kleine Schramme kann heilen, weil neue Zellen entstehen. Wie erhalten sie dabei die Information, die sie zum Arbeiten brauchen?",
+    "Zellteilung vermehrt Zellen. Vor einer normalen Teilung muss die Erbinformation passend vorbereitet werden.",
+    "Der Zellzyklus umfasst Wachstum, DNA-Verdopplung und Teilung. Eine Kreiszeichnung ordnet diese Vorgänge.",
+    "Sie bedeutet aber nicht, dass jede Zelle ununterbrochen und gleich schnell weiterteilt. Warum gehören Wachstum, Kopieren und Teilen zusammen?",
+    "Chromosomen sind geordnete DNA-Pakete mit Erbinformation. Vor der Teilung wird ihre DNA kopiert.",
+    "Ein verdoppeltes Chromosom besteht zunächst aus zwei verbundenen Kopien. Diese Kopien heißen Schwesterchromatiden.",
+    "Die Zelle enthält nach dem Kopieren mehr DNA. Solange die beiden Kopien verbunden sind, zählt man sie zunächst noch als ein Chromosom.",
+    "Die Schwesterchromatiden sind zunächst Kopien desselben Chromosoms, nicht automatisch zwei verschiedene Erbanlagen.",
+    "Eine kopierte Buchseite ist nicht automatisch ein ganz neues Buch. Wo hilft dieser Vergleich, und was vereinfacht er?",
+    "Bei der Mitose werden die vorbereiteten Chromosomen geordnet verteilt. Die verbundenen Kopien werden dabei getrennt.",
+    "Anschließend kann die eigentliche Zellteilung zwei Zellen voneinander trennen. So können beide Tochterzellen die benötigte Information erhalten.",
+    "Warum wäre eine zufällige Verteilung der Chromosomen für die Tochterzellen problematisch? Denke an ihre Aufgaben.",
+    "Ein vereinfachtes Modell zeigt Zuordnung und Verteilung. Es ist kein Foto und muss nicht jeden molekularen Schritt abbilden.",
+    "Ein Organismus benötigt nicht überall jederzeit neue Zellen. Signale und Kontrollmechanismen beeinflussen den Ablauf.",
+    "Unkontrolliertes Wachstum kann problematisch werden. Nicht jeder sichtbare Zellhaufen ist aber automatisch mit demselben Krankheitsmodell gleichzusetzen.",
+    "Warum braucht eine heilende Schramme Zellteilung, aber kein unbegrenztes Weiterwachsen? Beschreibe den normalen Zusammenhang.",
+    "Für den Lückentext helfen Zellteilung, Zellzyklus, Wachstum, Verdopplung, Schwesterchromatiden, Mitose, Verteilung und Kontrollmechanismen.",
+    "Erkläre, warum das Kopieren vor der Teilung nötig ist. Verbinde deine Antwort mit der späteren geordneten Verteilung.",
+    "Ein fehlerhaftes Bild zeigt Teilung ohne vorheriges Kopieren und zufällige Verteilung. Entwirf drei bessere Bilder mit kurzen Beschriftungen.",
+    "Beantworte die Einstiegsfrage mit zwei Fachbegriffen. Welche offene Frage zum Zellzyklus möchtest du noch festhalten?"
+  ]
+}

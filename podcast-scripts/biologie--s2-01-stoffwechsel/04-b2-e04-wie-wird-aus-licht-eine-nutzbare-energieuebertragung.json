@@ -1,0 +1,27 @@
+{
+ "pathFile":"04-b2-e-04.json", "title":"Wie wird aus Licht eine nutzbare Energieübertragung?",
+ "coverage":{"screens":["Ist ein Photon schon Zucker?","Woher kommt der freigesetzte Sauerstoff?","Was leistet die Thylakoidmembran?","Warum sind zusätzliche Modelle nützlich?","Was kannst du jetzt erklären?"],"cloze":["Fotoreaktion","ATP","Wasserspaltung","Sauerstoff","Protonengradienten","ATP-Synthase","Lichtsammelkomplex","Reaktionszentren"],"compare":"Herkunft des freigesetzten Sauerstoffs anhand der Wasserspaltung begründen.","reflect":"Falschen Sauerstoffpfeil aus CO₂ korrigieren und Fotoreaktion mit späterem Stoffaufbau verbinden."},
+ "thinkingAfter":[6,13,19],
+ "turns":[
+  "Ein Blatt nutzt Sonnenlicht. Doch steckt in einem Lichtteilchen bereits der Zucker, aus dem eine Pflanze Stoffe baut?",
+  "Nein, Licht ist kein Zucker und liefert keine Kohlenstoffbausteine. Die Fotoreaktion überträgt Lichtenergie zunächst in nutzbare chemische Formen.",
+  "Dabei entsteht ATP als kurzfristiger Energieüberträger. NADPH liefert aufgenommene Elektronen für spätere Aufbaureaktionen und heißt deshalb Reduktionsäquivalent.",
+  "Diese beiden Träger unterstützen den Aufbau organischer Stoffe aus Kohlenstoffdioxid. Licht liefert Energie, während Kohlenstoffdioxid Kohlenstoff liefert.",
+  "Was erhält der spätere Stoffaufbau aus der Fotoreaktion, und was muss aus einer anderen Quelle kommen?",
+  "Bei der Wasserspaltung entstehen Elektronen und Protonen; dabei kann Sauerstoff frei werden. Licht regt die Elektronenübertragung in passenden Strukturen an.",
+  "Der freigesetzte Sauerstoff stammt aus Wasser, nicht einfach aus gespaltenem Kohlenstoffdioxid. Geeignete Markierungsbefunde können seine Herkunft prüfen.",
+  "Wo läuft die Übertragung räumlich ab? Eine wichtige Rolle spielt die Thylakoidmembran im Chloroplasten.",
+  "Sie trennt Bereiche voneinander. Übertragungsschritte tragen dazu bei, einen Unterschied in der Protonenkonzentration über der Membran aufzubauen.",
+  "Diesen Unterschied nennen wir Protonengradient. Die ATP-Synthase nutzt den Rückfluss von Protonen, um ATP zu bilden.",
+  "Würden die getrennten Bereiche einfach vermischt, ließe sich der Unterschied nicht auf dieselbe Weise aufrechterhalten. Die räumliche Organisation ist wichtig.",
+  "Welche Verbindung siehst du zwischen Membran, Protonengradient und ATP-Bildung? Zeichne bei Bedarf ein kleines Schema.",
+  "Ein Lichtsammelkomplex kann Anregungsenergie an Reaktionszentren weitergeben. Dort beginnen weitere Schritte der lichtgetriebenen Übertragung.",
+  "Ein energetisches Modell stellt Energieänderungen dar. Seine Höhe meint nicht die räumliche Höhe eines Ortes im Blatt.",
+  "Das Modell erklärt Details, ersetzt aber weder die Stoffbilanz noch die Verbindung zwischen Lichtreaktion und anschließendem Stoffaufbau.",
+  "Beantworte die Einstiegsfrage mit zwei Fachbegriffen und ergänze ein eigenes Beispiel oder eine offene Frage.",
+  "Im Lückentext helfen Fotoreaktion, ATP, Wasserspaltung und Sauerstoff. Denke auch an Protonengradient, ATP-Synthase, Lichtsammelkomplex und Reaktionszentren.",
+  "Beim Vergleich begründe, woher der freigesetzte Sauerstoff stammt. Unterscheide ihn vom Kohlenstoffdioxid für den Aufbau organischer Stoffe.",
+  "Ein falsches Schema lässt den abgegebenen Sauerstoff aus gespaltenem Kohlenstoffdioxid kommen. Wie korrigierst du den Herkunftspfeil?",
+  "Verbinde deine Korrektur mit ATP und NADPH: Welche Beiträge der Lichtreaktion werden später für den Stoffaufbau genutzt?"
+ ]
+}

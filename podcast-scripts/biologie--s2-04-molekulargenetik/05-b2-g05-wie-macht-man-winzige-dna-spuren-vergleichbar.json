@@ -1,0 +1,22 @@
+{"pathFile":"05-b2-g-05.json","title":"Wie macht man winzige DNA-Spuren vergleichbar?","coverage":{"screens":["Warum muss Material manchmal vervielfältigt werden?","Welche drei Schritte wiederholen sich?","Was trennt das Gel?","Warum gehören Kontrollen dazu?","Was kannst du jetzt erklären?"],"cloze":["PCR","Primer","Strangtrennung","Polymerase","Gelelektrophorese","Banden","Negativkontrolle","Positivkontrolle"],"compare":"Begründen, warum eine einzelne gleiche Bande keinen eindeutigen Identitätsbeweis liefert.","reflect":"Konzeptionellen Untersuchungsplan mit positiven und negativen Kontrollen für fiktive Proben entwerfen."},"thinkingAfter":[5,12,18],"turns":[
+"Eine winzige DNA-Spur wird untersucht. Wie kann ein ausgewählter Abschnitt für einen Vergleich überhaupt ausreichend sichtbar werden?",
+"Die PCR vervielfältigt einen ausgewählten DNA-Abschnitt. Primer legen dabei geeignete Startbereiche fest und helfen, den Abschnitt einzugrenzen.",
+"Damit wird nicht jede Information einer Probe beliebig genau kopiert. Auswahl und Qualität des Ausgangsmaterials beeinflussen den möglichen Vergleich.",
+"Welche Aufgabe haben Primer bei der Auswahl? Denke an begrenzte Startbereiche, nicht an eine vollständige Kopie jeder Probe.",
+"Der PCR-Zyklus umfasst drei wiederkehrende Schritte: Strangtrennung, Primerbindung und Verlängerung. Eine geeignete Polymerase ergänzt neue DNA.",
+"Das ist eine konzeptionelle Reihenfolge und kein Laborprotokoll. Die Reaktionen benötigen passende Bedingungen und fachkundige Durchführung.",
+"Eine gezeichnete Verdopplungsfolge zeigt das Prinzip. Sie garantiert weder eine völlig fehlerfreie noch eine unbegrenzt gleichbleibende Ausbeute.",
+"Ordne die Schritte selbst: Was muss zuerst getrennt werden, bevor Primer binden und neue Stränge ergänzt werden können?",
+"Für einen weiteren Vergleich kann Gelelektrophorese DNA-Fragmente nach ihrer Größe unterscheiden. Eine Vergleichsspur unterstützt die Einordnung.",
+"Eine Bande zeigt viele Fragmente ähnlicher Wanderung. Eine einzelne gleiche Bande ist deshalb kein vollständiger Identitätsbeweis.",
+"Der ausgewählte Abschnitt und weitere mögliche Übereinstimmungen zählen ebenfalls. Was müsste zusätzlich bekannt sein, bevor man einen Vergleich beurteilt?",
+"Kontrollen schützen vor vorschnellen Schlussfolgerungen. Eine Negativkontrolle hilft, mögliche Verunreinigung sichtbar zu machen.",
+"Eine Positivkontrolle prüft, ob das Verfahren grundsätzlich funktionieren kann. Ohne Kontrollen können fehlende oder zusätzliche Signale irreführen.",
+"Stell dir nur fiktive Proben vor. Welche erwarteten Befunde würden bei den beiden Kontrollen eine weitere Prüfung nötig machen?",
+"Ein Untersuchungsplan kann die Fragestellung, die fiktiven Vergleichsproben und beide Kontrollarten benennen, ohne konkrete Laboranweisungen zu geben.",
+"Dokumentiere auch Grenzen: Ein positives Signal und ein fehlendes Signal müssen jeweils im Zusammenhang der Kontrollen betrachtet werden.",
+"Echte DNA-Daten von Mitschülern oder Familien brauchen wir für dieses Gedankenexperiment ausdrücklich nicht.",
+"Beantworte die Eingangsfrage mit zwei Fachbegriffen und ergänze ein fiktives Beispiel oder eine offene Frage.",
+"Im Lückentext helfen PCR, Primer, Strangtrennung und Polymerase sowie Gelelektrophorese, Banden, Negativkontrolle und Positivkontrolle.",
+"Ein guter Vergleich verbindet Methode und passende Kontrollen. Erst dadurch lässt sich erkennen, welche Aussagen die Daten überhaupt stützen."
+]}

@@ -1,0 +1,57 @@
+{
+  "pathFile": "04-verboten-ausser-erlaubt.json",
+  "title": "Verboten, außer erlaubt",
+  "thinkingAfter": [
+    8,
+    18
+  ],
+  "coverage": {
+    "screens": [
+      "Der Grundsatz steht auf dem Kopf",
+      "Vier Regeln, die daraus folgen",
+      "Die Schalter, die Datenschutz heißen",
+      "Deine Schalter"
+    ],
+    "cloze": [
+      "verboten",
+      "eingewilligt",
+      "Erlaubnisvorbehalt",
+      "Zweckbindung",
+      "Datenminimierung",
+      "grundsätzlich kostenlos",
+      "Transparenz",
+      "berichtigt",
+      "freiwillig",
+      "Anbieter"
+    ],
+    "compare": "Öffne die Datenschutzeinstellungen eines Dienstes deiner Wahl und notiere drei Schalter mit ihrer genauen Bezeichnung. Ordne jeden einer der beiden Sorten zu: Schützt er deine Daten vor anderen Nutzern oder vor dem Anbieter selbst? Erkläre danach anhand deiner Liste, ob die Bezeichnung „Datenschutzeinstellungen“ für diese Seite zutreffend oder irreführend ist. Setze dein Ergebnis dabei ausdrücklich zum Prinzip der Zweckbindung in Beziehung: Welcher deiner drei Schalter hätte damit zu tun, welcher nicht?",
+    "reflect": "Die meisten Dienste, die du täglich nutzt, kosten kein Geld. Trotzdem arbeiten dort Tausende Menschen in teuren Gebäuden mit riesigen Rechenzentren. Irgendetwas muss dieses Geld hereinbringen. Überlege, was du stattdessen gibst - und ob du das für einen fairen Tausch hältst. Und dann die schwierigere Frage: Würdest du für einen dieser Dienste Geld zahlen, wenn er dafür nichts über dich sammelt? Wie viel, und was müsste er dir dafür glaubhaft versichern?"
+  },
+  "editorialSources": [
+    "https://commission.europa.eu/law/law-topic/data-protection/information-individuals_en",
+    "https://eur-lex.europa.eu/eli/reg/2016/679/oj",
+    "https://datenschutz-hamburg.de/informationsfreiheit/informationen-zum-hmbtg"
+  ],
+  "turns": [
+    "Eine Taschenlampen-App möchte deinen Standort kennen. Du willst aber nur Licht. Warum sollte eine App nicht einfach jede Information sammeln dürfen, die technisch erreichbar ist? Dahinter steckt ein wichtiger Datenschutzgedanke.",
+    "Beim Verarbeiten personenbezogener Daten braucht eine verantwortliche Stelle eine passende Rechtsgrundlage. Die europäische Datenschutz-Grundverordnung, kurz DSGVO, setzt dafür Regeln. Technisch möglich bedeutet also nicht automatisch erlaubt.",
+    "Du hörst dafür den Ausdruck Verbot mit Erlaubnisvorbehalt. Gemeint ist: Nicht wahllos sammeln und erst später nach Gründen suchen. Vor der Nutzung muss geklärt sein, warum sie zulässig ist.",
+    "Eine Einwilligung ist eine mögliche Grundlage, aber nicht die einzige. Auch gesetzliche Aufgaben oder die notwendige Durchführung eines Vertrages können je nach Fall eine Rolle spielen. Nicht jeder Dienst muss für alles denselben Haken verlangen.",
+    "Eine gültige Einwilligung muss unter anderem informiert und freiwillig sein. Sie muss sich widerrufen lassen. Ein versteckter Satz oder bloßer Druck ersetzt keine verständliche Entscheidung.",
+    "Zweckbindung bedeutet: Daten werden für festgelegte, nachvollziehbare Zwecke erhoben. Eine spätere Nutzung darf nicht beliebig davon abweichen. Eine Lieferadresse ist kein Freibrief für jede erdenkliche Auswertung.",
+    "Datenminimierung, oft Datensparsamkeit genannt, fragt: Welche Angaben sind für diesen Zweck erforderlich? Ein Formular muss nicht alles abfragen, nur weil zusätzliche Kästchen leicht einzubauen sind.",
+    "Du findest einen Schalter: Nur Kontakte sehen mein Profil. Schützt der dich vor fremden Nutzern oder auch davor, dass der Anbieter deine Nutzung auswertet? Überlege, welche unterschiedliche Frage dahintersteckt.",
+    "Sichtbarkeit regelt zunächst, wer unter anderen Nutzern etwas sehen kann. Verarbeitungseinstellungen können dagegen die Datennutzung durch den Anbieter betreffen. Ein einzelner Privatschalter beantwortet nicht automatisch beides.",
+    "Transparenz heißt, verständliche Informationen über die Verarbeitung zu bekommen. Du sollst nachvollziehen können, welche Angaben wofür genutzt werden. Eine endlose unverständliche Textwand erfüllt den Gedanken schlecht.",
+    "Richtigkeit ist ein weiterer wichtiger Grundsatz. Falsche Angaben über dich sollen berichtigt werden. Ein fehlerhafter Datensatz kann sonst bei späteren Entscheidungen erneut Schwierigkeiten verursachen.",
+    "Es gibt zusätzlich Rechte wie Auskunft und unter bestimmten Voraussetzungen Löschung. Keine dieser Regeln bedeutet, dass alle Daten auf jeden Wunsch sofort verschwinden müssen. Gesetzliche Pflichten können einer Löschung entgegenstehen.",
+    "Für deine Aufgabe suchst du drei konkrete Datenschutzeinstellungen eines selbst gewählten Dienstes. Notiere ihre genaue Bezeichnung. Du musst weder Kontoinhalte noch persönliche Screenshots vor der Klasse zeigen.",
+    "Ordne dann ein: Geht es um andere Nutzer, um den Anbieter oder um Werbepartner? Manchmal ist die Beschreibung unklar. Dann gehört genau diese Unklarheit in deine Auswertung.",
+    "Verbinde ein Beispiel mit Zweckbindung. Beschreibt der Schalter einen Zweck der Nutzung oder lediglich die Sichtbarkeit? Begründe die Zuordnung, statt jeden Schalter mit Datenschutz gleichzusetzen.",
+    "Bei Geräteberechtigungen lohnt sich die Frage nach der Funktion. Eine Karten-App kann Standortzugriff brauchen; eine einfache Leuchte häufig nicht. Entziehe Zugriffe nicht blind, sondern entscheide passend zur gewünschten Nutzung.",
+    "Bei Schulkonten und verwalteten Geräten fragst du vor Änderungen die zuständige Person. Deine Übung ist keine Aufforderung, Schutzfunktionen zu umgehen oder fremde Einstellungen zu verändern.",
+    "Ein Dienst kostet kein Geld: Was könnte trotzdem getauscht werden? Aufmerksamkeit, Werbung oder Daten können eine Rolle spielen, aber nicht jedes kostenlose Angebot hat dasselbe Geschäftsmodell. Welche Belege würdest du dafür suchen?",
+    "Datenschutz ist nicht allein deine persönliche Einstellungsaufgabe. Anbieter und verantwortliche Stellen haben eigene Pflichten. Du musst nicht erst jeden versteckten Schalter finden, damit grundlegende Regeln gelten.",
+    "Dein neuer Blick lautet: Welcher Zweck, welche nötigen Daten und welche Rechtsgrundlage? Damit wird aus einem unübersichtlichen Einstellungsmenü eine Reihe von Fragen, die du verständlich stellen und begründet prüfen kannst."
+  ]
+}

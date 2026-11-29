@@ -1,0 +1,37 @@
+{
+  "pathFile": "01-computer.json",
+  "title": "Was ist ein Computer?",
+  "thinkingAfter": [10, 20],
+  "coverage": {
+    "screens": ["Computer als früherer Rechenberuf; Zahnräder, Pascal, Leibniz, Babbage und Lovelace", "Relais, Röhren, Enigma und Bombe von Colossus unterscheiden; ENIAC und Teamarbeit", "Transistor seit 1947, Schalter, integrierter Schaltkreis, Größe, Energiebedarf und Zuverlässigkeit", "Heimcomputer, Tabellenkalkulation, Spiele und Commodore 64; unsichtbare Rechner im Alltag"],
+    "cloze": ["Mensch", "Zahnräder", "Relais", "Vakuumröhren", "Transistor", "Schalter", "Enigma", "ENIAC", "Commodore 64"],
+    "compare": "Relais, Röhre und Transistor nach Größe, Wärme, Geschwindigkeit und Zuverlässigkeit vergleichen",
+    "reflect": "Drei unauffällige Alltagscomputer erkennen und Nutzen sowie Abhängigkeiten begründen"
+  },
+  "turns": [
+    "Wie viele Computer hast du heute schon benutzt? Deinen Laptop zählst du sicher mit. Aber was ist mit Kopfhörern, Ampeln oder einer Waschmaschine? Die spannende Frage ist nicht, ob ein Gerät eine Tastatur hat, sondern was in ihm arbeitet.",
+    "Ein Computer verarbeitet Informationen nach Anweisungen. Computer war früher außerdem eine Berufsbezeichnung. So nannte man Menschen, die beruflich rechneten. Viele dieser Menschen waren Frauen, die Zahlentabellen für Wissenschaft oder Verwaltung erstellten.",
+    "Rechnen kann anstrengend und fehleranfällig sein. Darum versuchten Menschen früh, gleiche Rechenschritte Maschinen zu überlassen. Pascal und Leibniz bauten Rechenmaschinen mit Zahnrädern. Das war noch kein Handy, aber die Idee wiederholbarer Arbeit steckte schon darin.",
+    "Später entwarf Charles Babbage eine programmierbare Maschine. Programmierbar bedeutet: Eine andere Folge von Anweisungen ermöglicht eine andere Aufgabe. Ada Lovelace beschrieb einen solchen Ablauf und erkannte außerdem, dass Maschinen einmal mit mehr als Zahlen arbeiten könnten.",
+    "Zahnräder brauchen Bewegung und können mit der Zeit verschleißen. Relais schalten anders: Ein Elektromagnet bewegt einen Kontakt und schaltet einen Stromkreis. Solche Rechner konnten hörbar klappern. Zum Beispiel baute Konrad Zuse solche Rechner mit Relais.",
+    "Dann kamen Vakuumröhren. Darin lässt sich der Elektronenfluss ohne bewegten Metallkontakt steuern. Sie schalten schneller als mechanische Kontakte, werden aber heiß und brauchen viel Platz. Außerdem kann eine Röhre ausfallen. Tausende davon machen Wartung zu einer großen Aufgabe.",
+    "Im Zweiten Weltkrieg wurden Rechenmaschinen auch zum Entschlüsseln eingesetzt. Verschlüsseln heißt, eine Nachricht ohne passenden Schlüssel unverständlich zu machen. Die deutsche Wehrmacht benutzte dafür unter anderem die Enigma. In Bletchley Park arbeiteten viele Menschen daran, solche Nachrichten zu verstehen.",
+    "Die Vorarbeit polnischer Fachleute war dafür entscheidend. Alan Turing und Gordon Welchman entwickelten die sogenannte Bombe weiter: eine Maschine zum Prüfen möglicher Enigma-Einstellungen. Das war Teamarbeit, keine Geschichte von einem einzigen genialen Menschen.",
+    "Und Vorsicht bei einer häufigen Verwechslung: Colossus arbeitete gegen die Lorenz-Verschlüsselung, nicht gegen Enigma. Die Bombe und Colossus hatten verschiedene Aufgaben. Gleicher Ort und ähnliche Ziele machen die beiden Maschinen nicht zu demselben Gerät.",
+    "Stell dir einen Rechner aus vielen tausend heißen Glasröhren vor. Was würde passieren, wenn regelmäßig ein Bauteil ausfällt? Überlege, warum eine Maschine nicht allein durch schnelles Rechnen praktisch wird. Denke auch an Platz und Reparaturen.",
+    "Genau das zeigt der amerikanische ENIAC. Er wurde neunzehnhundertfünfundvierzig fertiggestellt, enthielt rund siebzehntausendfünfhundert Röhren und wog ungefähr siebenundzwanzig Tonnen. Sein Leistungsbedarf lag bei etwa hundertfünfzig Kilowatt. Das ist weit entfernt von einem Gerät für die Hosentasche.",
+    "Ein Team von sechs Mathematikerinnen programmierte diesen Rechner durch Kabelverbindungen und Schalter. Die Menschen verschwanden also nicht aus der Geschichte. Ihre Aufgaben änderten sich. Gute Anweisungen und das Prüfen von Ergebnissen blieben wichtig.",
+    "Neunzehnhundertsiebenundvierzig gelang in den Bell Labs der erste Transistor. In der digitalen Schaltung nutzen wir ihn als kleinen elektrisch gesteuerten Schalter. Ein Signal entscheidet, ob ein anderer Stromfluss möglich ist. Transistoren können auch andere Aufgaben übernehmen.",
+    "Als Schalter brauchen sie keine bewegten Kontakte und keinen glühenden Glaskolben. Sie lassen sich sehr klein bauen. Verglichen mit Röhren wurde dadurch viel Platz und Energie gespart. Klein bedeutet aber nicht, dass heutige Computer überhaupt keine Wärme mehr erzeugen.",
+    "Der nächste große Schritt war der integrierte Schaltkreis, kurz Chip. Mehrere Bauteile und ihre Verbindungen werden auf einem gemeinsamen Stück Material hergestellt. So konnten immer mehr Schalter zusammenarbeiten, ohne dass jedes einzelne Bauteil von Hand verdrahtet werden musste.",
+    "Vergleiche deshalb nicht nur die Anzahl der Schalter. Frage auch: Wie groß sind sie, wie schnell schalten sie, wie viel Wärme entsteht und wie zuverlässig arbeiten sie? Erst zusammen erklären diese Eigenschaften, warum Milliarden Schalter heute in kleine Geräte passen.",
+    "Lange konnten sich vor allem große Organisationen Computer leisten. Ab den siebziger Jahren kamen sie zunehmend in Büros und Wohnungen. Ein nützliches Tabellenprogramm konnte ein Grund sein, einen ganzen Rechner zu kaufen: Eine geänderte Zahl wurde überall automatisch neu berechnet.",
+    "Zu Hause lockten außerdem Spiele und die Möglichkeit, selbst zu programmieren. Ein besonders erfolgreicher Heimcomputer war der Commodore vierundsechzig, oft kurz C vierundsechzig genannt. Viele Menschen lernten daran, dass ein Computer mehr sein kann als eine fertige Spielmaschine.",
+    "Heute steckt ein Rechner häufig mitten in einem anderen Gerät. In der Waschmaschine verarbeitet er Messwerte und steuert Abläufe. Kopfhörer können Geräusche auswerten. Auch eine Ampel verarbeitet Signale. Ein Bildschirm ist dafür nicht zwingend nötig.",
+    "Denk einmal an deinen gestrigen Tag. Welche drei Geräte könnten Informationen nach Anweisungen verarbeitet haben, ohne dass du sie als Computer wahrgenommen hast? Suche nicht nur nach leuchtenden Bildschirmen. Begründe bei jedem Beispiel deine Vermutung.",
+    "Solche Rechner können helfen: Sie steuern Abläufe genauer und nehmen uns wiederkehrende Aufgaben ab. Gleichzeitig entstehen Abhängigkeiten von Software, Strom und funktionierenden Bauteilen. Manche Geräte sammeln Daten. Technischer Nutzen und kritische Fragen gehören deshalb zusammen.",
+    "Für deine Aufgaben hast du nun eine Spur durch die Geschichte: Menschen, Zahnräder, Relais, Vakuumröhren und Transistoren. Ihre Unterschiede erklären die Entwicklung besser als die bloße Aussage: Früher war alles groß und heute ist alles klein.",
+    "Erkläre den Vergleich mit eigenen Worten. Nenne zum Beispiel Größe und Wärme oder Geschwindigkeit und Zuverlässigkeit. Beziehe dich auf das, was ein einzelner Schalter tut und was passiert, wenn sehr viele davon zusammenarbeiten.",
+    "Computer sind keine Magie und ihre Geschichte ist nicht fertig. Menschen haben immer wieder neue Wege gefunden, Anweisungen auszuführen. Wer versteht, wie diese Werkzeuge entstanden, kann auch klüger fragen, was die unsichtbaren Rechner im eigenen Alltag tun sollen."
+  ]
+}

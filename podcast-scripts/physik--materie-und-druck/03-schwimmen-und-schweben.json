@@ -1,0 +1,53 @@
+{
+  "pathFile": "03-schwimmen-und-schweben.json",
+  "title": "Warum taucht ein Schiff mit mehr Gepäck tiefer ein?",
+  "thinkingAfter": [
+    6,
+    13,
+    20
+  ],
+  "coverage": {
+    "screens": [
+      "Wasser macht Platz",
+      "Mehr Ladung, mehr verdrängtes Wasser",
+      "Schweben ohne ständiges Aufsteigen",
+      "Auch Luft trägt etwas"
+    ],
+    "cloze": [
+      "Wasser",
+      "Auftriebskraft",
+      "Gewichtskraft",
+      "Gleichgewicht",
+      "Dichte",
+      "Volumen",
+      "Dichte",
+      "Auftrieb"
+    ],
+    "compare": "Schiffsladung und Wasseraufnahme in U-Boot-Tanks hinsichtlich Masse, Volumen und möglichem Kräftegleichgewicht vergleichen.",
+    "reflect": "Ein schwimmendes Messgerät für einen Teich mit Zusatzlast und einer Grenze auf Papier entwerfen."
+  },
+  "turns": [
+    "Warum steigt das Wasser, wenn ein Spielzeugboot ins Becken kommt? Das Boot nimmt Raum ein und verdrängt dabei Wasser.",
+    "Gleichzeitig drückt das Wasser auf den Rumpf. Weil der Druck mit der Tiefe zunimmt, wirkt insgesamt eine Kraft nach oben.",
+    "Diese Kraft heißt Auftriebskraft. Ihre Größe entspricht der Gewichtskraft des verdrängten Wassers; das nennt man das archimedische Prinzip.",
+    "Entscheidend ist das tatsächlich verdrängte Volumen. Bei einem nur teilweise eingetauchten Boot ist es nicht einfach dessen gesamtes Volumen.",
+    "Nach unten wirkt gleichzeitig die Gewichtskraft des Boots. Welche beiden Kräfte würdest du an ein ruhig schwimmendes Boot zeichnen?",
+    "Beim ruhigen Schwimmen sind Auftriebskraft und Gewichtskraft gleich groß. Zusammen bilden sie hier ein Kräftegleichgewicht.",
+    "Was passiert, wenn zusätzliche Ladung an Bord kommt? Die Gewichtskraft wächst, und das Schiff sinkt zunächst etwas tiefer ein.",
+    "Dadurch verdrängt es mehr Wasser. Der Auftrieb kann zunehmen, bis bei weiter schwimmendem Schiff wieder Kräftegleichgewicht herrscht.",
+    "Der Rumpf hat allerdings Grenzen: Bei Überladung oder wenn zu viel Wasser eindringt, kann der mögliche Auftrieb nicht mehr ausreichen.",
+    "Ein Schiff schwimmt also nicht unter allen Umständen, nur weil es hohl ist. Auch Form, Ladung und verbleibende Reserve zählen.",
+    "Salzwasser ist dichter als Süßwasser. Dasselbe schwimmende Schiff braucht darin etwas weniger verdrängtes Volumen und liegt daher etwas höher.",
+    "Wie kann ein U-Boot unter Wasser schweben, ohne ständig weiter zu sinken? Hier hilft der Blick auf die mittlere Dichte.",
+    "Dichte ist Masse pro Volumen. Beim vereinfachten U-Boot-Modell betrachten wir die gesamte Masse im Verhältnis zum äußeren Volumen.",
+    "Nimmt ein geeignetes Tanksystem Wasser auf, steigt die Masse bei nahezu gleichem äußeren Volumen. Die mittlere Dichte verändert sich.",
+    "Wird Wasser durch Druckluft aus den Tanks verdrängt, sinkt die Masse wieder. Zum Schweben müssen Auftriebskraft und Gewichtskraft zusammenpassen.",
+    "Bei echter Fahrt beeinflussen auch Bewegungen und Steuerflächen das Verhalten. Das vereinfachte Kräftemodell erzählt nicht jede Einzelheit.",
+    "Vergleiche die Schiffsladung mit Wasser in U-Boot-Tanks. Was ändert sich jeweils, und wie kann wieder ein Kräftegleichgewicht entstehen?",
+    "Auch in Gasen gibt es Auftrieb. Ein Heißluftballon verdrängt Außenluft und erfährt dadurch eine nach oben gerichtete Kraft.",
+    "Erwärmte Luft hat bei ähnlichem Druck eine geringere Dichte als kühlere Luft. Das allein ersetzt aber noch keinen vollständigen Kräftevergleich.",
+    "Zum Gewicht gehören warme Innenluft, Hülle, Korb und Mitfahrende. Übertrifft der Auftrieb deren gesamte Gewichtskraft, steigt der Ballon.",
+    "Er wird nicht einfach von aufsteigender Wärme getragen. Warum wäre eine Rechnung ohne Korb und Mitfahrende unvollständig?",
+    "Entwirf auf Papier ein schwimmendes Messgerät für einen Teich. Wie könnte es zusätzliche Ladung tragen, und welche Grenze müsstest du berücksichtigen?"
+  ]
+}

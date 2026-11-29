@@ -1,0 +1,14 @@
+{
+  "key": "01-sicher-forschen",
+  "title": {
+    "de": "Sicher fragen und untersuchen",
+    "en": "Investigate safely"
+  },
+  "description": {
+    "de": "Wie du gute Fragen stellst, Gefahren erkennst und Beobachtungen prüfst.",
+    "en": "Ask useful questions, recognise hazards and test observations."
+  },
+  "icon": "🥽",
+  "accent": "amber",
+  "level": "sek1"
+}

@@ -1,0 +1,22 @@
+{"pathFile":"05-stadthitze-und-kuehle-wege.json","title":"Warum kühlt die Stadt nachts langsamer ab?","coverage":{"screens":["Warum bleibt die Straße nachts warm?","Wie viel Himmel sieht eine Straße?","Welche Temperatur zeigt die Karte?","Ein kühler Weg ist mehr als eine Zahl"],"cloze":["Wärmeinsel","Energie","Wärmestrahlung","Luftströmung","Verdunstung","Oberflächen","Strahlungsschutz","Farbskala"],"compare":"Warme Hauswand und Luft davor, unterschiedliche Temperaturen und passende Messgeräte vergleichen.","reflect":"Schattigen Weg mit zwei physikalischen Vorteilen und einer Zugänglichkeitsanforderung entwerfen."},"thinkingAfter":[5,12,18],"turns":[
+"Warum bleibt eine dicht bebaute Straße nach Sonnenuntergang oft wärmer als eine Wiese? Gebäude und Straßen speichern tagsüber aufgenommene Energie.",
+"Später können Wände und Boden die Luft erwärmen und Wärmestrahlung abgeben. Eine solche wärmere Stadtregion heißt städtische Wärmeinsel.",
+"Wind, Wetter, Gebäudeform und Vegetation beeinflussen den Unterschied. Auch Verkehr, Geräte und Klimaanlagen geben Energie an die Umgebung ab.",
+"Eine Klimaanlage transportiert Energie aus dem Innenraum nach draußen und fügt elektrische Energie hinzu. Ein kühles Zimmer bedeutet nicht automatisch eine kühlere Straße.",
+"In einer engen Straßenschlucht sehen Oberflächen wenig freien Himmel und tauschen Strahlung mit warmen Wänden aus. Das kann die nächtliche Abkühlung verändern.",
+"Gebäude können Luftströmung behindern oder umlenken. Tagsüber kann dieselbe Bebauung aber hilfreichen Schatten liefern.",
+"Bäume spenden Schatten und können durch Verdunstung kühlen, wenn Wasser verfügbar ist. Eine Maßnahme kann tags und nachts unterschiedlich wirken.",
+"Warum genügt ein einziges Mittagsfoto nicht für eine vollständige Aussage über die Temperatur in der Nacht?",
+"Eine Wärmebildkamera registriert infrarote Strahlung von Oberflächen. Mit Annahmen wird daraus eine Oberflächentemperatur geschätzt.",
+"Ein Luftthermometer misst dagegen seine eigene Temperatur nach Austausch mit der Umgebung. Die warme Hauswand und die Luft davor können verschiedene Temperaturen haben.",
+"Direktes Sonnenlicht kann ein Thermometer zusätzlich erwärmen. Für Luftmessungen braucht es passenden Strahlungsschutz und gute Belüftung.",
+"Für faire Ortsvergleiche zählen gleiche Methode, ähnliche Messhöhe und möglichst gleiche Uhrzeit. Wind und Bewölkung sollten ebenfalls notiert werden.",
+"Wärmebildkarten brauchen vergleichbare Farbskalen. Unterschiedlich viel Rot allein beweist nicht, welcher Ort heißer ist.",
+"Ein schattiger Weg kann angenehmer sein, obwohl die Lufttemperatur kaum anders ist. Weniger direkte Sonne verändert den Strahlungsaustausch des Körpers.",
+"Luftbewegung beeinflusst zusätzlich Wärmeabgabe und Verdunstung an der Haut. Auch heiße Oberflächen in der Umgebung spielen eine Rolle.",
+"Eine Wegkarte sollte daher nicht nur Lufttemperaturen zeigen. Schatten, Sitzgelegenheiten und kurze Wege können ebenfalls wichtig sein.",
+"Zugängliche Übergänge zählen mit: Ein schattiger Umweg hilft wenig, wenn Menschen mit eingeschränkter Beweglichkeit ihn nicht nutzen können.",
+"Eine vorhandene Karte lässt sich am Schreibtisch bewerten. Niemand muss sich für Messungen absichtlich großer Hitze aussetzen.",
+"Entwirf einen schattigen Weg und begründe zwei physikalische Vorteile sowie eine Anforderung an die Zugänglichkeit.",
+"Im Lückentext helfen Wärmeinsel, Energie, Wärmestrahlung, Luftströmung, Verdunstung, Oberflächen, Strahlungsschutz und Farbskala."
+]}

@@ -4,6 +4,27 @@ import type {
   PersonalChatMeta,
   PersonalIndex,
 } from "./personalClient.ts";
+import { activeCompaction, messageAttachmentIds } from "./personalMemory.ts";
+
+/** Text-only save: same chat and message IDs, same attachments, no inference or fork. */
+export function editPersonalMessage(source: PersonalChat, messageId: string, text: string) {
+  const at = source.messages.findIndex((message) => message.id === messageId);
+  if (at < 0) throw new Error("Die Nachricht wurde nicht gefunden.");
+  const before = source.messages[at];
+  if (!text.trim() && !messageAttachmentIds(before).length) {
+    throw new Error("Bitte einen Text eingeben.");
+  }
+  const compact = activeCompaction(source);
+  if (text === before.text) return { chat: source, invalidated: false };
+  const invalidated = !!compact && at >= compact.start && at <= compact.index;
+  const messages = [...source.messages];
+  // Structured speech metadata refers to the old text; play the edited text instead.
+  messages[at] = { ...before, text, speechScene: undefined };
+  return {
+    chat: { ...source, messages, ...(invalidated ? { compaction: undefined } : {}) },
+    invalidated,
+  };
+}
 
 /** Fork a prefix, never mutate the original or copy its future messages. */
 export function personalBranch(
@@ -26,10 +47,10 @@ export function personalBranch(
   );
   if (kind === "edit") {
     if (
-      typeof text !== "string" || text.length > 200000 ||
-      (!text.trim() && !message.images.length)
+      typeof text !== "string" ||
+      (!text.trim() && !messageAttachmentIds(message).length)
     ) {
-      throw new Error("Bitte eine Nachricht bis 200.000 Zeichen eingeben.");
+      throw new Error("Bitte eine Nachricht eingeben.");
     }
     messages[messages.length - 1] = {
       ...messages[messages.length - 1],
@@ -41,10 +62,22 @@ export function personalBranch(
   if (kind !== "branch" && messages.at(-1)?.role !== "user") {
     throw new Error("Zu dieser Antwort fehlt die vorherige eigene Nachricht.");
   }
+  const retained = new Set(messages.flatMap(messageAttachmentIds));
+  const compaction = activeCompaction(source);
   return {
     id: "chat:" + crypto.randomUUID(),
     messages,
     branch: { chatId: source.id, messageId, kind },
+    ...(source.attachments
+      ? {
+        attachments: Object.fromEntries(
+          Object.entries(source.attachments).filter(([id]) => retained.has(id)),
+        ),
+      }
+      : {}),
+    ...(compaction && messages.some(({ id }) => id === compaction.through)
+      ? { compaction: source.compaction }
+      : {}),
   };
 }
 
@@ -66,12 +99,16 @@ export function personalChatIndex(
   index: PersonalIndex,
   chat: PersonalChat,
 ): PersonalIndex {
+  const previous = index.chats.find((row) => row.id === chat.id);
   const meta: PersonalChatMeta = {
     id: chat.id,
-    title: chat.messages.find((message) => message.role === "user")?.text.slice(
-      0,
-      55,
-    ) || "Bilder",
+    title: previous?.customTitle
+      ? previous.title
+      : chat.messages.find((message) => message.role === "user")?.text.slice(
+        0,
+        55,
+      ) || "Anhänge",
+    ...(previous?.customTitle ? { customTitle: true } : {}),
     updatedAt: Date.now(),
     ...(chat.branch ? { branch: chat.branch } : {}),
   };
@@ -82,17 +119,35 @@ export function personalChatIndex(
   };
 }
 
-/** Shared JPEG objects stay alive while any remaining branch uses them. */
+export function renamePersonalChat(
+  index: PersonalIndex,
+  id: string,
+  name: string,
+): PersonalIndex {
+  const title = name.trim().replace(/\s+/g, " ").slice(0, 120);
+  if (!title) {
+    throw new Error("Bitte gib der Unterhaltung oder Abzweigung einen Namen.");
+  }
+  if (!index.chats.some((row) => row.id === id)) {
+    throw new Error("Die Unterhaltung wurde nicht gefunden.");
+  }
+  return {
+    ...index,
+    chats: index.chats.map((row) =>
+      row.id === id ? { ...row, title, customTitle: true } : row
+    ),
+  };
+}
+
+/** Shared attachment objects stay alive while any remaining branch uses them. */
 export function personalUnusedImages(
   removed: PersonalChat,
   remaining: PersonalChat[],
 ): string[] {
   const retained = new Set(
-    remaining.flatMap((chat) =>
-      chat.messages.flatMap((message) => message.images)
-    ),
+    remaining.flatMap((chat) => chat.messages.flatMap(messageAttachmentIds)),
   );
-  return [...new Set(removed.messages.flatMap((message) => message.images))]
+  return [...new Set(removed.messages.flatMap(messageAttachmentIds))]
     .filter((id) => !retained.has(id));
 }
 
@@ -132,4 +187,56 @@ export function personalChatTree(
   }
   for (const chat of chats) if (!seen.has(chat.id)) visit(chat);
   return result;
+}
+
+/** One sidebar entry per root, most recently touched family first. */
+export function personalChatGroups(chats: PersonalChatMeta[]) {
+  const groups: {
+    root: PersonalChatMeta;
+    variants: { chat: PersonalChatMeta; depth: number }[];
+    updatedAt: number;
+  }[] = [];
+  for (const row of personalChatTree(chats)) {
+    if (row.depth === 0) {
+      groups.push({
+        root: row.chat,
+        variants: [],
+        updatedAt: row.chat.updatedAt,
+      });
+    } else {
+      const group = groups.at(-1)!;
+      group.variants.push(row);
+      group.updatedAt = Math.max(group.updatedAt, row.chat.updatedAt);
+    }
+  }
+  return groups.sort((a, b) => b.updatedAt - a.updatedAt);
+}
+
+/** Traverse parents without trusting imported metadata to be an acyclic graph. */
+export function personalChatTrail(chats: PersonalChatMeta[], leaf: string): PersonalChatMeta[] {
+  const byId = new Map(chats.map((row) => [row.id, row]));
+  const seen = new Set<string>();
+  const trail: PersonalChatMeta[] = [];
+  for (let id: string | undefined = leaf; id && !seen.has(id);) {
+    seen.add(id);
+    const entry = byId.get(id);
+    if (!entry) break;
+    trail.unshift(entry);
+    id = entry.branch?.chatId;
+  }
+  return trail;
+}
+
+export function personalBranchOutline(rows: { chat: PersonalChatMeta; depth: number }[]) {
+  const last = new Map<string, string>();
+  const parentKey = ({ chat }: typeof rows[number]) => chat.branch?.chatId ?? "";
+  for (const row of rows) last.set(parentKey(row), row.chat.id);
+  const rails: boolean[] = [];
+  return rows.map((row) => {
+    rails.length = Math.max(0, row.depth - 1);
+    const continues = last.get(parentKey(row)) !== row.chat.id;
+    const upper = rails.slice(-4);
+    rails.push(continues);
+    return { ...row, upper, continues };
+  });
 }

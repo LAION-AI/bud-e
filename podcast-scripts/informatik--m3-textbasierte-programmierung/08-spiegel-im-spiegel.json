@@ -1,0 +1,57 @@
+{
+  "pathFile": "08-spiegel-im-spiegel.json",
+  "title": "Spiegel im Spiegel",
+  "thinkingAfter": [
+    8,
+    18
+  ],
+  "coverage": {
+    "screens": [
+      "Spiegel im Spiegel",
+      "Türme von Hanoi",
+      "Schleife oder Spiegel",
+      "Der Stapel",
+      "Spiegel überall"
+    ],
+    "cloze": [
+      "aufruft",
+      "rekursiv",
+      "Basisfall",
+      "Spiegel",
+      "eins",
+      "null",
+      "beiseite",
+      "um",
+      "hinterher",
+      "sieben",
+      "fünfzehn",
+      "Wahl",
+      "Stack",
+      "RecursionError"
+    ],
+    "compare": "Eine Zählschleife und eine rekursive Funktion zählen beide von 10 bis 0. Vergleiche, wie beide vorgehen – und erkläre, in welchem Fall du welche nimmst.",
+    "reflect": "Wo in deinem Leben steckt Rekursion – Geschichten in Geschichten, Träume in Träumen, Regeln mit Ausnahme der Ausnahme? Sammle drei Beispiele und erkläre jeweils, wo der Abbruch steht."
+  },
+  "turns": [
+    "Du öffnest einen Ordner und findest darin weitere Ordner. Wie durchsucht ein Programm so eine verschachtelte Struktur? Eine überraschende Idee lautet: Löse dieselbe Aufgabe noch einmal, nur für einen kleineren Teil.",
+    "Eine Funktion, die sich selbst aufruft, heißt rekursiv. Rekursion beschreibt also einen Ablauf über weitere Aufrufe derselben Funktion. Das ähnelt einer Puppe, in der eine kleinere Puppe steckt.",
+    "Die kleinste Puppe lässt sich nicht weiter öffnen. Dieser Endfall ist in einem Programm der Basisfall. Ohne erreichbaren Basisfall kann die Kette immer weitergehen, bis eine Grenze der Umgebung erreicht wird.",
+    "Beim Countdown bekommt der nächste Aufruf eine um eins kleinere Zahl. Bei null gibt es keinen weiteren Selbstaufruf. Die Aufgabe wird damit bei jedem Schritt kleiner und erreicht ihr vorgesehenes Ende.",
+    "Ob du eine Zahl vor oder nach dem Selbstaufruf ausgibst, verändert die Reihenfolge. Vorher siehst du den Weg hinunter. Nachher erscheinen die Zahlen beim Zurückkehren wieder von unten nach oben.",
+    "Diese Unterscheidung ist wichtig: Rekursion dreht Ausgaben nicht von selbst um. Entscheidend ist, an welcher Stelle der Ausgabeauftrag steht. Verfolge dafür drei kleine Aufrufe auf einem Blatt Papier.",
+    "Jeder Aufruf wartet mit seinen eigenen Zwischeninformationen auf die Rückkehr des nächsten. Diese wartenden Aufrufe werden in einem Stapel verwaltet. Der englische Fachbegriff dafür lautet Stack.",
+    "Was passiert, wenn eine Funktion sich zwar aufruft, die Zahl dabei aber nie kleiner wird? Welcher Endfall wäre noch erreichbar? Überlege das, bevor du einen solchen Versuch startest.",
+    "Python schützt sich mit einer Grenze für die Rekursionstiefe. Wird sie überschritten, meldet es einen RecursionError. Das ist ein Hinweis auf zu viele verschachtelte Aufrufe, nicht die Aufforderung, den Schutz blind zu erhöhen.",
+    "Das Spiel Türme von Hanoi macht die Idee greifbar. Drei Stäbe, unterschiedlich große Scheiben und eine Regel: Eine große Scheibe darf nie auf einer kleineren liegen.",
+    "Um einen Turm umzusetzen, bringst du erst die kleineren Scheiben beiseite. Dann bewegst du die größte. Danach setzt du den kleineren Turm auf sie. Die Teilaufgabe ist wieder derselbe Turmumzug.",
+    "Eine einzelne Scheibe bildet den einfachen Basisfall. Drei Scheiben benötigen mindestens sieben Züge, vier schon fünfzehn. Mehr Scheiben lassen den Aufwand sehr schnell wachsen.",
+    "Die Zahl der minimalen Züge ist zwei hoch Scheibenzahl minus eins. Die Geschichte vom Tempel mit vierundsechzig Scheiben ist eine Legende. Sie zeigt anschaulich, wie gewaltig exponentielles Wachstum werden kann.",
+    "Du kannst drei verschiedene Münzgrößen als Scheiben verwenden. Notiere jeden Zug und achte auf die Größenregel. So wird aus einer abstrakten Funktionsidee ein tatsächlich nachvollziehbarer Ablauf.",
+    "Wann passt dagegen eine Schleife besser? Oft beim einfachen Zählen oder beim Durchlaufen einer Liste. Rekursion ist besonders übersichtlich, wenn Teilprobleme dieselbe Form wie das ursprüngliche Problem haben.",
+    "Das ist keine starre Grenze der Möglichkeiten. Beide Arten lassen sich grundsätzlich ineinander übersetzen, gegebenenfalls mit einem eigenen Stapel. Verständlichkeit und Aufwand entscheiden, nicht die Behauptung, nur eine sei überhaupt möglich.",
+    "Für den Vergleich erklärst du einen Countdown mit Schleife und einen mit Rekursion. Was verändert sich pro Schritt? Wo steht der Stopp? Und welche Informationen müssen bis zur Rückkehr aufgehoben werden?",
+    "Wo findest du Geschichten in Geschichten oder Ordner in Ordnern? Sammle drei eigene Beispiele und suche jeweils das Ende der Verschachtelung. Nicht jede bloße Wiederholung ist schon Rekursion.",
+    "Auch Selbstbezug allein reicht nicht. Ein Film über einen Film kann eine Analogie sein; eine rekursive Problemlösung braucht einen klaren Ablauf und einen erreichbaren Endfall. Benenne, wo dein Vergleich passt und wo nicht.",
+    "Du kannst jetzt hinter eine verschachtelte Struktur schauen. Die große Frage wird in kleine gleichartige Fragen zerlegt. Mit einem klaren Basisfall findest du nicht nur hinein, sondern auch zuverlässig wieder heraus."
+  ]
+}

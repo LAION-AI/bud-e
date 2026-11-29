@@ -6,7 +6,9 @@
 // text worth reading is rarely finished in one sitting.
 
 import type { ComponentChildren } from "preact";
-import { useEffect, useRef, useState } from "preact/hooks";
+import { useEffect, useMemo, useRef, useState } from "preact/hooks";
+import LearningPodcast, { PodcastIcon } from "./LearningPodcast.tsx";
+import { podcastForLanguage } from "../utils/learningAudio.ts";
 import { learningContent } from "../internalization/learning-content.ts";
 import { printWorksheet } from "../utils/worksheet.ts";
 import {
@@ -14,8 +16,9 @@ import {
   learningDiagramUrl,
 } from "../utils/learningDiagrams.ts";
 import { learningStages, subjectsForStage } from "../utils/learningStages.ts";
+import { createLearningSearch, type LearningSearchHit } from "../utils/learningSearch.ts";
 import {
-  learningPathQuery,
+  learningPathShareUrl,
   type LearningPathTarget,
 } from "../utils/learningPathLinks.ts";
 import {
@@ -137,6 +140,8 @@ export default function LearningModal({
   const [showResume, setShowResume] = useState(false);
   /** Which stage tab the module grid shows ("sek1" unless told otherwise). */
   const [levelKey, setLevelKey] = useState<string>("sek1");
+  const [searchQuery, setSearchQuery] = useState("");
+  const [searchAllStages, setSearchAllStages] = useState(false);
 
   const scrollRef = useRef<HTMLElement | null>(null);
 
@@ -156,6 +161,15 @@ export default function LearningModal({
   );
   const [manualUrl, setManualUrl] = useState("");
   const initialHandled = useRef(false);
+  const searchIndex = useMemo(() => createLearningSearch(catalogue, lang), [catalogue, lang]);
+  const searchHits = useMemo(() => searchIndex.search(searchQuery, {
+    level: searchAllStages ? undefined : levelKey,
+  }), [searchIndex, searchQuery, searchAllStages, levelKey]);
+  const searching = searchQuery.trim().length > 0;
+  const chooseLevel = (level: string) => {
+    setLevelKey(level);
+    setSearchAllStages(false);
+  };
 
   useEffect(() => {
     let alive = true;
@@ -182,6 +196,7 @@ export default function LearningModal({
   const subject = catalogue.find((s) => s.key === subjectKey) ?? null;
   const module = subject?.modules.find((m) => m.key === moduleKey) ?? null;
   const path = module?.paths.find((p) => p.key === pathKey) ?? null;
+  const podcast = podcastForLanguage(path?.podcast, lang);
   const screen: Screen | null = path?.screens[screenIndex] ?? null;
   /** The exercises live on a screen of their own, right after the content. */
   const hasExercises = (path?.exercises?.length ?? 0) > 0;
@@ -218,6 +233,7 @@ export default function LearningModal({
     setLevelKey(nextModule.level ?? "sek1");
     setPathKey(nextPath.key);
     setScreenIndex(at);
+    scrollRef.current?.scrollTo({ top: 0 });
     setShowResume(false);
     remember({
       ...progress,
@@ -253,13 +269,14 @@ export default function LearningModal({
 
   const copyShareLink = async () => {
     if (!subject || !module || !path) return;
-    const url = `${globalThis.location.origin}/${
-      learningPathQuery({
+    const url = learningPathShareUrl(
+      {
         subject: subject.key,
         module: module.key,
         path: path.key,
-      })
-    }`;
+      },
+      globalThis.location.href,
+    );
     setManualUrl(url);
     try {
       if (!globalThis.navigator.clipboard?.writeText) {
@@ -306,6 +323,10 @@ export default function LearningModal({
   const leaveReader = () => {
     setPathKey(null);
     setScreenIndex(0);
+    if (searching) {
+      setSubjectKey(null);
+      setModuleKey(null);
+    }
   };
 
   // Escape steps back through the levels before it closes the whole modal,
@@ -313,6 +334,11 @@ export default function LearningModal({
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
       if (e.key === "Escape") {
+        if (!pathKey && searchQuery) {
+          e.preventDefault();
+          setSearchQuery("");
+          return;
+        }
         if (pathKey) leaveReader();
         else if (moduleKey) setModuleKey(null);
         else if (subjectKey) setSubjectKey(null);
@@ -327,7 +353,7 @@ export default function LearningModal({
     };
     globalThis.addEventListener("keydown", onKey);
     return () => globalThis.removeEventListener("keydown", onKey);
-  }, [onClose, pathKey, moduleKey, subjectKey, screenIndex, progress]);
+  }, [onClose, pathKey, moduleKey, subjectKey, screenIndex, progress, searchQuery]);
 
   // Searched in the catalogue actually shown, so a path from a dropped-in
   // file can be resumed as well as a built-in one.
@@ -395,6 +421,15 @@ export default function LearningModal({
             >
               <PrintIcon />
             </button>
+          )}
+
+          {podcast && (
+            <a href={podcast.src} download={podcast.filename}
+              title={lang === "de" ? "Podcast als MP3 herunterladen" : "Download podcast as MP3"}
+              aria-label={lang === "de" ? "Podcast als MP3 herunterladen" : "Download podcast as MP3"}
+              class="p-1.5 rounded hover:bg-white/15 shrink-0">
+              <PodcastIcon />
+            </a>
           )}
 
           {path && (
@@ -471,13 +506,75 @@ export default function LearningModal({
 
         {/* -------------------------------------------------------- body */}
         <main ref={scrollRef} class="flex-1 overflow-y-auto bg-slate-100">
-          {!subject && (
+          {!path && (
+            <div class="max-w-5xl mx-auto px-4 pt-6">
+              <label for="learning-path-search" class="block text-sm font-semibold text-slate-800">
+                {t("searchLabel")}
+              </label>
+              <div class="mt-2 flex items-center gap-2 rounded-xl border border-slate-300 bg-white px-3 shadow-sm focus-within:ring-2 focus-within:ring-blue-500">
+                <span aria-hidden="true">🔎</span>
+                <input
+                  id="learning-path-search"
+                  type="search"
+                  autoComplete="off"
+                  value={searchQuery}
+                  onInput={(event) => {
+                    const value = event.currentTarget.value;
+                    if (value.trim() && !searching) {
+                      setSubjectKey(null);
+                      setModuleKey(null);
+                    }
+                    setSearchQuery(value);
+                  }}
+                  placeholder={t("searchPlaceholder")}
+                  aria-describedby="learning-search-hint"
+                  class="w-full min-w-0 bg-transparent py-3 text-base text-slate-900 outline-none [&::-webkit-search-cancel-button]:hidden"
+                />
+                {searchQuery && (
+                  <button type="button" onClick={() => setSearchQuery("")}
+                    aria-label={t("searchClear")} title={t("searchClear")}
+                    class="shrink-0 rounded p-2 text-slate-500 hover:bg-slate-100">
+                    <CloseIcon />
+                  </button>
+                )}
+              </div>
+              <div class="mt-2 flex flex-wrap items-center justify-between gap-2 text-xs text-slate-600">
+                <p id="learning-search-hint">{t("searchHint")}</p>
+                <label class="flex cursor-pointer items-center gap-2 py-1 text-sm">
+                  <input type="checkbox" checked={searchAllStages}
+                    onChange={(event) => setSearchAllStages(event.currentTarget.checked)}
+                    class="h-4 w-4 accent-blue-600" />
+                  {t("searchAllStages")}
+                </label>
+              </div>
+              {searching && (
+                <section aria-label={t("searchResults")} class="pb-8">
+                  <StageTabs levels={learningStages(catalogue)} active={levelKey} onLevel={chooseLevel} t={t} />
+                  <p role="status" aria-live="polite" aria-atomic="true" class="mt-4 text-sm text-slate-600">
+                    {catalogueReady
+                      ? t("searchCount").replace("{count}", String(searchHits.length)) + " · " +
+                        (searchAllStages ? t("searchAllStagesShort") : levelLabel(levelKey, t))
+                      : t("searchLoading")}
+                  </p>
+                  {searchHits.length
+                    ? <SearchResults hits={searchHits} t={t} L={L} lang={lang}
+                      onOpen={(hit) => openPath(hit.subject, hit.module, hit.path)} />
+                    : catalogueReady && (
+                      <div class="mt-4 rounded-xl border border-slate-200 bg-white p-5 text-slate-700">
+                        {t("searchEmpty")}
+                      </div>
+                    )}
+                </section>
+              )}
+            </div>
+          )}
+          {!searching && !subject && (
             <SubjectGrid
               t={t}
               L={L}
               catalogue={catalogue}
               levelKey={levelKey}
-              onLevel={setLevelKey}
+              onLevel={chooseLevel}
               resume={resumeTarget}
               showResume={showResume}
               resumeScreen={progress.lastPath
@@ -498,14 +595,14 @@ export default function LearningModal({
             />
           )}
 
-          {subject && !module && !path && (
+          {!searching && subject && !module && !path && (
             <ModuleGrid
               t={t}
               L={L}
               subject={subject}
               progress={progress}
               levelKey={levelKey}
-              onLevel={setLevelKey}
+              onLevel={chooseLevel}
               onOpen={(m) => {
                 setLevelKey(m.level ?? "sek1");
                 setModuleKey(m.key);
@@ -513,7 +610,7 @@ export default function LearningModal({
             />
           )}
 
-          {subject && module && !path && (
+          {!searching && subject && module && !path && (
             <PathGrid
               t={t}
               L={L}
@@ -545,6 +642,8 @@ export default function LearningModal({
             />
           )}
         </main>
+
+        {podcast && <LearningPodcast key={`${subjectKey}/${moduleKey}/${pathKey}/${podcast.src}`} podcast={podcast} lang={lang} />}
 
         {/* ------------------------------------------------------- footer */}
         {path && (
@@ -596,6 +695,42 @@ export default function LearningModal({
         )}
       </div>
     </div>
+  );
+}
+
+function SearchResults({ hits, t, L, lang, onOpen }: {
+  hits: LearningSearchHit[];
+  t: (key: string) => string;
+  L: (value: { de: string; en: string }) => string;
+  lang: string;
+  onOpen: (hit: LearningSearchHit) => void;
+}) {
+  return (
+    <ol class="mt-4 grid gap-3" aria-label={t("searchResults")}>
+      {hits.map((hit) => (
+        <li key={`${hit.subject.key}/${hit.module.key}/${hit.path.key}`}>
+          <button type="button" data-learning-search-result={hit.path.key}
+            onClick={() => onOpen(hit)}
+            class="w-full rounded-xl border border-slate-200 bg-white p-4 text-left shadow-sm transition-colors hover:border-blue-400 hover:bg-blue-50 focus-visible:outline-blue-500">
+            <span class="flex items-start gap-3">
+              <span class="shrink-0 text-2xl" aria-hidden="true">{hit.path.icon}</span>
+              <span class="min-w-0 flex-1">
+                <span class="block text-xs text-slate-500">
+                  {L(hit.subject.title)} · {L(hit.module.title)} · {levelLabel(hit.module.level ?? "sek1", t)}
+                </span>
+                <span class="mt-1 block text-lg font-semibold text-slate-900">{L(hit.path.title)}</span>
+                <span class="mt-1 block break-words text-sm leading-relaxed text-slate-600">{hit.excerpt}</span>
+                <span class="mt-2 block text-xs text-slate-500">
+                  {hit.path.minutes} {t("minutes")} · {hit.path.screens.length} {t("screens")}
+                  {podcastForLanguage(hit.path.podcast, lang) ? " · 🎧 " + t("searchPodcast") : ""}
+                </span>
+              </span>
+              <span aria-hidden="true" class="shrink-0 text-blue-600">→</span>
+            </span>
+          </button>
+        </li>
+      ))}
+    </ol>
   );
 }
 
@@ -1271,7 +1406,7 @@ function CodeBox({ text: code, caption, lang }: {
             : (german ? "Kopieren" : "Copy")}
         </button>
       </figcaption>
-      <pre class="overflow-x-auto px-3 py-2 text-sm leading-relaxed"><code>{code}</code></pre>
+      <pre class="overflow-x-auto whitespace-pre-wrap break-words [overflow-wrap:anywhere] px-3 py-2 text-sm leading-relaxed"><code>{code}</code></pre>
       {copyState === "failed" && (
         <p
           role="status"

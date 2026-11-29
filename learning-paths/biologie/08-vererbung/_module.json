@@ -1,0 +1,14 @@
+{
+  "key": "08-vererbung",
+  "title": {
+    "de": "Vererbung und Information",
+    "en": "Inheritance and information"
+  },
+  "description": {
+    "de": "Warum Lebewesen sich ähneln und trotzdem verschieden sind.",
+    "en": "Why organisms resemble each other while remaining different."
+  },
+  "icon": "🧬",
+  "accent": "indigo",
+  "level": "sek1"
+}

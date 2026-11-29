@@ -1,0 +1,286 @@
+{
+  "key": "b1-p04-warum-geht-ein-hefeteig-auf",
+  "title": {
+    "de": "Warum geht ein Hefeteig auf?",
+    "en": "Why does yeast dough rise?"
+  },
+  "summary": {
+    "de": "Im Brotteig leisten winzige Hefezellen sichtbare Arbeit: Finde heraus, woher seine Gasblasen kommen.",
+    "en": "Tiny yeast cells visibly change bread dough: find out where its bubbles come from."
+  },
+  "icon": "🌱",
+  "accent": "emerald",
+  "minutes": 20,
+  "screens": [
+    {
+      "key": "entdecken-1",
+      "title": {
+        "de": "Sind die Blasen ein Zeichen von Leben?",
+        "en": "Do bubbles always indicate life?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Im Brotteig leisten winzige Hefezellen sichtbare Arbeit: Finde heraus, woher seine Gasblasen kommen. Hefe ist ein einzelliger Pilz. Ihre Zellen können Zucker umsetzen und dabei Kohlenstoffdioxid bilden. Dieses Gas lockert einen Teig. Blasen allein beweisen aber keine lebende Hefe: Auch Backpulver kann Gas freisetzen. Du brauchst eine Erklärung des jeweiligen Vorgangs, nicht nur eine ähnliche Beobachtung.",
+            "en": "Tiny yeast cells visibly change bread dough: find out where its bubbles come from. Yeast is a single-celled fungus. Its cells can process sugar and produce carbon dioxide, loosening dough. But baking powder also releases gas. Similar bubbles do not prove the same process."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Warum beweisen Blasen allein noch keine lebende Hefe? Nenne die zweite Erklärung. Ein Satz oder eine kleine Skizze reicht.",
+            "en": "Why do bubbles alone not prove living yeast? Name the alternative explanation. One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-2",
+      "title": {
+        "de": "Was bedeutet Gärung?",
+        "en": "What does fermentation mean?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Bei der alkoholischen Gärung entstehen aus Zucker unter anderem Ethanol und Kohlenstoffdioxid. Dabei gewinnen Hefezellen eine begrenzte Menge nutzbarer Energie. Diese Stoffumwandlung kann ohne Sauerstoff weiterlaufen. Sie ist nicht dasselbe wie vollständige Zellatmung und liefert unter vergleichbaren Bedingungen weniger Energie pro umgesetztem Zucker.",
+            "en": "Alcoholic fermentation produces ethanol and carbon dioxide from sugar and supplies limited usable energy. It can continue without oxygen and yields less energy per sugar than complete cellular respiration."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Welche Produkte der Gärung erklären die Blasen, und woher kommt ihr Material? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "Which fermentation product explains the bubbles, and where does its material come from? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-3",
+      "title": {
+        "de": "Warum hängt die Wirkung von Bedingungen ab?",
+        "en": "Why do conditions matter?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Temperatur und Stoffangebot beeinflussen lebende Zellen. Sehr ungünstige Bedingungen können ihre Arbeit vermindern oder sie schädigen. Aus schnellerer Gasbildung folgt nicht immer gesünderes Wachstum. Vergleiche Bedingungen systematisch und unterscheide Messsignal und Erklärung. Für reale Untersuchungen gelten schulische Hygiene- und Sicherheitsregeln.",
+            "en": "Temperature and nutrient supply affect living cells. Unfavourable conditions can reduce activity or damage them. Faster gas production does not always mean healthier growth. Distinguish measured signals from explanations."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Warum wäre schnelleres Blubbern allein kein Beweis für gesünderes Hefewachstum? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "Why would faster bubbling alone not prove healthier yeast growth? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-4",
+      "title": {
+        "de": "Warum sind Mikroorganismen nicht nur Krankheitserreger?",
+        "en": "Why are microorganisms not just pathogens?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Lebensmittelherstellung nutzt zahlreiche Mikroorganismen. Manche helfen bei Brot oder anderen fermentierten Lebensmitteln; andere können Lebensmittel verderben. Nützlich oder problematisch hängt von Art und Situation ab. Hier erklärst du das Prinzip, nicht die Herstellung alkoholischer Getränke. Eine kleine Zelle kann große Veränderungen in einem Lebensmittel bewirken.",
+            "en": "Food production uses many microorganisms; others spoil food. Their role depends on species and situation. This lesson explains a principle, not alcoholic-drink production. Tiny cells can substantially change food."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Nenne einen nützlichen und einen problematischen Zusammenhang mit Mikroorganismen in Lebensmitteln. Ein Satz oder eine kleine Skizze reicht.",
+            "en": "Name one useful and one problematic role of microorganisms in food. One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "zusammenhaenge",
+      "title": {
+        "de": "Was kannst du jetzt erklären?",
+        "en": "What can you explain now?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Zurück zur Einstiegsfrage: „Warum geht ein Hefeteig auf?“ Die Merktabelle verbindet die vier Erklärungen. Wähle zwei davon und zeige, wie sie dir beim Beantworten helfen.",
+            "en": "Return to the opening question: “Why does yeast dough rise?” The memory table connects four explanations. Choose two and show how they help you answer it."
+          }
+        },
+        {
+          "kind": "table",
+          "caption": {
+            "de": "Vier Zusammenhänge zum Merken",
+            "en": "Four connections to remember"
+          },
+          "head": [
+            {
+              "de": "Deine Frage",
+              "en": "Your question"
+            },
+            {
+              "de": "Die wichtige Idee",
+              "en": "The important idea"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "de": "Sind die Blasen ein Zeichen von Leben?",
+                "en": "Do bubbles always indicate life?"
+              },
+              {
+                "de": "Hefe ist ein einzelliger Pilz.",
+                "en": "Yeast is a single-celled fungus."
+              }
+            ],
+            [
+              {
+                "de": "Was bedeutet Gärung?",
+                "en": "What does fermentation mean?"
+              },
+              {
+                "de": "Bei der alkoholischen Gärung entstehen aus Zucker unter anderem Ethanol und Kohlenstoffdioxid.",
+                "en": "Alcoholic fermentation produces ethanol and carbon dioxide from sugar and supplies limited usable energy."
+              }
+            ],
+            [
+              {
+                "de": "Warum hängt die Wirkung von Bedingungen ab?",
+                "en": "Why do conditions matter?"
+              },
+              {
+                "de": "Temperatur und Stoffangebot beeinflussen lebende Zellen.",
+                "en": "Temperature and nutrient supply affect living cells."
+              }
+            ],
+            [
+              {
+                "de": "Warum sind Mikroorganismen nicht nur Krankheitserreger?",
+                "en": "Why are microorganisms not just pathogens?"
+              },
+              {
+                "de": "Lebensmittelherstellung nutzt zahlreiche Mikroorganismen.",
+                "en": "Food production uses many microorganisms; others spoil food."
+              }
+            ]
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "🧩",
+          "title": {
+            "de": "Dein nächster Schritt",
+            "en": "Your next step"
+          },
+          "text": {
+            "de": "Beantworte die Einstiegsfrage mit zwei passenden Fachbegriffen. Ergänze ein eigenes Beispiel oder eine Frage, die noch offen ist. Danach kommen die drei Abschlussaufgaben.",
+            "en": "Answer the opening question using two relevant terms. Add your own example or an unresolved question. The three final activities follow next."
+          }
+        },
+        {
+          "kind": "sources",
+          "items": [
+            {
+              "label": {
+                "de": "Hamburg: Biologie, Gymnasium",
+                "en": "Hamburg: biology curriculum"
+              },
+              "url": "https://dokumente.hamburg.de/resource/blob/798502/841e2c216f485a6f79d3e6705a65294d/biologie-data.pdf#page=23"
+            },
+            {
+              "label": {
+                "de": "Hamburg: Biologie, Stadtteilschule",
+                "en": "Hamburg: comprehensive school biology"
+              },
+              "url": "https://dokumente.hamburg.de/resource/blob/798368/4a4ae47a31b14fb40d06d07b4ebfe405/biologie-data.pdf#page=26"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "kind": "cloze",
+      "title": {
+        "de": "1. Lückentext",
+        "en": "1. Fill in the blanks"
+      },
+      "intro": {
+        "de": "Ergänze die acht Lücken mit passenden Begriffen aus den Erklärungen. Du darfst zurückblättern.",
+        "en": "Complete the eight gaps using terms from the explanations. You may look back."
+      },
+      "text": {
+        "de": "Zur Erinnerung: ___ ist ein einzelliger ___. Ihre ___ können Zucker umsetzen und dabei Kohlenstoffdioxid bilden. Bei der alkoholischen ___ entstehen aus Zucker unter anderem ___ und Kohlenstoffdioxid. ___ und Stoffangebot beeinflussen lebende Zellen. ___ nutzt zahlreiche ___.",
+        "en": "Remember: ___ is a single-celled ___. Its ___ can process sugar and produce carbon dioxide, loosening dough. Alcoholic ___ produces ___ and carbon dioxide from sugar and supplies limited usable energy. ___ and nutrient supply affect living cells. ___ uses many ___; others spoil food."
+      }
+    },
+    {
+      "kind": "compare",
+      "title": {
+        "de": "2. Erklären und vergleichen",
+        "en": "2. Explain and compare"
+      },
+      "intro": {
+        "de": "Erkläre den Zusammenhang in drei bis fünf Sätzen. Nutze passende Begriffe und begründe deine Antwort.",
+        "en": "Explain the connection in three to five sentences. Use relevant terms and justify your answer."
+      },
+      "text": {
+        "de": "Vergleiche Hefe und Backpulver: Beide können einen Teig lockern. Erkläre, warum derselbe sichtbare Effekt nicht denselben Vorgang beweist.",
+        "en": "Compare yeast and baking powder: both can make dough rise. Explain why the same visible effect does not establish the same process."
+      }
+    },
+    {
+      "kind": "reflect",
+      "title": {
+        "de": "3. Deine Idee für den Alltag",
+        "en": "3. Your idea for everyday life"
+      },
+      "intro": {
+        "de": "Entwickle eine eigene Idee und begründe sie. Mehrere Antworten sind möglich; entscheidend ist deine nachvollziehbare Erklärung.",
+        "en": "Develop and justify your own idea. Several answers are possible; what matters is your reasoning."
+      },
+      "text": {
+        "de": "Schreibe ein sachliches Etikett für ein fiktives Backprojekt.",
+        "en": "Write a factual information label for a supervised fictional baking project."
+      }
+    }
+  ]
+}

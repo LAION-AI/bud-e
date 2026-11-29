@@ -1,0 +1,36 @@
+{
+  "pathFile": "computer-und-eva.json",
+  "title": "Was passiert zwischen Klick und Bildschirm?",
+  "thinkingAfter": [7, 17],
+  "coverage": {
+    "screens": ["Außen anfassen, innen verstehen", "EVA hat nichts mit einem Vornamen zu tun", "Kurz merken oder dauerhaft behalten?"],
+    "cloze": ["Hardware", "Software", "Prozessor", "Verarbeitung", "Ausgabe", "Arbeitsspeicher", "dauerhafter Speicher", "Betriebssystem"],
+    "compare": "An einem Beispiel Eingabe und Ausgabe eines Touchscreens erklären und begründen, warum das Spielprogramm selbst Software statt Hardware ist.",
+    "reflect": "Einen hilfreichen Computer für die Schule erfinden und dessen Eingabe, Verarbeitung und Ausgabe beschreiben."
+  },
+  "turns": [
+    "Du tippst ein Wort und siehst es auf dem Bildschirm. Zwischen deinen Fingern und dem sichtbaren Ergebnis arbeiten verschiedene Teile zusammen.",
+    "Die anfassbaren Teile eines Computers heißen Hardware. Software sind dagegen Programme und ihre Anweisungen, also nicht einfach ein weiteres Gehäuseteil.",
+    "Eine Tastatur und eine Maus nehmen Eingaben entgegen. Der Bildschirm zeigt Ausgaben. Und auch ein Smartphone oder eine Spielkonsole ist ein Computer.",
+    "Im Gerät verarbeitet der Prozessor Anweisungen. Die Hauptplatine verbindet viele Bauteile miteinander, und ein Grafikchip hilft beim Berechnen von Bildern.",
+    "Ganz wichtig: Öffne für diesen Lernpfad weder ein Gerät noch ein Netzteil. Bilder und Beschreibungen reichen für unsere Untersuchung völlig aus.",
+    "Nenne an deinem Gerät zwei Hardwareteile und ein Programm. Begründe, was davon ein körperliches Bauteil und was eine Sammlung von Anweisungen ist.",
+    "Wie wird aus einer Eingabe eigentlich eine Ausgabe? Denk zuerst an einen Taschenrechner und an die Aufgabe sieben plus fünf.",
+    "Du gibst sieben plus fünf ein. Der Taschenrechner verarbeitet diese Eingabe und zeigt zwölf an. Das ist ein Beispiel für EVA.",
+    "EVA steht für Eingabe, Verarbeitung und Ausgabe. Diese drei Wörter helfen dir zu beschreiben, was zwischen einer Handlung und einem Ergebnis geschieht.",
+    "Auch im Spiel kannst du das beobachten. Ein Tastendruck ist die Eingabe; das Programm verarbeitet ihn nach Regeln, und die Figur bewegt sich sichtbar.",
+    "Ein Mikrofon kann Ton als Eingabe aufnehmen. Ein Lautsprecher kann Ton ausgeben. Nicht jedes Gerät hat dabei nur eine einzige Aufgabe.",
+    "Ein Touchscreen kann beides: Er zeigt etwas an und erkennt Berührungen. Welche dieser beiden Handlungen gehört jeweils zur Ausgabe und welche zur Eingabe?",
+    "Für die Vergleichsaufgabe wählst du ein eigenes Beispiel und erklärst beide Aufgaben. Begründe auch, warum das Spielprogramm selbst keine Hardware ist.",
+    "Beim Fotografieren mit einem Smartphone kannst du ebenfalls nach Eingabe, Verarbeitung und Ausgabe fragen. Beschreibe den Ablauf in deinen eigenen Worten.",
+    "Nun schreibst du einen wichtigen Text. Warum solltest du ihn bewusst speichern, bevor du das Gerät ausschaltest?",
+    "Der Arbeitsspeicher hält Daten bereit, mit denen der Computer gerade arbeitet. Ohne Strom bleiben diese Daten dort normalerweise nicht erhalten.",
+    "Eine SSD oder ein anderer dauerhafter Speicher bewahrt gespeicherte Dateien dagegen auch nach dem Ausschalten. Speichern und bloßes Schließen sind nicht automatisch dasselbe.",
+    "Erkläre den Unterschied selbst mit den Wörtern Arbeitsspeicher und dauerhafter Speicher. Woran würdest du erkennen, dass du deine Datei bewusst gesichert hast?",
+    "Das Betriebssystem verwaltet unter anderem Dateien, Geräte und laufende Programme. Es hilft dabei, dass verschiedene Aufgaben auf dem Gerät organisiert werden.",
+    "Kein einzelnes Bauteil ist der ganze Computer. Hardware und Software wirken zusammen, und verschiedene Teile übernehmen dabei unterschiedliche Aufgaben.",
+    "Im Lückentext begegnen dir Hardware, Software und Prozessor. Dazu kommen Verarbeitung, Ausgabe, Arbeitsspeicher, dauerhafter Speicher und Betriebssystem.",
+    "Für die letzte Aufgabe erfindest du einen hilfreichen Computer für deine Schule. Welche Eingabe nimmt er auf, was verarbeitet er und was gibt er aus?",
+    "Es geht um deine begründete Idee, nicht um eine einzige Musterantwort. Mit EVA kannst du deinen Vorschlag verständlich erklären, ohne irgendein Gerät zu öffnen."
+  ]
+}

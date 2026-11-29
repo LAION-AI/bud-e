@@ -1,0 +1,57 @@
+{
+  "pathFile": "03-veraenderung-wird-spannung.json",
+  "title": "Warum reagiert eine Spule auf Veränderung?",
+  "thinkingAfter": [
+    8,
+    16,
+    24
+  ],
+  "coverage": {
+    "screens": [
+      "Nicht nur das Feld, auch die Fläche zählt",
+      "Ein elektrisches Feld kann im Kreis wirken",
+      "Die Gegenwirkung bewahrt die Energiebilanz",
+      "Eine Spule reagiert auf ihren eigenen Strom"
+    ],
+    "cloze": [
+      "magnetische Fluss",
+      "Induktionsspannung",
+      "Faraday",
+      "Wirbelfeld",
+      "Lenz",
+      "Wirbelströme",
+      "Selbstinduktion",
+      "Feld"
+    ],
+    "compare": "Ruhende Spule bei konstantem Fluss und Spule bei Flussänderung vergleichen; Lenzsche Regel und Selbstinduktion erklären.",
+    "reflect": "Eine Museumsstation über berührungsarmes Bremsen oder Feldenergie samt Energiequelle und Sicherheitsaspekt entwerfen."
+  },
+  "turns": [
+    "Ein Magnet neben einer Spule erzeugt nicht automatisch eine dauernde Induktionsspannung. Entscheidend ist die Änderung des magnetischen Flusses.",
+    "Der Fluss berücksichtigt magnetische Flussdichte, durchsetzte Fläche und Orientierung. Feldlinien sind eine Darstellung und keine realen Fäden.",
+    "Für ein homogenes Feld gilt: Fluss gleich B mal Fläche A mal Kosinus Alpha. Alpha ist der Winkel zwischen Feld und Flächennormale. Der Fluss wird in Weber angegeben.",
+    "Die Flächennormale steht senkrecht auf der Fläche. Feldstärke, Fläche oder Orientierung zu ändern kann den Fluss verändern.",
+    "Eine Schleife kann sich im gleichbleibenden Feld drehen und dadurch ihren Fluss ändern. Ein größerer, aber zeitlich konstanter Fluss genügt nicht für dauernde Induktionsspannung.",
+    "Faradays Induktionsgesetz verknüpft eine Flussänderung mit einer elektrischen Wirkung entlang einer geschlossenen Kurve.",
+    "Eine Leiterschleife macht diese Wirkung messbar. Ein zeitlich veränderliches Magnetfeld kann ein elektrisches Wirbelfeld erzeugen.",
+    "Dieses lässt sich nicht überall wie ein elektrostatisches Feld allein durch Potenzialhöhen beschreiben. Eine antreibende Wirkung kann entlang einer geschlossenen Kurve bestehen.",
+    "Für N Windungen ist die mittlere Induktionsspannung minus N mal Flussänderung geteilt durch die dafür benötigte Zeit.",
+    "Für den momentanen Wert steht anstelle des Quotienten die zeitliche Ableitung des Flusses. Schnellere Änderung desselben Flusses ergibt einen größeren Spannungsbetrag.",
+    "Das Minuszeichen steht für die Gegenwirkung. Ein Generator überträgt mechanische Energie und erzeugt sie nicht unbegrenzt aus einem Magnetfeld.",
+    "Ein induzierter Strom erzeugt seinerseits ein Magnetfeld. Nach der Lenzschen Regel wirkt es der verursachenden Flussänderung entgegen.",
+    "Das bedeutet nicht, dass das neue Feld immer gegen das alte zeigt. Bei abnehmendem Fluss kann es helfen, den vorhandenen Fluss aufrechtzuerhalten.",
+    "Bei zunehmendem Fluss kann es den Zuwachs abschwächen. Entscheidend für die Richtung ist also, was sich gerade verändert.",
+    "Wird ein Magnet erst in eine Spule hinein und dann heraus bewegt, wechselt bei gleichem Anschluss die Richtung des induzierten Stroms.",
+    "Auch in Metallflächen können geschlossene Wirbelströme entstehen. Eine Wirbelstrombremse wandelt dabei Bewegungsenergie vor allem in thermische Energie um.",
+    "Ein Dynamo lässt sich unter elektrischer Last schwerer drehen. Elektrische und mechanische Gegenwirkung gehören zur Energiebilanz.",
+    "Ändert sich der Strom einer Spule, verändert sich auch ihr eigenes Magnetfeld. In derselben Anordnung entsteht eine Spannung gegen diese Stromänderung.",
+    "Das heißt Selbstinduktion. Die Spule verhindert nicht jeden Strom; bei konstantem Strom verschwindet die induktive Gegenwirkung gegen die Änderung.",
+    "Der reale Drahtwiderstand bleibt. Die Induktivität L wird in Henry angegeben und hängt von Windungszahl, Geometrie und Kernmaterial der gesamten Anordnung ab.",
+    "Bei konstantem L gilt für die induzierte Spannung: minus L mal die momentane Änderungsrate des Stroms pro Zeit. Die magnetische Energie ist ein Halb mal L mal Strom zum Quadrat.",
+    "In einer langen idealen Luftspule ist B näherungsweise magnetische Feldkonstante mal Windungszahl mal Strom geteilt durch Spulenlänge.",
+    "Ein großer konstanter Strom erzeugt also nicht automatisch eine große Induktionsspannung. Für diese zählt die Stromänderung.",
+    "Beim Abschalten muss gespeicherte Feldenergie abgegeben werden; eine schnelle Stromänderung kann hohe Spannungen erzeugen. Reale Schaltungen werden nicht geöffnet.",
+    "Vergleiche eine ruhende Spule bei konstantem Fluss mit einer bei verändertem Fluss. Warum lässt Selbstinduktion trotzdem einen konstanten Strom zu?",
+    "Entwirf eine Museumsstation über berührungsarmes Bremsen oder Feldenergie. Benenne Wirkung, Energiequelle und einen leicht übersehenen Sicherheitsaspekt."
+  ]
+}

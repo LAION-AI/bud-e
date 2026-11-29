@@ -1,0 +1,33 @@
+{
+  "pathFile": "05-bau-dir-ein-netz.json",
+  "title": "Bau dir ein Netz",
+  "thinkingAfter": [7, 15],
+  "coverage": {
+    "screens": ["Filius als erlaubte Simulation, zwei Rechner und Switch, gleiche Maske und Ping", "Zweites Subnetz, Router-Schnittstellen und beidseitiges Gateway", "Gezielte Einzelfehler, Beobachtungsprotokoll und Grenzen verallgemeinerter Fehlerbilder", "Heimnetzplanung mit Funk/Kabel/Gastnetz, Datenraten und Ausfallvorsorge ohne Null-Latenz-Garantie"],
+    "cloze": ["Switch", "Subnetz", "Router", "Adresse", "Gateway", "Nachbarn", "Subnetzmaske", "zeitweise", "ping", "zusehen"],
+    "compare": "Zwei Subnetze mit je zwei Rechnern bauen und Gatewayfehler gegenüber Adresskonflikt vergleichen",
+    "reflect": "Offene Veröffentlichung gegenüber zentraler Vorabgenehmigung aus mehreren Perspektiven beurteilen"
+  },
+  "turns": [
+    "Du möchtest verstehen, warum ein Netz funktioniert? Dann bau ein kleines Modell davon. In einer Simulation kannst du Verbindungen und Einstellungen verändern, ohne das echte Schulnetz durcheinanderzubringen. Ein absichtlich eingebauter Fehler wird hier zu einer Frage, die du selbst untersuchen kannst.",
+    "Der Lernpfad verwendet Filius. Nutze eine von der Lehrkraft bereitgestellte oder ausdrücklich erlaubte Version. Der Quellenlink führt zum Projekt. Installiere nichts ungefragt und verändere keine echten Router. Die folgenden Experimente gehören in das simulierte Netz.",
+    "Beginne mit zwei Rechnern und einem Switch im Netzwerkmodell. Verbinde beide Rechner mit diesem Switch und übernimm die verschiedenen Beispieladressen aus dem Lernpfad. Beide erhalten dieselbe passende Netzmaske und liegen dadurch im gleichen lokalen Netz.",
+    "Starte den vorgesehenen Simulationsbetrieb und öffne auf einem Modellrechner das Befehlsfenster. Mit ping und der Adresse des anderen Rechners kannst du die Erreichbarkeit prüfen. Hier testest du deine simulierten Geräte, nicht wahllos irgendwelche Computer im Schulnetz.",
+    "Beobachte die Weiterleitung. Die Simulation kann sichtbar machen, was im echten Netz sehr schnell passiert. Warte auf die passenden Schritte und notiere, welches Gerät antwortet. Ein Bild bewegter Symbole ist erst dann eine Erklärung, wenn du die beteiligten Aufgaben benennen kannst.",
+    "Ergänze jetzt ein zweites Subnetz. Seine Adressen und Maske sollen die im Lernpfad beschriebene andere Netzgruppe bilden. Eine Verbindung im Zeichenbild allein sagt einem Rechner noch nicht, wohin er Daten für dieses andere Netz schicken soll.",
+    "Welche zusätzliche Aufgabe fehlt? Denk an Nachbarn und fremde Netze. Reicht ein weiterer Switch allein, oder muss jemand zwischen den Netzen weiterleiten? Formuliere vor dem Umbau, warum deine erste erfolgreiche Ping-Verbindung die zweite noch nicht automatisch ermöglicht.",
+    "Du brauchst im Modell einen Router zwischen den Netzen. Er besitzt eine passende Schnittstelle mit eigener Adresse in jedem der beiden Netze. Eine Schnittstelle ist hier der jeweilige Anschluss an ein Netz. Beide Seiten brauchen eine sinnvolle Konfiguration.",
+    "Bei jedem Rechner trägst du als Standardgateway die Router-Adresse seines eigenen Subnetzes ein. Das gilt auch auf der Gegenseite, damit Antworten zurückfinden. Übernimm nicht überall dieselbe Zahl, nur weil das Gerät in der Mitte dasselbe Gehäuse hat.",
+    "Prüfe zunächst innerhalb jedes Subnetzes und danach über die Grenze hinweg. Verfolge dabei den Weg über den Router. Für die Vergleichsaufgabe erweitert ihr das Modell auf zwei Subnetze mit je zwei Rechnern und zeigt, welche Verbindungen funktionieren.",
+    "Jetzt darfst du genau einen Fehler einbauen. Entferne bei einem Rechner das Gateway und teste dieselben Ziele erneut. Welche Nachbarn bleiben im einfachen Modell erreichbar? Was verändert sich bei fremden Netzen? Halte erst die Beobachtung fest und erkläre dann den fehlenden Ausgang.",
+    "Für einen zweiten Versuch stellst du zuerst den funktionierenden Zustand wieder her. Vergib dann absichtlich zwei gleiche Adressen im selben Subnetz. Ein solcher Konflikt kann die Zuordnung stören. Das Fehlerbild kann wechselhaft sein und hängt auch vom konkreten Modell und seinen Abläufen ab.",
+    "Unzuverlässig bedeutet: Derselbe Test kann zu unterschiedlichen Zeitpunkten verschieden aussehen. Es muss nicht in jeder Simulation genau gleich flackern. Beschreibe, was du tatsächlich beobachtest, statt ein erwartetes Ergebnis zu erfinden. Vergleiche zusätzlich die eingetragenen Adressen.",
+    "Eine falsche Subnetzmaske kann die Einordnung eines Ziels verändern. Ein unterbrochenes Kabel kann die Verbindung ganz verhindern. Ändere immer nur eine Sache. Sonst weißt du beim nächsten erfolgreichen Versuch nicht, welcher Unterschied wirklich dafür verantwortlich war.",
+    "Spielt zu zweit Fehlersuche: Eine Person verändert genau eine Einstellung im Modell, die andere untersucht die erlaubten Testziele. Welche Reihenfolge wäre sinnvoll? Überlege, wie du mit wenigen Beobachtungen zwischen lokaler Verbindung, fremdem Netz und Adresskonflikt unterscheiden könntest.",
+    "Ein solches Modell erklärt Grundideen, aber nicht jedes Detail des Internets. Echte Netze haben zusätzliche Regeln, viele Verbindungen und unterschiedliche Betreiber. Auch Ausweichwege sind eingerichtet, nicht magisch vorhanden. Benutze das Modell als Denkwerkzeug und benenne seine Grenzen.",
+    "Für die Heimnetzskizze zeichnest du Geräte und gewünschte Verbindungen ein. Funk ist bequem für bewegliche Geräte, Kabel kann für feste Geräte stabil und schnell sein. Dicke Wände und ungünstige Standorte können Funk stören. Kein Anschluss hat allerdings automatisch null Verzögerung.",
+    "Ein Gastnetz kann Besuch von privaten Geräten trennen, wenn es entsprechend eingerichtet ist. Das muss die zuständige Person prüfen. Ein WLAN-QR-Code kann das Zugangspasswort enthalten. Teile ihn deshalb nicht öffentlich und ändere Einstellungen nur mit Erlaubnis.",
+    "Download, Upload und Antwortzeit sind unterschiedliche Messwerte. Mehr Megabit pro Sekunde bedeutet mehr übertragbare Daten, nicht automatisch eine kürzere Antwortzeit. Bei einem Stromausfall braucht auch Netztechnik Energie. Ein geladenes Handy garantiert nicht, dass jede Funkstation und jede Verbindung erreichbar bleibt.",
+    "Zum Schluss geht es um Gestaltung. Was wäre, wenn jede Webseite erst von einer zentralen Stelle genehmigt werden müsste? Nenne einen erhofften Schutz und einen möglichen Verlust an Freiheit. Überlege, wer entscheiden und wie man widersprechen könnte. Technik eröffnet Möglichkeiten; Menschen gestalten die Regeln."
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "pathFile": "04-b1-i-04.json",
+  "title": "Warum kann Blutspenden nicht einfach „irgendwie passen“?",
+  "coverage": {
+    "screens": ["Was steckt in einem Blutstropfen?", "Welche Merkmale müssen passen?", "Reicht dieselbe AB0-Gruppe?", "Was macht einen guten Spendenaufruf aus?", "Was kannst du jetzt erklären?"],
+    "cloze": ["Plasma", "Hämoglobin", "Antigene", "Antikörper", "Rhesusfaktor", "Transfusionen", "Blutspende", "Zuordnung"],
+    "compare": "Zwei Blutbestandteile anhand ihrer Aufgaben vergleichen.",
+    "reflect": "Einen erfundenen Spendenaufruf korrigieren und Freiwilligkeit mit medizinischer Prüfung verbinden."
+  },
+  "thinkingAfter": [6, 13, 20],
+  "turns": [
+    "Eine Blutspende kann anderen helfen. Warum reicht es trotzdem nicht, irgendeine Spende einfach irgendeinem Menschen zu geben?",
+    "Bevor wir über passende Zuordnung sprechen, schauen wir auf die Bestandteile des Blutes. Sie übernehmen unterschiedliche Aufgaben.",
+    "Plasma ist der flüssige Anteil. Darin befinden sich Zellen und Zellbestandteile mit verschiedenen Funktionen.",
+    "Rote Blutkörperchen transportieren Sauerstoff mithilfe von Hämoglobin. So heißt der rote Blutfarbstoff in diesen Zellen.",
+    "Weiße Blutkörperchen unterstützen die Abwehr. Blutplättchen helfen dagegen bei der Blutstillung.",
+    "Vergleiche zwei dieser Bestandteile: Welche Aufgabe hat jeder, und warum sollte man sie nicht miteinander verwechseln?",
+    "Nun zur Zuordnung. Im vereinfachten AB null System unterscheiden sich Merkmale auf der Oberfläche roter Blutkörperchen.",
+    "Solche Merkmale heißen Antigene. Bestimmte Antikörper können an fremde Merkmale binden und gefährliche Reaktionen auslösen.",
+    "Darum ist Blut nicht beliebig austauschbar. Das Unterrichtsmodell erklärt einen Zusammenhang, aber keine vollständige medizinische Freigabe.",
+    "Warum könnte ein Antikörper auf fremde Merkmale roter Blutkörperchen reagieren? Beschreibe die Idee, ohne eine reale Zuordnung vorzunehmen.",
+    "Reicht also die gleiche AB null Gruppe aus, um eine tatsächliche Transfusion als sicher zu erklären?",
+    "Nein. Weitere Blutgruppensysteme wie der Rhesusfaktor spielen ebenfalls eine Rolle. Auch das übertragene Blutprodukt ist wichtig.",
+    "Vor Transfusionen prüfen Fachleute zusätzliche Merkmale und die Verträglichkeit. Eine kleine Schultabelle ersetzt diese Tests nicht.",
+    "Aus unserem Gespräch kann niemand ableiten, welche Spende für eine bestimmte Person geeignet ist. Das entscheiden medizinische Fachleute nach den erforderlichen Prüfungen.",
+    "Welche Informationen fehlen einer einfachen Tabelle, bevor überhaupt eine reale medizinische Entscheidung getroffen werden könnte?",
+    "Blutspende braucht Organisation, Untersuchung und passende Zuordnung. Ein sachlicher Aufruf kann erklären, warum Unterstützung wichtig ist.",
+    "Die Entscheidung zur Spende bleibt freiwillig und medizinisch geregelt. Für diese Aufgabe musst du keine private Blutgruppe oder Gesundheitsdaten nennen.",
+    "Ein erfundener Aufruf behauptet: Jede Spende passt sofort zu jedem Menschen. Was daran verspricht eine Sicherheit, die wir nicht haben?",
+    "Formuliere den Aufruf sachlich besser. Verbinde freiwillige Hilfe mit dem Hinweis auf notwendige medizinische Untersuchungen und passende Zuordnung.",
+    "Für den Lückentext helfen Plasma, Hämoglobin, Antigene, Antikörper, Rhesusfaktor, Transfusionen, Blutspende und Zuordnung.",
+    "Erkläre noch einmal zwei unterschiedliche Aufgaben von Blutbestandteilen. Welche davon hat mit Sauerstoff zu tun, welche mit Abwehr oder Blutstillung?",
+    "Beantworte die Einstiegsfrage mit zwei Fachbegriffen. Welche offene Frage zur sicheren Zuordnung möchtest du noch an Fachleute richten?"
+  ]
+}

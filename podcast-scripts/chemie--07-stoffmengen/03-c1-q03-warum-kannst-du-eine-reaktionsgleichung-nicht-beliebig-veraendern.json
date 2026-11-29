@@ -1,0 +1,22 @@
+{"pathFile":"03-c1-q-03.json","title":"Warum kannst du eine Reaktionsgleichung nicht beliebig verändern?","coverage":{"screens":["Was muss bei einer Gleichung erhalten bleiben?","Was unterscheidet Index und Koeffizient?","Wie werden daraus Mengenverhältnisse?","Wie erkennst du einen unplausiblen Weg?","Was kannst du jetzt erklären?"],"cloze":["Reaktionsgleichung","Ladungsbilanz","Index","Koeffizient","Einheiten","Stoffmengenverhältnisse","Massenverhältnisse","Überschüsse"],"compare":"Falsches Beispiel zwei H₂ plus O₂ ergibt H₂O durch Koeffizienten ausgleichen und Atomzahlen begründen.","reflect":"Eine Prüfliste für eigene Rechenwege mit Stoffen, Bilanz, Einheiten, Größenordnung und Überschuss entwerfen."},"thinkingAfter":[5,12,18],"turns":[
+"Ein fehlender Koeffizient kann eine Reaktionsgleichung falsch machen. Was muss auf beiden Seiten erhalten bleiben?",
+"Für jedes Element muss die Atomzahl stimmen. Bei geladenen Teilchen muss zusätzlich die Ladungsbilanz ausgeglichen sein.",
+"Betrachten wir absichtlich ein falsches Beispiel: Zwei H zwei plus O zwei ergibt nur einmal H zwei O.",
+"Links stehen vier Wasserstoffatome und zwei Sauerstoffatome. Rechts stehen zwei Wasserstoffatome und ein Sauerstoffatom: Das ist nicht ausgeglichen.",
+"Ein Index gehört zur Stoffformel. Ein Koeffizient vor der Formel zählt passende Einheiten dieser Formel.",
+"Beim Ausgleichen verändern wir die Koeffizienten, nicht willkürlich die Stoffe durch neue Indizes. Was unterscheidet zwei H zwei O von H zwei O zwei?",
+"Zwei H zwei O bezeichnet zwei Wassermoleküle. H zwei O zwei beschreibt dagegen einen anderen Stoff mit anderer Zusammensetzung.",
+"Setzen wir im Beispiel rechts den Koeffizienten zwei: Zwei H zwei plus O zwei ergibt zwei H zwei O.",
+"Jetzt sind links wie rechts vier Wasserstoffatome und zwei Sauerstoffatome enthalten. Die Stoffformeln selbst blieben unverändert.",
+"Die Koeffizienten zeigen Stoffmengenverhältnisse. Aus diesen ergeben sich Massenverhältnisse erst mit den passenden molaren Massen.",
+"Gleiche Molekülzahl bedeutet nicht automatisch gleiche Grammzahl. Eine Rechnung braucht zuerst eine passende Gleichung und dann die Umrechnung.",
+"Das Gesetz konstanter Massenverhältnisse betrifft eine bestimmte Verbindung, nicht beliebig zusammengeschüttete Portionen.",
+"Ein Überschuss eines Ausgangsstoffs verschwindet nicht automatisch. Er kann nach der Reaktion übrig bleiben, wenn der andere begrenzt.",
+"Eine hübsch symmetrische Schreibweise allein garantiert keine korrekte Bilanz. Prüfe die Stoffe und die Zahlen jeweils getrennt.",
+"Welche Kontrolle würdest du bei geladenen Teilchen zusätzlich zur Atomzahl durchführen? Auch die Gesamtladung muss auf beiden Seiten stimmen.",
+"Entwirf eine eigene Prüfliste: Ausgangsstoffe, Koeffizienten, Atome und gegebenenfalls Ladungen sind ein guter Anfang.",
+"Ergänze Einheiten, Größenordnung und möglichen Überschuss. So wird ein Rechenweg nachvollziehbar statt nur eine Zahl präsentiert.",
+"Beantworte die Eingangsfrage mit zwei Fachbegriffen und ergänze ein Beispiel oder eine offene Frage.",
+"Im Lückentext helfen Reaktionsgleichung, Ladungsbilanz, Index, Koeffizient, Einheiten, Stoffmengenverhältnisse, Massenverhältnisse und Überschüsse.",
+"Das Ausgleichen erhält die beschriebenen Stoffe und prüft ihre Bilanz. Welche Information würdest du vor einer Massenrechnung zusätzlich benötigen?"
+]}

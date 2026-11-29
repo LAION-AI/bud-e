@@ -1,0 +1,279 @@
+{
+  "key": "c2-x05-wie-viel-stoff-kann-elektrischer-strom-veraendern",
+  "title": {
+    "de": "Wie viel Stoff kann elektrischer Strom verändern?",
+    "en": "How much substance can an electric current change?"
+  },
+  "summary": {
+    "de": "Eine Metallbeschichtung braucht Zeit und Strom. Wie lässt sich vorhersagen, welche Stoffmenge dabei höchstens umgesetzt werden kann?",
+    "en": "A metal coating takes time and current. How can you predict the maximum amount of material converted?"
+  },
+  "icon": "🔋",
+  "accent": "teal",
+  "minutes": 25,
+  "screens": [
+    {
+      "key": "entdecken-1",
+      "title": {
+        "de": "Was verbindet Strom und Ladungsmenge?",
+        "en": "What connects current and charge?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Eine Metallbeschichtung braucht Zeit und Strom. Wie lässt sich vorhersagen, welche Stoffmenge dabei höchstens umgesetzt werden kann? Für einen konstanten Strom gilt Q = I · t. Ladungsmenge ist nicht dasselbe wie Spannung oder Leistung. Eine längere Zeit liefert unter gleichen Bedingungen mehr transportierte Ladung. Ein sauberer Vergleich braucht deshalb Stromverlauf und Betriebsdauer, nicht nur einen angeschriebenen Gerätewert.",
+            "en": "A metal coating takes time and current. How can you predict the maximum amount of material converted? For constant current, Q = I × t. Charge differs from voltage and power. Comparisons need actual current and duration, not merely a device label."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Was passiert mit Q, wenn bei gleichem konstantem Strom die Zeit verdoppelt wird? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "What happens to Q when time doubles at the same constant current? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-2",
+      "title": {
+        "de": "Wie wird daraus Stoffmenge?",
+        "en": "How does charge become an amount?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Die Faraday-Konstante verbindet Ladung mit der Stoffmenge übertragener Elektronen. Die Teilreaktion bestimmt, wie viele Elektronen pro Produktteilchen nötig sind. Ein zweifacher Elektronenbedarf verändert die Produktmenge. Deshalb gehört die ausgeglichene Reaktionsgleichung vor die Zahlenrechnung.",
+            "en": "The Faraday constant relates charge to electron amount. The balanced half-reaction specifies electrons needed per product unit. Double electron demand changes the product amount."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Warum muss die Elektronenzahl der Teilreaktion vor der Rechnung klar sein? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "Why must the half-reaction's electron count be known before calculating? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-3",
+      "title": {
+        "de": "Warum weicht ein realer Ertrag ab?",
+        "en": "Why can actual yield differ?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Nebenreaktionen und Verluste können den Stromwirkungsgrad vermindern. Der theoretische Wert setzt passende Annahmen voraus. Ein kleinerer gemessener Ertrag beweist nicht automatisch einen Fehler des Faraday-Gesetzes. Prüfe Stoffwege und Messung, bevor du das Modell bewertest.",
+            "en": "Side reactions and losses reduce current efficiency. A theoretical yield relies on assumptions. A smaller result does not disprove Faraday’s law; examine pathways and measurements."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Warum kann ein realer Ertrag unter dem theoretischen Wert liegen? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "Why can actual yield be below the theoretical value? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-4",
+      "title": {
+        "de": "Was bedeutet Überspannung?",
+        "en": "What is overpotential?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Überspannung bezeichnet zusätzliche Potenzialdifferenz, die unter realen Betriebsbedingungen für einen bestimmten Ablauf nötig werden kann. Thermodynamische Möglichkeit allein legt die tatsächliche Geschwindigkeit nicht fest. Elektrodenmaterial und Bedingungen beeinflussen den Prozess. Beurteile industrielle Versprechen daher nicht nur nach einem idealen Minimalwert.",
+            "en": "Overpotential concerns additional potential needed under operating conditions. Thermodynamic possibility alone does not fix rate. Electrode material and conditions matter beyond an ideal minimum."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Warum reicht eine ideale Mindestspannung nicht zur Beschreibung des realen Betriebs? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "Why is an ideal minimum voltage insufficient to describe real operation? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "zusammenhaenge",
+      "title": {
+        "de": "Was kannst du jetzt erklären?",
+        "en": "What can you explain now?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Zurück zur Einstiegsfrage: „Wie viel Stoff kann elektrischer Strom verändern?“ Die Merktabelle verbindet die vier Erklärungen. Wähle zwei davon und zeige, wie sie dir beim Beantworten helfen.",
+            "en": "Return to the opening question: “How much substance can an electric current change?” The memory table connects four explanations. Choose two and show how they help you answer it."
+          }
+        },
+        {
+          "kind": "table",
+          "caption": {
+            "de": "Vier Zusammenhänge zum Merken",
+            "en": "Four connections to remember"
+          },
+          "head": [
+            {
+              "de": "Deine Frage",
+              "en": "Your question"
+            },
+            {
+              "de": "Die wichtige Idee",
+              "en": "The important idea"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "de": "Was verbindet Strom und Ladungsmenge?",
+                "en": "What connects current and charge?"
+              },
+              {
+                "de": "Für einen konstanten Strom gilt Q = I · t.",
+                "en": "For constant current, Q = I × t."
+              }
+            ],
+            [
+              {
+                "de": "Wie wird daraus Stoffmenge?",
+                "en": "How does charge become an amount?"
+              },
+              {
+                "de": "Die Faraday-Konstante verbindet Ladung mit der Stoffmenge übertragener Elektronen.",
+                "en": "The Faraday constant relates charge to electron amount."
+              }
+            ],
+            [
+              {
+                "de": "Warum weicht ein realer Ertrag ab?",
+                "en": "Why can actual yield differ?"
+              },
+              {
+                "de": "Nebenreaktionen und Verluste können den Stromwirkungsgrad vermindern.",
+                "en": "Side reactions and losses reduce current efficiency."
+              }
+            ],
+            [
+              {
+                "de": "Was bedeutet Überspannung?",
+                "en": "What is overpotential?"
+              },
+              {
+                "de": "Überspannung bezeichnet zusätzliche Potenzialdifferenz, die unter realen Betriebsbedingungen für einen bestimmten Ablauf nötig werden kann.",
+                "en": "Overpotential concerns additional potential needed under operating conditions."
+              }
+            ]
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "🧩",
+          "title": {
+            "de": "Dein nächster Schritt",
+            "en": "Your next step"
+          },
+          "text": {
+            "de": "Beantworte die Einstiegsfrage mit zwei passenden Fachbegriffen. Ergänze ein eigenes Beispiel oder eine Frage, die noch offen ist. Danach kommen die drei Abschlussaufgaben.",
+            "en": "Answer the opening question using two relevant terms. Add your own example or an unresolved question. The three final activities follow next."
+          }
+        },
+        {
+          "kind": "sources",
+          "items": [
+            {
+              "label": {
+                "de": "Hamburg: Chemie, Studienstufe",
+                "en": "Hamburg: chemistry, upper secondary"
+              },
+              "url": "https://dokumente.hamburg.de/resource/blob/123042/e19828c45238e198fc9cfc2a73777685/chemie-gyo-2022-data.pdf#page=22"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "kind": "cloze",
+      "title": {
+        "de": "1. Lückentext",
+        "en": "1. Fill in the blanks"
+      },
+      "intro": {
+        "de": "Ergänze die acht Lücken mit passenden Begriffen aus den Erklärungen. Du darfst zurückblättern.",
+        "en": "Complete the eight gaps using terms from the explanations. You may look back."
+      },
+      "text": {
+        "de": "Zur Erinnerung: ___ ist nicht dasselbe wie ___ oder Leistung. Die ___ verbindet Ladung mit der Stoffmenge übertragener Elektronen. Die ___ bestimmt, wie viele Elektronen pro Produktteilchen nötig sind. ___ und Verluste können den ___ vermindern. ___ bezeichnet zusätzliche Potenzialdifferenz, die unter realen Betriebsbedingungen für einen bestimmten Ablauf nötig werden kann. Thermodynamische Möglichkeit allein legt die tatsächliche ___ nicht fest.",
+        "en": "Remember: ___ differs from ___ and power. The ___ relates charge to electron amount. The balanced ___ specifies electrons needed per product unit. ___ and losses reduce ___. ___ concerns additional potential needed under operating conditions. Thermodynamic possibility alone does not fix ___."
+      }
+    },
+    {
+      "kind": "compare",
+      "title": {
+        "de": "2. Erklären und vergleichen",
+        "en": "2. Explain and compare"
+      },
+      "intro": {
+        "de": "Erkläre den Zusammenhang in drei bis fünf Sätzen. Nutze passende Begriffe und begründe deine Antwort.",
+        "en": "Explain the connection in three to five sentences. Use relevant terms and justify your answer."
+      },
+      "text": {
+        "de": "Für die Bildung eines Metallatoms werden im Modell zwei Elektronen benötigt. Jemand rechnet trotzdem n(Metall) = Q/F. Erkläre den fehlenden Faktor und schreibe die passende Beziehung auf.",
+        "en": "A metal atom requires two electrons, but someone uses n(metal) = Q/F. Explain the missing factor and give the appropriate relationship."
+      }
+    },
+    {
+      "kind": "reflect",
+      "title": {
+        "de": "3. Deine Idee für den Alltag",
+        "en": "3. Your idea for everyday life"
+      },
+      "intro": {
+        "de": "Entwickle eine eigene Idee und begründe sie. Mehrere Antworten sind möglich; entscheidend ist deine nachvollziehbare Erklärung.",
+        "en": "Develop and justify your own idea. Several answers are possible; what matters is your reasoning."
+      },
+      "text": {
+        "de": "Eine Werbung verspricht: „Unsere Elektrolyse liefert immer genau die ideale Produktmenge zum theoretischen Mindeststromverbrauch.“ Prüfe, welche Angaben zu Nebenreaktionen, Stromwirkungsgrad und Betriebsbedingungen fehlen.",
+        "en": "An advert promises: “Our electrolysis always gives exactly the ideal product amount at the theoretical minimum electricity use.” Assess missing information about side reactions, current efficiency and operating conditions."
+      }
+    }
+  ]
+}

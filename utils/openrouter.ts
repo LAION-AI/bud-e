@@ -22,6 +22,8 @@
  *                 a region tag like "azure/eu".
  */
 
+import { routerThinking, type ThinkingMetadata } from "./personalThinking.ts";
+
 export const OPENROUTER_BASE = "https://openrouter.ai/api/v1";
 
 /**
@@ -102,6 +104,7 @@ export interface CatalogModel {
   context: number;
   /** True for models absent from /api/v1/models (previews are not listed). */
   unlisted?: boolean;
+  thinking?: ThinkingMetadata;
 }
 
 export interface Catalog {
@@ -244,6 +247,7 @@ async function buildCatalog(): Promise<Catalog> {
     seen.add(m.id);
     models.push({
       id: m.id,
+      thinking: routerThinking(m),
       name: m.name ?? m.id,
       zdr: zdrIds.has(m.id),
       eu: euIds.has(m.id),
@@ -281,6 +285,7 @@ async function buildCatalog(): Promise<Catalog> {
         const euEp = eps.find((e: any) => isEuTag(e.tag));
         models.push({
           id: d.id ?? id,
+          thinking: routerThinking(d),
           name: d.name ?? id,
           zdr: zdrIds.has(id),
           eu: Boolean(euEp),

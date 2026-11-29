@@ -1,0 +1,27 @@
+{
+ "pathFile":"03-c1-a-03.json", "title":"Warum reagieren manche Elemente ähnlich, aber nicht gleich stark?",
+ "coverage":{"screens":["Was macht eine Elementfamilie aus?","Wie verbindet sich Aufbau mit Reaktion?","Was zeigt eine Flammenfarbe?","Wie lässt sich die Zuordnung absichern?","Was kannst du jetzt erklären?"],"cloze":["Alkalimetalle","Halogene","Elektronenabgabe","Reaktionspartnern","Flammenfärbung","Verunreinigung","Halogenidnachweise","Ion"],"compare":"Ein Alkalimetall und ein Halogen im einfachen Modell hinsichtlich Außenelektronen und Elektronenabgabe beziehungsweise -aufnahme vergleichen.","reflect":"Zusätzliche Daten und Vergleichsproben zur Identifikation eines unbekannten Stoffes nennen."},
+ "thinkingAfter":[6,13,19],
+ "turns":[
+  "Manche Elemente wirken chemisch wie Verwandte. Warum zeigen sie ähnliche Muster, aber nicht unter allen Bedingungen dieselbe Reaktion?",
+  "Elemente einer Hauptgruppe besitzen in passenden einfachen Modellen ähnliche Außenelektronenzahlen. Das kann gemeinsame Reaktionsmuster mit erklären.",
+  "Alkalimetalle, Erdalkalimetalle und Halogene bilden solche Familien. Ähnlich bedeutet nicht identisch; Eigenschaften und Gefahren hängen vom konkreten Stoff ab.",
+  "Elektronenabgabe und Elektronenaufnahme hängen vom Atomaufbau und von den Reaktionspartnern ab. Auch die Bedingungen zählen für eine Vorhersage.",
+  "Ein einzelnes eindrucksvolles Video ist kein vollständiger Beleg für jede Familienregel. Welche Vergleichsdaten würdest du zusätzlich brauchen?",
+  "Reaktive Elemente gehören nur in freigegebene betreute Versuche. Wir führen hier keine eigenen Reaktionen oder Erhitzungen durch.",
+  "Im einfachen Modell kann ein Alkalimetall ein Außenelektron abgeben. Ein Halogen kann bei passendem Partner ein Elektron aufnehmen.",
+  "Diese Rollen beschreiben ein Grundprinzip, nicht die Geschwindigkeit eines einzelnen Versuchs. Unterschiedliche Partner und Bedingungen verändern die Situation.",
+  "Wie kann man Hinweise auf einen unbekannten Stoff gewinnen? Flammenfärbung kann bei bestimmten Metallionen eine Spur liefern.",
+  "Eine passende Vergleichsprobe und saubere Bedingungen sind wichtig. Verunreinigung kann eine beobachtete Farbe beeinflussen.",
+  "Ein Farbsignal allein liefert keine vollständige Gewissheit über jede Eigenschaft. Unbekannte Stoffe werden nicht eigenständig erhitzt.",
+  "Halogenidnachweise verwenden andere Reaktionen als Flammenfärbung und gehören zur sicheren Fachraumarbeit unter geeigneter Betreuung.",
+  "Ein Halogenidion ist nicht dasselbe wie das freie Halogenelement. Warum ist diese Unterscheidung für eine Zuordnung wichtig?",
+  "Mehrere passende Befunde können nötig sein. Ein guter Bericht nennt Verfahren, Ergebnis, Vergleichsproben und Grenzen.",
+  "Welche zusätzliche Information würdest du verlangen, bevor du einen unbekannten Stoff allein anhand einer Farbe identifizierst?",
+  "Beantworte die Einstiegsfrage mit zwei Fachbegriffen und ergänze eine offene Frage oder ein gedankliches Beispiel.",
+  "Im Lückentext helfen Alkalimetalle, Halogene, Elektronenabgabe und Reaktionspartner sowie Flammenfärbung, Verunreinigung, Halogenidnachweise und Ion.",
+  "Vergleiche für die Aufgabe ein Alkalimetall mit einem Halogen. Welche Rolle spielen Außenelektronen bei Abgabe und Aufnahme?",
+  "Entwirf anschließend eine Liste zusätzlicher Daten für einen unbekannten Stoff. Welche Kontrolle könnte eine Verunreinigung erkennbar machen?",
+  "Wir bleiben bei Beschreibungen und fiktiven Befunden. Sicherheit und geeignete Bedingungen gehen vor einer schnellen Zuordnung."
+ ]
+}

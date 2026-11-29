@@ -1,0 +1,31 @@
+{
+ "pathFile":"01-temperatur-und-teilchen.json", "title":"Warum ein kleiner Tee nicht mehr Energie hat als die Badewanne",
+ "coverage":{"screens":["Dein Wärmegefühl ist kein Thermometer","Celsius und Kelvin beschreiben dieselbe Temperatur","Gleiche Erwärmung braucht nicht immer gleich viel Energie","Warum braucht eine Brücke Bewegungsraum?","Eine Abkühlkurve erzählt vom Austausch"],"cloze":["Thermometer","innere Energie","Kelvin","Nullpunkt","Menge","Wärmekapazität","Länge","Bimetallstreifen","Gleichgewicht"],"compare":"Eine kleine heiße und eine große lauwarme Wassermenge unter Angabe von Menge, Stoff und Ausgangsbedingungen vergleichen.","reflect":"Einen Getränkebecher mit Temperaturziel, verlangsamtem Energieaustausch und Zielkonflikt entwerfen."},
+ "thinkingAfter":[6,13,20],
+ "turns":[
+  "Metall fühlt sich im Zimmer oft kälter an als Holz. Müssen die beiden Gegenstände deshalb verschiedene Temperaturen haben?",
+  "Nein. Deine Haut reagiert auf Energieübertragung; beide können dieselbe Temperatur haben. Ein Thermometer macht Temperaturen vergleichbar und braucht Zeit zur Anpassung.",
+  "Im einfachen Teilchenmodell bedeutet höhere Temperatur stärkere ungeordnete Bewegung. Stoffe bestehen aus winzigen Teilchen wie Atomen oder Molekülen.",
+  "Innere Energie umfasst die Energie aller Teilchen und ihrer Wechselwirkungen. Temperatur allein ist keine gespeicherte Energiemenge.",
+  "Wärme bezeichnet Energieübertragung wegen eines Temperaturunterschieds. Auch Arbeit kann innere Energie erhöhen, zum Beispiel durch Reibung.",
+  "Ein großer Topf Wasser braucht für denselben Temperaturanstieg mehr Energie als eine kleine Tasse bei gleicher Anfangstemperatur. Menge und Stoff zählen mit.",
+  "Warum kannst du aus wärmer allein nicht auf die insgesamt übertragbare Energie schließen? Welche weiteren Angaben brauchst du?",
+  "Celsius und Kelvin haben gleich große Schritte, aber verschiedene Nullpunkte. Temperatur in Kelvin ist Celsiuswert plus zweihundertdreiundsiebzig Komma fünfzehn.",
+  "Zwanzig Grad Celsius entsprechen zweihundertdreiundneunzig Komma fünfzehn Kelvin. Ein Unterschied von zehn Grad Celsius entspricht einem Unterschied von zehn Kelvin.",
+  "Der absolute Nullpunkt liegt bei null Kelvin beziehungsweise minus zweihundertdreiundsiebzig Komma fünfzehn Grad Celsius. Vierzig Grad Celsius sind nicht einfach doppelt so warm wie zwanzig.",
+  "Die spezifische Wärmekapazität beschreibt, wie viel Energie ein Kilogramm eines Stoffes für einen Temperaturanstieg um ein Kelvin benötigt.",
+  "Ein Kilogramm Wasser braucht für denselben Anstieg mehr Energie als ein Kilogramm vieler Metalle. Wasser kann daher viel Energie aufnehmen.",
+  "Beim Wasserkocher erwärmen sich auch Gefäß und Umgebung. Ein schnellerer Vorgang verbraucht nicht automatisch weniger Energie; auch die Leistung zählt.",
+  "Für einen fairen Gerätevergleich brauchen wir dieselbe Wassermenge und gleiche Anfangs- und Endtemperaturen. Welche Erwärmung könntest du für eine einzelne Tasse vermeiden?",
+  "Viele Materialien dehnen sich beim Erwärmen aus. Brückenfugen geben Raum dafür; die einzelnen Atome werden dabei nicht einfach größer.",
+  "Ein Bimetallstreifen verbindet Metalle unterschiedlicher Ausdehnung. Beim Erwärmen krümmt er sich und kann einen Schalter bewegen.",
+  "Nicht jeder Stoff verhält sich unter allen Bedingungen gleich. Wasser zeigt nahe dem Gefrieren Besonderheiten; Material und Temperaturbereich gehören zum Modell.",
+  "Eine warme Flüssigkeit kühlt in kühlerer Umgebung zunächst schneller, später langsamer. Die Temperaturdifferenz und damit die Nettoübertragung verändern sich.",
+  "Im thermischen Gleichgewicht gut gekoppelter Körper sind ihre Temperaturen gleich. Es gibt keinen gerichteten Netto-Wärmetransport, obwohl mikroskopisch weiterhin etwas geschieht.",
+  "Eine Abkühlkurve braucht Zeit und Temperatur mit Einheiten. Gefäß, Menge und Umgebung müssen für einen fairen Vergleich ebenfalls berücksichtigt werden.",
+  "Vergleiche eine kleine heiße mit einer großen lauwarmen Wassermenge. Welche Mengen und Bedingungen brauchst du, bevor du über übertragbare Energie urteilst?",
+  "Im Lückentext helfen Thermometer, innere Energie, Kelvin und Nullpunkt sowie Menge, Wärmekapazität, Länge, Bimetallstreifen und Gleichgewicht.",
+  "Entwirf auf Papier einen Getränkebecher: Welche Temperatur soll er ungefähr halten, welche Übertragung verlangsamst du und welchen Zielkonflikt gibt es?",
+  "Gewicht und Wiederverwendbarkeit können dabei gegeneinanderstehen. Unsere Überlegungen bleiben bei Modellen und Daten, ohne heiße Versuche durchzuführen."
+ ]
+}

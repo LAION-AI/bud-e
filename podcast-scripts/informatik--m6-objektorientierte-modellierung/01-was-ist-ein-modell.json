@@ -1,0 +1,55 @@
+{
+  "pathFile": "01-was-ist-ein-modell.json",
+  "title": "Was ist ein Modell?",
+  "thinkingAfter": [
+    8,
+    18
+  ],
+  "coverage": {
+    "screens": [
+      "Die Welt passt in kein Heft",
+      "Drei Fragen an jedes Modell",
+      "Modelle, die du schon benutzt",
+      "Modelle in deiner Tasche",
+      "Warum Informatiker Modelle lieben"
+    ],
+    "cloze": [
+      "Modell",
+      "Wirklichkeit",
+      "Aspekte",
+      "U-Bahn-Plan",
+      "Haltestellen",
+      "Abstände",
+      "Kurven",
+      "Baum",
+      "Eigenschaft",
+      "Verallgemeinerung",
+      "Abstraktion",
+      "Zweck"
+    ],
+    "compare": "Ein U-Bahn-Plan und eine maßstabsgetreue Stadtkarte zeigen dieselbe Stadt. Erkläre, wofür jeweils welcher besser ist – und welche der drei Fragen an ein Modell dabei den Ausschlag gibt.",
+    "reflect": "Baue ein Modell von deinem gestrigen Tag für jemanden, der dich nicht kennt. Was kommt hinein, was lässt du weg – und was geht durch dein Weglassen verloren?"
+  },
+  "turns": [
+    "Du möchtest mit der Bahn zu einem Freund fahren. Brauchst du dafür jeden Baum und jede Hauswand auf einer Karte? Oder hilft dir gerade ein Plan, der fast alles weglässt?",
+    "Ein Modell ist eine vereinfachte Darstellung oder Vorstellung von etwas. Es übernimmt bestimmte Merkmale und lässt andere weg. Das ist zunächst kein Fehler, sondern seine eigentliche Aufgabe.",
+    "Der Zweck entscheidet, welche Einzelheiten wichtig sind. Ein U-Bahn-Plan soll Linien, Haltestellen und Umstiege zeigen. Exakte Straßenkurven und echte Entfernungen können dabei unwichtig sein.",
+    "Eine maßstabsgetreue Stadtkarte hilft dagegen, einen Fußweg abzuschätzen. Sie zeigt räumliche Beziehungen genauer, kann aber beim schnellen Erkennen einer Bahnverbindung unübersichtlicher sein.",
+    "Daraus folgt: Zwei verschiedene Modelle derselben Stadt können beide gut sein. Sie beantworten unterschiedliche Fragen. Das detailliertere Modell ist nicht automatisch das geeignetere.",
+    "Stelle an ein Modell drei Fragen: Was wird dargestellt? Welche Eigenschaften werden übernommen? Und wofür soll das Modell benutzt werden? Die dritte Frage hilft dir, die anderen zu beurteilen.",
+    "Das Weglassen unwichtiger Details heißt Abstraktion. Aus einer konkreten Eiche kann in einer Schulhofplanung einfach ein Baum mit Standort und Größe werden. Die einzelnen Blätter brauchst du dort nicht.",
+    "Würde dieselbe Baumdarstellung für die Untersuchung von Blattkrankheiten reichen? Überlege, welches Detail plötzlich wichtig wird, wenn sich die Frage verändert. Genau daran erkennst du die Abhängigkeit vom Zweck.",
+    "Beim Verallgemeinern fasst du Ähnliches unter einem gemeinsamen Begriff zusammen. Mehrere konkrete Bäume können zur Kategorie Baum gehören. Abstrahieren und Verallgemeinern helfen beide beim Ordnen, bedeuten aber nicht genau dasselbe.",
+    "Ein Globus zeigt die Lage von Kontinenten auf einer Kugel. Er enthält nicht alle Menschen und das wechselnde Wetter. Trotzdem kannst du damit bestimmte räumliche Fragen gut untersuchen.",
+    "Ein Architekturmodell zeigt vielleicht die Raumaufteilung eines Hauses. Elektrische Leitungen sind darin möglicherweise nicht enthalten. Für die Elektroplanung brauchst du dann ein anderes oder ergänztes Modell.",
+    "Auch Apps arbeiten mit Modellen. Eine Routenplanung beschreibt Straßen, Verbindungen und geschätzte Fahrzeiten. Eine vorübergehende Sperrung kann fehlen, wenn die Daten nicht aktuell sind.",
+    "Darum solltest du Modelle nicht mit der gesamten Wirklichkeit verwechseln. Ein überzeugendes Bild oder eine genaue Zahl kann auf Annahmen beruhen, die für deinen Fall nicht passen.",
+    "In der Informatik helfen Modelle, Programme zu planen. Du beschreibst, welche Dinge vorkommen und welche Beziehungen wichtig sind, bevor du viele einzelne Anweisungen schreibst.",
+    "Für eine Bibliotheks-App brauchst du etwa Bücher, Ausleihen und Rückgaben. Welche Farbe ein bestimmtes Regal hat, kann unwichtig sein. Für eine Raumgestaltungs-App wäre dieselbe Farbe vielleicht entscheidend.",
+    "In der Vergleichsaufgabe stellst du U-Bahn-Plan und Stadtkarte gegenüber. Nenne für beide eine konkrete passende Aufgabe und eine Grenze. Begründe mit dem Zweck, statt nur genau oder ungenau zu sagen.",
+    "Du kannst an einem Modell außerdem prüfen, welche Annahmen ausdrücklich genannt sind. Wenn wichtige Vereinfachungen verborgen bleiben, sind Ergebnisse schwerer einzuschätzen. Ein gutes Modell darf seine Grenzen zeigen.",
+    "Wie würdest du deinen gestrigen Tag für eine unbekannte Person darstellen? Als Zeitlinie, Wegkarte oder Liste von Begegnungen? Überlege, was diese Auswahl betont und was dabei unsichtbar bleibt.",
+    "Du musst keine privaten Einzelheiten erzählen. Ein erfundener Beispieltag reicht. Er zeigt ebenso, dass jede Darstellung durch Auswahl geprägt ist und nicht automatisch die ganze Geschichte enthält.",
+    "Ein Modell macht die Welt nicht wertlos kleiner. Es macht eine bestimmte Frage bearbeitbar. Wenn du Zweck, Auswahl und Grenzen erklären kannst, kannst du es gezielt benutzen, statt ihm blind zu vertrauen."
+  ]
+}

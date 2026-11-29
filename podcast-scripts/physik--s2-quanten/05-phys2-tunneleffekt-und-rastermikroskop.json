@@ -1,0 +1,31 @@
+{
+ "pathFile":"05-tunneleffekt-und-rastermikroskop.json", "title":"Wie misst man Atome ohne sie anzuleuchten?",
+ "coverage":{"screens":["Warum kann ein Elektron trotz Barriere ankommen?","Dünner ist nicht dasselbe wie niedriger","Eine Spitze liest die Oberfläche ab","Ein nützlicher Durchtritt kann auch stören"],"cloze":["Potenzialbarriere","Wellenfunktion","Tunneleffekt","Durchtrittswahrscheinlichkeit","Tunnelstrom","Energieerhaltung","Spitze","Strom"],"compare":"Klassische Energiehürde und quantenmechanisches Tunneln bei unveränderter Gesamtenergie vergleichen.","reflect":"Eine ehrliche Museumsbeschriftung für ein Rastertunnelbild mit Grenzen seiner Deutung entwerfen."},
+ "thinkingAfter":[6,13,20],
+ "turns":[
+  "Wie kann zwischen leitenden Flächen ein Strom fließen, obwohl sie sich nicht berühren? Bei sehr kleinem Abstand kann Tunneln wichtig werden.",
+  "Eine Potenzialbarriere ist eine Energiehürde, kein unsichtbares Loch in einer gewöhnlichen Wand. Klassisch wäre ein Durchtritt unterhalb dieser Hürde ausgeschlossen.",
+  "Im klassischen Modell müsste die Bewegungsenergie dort negativ werden. Die Quantenbeschreibung verwendet stattdessen eine Wellenfunktion für Nachweiswahrscheinlichkeiten.",
+  "An einer endlich breiten Barriere kann sie innerhalb abklingen und auf der anderen Seite einen fortlaufenden Anteil besitzen.",
+  "Ein einzelner Nachweis jenseits der Barriere ist nicht sicher vorhersagbar. Viele gleich vorbereitete Versuche liefern eine berechenbare Durchtrittswahrscheinlichkeit.",
+  "Das Teilchen ist dabei kein klassischer Ball mit heimlich größerer Anfangsgeschwindigkeit. Welche Vorhersage unterscheidet sich vom klassischen Modell?",
+  "Bei einer einfachen rechteckigen Barriere beeinflussen Breite und Höhe den Durchtritt. Eine breitere Barriere lässt die Funktion über längere Strecke abklingen.",
+  "Eine höhere Barriere verstärkt bei gleicher Teilchenenergie ebenfalls die Unterdrückung. Kleine Abstandsänderungen können den Tunnelstrom stark verändern.",
+  "Für eine genügend undurchlässige rechteckige Barriere fällt die Wahrscheinlichkeit näherungsweise exponentiell mit der Breite. Die Bedingungen des Modells zählen.",
+  "Auch beim Tunneln gilt Energieerhaltung. Für eine zeitlich unveränderte Barriere ist die Gesamtenergie in gleichartigen Bereichen davor und dahinter gleich.",
+  "Die Geschichte vom kurz ausgeliehenen und zurückgegebenen Energiebetrag ist daher keine passende Erklärung. Es ändert sich die Zustandsbeschreibung.",
+  "Vergleiche zwei gleich hohe Barrieren verschiedener Breite: Ändert sich eine sichere Einzelbahn oder die Durchtrittswahrscheinlichkeit?",
+  "Ein Rastertunnelmikroskop nutzt den Effekt mit einer sehr feinen leitenden Spitze nahe einer geeigneten leitenden Probe.",
+  "Eine Spannung ermöglicht Tunnelstrom. Die Spitze tastet die Fläche rasterweise ab; eine Regelung kann ihre Höhe für ungefähr konstanten Strom nachführen.",
+  "Aufgezeichnet wird dann die erforderliche Höhenänderung. Das Ergebnis ist keine gewöhnliche Fotografie einzelner Atomkugeln.",
+  "Der Strom hängt auch von elektronischen Zuständen der Spitze und Probe sowie von der Spannung ab. Helle Bereiche sind nicht automatisch nur höhere Hügel.",
+  "Die starke Abstandsempfindlichkeit ermöglicht feine Information, macht die Messung aber auch empfindlich gegen Erschütterungen. Eine stabile Spitze ist wichtig.",
+  "Welche Messbedingungen und Modellannahmen bräuchte eine ehrliche Beschriftung eines solchen Bildes?",
+  "In manchen Bauteilen ist Tunnelstrom erwünscht, etwa für Ladungsübertragung durch sehr dünne isolierende Schichten.",
+  "In anderen kann derselbe Effekt unerwünschte Verluste verursachen. Kleinere Strukturen bedeuten nicht automatisch weniger Energieverbrauch.",
+  "Auch Alphazerfall kann mit einer quantenmechanischen Barriere beschrieben werden. Der Zeitpunkt eines einzelnen Zerfalls wird dadurch nicht planbar.",
+  "Die Gemeinsamkeit ist Durchtrittswahrscheinlichkeit, nicht identisches Material oder identische Größenordnung. Soll der Durchtritt ermöglicht, gemessen oder unterdrückt werden?",
+  "Vergleiche die klassische Hürde mit Tunneln bei gleicher Gesamtenergie. Für den Lückentext helfen Potenzialbarriere, Wellenfunktion, Tunneleffekt und Wahrscheinlichkeit.",
+  "Ergänze Tunnelstrom, Energieerhaltung, Spitze und Strom. Entwirf eine Museumsbeschriftung, die Messung und Deutungsgrenzen offenlegt."
+ ]
+}

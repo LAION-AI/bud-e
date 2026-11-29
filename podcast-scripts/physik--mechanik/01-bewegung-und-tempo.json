@@ -1,0 +1,62 @@
+{
+  "pathFile": "01-bewegung-und-tempo.json",
+  "title": "Wie dein Schulweg zu einer Kurve wird",
+  "thinkingAfter": [
+    8,
+    17,
+    26
+  ],
+  "coverage": {
+    "screens": [
+      "Was bedeutet fünf Meter pro Sekunde?",
+      "Eine Linie erzählt von Bewegung",
+      "Beschleunigen heißt Geschwindigkeit verändern",
+      "Warum fällt ein Blatt anders als eine Münze?",
+      "Warten, reagieren, bremsen"
+    ],
+    "cloze": [
+      "Bezugspunkt",
+      "Richtung",
+      "Zeit",
+      "Kilometer pro Stunde",
+      "Stillstand",
+      "Beschleunigung",
+      "Luftwiderstand",
+      "Reaktionsweg",
+      "Anhalteweg"
+    ],
+    "compare": "Fahrten mit zehn und zwanzig Metern pro Sekunde bei gleicher Reaktionszeit und konstanter Verzögerung hinsichtlich Reaktions- und Bremsweg vergleichen.",
+    "reflect": "Einen Schulweg auf Papier anhand zweier Kriterien neben Tempo und mit Bewegungsbegriffen begründen."
+  },
+  "turns": [
+    "Ein Fahrradtacho zeigt dir ein Tempo. Was verrät diese Zahl über deinen gesamten Schulweg, und was lässt sie offen?",
+    "Der Tacho zeigt das momentane Tempo. Für das Durchschnittstempo teilen wir die gesamte zurückgelegte Strecke durch die gesamte benötigte Zeit.",
+    "Hundert Meter in zwanzig Sekunden ergeben durchschnittlich fünf Meter pro Sekunde. Das heißt nicht, dass du in jeder einzelnen Sekunde fünf Meter zurücklegst.",
+    "Ein Meter pro Sekunde entspricht drei Komma sechs Kilometern pro Stunde. Fünf Meter pro Sekunde sind also achtzehn Kilometer pro Stunde.",
+    "Pausen zählen zur gesamten Zeit. Zwei Fahrten können daher denselben Durchschnitt haben und unterwegs trotzdem ganz unterschiedlich verlaufen.",
+    "Zur physikalischen Geschwindigkeit gehört neben dem Tempo auch die Richtung. Zwei gleich schnelle Räder können zum Beispiel aufeinander zufahren.",
+    "Bewegung braucht außerdem einen Bezugspunkt: Ein Rucksack ruht relativ zum Sitz einer fahrenden Bahn, bewegt sich aber relativ zum Bahnsteig.",
+    "Relativ heißt hier verglichen mit. Kannst du eine Fahrt mit Pause und eine ohne Pause beschreiben und jeweils den Bezugspunkt nennen?",
+    "Eine Tabelle kann jedem Zeitpunkt einen Ort zuordnen. Im Zeit-Ort-Diagramm steht die Zeit waagerecht und die Ortskoordinate senkrecht.",
+    "Die Ortskoordinate misst die Lage mit Richtungszeichen vom festgelegten Startpunkt. Sie ist nicht dasselbe wie der gesamte zurückgelegte Weg.",
+    "Unser Beispiel beginnt bei null Metern. Nach zehn Sekunden sind es zwanzig Meter, nach zwanzig Sekunden weiterhin zwanzig und nach dreißig Sekunden wieder null.",
+    "Die gerade Verbindung erzählt erst Vorwärtsbewegung, dann Stillstand und zuletzt den Rückweg. Eine waagerechte Linie bedeutet in diesem Diagramm Ruhe.",
+    "Eine fallende Linie zeigt hier die Rückwärtsrichtung, nicht automatisch Bremsen. Bei gleicher Achsenskalierung bedeutet ein steilerer Abschnitt ein höheres Tempo.",
+    "Im Geschwindigkeits-Zeit-Diagramm bedeutet eine waagerechte Linie dagegen konstante Geschwindigkeit. Prüfe also zuerst Achsen und Einheiten; die Kurve ist keine Straßenkarte.",
+    "Beschleunigung bedeutet eine Geschwindigkeitsänderung pro Zeit. Dazu gehören schneller werden, langsamer werden und auch eine Richtungsänderung.",
+    "Selbst bei gleichbleibender Tachoanzeige ist eine Kurvenfahrt beschleunigt, weil sich die Richtung ändert. Was verändert sich jeweils beim Anfahren und Bremsen?",
+    "Eine konstante Beschleunigung von zwei Metern pro Sekunde zum Quadrat bedeutet bei gerader Bewegung eine Zunahme um zwei Meter pro Sekunde in jeder Sekunde.",
+    "Startet ein Körper aus der Ruhe und bleibt die Beschleunigung konstant, wächst die Geschwindigkeit linear mit der Zeit und der Weg quadratisch.",
+    "Doppelte Zeit bedeutet dann doppelte Geschwindigkeit und vierfachen Weg. Im Zeit-Ort-Diagramm wird die Kurve steiler; im Geschwindigkeits-Zeit-Diagramm entsteht eine Gerade.",
+    "Warum fällt ein flaches Blatt anders als ein geknülltes Blatt gleicher Masse? In Luft wirkt Luftwiderstand der Bewegung entgegen; Form und Fläche zählen.",
+    "Im Modell des freien Falls wirkt nur die Erdanziehung. Nahe der Erdoberfläche beträgt die Beschleunigung ungefähr neun Komma einundachtzig Meter pro Sekunde zum Quadrat.",
+    "Ohne Luftwiderstand fallen Körper bei gleichen Startbedingungen unabhängig von ihrer Masse gleich. Größere Masse bedeutet zugleich mehr Gewichtskraft und im selben Verhältnis mehr Trägheit.",
+    "Vergleiche beide Blätter in einer Simulation für Luft und Vakuum. Wirf dafür nichts aus Fenstern oder von Treppen.",
+    "Beim Anhalten kommt zuerst die Reaktionszeit; währenddessen fährt das Fahrzeug weiter. Erst danach beginnt der Bremsweg.",
+    "Bei zehn Metern pro Sekunde und einer Sekunde Reaktionszeit beträgt der Reaktionsweg zehn Meter. Bei konstanter Verzögerung von fünf Metern pro Sekunde zum Quadrat dauert das Bremsen zwei Sekunden.",
+    "Im Modell beträgt der Bremsweg dann ebenfalls zehn Meter, der Anhalteweg zusammen zwanzig Meter. Reale Bedingungen können davon abweichen.",
+    "Verdoppelt sich das Anfangstempo bei gleicher Reaktionszeit und Verzögerung, verdoppelt sich der Reaktionsweg und der Bremsweg vervierfacht sich.",
+    "Nässe, Reifen, Gefälle, Aufmerksamkeit und Bremsen verändern reale Ergebnisse. Welche Unterschiede erwartest du im Modell bei zehn und zwanzig Metern pro Sekunde?",
+    "Plane auf Papier einen angenehmen Schulweg für eine jüngere Person. Begründe neben dem Tempo auch sichere Übergänge, Kreuzungen oder Wartezeiten."
+  ]
+}

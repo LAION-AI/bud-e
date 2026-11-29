@@ -1,0 +1,279 @@
+{
+  "key": "c2-x03-was-passiert-im-akku-wenn-du-dein-handy-laedst",
+  "title": {
+    "de": "Was passiert im Akku, wenn du dein Handy lädst?",
+    "en": "What changes inside an accumulator when you charge it?"
+  },
+  "summary": {
+    "de": "Dein Handy lädt, wird benutzt und altert. Welche chemischen Veränderungen stehen hinter Energieinhalt, Spannung und Lebensdauer?",
+    "en": "Your phone charges, is used and ages. What chemical changes underlie its energy storage, voltage and lifetime?"
+  },
+  "icon": "🔋",
+  "accent": "teal",
+  "minutes": 25,
+  "screens": [
+    {
+      "key": "entdecken-1",
+      "title": {
+        "de": "Ist ein Akku ein Elektronensack?",
+        "en": "Is an accumulator a bag of electrons?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Dein Handy lädt, wird benutzt und altert. Welche chemischen Veränderungen stehen hinter Energieinhalt, Spannung und Lebensdauer? Ein Akkumulator speichert Energie über geeignete chemische Zustandsänderungen. Laden und Entladen verändern Reaktionsrichtungen und Energieaustausch. Elektronen und Ionen müssen im Gesamtaufbau passende Wege haben. Die Kapazität beschreibt etwas anderes als die Spannung.",
+            "en": "Your phone charges, is used and ages. What chemical changes underlie its energy storage, voltage and lifetime? An accumulator stores energy through chemical state changes. Charging and discharging alter reaction direction and energy exchange. Capacity and voltage are different quantities."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Warum ist ein Akku kein Sack voller zusätzlicher Elektronen? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "Why is a rechargeable battery not a bag of extra electrons? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-2",
+      "title": {
+        "de": "Was unterscheidet Batterie und Akku?",
+        "en": "How do primary and rechargeable cells differ?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Eine Primärbatterie ist nicht für gewöhnliches Wiederaufladen vorgesehen. Ein Akku nutzt dafür geeignete umkehrbare Vorgänge. Kein System bleibt unbegrenzt unverändert: Alterung und Nebenreaktionen können Leistung vermindern. Nur vorgesehene Ladegeräte und sichere Nutzung sind zulässig.",
+            "en": "A primary cell is not designed for routine recharging. An accumulator uses suitable reversible processes, but ageing and side reactions limit life. Use approved chargers."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Warum darf eine Primärbatterie nicht wie ein Akku geladen werden? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "Why must a primary battery not be charged like a rechargeable one? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-3",
+      "title": {
+        "de": "Was bewegt sich bei Lithium-Ionen-Systemen?",
+        "en": "What moves in lithium-ion systems?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Lithium-Ionen wechseln zwischen geeigneten Aufnahmestrukturen. Elektronen fließen über den äußeren Stromkreis. Die vereinfachte Zeichnung einer wandernden Kugel ist nicht die ganze Reaktionsbeschreibung. Aufbau, Elektrolyt und Elektrodentyp unterscheiden sich zwischen konkreten Systemen.",
+            "en": "Lithium ions move between host structures while electrons flow externally. A moving-ball diagram is incomplete; electrode and electrolyte designs differ between systems."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Welchen Weg nehmen Lithium-Ionen, welchen die Elektronen? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "Which route do lithium ions take, and which do electrons take? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-4",
+      "title": {
+        "de": "Wie beurteilst du ein Gerät fair?",
+        "en": "How can you evaluate a device fairly?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Lebensdauer, Rohstoffe, Reparierbarkeit und Recycling ergänzen Kapazitätsangaben. Eine große Zahl allein garantiert keinen besten Gesamtvergleich. Akkus niemals öffnen, erhitzen oder kurzschließen. Eine begründete Beschaffungsentscheidung betrachtet Nutzung und Entsorgung, nicht nur ein Werbeversprechen.",
+            "en": "Consider lifetime, resources, repair and recycling alongside capacity. Never open, heat or short batteries. A justified purchase comparison includes actual use and disposal."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Welche Kriterien außer Kapazität helfen beim Gerätevergleich? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "Which criteria besides capacity help compare devices? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "zusammenhaenge",
+      "title": {
+        "de": "Was kannst du jetzt erklären?",
+        "en": "What can you explain now?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Zurück zur Einstiegsfrage: „Was passiert im Akku, wenn du dein Handy lädst?“ Die Merktabelle verbindet die vier Erklärungen. Wähle zwei davon und zeige, wie sie dir beim Beantworten helfen.",
+            "en": "Return to the opening question: “What changes inside an accumulator when you charge it?” The memory table connects four explanations. Choose two and show how they help you answer it."
+          }
+        },
+        {
+          "kind": "table",
+          "caption": {
+            "de": "Vier Zusammenhänge zum Merken",
+            "en": "Four connections to remember"
+          },
+          "head": [
+            {
+              "de": "Deine Frage",
+              "en": "Your question"
+            },
+            {
+              "de": "Die wichtige Idee",
+              "en": "The important idea"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "de": "Ist ein Akku ein Elektronensack?",
+                "en": "Is an accumulator a bag of electrons?"
+              },
+              {
+                "de": "Ein Akkumulator speichert Energie über geeignete chemische Zustandsänderungen.",
+                "en": "An accumulator stores energy through chemical state changes."
+              }
+            ],
+            [
+              {
+                "de": "Was unterscheidet Batterie und Akku?",
+                "en": "How do primary and rechargeable cells differ?"
+              },
+              {
+                "de": "Eine Primärbatterie ist nicht für gewöhnliches Wiederaufladen vorgesehen.",
+                "en": "A primary cell is not designed for routine recharging."
+              }
+            ],
+            [
+              {
+                "de": "Was bewegt sich bei Lithium-Ionen-Systemen?",
+                "en": "What moves in lithium-ion systems?"
+              },
+              {
+                "de": "Lithium-Ionen wechseln zwischen geeigneten Aufnahmestrukturen.",
+                "en": "Lithium ions move between host structures while electrons flow externally."
+              }
+            ],
+            [
+              {
+                "de": "Wie beurteilst du ein Gerät fair?",
+                "en": "How can you evaluate a device fairly?"
+              },
+              {
+                "de": "Lebensdauer, Rohstoffe, Reparierbarkeit und Recycling ergänzen Kapazitätsangaben.",
+                "en": "Consider lifetime, resources, repair and recycling alongside capacity."
+              }
+            ]
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "🧩",
+          "title": {
+            "de": "Dein nächster Schritt",
+            "en": "Your next step"
+          },
+          "text": {
+            "de": "Beantworte die Einstiegsfrage mit zwei passenden Fachbegriffen. Ergänze ein eigenes Beispiel oder eine Frage, die noch offen ist. Danach kommen die drei Abschlussaufgaben.",
+            "en": "Answer the opening question using two relevant terms. Add your own example or an unresolved question. The three final activities follow next."
+          }
+        },
+        {
+          "kind": "sources",
+          "items": [
+            {
+              "label": {
+                "de": "Hamburg: Chemie, Studienstufe",
+                "en": "Hamburg: chemistry, upper secondary"
+              },
+              "url": "https://dokumente.hamburg.de/resource/blob/123042/e19828c45238e198fc9cfc2a73777685/chemie-gyo-2022-data.pdf#page=22"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "kind": "cloze",
+      "title": {
+        "de": "1. Lückentext",
+        "en": "1. Fill in the blanks"
+      },
+      "intro": {
+        "de": "Ergänze die acht Lücken mit passenden Begriffen aus den Erklärungen. Du darfst zurückblättern.",
+        "en": "Complete the eight gaps using terms from the explanations. You may look back."
+      },
+      "text": {
+        "de": "Zur Erinnerung: Ein ___ speichert Energie über geeignete chemische Zustandsänderungen. Die ___ beschreibt etwas anderes als die Spannung. Eine ___ ist nicht für gewöhnliches Wiederaufladen vorgesehen. Kein System bleibt unbegrenzt unverändert: ___ und Nebenreaktionen können Leistung vermindern. ___ wechseln zwischen geeigneten Aufnahmestrukturen. Aufbau, ___ und Elektrodentyp unterscheiden sich zwischen konkreten Systemen. Lebensdauer, ___, Reparierbarkeit und ___ ergänzen Kapazitätsangaben.",
+        "en": "Remember: An ___ stores energy through chemical state changes. ___ and voltage are different quantities. A ___ is not designed for routine recharging. An accumulator uses suitable reversible processes, but ___ and side reactions limit life. ___ move between host structures while electrons flow externally. A moving-ball diagram is incomplete; electrode and ___ designs differ between systems. Consider lifetime, ___, repair and ___ alongside capacity."
+      }
+    },
+    {
+      "kind": "compare",
+      "title": {
+        "de": "2. Erklären und vergleichen",
+        "en": "2. Explain and compare"
+      },
+      "intro": {
+        "de": "Erkläre den Zusammenhang in drei bis fünf Sätzen. Nutze passende Begriffe und begründe deine Antwort.",
+        "en": "Explain the connection in three to five sentences. Use relevant terms and justify your answer."
+      },
+      "text": {
+        "de": "Unterscheide Energie- und Ladungsträgerflüsse.",
+        "en": "Distinguish energy storage, voltage and charge transport during charging."
+      }
+    },
+    {
+      "kind": "reflect",
+      "title": {
+        "de": "3. Deine Idee für den Alltag",
+        "en": "3. Your idea for everyday life"
+      },
+      "intro": {
+        "de": "Entwickle eine eigene Idee und begründe sie. Mehrere Antworten sind möglich; entscheidend ist deine nachvollziehbare Erklärung.",
+        "en": "Develop and justify your own idea. Several answers are possible; what matters is your reasoning."
+      },
+      "text": {
+        "de": "Begründe einen Gerätevergleich mit Lebensdauer/Rohstoffen statt nur Kapazität.",
+        "en": "Compare two fictional devices using lifetime, resources and recyclability."
+      }
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "pathFile": "04-handys-als-messgeraete.json",
+  "title": "Was kann dein Handy wirklich messen?",
+  "thinkingAfter": [
+    6,
+    13,
+    20
+  ],
+  "coverage": {
+    "screens": [
+      "Ein kleines Messlabor in der Tasche",
+      "Eine überraschende Zahl auf dem Tisch",
+      "Warum eine Drehung die Zahlen tauscht",
+      "Ist das wirklich ein Unterschied?"
+    ],
+    "cloze": [
+      "Sensor",
+      "Signal",
+      "Bewegungsmustern",
+      "Schwerkraft",
+      "Achsen",
+      "Drehrate",
+      "Streuung",
+      "Kalibrieren"
+    ],
+    "compare": "Beschleunigung mit g und Drehrate während langsamen Kippens und anschließender Ruhe vergleichen.",
+    "reflect": "Auf die Behauptung, sechs Nachkommastellen bedeuteten Genauigkeit, mit einem Prüfschritt antworten."
+  },
+  "turns": [
+    "Woher weiß ein Handy, dass du es quer hältst? Im Gerät stecken Sensoren, die auf physikalische Größen reagieren.",
+    "Ein Sensor liefert ein elektrisches Signal. Ein Beschleunigungssensor hilft bei der Lageerkennung; ein Drehratensensor erfasst, wie schnell sich das Gerät dreht.",
+    "Die Software verbindet solche Informationen zu einer Anzeige. Nicht jede angezeigte Größe ist unmittelbar gemessen.",
+    "Eine Schrittzahl deutet Bewegungsmuster und blickt nicht auf deine Füße. Verschiedene Geräte können dieselbe Bewegung unterschiedlich zählen.",
+    "Für diesen Pfad genügt ein bereitgestelltes Messbild oder ein freigegebenes Gerät. Kamera, Mikrofon, Standort und persönliche Aufzeichnungen brauchen wir nicht.",
+    "Auch ein Konto oder das Hochladen von Daten gehört nicht zur Untersuchung. Welche Anzeige beschreibt eine Sensorgröße und welche eine abgeleitete Deutung?",
+    "Auf einem ruhenden Tisch kann die Anzeige Beschleunigung mit g ungefähr neun Komma acht Meter pro Sekunde zum Quadrat zeigen.",
+    "Im Sensor sitzt eine winzige bewegliche Masse. Die Unterlage hält das Handy gegen die Schwerkraft fest, und der Sensor reagiert auf diese Stützwirkung.",
+    "Der Rohwert ist deshalb nicht einfach die Tempoänderung des Handys im Raum. Ein überraschender Wert ist zunächst eine Frage an die Messmethode.",
+    "Eine App kann zusätzlich eine berechnete Anzeige ohne g anbieten. Die Software versucht dabei, den Einfluss der Schwerkraft herauszurechnen.",
+    "Das gelingt nicht bei jeder Bewegung gleich gut. Nenne deshalb immer den Messmodus, bevor du Werte nahe null und nahe neun Komma acht vergleichst.",
+    "Das Handy beschreibt Richtungen mit drei eigenen Achsen: x, y und z. Diese Achsen drehen sich mit dem Gehäuse.",
+    "Beim langsamen Kippen verteilt sich derselbe Einfluss der Schwerkraft anders auf die Achsen. Eine einzelne Kurve kann sich ändern, obwohl das Handy danach wieder ruht.",
+    "Ein Drehratensensor, auch Gyroskop genannt, reagiert dagegen auf die Drehung selbst. Nach dem Kippen und Stillhalten geht seine Drehrate wieder ungefähr auf null.",
+    "Vergleiche beide Anzeigen an vorgegebenen Messbildern. Falls ein freigegebenes Gerät verwendet wird, halte es sicher dicht über einer weichen Unterlage; wirf es nicht.",
+    "Welche Anzeige verrät eher die laufende Drehung, und welche kann sich nach einer neuen ruhenden Lage verändert zeigen?",
+    "Zeigen zwei Handys auf demselben Tisch verschiedene Werte, prüfe zunächst Modus, Einheit und Lage. Wiederholungen zeigen außerdem die Streuung.",
+    "Ein Gerät kann dauerhaft etwas zu viel oder zu wenig anzeigen. Der Vergleich mit einem bekannten Referenzwert hilft, das zu erkennen.",
+    "Kalibrieren bedeutet, den Zusammenhang zwischen Anzeige und Referenz festzustellen. Nicht jede App kann den Sensor selbst verbessern.",
+    "Mehr Nachkommastellen machen eine Messung nicht automatisch genauer. Beschreibe Aufbau und Unsicherheit statt nur die längste Zahl abzuschreiben.",
+    "Wie würdest du zwei bereitgestellte Sensorkurven fair vergleichen? Nenne mindestens zwei Bedingungen, die übereinstimmen müssen.",
+    "Eine App behauptet, sechs Nachkommastellen bedeuteten eine genaue Messung. Formuliere eine kurze Antwort mit einem sinnvollen Prüfschritt."
+  ]
+}

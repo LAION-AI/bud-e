@@ -1,0 +1,54 @@
+{
+  "pathFile": "05-was-kein-computer-kann.json",
+  "title": "Was kein Computer kann",
+  "thinkingAfter": [
+    8,
+    18
+  ],
+  "coverage": {
+    "screens": [
+      "Der Barbier",
+      "Der Prüfer, den es nicht gibt",
+      "Zu langsam fürs Universum",
+      "Zwei Niederlagen, zwei Lehren"
+    ],
+    "cloze": [
+      "Computer",
+      "Zeit",
+      "Logik",
+      "Barbier",
+      "prüft",
+      "selbst",
+      "Nein",
+      "Halte",
+      "Städte",
+      "Universum",
+      "lange",
+      "rechtzeitig"
+    ],
+    "compare": "Ein Halteprüfer und ein Routenplaner für 30 Städte scheitern beide. Vergleiche beide Niederlagen – und erkläre, welche endgültig ist und welche nur eine Frage der Geduld.",
+    "reflect": "Gibt es Fragen, die Menschen nie beantworten können – nicht aus Dummheit, sondern aus Logik? Sammle zwei Kandidaten und erkläre jeweils, woran sie scheitern."
+  },
+  "turns": [
+    "Manche Computeraufgaben dauern sehr lange. Andere lassen sich in einer bestimmten allgemeinen Form überhaupt nicht lösen. Warum ist dieser Unterschied wichtiger als die Frage, wie schnell der nächste Prozessor wird?",
+    "Beginnen wir mit einem Gedankenrätsel: Ein Barbier rasiert genau diejenigen Menschen, die sich nicht selbst rasieren. Wenn er zu dieser Gruppe gehört, wer rasiert dann den Barbier?",
+    "Rasiert er sich selbst, dürfte er es nach der Regel nicht. Rasiert er sich nicht selbst, müsste er es tun. Die Beschreibung führt in einen Widerspruch.",
+    "Das Rätsel zeigt, dass eine scheinbar verständliche Regel unmögliche Anforderungen enthalten kann. Es ist nicht bloß eine Aufgabe, die nach mehr Nachdenken bestimmt eine passende Person hervorbringt.",
+    "In der Informatik gibt es ein verwandtes grundlegendes Ergebnis: das Halteproblem. Gesucht wäre ein Verfahren, das für jedes beliebige Programm und jede Eingabe korrekt entscheidet, ob es irgendwann anhält.",
+    "Angenommen, so ein allgemeiner Prüfer existiert. Dann lässt sich ein weiteres Programm bauen, das den Prüfer befragt und absichtlich das Gegenteil seines vorhergesagten Verhaltens zeigt.",
+    "Auf die passende eigene Beschreibung angewendet entsteht ein Widerspruch. Deshalb kann es diesen immer richtigen allgemeinen Halteprüfer nicht geben. Das ist eine logische Grenze, nicht nur fehlende Rechenleistung.",
+    "Könnte ein Prüfprogramm trotzdem für viele konkrete Schleifen Fehler finden? Überlege, warum die Unmöglichkeit einer perfekten allgemeinen Lösung nicht jede begrenzte praktische Hilfe ausschließt.",
+    "Natürlich kann man viele einzelne Programme prüfen und für manche ihr Anhalten beweisen. Analysewerkzeuge und Tests bleiben nützlich. Sie lösen nur nicht jeden beliebigen Fall zuverlässig mit einem universellen Verfahren.",
+    "Davon unterscheidet sich ein schweres Routenproblem. Eine kürzeste Rundreise durch viele Städte kann grundsätzlich durch vollständiges Aufzählen geprüft werden. Aber die Zahl möglicher Reihenfolgen wächst gewaltig.",
+    "Bei dreißig Städten ist stumpfes Durchprobieren schnell unpraktisch. Daraus folgt nicht, dass jeder Routenplaner mit dreißig Orten scheitert. Gute Verfahren nutzen zusätzliche Struktur und können viele Fälle sehr gut lösen.",
+    "Manchmal reicht auch eine sehr gute statt nachweislich optimale Route. Näherungsverfahren suchen brauchbare Lösungen, ohne jede Möglichkeit zu prüfen. Welche Genauigkeit nötig ist, hängt von der Aufgabe ab.",
+    "Bei einer Alltagsfahrt kann ein kleiner Umweg akzeptabel sein. Bei anderen Fragen muss ein mathematischer Nachweis her. Schnell und ungefähr sowie exakt und garantiert sind verschiedene Versprechen.",
+    "Auch technische Fortschritte verschieben praktische Grenzen. Sie heben aber einen logischen Unmöglichkeitsbeweis nicht einfach auf. Diese beiden Arten von Grenze darfst du nicht miteinander verwechseln.",
+    "Ein Quantencomputer würde ebenfalls nicht jedes allgemeine Rechenproblem magisch lösen. Wenn jemand das behauptet, frage nach dem genauen Problem und dem nachgewiesenen Verfahren statt nur nach dem Gerätenamen.",
+    "Für deine Vergleichsaufgabe beschreibst du daher zwei unterschiedliche Gründe des Scheiterns. Beim universellen Halteprüfer ist die Forderung grundsätzlich widersprüchlich. Beim vollständigen Routenaufzählen ist vor allem der Aufwand das Problem.",
+    "Die passende Antwort auf großen Aufwand kann ein besserer Algorithmus oder ein anderes Ziel sein. Die passende Antwort auf Unmöglichkeit ist eine veränderte, eingeschränkte Fragestellung.",
+    "Welche menschliche Frage scheint dir prinzipiell unbeantwortbar? Unterscheide fehlende Informationen, unklare Begriffe und einen echten logischen Widerspruch. Nicht jede schwierige Frage gehört automatisch in dieselbe Schublade.",
+    "Du musst dafür keinen neuen Unmöglichkeitsbeweis erfinden. Erkläre ehrlich, welchen Grund du vermutest und was für eine sichere Aussage noch gezeigt werden müsste.",
+    "Nimm zwei Prüfungen mit: Ist die verlangte Lösung überhaupt möglich, und ist sie mit vertretbarem Aufwand erreichbar? Wer beides unterscheidet, plant klüger, statt nur auf einen immer schnelleren Rechner zu hoffen."
+  ]
+}

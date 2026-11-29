@@ -1,0 +1,52 @@
+{
+  "pathFile": "01-die-regel-die-niemand-aufschreiben-kann.json",
+  "title": "Die Regel, die niemand aufschreiben kann",
+  "thinkingAfter": [
+    8,
+    18
+  ],
+  "coverage": {
+    "screens": [
+      "Schreib eine Regel für Katze",
+      "Drei Begriffe, die durcheinandergehen",
+      "Wo es dir längst begegnet",
+      "Der Unterschied, auf den es ankommt"
+    ],
+    "cloze": [
+      "Regeln",
+      "maschinellen Lernen",
+      "Beispiele",
+      "unscharf",
+      "nachvollziehbar",
+      "künstliche Intelligenz",
+      "Deep Learning",
+      "Verständnis",
+      "Muster",
+      "Spamfilter"
+    ],
+    "compare": "Nenne eine Aufgabe, für die ein herkömmliches Programm die bessere Wahl ist, und eine, für die man maschinelles Lernen braucht. Begründe beides mit der Frage, ob sich eine klare Regel aufschreiben lässt - und versuch bei der zweiten Aufgabe ernsthaft, eine solche Regel zu formulieren, bis du merkst, woran es scheitert. Beschreibe zum Schluss, was du beim Scheitern über die Aufgabe selbst gelernt hast.",
+    "reflect": "Du erkennst die Stimme deiner Mutter unter hundert anderen, du siehst einem Freund an, dass etwas nicht stimmt, du fängst einen Ball, ohne eine Flugbahn zu berechnen. Nichts davon könntest du jemandem als Regel aufschreiben. Überlege, was du sonst noch kannst, ohne sagen zu können, wie. Und dann: Wenn Menschen so vieles können, ohne es erklären zu können - was bedeutet das für die Frage, ob man einer Maschine trauen sollte, die es genauso wenig erklären kann?"
+  },
+  "turns": [
+    "Wie würdest du einem Computer erklären, woran er eine Katze erkennt? Vier Beine reichen nicht: Ein Tisch hat auch vier. Fell und Ohren helfen ebenfalls nur manchmal. Dein Alltagswissen lässt sich schwer in eine kurze Regel packen.",
+    "Für eindeutig beschriebene Aufgaben funktionieren feste Regeln gut. Ein Programm kann Zahlen addieren oder eine Liste sortieren. Menschen geben dabei den Ablauf vor, den der Rechner ausführt.",
+    "Beim maschinellen Lernen liefern Menschen stattdessen viele Beispiele und ein Lernverfahren. Das System passt daran ein Modell an. Dieses Modell wird später auf neue Eingaben angewendet.",
+    "Die gefundenen Muster sind nicht unbedingt Regeln, die du bequem als Satz lesen kannst. Oft stecken sie in vielen Zahlen. Darum kann eine richtige Ausgabe entstehen, ohne dass der Weg leicht erklärbar ist.",
+    "Das Training und die spätere Anwendung sind verschiedene Phasen. Beim Training werden Modellwerte angepasst. Bei der Anwendung bleibt das gelernte Modell häufig unverändert und erzeugt eine Ausgabe für die neue Eingabe.",
+    "Für Bilderkennung kann das nützlich sein, weil Perspektive, Licht und Hintergrund ständig wechseln. Niemand muss jeden möglichen Bildpunktfall einzeln aufschreiben. Dafür brauchst du passende Beispiele und aussagekräftige Tests.",
+    "Künstliche Intelligenz ist der weitere Oberbegriff. Nicht jedes so bezeichnete Verfahren lernt aus Daten. Es gibt auch Systeme, die mit ausdrücklich formulierten Regeln oder Suchverfahren arbeiten.",
+    "Welche Aufgabe würdest du lieber mit festen Regeln lösen: eine Rechnung oder das Erkennen einer Handschrift? Versuche für die zweite Aufgabe selbst eine genaue Regel zu formulieren. Wo wird sie unhandlich?",
+    "Maschinelles Lernen ist also ein Teilgebiet der KI. Deep Learning wiederum ist eine Form davon mit mehrschichtigen neuronalen Netzen. Die Begriffe hängen zusammen, bedeuten aber nicht dasselbe.",
+    "Neuronale Netze sind Rechenmodelle. Ihr Name ist vom Gehirn angeregt, macht sie aber nicht zu kleinen menschlichen Gehirnen. Du solltest die nützliche Analogie von einer wörtlichen Behauptung unterscheiden.",
+    "Ein Spamfilter kann aus markierten Nachrichten typische Muster lernen. Manche Spamfilter kombinieren das mit festen Regeln. Ein echtes Produkt gehört deshalb nicht immer vollständig in nur eine Schublade.",
+    "Auch Rechtschreibprüfung und Spieleprogramme können unterschiedliche Verfahren mischen. Verlass dich nicht allein auf den Namen einer App. Frage, welches konkrete Verfahren die betrachtete Aufgabe übernimmt.",
+    "Ein trainiertes Modell kann Fehler machen, besonders bei ungewohnten Beispielen. Ein gutes Ergebnis auf bekannten Bildern genügt deshalb nicht. Du brauchst neue, passende Prüfdaten.",
+    "Ein Hund im Schnee und eine Katze im Wohnzimmer könnten das Modell versehentlich den Hintergrund unterscheiden lassen. Gute Trainingsbeispiele sollen die wichtige Sache von solchen zufälligen Begleitmerkmalen trennen.",
+    "Eine Trefferquote beschreibt beobachtete Leistungen unter bestimmten Bedingungen. Sie ist kein Versprechen für jeden zukünftigen Einzelfall. Frage, mit welchen Daten und für welche Menschen getestet wurde.",
+    "Für die Vergleichsaufgabe wählst du eine klare Rechenaufgabe und eine schwer beschreibbare Erkennungsaufgabe. Begründe die Wahl mit der Art der Regeln, nicht bloß damit, was moderner klingt.",
+    "Formuliere dann ehrlich, wo dein eigener Regelversuch scheitert. Vielleicht ist ein Merkmal nicht eindeutig, vielleicht fehlen Sonderfälle. Das Scheitern kann dir etwas über die eigentliche Aufgabe zeigen.",
+    "Was kannst du selbst, ohne jeden Einzelschritt erklären zu können? Eine Stimme erkennen oder einen Ball fangen? Welche zusätzlichen Prüfungen würdest du trotzdem verlangen, bevor du einer Maschine eine wichtige Entscheidung überlässt?",
+    "Aus fehlender einfacher Erklärbarkeit folgt weder automatisch Zuverlässigkeit noch automatisch Nutzlosigkeit. Wirkung, Fehlerfolgen und unabhängige Prüfung zählen. Bei wichtigen Anwendungen braucht es außerdem klare menschliche Verantwortung.",
+    "Du erkennst jetzt den grundlegenden Wechsel: Regeln ausdrücklich vorgeben oder Muster anhand von Beispielen anpassen. Beide Wege sind Werkzeuge. Die kluge Frage lautet, welcher für die konkrete Aufgabe geeignet und überprüfbar ist."
+  ]
+}

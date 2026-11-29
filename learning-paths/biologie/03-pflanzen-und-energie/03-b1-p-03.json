@@ -1,0 +1,286 @@
+{
+  "key": "b1-p03-wie-findest-du-heraus-was-eine-pflanze-wirklich-braucht",
+  "title": {
+    "de": "Wie findest du heraus, was eine Pflanze wirklich braucht?",
+    "en": "How can you find out what a plant actually needs?"
+  },
+  "summary": {
+    "de": "Zwei Pflanzen wachsen verschieden – aber liegt es am Licht oder am Wasser? Plane einen fairen Vergleich.",
+    "en": "Two plants grow differently: is light or water responsible? Plan a fair comparison."
+  },
+  "icon": "🌱",
+  "accent": "emerald",
+  "minutes": 20,
+  "screens": [
+    {
+      "key": "entdecken-1",
+      "title": {
+        "de": "Was wäre ein fairer Vergleich?",
+        "en": "What would make a comparison fair?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Zwei Pflanzen wachsen verschieden – aber liegt es am Licht oder am Wasser? Plane einen fairen Vergleich. Wenn zwei Pflanzen verschieden wachsen, kennst du die Ursache noch nicht. Vielleicht unterscheiden sich Licht, Wasser oder Temperatur. Eine Hypothese ist eine prüfbare Vermutung. Für einen fairen Vergleich änderst du möglichst nur einen Einfluss und hältst andere Bedingungen gleich. So lassen sich Erklärungen besser prüfen.",
+            "en": "Two plants grow differently: is light or water responsible? Plan a fair comparison. Different growth does not identify the cause. Light, water or temperature may differ. A hypothesis is a testable explanation. Change one influence while keeping others comparable to test competing explanations."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Welche eine Bedingung würdest du ändern, wenn du nur die Wirkung von Licht prüfen willst? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "Which single condition would you change to test light's effect? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-2",
+      "title": {
+        "de": "Was würdest du wirklich messen?",
+        "en": "What would you actually measure?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Die Messgröße muss zur Frage passen. Fotosyntheseleistung kannst du beispielsweise durch geeignete Sauerstoffmessungen untersuchen. Wachstum über mehrere Tage ist nicht genau dasselbe. Messwerte brauchen Einheiten und Bedingungen. Ein einzelner sichtbarer Gasbläschenwert ist nur ein vereinfachtes Signal, keine perfekte Bestimmung aller Stoffumsätze.",
+            "en": "The measured quantity must fit the question. Oxygen measurements can indicate photosynthetic activity; growth is not identical. Data need units and conditions. Bubble counts are only an approximate signal."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Was kann Sauerstoffbildung anzeigen, und warum ist Wachstum nicht dieselbe Messgröße? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "What can oxygen production indicate, and why is growth a different measurement? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-3",
+      "title": {
+        "de": "Warum genügen zwei Zahlen nicht immer?",
+        "en": "Why are two numbers not always enough?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Wiederholung hilft, zufällige Schwankungen zu erkennen. Eine Kontrolle zeigt, ob die beobachtete Veränderung auch ohne den untersuchten Einfluss auftritt. Schreibe Beobachtung und Deutung getrennt auf. Aus einer passenden Kurve folgt nicht automatisch, dass nur deine Erklärung möglich ist.",
+            "en": "Repetition reveals variability. A control shows what happens without the tested influence. Record observation and interpretation separately. A matching curve does not prove that only one explanation is possible."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Warum sind mehrere Messungen hilfreicher als nur der schönste Einzelwert? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "Why are repeated measurements more useful than the prettiest individual result? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-4",
+      "title": {
+        "de": "Wie wird eine gute Untersuchung daraus?",
+        "en": "How can you build a good investigation?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Plane vergleichbare Pflanzen, einen klaren Zeitabschnitt und eine nachvollziehbare Dokumentation. Berücksichtige, dass Wasser und Licht zusammenwirken können. Ein echter Schulversuch braucht Anleitung und geeignete Materialien; der Lernpfad kann auch mit bereitgestellten Daten bearbeitet werden. Schädige keine Lebewesen, um eine Vermutung zu testen.",
+            "en": "Plan comparable plants, a defined period and clear documentation. Water and light can interact. Real school experiments require supervision and suitable materials; supplied data are an alternative. Avoid harming organisms."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Beschreibe eine Untersuchung, bei der Wasser und Licht nicht unbemerkt zugleich verändert werden. Ein Satz oder eine kleine Skizze reicht.",
+            "en": "Describe an investigation that does not silently change water and light together. One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "zusammenhaenge",
+      "title": {
+        "de": "Was kannst du jetzt erklären?",
+        "en": "What can you explain now?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Zurück zur Einstiegsfrage: „Wie findest du heraus, was eine Pflanze wirklich braucht?“ Die Merktabelle verbindet die vier Erklärungen. Wähle zwei davon und zeige, wie sie dir beim Beantworten helfen.",
+            "en": "Return to the opening question: “How can you find out what a plant actually needs?” The memory table connects four explanations. Choose two and show how they help you answer it."
+          }
+        },
+        {
+          "kind": "table",
+          "caption": {
+            "de": "Vier Zusammenhänge zum Merken",
+            "en": "Four connections to remember"
+          },
+          "head": [
+            {
+              "de": "Deine Frage",
+              "en": "Your question"
+            },
+            {
+              "de": "Die wichtige Idee",
+              "en": "The important idea"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "de": "Was wäre ein fairer Vergleich?",
+                "en": "What would make a comparison fair?"
+              },
+              {
+                "de": "Wenn zwei Pflanzen verschieden wachsen, kennst du die Ursache noch nicht.",
+                "en": "Different growth does not identify the cause."
+              }
+            ],
+            [
+              {
+                "de": "Was würdest du wirklich messen?",
+                "en": "What would you actually measure?"
+              },
+              {
+                "de": "Die Messgröße muss zur Frage passen.",
+                "en": "The measured quantity must fit the question."
+              }
+            ],
+            [
+              {
+                "de": "Warum genügen zwei Zahlen nicht immer?",
+                "en": "Why are two numbers not always enough?"
+              },
+              {
+                "de": "Wiederholung hilft, zufällige Schwankungen zu erkennen.",
+                "en": "Repetition reveals variability."
+              }
+            ],
+            [
+              {
+                "de": "Wie wird eine gute Untersuchung daraus?",
+                "en": "How can you build a good investigation?"
+              },
+              {
+                "de": "Plane vergleichbare Pflanzen, einen klaren Zeitabschnitt und eine nachvollziehbare Dokumentation.",
+                "en": "Plan comparable plants, a defined period and clear documentation."
+              }
+            ]
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "🧩",
+          "title": {
+            "de": "Dein nächster Schritt",
+            "en": "Your next step"
+          },
+          "text": {
+            "de": "Beantworte die Einstiegsfrage mit zwei passenden Fachbegriffen. Ergänze ein eigenes Beispiel oder eine Frage, die noch offen ist. Danach kommen die drei Abschlussaufgaben.",
+            "en": "Answer the opening question using two relevant terms. Add your own example or an unresolved question. The three final activities follow next."
+          }
+        },
+        {
+          "kind": "sources",
+          "items": [
+            {
+              "label": {
+                "de": "Hamburg: Biologie, Gymnasium",
+                "en": "Hamburg: biology curriculum"
+              },
+              "url": "https://dokumente.hamburg.de/resource/blob/798502/841e2c216f485a6f79d3e6705a65294d/biologie-data.pdf#page=23"
+            },
+            {
+              "label": {
+                "de": "Hamburg: Biologie, Stadtteilschule",
+                "en": "Hamburg: comprehensive school biology"
+              },
+              "url": "https://dokumente.hamburg.de/resource/blob/798368/4a4ae47a31b14fb40d06d07b4ebfe405/biologie-data.pdf#page=26"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "kind": "cloze",
+      "title": {
+        "de": "1. Lückentext",
+        "en": "1. Fill in the blanks"
+      },
+      "intro": {
+        "de": "Ergänze die acht Lücken mit passenden Begriffen aus den Erklärungen. Du darfst zurückblättern.",
+        "en": "Complete the eight gaps using terms from the explanations. You may look back."
+      },
+      "text": {
+        "de": "Zur Erinnerung: Vielleicht unterscheiden sich ___, Wasser oder Temperatur. Eine ___ ist eine prüfbare Vermutung. Die ___ muss zur Frage passen. Fotosyntheseleistung kannst du beispielsweise durch geeignete ___ untersuchen. ___ hilft, zufällige Schwankungen zu erkennen. Eine ___ zeigt, ob die beobachtete Veränderung auch ohne den untersuchten Einfluss auftritt. Plane vergleichbare Pflanzen, einen klaren Zeitabschnitt und eine nachvollziehbare ___. Ein echter Schulversuch braucht Anleitung und geeignete Materialien; der Lernpfad kann auch mit bereitgestellten ___ bearbeitet werden.",
+        "en": "Remember: ___, water or temperature may differ. A ___ is a testable explanation. The ___ must fit the question. ___ can indicate photosynthetic activity; growth is not identical. ___ need units and conditions. ___ reveals variability. A ___ shows what happens without the tested influence. Plan comparable plants, a defined period and clear ___."
+      }
+    },
+    {
+      "kind": "compare",
+      "title": {
+        "de": "2. Erklären und vergleichen",
+        "en": "2. Explain and compare"
+      },
+      "intro": {
+        "de": "Erkläre den Zusammenhang in drei bis fünf Sätzen. Nutze passende Begriffe und begründe deine Antwort.",
+        "en": "Explain the connection in three to five sentences. Use relevant terms and justify your answer."
+      },
+      "text": {
+        "de": "Pflanze A steht hell und bekommt viel Wasser. Pflanze B steht dunkel und bekommt wenig Wasser. Erkläre, warum ein Wachstumsunterschied nicht allein die Wirkung von Licht beweist. Wie würdest du den Vergleich verbessern?",
+        "en": "Plant A receives bright light and much water; plant B receives little of either. Explain why growth differences cannot identify light alone and improve the comparison."
+      }
+    },
+    {
+      "kind": "reflect",
+      "title": {
+        "de": "3. Deine Idee für den Alltag",
+        "en": "3. Your idea for everyday life"
+      },
+      "intro": {
+        "de": "Entwickle eine eigene Idee und begründe sie. Mehrere Antworten sind möglich; entscheidend ist deine nachvollziehbare Erklärung.",
+        "en": "Develop and justify your own idea. Several answers are possible; what matters is your reasoning."
+      },
+      "text": {
+        "de": "Entwickle eine begründete Untersuchungsidee für einen Schulraum.",
+        "en": "Design a supervised investigation for a school room and name an important limit of its findings."
+      }
+    }
+  ]
+}

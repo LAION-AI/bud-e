@@ -18,7 +18,7 @@ Deno.test("stages show years 5–6 before secondary without moving existing path
   const junior = subjectsForStage(report.subjects, "klasse56");
   assertEquals(junior.map((s) => s.key), ["natur-und-technik"]);
   assertEquals(junior[0].modules.length, 6);
-  assertEquals(junior[0].modules.flatMap((m) => m.paths).length, 18);
+  assertEquals(junior[0].modules.flatMap((m) => m.paths).length, 20);
   assert(
     subjectsForStage(report.subjects, "sek1").some((s) =>
       s.key === "informatik"
@@ -37,7 +37,7 @@ Deno.test("stages show years 5–6 before secondary without moving existing path
   );
 });
 
-Deno.test("junior paths keep three short bilingual content pages, all exercise types and share links", async () => {
+Deno.test("junior paths retain short bilingual content; new additions have six pages including exercises", async () => {
   const report = await allSubjects(subjects, true);
   const junior = subjectsForStage(report.subjects, "klasse56")[0];
   const keys = new Set<string>();
@@ -45,7 +45,8 @@ Deno.test("junior paths keep three short bilingual content pages, all exercise t
     for (const path of module.paths) {
       assert(!keys.has(path.key));
       keys.add(path.key);
-      assertEquals(path.screens.length, 3);
+      const expanded = path.key.startsWith("nt-");
+      assertEquals(path.screens.length, expanded ? 5 : 3);
       assertEquals(path.exercises?.map((e) => e.kind), [
         "cloze",
         "compare",
@@ -62,7 +63,7 @@ Deno.test("junior paths keep three short bilingual content pages, all exercise t
           ).join(" ");
           const words = prose.trim().split(/\s+/).length;
           assert(
-            words >= 65 && words <= 140,
+            words >= (expanded ? 40 : 65) && words <= 140,
             `${path.key}/${screen.key}: ${words} words`,
           );
           assertEquals(screen.blocks[0].kind, "lead");

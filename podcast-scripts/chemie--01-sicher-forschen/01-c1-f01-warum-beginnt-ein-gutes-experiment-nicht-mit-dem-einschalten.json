@@ -1,0 +1,27 @@
+{
+ "pathFile":"01-c1-f-01.json", "title":"Warum beginnt ein gutes Experiment nicht mit dem Einschalten?",
+ "coverage":{"screens":["Was prüfst du vor dem Start?","Warum haben Geräte bestimmte Regeln?","Was verrät das Etikett?","Was tust du bei Unsicherheit oder einem Vorfall?","Was kannst du jetzt erklären?"],"cloze":["Sicherheit","Schutzbrille","Gasbrenner","Unterweisung","Gefahrstoffpiktogramme","H-Sätze","Lehrkraft","Entsorgung"],"compare":"Zwei Sicherheitsregeln mit jeweils einer möglichen Gefahr verknüpfen.","reflect":"Eine Start-Checkliste für Getränk, unbenutzte Schutzbrille und beschädigtes Kabel mit drei begründeten Änderungen entwerfen."},
+ "thinkingAfter":[6,13,19],
+ "turns":[
+  "Ein spannender Versuch steht bevor. Warum beginnt gute Forschung nicht damit, sofort ein Gerät einzuschalten?",
+  "Sicherheit beginnt mit Vorbereitung. Lies zuerst den Auftrag und kläre offene Fragen mit der Lehrkraft.",
+  "Eine freie Arbeitsfläche, geeignete Kleidung und eine passende Schutzbrille helfen, vermeidbare Gefahren zu verringern.",
+  "Essen und Getränke gehören nicht auf den Versuchstisch. Ein spannender Effekt ist kein Grund, ungeprüft loszulegen.",
+  "Welche Gefahr könnte entstehen, wenn ein Getränk neben Glasgeräten steht? Überlege, bevor wir zu den Geräten kommen.",
+  "Glasgeräte, Wärmequellen und elektrische Geräte brauchen unterschiedliche Vorsicht. Beschädigte Geräte werden nicht weiterbenutzt; informiere die Lehrkraft.",
+  "Ein Gasbrenner darf nur nach praktischer Einweisung und Freigabe verwendet werden. Dieser Lernpfad ersetzt keine Unterweisung.",
+  "Experimente brauchen passende Materialien und Aufsicht. Bei einem beschädigten Glasgerät gilt: nicht weiterverwenden und die Lehrkraft informieren.",
+  "Auf Etiketten kennzeichnen Gefahrstoffpiktogramme bestimmte Gefahren. Eine Flamme warnt zum Beispiel vor möglicher Entzündbarkeit.",
+  "Das Zeichen für Ätzwirkung weist auf mögliche schwere Schäden an Gewebe oder Materialien hin. Vorgeschriebener Schutz und Abstand sind wichtig.",
+  "H-Sätze beschreiben Gefahren. P-Sätze nennen passende Vorsichtsmaßnahmen. Das konkrete Etikett und die Vorgaben der Lehrkraft bleiben maßgeblich.",
+  "Ein einzelnes Symbol erklärt nicht jede notwendige Handlung. Warum lohnt es sich, den vollständigen Hinweis vor Beginn zu lesen?",
+  "Bei Unsicherheit oder einem Vorfall: stoppen und die Lehrkraft informieren. Einen Versuch veränderst du nicht eigenmächtig.",
+  "Entsorgung folgt vorgesehenen Sammelwegen, nicht automatisch dem Ausguss. Bei Notfällen gelten die eingeübten schulischen Abläufe.",
+  "Gute Forschung schützt Menschen und Umwelt. Ein Risiko ist keine Mutprobe, und Fragen vor dem Start gehören dazu.",
+  "Beantworte die Einstiegsfrage mit zwei Fachbegriffen und ergänze ein Beispiel oder eine offene Frage.",
+  "Im Lückentext helfen Sicherheit, Schutzbrille, Gasbrenner und Unterweisung sowie Gefahrstoffpiktogramme, H-Sätze, Lehrkraft und Entsorgung.",
+  "Verknüpfe für den Vergleich zwei Regeln mit möglichen Gefahren. Erkläre jeweils, was die Regel verhindern helfen soll.",
+  "Stell dir ein Getränk neben Glasgeräten, eine unbenutzte Schutzbrille und ein beschädigtes Kabel vor. Was muss vor dem Start geschehen?",
+  "Entwirf eine Checkliste mit drei begründeten Änderungen. Bei einem beschädigten Kabel wird das Gerät nicht benutzt und die Lehrkraft informiert."
+ ]
+}

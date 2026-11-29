@@ -1,0 +1,286 @@
+{
+  "key": "c1-a03-warum-reagieren-manche-elemente-aehnlich-aber-nicht-gleich-stark",
+  "title": {
+    "de": "Warum reagieren manche Elemente ähnlich, aber nicht gleich stark?",
+    "en": "Why do some elements react similarly but not identically?"
+  },
+  "summary": {
+    "de": "Manche Elemente sind chemisch so etwas wie Verwandte. Warum reagieren sie ähnlich, aber nicht unter allen Bedingungen gleich?",
+    "en": "Some elements are like chemical relatives. Why do they react similarly but not identically under all conditions?"
+  },
+  "icon": "⚛️",
+  "accent": "violet",
+  "minutes": 20,
+  "screens": [
+    {
+      "key": "entdecken-1",
+      "title": {
+        "de": "Was macht eine Elementfamilie aus?",
+        "en": "What makes an element family?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Manche Elemente sind chemisch so etwas wie Verwandte. Warum reagieren sie ähnlich, aber nicht unter allen Bedingungen gleich? Elemente einer Hauptgruppe besitzen bei passenden einfachen Modellen ähnliche Außenelektronenzahlen. Alkalimetalle, Erdalkalimetalle und Halogene zeigen deshalb bestimmte gemeinsame Reaktionsmuster. Ähnlich bedeutet nicht identisch. Einzelne Eigenschaften und Gefahren müssen weiterhin für den konkreten Stoff betrachtet werden.",
+            "en": "Some elements are like chemical relatives. Why do they react similarly but not identically under all conditions? Main-group elements can share outer-electron patterns. Alkali metals, alkaline-earth metals and halogens show related behaviour, not identical properties or hazards."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Was haben passende Elemente einer Hauptgruppe an der Außenschale gemeinsam? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "What do suitable elements in a main group share in their outer shell? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-2",
+      "title": {
+        "de": "Wie verbindet sich Aufbau mit Reaktion?",
+        "en": "How does structure connect to reaction?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Elektronenabgabe und Elektronenaufnahme hängen vom Atomaufbau und den Reaktionspartnern ab. Eine einfache Familienregel erklärt nicht jede Reaktionsbedingung. Vergleiche mehrere Daten, statt ein einzelnes eindrucksvolles Video als vollständigen Beleg zu behandeln. Reaktive Elemente gehören nur in freigegebene betreute Versuche.",
+            "en": "Electron loss and gain depend on atomic structure and partners. Family rules do not determine every condition. Compare evidence; reactive elements require approved supervised experiments."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Warum braucht eine Reaktionsvorhersage auch Angaben zum Partner und zu den Bedingungen? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "Why does predicting a reaction also require the partner and conditions? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-3",
+      "title": {
+        "de": "Was zeigt eine Flammenfarbe?",
+        "en": "What does a flame colour show?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Flammenfärbung kann bei bestimmten Metallionen Hinweise liefern. Eine Vergleichsprobe und saubere Bedingungen sind wichtig. Verunreinigung kann eine Farbe beeinflussen. Das ist kein Auftrag, unbekannte Stoffe eigenständig zu erhitzen. Der Nachweis gehört zur sicheren Fachraumarbeit.",
+            "en": "Flame tests can indicate certain metal ions. Reference samples and clean conditions matter because contamination affects colour. Do not independently heat unknown substances."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Warum kann eine Verunreinigung eine Flammenfarbe verfälschen? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "Why can contamination distort a flame colour? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-4",
+      "title": {
+        "de": "Wie lässt sich die Zuordnung absichern?",
+        "en": "How can identification be strengthened?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Halogenidnachweise verwenden andere Reaktionen als Flammenfärbung. Ein Ion ist nicht dasselbe wie das freie Element. Zur Identifikation können mehrere passende Befunde nötig sein. Ein guter Bericht nennt Verfahren, Ergebnis und Grenze, ohne aus einem Signal vollständige Gewissheit über jede Stoffeigenschaft abzuleiten.",
+            "en": "Halide tests differ from flame tests. An ion is not the free element. Identification may need multiple findings. Report method, result and limits rather than assuming one signal proves every property."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Was unterscheidet ein Halogenidion vom freien Halogenelement? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "How does a halide ion differ from the free halogen element? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "zusammenhaenge",
+      "title": {
+        "de": "Was kannst du jetzt erklären?",
+        "en": "What can you explain now?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Zurück zur Einstiegsfrage: „Warum reagieren manche Elemente ähnlich, aber nicht gleich stark?“ Die Merktabelle verbindet die vier Erklärungen. Wähle zwei davon und zeige, wie sie dir beim Beantworten helfen.",
+            "en": "Return to the opening question: “Why do some elements react similarly but not identically?” The memory table connects four explanations. Choose two and show how they help you answer it."
+          }
+        },
+        {
+          "kind": "table",
+          "caption": {
+            "de": "Vier Zusammenhänge zum Merken",
+            "en": "Four connections to remember"
+          },
+          "head": [
+            {
+              "de": "Deine Frage",
+              "en": "Your question"
+            },
+            {
+              "de": "Die wichtige Idee",
+              "en": "The important idea"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "de": "Was macht eine Elementfamilie aus?",
+                "en": "What makes an element family?"
+              },
+              {
+                "de": "Elemente einer Hauptgruppe besitzen bei passenden einfachen Modellen ähnliche Außenelektronenzahlen.",
+                "en": "Main-group elements can share outer-electron patterns."
+              }
+            ],
+            [
+              {
+                "de": "Wie verbindet sich Aufbau mit Reaktion?",
+                "en": "How does structure connect to reaction?"
+              },
+              {
+                "de": "Elektronenabgabe und Elektronenaufnahme hängen vom Atomaufbau und den Reaktionspartnern ab.",
+                "en": "Electron loss and gain depend on atomic structure and partners."
+              }
+            ],
+            [
+              {
+                "de": "Was zeigt eine Flammenfarbe?",
+                "en": "What does a flame colour show?"
+              },
+              {
+                "de": "Flammenfärbung kann bei bestimmten Metallionen Hinweise liefern.",
+                "en": "Flame tests can indicate certain metal ions."
+              }
+            ],
+            [
+              {
+                "de": "Wie lässt sich die Zuordnung absichern?",
+                "en": "How can identification be strengthened?"
+              },
+              {
+                "de": "Eine belastbare Zuordnung verbindet passende Nachweise mit Vergleichsproben und berücksichtigt Störungen.",
+                "en": "Reliable identification combines suitable tests with comparison samples and considers interference."
+              }
+            ]
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "🧩",
+          "title": {
+            "de": "Dein nächster Schritt",
+            "en": "Your next step"
+          },
+          "text": {
+            "de": "Beantworte die Einstiegsfrage mit zwei passenden Fachbegriffen. Ergänze ein eigenes Beispiel oder eine Frage, die noch offen ist. Danach kommen die drei Abschlussaufgaben.",
+            "en": "Answer the opening question using two relevant terms. Add your own example or an unresolved question. The three final activities follow next."
+          }
+        },
+        {
+          "kind": "sources",
+          "items": [
+            {
+              "label": {
+                "de": "Hamburg: Chemie, Gymnasium",
+                "en": "Hamburg: chemistry curriculum"
+              },
+              "url": "https://dokumente.hamburg.de/resource/blob/798504/525ea40e785e1788a07082bfd216a72d/chemie-data.pdf#page=26"
+            },
+            {
+              "label": {
+                "de": "Hamburg: Chemie, Stadtteilschule",
+                "en": "Hamburg: comprehensive school chemistry"
+              },
+              "url": "https://dokumente.hamburg.de/resource/blob/798370/d2ebe12ab087b60136959e18fc89074a/chemie-data.pdf#page=29"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "kind": "cloze",
+      "title": {
+        "de": "1. Lückentext",
+        "en": "1. Fill in the blanks"
+      },
+      "intro": {
+        "de": "Ergänze die acht Lücken mit passenden Begriffen aus den Erklärungen. Du darfst zurückblättern.",
+        "en": "Complete the eight gaps using terms from the explanations. You may look back."
+      },
+      "text": {
+        "de": "Zur Erinnerung: ___, Erdalkalimetalle und ___ zeigen deshalb bestimmte gemeinsame Reaktionsmuster. ___ und Elektronenaufnahme hängen vom Atomaufbau und den ___ ab. ___ kann bei bestimmten Metallionen Hinweise liefern. ___ kann eine Farbe beeinflussen. ___ verwenden andere Reaktionen als Flammenfärbung. Ein ___ ist nicht dasselbe wie das freie Element.",
+        "en": "Remember: ___, alkaline-earth metals and ___ show related behaviour, not identical properties or hazards. ___ and gain depend on atomic structure and ___. ___ can indicate certain metal ions. Reference samples and clean conditions matter because ___ affects colour. ___ differ from flame tests. An ___ is not the free element."
+      }
+    },
+    {
+      "kind": "compare",
+      "title": {
+        "de": "2. Erklären und vergleichen",
+        "en": "2. Explain and compare"
+      },
+      "intro": {
+        "de": "Erkläre den Zusammenhang in drei bis fünf Sätzen. Nutze passende Begriffe und begründe deine Antwort.",
+        "en": "Explain the connection in three to five sentences. Use relevant terms and justify your answer."
+      },
+      "text": {
+        "de": "Vergleiche im einfachen Modell ein Alkalimetall mit einem Halogen: Welche Rolle spielen Außenelektronen bei Abgabe beziehungsweise Aufnahme? Erkläre die grundsätzlichen Rollen, nicht die Geschwindigkeit einzelner Versuche.",
+        "en": "Compare an alkali metal with a halogen in the simple model: how do outer electrons relate to loss or gain? Explain their general roles, not individual reaction rates."
+      }
+    },
+    {
+      "kind": "reflect",
+      "title": {
+        "de": "3. Deine Idee für den Alltag",
+        "en": "3. Your idea for everyday life"
+      },
+      "intro": {
+        "de": "Entwickle eine eigene Idee und begründe sie. Mehrere Antworten sind möglich; entscheidend ist deine nachvollziehbare Erklärung.",
+        "en": "Develop and justify your own idea. Several answers are possible; what matters is your reasoning."
+      },
+      "text": {
+        "de": "Welche zusätzlichen Daten wären zur Identifikation eines unbekannten Stoffes nötig?",
+        "en": "Name additional evidence needed to identify an unknown substance confidently."
+      }
+    }
+  ]
+}

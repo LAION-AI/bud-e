@@ -1,0 +1,52 @@
+{
+  "pathFile": "01-b1-z-01.json",
+  "title": "Was haben deine Haut und ein Blatt gemeinsam?",
+  "thinkingAfter": [
+    6,
+    13,
+    19
+  ],
+  "coverage": {
+    "screens": [
+      "Was steckt unter der sichtbaren Oberfläche?",
+      "Wie wird aus vielen Zellen ein Körper?",
+      "Warum sehen nicht alle Zellen gleich aus?",
+      "Warum reicht ein einzelnes Bauteil nicht?",
+      "Was kannst du jetzt erklären?"
+    ],
+    "cloze": [
+      "Zellen",
+      "Mikroskop",
+      "Gewebe",
+      "Organ",
+      "Organismus",
+      "Spezialisierung",
+      "Kreislauf",
+      "Sauerstoff"
+    ],
+    "compare": "Blattzelle, Blattgewebe, Blatt und ganze Pflanze den Ebenen zuordnen und erklären, warum ein Blatt nicht eine einzige Zelle ist.",
+    "reflect": "Eine Zoom-Reise mit vier Stationen und einem Unterschied zwischen lebenden Zellen und unbelebten Bausteinen entwerfen."
+  },
+  "turns": [
+    "Deine Haut und ein Blatt sehen ganz verschieden aus. Was könnten sie gemeinsam haben, das du ohne Vergrößerung nicht erkennst?",
+    "Beide bestehen aus Zellen. Eine Zelle ist die kleinste lebende Einheit und gegenüber ihrer Umgebung abgegrenzt.",
+    "Sie nimmt Stoffe auf und verarbeitet sie. Viele Zellen sind so klein, dass du sie erst mit einem Mikroskop erkennst.",
+    "Ein glänzender Stein besitzt dagegen keine lebenden Zellen. Welche Gemeinsamkeit von Haut und Blatt würdest du in einem Satz nennen?",
+    "Ähnliche Zellen arbeiten als Gewebe zusammen, zum Beispiel in der Haut. Verschiedene Gewebe bilden ein Organ wie das Herz.",
+    "Mehrere Organe wirken im Organismus zusammen. Organismus bezeichnet das ganze Lebewesen und nicht bloß einen einzelnen Bestandteil.",
+    "Ein Blatt ist ein Organ und keine einzelne riesige Pflanzenzelle. Ordne Blattzelle, Blattgewebe, Blatt und ganze Pflanze vom Kleinsten zum Größten.",
+    "Wie können die vielen Zellen eines Körpers unterschiedliche Aufgaben erfüllen? Dazu betrachten wir ihre Formen und ihre Spezialisierung.",
+    "Lange Muskelzellen können sich zusammenziehen. Nervenzellen besitzen lange Fortsätze, über die Informationen weitergegeben werden.",
+    "Eine Zeichnung als runde Musterzelle zeigt deshalb nicht jede wirkliche Zelle. Ein Modell lässt Details weg, um bestimmte Zusammenhänge zu zeigen.",
+    "Warum kann eine lange Form zur Aufgabe einer Nervenzelle passen? Beschreibe deine Überlegung mit Bezug auf die Informationsweitergabe.",
+    "Auch ein Organ arbeitet nicht unabhängig von seinen Zellen. Der Kreislauf bringt Sauerstoff zu Zellen, die ihn für ihre Energieversorgung benötigen.",
+    "Umgekehrt besteht die pumpende Herzwand selbst aus lebenden Zellen. Zellen und Organe wirken im selben Organismus zusammen.",
+    "Warum braucht eine Muskelzelle den Kreislauf? Erkläre die Zusammenarbeit, ohne Zelle und Organ als voneinander getrennte Welten darzustellen.",
+    "Kehren wir zu Haut und Blatt zurück: Beide bestehen aus Zellen, doch ihre Gewebe und Aufgaben können unterschiedlich sein.",
+    "Verwende zwei Fachbegriffe, um die Einstiegsfrage zu beantworten. Vielleicht helfen dir Zelle, Gewebe, Organ oder Spezialisierung.",
+    "Für den Lückentext brauchst du außerdem Mikroskop, Organismus, Kreislauf und Sauerstoff. Du darfst auf den Lernseiten nachschauen.",
+    "Vergleiche nun Blattzelle, Blattgewebe, Blatt und ganze Pflanze. Warum ist das Blatt nicht einfach eine einzige große Zelle?",
+    "Entwirf eine Zoom-Reise für ein jüngeres Kind. Beginne bei der ganzen Pflanze und führe über vier Stationen bis zur Blattzelle.",
+    "Nenne anschließend einen Unterschied zwischen lebenden Zellen und unbelebten Bausteinen. Begründe deine Antwort mit einer Eigenschaft der Zelle."
+  ]
+}

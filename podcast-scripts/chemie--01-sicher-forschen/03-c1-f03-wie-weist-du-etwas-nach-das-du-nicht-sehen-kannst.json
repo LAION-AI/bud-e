@@ -1,0 +1,27 @@
+{
+ "pathFile":"03-c1-f-03.json", "title":"Wie weist du etwas nach, das du nicht sehen kannst?",
+ "coverage":{"screens":["Ist ein klares Gas automatisch Luft?","Welche Nachweise gibt es für Gase?","Kann man auch Wasser oder Ionen nachweisen?","Warum genügt ein einzelnes Signal nicht immer?","Was kannst du jetzt erklären?"],"cloze":["Nachweis","Kontrollen","Glimmspanprobe","Kalkwasserprobe","Indikatoren","Flammenfärbung","Negativkontrolle","Positivkontrolle"],"compare":"Erklären, warum ein Nachweis geeignete Vergleiche und Kontrollen braucht.","reflect":"Fiktive Kalkwasserbefunde mit bekannter CO₂- und Luftprobe einordnen und eine weitere gedankliche Prüfung benennen."},
+ "thinkingAfter":[6,13,19],
+ "turns":[
+  "Sauerstoff und Kohlenstoffdioxid sind beide unsichtbar. Warum ist ein klares Gas deshalb nicht automatisch Luft?",
+  "Durchsichtigkeit allein unterscheidet diese Stoffe nicht. Ein Nachweis verbindet eine charakteristische Beobachtung mit einer bestimmten Stoffhypothese.",
+  "Kontrollen helfen bei der Einordnung. Ein positiver Befund gilt nur unter passenden Bedingungen und beantwortet nicht jede Frage über eine Probe.",
+  "Wir beschreiben jetzt ausschließlich Unterrichtsbeispiele. Die genannten Gasnachweise gehören nur in freigegebene, betreute Schulversuche; probiere sie nicht selbstständig aus.",
+  "Bei der Glimmspanprobe flammt ein glimmender Holzspan in Sauerstoff wieder auf. Das ist unter passenden Bedingungen ein Hinweis auf Sauerstoff.",
+  "Bei der Kalkwasserprobe kann Kohlenstoffdioxid eine milchige Trübung hervorrufen. Bei der Knallgasprobe kann Wasserstoff ein kurzes Geräusch erzeugen.",
+  "Diese Signale sind keine sicheren Tests für beliebige Gemische. Welche Beobachtung gehört in unserem Gedankenmodell zu welchem Gas?",
+  "Auch Wasser lässt sich mit bestimmten Indikatoren nachweisen. Flammenfärbung kann Hinweise auf einige Metallionen liefern.",
+  "Halogenid- und Ammoniumnachweise benötigen wiederum andere Bedingungen. Kein einzelnes Reagenz erkennt universell alle Teilchen.",
+  "Solche Versuche werden nicht zu Hause durchgeführt. Für unsere Aufgabe reichen fiktive Daten, passende Vergleiche und eine gedankliche Planung.",
+  "Eine Negativkontrolle prüft mögliche Störsignale. Eine Positivkontrolle prüft, ob das Verfahren grundsätzlich funktionieren kann.",
+  "Verunreinigung kann Befunde verfälschen. Eine gute Aussage nennt den Test, die Bedingungen und die Grenzen der Schlussfolgerung.",
+  "Welche zusätzliche Frage stellst du, wenn ein schönes Foto zwar eine Farbänderung zeigt, aber keine Vergleichsprobe dokumentiert?",
+  "In fiktiven Daten trüben ein unbekanntes Gas und eine bekannte Kohlenstoffdioxidprobe Kalkwasser. Eine Luft-Vergleichsprobe bleibt zunächst klar.",
+  "Das stützt unter den beschriebenen Bedingungen die Hypothese, dass das unbekannte Gas Kohlenstoffdioxid enthalten könnte. Es beweist keine eindeutige Zusammensetzung.",
+  "Welche mögliche Störung oder weitere unabhängige Prüfung wäre wichtig, bevor du eine sichere Zuordnung behauptest? Plane nur gedanklich.",
+  "Beantworte die Einstiegsfrage mit zwei Fachbegriffen und ergänze ein fiktives Beispiel oder eine offene Frage.",
+  "Im Lückentext helfen Nachweis, Kontrollen, Glimmspanprobe und Kalkwasserprobe sowie Indikatoren, Flammenfärbung, Negativkontrolle und Positivkontrolle.",
+  "Erkläre beim Vergleich, was eine bekannte positive und eine negative Vergleichsprobe jeweils zur Deutung beitragen.",
+  "Ein beobachtetes Signal ist ein Anfang, keine magische Antwort. Geeignete Bedingungen und zusätzliche Untersuchungen machen eine Aussage belastbarer."
+ ]
+}

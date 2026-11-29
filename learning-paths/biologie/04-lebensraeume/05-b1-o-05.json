@@ -1,0 +1,286 @@
+{
+  "key": "b1-o05-warum-waechst-dieselbe-pflanze-nicht-ueberall-gleich-gut",
+  "title": {
+    "de": "Warum wächst dieselbe Pflanze nicht überall gleich gut?",
+    "en": "Why does the same plant not thrive everywhere?"
+  },
+  "summary": {
+    "de": "Die gleiche Pflanze gedeiht nicht auf jedem Balkon gleich gut – finde heraus, welche Erklärungen wirklich passen.",
+    "en": "The same plant may thrive differently on two balconies: investigate what actually explains it."
+  },
+  "icon": "🐝",
+  "accent": "teal",
+  "minutes": 20,
+  "screens": [
+    {
+      "key": "entdecken-1",
+      "title": {
+        "de": "Welche Bedingungen unterscheiden zwei Plätze?",
+        "en": "How do two sites differ?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Die gleiche Pflanze gedeiht nicht auf jedem Balkon gleich gut – finde heraus, welche Erklärungen wirklich passen. Licht, Temperatur und Wasser sind Umweltfaktoren. Sie verändern Lebensbedingungen, ohne selbst Lebewesen zu sein. Pflanzen derselben Art können auf einen schattigen und einen trockenen Platz unterschiedlich reagieren. Eine sichtbare Veränderung benennt aber noch nicht sicher ihre Ursache.",
+            "en": "The same plant may thrive differently on two balconies: investigate what actually explains it. Light, temperature and water are environmental factors. The same species may respond differently to shade and drought. A visible change alone does not identify its cause."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Vergleiche einen sonnigen, trockenen Platz mit einem schattigen, feuchten: Welche Faktoren ändern sich? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "Compare a sunny dry place with a shaded damp one: which factors differ? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-2",
+      "title": {
+        "de": "Was zeigt eine Toleranzkurve?",
+        "en": "What does a tolerance curve show?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Eine Toleranzkurve ordnet einem Umweltfaktor eine beobachtete Leistung zu. Zwischen Minimum und Maximum ist Leben unter den betrachteten Bedingungen möglich; das Optimum liegt im günstigeren Bereich. Die Kurve hängt von untersuchter Art, Messgröße und weiteren Bedingungen ab.",
+            "en": "A tolerance curve connects an environmental factor with measured performance. Minimum and maximum bound the tested range; the optimum marks favourable conditions. Results depend on species and measurement."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Was unterscheidet das Optimum von einer gerade noch erträglichen Bedingung? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "How does the optimum differ from a condition that is only just tolerable? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-3",
+      "title": {
+        "de": "Wie prüfst du einen vermuteten Einfluss?",
+        "en": "How can you test a suspected influence?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Verändere in einem geeigneten, betreuten Versuch möglichst nur einen Faktor. Eine Kontrolle und Wiederholungen machen die Untersuchung aussagekräftiger. Dokumentiere Messwerte statt nur das schönste Ergebnis. Ein fairer Vergleich braucht gleichartige Ausgangsbedingungen, nicht zwingend vollkommen identische Lebewesen.",
+            "en": "A supervised experiment changes one factor where possible. A control and repetitions improve evidence. Record measurements rather than selecting the prettiest result. Starting conditions must be comparable."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Wie würdest du testen, ob Wasser die Leistung verändert, ohne zugleich das Licht zu verändern? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "How could you test water's effect without also changing the light? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-4",
+      "title": {
+        "de": "Warum erklärt ein Faktor nicht alles?",
+        "en": "Why can one factor not explain everything?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "In der Natur wirken mehrere Einflüsse gleichzeitig. Konkurrenz und Bodenbedingungen können eine erwartete Wirkung verändern. Ein Modell hebt einen Zusammenhang hervor und lässt andere weg. Formuliere deshalb begrenzte Aussagen: unter diesen Bedingungen, für diese Stichprobe. Das ist präziser als eine scheinbar grenzenlose Regel.",
+            "en": "Nature combines multiple influences. Competition and soil can change an expected effect. A model highlights one connection. Limit claims to the conditions and sample actually examined."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Warum darfst du von einem einzelnen Pflanzenversuch nicht auf jede Art und jeden Standort schließen? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "Why can one plant experiment not justify claims about every species and site? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "zusammenhaenge",
+      "title": {
+        "de": "Was kannst du jetzt erklären?",
+        "en": "What can you explain now?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Zurück zur Einstiegsfrage: „Warum wächst dieselbe Pflanze nicht überall gleich gut?“ Die Merktabelle verbindet die vier Erklärungen. Wähle zwei davon und zeige, wie sie dir beim Beantworten helfen.",
+            "en": "Return to the opening question: “Why does the same plant not thrive everywhere?” The memory table connects four explanations. Choose two and show how they help you answer it."
+          }
+        },
+        {
+          "kind": "table",
+          "caption": {
+            "de": "Vier Zusammenhänge zum Merken",
+            "en": "Four connections to remember"
+          },
+          "head": [
+            {
+              "de": "Deine Frage",
+              "en": "Your question"
+            },
+            {
+              "de": "Die wichtige Idee",
+              "en": "The important idea"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "de": "Welche Bedingungen unterscheiden zwei Plätze?",
+                "en": "How do two sites differ?"
+              },
+              {
+                "de": "Licht, Temperatur und Wasser sind Umweltfaktoren.",
+                "en": "Light, temperature and water are environmental factors."
+              }
+            ],
+            [
+              {
+                "de": "Was zeigt eine Toleranzkurve?",
+                "en": "What does a tolerance curve show?"
+              },
+              {
+                "de": "Eine Toleranzkurve ordnet einem Umweltfaktor eine beobachtete Leistung zu.",
+                "en": "A tolerance curve connects an environmental factor with measured performance."
+              }
+            ],
+            [
+              {
+                "de": "Wie prüfst du einen vermuteten Einfluss?",
+                "en": "How can you test a suspected influence?"
+              },
+              {
+                "de": "Verändere in einem geeigneten, betreuten Versuch möglichst nur einen Faktor.",
+                "en": "A supervised experiment changes one factor where possible."
+              }
+            ],
+            [
+              {
+                "de": "Warum erklärt ein Faktor nicht alles?",
+                "en": "Why can one factor not explain everything?"
+              },
+              {
+                "de": "In der Natur wirken mehrere Einflüsse gleichzeitig.",
+                "en": "Nature combines multiple influences."
+              }
+            ]
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "🧩",
+          "title": {
+            "de": "Dein nächster Schritt",
+            "en": "Your next step"
+          },
+          "text": {
+            "de": "Beantworte die Einstiegsfrage mit zwei passenden Fachbegriffen. Ergänze ein eigenes Beispiel oder eine Frage, die noch offen ist. Danach kommen die drei Abschlussaufgaben.",
+            "en": "Answer the opening question using two relevant terms. Add your own example or an unresolved question. The three final activities follow next."
+          }
+        },
+        {
+          "kind": "sources",
+          "items": [
+            {
+              "label": {
+                "de": "Hamburg: Biologie, Gymnasium",
+                "en": "Hamburg: biology curriculum"
+              },
+              "url": "https://dokumente.hamburg.de/resource/blob/798502/841e2c216f485a6f79d3e6705a65294d/biologie-data.pdf#page=23"
+            },
+            {
+              "label": {
+                "de": "Hamburg: Biologie, Stadtteilschule",
+                "en": "Hamburg: comprehensive school biology"
+              },
+              "url": "https://dokumente.hamburg.de/resource/blob/798368/4a4ae47a31b14fb40d06d07b4ebfe405/biologie-data.pdf#page=26"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "kind": "cloze",
+      "title": {
+        "de": "1. Lückentext",
+        "en": "1. Fill in the blanks"
+      },
+      "intro": {
+        "de": "Ergänze die acht Lücken mit passenden Begriffen aus den Erklärungen. Du darfst zurückblättern.",
+        "en": "Complete the eight gaps using terms from the explanations. You may look back."
+      },
+      "text": {
+        "de": "Zur Erinnerung: Licht, Temperatur und ___ sind ___. Eine ___ ordnet einem Umweltfaktor eine beobachtete Leistung zu. Zwischen Minimum und Maximum ist Leben unter den betrachteten Bedingungen möglich; das ___ liegt im günstigeren Bereich. Eine ___ und ___ machen die Untersuchung aussagekräftiger. ___ und Bodenbedingungen können eine erwartete Wirkung verändern. Ein ___ hebt einen Zusammenhang hervor und lässt andere weg.",
+        "en": "Remember: Light, temperature and ___ are ___. A ___ connects an environmental factor with measured performance. Minimum and maximum bound the tested range; the ___ marks favourable conditions. A ___ and ___ improve evidence. ___ and soil can change an expected effect. A ___ highlights one connection."
+      }
+    },
+    {
+      "kind": "compare",
+      "title": {
+        "de": "2. Erklären und vergleichen",
+        "en": "2. Explain and compare"
+      },
+      "intro": {
+        "de": "Erkläre den Zusammenhang in drei bis fünf Sätzen. Nutze passende Begriffe und begründe deine Antwort.",
+        "en": "Explain the connection in three to five sentences. Use relevant terms and justify your answer."
+      },
+      "text": {
+        "de": "Zwei Plätze unterscheiden sich gleichzeitig in Licht und Wasserangebot. Erkläre, warum eine unterschiedliche Pflanzenleistung noch nicht zeigt, welcher Faktor die Ursache ist. Beschreibe einen faireren Vergleich.",
+        "en": "Two sites differ in light and water. Explain why performance differences do not identify one cause and describe a fairer comparison."
+      }
+    },
+    {
+      "kind": "reflect",
+      "title": {
+        "de": "3. Deine Idee für den Alltag",
+        "en": "3. Your idea for everyday life"
+      },
+      "intro": {
+        "de": "Entwickle eine eigene Idee und begründe sie. Mehrere Antworten sind möglich; entscheidend ist deine nachvollziehbare Erklärung.",
+        "en": "Develop and justify your own idea. Several answers are possible; what matters is your reasoning."
+      },
+      "text": {
+        "de": "Plane einen fairen Vergleich zweier Pflanzenstandorte. Lege fest, was du beobachtest und welche Bedingungen gleich bleiben. Schließe Versuche aus, die Lebewesen schädigen.",
+        "en": "Plan a fair comparison between two plant sites. Specify observations and conditions kept equal. Exclude tests that harm living organisms."
+      }
+    }
+  ]
+}

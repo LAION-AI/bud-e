@@ -58,6 +58,13 @@
   "icon": "🎮",
   "key": "was-ist-simulation",
   "minutes": 24,
+  "podcast": {
+    "src": "/learning-audio/lernweg-75c205e8-was-ist-simulation-de-qac7efebfe7.mp3",
+    "language": "de",
+    "filename": "was-ist-simulation.mp3",
+    "transcript": "/learning-audio/lernweg-75c205e8-was-ist-simulation-de-qac7efebfe7.txt",
+    "durationSeconds": 233.976
+  },
   "screens": [
     {
       "blocks": [

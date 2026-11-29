@@ -1,0 +1,286 @@
+{
+  "key": "b1-g07-was-bedeutet-ein-veraenderter-bauplan-und-was-nicht",
+  "title": {
+    "de": "Was bedeutet ein veränderter Bauplan – und was nicht?",
+    "en": "What does a changed genetic instruction actually mean?"
+  },
+  "summary": {
+    "de": "Ein veränderter Buchstabe und eine fehlende Buchseite sind nicht dasselbe. Welche Arten von Änderungen gibt es in der Erbinformation?",
+    "en": "A changed letter and a missing page are different changes. What kinds of change can affect genetic information?"
+  },
+  "icon": "🧬",
+  "accent": "indigo",
+  "minutes": 20,
+  "screens": [
+    {
+      "key": "entdecken-1",
+      "title": {
+        "de": "Ist jede Veränderung dieselbe Art Fehler?",
+        "en": "Is every genetic change the same?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Ein veränderter Buchstabe und eine fehlende Buchseite sind nicht dasselbe. Welche Arten von Änderungen gibt es in der Erbinformation? Mutation bezeichnet eine Veränderung genetischer Information. Eine Genmutation betrifft eine Sequenz; ihre Wirkung kann sehr unterschiedlich sein. Manche Veränderungen bleiben ohne sichtbare Folge, andere verändern Proteinfunktionen. Eine Veränderung ist deshalb weder automatisch eine Krankheit noch automatisch ein Vorteil.",
+            "en": "A changed letter and a missing page are different changes. What kinds of change can affect genetic information? A mutation changes genetic information. A gene mutation affects a sequence and can have different effects. Some changes have no visible consequence; others alter protein function."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Warum bedeutet eine Mutation nicht automatisch Krankheit oder Vorteil? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "Why does a mutation not automatically mean illness or an advantage? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-2",
+      "title": {
+        "de": "Was kann an einem Chromosom verändert sein?",
+        "en": "What can change within a chromosome?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Bei einer Chromosomenmutation ändert sich die Struktur eines Chromosoms, etwa durch Verlust oder Umlagerung eines Abschnitts. Das ist eine andere Ebene als der Austausch einer einzelnen Base. Ein Schema soll die Ebene deutlich markieren, statt alle Veränderungen als gleich große Textfehler darzustellen.",
+            "en": "A chromosome mutation changes chromosome structure, for example through deletion or rearrangement. That differs from replacing one base. Diagrams should identify the level of change."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Welche Veränderung passt zum Vergleich „ein Abschnitt fehlt“: einzelne Base oder Chromosomenstruktur? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "Which change matches “a section is missing”: one base or chromosome structure? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-3",
+      "title": {
+        "de": "Was bedeutet eine veränderte Anzahl?",
+        "en": "What does a changed number mean?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Eine Genommutation betrifft die Zahl der Chromosomen beziehungsweise Chromosomensätze. Fehler bei der Verteilung können dazu beitragen. Zahl, Struktur und Sequenz sind verschiedene Betrachtungsebenen. Diese Begriffe beschreiben biologische Sachverhalte, nicht den Wert eines Menschen.",
+            "en": "A genome mutation changes chromosome or chromosome-set number. Allocation errors can contribute. Number, structure and sequence are different levels, not measures of a person’s worth."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Was unterscheidet eine veränderte Chromosomenzahl von einer veränderten Reihenfolge der DNA-Basen? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "How does a changed chromosome count differ from a changed DNA base sequence? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-4",
+      "title": {
+        "de": "Warum ist Beratung mehr als ein Testergebnis?",
+        "en": "Why is counselling more than a test result?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Genetische Beratung verbindet Befunde, Wahrscheinlichkeiten und persönliche Fragen. Ein Risiko ist keine sichere Vorhersage. Tests haben Grenzen; private Daten brauchen Schutz. Arbeite mit erfundenen Beispielen und entscheide nicht über die Gesundheit anderer. Fachkundige Beratung unterstützt selbstbestimmte Entscheidungen.",
+            "en": "Genetic counselling connects findings, probabilities and personal questions. Risk is not certainty. Tests have limits and data require protection. Fictional cases avoid judging classmates or exposing families."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Ein erfundener Test meldet ein erhöhtes Risiko. Warum ist das noch keine sichere Vorhersage? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "A fictional test reports an increased risk. Why is this not a certain prediction? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "zusammenhaenge",
+      "title": {
+        "de": "Was kannst du jetzt erklären?",
+        "en": "What can you explain now?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Zurück zur Einstiegsfrage: „Was bedeutet ein veränderter Bauplan – und was nicht?“ Die Merktabelle verbindet die vier Erklärungen. Wähle zwei davon und zeige, wie sie dir beim Beantworten helfen.",
+            "en": "Return to the opening question: “What does a changed genetic instruction actually mean?” The memory table connects four explanations. Choose two and show how they help you answer it."
+          }
+        },
+        {
+          "kind": "table",
+          "caption": {
+            "de": "Vier Zusammenhänge zum Merken",
+            "en": "Four connections to remember"
+          },
+          "head": [
+            {
+              "de": "Deine Frage",
+              "en": "Your question"
+            },
+            {
+              "de": "Die wichtige Idee",
+              "en": "The important idea"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "de": "Ist jede Veränderung dieselbe Art Fehler?",
+                "en": "Is every genetic change the same?"
+              },
+              {
+                "de": "Mutation bezeichnet eine Veränderung genetischer Information.",
+                "en": "A mutation changes genetic information."
+              }
+            ],
+            [
+              {
+                "de": "Was kann an einem Chromosom verändert sein?",
+                "en": "What can change within a chromosome?"
+              },
+              {
+                "de": "Bei einer Chromosomenmutation ändert sich die Struktur eines Chromosoms, etwa durch Verlust oder Umlagerung eines Abschnitts.",
+                "en": "A chromosome mutation changes chromosome structure, for example through deletion or rearrangement."
+              }
+            ],
+            [
+              {
+                "de": "Was bedeutet eine veränderte Anzahl?",
+                "en": "What does a changed number mean?"
+              },
+              {
+                "de": "Eine Genommutation betrifft die Zahl der Chromosomen beziehungsweise Chromosomensätze.",
+                "en": "A genome mutation changes chromosome or chromosome-set number."
+              }
+            ],
+            [
+              {
+                "de": "Warum ist Beratung mehr als ein Testergebnis?",
+                "en": "Why is counselling more than a test result?"
+              },
+              {
+                "de": "Genetische Beratung verbindet Befunde, Wahrscheinlichkeiten und persönliche Fragen.",
+                "en": "Genetic counselling connects findings, probabilities and personal questions."
+              }
+            ]
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "🧩",
+          "title": {
+            "de": "Dein nächster Schritt",
+            "en": "Your next step"
+          },
+          "text": {
+            "de": "Beantworte die Einstiegsfrage mit zwei passenden Fachbegriffen. Ergänze ein eigenes Beispiel oder eine Frage, die noch offen ist. Danach kommen die drei Abschlussaufgaben.",
+            "en": "Answer the opening question using two relevant terms. Add your own example or an unresolved question. The three final activities follow next."
+          }
+        },
+        {
+          "kind": "sources",
+          "items": [
+            {
+              "label": {
+                "de": "Hamburg: Biologie, Gymnasium",
+                "en": "Hamburg: biology curriculum"
+              },
+              "url": "https://dokumente.hamburg.de/resource/blob/798502/841e2c216f485a6f79d3e6705a65294d/biologie-data.pdf#page=23"
+            },
+            {
+              "label": {
+                "de": "Hamburg: Biologie, Stadtteilschule",
+                "en": "Hamburg: comprehensive school biology"
+              },
+              "url": "https://dokumente.hamburg.de/resource/blob/798368/4a4ae47a31b14fb40d06d07b4ebfe405/biologie-data.pdf#page=26"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "kind": "cloze",
+      "title": {
+        "de": "1. Lückentext",
+        "en": "1. Fill in the blanks"
+      },
+      "intro": {
+        "de": "Ergänze die acht Lücken mit passenden Begriffen aus den Erklärungen. Du darfst zurückblättern.",
+        "en": "Complete the eight gaps using terms from the explanations. You may look back."
+      },
+      "text": {
+        "de": "Zur Erinnerung: ___ bezeichnet eine Veränderung genetischer Information. Eine ___ betrifft eine Sequenz; ihre Wirkung kann sehr unterschiedlich sein. Bei einer ___ ändert sich die ___ eines Chromosoms, etwa durch Verlust oder Umlagerung eines Abschnitts. Eine ___ betrifft die ___ der Chromosomen beziehungsweise Chromosomensätze. Genetische ___ verbindet Befunde, Wahrscheinlichkeiten und persönliche Fragen. Ein ___ ist keine sichere Vorhersage.",
+        "en": "Remember: A ___ changes genetic information. A ___ affects a sequence and can have different effects. A ___ changes chromosome ___, for example through deletion or rearrangement. A ___ changes chromosome or chromosome-set ___. Genetic ___ connects findings, probabilities and personal questions. ___ is not certainty."
+      }
+    },
+    {
+      "kind": "compare",
+      "title": {
+        "de": "2. Erklären und vergleichen",
+        "en": "2. Explain and compare"
+      },
+      "intro": {
+        "de": "Erkläre den Zusammenhang in drei bis fünf Sätzen. Nutze passende Begriffe und begründe deine Antwort.",
+        "en": "Explain the connection in three to five sentences. Use relevant terms and justify your answer."
+      },
+      "text": {
+        "de": "Ordne diese erfundenen Veränderungen begründet zu: Eine Base wird ersetzt; ein Chromosomenabschnitt fehlt; ein Chromosom liegt zusätzlich vor. Nutze Gen-, Chromosomen- und Genommutation.",
+        "en": "Classify these fictional changes with reasons: one base is replaced; a chromosome section is missing; an extra chromosome is present. Use gene, chromosome and genome mutation."
+      }
+    },
+    {
+      "kind": "reflect",
+      "title": {
+        "de": "3. Deine Idee für den Alltag",
+        "en": "3. Your idea for everyday life"
+      },
+      "intro": {
+        "de": "Entwickle eine eigene Idee und begründe sie. Mehrere Antworten sind möglich; entscheidend ist deine nachvollziehbare Erklärung.",
+        "en": "Develop and justify your own idea. Several answers are possible; what matters is your reasoning."
+      },
+      "text": {
+        "de": "Formuliere eine faire Information zu einem fiktiven Gentest.",
+        "en": "Write fair information about a fictional genetic test without predicting a person's future with certainty."
+      }
+    }
+  ]
+}

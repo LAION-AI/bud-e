@@ -1,0 +1,37 @@
+{
+  "pathFile": "10-energie-und-leistung.json",
+  "title": "Was zählt der Stromzähler?",
+  "thinkingAfter": [8, 18],
+  "coverage": {
+    "screens": ["Leistung und Watt, Produkt aus Spannung und Strom", "Energie, Nutzungsdauer und Kilowattstunde", "Lastprofil und schwankende Leistung", "Effizienz versus Nutzungsdauer und sichere Sparideen"],
+    "cloze": ["Leistung", "Watt", "Joule", "Zeit", "Kilowattstunde", "Lastprofil", "Licht", "Effizienz"],
+    "compare": "Starkes Gerät kurz versus schwaches Gerät lange verwenden",
+    "reflect": "Sichere Treppenbeleuchtung und begründete Datenauswahl"
+  },
+  "turns": [
+    "Ein kleines Gerät läuft den ganzen Tag. Ein großes Gerät läuft nur kurz. Welches braucht mehr elektrische Energie? Die Wattzahl allein löst dieses Rätsel noch nicht.",
+    "Leistung beschreibt, wie viel Energie pro Zeit übertragen oder umgewandelt wird. Ihr Formelzeichen ist P, ihre Einheit Watt. Ein Watt bedeutet ein Joule pro Sekunde.",
+    "Watt ist also ein Tempo der Energieübertragung, keine gesamte Energiemenge. Wie beim Wasserhahn reicht die Durchflussangabe nicht, wenn du die gesamte gefüllte Menge wissen möchtest.",
+    "Im einfachen Gleichstromkreis gilt außerdem: Leistung gleich Spannung mal Stromstärke. Energie pro Ladung mal Ladung pro Sekunde ergibt schließlich Energie pro Sekunde.",
+    "Eine größere Wattzahl bedeutet trotzdem nicht automatisch besser. Bei einer Lampe interessiert uns nützliches Licht, bei einer Heizung die Erwärmung. Es kommt auf die Aufgabe an.",
+    "Auch eine LED wird warm. Ein Teil der Energie geht also nicht in das gewünschte Licht über. Wir vergleichen fertige Gerätedaten, ohne Experimente an Haushaltsleitungen zu machen.",
+    "Für die gesamte Energie brauchst du zusätzlich die Dauer. Bei konstanter Leistung ist Energie gleich Leistung mal Zeit. Ein starkes Gerät kann bei kurzer Nutzung wenig Energie benötigen.",
+    "Überleg kurz: Ein schwächeres Gerät bleibt dafür sehr lange eingeschaltet. Könnte es am Ende ähnlich viel oder sogar mehr Energie benötigen? Was fehlt für den Vergleich?",
+    "Du brauchst beide Größen: Leistung und Nutzungsdauer. Bei veränderlicher Leistung musst du mehrere Zeitabschnitte oder einen geeigneten Durchschnitt berücksichtigen. Die Höchstzahl allein reicht nicht.",
+    "Die Energieeinheit im internationalen Einheitensystem heißt Joule. Auf Stromrechnungen findest du meistens Kilowattstunden. Eine Kilowattstunde ist ebenfalls eine Energiemenge, nicht Leistung pro Stunde.",
+    "Ein Kilowatt sind tausend Watt. Eine Kilowattstunde ist die Energie bei einem Kilowatt Leistung während einer Stunde. Sie entspricht drei Komma sechs Millionen Joule.",
+    "Der Stromzähler zählt also übertragene Energie, nicht verschwundene Elektronen. Für die Kosten brauchst du zusätzlich den Preis je Kilowattstunde. Ein erfundener Beispielpreis wäre kein aktueller Tarif.",
+    "Nehmen wir zwei vereinfachte Geräte. Hundert Watt über drei Stunden ergeben null Komma drei Kilowattstunden. Zehn Watt über vierundzwanzig Stunden ergeben null Komma vierundzwanzig Kilowattstunden.",
+    "Die Leistungen unterscheiden sich um den Faktor zehn. Der tägliche Energiebedarf liegt trotzdem nah beieinander. Die Laufzeit verändert also die ganze Rangliste.",
+    "Ein echtes Gerät kann seine Leistung während des Betriebs ändern. Ein Kühlschrank betreibt seinen Kompressor nicht immer ununterbrochen. Ein Computer braucht beim Spielen andere Leistung als im Ruhezustand.",
+    "Ein Lastprofil zeigt den Verlauf der Leistung über die Zeit. Damit kannst du einzelne Abschnitte vergleichen. Einfach die höchste Wattzahl mit vierundzwanzig Stunden zu multiplizieren wäre oft irreführend.",
+    "Für solche Überlegungen reichen vorgegebene Daten. Du musst kein Gerät extra laufen lassen und keine private Stromrechnung teilen. Gute Forschung braucht passende Daten, nicht unnötigen Verbrauch.",
+    "Jetzt eine Treppe: Würdest du Energie sparen, indem du die Beleuchtung so weit verringerst, dass man die Stufen kaum erkennt? Was wäre daran problematisch?",
+    "Die Treppe würde unsicher. Eine sinnvolle Verbesserung erhält den gewünschten Nutzen. Wenn gleich gutes Licht weniger Energie benötigt, nennen wir das höhere Effizienz.",
+    "Wenn dieselbe Lampe kürzer eingeschaltet ist, änderst du dagegen die Nutzungsdauer. Beide Strategien können Energie sparen. Es sind aber unterschiedliche Stellschrauben.",
+    "Ein Bewegungsmelder kann zum Beispiel unnötige Leuchtzeiten verkürzen, muss die Treppe aber zuverlässig beleuchten. Eine effizientere Lampe kann die gleiche Aufgabe mit weniger Energie erfüllen.",
+    "Auch bei einem Neukauf zählen Herstellung, Lebensdauer und Reparatur. Ein kleiner Vorteil im Betrieb rechtfertigt nicht automatisch, ein funktionierendes Gerät wegzuwerfen. Begründe deinen Vorschlag mit mehr als einer Zahl.",
+    "Deine Merkwörter gehören zusammen: Leistung in Watt, Energie in Joule oder Kilowattstunden, Zeit als notwendige zweite Größe, Lastprofil für wechselnde Leistung und Effizienz für gleichen Nutzen.",
+    "Entwirf jetzt ein Energieschild für eine sichere Treppenbeleuchtung. Welche Leistung und Laufzeit setzt du voraus? Welche Daten brauchst du, und woran erkennst du, dass deine Sparidee wirklich sinnvoll ist?"
+  ]
+}

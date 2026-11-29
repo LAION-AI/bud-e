@@ -1,0 +1,14 @@
+{
+  "key": "03-pflanzen-und-energie",
+  "title": {
+    "de": "Pflanzen und Energie",
+    "en": "Plants and energy"
+  },
+  "description": {
+    "de": "Wie aus Luft Biomasse wird und warum auch Pflanzen Energie umwandeln.",
+    "en": "How air becomes biomass and why plants transform energy too."
+  },
+  "icon": "🌱",
+  "accent": "emerald",
+  "level": "sek1"
+}

@@ -1,0 +1,49 @@
+{
+  "pathFile": "tiere-sind-kein-spielzeug.json",
+  "title": "Was braucht ein Tier wirklich?",
+  "thinkingAfter": [
+    8,
+    18
+  ],
+  "coverage": {
+    "screens": [
+      "Niedlich reicht als Kaufgrund nicht",
+      "Wer übernimmt morgen die Arbeit?",
+      "Menschen verändern Tiere durch Auswahl"
+    ],
+    "cloze": [
+      "Tierwohl",
+      "Artgenossen",
+      "Futter",
+      "Erwachsene",
+      "Abstand",
+      "Züchtung",
+      "vererbt",
+      "Gesundheit"
+    ],
+    "compare": "Vergleiche zwei Gehege: A ist sauber, aber ohne Versteck; B ist sauber und bietet Rückzug, Bewegung und passenden Sozialkontakt. Begründe, welche Kriterien wichtiger sind als die Farbe des Geheges.",
+    "reflect": "Entwirf eine kurze „Vor dem Haustier“-Checkliste für eine Familie. Welche vier Fragen würden dem Tier und den Menschen wirklich helfen?"
+  },
+  "turns": [
+    "Ein Tier sieht auf einem kurzen Video unglaublich niedlich aus. Heißt das schon, dass es bei dir zu Hause glücklich wäre? Gute Tierhaltung beginnt nicht mit dem Aussehen, sondern mit den Bedürfnissen.",
+    "Tierwohl bedeutet, dass ein Tier gesund sein und sein arttypisches Verhalten ausleben können soll. Arttypisch heißt: passend dazu, wie diese Tierart lebt.",
+    "Dazu gehören geeignetes Futter, Wasser, Platz, Bewegung und Schutz. Je nach Art ist auch Kontakt zu anderen Tieren derselben Art wichtig. Solche Tiere heißen Artgenossen.",
+    "Ein sauberes Gehege kann trotzdem zu klein oder langweilig sein. Seine schöne Farbe hilft dem Tier nicht gegen fehlende Bewegung. Bewerte die Haltung deshalb aus seiner Sicht.",
+    "Ein Kaninchen ist kein Kuscheltier aus Stoff. Es braucht Rückzug und einen passenden Umgang. Dass Menschen es gerne hochheben möchten, beweist noch nicht, dass es das angenehm findet.",
+    "Ein Versteck kann bedeuten, dass du das Tier seltener siehst. Trotzdem erfüllt es vielleicht ein wichtiges Schutzbedürfnis. Gute Haltung ist nicht immer die bequemste Vorführung für Menschen.",
+    "Die Bedürfnisse unterscheiden sich zwischen Arten. Manche Tiere sind nachts aktiv, manche brauchen eine Gruppe. Informiere dich vorher bei fachkundigen Stellen, statt nur ein schönes Video nachzuahmen.",
+    "Du hast Hausaufgaben oder fährst in die Ferien. Wer kümmert sich dann täglich um das Tier? Überlege, welche Aufgaben nicht einfach pausieren können.",
+    "Vor einer Anschaffung müssen Erwachsene Verantwortung übernehmen. Zeit, Geld, geeigneter Platz und tierärztliche Versorgung müssen geklärt sein. Ein spontanes Versprechen reicht dafür nicht.",
+    "Eine sinnvolle Familienfrage lautet: Wer übernimmt regelmäßig welche Aufgabe? Eine zweite: Was passiert bei Krankheit oder Urlaub? Eine dritte: Können wir die Bedürfnisse langfristig erfüllen?",
+    "Wildtiere gehören nicht einfach ins Kinderzimmer. Beobachte sie draußen mit Abstand und lasse Nester und Verstecke ungestört. Entdecken bedeutet nicht automatisch mitnehmen.",
+    "Menschen verändern Tiere auch durch Züchtung. Dabei werden Tiere mit gewünschten Merkmalen über Generationen zur Fortpflanzung ausgewählt. Bestimmte Merkmale können an Nachkommen vererbt werden.",
+    "So sind sehr unterschiedliche Erscheinungsformen entstanden. Aber ein von Menschen gewünschtes Aussehen ist nicht automatisch gut für die Gesundheit oder das Verhalten eines Tieres.",
+    "Sehr kurze Schnauzen können etwa das Atmen erschweren. Wenn ein Merkmal Leiden verursacht, ist besonders niedlich keine ausreichende Rechtfertigung. Tierwohl braucht eine andere Bewertung als ein beliebtes Foto.",
+    "Sprich darüber sachlich, ohne andere wegen ihres Haustiers auszulachen. Du kannst eine Haltungsbedingung oder ein Zuchtziel kritisch prüfen und trotzdem respektvoll mit Menschen umgehen.",
+    "Für die Vergleichsaufgabe prüfst du die beiden Gehege. Nenne Rückzug, Bewegung und passenden Sozialkontakt. Begründe, warum diese Kriterien mehr zählen als die Farbe.",
+    "Ein gutes Merkblatt besteht nicht nur aus einer Einkaufsliste. Es fragt nach dem täglichen Leben des Tieres und nach langfristiger Verantwortung. Genau das macht es hilfreich.",
+    "Welche vier Fragen gehören auf deine Vor-dem-Haustier-Checkliste? Überlege eine Frage zu Bedürfnissen, eine zu Zeit, eine zu Kosten und eine zu Ferien.",
+    "Vielleicht führt eine ehrliche Antwort dazu, vorerst kein Tier anzuschaffen. Auch das kann eine verantwortliche Entscheidung sein. Ein Tier ist kein Pflichtbeweis dafür, dass du Tiere magst.",
+    "Du kannst jetzt hinter den niedlichen Eindruck schauen. Was ein Tier wirklich braucht, zeigt sich in Gesundheit, Verhalten und passender Versorgung. Gute Fürsorge nimmt diese Bedürfnisse ernst, auch wenn es Mühe macht."
+  ]
+}

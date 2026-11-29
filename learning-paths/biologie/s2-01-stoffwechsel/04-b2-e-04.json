@@ -1,0 +1,279 @@
+{
+  "key": "b2-e04-wie-wird-aus-licht-eine-nutzbare-energieuebertragung",
+  "title": {
+    "de": "Wie wird aus Licht eine nutzbare Energieübertragung?",
+    "en": "How can light support usable energy transfer?"
+  },
+  "summary": {
+    "de": "Ein Blatt nutzt Sonnenlicht, aber Licht ist kein Zucker. Verfolge, was zuerst mit Wasser, Elektronen und Energie passiert.",
+    "en": "A leaf uses sunlight, but light is not sugar. Follow what first happens to water, electrons and energy."
+  },
+  "icon": "🌿",
+  "accent": "emerald",
+  "minutes": 25,
+  "screens": [
+    {
+      "key": "entdecken-1",
+      "title": {
+        "de": "Ist ein Photon schon Zucker?",
+        "en": "Is a photon already sugar?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Ein Blatt nutzt Sonnenlicht, aber Licht ist kein Zucker. Die Fotoreaktion wandelt Lichtenergie zunächst in nutzbare chemische Formen um: ATP dient als kurzfristiger Energieüberträger. Ein weiterer Träger, NADPH, liefert aufgenommene Elektronen für spätere Aufbaureaktionen; deshalb heißt er Reduktionsäquivalent. Kohlenstoffbausteine liefert das Licht nicht. Die beiden Träger unterstützen anschließend den Aufbau organischer Stoffe aus CO₂.",
+            "en": "A leaf uses sunlight, but light is not sugar. The light reaction first converts light energy into usable chemical forms: ATP serves as a short-term energy carrier. Another carrier, NADPH, supplies acquired electrons for later synthesis; it is called a reducing equivalent. Light does not provide carbon building blocks. The two carriers then support making organic substances from CO₂."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Was liefert die Fotoreaktion für den späteren Stoffaufbau – und was liefert Licht nicht? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "What does the light reaction supply for later synthesis, and what does light not supply? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-2",
+      "title": {
+        "de": "Woher kommt der freigesetzte Sauerstoff?",
+        "en": "Where does released oxygen come from?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Wasserspaltung liefert Elektronen und Protonen; Sauerstoff kann dabei frei werden. Licht regt die Elektronenübertragung in passenden Strukturen an. Der Sauerstoff stammt also nicht einfach aus einem zerlegten Kohlenstoffdioxid-Molekül. Das lässt sich mit geeigneten Markierungsbefunden prüfen.",
+            "en": "Water splitting supplies electrons and protons and releases oxygen. Light drives electron transfer. The released oxygen does not simply come from splitting carbon dioxide; tracer evidence can test this."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Aus welchem Ausgangsstoff stammt der bei der Fotosynthese frei werdende Sauerstoff? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "Which starting material supplies the oxygen released during photosynthesis? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-3",
+      "title": {
+        "de": "Was leistet die Thylakoidmembran?",
+        "en": "What does the thylakoid membrane do?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Übertragungsschritte tragen zum Aufbau eines Protonengradienten bei. Die ATP-Synthase nutzt den Rückfluss zur ATP-Bildung. Die Membran trennt Bereiche und hält Unterschiede aufrecht. Ohne geeignete räumliche Trennung wäre derselbe Ablauf nicht beliebig durch frei vermischte Stoffe ersetzbar.",
+            "en": "Electron transfer helps build a proton gradient. ATP synthase uses proton flow. The membrane maintains separated conditions; freely mixing the components would not reproduce the same system."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Was würde fehlen, wenn die getrennten Bereiche an der Thylakoidmembran einfach vermischt würden? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "What would be lost if the compartments at the thylakoid membrane were simply mixed? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-4",
+      "title": {
+        "de": "Warum sind zusätzliche Modelle nützlich?",
+        "en": "Why are additional models useful?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Ein Lichtsammelkomplex kann Anregungsenergie zu Reaktionszentren weitergeben. Ein energetisches Modell zeigt Energieänderungen entlang der Lichtreaktionen. Seine Höhe steht nicht für den Ort im Chloroplasten. Diese Vertiefung erklärt mehr Details, ersetzt aber nicht die Stoffbilanz und die Verbindung zur nachfolgenden Synthese.",
+            "en": "A light-harvesting complex transfers excitation to reaction centres. An energetic model shows energy changes, not physical height inside a chloroplast. It complements material balances and downstream synthesis."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Warum zeigt die Höhe in einem Energiemodell nicht die räumliche Höhe im Blatt? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "Why does height in an energy diagram not show physical height in a leaf? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "zusammenhaenge",
+      "title": {
+        "de": "Was kannst du jetzt erklären?",
+        "en": "What can you explain now?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Zurück zur Einstiegsfrage: „Wie wird aus Licht eine nutzbare Energieübertragung?“ Die Merktabelle verbindet die vier Erklärungen. Wähle zwei davon und zeige, wie sie dir beim Beantworten helfen.",
+            "en": "Return to the opening question: “How can light support usable energy transfer?” The memory table connects four explanations. Choose two and show how they help you answer it."
+          }
+        },
+        {
+          "kind": "table",
+          "caption": {
+            "de": "Vier Zusammenhänge zum Merken",
+            "en": "Four connections to remember"
+          },
+          "head": [
+            {
+              "de": "Deine Frage",
+              "en": "Your question"
+            },
+            {
+              "de": "Die wichtige Idee",
+              "en": "The important idea"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "de": "Ist ein Photon schon Zucker?",
+                "en": "Is a photon already sugar?"
+              },
+              {
+                "de": "Lichtreaktionen liefern ATP als Energieüberträger und NADPH als Elektronenträger, noch keinen fertigen Zucker.",
+                "en": "Light reactions supply ATP as an energy carrier and NADPH as an electron carrier, not ready-made sugar."
+              }
+            ],
+            [
+              {
+                "de": "Woher kommt der freigesetzte Sauerstoff?",
+                "en": "Where does released oxygen come from?"
+              },
+              {
+                "de": "Wasserspaltung liefert Elektronen und Protonen; Sauerstoff kann dabei frei werden.",
+                "en": "Water splitting supplies electrons and protons and releases oxygen."
+              }
+            ],
+            [
+              {
+                "de": "Was leistet die Thylakoidmembran?",
+                "en": "What does the thylakoid membrane do?"
+              },
+              {
+                "de": "Übertragungsschritte tragen zum Aufbau eines Protonengradienten bei.",
+                "en": "Electron transfer helps build a proton gradient."
+              }
+            ],
+            [
+              {
+                "de": "Warum sind zusätzliche Modelle nützlich?",
+                "en": "Why are additional models useful?"
+              },
+              {
+                "de": "Ein Lichtsammelkomplex kann Anregungsenergie zu Reaktionszentren weitergeben.",
+                "en": "A light-harvesting complex transfers excitation to reaction centres."
+              }
+            ]
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "🧩",
+          "title": {
+            "de": "Dein nächster Schritt",
+            "en": "Your next step"
+          },
+          "text": {
+            "de": "Beantworte die Einstiegsfrage mit zwei passenden Fachbegriffen. Ergänze ein eigenes Beispiel oder eine Frage, die noch offen ist. Danach kommen die drei Abschlussaufgaben.",
+            "en": "Answer the opening question using two relevant terms. Add your own example or an unresolved question. The three final activities follow next."
+          }
+        },
+        {
+          "kind": "sources",
+          "items": [
+            {
+              "label": {
+                "de": "Hamburg: Biologie, Studienstufe",
+                "en": "Hamburg: biology, upper secondary"
+              },
+              "url": "https://dokumente.hamburg.de/resource/blob/123038/52efc40f9172394cea670444018b89a3/biologie-gyo-2022-data.pdf#page=20"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "kind": "cloze",
+      "title": {
+        "de": "1. Lückentext",
+        "en": "1. Fill in the blanks"
+      },
+      "intro": {
+        "de": "Ergänze die acht Lücken mit passenden Begriffen aus den Erklärungen. Du darfst zurückblättern.",
+        "en": "Complete the eight gaps using terms from the explanations. You may look back."
+      },
+      "text": {
+        "de": "Zur Erinnerung: Die ___ stellt zunächst ___ und Reduktionsäquivalente bereit. ___ liefert Elektronen und Protonen; ___ kann dabei frei werden. Übertragungsschritte tragen zum Aufbau eines ___ bei. Die ___ nutzt den Rückfluss zur ATP-Bildung. Ein ___ kann Anregungsenergie zu ___ weitergeben.",
+        "en": "Remember: The ___ supplies ___ and reducing equivalents. ___ supplies electrons and protons and releases ___. Electron transfer helps build a ___. ___ uses proton flow. A ___ transfers excitation to ___."
+      }
+    },
+    {
+      "kind": "compare",
+      "title": {
+        "de": "2. Erklären und vergleichen",
+        "en": "2. Explain and compare"
+      },
+      "intro": {
+        "de": "Erkläre den Zusammenhang in drei bis fünf Sätzen. Nutze passende Begriffe und begründe deine Antwort.",
+        "en": "Explain the connection in three to five sentences. Use relevant terms and justify your answer."
+      },
+      "text": {
+        "de": "Begründe Herkunft des freigesetzten Sauerstoffs.",
+        "en": "Explain the origin of released oxygen and its connection to electron transfer."
+      }
+    },
+    {
+      "kind": "reflect",
+      "title": {
+        "de": "3. Deine Idee für den Alltag",
+        "en": "3. Your idea for everyday life"
+      },
+      "intro": {
+        "de": "Entwickle eine eigene Idee und begründe sie. Mehrere Antworten sind möglich; entscheidend ist deine nachvollziehbare Erklärung.",
+        "en": "Develop and justify your own idea. Several answers are possible; what matters is your reasoning."
+      },
+      "text": {
+        "de": "Ein Schema behauptet: „CO₂ wird gespalten; sein Sauerstoff wird als O₂ abgegeben.“ Korrigiere den Herkunftspfeil des freigesetzten Sauerstoffs und verbinde die Fotoreaktion mit dem späteren Stoffaufbau.",
+        "en": "A diagram claims: “CO₂ is split and its oxygen is released as O₂.” Correct the source arrow for released oxygen and connect the light reaction to later synthesis."
+      }
+    }
+  ]
+}

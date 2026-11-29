@@ -1,0 +1,52 @@
+{
+  "pathFile": "01-b1-n-01.json",
+  "title": "Sieht dein Gehirn wirklich alles, was dein Auge sieht?",
+  "thinkingAfter": [
+    6,
+    13,
+    19
+  ],
+  "coverage": {
+    "screens": [
+      "Warum kann ein Bild zwei Bedeutungen haben?",
+      "Was ist ein Reiz?",
+      "Wie wird daraus eine Reaktion?",
+      "Warum ist Aufmerksamkeit wichtig?",
+      "Was kannst du jetzt erklären?"
+    ],
+    "cloze": [
+      "Wahrnehmung",
+      "Gehirn",
+      "Informationen",
+      "Aufmerksamkeit",
+      "Reiz",
+      "Sinnesorgan",
+      "Rezeptoren",
+      "Reaktion"
+    ],
+    "compare": "Reiz und Wahrnehmung an einem neuen Beispiel unterscheiden.",
+    "reflect": "Übersehen einer Bewegung mit Aufmerksamkeit und Verarbeitung erklären, ohne daraus eine Sehdiagnose abzuleiten."
+  },
+  "turns": [
+    "Zwei Menschen schauen dasselbe mehrdeutige Bild an und beschreiben etwas Unterschiedliches. Muss deshalb jemand absichtlich falsch liegen?",
+    "Nein. Wahrnehmung ist nicht einfach ein Foto im Kopf. Das Gehirn verarbeitet Informationen und deutet sie auch mithilfe von Erfahrung und Aufmerksamkeit.",
+    "Ein Bild kann deshalb unterschiedlich erscheinen, ohne dass jemand lügt. Welche verschiedenen Deutungen könntest du dir bei einer Zeichnung vorstellen?",
+    "Ein Reiz ist ein Einfluss, auf den Sinneszellen reagieren können. Licht, Schall und Druck sind unterschiedliche Reizarten.",
+    "Ein Sinnesorgan ist für bestimmte Einflüsse eingerichtet. Das Auge registriert nicht automatisch dieselben Informationen wie die Haut.",
+    "Stell dir eine kalte Wasserflasche vor, die du ansiehst und berührst. Welche unterschiedlichen Reizarten spielen dabei eine Rolle?",
+    "Rezeptoren nehmen geeignete Reize auf. Nervensignale leiten Informationen weiter, und ihre Verarbeitung kann eine Reaktion auslösen.",
+    "Aufnahme, Weiterleitung und Deutung sind verschiedene Schritte. Eine Pfeilzeichnung macht den Weg sichtbar, zeigt aber nicht jede Wahrnehmung im Detail.",
+    "Beim Lesen einer Nachricht könntest du Lichtreiz, Nervensignal, Verarbeitung im Gehirn und eine mögliche Reaktion ordnen.",
+    "Welche Station kommt in diesem vereinfachten Weg zuerst, und was passiert mit den Informationen nach ihrer Weiterleitung?",
+    "Aufmerksamkeit beeinflusst, welche Informationen besonders verarbeitet werden. In einer vollen Umgebung kann dir ein sichtbares Detail entgehen.",
+    "Wenn du im Klassenraum deinen Rucksack suchst, achtest du vielleicht weniger auf eine andere Bewegung. Das ist ein Beispiel für begrenzte Aufmerksamkeit.",
+    "Ein Wahrnehmungsmodell erklärt solche Grenzen, nicht den Wert einer Person. Unterschiedliche Sinnesleistungen sind kein Anlass für Beschämung.",
+    "Vergleiche einen Reiz mit der daraus entstehenden Wahrnehmung. Welches neue, erfundene Beispiel könntest du dafür verwenden?",
+    "Stell dir vor, du konzentrierst dich auf einen Ball und übersiehst eine andere Bewegung. Wie könnten Aufmerksamkeit und Verarbeitung dabei zusammenspielen?",
+    "Daraus folgt noch keine Diagnose einer Sehschwäche. Eine einzelne Beobachtung erklärt weder alle Bedingungen noch die Sehfähigkeit einer Person.",
+    "Für diese Aufgabe musst du keine persönlichen Gesundheitsdaten nennen. Ein fiktives Beispiel und eine sachliche Erklärung reichen aus.",
+    "Für den Lückentext helfen Wahrnehmung, Gehirn, Informationen, Aufmerksamkeit, Reiz, Sinnesorgan, Rezeptoren und Reaktion.",
+    "Beantworte die Einstiegsfrage mit zwei passenden Fachbegriffen. Welche eigene Frage zur Verarbeitung von Informationen bleibt noch offen?",
+    "Ein Modell kann den Weg vom Reiz zur Reaktion vereinfachen. Es darf aber nicht behaupten, dass jede Wahrnehmung exakt gleich abläuft."
+  ]
+}

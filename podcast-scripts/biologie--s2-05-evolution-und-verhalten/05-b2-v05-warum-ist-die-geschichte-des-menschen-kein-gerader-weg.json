@@ -1,0 +1,27 @@
+{
+ "pathFile":"05-b2-v-05.json", "title":"Warum ist die Geschichte des Menschen kein gerader Weg?",
+ "coverage":{"screens":["Lebten verschiedene Menschenformen gleichzeitig?","Wie werden Befunde eingeordnet?","Wie wird Verbreitung untersucht?","Warum sind heutige Menschen keine Evolutionsstufen?","Was kannst du jetzt erklären?"],"cloze":["Fossilien","Evolution","Altersbestimmung","Deutung","Stammbäume","Unsicherheit","Abstammung","Verzweigungen"],"compare":"Zwei unterschiedliche Befundarten für eine Verwandtschaftshypothese verbinden.","reflect":"Eine Fortschrittsleiter durch eine beschriftete Skizze mit Verzweigungen und zeitlichen Überschneidungen ersetzen."},
+ "thinkingAfter":[6,13,19],
+ "turns":[
+  "Manche Museumsbilder zeigen Menschenentwicklung als gerade Reihe. Was geht verloren, wenn wir eine verzweigte Geschichte zur Leiter machen?",
+  "Fossilien zeigen verschiedene Menschenformen, die teilweise gleichzeitig lebten. Menschliche Evolution ist keine Reihe von unfertig zu fertig.",
+  "Ein Stammbaum kann Verzweigungen und Beziehungen darstellen. Er zeigt aber nicht jede vergangene Population vollständig.",
+  "Erhaltung und Fundorte begrenzen das Bild. Ein neuer Fund kann Beziehungen präzisieren, ohne alle bisherigen Erkenntnisse auszulöschen.",
+  "Warum passen gleichzeitig lebende Formen schlecht zu einer einzigen Fortschrittsleiter? Überlege, welche Zeitlinien du zeichnen würdest.",
+  "Altersbestimmung, Fundzusammenhang und anatomische Merkmale liefern unterschiedliche Informationen. Molekulare Vergleiche können diese Befunde ergänzen.",
+  "Eine einzelne Schädelabbildung kann Merkmale zeigen, beweist aber keine vollständige Lebensweise. Dafür brauchen wir weitere Hinweise.",
+  "Gute Rekonstruktionen trennen Beobachtung, methodische Annahmen und weitergehende Deutung. Welche Aussage wäre hier direkt beobachtet?",
+  "Verbreitung untersuchen Forschende unter anderem mit Stammbäumen, Karten sowie genetischen und archäologischen Daten.",
+  "Wanderungen und Kontakte können komplex sein. Eine eingezeichnete Route ist ein vereinfachtes Modell, nicht jeder Schritt jeder Person.",
+  "Darum fragen wir nach Datengrundlage und Unsicherheit, bevor wir eine klare Linie für die ganze Geschichte halten.",
+  "Für eine Verwandtschaftshypothese kannst du zwei unterschiedliche Befundarten verbinden. Welche Information könnte jede davon beitragen?",
+  "Und was folgt daraus für heutige Bevölkerungen? Sie sind keine Rangliste älterer und modernerer Menschen.",
+  "Gemeinsame Abstammung und vielfältige Geschichte begründen keine gesellschaftliche Höherwertigkeit. Verzweigung ist keine Leiter menschlichen Werts.",
+  "Eine gute Darstellung zeigt Beziehungen und Unsicherheit. Sie macht Unterschiede sichtbar, ohne Menschen in höhere oder niedrigere Stufen einzuteilen.",
+  "Beantworte die Einstiegsfrage mit zwei Fachbegriffen und ergänze ein Beispiel oder eine offene Frage.",
+  "Im Lückentext helfen Fossilien, Evolution, Altersbestimmung und Deutung sowie Stammbäume, Unsicherheit, Abstammung und Verzweigungen.",
+  "Verknüpfe anschließend zwei Befundarten für eine Verwandtschaftshypothese. Benenne auch, was diese Hinweise nicht allein beweisen.",
+  "Ersetze eine Museumsleiter durch eine beschriftete Skizze mit Verzweigungen und zeitlich überlappenden Menschenformen.",
+  "Erkläre zu deiner Skizze, warum sie eine gemeinsame Geschichte zeigt, aber keine Rangliste von Menschen oder Gesellschaften."
+ ]
+}

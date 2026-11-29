@@ -3,6 +3,12 @@
 export const PERSONAL_KDF_ITERATIONS = 600_000;
 export const PERSONAL_QUOTA = 100 * 1024 * 1024;
 export const PERSONAL_MAX_OBJECT = 2 * 1024 * 1024;
+export const PERSONAL_FILE_BYTES = 20 * 1024 * 1024;
+export const PERSONAL_FILE_WRITE_BODY = 36 * 1024 * 1024;
+export const personalObjectLimit = (id: string) =>
+  id.startsWith("file:") ? 21 * 1024 * 1024 : PERSONAL_MAX_OBJECT;
+const plaintextLimit = (id: string) =>
+  id.startsWith("file:") ? 27 * 1024 * 1024 : 8 * 1024 * 1024;
 const encoder = new TextEncoder();
 export const toHex = (bytes: Uint8Array): string =>
   Array.from(bytes, (b) => b.toString(16).padStart(2, "0")).join("");
@@ -23,7 +29,9 @@ export function fromBase64(text: string): Uint8Array {
   if (!/^[A-Za-z0-9+/]*={0,2}$/.test(text) || text.length % 4) {
     throw new Error("Ungültige verschlüsselte Datei.");
   }
-  return Uint8Array.from(atob(text), (char) => char.charCodeAt(0));
+  const raw = atob(text), bytes = new Uint8Array(raw.length);
+  for (let i = 0; i < raw.length; i++) bytes[i] = raw.charCodeAt(i);
+  return bytes;
 }
 export async function personalKeys(
   password: string,
@@ -88,7 +96,7 @@ export async function encryptPersonal(
   value: unknown,
 ): Promise<Uint8Array> {
   const raw = encoder.encode(JSON.stringify(value));
-  if (raw.length > 8 * 1024 * 1024) {
+  if (raw.length > plaintextLimit(id)) {
     throw new Error(
       "Dieser Verlauf ist zu groß. Bitte einen neuen Chat beginnen.",
     );
@@ -114,7 +122,7 @@ export async function encryptPersonal(
   packed[0] = 1;
   packed.set(iv, 1);
   packed.set(cipher, 13);
-  if (packed.length > PERSONAL_MAX_OBJECT) {
+  if (packed.length > personalObjectLimit(id)) {
     throw new Error(
       "Die verschlüsselte Datei ist zu groß. Bitte den Verlauf exportieren und einen neuen Chat beginnen.",
     );
@@ -128,7 +136,7 @@ export async function decryptPersonal<T>(
   packed: Uint8Array,
 ): Promise<T> {
   if (
-    packed.length < 29 || packed.length > PERSONAL_MAX_OBJECT || packed[0] !== 1
+    packed.length < 29 || packed.length > personalObjectLimit(id) || packed[0] !== 1
   ) throw new Error("Ungültige verschlüsselte Datei.");
   let plain: ArrayBuffer;
   try {
@@ -157,7 +165,7 @@ export async function decryptPersonal<T>(
       const chunk = await reader.read();
       if (chunk.done) break;
       size += chunk.value.length;
-      if (size > 8 * 1024 * 1024) {
+      if (size > plaintextLimit(id)) {
         throw new Error("Entschlüsselter Verlauf zu groß.");
       }
       parts.push(chunk.value);

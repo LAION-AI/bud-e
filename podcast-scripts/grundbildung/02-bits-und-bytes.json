@@ -1,0 +1,35 @@
+{
+  "pathFile": "02-bits-und-bytes.json",
+  "title": "Von Bits und Bytes",
+  "thinkingAfter": [8, 18],
+  "coverage": {
+    "screens": ["Relais, Röhren und Transistoren; zwei unterscheidbare Zustände werden mit null und eins beschrieben", "Fingerexperiment mit Stellenwerten eins, zwei und vier; acht Kombinationen und Verdopplung", "Acht Bits, 256 Werte, Byte; binäre 1024er-Stufen von dezimalen Präfixen sauber unterscheiden", "Speichergrößen für Handyfotos, Musik und Video; Qualität, Kompression und Bedeutung digitaler Daten"],
+    "cloze": ["an", "aus", "Relais", "Transistoren", "eins", "null", "Bit", "verdoppelt", "acht", "Byte", "Kilobyte"],
+    "compare": "Ein zusätzliches Bit verdoppelt jede vorhandene Möglichkeit statt nur zwei Werte zu addieren",
+    "reflect": "Digitale Codierung und persönliche Bedeutung von Liedern, Fotos und Nachrichten unterscheiden"
+  },
+  "turns": [
+    "Ein Foto, dein Lieblingslied und eine Nachricht fühlen sich völlig verschieden an. Im Computer können sie trotzdem alle mit Folgen aus zwei Zeichen gespeichert werden: null und eins. Wie soll aus so wenig Auswahl so viel entstehen? Probieren wir es gemeinsam aus.",
+    "Wir benutzen zunächst das Bild eines Schalters: an oder aus. Früher gab es dafür klickende Relais, später Vakuumröhren und heute winzige Transistoren. In echten Chips werden unterscheidbare elektrische Zustände genutzt. Null und eins sind unsere Zeichen dafür.",
+    "Ein einzelner solcher binärer Wert heißt Bit. Binär bedeutet: Es gibt zwei Möglichkeiten. Ein Bit kann null oder eins sein, nicht gleichzeitig eine ganze Zahlentabelle. Die Vielfalt entsteht, wenn du mehrere Bits kombinierst und eine Bedeutung dafür vereinbarst.",
+    "Halte eine Hand locker vor dich und schau auf deine Handfläche. Wir benutzen drei Finger als Schalter. Niemand muss damit auf andere zeigen. Ein eingeklappter Finger steht für null, ein ausgeklappter für eins. Auch eine gezeichnete Hand funktioniert.",
+    "Der Daumen bekommt den Stellenwert eins. Klappst du nur ihn aus, zeigst du die Zahl eins. Der Zeigefinger bekommt den Wert zwei. Sind beide ausgeklappt, addierst du ihre Werte und erhältst drei. Beide eingeklappt bedeutet null.",
+    "Mit zwei Fingern hast du also vier Möglichkeiten: null, eins, zwei und drei. Jetzt kommt der dritte Finger mit dem Stellenwert vier dazu. Du kannst seine vier zu jeder der bisher möglichen Zahlen addieren oder ihn eingeklappt lassen.",
+    "Damit entstehen die Zahlen null bis sieben. Das sind acht verschiedene Werte, weil null mitgezählt wird. Drei Finger stellen nicht bloß drei Zahlen dar. Wichtig ist, welche Kombination von ausgeklappten und eingeklappten Fingern du zeigst.",
+    "Was passiert nun mit einem vierten Finger? Er bekommt den Wert acht. Werden es nur zwei Möglichkeiten mehr, oder doppelt so viele wie vorher? Überlege, was dieser neue Schalter mit jeder einzelnen bisherigen Kombination macht.",
+    "Jede alte Kombination gibt es jetzt zweimal: mit dem neuen Finger aus und mit dem neuen Finger an. Deshalb verdoppelt sich die Anzahl. Aus acht werden sechzehn Möglichkeiten, also die Zahlen null bis fünfzehn. Genau das ist der entscheidende Trick.",
+    "Du kannst die Verdopplung fortsetzen: zwei, vier, acht, sechzehn, zweiunddreißig, vierundsechzig, hundertachtundzwanzig, zweihundertsechsundfünfzig. Die letzte Zahl gehört zu acht Bits. Acht mal zwei wäre nur sechzehn; es zählt aber die Kombination aller Schalter.",
+    "Acht Bits zusammen heißen ein Byte. Wenn du sie als ganze Zahl ohne Vorzeichen deutest, reichen sie von null bis zweihundertfünfundfünfzig. Das sind zweihundertsechsundfünfzig Werte. Anzahl der Werte und größter Wert sind also nicht dieselbe Zahl.",
+    "Welche Bedeutung ein Byte hat, hängt von der vereinbarten Codierung ab. Es könnte für einen Farbwert oder einen Teil eines Textzeichens stehen. Ein Buchstabe braucht heute nicht immer genau ein Byte. Manche Zeichen benötigen mehrere Bytes.",
+    "Einzelne Bytes sind klein, darum begegnen dir größere Einheiten: Kilobyte, Megabyte, Gigabyte und Terabyte. Dabei musst du zwei Zählweisen unterscheiden. Sonst sieht es auf einer Speicheranzeige so aus, als sei ein Teil des gekauften Platzes verschwunden.",
+    "In der Tabelle des Lernpfads werden ältere Bezeichnungen für die binäre Zählweise verwendet. Die Schritte sind dort jeweils tausendvierundzwanzig. Diese Zahl entsteht aus zehn Verdopplungen. Auf dieser Grundlage führt die Aufgabe vom Byte zum sogenannten Kilobyte und weiter zum Megabyte.",
+    "Die binären Einheiten heißen Kibibyte, Mebibyte und Gibibyte. Davon unterscheidest du dezimale Namen. Kilo bedeutet tausend. Mega bedeutet Million. Giga bedeutet Milliarde. Auf vielen Speicherverpackungen stehen diese dezimalen Einheiten. Achte deshalb immer genau auf die jeweils verwendete Bezeichnung.",
+    "Fünfhundert Gigabyte auf einer Verpackung und eine kleinere Zahl in einer binären Anzeige müssen deshalb keinen verlorenen Speicher bedeuten. Es wird anders gruppiert. Entscheidend ist die Zahl der Bytes und welche Einheit die jeweilige Anzeige wirklich benutzt.",
+    "Für deinen Alltag hilft zuerst eine grobe Größenordnung. Ein Handyfoto kann mehrere Megabyte brauchen, ein Lied ebenfalls. Videos und große Spiele können Gigabytes belegen. Die genaue Menge hängt unter anderem von Dauer, Qualität und Kompression ab.",
+    "Du hast noch Platz für viele Fotos, lädst aber ein langes hochauflösendes Video herunter. Warum kann der Speicher plötzlich knapp werden? Welche Angaben würdest du vergleichen, statt nur die Anzahl der Dateien zu zählen? Denk an die Einheiten.",
+    "Du vergleichst die Dateigrößen und bringst sie in dieselbe Einheit. Hundert kleine Dateien können weniger Platz benötigen als eine einzige große. Die Zahl auf einem Speicherangebot ist deshalb erst hilfreich, wenn du deine typische Nutzung dazu denkst.",
+    "Kehre für die Vergleichsaufgabe zu deinen Fingern zurück. Beschreibe eine bisherige Kombination und zeige sie mit dem neuen Finger aus und an. So erklärst du die Verdopplung anschaulich, statt nur eine fertige Potenz hinzuschreiben.",
+    "Und jetzt der andere Blick: Eine Folge aus Nullen und Einsen kann ein Lied darstellen, das dich an einen besonderen Tag erinnert. Die technische Codierung erklärt die Speicherung. Sie bestimmt nicht allein, welche Bedeutung dieses Lied für dich hat.",
+    "Findest du das ernüchternd oder erstaunlich? Für diese letzte Frage brauchst du keine Mustermeinung. Begründe deinen Gedanken mit einem eigenen Beispiel. Du kannst die Technik verstehen und trotzdem sagen: Für mich steckt in dieser Nachricht viel mehr."
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "pathFile": "01-messen-statt-raten.json",
+  "title": "Kannst du deinem Messergebnis trauen?",
+  "thinkingAfter": [
+    7,
+    14,
+    21
+  ],
+  "coverage": {
+    "screens": [
+      "Aus Neugier wird eine Frage",
+      "Eine Zahl braucht eine Einheit",
+      "Dreimal messen ist nicht dreimal recht haben",
+      "Was darfst du verändern?",
+      "Ein Modell ist eine Denkmaschine"
+    ],
+    "cloze": [
+      "Vermutung",
+      "Einheit",
+      "Streuung",
+      "Mittelwert",
+      "Fehler",
+      "Einflussfaktor",
+      "Achsen",
+      "Modell",
+      "Beleg",
+      "Nullpunkt"
+    ],
+    "compare": "Eine Einzelangabe von 5,000 Sekunden mit drei dokumentierten Werten und Verfahren vergleichen; systematischen Nullpunktfehler erklären.",
+    "reflect": "Eine harmlose Behauptung mit prüfbarer Frage, fairem Vergleich und nachvollziehbaren Angaben untersuchen."
+  },
+  "turns": [
+    "Zwei Personen messen denselben Tisch: hundertneunzehn Komma acht und hundertzwanzig Komma zwei Zentimeter. Muss eine von ihnen falsch liegen?",
+    "Nicht unbedingt. Jede Messung hat eine Unsicherheit, denn wir können nicht beliebig genau messen. Wir fragen auch nach Verfahren und möglicher Genauigkeit.",
+    "Aus einer vagen Behauptung wie dieser Reifen ist besser wird erst mit einem klaren Ziel eine prüfbare Frage.",
+    "Zum Beispiel: Wie weit rollt derselbe unbeladene Modellwagen auf zwei Unterlagen nach demselben Start? Eine überprüfbare Vermutung darf auch scheitern.",
+    "Eine Simulation oder ein kleines ungefährliches Tischmodell mit Auffangbegrenzung reicht. Reichweite, Sicherheit und Preis sind unterschiedliche Vergleichsziele.",
+    "Auch eine Zahl braucht eine Einheit. Zwölf Meter sind etwas anderes als zwölf Zentimeter, obwohl derselbe Zahlenwert genannt wird.",
+    "Eine Messgröße wird durch Zahlenwert und Einheit angegeben. Ein Meter entspricht hundert Zentimetern, ein Kilogramm tausend Gramm.",
+    "Eine Waage zeigt gewöhnlich Masse in Kilogramm. Die Gewichtskraft ist dagegen eine Kraft in Newton und hängt auch vom Ort ab.",
+    "Für einen Tisch passt ein Maßband; für ein Haar ist es ungeeignet. Wähle das Messgerät entsprechend der Frage und Größenordnung.",
+    "Die Auflösung ist der kleinste unterscheidbare Anzeigeschritt. Viele feine Schritte garantieren keine Genauigkeit, wenn etwa der Nullpunkt falsch eingestellt ist.",
+    "Drei Zeitmessungen ergeben vier Komma acht, fünf Komma null und fünf Komma zwei Sekunden. Ihr Mittelwert beträgt fünf Komma null Sekunden.",
+    "Die Streuung zeigt, dass das Verfahren nicht beliebig genau ist. Nenne neben dem Mittelwert auch die einzelnen Werte oder die Spannweite.",
+    "Exakt fünf Komma null null null Sekunden vorzutäuschen wäre hier weniger ehrlich als den Mittelwert und die Werte von vier Komma acht bis fünf Komma zwei zu nennen.",
+    "Wiederholungen helfen bei zufälligen Abweichungen wie wechselnder Reaktionszeit. Einen dauerhaft falschen Nullpunkt oder Maßstab korrigieren sie nicht.",
+    "Prüfe deshalb Nullpunkt, Aufbau und Ableserichtung. Bei einem Lineal hilft ein möglichst senkrechter Blick, einen Blickwinkelfehler zu verringern.",
+    "In Tabellen gehört die Einheit zum Spaltenkopf; in Diagrammen brauchen beide Achsen Größe und Einheit. Ungewöhnliche Werte werden untersucht, nicht heimlich gelöscht.",
+    "Bei einem Pendelvergleich kannst du fragen, ob eine längere Schnur die Schwingungsdauer verändert. Verändere gezielt die Länge und halte wichtige andere Bedingungen möglichst gleich. Die gezielt veränderte Länge ist hier der Einflussfaktor.",
+    "Änderst du zugleich Länge, Masse und Auslenkung, lässt sich ein Unterschied schwer zuordnen. Eine Simulation hilft beim kontrollierten Vergleichen.",
+    "Eine vollständige Schwingung führt vom Startpunkt über die andere Seite zurück zum gleichen Bewegungszustand.",
+    "Die Zeit für zehn Schwingungen geteilt durch zehn ist oft verlässlicher als eine einzelne Stoppung. Ergebnisse stützen oder widerlegen eine Vermutung unter den geprüften Bedingungen.",
+    "Ein Modell ist eine vereinfachte Darstellung für eine bestimmte Frage. Wie eine Karte kann es Wichtiges zeigen und anderes bewusst weglassen.",
+    "Stimmt eine Modellvorhersage nicht mit Beobachtungen überein, prüfen wir die Annahmen. Eine Begründung verbindet Behauptung, Beleg und Schlussfolgerung.",
+    "Vergleiche eine einzelne Angabe von fünf Komma null null null Sekunden mit drei dokumentierten Zeiten und ihrem Verfahren. Warum repariert Wiederholung keinen falschen Nullpunkt?",
+    "Plane eine harmlose Prüfung auf Papier oder in einer Simulation. Nenne eine prüfbare Frage, eine faire Vergleichsregel und Angaben, die andere zum Nachprüfen brauchen."
+  ]
+}

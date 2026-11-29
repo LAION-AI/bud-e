@@ -1,0 +1,53 @@
+{
+  "pathFile": "04-b1-k-04.json",
+  "title": "Warum ist „gesund“ mehr als eine Zahl auf der Packung?",
+  "thinkingAfter": [
+    6,
+    13,
+    20
+  ],
+  "coverage": {
+    "screens": [
+      "Reicht eine Kalorienzahl als Urteil?",
+      "Was ist Information und was Werbung?",
+      "Warum können Menschen unterschiedlich entscheiden?",
+      "Wie wird daraus eine begründete Idee?",
+      "Was kannst du jetzt erklären?"
+    ],
+    "cloze": [
+      "Nährwert",
+      "Energiegehalt",
+      "Zutatenliste",
+      "Werbung",
+      "Kosten",
+      "Nachhaltigkeit",
+      "Kriterien",
+      "Entscheidung"
+    ],
+    "compare": "Erklären, warum ein einzelner Nährwert kein vollständiges Urteil über ein Lebensmittel ermöglicht.",
+    "reflect": "Eines von zwei erfundenen Schulangeboten anhand zweier Kriterien wählen und eine fehlende Information benennen."
+  },
+  "turns": [
+    "Eine Packung zeigt eine große Zahl und ein auffälliges Versprechen. Reicht das für ein vollständiges Urteil über das Essen?",
+    "Ein Nährwert beschreibt nur einen Teil eines Lebensmittels. Der Energiegehalt allein verrät nicht, welche Vitamine, Mineralstoffe oder Ballaststoffe enthalten sind.",
+    "Bedürfnisse unterscheiden sich je nach Alltag und körperlichen Bedingungen. Aus einem einzelnen Wert lässt sich kein vollständiges Urteil über ein Essen oder einen Menschen ableiten.",
+    "Welche wichtige Information fehlt dir, wenn du nur den Energiegehalt kennst? Nenne ein Beispiel, ohne eine persönliche Mahlzeit zu beschreiben.",
+    "Eine Zutatenliste nennt verwendete Zutaten in einer geregelten Reihenfolge. Werbung möchte dagegen Aufmerksamkeit und Kaufinteresse erzeugen.",
+    "Beide können richtige Angaben enthalten, erfüllen aber verschiedene Zwecke. Frage bei einem Versprechen, worauf es sich bezieht und welche Belege fehlen.",
+    "Ein schönes Verpackungsbild ist kein Untersuchungsbericht. Welche Frage beantwortet die Zutatenliste, und welche Absicht kann hinter einem Werbespruch stehen?",
+    "Auch Kosten, Kultur, Verfügbarkeit und Nachhaltigkeit beeinflussen Essensentscheidungen. Nachhaltigkeit betrachtet längerfristige ökologische und soziale Folgen.",
+    "Ein Angebot kann günstig und gut verfügbar sein, aber viel Verpackung verursachen. Mehrere Kriterien helfen bei einer fairen Abwägung.",
+    "Das ist kein Anlass, Menschen wegen einer Mahlzeit abzuwerten. Welche zwei Kriterien könnten bei einer Auswahl miteinander in Konflikt geraten?",
+    "Vergleichen wir zwei erfundene Angebote für ein Schulfest. Beide enthalten Wasser als Getränk.",
+    "Das erste besteht aus Vollkornbrot mit Aufstrich und Gurke, kostet zwei Euro fünfzig und wird auf Mehrweggeschirr angeboten.",
+    "Beim ersten Angebot kennen wir die Zutaten des Aufstrichs und mögliche Allergene noch nicht. Für eine echte Entscheidung wären diese Angaben wichtig.",
+    "Das zweite Angebot ist Reis mit Gemüse und Linsen für zwei Euro in einer Einwegschale. Herkunft der Zutaten und Portionsgröße sind noch unbekannt.",
+    "Vergleiche beide anhand derselben Kriterien. Du könntest Preis und Verpackung betrachten und jeweils einen Vorteil und einen Nachteil nennen.",
+    "Es gibt nicht nur eine richtige Wahl. Nenne auch eine fehlende Information, bevor du eine echte Entscheidung treffen würdest.",
+    "Eine begründete Entscheidung legt ihre Gründe offen. Ein einzelner Nährwert kann diese Abwägung nicht vollständig ersetzen.",
+    "Für die Aufgabe brauchst du weder dein Gewicht anzugeben noch ein persönliches Ernährungstagebuch hochzuladen. Die erfundenen Angebote genügen.",
+    "Für den Lückentext helfen Nährwert, Energiegehalt, Zutatenliste, Werbung, Kosten, Nachhaltigkeit, Kriterien und Entscheidung.",
+    "Erkläre mit eigenen Worten, warum eine Zahl auf der Packung nicht die ganze Geschichte erzählt. Welche Informationen würdest du zusätzlich brauchen?",
+    "Beantworte die Einstiegsfrage mit zwei passenden Fachbegriffen. Wähle ein fiktives Angebot und begründe deine Wahl, ohne andere Menschen zu bewerten."
+  ]
+}

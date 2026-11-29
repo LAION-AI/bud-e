@@ -1,0 +1,674 @@
+{
+  "key": "what-is-a-computer",
+  "title": {
+    "de": "Was ist ein Computer?",
+    "en": "What is a computer?"
+  },
+  "summary": {
+    "de": "Von Zahnrädern über glühende Röhren und geknackte Geheimcodes bis zu dem Gerät in deiner Hosentasche - die Geschichte einer Maschine, die alles verändert hat.",
+    "en": "From cogwheels through glowing tubes and broken secret codes to the device in your pocket - the story of a machine that changed everything."
+  },
+  "icon": "🖥️",
+  "accent": "indigo",
+  "minutes": 15,
+  "podcast": {
+    "src": "/learning-audio/grundbildung-what-is-a-computer-de-q57f02be92a.mp3",
+    "language": "de",
+    "filename": "what-is-a-computer.mp3",
+    "transcript": "/learning-audio/grundbildung-what-is-a-computer-de-q57f02be92a.txt",
+    "durationSeconds": 365.16
+  },
+  "screens": [
+    {
+      "key": "before-electricity",
+      "title": {
+        "de": "Als Computer noch Menschen waren",
+        "en": "When computers were people"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Wie viele Computer waren heute schon in deiner Nähe? Zähl ruhig mit: Handy, Kopfhörer, Smartwatch, der Bus, in dem du saßt, die Ampel an der Kreuzung, die Waschmaschine zu Hause, die Kasse im Supermarkt. Wahrscheinlich waren es dutzende - und die meisten davon sehen kein bisschen nach Computer aus.",
+            "en": "How many computers have been near you today? Count along: phone, headphones, smartwatch, the bus you sat in, the traffic light at the crossing, the washing machine at home, the till in the supermarket. Probably dozens - and most of them do not look remotely like a computer."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Um zu verstehen, was diese Geräte gemeinsam haben, gehen wir weit zurück. Zu einer Zeit, in der \"Computer\" noch eine Berufsbezeichnung war.",
+            "en": "To understand what these devices have in common, we go a long way back. To a time when \"computer\" was still a job title."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "fact",
+          "icon": "👩‍💼",
+          "title": {
+            "de": "Computer war ein Beruf",
+            "en": "Computer used to be a job"
+          },
+          "text": {
+            "de": "Bis in die 1940er Jahre hinein war ein \"computer\" ein Mensch, der beruflich rechnete - meist Frauen, oft in großen Rechensälen, die stundenlang Tabellen für Astronomie, Artillerie oder Versicherungen ausrechneten. Als die Maschinen kamen, übernahmen sie erst den Beruf und dann den Namen.",
+            "en": "Right into the 1940s a \"computer\" was a person who calculated for a living - mostly women, often in large calculating rooms, working out tables for astronomy, artillery or insurance for hours on end. When the machines arrived, they first took over the job and then the name."
+          }
+        },
+        {
+          "kind": "heading",
+          "text": {
+            "de": "Die ersten Rechenmaschinen aus Zahnrädern",
+            "en": "The first calculating machines made of cogwheels"
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Lange bevor jemand an Strom dachte, versuchten Erfinder, das Rechnen an Zahnräder auszulagern. Die Idee dahinter ist bis heute dieselbe wie in deinem Handy: Ein Vorgang, der im Kopf mühsam und fehleranfällig ist, wird in viele winzige, immer gleiche Schritte zerlegt - und die kann eine Maschine übernehmen.",
+            "en": "Long before anyone thought of electricity, inventors tried to hand calculation over to cogwheels. The idea behind it is still the same as in your phone: a task that is tiring and error prone in your head gets broken down into many tiny, always identical steps - and a machine can take those over."
+          }
+        },
+        {
+          "kind": "timeline",
+          "entries": [
+            {
+              "year": "1623",
+              "title": {
+                "de": "Schickards Rechenuhr",
+                "en": "Schickard's calculating clock"
+              },
+              "text": {
+                "de": "Der Tübinger Gelehrte Wilhelm Schickard baut eine Maschine, die addieren und subtrahieren kann. Sie verbrennt bei einem Brand, bevor sie richtig benutzt wird - die Baupläne überleben in Briefen an den Astronomen Johannes Kepler.",
+                "en": "The Tübingen scholar Wilhelm Schickard builds a machine that can add and subtract. It burns in a fire before it is properly used - the plans survive in letters to the astronomer Johannes Kepler."
+              }
+            },
+            {
+              "year": "1642",
+              "title": {
+                "de": "Pascals Rechenmaschine",
+                "en": "Pascal's calculator"
+              },
+              "text": {
+                "de": "Der neunzehnjährige Blaise Pascal baut für seinen Vater, einen Steuerbeamten, die Pascaline. Sie addiert und subtrahiert über ineinandergreifende Zifferräder - der erste mechanische Rechner, der tatsächlich in kleiner Stückzahl gebaut und verkauft wurde.",
+                "en": "Nineteen year old Blaise Pascal builds the Pascaline for his father, a tax official. It adds and subtracts through interlocking number wheels - the first mechanical calculator that was actually built and sold in small numbers."
+              }
+            },
+            {
+              "year": "1673",
+              "title": {
+                "de": "Leibniz und die Staffelwalze",
+                "en": "Leibniz and the stepped drum"
+              },
+              "text": {
+                "de": "Gottfried Wilhelm Leibniz stellt eine Maschine vor, die zusätzlich multiplizieren und dividieren kann. Von ihm stammt auch die Beschreibung des Dualsystems - jener Rechnerei mit Einsen und Nullen, die dreihundert Jahre später jeden Chip antreiben wird.",
+                "en": "Gottfried Wilhelm Leibniz presents a machine that can also multiply and divide. He also described the binary system - that arithmetic of ones and zeros which would drive every chip three hundred years later."
+              }
+            },
+            {
+              "year": "1834",
+              "title": {
+                "de": "Babbages Analytical Engine",
+                "en": "Babbage's Analytical Engine"
+              },
+              "text": {
+                "de": "Charles Babbage entwirft eine Maschine, die nicht nur eine Rechenart beherrscht, sondern Anweisungen von Lochkarten liest - also programmierbar ist. Gebaut wird sie zu seinen Lebzeiten nie: Sie war zu groß, zu teuer und für die Feinmechanik der Zeit zu anspruchsvoll.",
+                "en": "Charles Babbage designs a machine that does not just master one kind of arithmetic but reads instructions from punched cards - in other words, it is programmable. It was never built in his lifetime: too large, too expensive and too demanding for the precision engineering of the day."
+              }
+            },
+            {
+              "year": "1843",
+              "title": {
+                "de": "Ada Lovelace schreibt das erste Programm",
+                "en": "Ada Lovelace writes the first program"
+              },
+              "text": {
+                "de": "Die Mathematikerin Ada Lovelace übersetzt einen Aufsatz über Babbages Maschine und ergänzt ihn um eigene Anmerkungen, die dreimal so lang sind wie der Text selbst. In der letzten steht die erste veröffentlichte Schritt-für-Schritt-Anleitung für so eine Maschine - weshalb sie oft die erste Programmiererin genannt wird. Fachleute streiten bis heute, wie viel davon von ihr und wie viel von Babbage stammt. Unbestritten ist der größere Gedanke: Sie erkannte als Erste, dass eine solche Maschine nicht nur Zahlen verarbeiten könnte, sondern beliebige Symbole - sogar Musik.",
+                "en": "The mathematician Ada Lovelace translates an article about Babbage's machine and adds notes of her own that are three times as long as the text itself. The last of them contains the first published step by step procedure for such a machine - which is why she is often called the first programmer. Experts still argue over how much of it came from her and how much from Babbage. The larger idea is undisputed: she was the first to see that such a machine could process not only numbers but arbitrary symbols - even music."
+              }
+            }
+          ]
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Damit war die Idee da: eine Maschine, die Schritt für Schritt Anweisungen abarbeitet. Was noch fehlte, war Tempo. Zahnräder sind langsam, und sie nutzen sich ab. Es brauchte etwas, das schalten kann, ohne sich zu bewegen. Und es brauchte, so unangenehm das ist, einen Krieg.",
+            "en": "So the idea existed: a machine that works through instructions step by step. What was missing was speed. Cogwheels are slow and they wear out. Something was needed that could switch without moving. And, uncomfortable as it is, it took a war."
+          }
+        }
+      ]
+    },
+    {
+      "key": "war-and-tubes",
+      "title": {
+        "de": "Glühende Röhren und geknackte Codes",
+        "en": "Glowing tubes and broken codes"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Der Zweite Weltkrieg war die Zeit, in der aus einer Idee Maschinen wurden - weil plötzlich Regierungen bereit waren, Unsummen für Geräte auszugeben, die Zahlen schneller verarbeiten als Menschen.",
+            "en": "The Second World War was the time when an idea turned into machines - because governments were suddenly willing to spend fortunes on devices that process numbers faster than people can."
+          }
+        },
+        {
+          "kind": "heading",
+          "text": {
+            "de": "Die Maschine, die schneller schaltet als jedes Zahnrad",
+            "en": "The machine that switches faster than any cogwheel"
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Zuerst kamen Relais: kleine Elektromagnete, die einen Kontakt zusammenziehen. Konrad Zuse baute daraus 1941 in Berlin die Z3 - eine der ersten funktionsfähigen, frei programmierbaren und vollautomatischen Rechenmaschinen der Welt, zusammengesetzt aus etwa 2.000 bis 2.400 Relais. 1943 wurde sie bei einem Luftangriff zerstört. Relais klappern aber, und sie sind für Maschinenverhältnisse träge.",
+            "en": "First came relays: small electromagnets that pull a contact together. In Berlin in 1941 Konrad Zuse used them to build the Z3 - one of the world's first working, freely programmable, fully automatic calculating machines, assembled from about 2,000 to 2,400 relays. It was destroyed in an air raid in 1943. But relays clatter, and by machine standards they are slow."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Die Vakuumröhre löste das Problem. In ihr fliegen Elektronen durch ein Vakuum, gesteuert von einem winzigen Signal - ein Schalter ohne bewegliche Teile, tausendfach schneller als ein Relais. Dafür ist sie so groß wie eine Glühbirne, wird heiß und brennt gelegentlich durch. Ein Rechner mit tausenden Röhren war ein Vollzeitjob für ein ganzes Wartungsteam.",
+            "en": "The vacuum tube solved that. Inside it electrons fly through a vacuum, steered by a tiny signal - a switch with no moving parts, a thousand times faster than a relay. In exchange it is the size of a light bulb, runs hot and occasionally burns out. A computer with thousands of tubes was a full time job for an entire maintenance team."
+          }
+        },
+        {
+          "kind": "heading",
+          "text": {
+            "de": "Enigma: Funksprüche, die niemand lesen konnte",
+            "en": "Enigma: radio messages nobody could read"
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Die deutsche Wehrmacht verschlüsselte ihren Funkverkehr mit der Enigma, einer Maschine, die aussah wie eine Schreibmaschine mit Zusatzteilen. Drückte man einen Buchstaben, liefen mehrere Walzen weiter, und heraus kam ein anderer Buchstabe - beim nächsten Tastendruck ein völlig anderer, obwohl man dieselbe Taste drückte. Die Zahl der möglichen Einstellungen war astronomisch groß. Ohne die richtige Tageseinstellung war ein abgefangener Funkspruch reiner Buchstabensalat.",
+            "en": "The German armed forces encrypted their radio traffic with the Enigma, a machine that looked like a typewriter with extra parts. Press a letter and several rotors advanced, and out came a different letter - and on the next keypress a completely different one, even for the same key. The number of possible settings was astronomically large. Without the correct setting for the day, an intercepted message was pure alphabet soup."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Das Entscheidende daran: Über Funk wurden Konvois geleitet, U-Boote dirigiert und Angriffe koordiniert. Wer mitlesen konnte, wusste vorher, wo der Gegner sein würde.",
+            "en": "The crucial part: radio directed convoys, steered submarines and coordinated attacks. Whoever could read along knew in advance where the enemy would be."
+          }
+        },
+        {
+          "kind": "heading",
+          "text": {
+            "de": "Bletchley Park: das bestgehütete Geheimnis Großbritanniens",
+            "en": "Bletchley Park: Britain's best kept secret"
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "In einem Landhaus nördlich von London arbeitete eine der ungewöhnlichsten Belegschaften der Geschichte: Mathematikerinnen und Mathematiker, Schachmeister, Kreuzworträtselprofis, Sprachtalente. Den ersten Durchbruch hatten schon vor dem Krieg drei polnische Mathematiker erzielt: Marian Rejewski, Henryk Zygalski und Jerzy Różycki. Im Juli 1939 gaben sie ihr Wissen bei einem geheimen Treffen im Wald von Pyry bei Warschau an britische und französische Kollegen weiter. In Bletchley Park entwickelten Alan Turing und Gordon Welchman daraus die \"Bombe\": eine elektromechanische Maschine, die mögliche Enigma-Einstellungen in rasendem Tempo durchprobierte und die falschen ausschloss. Die erste lief ab März 1940. Die Erkenntnisse, die aus all diesen entschlüsselten Funksprüchen gewonnen wurden, liefen unter dem Decknamen \"Ultra\".",
+            "en": "In a country house north of London worked one of the most unusual workforces in history: mathematicians, chess champions, crossword experts, gifted linguists. The first breakthrough had been achieved before the war by three Polish mathematicians: Marian Rejewski, Henryk Zygalski and Jerzy Różycki. In July 1939, at a secret meeting in the Pyry forest near Warsaw, they passed their knowledge to British and French colleagues. At Bletchley Park, Alan Turing and Gordon Welchman turned it into the \"Bombe\": an electromechanical machine that raced through possible Enigma settings and ruled out the wrong ones. The first one started work in March 1940. The intelligence gained from all these decrypted messages went under the codename \"Ultra\"."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Für eine noch schwierigere deutsche Verschlüsselung, die Lorenz-Maschine, baute der Ingenieur Tommy Flowers den Colossus. Das erste Gerät lief ab Februar 1944 in Bletchley Park und enthielt rund 1.600 Vakuumröhren; die verbesserte Fassung ab Juni 1944 sogar etwa 2.400 bis 2.500. Colossus gilt als der erste programmierbare elektronische Digitalrechner der Welt. Nach dem Krieg wurden die meisten Geräte zerstört und die Arbeit blieb jahrzehntelang geheim; viele Beteiligte durften bis in die 1970er Jahre niemandem erzählen, was sie getan hatten.",
+            "en": "For an even harder German cipher, the Lorenz machine, the engineer Tommy Flowers built Colossus. The first one ran from February 1944 at Bletchley Park and held around 1,600 vacuum tubes; the improved version from June 1944 held some 2,400 to 2,500. Colossus is regarded as the world's first programmable electronic digital computer. After the war most machines were destroyed and the work stayed secret for decades; many of those involved were not allowed to tell anyone what they had done until the 1970s."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "warn",
+          "icon": "🔁",
+          "title": {
+            "de": "Die Verwechslung, die fast alle machen",
+            "en": "The mix-up almost everyone makes"
+          },
+          "text": {
+            "de": "Colossus hat die Enigma nicht geknackt. Gegen die Enigma lief die Bombe von Turing und Welchman; Colossus arbeitete gegen die Lorenz-Maschine, mit der die deutsche Führung ihre wichtigsten Nachrichten verschlüsselte. Die Enigma hatte drei bis vier Walzen, die Lorenz-Maschine zwölf. Wer diese beiden Maschinen auseinanderhält, hat in jeder Diskussion über Bletchley Park einen Punkt gut.",
+            "en": "Colossus did not crack Enigma. Against Enigma ran the Bombe by Turing and Welchman; Colossus worked against the Lorenz machine, with which the German high command encrypted its most important messages. Enigma had three or four rotors, the Lorenz machine had twelve. Anyone who can keep the two apart scores a point in any discussion about Bletchley Park."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "note",
+          "icon": "⚖️",
+          "title": {
+            "de": "Wie sehr hat das den Krieg verkürzt?",
+            "en": "How much did this shorten the war?"
+          },
+          "text": {
+            "de": "Sir Harry Hinsley, der offizielle Historiker des britischen Geheimdienstes im Zweiten Weltkrieg, sagte 1993 in einem Vortrag in Cambridge, die Entschlüsselungsarbeit habe den Krieg \"um nicht weniger als zwei Jahre und wahrscheinlich um vier Jahre\" verkürzt. Er betonte im selben Vortrag ausdrücklich, dass das kontrafaktische Geschichte sei - \"ein ziemlich kühnes Unternehmen aus Hypothese und Spekulation\". Die Alliierten hätten seiner Ansicht nach auch ohne Ultra gewonnen, aber erst nach einem \"langen und viel brutaleren, zerstörerischeren Krieg\".",
+            "en": "Sir Harry Hinsley, the official historian of British intelligence in the Second World War, said in a 1993 Cambridge lecture that the codebreaking work shortened the war \"by not less than two years and probably by four years\". In the same lecture he stressed explicitly that this is counter-factual history - \"a pretty bold enterprise in hypothesis and speculation\". In his view the Allies would have won without Ultra too, but only after \"a long and much more brutal and destructive war\"."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Auf dem Höhepunkt arbeiteten rund 9.000 Menschen in Bletchley Park, etwa drei Viertel davon Frauen. Wer das nächste Mal hört, Informatik sei schon immer Männersache gewesen, darf gern widersprechen.",
+            "en": "At its peak around 9,000 people worked at Bletchley Park, roughly three quarters of them women. Next time somebody claims computing has always been a men's field, feel free to disagree."
+          }
+        },
+        {
+          "kind": "heading",
+          "text": {
+            "de": "ENIAC: 27 Tonnen Rechenmaschine",
+            "en": "ENIAC: 27 tons of calculating machine"
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "In den USA entstand parallel der ENIAC, 1945 fertiggestellt an der University of Pennsylvania. Er war ursprünglich für Artillerie-Berechnungen gedacht, wurde aber schon bald für Fragen der Atomforschung eingesetzt. Programmiert wurde er nicht mit Tastatur, sondern durch Umstecken von Kabeln und Umlegen von Schaltern - eine Arbeit, die ein Team von sechs Mathematikerinnen leistete, deren Namen lange vergessen waren.",
+            "en": "In the USA the ENIAC was built in parallel, completed in 1945 at the University of Pennsylvania. It was originally meant for artillery calculations but was soon used for questions in nuclear research. It was not programmed with a keyboard but by replugging cables and flipping switches - work done by a team of six women mathematicians whose names were forgotten for a long time."
+          }
+        },
+        {
+          "kind": "stats",
+          "entries": [
+            {
+              "value": "~17.500",
+              "label": {
+                "de": "Vakuumröhren",
+                "en": "vacuum tubes"
+              },
+              "hint": {
+                "de": "regelmäßig brannte eine durch",
+                "en": "one burned out regularly"
+              }
+            },
+            {
+              "value": "~27 t",
+              "label": {
+                "de": "Gewicht",
+                "en": "weight"
+              },
+              "hint": {
+                "de": "so viel wie vier Elefanten",
+                "en": "about four elephants"
+              }
+            },
+            {
+              "value": "~150 kW",
+              "label": {
+                "de": "Stromverbrauch",
+                "en": "power draw"
+              },
+              "hint": {
+                "de": "wie ein ganzes Wohnhaus",
+                "en": "like an entire apartment block"
+              }
+            }
+          ]
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Diese Maschine, so groß wie ein Klassenzimmer, war schwächer als der billigste Taschenrechner, den du heute an der Supermarktkasse bekommst. Wie aus dem Klassenzimmer eine Hosentasche wurde, steht auf der nächsten Seite.",
+            "en": "This machine, the size of a classroom, was weaker than the cheapest pocket calculator you can pick up at a supermarket checkout today. How the classroom became a trouser pocket is on the next screen."
+          }
+        }
+      ]
+    },
+    {
+      "key": "transistor-and-mainframes",
+      "title": {
+        "de": "Der Transistor und die große Schrumpfkur",
+        "en": "The transistor and the great shrinking"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Am 23. Dezember 1947 führten John Bardeen und Walter Brattain in den Bell Labs in New Jersey ihren Vorgesetzten ein unscheinbares Gebilde aus Germanium, Goldfolie und einem Plastikkeil vor. Es war der erste Transistor - und der Anfang von so ziemlich allem.",
+            "en": "On 23 December 1947 John Bardeen and Walter Brattain demonstrated an unremarkable arrangement of germanium, gold foil and a plastic wedge to their superiors at Bell Labs in New Jersey. It was the first transistor - and the beginning of pretty much everything."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "icon": "🔀",
+          "title": {
+            "de": "Was ein Transistor eigentlich ist",
+            "en": "What a transistor actually is"
+          },
+          "text": {
+            "de": "Ein Transistor ist im Kern ein sehr einfacher Schalter. Er hat drei Anschlüsse: An zweien soll Strom fließen, der dritte entscheidet, ob er das darf. Ein kleines Signal am Steueranschluss schaltet einen größeren Stromfluss an oder aus. Kein Klappern, kein Glühen, kein Verschleiß - und man kann ihn schrumpfen. Genau daraus baut man alles: Rechenwerke, Speicher, Grafikchips, KI-Beschleuniger.",
+            "en": "At heart a transistor is a very simple switch. It has three terminals: current is meant to flow between two of them, and the third decides whether it may. A small signal at the control terminal switches a larger current on or off. No clatter, no glow, no wear - and it can be made smaller. Everything is built from this: arithmetic units, memory, graphics chips, AI accelerators."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "William Shockley, der Leiter der Gruppe, entwickelte die Idee weiter zum robusteren Flächentransistor, der sich in Serie fertigen ließ: gedacht im Januar 1948, gebaut 1950, vorgestellt 1951. 1956 erhielten die drei gemeinsam den Nobelpreis für Physik. Die eigentliche Revolution kam aber erst mit dem nächsten Schritt: Ende der 1950er Jahre gelang es Jack Kilby und, unabhängig davon, Robert Noyce, mehrere Transistoren samt Verdrahtung auf ein einziges Stück Halbleiter zu setzen - der integrierte Schaltkreis, der Chip.",
+            "en": "William Shockley, who led the group, developed the idea into the sturdier junction transistor that could be mass produced: conceived in January 1948, built in 1950, presented in 1951. In 1956 the three shared the Nobel Prize in Physics. The real revolution came with the next step though: in the late 1950s Jack Kilby and, independently, Robert Noyce managed to put several transistors and their wiring onto a single piece of semiconductor - the integrated circuit, the chip."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Ab da ließ sich Rechenleistung nicht mehr nur bauen, sondern drucken. Und Gedrucktes lässt sich verkleinern.",
+            "en": "From then on computing power was no longer just built, it was printed. And printed things can be made smaller."
+          }
+        },
+        {
+          "kind": "heading",
+          "text": {
+            "de": "Großrechner: die Maschinen im Keller",
+            "en": "Mainframes: the machines in the basement"
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "In den 1950er und 1960er Jahren waren Computer riesige, teure Anlagen in klimatisierten Räumen, die sich nur Regierungen, Universitäten, Banken und Großkonzerne leisten konnten. Man kaufte keinen Computer, man mietete Rechenzeit. Wer etwas rechnen wollte, gab einen Stapel Lochkarten ab und holte am nächsten Tag den Ausdruck.",
+            "en": "In the 1950s and 1960s computers were huge, expensive installations in air conditioned rooms, affordable only to governments, universities, banks and large corporations. You did not buy a computer, you rented computing time. If you wanted something calculated you handed in a stack of punched cards and collected the printout the next day."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Im Kalten Krieg wurden diese Großrechner zu strategischen Werkzeugen: für Luftraumüberwachung, für Wettervorhersagen, für Verschlüsselung und deren Gegenteil, für die Berechnung von Raketenbahnen. Und für die Raumfahrt: Der Bordcomputer der Apollo-Mondlandefähre wog etwa 32 Kilogramm und hatte weniger Speicher, als heute in einem einzigen Foto steckt - aber er brachte Menschen zum Mond und zurück.",
+            "en": "During the Cold War these mainframes became strategic tools: for air defence, weather forecasting, encryption and its opposite, and for calculating missile trajectories. And for spaceflight: the guidance computer of the Apollo lunar module weighed about 32 kilograms and had less memory than a single photo takes up today - yet it took humans to the Moon and back."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "fact",
+          "icon": "🧊",
+          "title": {
+            "de": "Der Satz, den man gern zitiert",
+            "en": "The quote everyone likes to repeat"
+          },
+          "text": {
+            "de": "In den 1940er Jahren sollen führende Köpfe geglaubt haben, weltweit brauche man nur eine Handvoll Computer. Ob dieser Satz je genau so gefallen ist, ist historisch umstritten - er ist aber ein hübsches Denkmal dafür, wie schwer es ist, exponentielles Wachstum vorherzusehen. Genau darum geht es im vierten Lernpfad.",
+            "en": "In the 1940s leading figures are said to have believed the world would only need a handful of computers. Whether that sentence was ever really said is historically disputed - but it is a neat monument to how hard exponential growth is to foresee. Which is exactly what the fourth path is about."
+          }
+        }
+      ]
+    },
+    {
+      "key": "computers-come-home",
+      "title": {
+        "de": "Der Computer zieht zu Hause ein",
+        "en": "The computer moves in at home"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "In den 1970er Jahren passierte etwas, mit dem kaum jemand gerechnet hatte: Computer wurden billig genug, dass Privatleute sie kaufen konnten. Nicht Firmen. Nicht Universitäten. Menschen.",
+            "en": "In the 1970s something happened that almost nobody had expected: computers became cheap enough for private people to buy. Not companies. Not universities. People."
+          }
+        },
+        {
+          "kind": "heading",
+          "text": {
+            "de": "Erst im Büro: die Tabelle, die alles verkaufte",
+            "en": "First in the office: the spreadsheet that sold everything"
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "In Firmen setzte sich der Computer zuerst dort durch, wo stumpfe Rechenarbeit anfiel: Buchhaltung, Lohnabrechnung, Lagerverwaltung. Den größten Schub gab 1979 ein Programm namens VisiCalc - die erste Tabellenkalkulation. Plötzlich konnte man eine Zahl ändern und alle anderen rechneten sich von selbst neu aus. Buchhalter kauften sich einen Apple II, nur um dieses eine Programm zu benutzen. So etwas nennt man seither eine Killer-App.",
+            "en": "In companies the computer first took hold where dull arithmetic piled up: bookkeeping, payroll, stock control. The biggest push came in 1979 from a program called VisiCalc - the first spreadsheet. Suddenly you could change one number and all the others recalculated themselves. Accountants bought an Apple II purely to use that one program. Ever since, that is what people call a killer app."
+          }
+        },
+        {
+          "kind": "heading",
+          "text": {
+            "de": "Dann im Kinderzimmer: Pong, Pac-Man und der C64",
+            "en": "Then in the bedroom: Pong, Pac-Man and the C64"
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Parallel dazu entdeckte die Welt, dass Computer Spaß machen. Im selben Jahr 1972 kamen gleich zwei Dinge auf den Markt: die Magnavox Odyssey, die erste Spielkonsole für den Fernseher zu Hause, entworfen von Ralph Baer - und der Spielautomat Pong von Atari, den Nolan Bushnell in Auftrag gab und der Ingenieur Allan Alcorn baute. Pong bestand aus zwei weißen Strichen, einem weißen Quadrat und Tischtennis. Die Legende sagt, der erste Automat sei ausgefallen, weil die Münzbox überquoll. 1975 kam Pong als Gerät für zu Hause in den Handel und wurde zum Weihnachtsgeschenk der Saison. 1978 folgte Space Invaders von Taito, 1980 Pac-Man von Namco - und Videospiele waren endgültig ein Massenphänomen.",
+            "en": "At the same time the world discovered that computers are fun. In that same year, 1972, two things arrived: the Magnavox Odyssey, the first games console for the television at home, designed by Ralph Baer - and Atari's Pong arcade cabinet, commissioned by Nolan Bushnell and built by engineer Allan Alcorn. Pong consisted of two white bars, one white square and table tennis. Legend has it the first machine broke down because the coin box overflowed. In 1975 Pong went on sale as a home device and became the Christmas present of the season. Space Invaders by Taito followed in 1978, Pac-Man by Namco in 1980 - and video games were a mass phenomenon for good."
+          }
+        },
+        {
+          "kind": "timeline",
+          "entries": [
+            {
+              "year": "1975",
+              "title": {
+                "de": "Altair 8800 - der Bausatz",
+                "en": "Altair 8800 - the kit"
+              },
+              "text": {
+                "de": "Ein Gerät ohne Bildschirm und ohne Tastatur, bedient über Kippschalter und Leuchtdioden. Man musste es selbst zusammenlöten. Und trotzdem wollten es tausende Bastler haben - für zwei junge Programmierer namens Paul Allen und Bill Gates war es der Anlass, eine Firma zu gründen.",
+                "en": "A device without a screen or keyboard, operated through toggle switches and LEDs. You had to solder it together yourself. And still thousands of hobbyists wanted one - for two young programmers called Paul Allen and Bill Gates it was the reason to found a company."
+              }
+            },
+            {
+              "year": "1977",
+              "title": {
+                "de": "Apple II, Commodore PET und TRS-80",
+                "en": "Apple II, Commodore PET and TRS-80"
+              },
+              "text": {
+                "de": "Drei fertige Computer im selben Jahr, die man auspacken, anschließen und benutzen konnte. Der Apple II hatte Farbe und wurde zum Liebling von Schulen und Buchhaltungen.",
+                "en": "Three ready made computers in the same year that you could unpack, plug in and use. The Apple II had colour and became the darling of schools and accounting offices."
+              }
+            },
+            {
+              "year": "1981",
+              "title": {
+                "de": "Der IBM PC",
+                "en": "The IBM PC"
+              },
+              "text": {
+                "de": "IBM, der Konzern der Großrechner, baut einen Kleincomputer - aus zugekauften Standardteilen. Andere Hersteller bauen ihn nach, und aus dem Gerät wird ein Standard, dessen Urenkel heute in jedem Büro steht.",
+                "en": "IBM, the mainframe corporation, builds a small computer - out of bought in standard parts. Other manufacturers copy it, and the device becomes a standard whose great grandchildren sit in every office today."
+              }
+            },
+            {
+              "year": "1982",
+              "title": {
+                "de": "Commodore 64 - der Heimcomputer schlechthin",
+                "en": "Commodore 64 - the home computer"
+              },
+              "text": {
+                "de": "Bezahlbar, farbig, mit gutem Sound und tausenden Spielen. Der C64 gilt als das meistverkaufte Computermodell aller Zeiten; das Guinness-Buch der Rekorde führt heute rund 12,5 Millionen verkaufte Geräte zwischen 1982 und 1994. Für eine ganze Generation war er das Gerät, an dem sie das Programmieren gelernt hat - oft, weil man ein Spiel Zeile für Zeile abtippen musste, das in einer Zeitschrift abgedruckt war.",
+                "en": "Affordable, colourful, with good sound and thousands of games. The C64 is regarded as the best selling single computer model of all time; Guinness World Records today lists around 12.5 million units sold between 1982 and 1994. For a whole generation it was the machine on which they learned to program - often because you had to type in a game line by line from a magazine."
+              }
+            }
+          ]
+        },
+        {
+          "kind": "heading",
+          "text": {
+            "de": "Und heute?",
+            "en": "And today?"
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Die spannendste Entwicklung ist, dass der Computer aufgehört hat, wie ein Computer auszusehen. Suchst du in deiner Wohnung nach Rechnern, findest du zum Beispiel:",
+            "en": "The most interesting development is that the computer stopped looking like a computer. Go hunting for processors in your home and you will find, for example:"
+          }
+        },
+        {
+          "kind": "list",
+          "items": [
+            {
+              "de": "im Handy: mehrere Prozessoren gleichzeitig - einen für Programme, einen für Grafik, einen eigenen nur für KI-Aufgaben",
+              "en": "in your phone: several processors at once - one for programs, one for graphics, and a separate one just for AI tasks"
+            },
+            {
+              "de": "in der Waschmaschine: ein kleiner Chip, der Wassermenge, Temperatur und Schleuderdrehzahl steuert",
+              "en": "in the washing machine: a small chip controlling water level, temperature and spin speed"
+            },
+            {
+              "de": "in kabellosen Kopfhörern: ein Rechner, der Umgebungsgeräusche misst und in Echtzeit den Gegenschall erzeugt",
+              "en": "in wireless headphones: a computer that measures ambient noise and generates the counter sound in real time"
+            },
+            {
+              "de": "im Auto: je nach Modell mehr als hundert kleine Steuergeräte, vom Airbag bis zum Scheibenwischer",
+              "en": "in a car: depending on the model, more than a hundred little control units, from the airbag to the windscreen wiper"
+            },
+            {
+              "de": "auf der Bankkarte: ein winziger Chip, der Geheimnisse berechnen kann, ohne sie preiszugeben",
+              "en": "on your bank card: a tiny chip that can compute secrets without revealing them"
+            }
+          ]
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Heute ist der Computer nicht mehr ein Gerät, sondern ein Bauteil. Er steckt in deinem Handy, im Auto, im Fahrkartenautomaten, im Herzschrittmacher, im Roboterstaubsauger, im Fußballstadion und in der Ampel. Er hilft, Wettervorhersagen zu rechnen, Medikamente zu entwerfen, Erdbeben zu erkennen, Filme zu erschaffen. Und er steckt in den Rechenzentren, in denen die KI-Modelle laufen, mit denen du dich unterhältst - so wie gerade eben mit diesem Lernpfad.",
+            "en": "Today the computer is no longer a device but a component. It sits in your phone, in the car, in the ticket machine, in the pacemaker, in the robot vacuum, in the football stadium and in the traffic light. It helps forecast weather, design medicines, detect earthquakes, create films. And it sits in the data centres where the AI models run that you talk to - just as you did a moment ago with this learning path."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Von Pascals Zahnrädern bis zu dem Gerät in deiner Hosentasche sind nicht einmal 400 Jahre vergangen. Und wenn du weiterliest, siehst du: Das Tempo hat sich nicht verlangsamt, im Gegenteil. Es ist eine ziemlich gute Zeit, neugierig zu sein.",
+            "en": "Not even 400 years have passed between Pascal's cogwheels and the device in your pocket. And if you read on, you will see: the pace has not slowed down, quite the opposite. It is a rather good time to be curious."
+          }
+        },
+        {
+          "kind": "sources",
+          "items": [
+            {
+              "label": {
+                "de": "Computer History Museum: Zeitleiste der Computergeschichte",
+                "en": "Computer History Museum: timeline of computer history"
+              },
+              "url": "https://www.computerhistory.org/timeline/"
+            },
+            {
+              "label": {
+                "de": "Bletchley Park: Geschichte, Enigma und die Bombe",
+                "en": "Bletchley Park: history, Enigma and the Bombe"
+              },
+              "url": "https://bletchleypark.org.uk/our-story/"
+            },
+            {
+              "label": {
+                "de": "The National Museum of Computing: Colossus und die Lorenz-Maschine",
+                "en": "The National Museum of Computing: Colossus and the Lorenz machine"
+              },
+              "url": "https://www.tnmoc.org/colossus"
+            },
+            {
+              "label": {
+                "de": "The National Museum of Computing: die Turing-Welchman-Bombe",
+                "en": "The National Museum of Computing: the Turing-Welchman Bombe"
+              },
+              "url": "https://www.tnmoc.org/bombe"
+            },
+            {
+              "label": {
+                "de": "GCHQ: das Treffen im Wald von Pyry, Juli 1939",
+                "en": "GCHQ: the Pyry forest meeting, July 1939"
+              },
+              "url": "https://www.gchq.gov.uk/information/the-pyry-forest-meeting"
+            },
+            {
+              "label": {
+                "de": "Harry Hinsley, \"The Influence of ULTRA in the Second World War\", Vortrag in Cambridge 1993",
+                "en": "Harry Hinsley, \"The Influence of ULTRA in the Second World War\", Cambridge lecture 1993"
+              },
+              "url": "https://www.cix.co.uk/~klockstone/hinsley.htm"
+            },
+            {
+              "label": {
+                "de": "University of Pennsylvania: ENIAC (17.468 Röhren, rund 27 Tonnen, etwa 150 kW)",
+                "en": "University of Pennsylvania: ENIAC (17,468 tubes, about 27 tons, some 150 kW)"
+              },
+              "url": "https://www.engineering.upenn.edu/about/history-heritage/eniac/"
+            },
+            {
+              "label": {
+                "de": "Nobelpreis für Physik 1956: Shockley, Bardeen, Brattain",
+                "en": "Nobel Prize in Physics 1956: Shockley, Bardeen, Brattain"
+              },
+              "url": "https://www.nobelprize.org/prizes/physics/1956/summary/"
+            },
+            {
+              "label": {
+                "de": "Computer History Museum: Der erste Transistor",
+                "en": "Computer History Museum: the first transistor"
+              },
+              "url": "https://www.computerhistory.org/siliconengine/the-first-transistor/"
+            },
+            {
+              "label": {
+                "de": "Computer History Museum: Ada Lovelace und ihre Anmerkungen von 1843",
+                "en": "Computer History Museum: Ada Lovelace and her 1843 notes"
+              },
+              "url": "https://www.computerhistory.org/babbage/adalovelace/"
+            },
+            {
+              "label": {
+                "de": "Guinness World Records: meistverkaufter Heimcomputer (Commodore 64)",
+                "en": "Guinness World Records: best selling desktop computer (C64)"
+              },
+              "url": "https://www.guinnessworldrecords.com/world-records/72695-most-computer-sales"
+            },
+            {
+              "label": {
+                "de": "The Strong National Museum of Play: Pong (Atari, 1972)",
+                "en": "The Strong National Museum of Play: Pong (Atari, 1972)"
+              },
+              "url": "https://www.museumofplay.org/games/pong/"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "kind": "cloze",
+      "title": {
+        "de": "1. Lückentext: die Geschichte in acht Sätzen",
+        "en": "1. Fill in the blanks: the story in eight sentences"
+      },
+      "intro": {
+        "de": "Setze die fehlenden Wörter ein. Alle Antworten stehen irgendwo in diesem Lernpfad - blättere ruhig zurück.",
+        "en": "Fill in the missing words. Every answer is somewhere in this path - feel free to page back."
+      },
+      "text": {
+        "de": "Bis in die 1940er Jahre war ein \"Computer\" gar keine Maschine, sondern ein ___, der beruflich rechnete. Die ersten Rechenmaschinen arbeiteten mit ___, die man von Hand drehte - eine Idee, die schon Pascal und Leibniz verfolgten. Schnell wurde das Rechnen erst, als man die Mechanik durch Elektrik ersetzte: zuerst durch ___, die hörbar klickten, dann durch ___, in denen Elektronen ohne bewegliche Teile flogen. 1947 kam in den Bell Labs der ___ dazu, im Kern nichts anderes als ein sehr einfacher ___. Im Zweiten Weltkrieg verschlüsselte die deutsche Wehrmacht ihren Funkverkehr mit der ___, und in Bletchley Park arbeiteten rund 9.000 Menschen daran, genau das zu knacken. In den USA entstand 1945 der ___, eine Maschine so groß wie ein Klassenzimmer. Ab den 1970er Jahren wurden Computer billig genug für Privatleute - der meistverkaufte Heimcomputer wurde der ___.",
+        "en": "Well into the 1940s a \"computer\" was not a machine at all but a ___ who calculated for a living. The first calculating machines worked with ___ turned by hand - an idea already pursued by Pascal and Leibniz. Calculating only became fast once the mechanics were replaced by electrics: first by ___ that clicked audibly, then by ___ in which electrons flew with no moving parts at all. In 1947 the Bell Labs added the ___, at heart nothing more than a very simple ___. During the Second World War the German forces encrypted their radio traffic with the ___, and some 9,000 people at Bletchley Park worked on breaking exactly that. In the United States the ___ was finished in 1945, a machine the size of a classroom. From the 1970s computers became cheap enough for private households - the best selling home computer of all was the ___."
+      }
+    },
+    {
+      "kind": "compare",
+      "title": {
+        "de": "2. Vergleiche: drei Schalter, dieselbe Aufgabe",
+        "en": "2. Compare: three switches, the same job"
+      },
+      "intro": {
+        "de": "Diese Frage steht nicht wörtlich im Text. Du musst zwei Dinge miteinander in Beziehung setzen.",
+        "en": "This question is not answered word for word in the text. You have to relate two things to each other."
+      },
+      "text": {
+        "de": "Relais, Vakuumröhre und Transistor tun im Grunde alle dasselbe: Sie schalten Strom an und aus. Trotzdem war jeder Wechsel ein gewaltiger Sprung. Erkläre an mindestens zwei Eigenschaften - zum Beispiel Größe, Geschwindigkeit, Hitze oder Zuverlässigkeit -, warum der ENIAC mit seinen 17.500 Röhren 27 Tonnen wog und 150 Kilowatt verbrauchte, ein heutiges Handy aber mit Milliarden Schaltern in die Hosentasche passt.",
+        "en": "Relays, vacuum tubes and transistors all do fundamentally the same thing: they switch current on and off. Each change was still an enormous leap. Using at least two properties - size, speed, heat or reliability, say - explain why ENIAC with its 17,500 tubes weighed 27 tonnes and drew 150 kilowatts, while a phone today fits billions of switches into your pocket."
+      },
+      "hint": {
+        "de": "Denke daran, was passiert, wenn eine einzelne Röhre durchbrennt - und wie oft das bei 17.500 Stück vorkommt.",
+        "en": "Think about what happens when a single tube burns out - and how often that happens when there are 17,500 of them."
+      }
+    },
+    {
+      "kind": "reflect",
+      "title": {
+        "de": "3. Zum Nachdenken: der Computer, den man nicht sieht",
+        "en": "3. Something to think about: the computer you never see"
+      },
+      "intro": {
+        "de": "Auf diese Frage gibt es keine richtige Antwort. Schreib auf, was du denkst.",
+        "en": "There is no right answer to this one. Write down what you think."
+      },
+      "text": {
+        "de": "Der Computer hat aufgehört, wie ein Computer auszusehen. Er steckt in der Ampel, im Herzschrittmacher, im Auto und in deinen Kopfhörern. Geh in Gedanken durch deinen gestrigen Tag und suche drei Computer, die du gar nicht als solche wahrgenommen hast. Und dann: Was verändert sich für uns, wenn wir dauernd von Rechnern umgeben sind, die wir nicht mehr als Rechner erkennen - im Guten wie im Bedenklichen?",
+        "en": "Computers have stopped looking like computers. There is one in the traffic light, in a pacemaker, in the car and in your headphones. Walk through yesterday in your head and find three computers you never noticed as such. And then: what changes for us when we are surrounded by machines we no longer recognise as machines - for better and for worse?"
+      }
+    }
+  ]
+}

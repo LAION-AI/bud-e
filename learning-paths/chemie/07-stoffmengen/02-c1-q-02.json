@@ -1,0 +1,352 @@
+{
+  "key": "c1-q02-warum-wiegt-ein-mol-wasser-anders-als-ein-mol-kohlenstoffdioxid",
+  "title": {
+    "de": "Warum wiegt ein Mol Wasser anders als ein Mol Kohlenstoffdioxid?",
+    "en": "Why do equal moles have different masses?"
+  },
+  "summary": {
+    "de": "Gleich viele Tennisbälle und Tischtennisbälle wiegen verschieden viel. Wie hilft dieser Vergleich, molare Masse zu verstehen?",
+    "en": "Equal numbers of tennis and table-tennis balls have different masses. How does this help explain molar mass?"
+  },
+  "icon": "⚖️",
+  "accent": "indigo",
+  "minutes": 20,
+  "screens": [
+    {
+      "key": "entdecken-1",
+      "title": {
+        "de": "Was bedeutet molare Masse?",
+        "en": "What does molar mass mean?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Gleich viele Tennisbälle und Tischtennisbälle wiegen verschieden viel. Wie hilft dieser Vergleich, molare Masse zu verstehen? Die molare Masse M verbindet Masse m und Stoffmenge n: m = n · M. Ihre Einheit ist beispielsweise Gramm pro Mol. Gleich viele unterschiedliche Teilchen können unterschiedlich schwer sein. Darum ist ein Mol keine festgelegte Grammzahl für alle Stoffe.",
+            "en": "Equal numbers of tennis and table-tennis balls have different masses. How does this help explain molar mass? Molar mass M relates mass m to amount n through m = n × M, commonly in grams per mole. Equal particle counts need not have equal masses."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Warum hat die molare Masse die Einheit Gramm pro Mol statt nur Gramm? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "Why is molar mass measured in grams per mole rather than just grams? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-2",
+      "title": {
+        "de": "Wie nutzt du die Summenformel?",
+        "en": "How do you use the formula?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Eine Summenformel zeigt Atomzahlen. Für die molare Masse einer Verbindung werden passende Beiträge aus dem Periodensystem berücksichtigt. H₂O enthält zwei Wasserstoffatome und ein Sauerstoffatom je Molekül. Der Index gehört zur Stoffbeschreibung; er darf bei einer Rechnung nicht willkürlich verändert werden.",
+            "en": "A formula shows atom counts used with periodic-table masses. H₂O has two hydrogen atoms and one oxygen atom. Subscripts describe the substance and cannot be changed arbitrarily."
+          }
+        },
+        {
+          "kind": "table",
+          "caption": {
+            "de": "Gerundete molare Massen für den Vergleich",
+            "en": "Rounded molar masses for comparison"
+          },
+          "head": [
+            {
+              "de": "Stoff",
+              "en": "Substance"
+            },
+            {
+              "de": "M in g/mol",
+              "en": "M in g/mol"
+            },
+            {
+              "de": "Masse von 1 mol",
+              "en": "Mass of 1 mol"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "de": "H₂O",
+                "en": "H₂O"
+              },
+              {
+                "de": "18",
+                "en": "18"
+              },
+              {
+                "de": "18 g",
+                "en": "18 g"
+              }
+            ],
+            [
+              {
+                "de": "CO₂",
+                "en": "CO₂"
+              },
+              {
+                "de": "44",
+                "en": "44"
+              },
+              {
+                "de": "44 g",
+                "en": "44 g"
+              }
+            ],
+            [
+              {
+                "de": "C",
+                "en": "C"
+              },
+              {
+                "de": "12",
+                "en": "12"
+              },
+              {
+                "de": "12 g",
+                "en": "12 g"
+              }
+            ]
+          ],
+          "highlightFirst": true
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Welche drei Atome musst du für ein H₂O-Molekül berücksichtigen? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "Which three atoms must be counted for one H₂O molecule? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-3",
+      "title": {
+        "de": "Was ist ein nachvollziehbarer Rechenweg?",
+        "en": "What makes a calculation traceable?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Gegeben seien 18 Gramm eines Stoffes mit M = 18 Gramm pro Mol. Dann ist n = m/M = 1 Mol. Einheiten prüfen die Zuordnung. Ein richtig wirkender Zahlenwert ohne passende Einheit ist noch kein vollständiges Ergebnis. Notiere deshalb Größen und Bedingungen.",
+            "en": "For 18 grams of material with molar mass 18 grams per mole, n = m/M = 1 mole. Units check the relationship. A bare number is incomplete."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Prüfe das Beispiel mit 18 Gramm und 18 Gramm pro Mol anhand der Einheiten. Ein Satz oder eine kleine Skizze reicht.",
+            "en": "Check the 18-gram, 18-grams-per-mole example using units. One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-4",
+      "title": {
+        "de": "Hat ein Mol Gas immer dasselbe Volumen?",
+        "en": "Does a mole of gas always occupy the same volume?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Molares Volumen gilt unter angegebenen Temperatur- und Druckbedingungen. Ändern sich diese, kann sich das Volumen ändern. Bei Flüssigkeiten und Feststoffen gelten außerdem andere Stoffverhältnisse. Eine feste Gasvolumenzahl ohne Bedingungen ist deshalb kein universell gültiger Merksatz.",
+            "en": "Molar volume depends on temperature and pressure. Changing them changes gas volume. Liquids and solids behave differently. A gas-volume number without conditions is not universal."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Warum braucht eine Gasvolumenangabe Temperatur und Druck? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "Why does a gas-volume claim need temperature and pressure? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "zusammenhaenge",
+      "title": {
+        "de": "Was kannst du jetzt erklären?",
+        "en": "What can you explain now?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Zurück zur Einstiegsfrage: „Warum wiegt ein Mol Wasser anders als ein Mol Kohlenstoffdioxid?“ Die Merktabelle verbindet die vier Erklärungen. Wähle zwei davon und zeige, wie sie dir beim Beantworten helfen.",
+            "en": "Return to the opening question: “Why do equal moles have different masses?” The memory table connects four explanations. Choose two and show how they help you answer it."
+          }
+        },
+        {
+          "kind": "table",
+          "caption": {
+            "de": "Vier Zusammenhänge zum Merken",
+            "en": "Four connections to remember"
+          },
+          "head": [
+            {
+              "de": "Deine Frage",
+              "en": "Your question"
+            },
+            {
+              "de": "Die wichtige Idee",
+              "en": "The important idea"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "de": "Was bedeutet molare Masse?",
+                "en": "What does molar mass mean?"
+              },
+              {
+                "de": "Die molare Masse M verbindet Masse m und Stoffmenge n: m = n · M.",
+                "en": "Molar mass M relates mass m to amount n through m = n × M, commonly in grams per mole."
+              }
+            ],
+            [
+              {
+                "de": "Wie nutzt du die Summenformel?",
+                "en": "How do you use the formula?"
+              },
+              {
+                "de": "Eine Summenformel zeigt Atomzahlen.",
+                "en": "A formula shows atom counts used with periodic-table masses."
+              }
+            ],
+            [
+              {
+                "de": "Was ist ein nachvollziehbarer Rechenweg?",
+                "en": "What makes a calculation traceable?"
+              },
+              {
+                "de": "18 g geteilt durch 18 g/mol ergibt 1 mol; die Einheiten machen den Rechenweg überprüfbar.",
+                "en": "18 g divided by 18 g/mol gives 1 mol; units make the calculation checkable."
+              }
+            ],
+            [
+              {
+                "de": "Hat ein Mol Gas immer dasselbe Volumen?",
+                "en": "Does a mole of gas always occupy the same volume?"
+              },
+              {
+                "de": "Molares Volumen gilt unter angegebenen Temperatur- und Druckbedingungen.",
+                "en": "Molar volume depends on temperature and pressure."
+              }
+            ]
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "🧩",
+          "title": {
+            "de": "Dein nächster Schritt",
+            "en": "Your next step"
+          },
+          "text": {
+            "de": "Beantworte die Einstiegsfrage mit zwei passenden Fachbegriffen. Ergänze ein eigenes Beispiel oder eine Frage, die noch offen ist. Danach kommen die drei Abschlussaufgaben.",
+            "en": "Answer the opening question using two relevant terms. Add your own example or an unresolved question. The three final activities follow next."
+          }
+        },
+        {
+          "kind": "sources",
+          "items": [
+            {
+              "label": {
+                "de": "Hamburg: Chemie, Gymnasium",
+                "en": "Hamburg: chemistry curriculum"
+              },
+              "url": "https://dokumente.hamburg.de/resource/blob/798504/525ea40e785e1788a07082bfd216a72d/chemie-data.pdf#page=26"
+            },
+            {
+              "label": {
+                "de": "Hamburg: Chemie, Stadtteilschule",
+                "en": "Hamburg: comprehensive school chemistry"
+              },
+              "url": "https://dokumente.hamburg.de/resource/blob/798370/d2ebe12ab087b60136959e18fc89074a/chemie-data.pdf#page=29"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "kind": "cloze",
+      "title": {
+        "de": "1. Lückentext",
+        "en": "1. Fill in the blanks"
+      },
+      "intro": {
+        "de": "Ergänze die acht Lücken mit passenden Begriffen aus den Erklärungen. Du darfst zurückblättern.",
+        "en": "Complete the eight gaps using terms from the explanations. You may look back."
+      },
+      "text": {
+        "de": "Zur Erinnerung: Die ___ M verbindet Masse m und ___ n: m = n · M. Eine ___ zeigt Atomzahlen. Der ___ gehört zur Stoffbeschreibung; er darf bei einer Rechnung nicht willkürlich verändert werden. ___ prüfen die Zuordnung. Ein richtig wirkender Zahlenwert ohne passende Einheit ist noch kein vollständiges ___. Molares Volumen gilt unter angegebenen ___- und ___.",
+        "en": "Remember: ___ M relates mass m to ___ n through m = n × M, commonly in grams per mole. A ___ shows atom counts used with periodic-table masses. ___ describe the substance and cannot be changed arbitrarily. ___ check the relationship. A bare ___ is incomplete. Molar volume depends on ___ and ___."
+      }
+    },
+    {
+      "kind": "compare",
+      "title": {
+        "de": "2. Erklären und vergleichen",
+        "en": "2. Explain and compare"
+      },
+      "intro": {
+        "de": "Erkläre den Zusammenhang in drei bis fünf Sätzen. Nutze passende Begriffe und begründe deine Antwort.",
+        "en": "Explain the connection in three to five sentences. Use relevant terms and justify your answer."
+      },
+      "text": {
+        "de": "Jemand schreibt für die molare Masse nur „18 g“. Korrigiere die Einheit zu „g pro mol“ und erkläre den Unterschied zur Masse einer konkreten Portion.",
+        "en": "Someone writes only “18 g” for molar mass. Correct the unit to “g per mol” and explain how it differs from a portion's mass."
+      }
+    },
+    {
+      "kind": "reflect",
+      "title": {
+        "de": "3. Deine Idee für den Alltag",
+        "en": "3. Your idea for everyday life"
+      },
+      "intro": {
+        "de": "Entwickle eine eigene Idee und begründe sie. Mehrere Antworten sind möglich; entscheidend ist deine nachvollziehbare Erklärung.",
+        "en": "Develop and justify your own idea. Several answers are possible; what matters is your reasoning."
+      },
+      "text": {
+        "de": "Du hast 9 g Wasser; seine molare Masse beträgt rund 18 g/mol. Schätze zuerst, ob das weniger oder mehr als 1 mol ist. Begründe ohne lange Rechnung und nenne die nötigen Angaben.",
+        "en": "You have 9 g of water, with molar mass about 18 g/mol. First estimate whether this is less or more than 1 mol. Justify without a lengthy calculation and name the information needed."
+      }
+    }
+  ]
+}

@@ -11,6 +11,13 @@
   "icon": "🧭",
   "accent": "sky",
   "minutes": 25,
+  "podcast": {
+    "src": "/learning-audio/lernweg-003-woher-kommen-webseiten-de.mp3",
+    "language": "de",
+    "filename": "woher-kommen-webseiten.mp3",
+    "transcript": "/learning-audio/lernweg-003-woher-kommen-webseiten-de.txt",
+    "durationSeconds": 369.864
+  },
   "screens": [
     {
       "key": "wer-liefert-die-seite",

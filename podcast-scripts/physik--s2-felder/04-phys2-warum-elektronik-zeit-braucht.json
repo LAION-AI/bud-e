@@ -1,0 +1,57 @@
+{
+  "pathFile": "04-warum-elektronik-zeit-braucht.json",
+  "title": "Warum braucht Elektronik manchmal einen Moment?",
+  "thinkingAfter": [
+    8,
+    16,
+    23
+  ],
+  "coverage": {
+    "screens": [
+      "Ein Sprung wird zur Kurve",
+      "Zwei Anzeigen, ein Vorgang",
+      "Eine Spule hält den Strom nicht fest",
+      "Nicht jede Änderung soll durchkommen"
+    ],
+    "cloze": [
+      "Widerstand",
+      "Zeitkonstante",
+      "Exponentialkurve",
+      "Stromstärke",
+      "Zeit",
+      "Selbstinduktion",
+      "Energie",
+      "Frequenzen"
+    ],
+    "compare": "Einschalten von RC und RL hinsichtlich zeitlich steigender Größe, Energiespeicher und unterschiedlicher Wirkung von R vergleichen.",
+    "reflect": "Glättung einer Sensoranzeige mit Nutzen, Nachteil und überprüfbarer Beobachtung entwerfen."
+  },
+  "turns": [
+    "Warum folgt die Spannung eines Kondensators einem eingeschalteten Signal nicht sofort? Betrachten wir ein einfaches Reihenmodell.",
+    "Eine ideale Spannungsquelle U null, ein Widerstand R und ein zunächst ungeladener Kondensator C sind in Reihe geschaltet.",
+    "Ein Spannungssprung startet den Ladestrom. Mit steigender Kondensatorspannung bleibt weniger Spannung am Widerstand, und der Strom wird schwächer.",
+    "Die Zeitkonstante Tau gleich R mal C gibt den zeitlichen Maßstab in Sekunden. Beim Laden nähert sich die Spannung exponentiell der Quellenspannung.",
+    "Genauer ist die Kondensatorspannung U null mal folgende Klammer: eins minus e hoch Klammer auf minus t geteilt durch Tau, Klammer zu. Ende der äußeren Klammer. e ist die Basis der Exponentialfunktion.",
+    "Beim Entladen aus U null beträgt sie U null mal e hoch Klammer auf minus t geteilt durch Tau, Klammer zu. Größeres R oder C streckt die Kurven zeitlich.",
+    "Nach einer Zeitkonstante sind beim Laden ungefähr dreiundsechzig Prozent erreicht, beim Entladen ungefähr siebenunddreißig Prozent übrig.",
+    "Nach Tau ist der Vorgang also nicht fertig. In gleichen Zeitabschnitten verschwindet jeweils derselbe Anteil der verbleibenden Abweichung.",
+    "Beim Laden ist der Strom anfangs am größten und fällt exponentiell. Sein Anfangswert ist U null geteilt durch R.",
+    "Stromstärke ist die Ladungsänderung pro Zeit. Bei konstanter Kapazität gilt Ladung gleich C mal Kondensatorspannung.",
+    "Eine fast waagerechte Spannungskurve bedeutet daher kleinen Ladestrom, nicht kleine Spannung. Spannung und Stromkurve zeigen unterschiedliche Größen.",
+    "Ein Oszilloskop stellt Spannung gegen Zeit dar. Für einen Vergleich brauchst du Achsenskalierung, Startzeit und denselben Messpunkt.",
+    "Ein Messeingang kann den Stromkreis zusätzlich belasten. Wiederholungen zeigen Streuung, reparieren aber keine falsche Zeitskalierung.",
+    "Beim Entladen kehrt die Stromrichtung gegenüber dem Laden um. Ein negatives Vorzeichen kann also eine Richtung bezeichnen, nicht eine negative Strommenge.",
+    "Nun zum RL-Kreis: Eine Stromänderung verändert das Magnetfeld einer Spule und erzeugt eine Induktionsspannung gegen diese Änderung.",
+    "Die Spule verhindert nicht jeden Strom. Bei konstanter Quelle U null und Gesamtwiderstand R steigt der Strom im einfachen Reihenmodell allmählich.",
+    "Hier gilt Tau gleich L geteilt durch R. Der Strom ist U null geteilt durch R, multipliziert mit folgender Klammer: eins minus e hoch Klammer auf minus t geteilt durch Tau, Klammer zu. Ende der äußeren Klammer.",
+    "Größeres L verlangsamt den Aufbau. Größeres R verkürzt im RL-Modell dagegen die Zeitkonstante und senkt zugleich den Endstrom U null durch R.",
+    "Beim Abschalten kann Strom nur über einen vorhandenen Entladeweg weiterfließen. Ohne geeigneten Weg kann eine große Spannung entstehen.",
+    "Beim RC-Kreis steigt die Kondensatorspannung verzögert, beim RL-Kreis der Spulenstrom. Das elektrische beziehungsweise magnetische Feld speichert Energie.",
+    "Ein RC-Tiefpass schwächt schnelle Schwankungen ab. Der Eingang liegt an Widerstand und Kondensator in Reihe, der Ausgang wird am Kondensator gemessen.",
+    "Langsame Änderungen können ihm besser folgen; schnelle ergeben eine kleinere Ausgangsamplitude. Tiefpass meint niedrige Frequenzen, nicht kleine Spannungen.",
+    "Die Grenzfrequenz ist eins geteilt durch das Produkt aus zwei, Pi, R und C und wird in Hertz angegeben. Der Übergang ist allmählich und keine harte Mauer.",
+    "Eine größere Zeitkonstante glättet stärker, verzögert aber auch echte Änderungen. Bei Messung am Widerstand ergibt dieselbe ideale Reihenschaltung Hochpassverhalten.",
+    "Vergleiche die Wirkung eines größeren Widerstands in RC und RL. Warum ist größerer Widerstand macht immer langsamer keine allgemeine Regel?",
+    "Entwirf eine Sensoranzeige: Welche schnellen Schwankungen soll sie glätten, welche Änderung schnell zeigen, und wie würdest du das prüfen?"
+  ]
+}

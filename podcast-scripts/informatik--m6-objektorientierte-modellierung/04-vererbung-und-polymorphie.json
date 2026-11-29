@@ -1,0 +1,59 @@
+{
+  "pathFile": "04-vererbung-und-polymorphie.json",
+  "title": "Vererbung und Polymorphie",
+  "thinkingAfter": [
+    8,
+    18
+  ],
+  "coverage": {
+    "screens": [
+      "Familienähnlichkeit",
+      "Der Stammbaum",
+      "Gleiche Botschaft, andere Antwort",
+      "Überschreiben mit Respekt",
+      "Das Trio"
+    ],
+    "cloze": [
+      "Namen",
+      "fressen",
+      "Oberklasse",
+      "erben",
+      "Bellen",
+      "Vererbung",
+      "Hierarchie",
+      "laut",
+      "Botschaft",
+      "Ausführung",
+      "Polymorphie",
+      "if",
+      "einsetzbar sein",
+      "bricht",
+      "Vogel",
+      "geerbt"
+    ],
+    "compare": "Anna schreibt Name und Beine bei Hund UND Katze aus, Ben legt eine Oberklasse Tier an. Die Lehrerin ändert: Beine heißen jetzt Pfoten, und Fische kommen dazu – ohne Beine, mit Flossen. Vergleiche, was beide tun müssen – und erkläre, wo Vererbung hilft und wo sie an ihre Grenze stößt.",
+    "reflect": "In deiner Familie erbt jeder von jedem – Aussehen, Art, Marotten. Wo ist Vererbung ein Segen, wo eine Falle? Und was würdest du gern „überschreiben“?"
+  },
+  "turns": [
+    "In deinem Spiel gibt es Hunde und Katzen. Beide haben Namen und können fressen. Solltest du dieselben Eigenschaften zweimal aufschreiben oder lässt sich das Gemeinsame an einer Stelle beschreiben?",
+    "Vererbung ist dafür ein möglicher Weg. Eine allgemeinere Oberklasse enthält gemeinsame Eigenschaften und Methoden. Speziellere Unterklassen übernehmen diesen Aufbau und können ihn ergänzen.",
+    "Die Klasse Tier könnte etwa einen Namen und eine Fressmethode vorsehen. Hund und Katze bekommen zusätzliche besondere Eigenschaften. Diese Programmvererbung ist eine Konstruktionsregel, keine vollständige biologische Erklärung.",
+    "Solche Klassen bilden eine Hierarchie. Oben steht das Allgemeinere, darunter das Speziellere. Ein guter Stammbaum muss zu den tatsächlich versprochenen Eigenschaften der Objekte passen.",
+    "Wenn du gemeinsames Verhalten an einer Stelle änderst, kann das doppelte Arbeit sparen. Das hilft aber nur, wenn die gemeinsame Beschreibung für alle Unterklassen sinnvoll ist.",
+    "Ein Fisch zeigt eine mögliche Grenze: Nicht jedes Tier hat Pfoten. Wenn deine Oberklasse allen Tieren Pfoten verspricht, passt ein Fisch schlecht hinein. Dann muss das Modell überprüft werden.",
+    "Vielleicht gehört die Eigenschaft nur in eine passendere Untergruppe. Vielleicht hilft eine andere Aufteilung der Fähigkeiten. Gute Modellierung ist wichtiger als eine möglichst tiefe Klassenhierarchie.",
+    "Was passiert, wenn du derselben Zeichenanweisung einen Kreis und ein Rechteck gibst? Beide sollen zeichnen können, aber nicht dieselbe Form erzeugen. Welche Gemeinsamkeit reicht dem aufrufenden Programm?",
+    "Diese Idee heißt Polymorphie, also Vielgestaltigkeit. Gleiche benutzbare Schnittstelle, unterschiedliche passende Ausführung. Der Aufrufer muss nicht für jede Form selbst alle Einzelheiten kennen.",
+    "Beim Kreis zeichnet die Methode einen Kreis, beim Rechteck ein Rechteck. So vermeidest du unter Umständen lange Fallunterscheidungen. Die vereinbarte Bedeutung der Methode muss dabei verständlich bleiben.",
+    "Eine Unterklasse kann eine geerbte Methode überschreiben. Das bedeutet, sie stellt eine eigene Implementierung bereit. Das Wort meint nicht, dass das ganze ursprüngliche Programm gelöscht wird.",
+    "Dabei muss sie das gemeinsame Versprechen respektieren. Wenn eine Methode ein zeichnbares Objekt erwartet, darf die Unterklasse nicht plötzlich eine völlig unpassende Aufgabe daraus machen.",
+    "Man spricht von Ersetzbarkeit: Wo ein Objekt des allgemeineren Typs sinnvoll erwartet wird, soll die speziellere Form weiterhin passend verwendbar sein. Andernfalls ist die Hierarchie irreführend.",
+    "Das Vogelbeispiel hilft: Wenn Vogel grundsätzlich fliegen verspricht, macht ein Pinguin Probleme. Nicht der Pinguin ist falsch, sondern die zu starke Annahme im Modell.",
+    "Du könntest Fliegen als eigene Fähigkeit beschreiben, statt sie jedem Vogel zu versprechen. So wird deutlich: Eine natürliche Ähnlichkeit ist nicht automatisch eine gute Programmvererbung.",
+    "Für die Vergleichsaufgabe betrachtet ihr doppelt geschriebene Eigenschaften gegenüber einer Oberklasse. Was passiert bei einer Namensänderung? Und welche neue Schwierigkeit bringen Tiere mit, die nicht zur bisherigen Annahme passen?",
+    "Begründe, wo gemeinsames Wiederverwenden hilft und wo ihr umbauen müsstet. Die Antwort ist nicht, Vererbung überall zu benutzen. Sie soll die Modellannahmen sichtbar machen.",
+    "Welche Familienähnlichkeit findest du im Alltag hilfreich, welche Einordnung zu eng? Benutze das als vorsichtige Analogie. Menschen sind keine Programmklassen und müssen nicht in starre vorgegebene Eigenschaften passen.",
+    "Vererbung und Polymorphie hängen oft zusammen, sind aber nicht identisch. Gemeinsame Schnittstellen können auch anders entstehen. Wichtig ist, dass zusammenpassendes Verhalten klar beschrieben und geprüft wird.",
+    "Du kannst jetzt Gemeinsamkeiten bündeln, Unterschiede erhalten und schlechte Verwandtschaften erkennen. So wird ein Programm nicht nur kürzer, sondern im besten Fall leichter verständlich und veränderbar."
+  ]
+}

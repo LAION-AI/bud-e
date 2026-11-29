@@ -11,6 +11,13 @@
   "icon": "⚡",
   "accent": "amber",
   "minutes": 12,
+  "podcast": {
+    "src": "/learning-audio/elektrizitaetslehre-elektrostatik-und-ladung-de.mp3",
+    "language": "de",
+    "filename": "elektrostatik-und-ladung.mp3",
+    "transcript": "/learning-audio/elektrizitaetslehre-elektrostatik-und-ladung-de.txt",
+    "durationSeconds": 240.36
+  },
   "screens": [
     {
       "key": "haare",

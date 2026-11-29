@@ -1,0 +1,38 @@
+{
+  "pathFile": "dateien-wiederfinden.json",
+  "title": "Wo ist mein Referat geblieben?",
+  "coverage": {
+    "screens": ["Ein Name, der morgen noch hilft", "Speichern heißt einen Ort wählen", "Ordnung hilft auch den Lesenden"],
+    "cloze": ["Datei", "Ordner", "Format", "Downloads", "Datei-Explorer", "Überschrift", "Tabelle", "Zwischenablage"],
+    "compare": "Beim Umbenennen eines Bildes von Punkt JPG zu Punkt DOCX erklären, warum der Inhalt nicht automatisch umgewandelt wird, und Name, Format und Ordner unterscheiden.",
+    "reflect": "Eine eigene Ordnerordnung für Schulsachen entwerfen und beschreiben, wie ein Referat nach drei Wochen wiederzufinden ist."
+  },
+  "thinkingAfter": [7, 15, 21],
+  "turns": [
+    "Du hast ein Tierreferat geschrieben und findest nur eine Datei namens Unbenannt sieben. Wo könntest du anfangen zu suchen?",
+    "Erst einmal hilft ein passender Name. Eine Datei ist ein gespeichertes Paket von Daten, zum Beispiel ein Text, ein Bild oder ein Video.",
+    "Ein Name wie Tier-Referat-Fuchs-v1 sagt mehr als neu-neu-final. Das v mit der Eins kann dir zeigen, welche Fassung du gerade meinst.",
+    "Und ein Ordner sammelt Dateien, die zusammengehören. Du kannst ihn dir wie ein Fach im Rucksack vorstellen, in dem du dein Projekt wiederfindest.",
+    "Für ein Pflanzenprojekt könntest du dir einen Ordnernamen und zwei verständliche Dateinamen ausdenken. Was sollten andere schon vor dem Öffnen erkennen?",
+    "Am Ende eines Dateinamens steht oft eine Dateiendung. Sie gibt häufig einen Hinweis auf das Format, also die Art, wie die Daten gespeichert sind.",
+    "Ein Bild kann die Endung Punkt JPG haben, ein Textdokument Punkt DOCX und ein Dokument mit festem Seitenlayout Punkt PDF. Achte jeweils auf den Punkt.",
+    "Für die Vergleichsaufgabe benennt Kim ein Bild von Punkt JPG in Punkt DOCX um. Ist damit wirklich ein Textdokument aus dem Bild geworden?",
+    "Nein, das bloße Ändern der Endung wandelt den Inhalt nicht um. Name, tatsächliches Format und Speicherort sind verschiedene Dinge, die du getrennt betrachten kannst.",
+    "Der Ordner beantwortet die Frage nach dem Ort. Der Dateiname hilft beim Erkennen, und das Format beschreibt die gespeicherte Datenart genauer als die Endung allein.",
+    "Beim Speichern wählst du deshalb nicht nur einen Namen, sondern auch einen Ordner. Downloads landen häufig im Downloads-Ordner, aber nicht zwingend in deinem Projektordner.",
+    "An einem Windows-Rechner öffnet die Windows-Taste zusammen mit der Taste E den Datei-Explorer. Das ist dort die Ansicht für Dateien und Ordner.",
+    "Auf einem Mac heißt die entsprechende Ansicht Finder. Unter Ubuntu heißt sie meist Dateien. Die genaue Oberfläche kann also unterschiedlich aussehen.",
+    "Nutze das Laufwerk, das eure Schule vorsieht. Unter Windows kannst du dort per Rechtsklick, Neu und Ordner einen Projektordner anlegen.",
+    "Speichere nur eine erlaubte Übungsdatei dort, schließe sie und öffne sie aus diesem Ordner erneut. Lösche dabei keine fremden Dateien.",
+    "Wenn du sie wieder öffnen kannst, hast du den gewählten Speicherort überprüft. Falls sie fehlt, kontrolliere zunächst den Namen und den tatsächlich gewählten Ordner.",
+    "Ordnung hilft auch den Menschen, die dein Referat lesen. Eine Überschrift zeigt das Thema, und Absätze trennen verschiedene Gedanken voneinander.",
+    "Eine Folie ist oft verständlicher mit einer Hauptidee als mit einer Wand aus Text. Gestaltung soll beim Verstehen helfen, nicht nur hübsch aussehen.",
+    "Plane zum Beispiel eine Fuchsfolie mit einer Überschrift, drei kurzen Stichpunkten und einem passenden Bild. Was würdest du weglassen, damit sie übersichtlich bleibt?",
+    "Ein Bild braucht eine passende Beschriftung und eine Quellenangabe. Übernimm fremde Bilder nicht einfach ohne Erlaubnis; prüfe vorher, ob du sie verwenden darfst.",
+    "Messwerte lassen sich in einer Tabelle ordnen. Spaltenüberschriften erklären, was dort steht, und passende Einheiten zeigen, worin die Werte angegeben sind.",
+    "Beim Kopieren kommt etwas in die Zwischenablage; Einfügen holt es wieder heraus. Schau danach nach, ob Inhalt und Format noch so stimmen, wie du es brauchst.",
+    "Für die Lücken kannst du die Begriffe Datei, Ordner, Format und Downloads sammeln. Denk auch an Datei-Explorer, Überschrift, Tabelle und Zwischenablage.",
+    "Wie würdest du deine Schulsachen selbst ordnen, damit du ein Referat auch nach drei Wochen findest? Wähle Namen und einen Ort, die für dich Sinn ergeben.",
+    "Eine einzige perfekte Ordnung gibt es dafür nicht. Eine gut begründete eigene Idee und ein kurzer Test beim Wiederöffnen sind ein guter Anfang."
+  ]
+}

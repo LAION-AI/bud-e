@@ -11,6 +11,13 @@
   "icon": "🔀",
   "accent": "emerald",
   "minutes": 18,
+  "podcast": {
+    "src": "/learning-audio/lernweg-002-wenn-dann-sonst-de-q33a66454de.mp3",
+    "language": "de",
+    "filename": "wenn-dann-sonst.mp3",
+    "transcript": "/learning-audio/lernweg-002-wenn-dann-sonst-de-q33a66454de.txt",
+    "durationSeconds": 318.168
+  },
   "screens": [
     {
       "key": "die-gabelung",

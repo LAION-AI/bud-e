@@ -1,0 +1,35 @@
+{
+  "pathFile": "03-energie-fuer-dein-quartier.json",
+  "title": "Wie dein Viertel auch ohne Wind versorgt bleibt",
+  "thinkingAfter": [8, 18],
+  "coverage": {
+    "screens": ["Quartier und Bedarf an Licht, Geräten und Wärme; Verbrauch zuerst verringern", "Tagesverlauf von Angebot und Nachfrage; Energiemenge von verfügbarer Leistung unterscheiden", "Akku, Pumpspeicher und Wärmespeicher; Kapazität, Entladeleistung, Dauer und Verluste", "Wärmepumpe mit Umgebung und elektrischer Zufuhr; Modellbilanz und Leistungszahl", "Effizienz, anderes Nutzungsverhalten, Zielkonflikte und begründeter Plan fürs Jugendzentrum"],
+    "cloze": ["Quartier", "Dämmung", "Leistung", "Speicherkapazität", "Entladeleistung", "Wirkungsgrad", "Umgebung", "Zielkonflikte"],
+    "compare": "Ein mittäglicher Überschuss deckt den nächtlichen Bedarf ohne zeitlich verfügbare Quellen oder Speicherung nicht automatisch",
+    "reflect": "Zwei Maßnahmen für ein Jugendzentrum samt Zeitpunkt, Zielkonflikt und noch benötigter Information entwerfen"
+  },
+  "turns": [
+    "Die Sonne scheint auf das Schuldach. Super, die Solaranlage liefert Energie! Aber abends trifft sich die Theatergruppe im Jugendzentrum. Es ist dunkel und windstill. Wie bleibt dein Viertel trotzdem versorgt? Dafür reicht eine einzige gute Idee nicht aus.",
+    "Ein Quartier ist ein Stück Stadt oder ein Wohnviertel. Dort brauchen Menschen Licht, laufende Geräte und warme Räume. Ein guter Plan fragt zuerst: Wofür wird Energie benötigt, wie viel ungefähr, und zu welcher Zeit?",
+    "Danach kannst du unnötigen Bedarf verkleinern. Gute Dämmung bremst die Wärmeübertragung durch eine Gebäudehülle. So muss weniger Heizenergie nachgeliefert werden. Auch passende Beleuchtung hilft. Weniger Bedarf macht die anschließende Versorgung leichter, ohne auf alles verzichten zu müssen.",
+    "Trotzdem braucht das Viertel verlässliche Quellen, Speicher und Verbindungen zum Stromnetz. Das Netz verbindet viele Orte und Angebote. Es ist aber kein Vorrat, der unbegrenzt Strom aufbewahrt. Erzeugung und Nutzung müssen zeitlich zusammenpassen.",
+    "Mittags liefert ein Solardach vielleicht viel elektrische Leistung. Nachts liefert dieselbe Anlage keinen Solarstrom. Eine große Energiemenge über den Tag beweist also nicht, dass am Abend die gerade benötigte Leistung verfügbar ist. Menge und Zeitpunkt sind verschiedene Fragen.",
+    "Leistung bedeutet Energie pro Zeit. Beim Planen zeichnest du deshalb einen Tagesablauf: Wann laufen Geräte, wann wird geheizt, wann scheint Licht aufs Dach? Eine aufschiebbare Aufgabe könnte in eine Zeit mit gutem Angebot wandern, ohne wichtige Nutzung zu verhindern.",
+    "Was nicht zeitlich verschoben werden kann, braucht dann andere verfügbare Quellen, das verbundene Netz oder einen vorher geladenen Speicher. Nur die Tagessumme zu vergleichen, würde diesen entscheidenden Zusammenhang verdecken. Ein Speicher ist auch nur hilfreich, wenn er geladen ist.",
+    "Stell dir vor, mittags entsteht genauso viel Energie, wie das Jugendzentrum nachts braucht. Reicht diese Gleichheit als Beweis für eine sichere Versorgung? Überlege, was zwischen Mittag und Nacht mit der Energie passieren müsste.",
+    "Die Energie muss gespeichert oder auf andere Weise zur richtigen Zeit bereitgestellt werden. In einem Akku geschieht die Speicherung chemisch. In einem Pumpspeicher wird Wasser nach oben gepumpt; dabei wächst seine Lageenergie. Später kann es wieder hinabfließen.",
+    "Ein gut isolierter Warmwasserspeicher hält dagegen innere Energie für späteres Heizen bereit. Er speichert nicht einfach dieselbe Sache wie ein Akku. Welche Speicherung passt, hängt auch davon ab, ob du später elektrische Energie oder Wärme brauchst.",
+    "Die Speicherkapazität beschreibt die speicherbare Energiemenge. Die Entladeleistung sagt, wie schnell der Speicher Energie abgeben kann. Ein großer Vorrat bedeutet nicht automatisch, dass gleichzeitig alle Geräte mit hoher Leistung versorgt werden können.",
+    "Den Unterschied kennst du von einer Trinkflasche: Inhalt und mögliche Trinkgeschwindigkeit sind nicht dasselbe. Beim Energiespeicher kommen Ladezustand und Verluste hinzu. Die Analogie hilft bei Menge und Tempo, erklärt aber nicht die jeweilige technische Speicherung.",
+    "Auch Laden und Entladen kosten nutzbare Energie. Der Wirkungsgrad beschreibt, welcher Anteil für den gewünschten Zweck wieder verfügbar wird. Vergleiche deshalb nicht nur Größe und Preis, sondern auch Leistung, Dauer, Materialbedarf und die Aufgabe des Speichers.",
+    "Und wie werden die Räume warm? Eine Wärmepumpe kann Energie aus Außenluft, Boden oder Wasser aufnehmen und in ein wärmeres Gebäude übertragen. Dafür braucht sie einen Antrieb, meistens elektrische Energie. Sie erzeugt die Umgebungsenergie nicht aus dem Nichts.",
+    "Im einfachen Modell kommen zu einer Kilowattstunde elektrischer Energie zwei Kilowattstunden aus der Umgebung. Zusammen ergeben sie drei Kilowattstunden Heizenergie. Die Bilanz bleibt geschlossen: ein Teil plus zwei Teile ergibt drei Teile. Die Umgebung liefert den zusätzlichen Anteil.",
+    "Die Leistungszahl vergleicht abgegebene Heizleistung mit benötigter elektrischer Antriebsleistung. Sie kann größer als eins sein, weil zusätzlich Umgebungsenergie übertragen wird. Das ist kein Wirkungsgrad über hundert Prozent und keine Verletzung der Energieerhaltung.",
+    "Wie gut das klappt, hängt unter anderem vom nötigen Temperaturunterschied ab. Ein gut gedämmtes Gebäude mit passender Heizung hilft. Eine einzelne günstige Messung sagt aber nicht automatisch, wie die Anlage über den ganzen Winter arbeitet.",
+    "Eine Solaranlage, ein riesiger Akku und eine Wärmepumpe klingen nach einer perfekten Wunschliste. Welche Informationen fehlen dir noch, bevor du beurteilen kannst, ob dieser Plan zu eurem Jugendzentrum passt? Denk an Nutzung und Umgebung.",
+    "Du brauchst zum Beispiel Dachfläche, Nutzungszeiten, Wärmebedarf, Kosten und Platz. Auch Geräusche und Materialverbrauch können eine Rolle spielen. Werden unterschiedliche Ziele gleichzeitig wichtig, entstehen Zielkonflikte: Eine hilfreiche Maßnahme kann an anderer Stelle Nachteile haben.",
+    "Effizienz heißt, denselben gewünschten Nutzen mit weniger Energieeinsatz zu erreichen. Anders oder weniger zu nutzen ist eine weitere Möglichkeit. Gute Planung unterscheidet beides und fragt freundlich, was Menschen wirklich brauchen, statt nur einen technischen Rekord zu suchen.",
+    "Entwirf zwei Maßnahmen für das Jugendzentrum. Vielleicht zuerst Dämmung und danach eine passend geplante Versorgung. Begründe, wann welche Maßnahme hilft. Nenne einen möglichen Zielkonflikt und eine Information, die du vor einer Entscheidung noch recherchieren müsstest.",
+    "Das ist ein Gedankenexperiment, kein Auftrag zum Kaufen, Anschließen oder Umbauen. Du planst auf Papier. Ein gutes Viertelkonzept zeigt nicht bloß viele Geräte: Es verbindet Bedürfnisse, Energieformen, Zeit und ehrliche Grenzen zu einer nachvollziehbaren Idee."
+  ]
+}

@@ -11,6 +11,13 @@
   "icon": "💧",
   "accent": "teal",
   "minutes": 12,
+  "podcast": {
+    "src": "/learning-audio/lernweg-6ffb2fd6-nwt-wasser-verwandelt-sich-de-q714d76fc88.mp3",
+    "language": "de",
+    "filename": "nwt-wasser-verwandelt-sich.mp3",
+    "transcript": "/learning-audio/lernweg-6ffb2fd6-nwt-wasser-verwandelt-sich-de-q714d76fc88.txt",
+    "durationSeconds": 223.416
+  },
   "screens": [
     {
       "key": "entdecken-1",

@@ -11,6 +11,13 @@
   "icon": "🧰",
   "accent": "indigo",
   "minutes": 20,
+  "podcast": {
+    "src": "/learning-audio/lernweg-a1da9029-eigene-bausteine-py-de-q6371dea902.mp3",
+    "language": "de",
+    "filename": "eigene-bausteine-py.mp3",
+    "transcript": "/learning-audio/lernweg-a1da9029-eigene-bausteine-py-de-q6371dea902.txt",
+    "durationSeconds": 232.992
+  },
   "screens": [
     {
       "key": "dreimal-dasselbe",

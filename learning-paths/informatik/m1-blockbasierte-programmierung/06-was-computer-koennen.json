@@ -11,6 +11,13 @@
   "icon": "⚖️",
   "accent": "emerald",
   "minutes": 18,
+  "podcast": {
+    "src": "/learning-audio/lernweg-002-was-computer-koennen-de.mp3",
+    "language": "de",
+    "filename": "was-computer-koennen.mp3",
+    "transcript": "/learning-audio/lernweg-002-was-computer-koennen-de.txt",
+    "durationSeconds": 343.944
+  },
   "screens": [
     {
       "key": "muehelos",

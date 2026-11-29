@@ -33,6 +33,8 @@ import {
   googleUploadAudio,
 } from "../../utils/googleAi.ts";
 
+import { googleSpeechStream } from "../../utils/googleSpeechStream.ts";
+
 type MediaKind = "tts" | "asr" | "image" | "music";
 const RESERVE: Record<MediaKind, number> = {
   tts: 0.05,
@@ -132,7 +134,8 @@ async function runSelected(
   requestedVoice: string,
   ttsStyle: string,
   referenceImages: string[],
-): Promise<{ bytes: Uint8Array; contentType: string; cost: number | null }> {
+  progressive = false,
+): Promise<{ bytes: Uint8Array | ReadableStream<Uint8Array>; contentType: string; cost: number | null }> {
   const level = model.eu && model.zdr ? "strict" : model.zdr ? "zdr" : "plain";
   const policy = await policyFor(model, level);
   const body: Record<string, unknown> = {
@@ -184,10 +187,25 @@ async function runSelected(
     model,
     level: model.eu && model.zdr ? "strict" : "plain",
     referer: new URL(req.url).origin,
-    signal: AbortSignal.timeout(kind === "music" ? 300_000 : 90_000),
+    signal: AbortSignal.any([req.signal, AbortSignal.timeout(kind === "music" ? 300_000 : 90_000)]),
   });
-  if (!resp.ok) throw new Error(providerError(resp.status));
+  if (!resp.ok) {
+    if (kind === "tts") throw Object.assign(new Error(providerError(resp.status)), { status: resp.status });
+    throw new Error(providerError(resp.status));
+  }
   if (kind === "tts") {
+    const mime = (resp.headers.get("content-type") || "").toLowerCase();
+    if (progressive && resp.body && /^audio\/(?:pcm|l16)\b/.test(mime)) {
+      let bytes = 0;
+      const bounded = resp.body.pipeThrough(new TransformStream<Uint8Array, Uint8Array>({
+        transform(chunk, controller) {
+          bytes += chunk.byteLength;
+          if (bytes > 10_000_000) throw new Error("Audiodaten zu groß.");
+          controller.enqueue(chunk);
+        },
+      }));
+      return { bytes: bounded, contentType: mime, cost: null };
+    }
     const raw = await boundedStream(resp.body, 10_000_000);
     if (!raw.length) {
       throw new Error("Das Sprachmodell hat keine Audiodatei geliefert.");
@@ -313,7 +331,8 @@ async function runGoogleSelected(
   cfg: ClassroomConfig,
   input: string | File,
   referenceImages: string[],
-): Promise<{ bytes: Uint8Array; contentType: string; cost: number | null }> {
+  progressiveSignal?: AbortSignal,
+): Promise<{ bytes: Uint8Array | ReadableStream<Uint8Array>; contentType: string; cost: number | null }> {
   if (kind === "music") {
     const data = await googleInteraction(key, model.id, input as string);
     const steps = Array.isArray(data.steps) ? data.steps : [];
@@ -348,6 +367,10 @@ async function runGoogleSelected(
 
   if (kind === "tts") {
     if (!cfg.ttsVoice) throw new Error("Bitte zuerst eine TTS-Stimme wählen.");
+    if (progressiveSignal) {
+      const stream = await googleSpeechStream(key, model.id, input as string, cfg.ttsVoice, cfg.ttsStyle, progressiveSignal);
+      if (stream?.body) return { bytes: stream.body, contentType: stream.headers.get("content-type")!, cost: null };
+    }
     const modern = /^gemini-(?:3\.8|3\.9|[4-9]\.)/.test(model.id);
     const spoken = input as string;
     const part = modern
@@ -372,7 +395,7 @@ async function runGoogleSelected(
             : { prebuiltVoiceConfig: { voiceName: cfg.ttsVoice } },
         },
       },
-    }, 90_000);
+    }, 90_000, progressiveSignal);
     const candidates = data.candidates as
       | Array<
         {
@@ -488,6 +511,7 @@ export const handler: Handlers = {
     let testModel = "";
     let testVoice = "";
     let testStyle = "";
+    let progressive = false;
     let referenceImages: string[] = [];
     try {
       const raw = await bounded(req);
@@ -508,6 +532,7 @@ export const handler: Handlers = {
         kind = body.kind;
         slug = String(body.slug ?? "").toLowerCase();
         input = String(body.text ?? "").trim();
+        progressive = kind === "tts" && body.progressive === true;
         adminTest = body.adminTest === true;
         testModel = String(body.model ?? "");
         testVoice = String(body.ttsVoice ?? "");
@@ -568,7 +593,7 @@ export const handler: Handlers = {
       }
     } else if (
       typeof input !== "string" || !input ||
-      input.length > (kind === "tts" ? 1500 : 2000)
+      input.length > (kind === "tts" ? 1500 : kind === "image" ? 6000 : 2000)
     ) {
       return json({ error: "Bitte einen kurzen Text eingeben." }, 400);
     }
@@ -628,6 +653,7 @@ export const handler: Handlers = {
           testConfig,
           input,
           referenceImages,
+          progressive && !adminTest ? req.signal : undefined,
         )
         : await runSelected(
           kind,
@@ -638,6 +664,7 @@ export const handler: Handlers = {
           testConfig.ttsVoice,
           testConfig.ttsStyle,
           referenceImages,
+          progressive && !adminTest,
         );
       charged = result.cost ?? reserve;
       await recordModelCheck(slug, kind, selected.id, true);
@@ -658,11 +685,13 @@ export const handler: Handlers = {
         false,
         error instanceof Error ? error.message : "Medienanfrage fehlgeschlagen",
       );
+      const status = error && typeof error === "object" && "status" in error ? Number(error.status) : 0;
+      const noRetry = kind === "tts" && error && typeof error === "object" && "retryable" in error && error.retryable === false;
       return json({
         error: error instanceof Error
           ? error.message
           : "Die Medienanfrage ist fehlgeschlagen.",
-      }, 502);
+      }, noRetry ? 402 : kind === "tts" && [400, 401, 402, 403, 404, 429].includes(status) ? status : 502);
     } finally {
       await finishSpend(slug, reserve, charged);
     }

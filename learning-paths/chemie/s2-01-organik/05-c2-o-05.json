@@ -1,0 +1,345 @@
+{
+  "key": "c2-o05-was-verraten-kennzahlen-ueber-ein-fett",
+  "title": {
+    "de": "Was verraten Kennzahlen über ein Fett?",
+    "en": "What can analytical numbers reveal about a fat?"
+  },
+  "summary": {
+    "de": "Zwei Öle können gleich aussehen und chemisch verschieden sein. Welche Fragen beantworten Iodzahl und Säurezahl – und welche nicht?",
+    "en": "Two oils may look alike but differ chemically. Which questions do iodine value and acid value answer, and which do they not?"
+  },
+  "icon": "🧬",
+  "accent": "emerald",
+  "minutes": 25,
+  "screens": [
+    {
+      "key": "entdecken-1",
+      "title": {
+        "de": "Was verrät das Aussehen nicht?",
+        "en": "What does appearance not reveal?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Zwei Öle können gleich aussehen und chemisch verschieden sein. Welche Fragen beantworten Iodzahl und Säurezahl – und welche nicht? Die Iodzahl beschreibt unter festgelegten Bedingungen die Aufnahme von Iod beziehungsweise entsprechenden Reagenzien. Sie hilft, Ungesättigtheit zu charakterisieren. Eine Kennzahl ist aber kein vollständiges Gesundheitsurteil. Einheit, Verfahren und untersuchte Probe gehören zur Interpretation.",
+            "en": "Two oils may look alike but differ chemically. Which questions do iodine value and acid value answer, and which do they not? The iodine value characterises unsaturation under defined conditions. It is not a complete health judgement. Units, method and sample are essential for interpretation."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Warum braucht eine Kennzahl ein festgelegtes Verfahren? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "Why does an analytical value require a defined procedure? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-2",
+      "title": {
+        "de": "Was erklärt der Estermechanismus?",
+        "en": "What does the ester mechanism explain?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Veresterung kann über nukleophilen Angriff und weitere Schritte beschrieben werden. Ein Nukleophil stellt Elektronendichte bereit. Zwischenstufen helfen, Bindungsbildung und Abspaltung zu erklären. Das Gesamtbild einer nukleophilen Substitution darf nicht mit einem einzigen unmittelbaren Austausch ohne Zwischenvorgänge verwechselt werden.",
+            "en": "Esterification involves nucleophilic attack and further steps. A nucleophile supplies electron density. Intermediates explain bond formation and elimination, not an instantaneous unexplained swap."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Was stellt ein Nukleophil für eine Bindungsbildung bereit? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "What does a nucleophile supply for bond formation? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-3",
+      "title": {
+        "de": "Warum ist Iodometrie eine Redoxmethode?",
+        "en": "Why is iodometry a redox method?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Iodometrie nutzt definierte Redoxreaktionen für eine Mengenbestimmung. Eine Titration braucht Reaktionsverhältnis, bekannte Konzentrationen und geeigneten Endpunkt. Blindwerte und Störreaktionen können wichtig sein. Ein Farbumschlag allein liefert noch keine nachvollziehbare Kennzahl.",
+            "en": "Iodometry uses redox reactions for quantification. Titration requires ratios, known concentrations and a suitable endpoint. Blanks and interference matter; a colour change alone is insufficient."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Warum reicht ein Farbumschlag ohne Reaktionsverhältnis und Konzentration nicht für eine Mengenbestimmung? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "Why is a colour change insufficient for quantification without reaction ratio and concentration? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-4",
+      "title": {
+        "de": "Was sagen andere Kennzahlen?",
+        "en": "What do other analytical values show?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Säurezahl und Verseifungszahl erfassen andere Zusammenhänge als die Iodzahl. Der Vergleich muss daher zur Frage passen. Eine gute Qualitätsaussage kombiniert geeignete Befunde und nennt Grenzen. Reale Analysen bleiben beaufsichtigt; diese Erklärung ist keine Laborrezeptur.",
+            "en": "Acid value and saponification value describe different features from iodine value. Match measurements to questions and state limits. Real analysis requires supervision, not an improvised recipe."
+          }
+        },
+        {
+          "kind": "table",
+          "caption": {
+            "de": "Fiktive Fettproben: gleiche Untersuchungsmethoden, keine Gesundheitsbewertung",
+            "en": "Fictional fat samples: same methods, not health ratings"
+          },
+          "head": [
+            {
+              "de": "Kennzahl",
+              "en": "Value"
+            },
+            {
+              "de": "Probe A",
+              "en": "Sample A"
+            },
+            {
+              "de": "Probe B",
+              "en": "Sample B"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "de": "Iodzahl: g Iod pro 100 g Probe",
+                "en": "Iodine value: g iodine per 100 g sample"
+              },
+              {
+                "de": "40",
+                "en": "40"
+              },
+              {
+                "de": "120",
+                "en": "120"
+              }
+            ],
+            [
+              {
+                "de": "Säurezahl: mg KOH pro g Probe",
+                "en": "Acid value: mg KOH per g sample"
+              },
+              {
+                "de": "0,2",
+                "en": "0.2"
+              },
+              {
+                "de": "1,0",
+                "en": "1.0"
+              }
+            ],
+            [
+              {
+                "de": "Verseifungszahl: mg KOH pro g Probe",
+                "en": "Saponification value: mg KOH per g sample"
+              },
+              {
+                "de": "190",
+                "en": "190"
+              },
+              {
+                "de": "190",
+                "en": "190"
+              }
+            ]
+          ],
+          "highlightFirst": true
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Warum kann eine einzelne Kennzahl kein vollständiges Qualitätsurteil liefern? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "Why can one analytical value not give a complete quality judgement? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "zusammenhaenge",
+      "title": {
+        "de": "Was kannst du jetzt erklären?",
+        "en": "What can you explain now?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Zurück zur Einstiegsfrage: „Was verraten Kennzahlen über ein Fett?“ Die Merktabelle verbindet die vier Erklärungen. Wähle zwei davon und zeige, wie sie dir beim Beantworten helfen.",
+            "en": "Return to the opening question: “What can analytical numbers reveal about a fat?” The memory table connects four explanations. Choose two and show how they help you answer it."
+          }
+        },
+        {
+          "kind": "table",
+          "caption": {
+            "de": "Vier Zusammenhänge zum Merken",
+            "en": "Four connections to remember"
+          },
+          "head": [
+            {
+              "de": "Deine Frage",
+              "en": "Your question"
+            },
+            {
+              "de": "Die wichtige Idee",
+              "en": "The important idea"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "de": "Was verrät das Aussehen nicht?",
+                "en": "What does appearance not reveal?"
+              },
+              {
+                "de": "Die Iodzahl beschreibt unter festgelegten Bedingungen die Aufnahme von Iod beziehungsweise entsprechenden Reagenzien.",
+                "en": "The iodine value characterises unsaturation under defined conditions."
+              }
+            ],
+            [
+              {
+                "de": "Was erklärt der Estermechanismus?",
+                "en": "What does the ester mechanism explain?"
+              },
+              {
+                "de": "Veresterung kann über nukleophilen Angriff und weitere Schritte beschrieben werden.",
+                "en": "Esterification involves nucleophilic attack and further steps."
+              }
+            ],
+            [
+              {
+                "de": "Warum ist Iodometrie eine Redoxmethode?",
+                "en": "Why is iodometry a redox method?"
+              },
+              {
+                "de": "Iodometrie nutzt definierte Redoxreaktionen für eine Mengenbestimmung.",
+                "en": "Iodometry uses redox reactions for quantification."
+              }
+            ],
+            [
+              {
+                "de": "Was sagen andere Kennzahlen?",
+                "en": "What do other analytical values show?"
+              },
+              {
+                "de": "Säurezahl und Verseifungszahl erfassen andere Zusammenhänge als die Iodzahl.",
+                "en": "Acid value and saponification value describe different features from iodine value."
+              }
+            ]
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "🧩",
+          "title": {
+            "de": "Dein nächster Schritt",
+            "en": "Your next step"
+          },
+          "text": {
+            "de": "Beantworte die Einstiegsfrage mit zwei passenden Fachbegriffen. Ergänze ein eigenes Beispiel oder eine Frage, die noch offen ist. Danach kommen die drei Abschlussaufgaben.",
+            "en": "Answer the opening question using two relevant terms. Add your own example or an unresolved question. The three final activities follow next."
+          }
+        },
+        {
+          "kind": "sources",
+          "items": [
+            {
+              "label": {
+                "de": "Hamburg: Chemie, Studienstufe",
+                "en": "Hamburg: chemistry, upper secondary"
+              },
+              "url": "https://dokumente.hamburg.de/resource/blob/123042/e19828c45238e198fc9cfc2a73777685/chemie-gyo-2022-data.pdf#page=22"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "kind": "cloze",
+      "title": {
+        "de": "1. Lückentext",
+        "en": "1. Fill in the blanks"
+      },
+      "intro": {
+        "de": "Ergänze die acht Lücken mit passenden Begriffen aus den Erklärungen. Du darfst zurückblättern.",
+        "en": "Complete the eight gaps using terms from the explanations. You may look back."
+      },
+      "text": {
+        "de": "Zur Erinnerung: Die ___ beschreibt unter festgelegten Bedingungen die Aufnahme von Iod beziehungsweise entsprechenden Reagenzien. Eine ___ ist aber kein vollständiges Gesundheitsurteil. ___ kann über nukleophilen Angriff und weitere Schritte beschrieben werden. Ein ___ stellt Elektronendichte bereit. ___ nutzt definierte Redoxreaktionen für eine Mengenbestimmung. Eine ___ braucht Reaktionsverhältnis, bekannte Konzentrationen und geeigneten Endpunkt. ___ und ___ erfassen andere Zusammenhänge als die Iodzahl.",
+        "en": "Remember: The ___ characterises unsaturation under defined conditions. ___, method and sample are essential for interpretation. ___ involves nucleophilic attack and further steps. A ___ supplies electron density. ___ uses redox reactions for quantification. ___ requires ratios, known concentrations and a suitable endpoint. ___ and ___ describe different features from iodine value."
+      }
+    },
+    {
+      "kind": "compare",
+      "title": {
+        "de": "2. Erklären und vergleichen",
+        "en": "2. Explain and compare"
+      },
+      "intro": {
+        "de": "Erkläre den Zusammenhang in drei bis fünf Sätzen. Nutze passende Begriffe und begründe deine Antwort.",
+        "en": "Explain the connection in three to five sentences. Use relevant terms and justify your answer."
+      },
+      "text": {
+        "de": "Vergleiche die fiktiven Fettproben in der Tabelle. Welche Unterschiede beschreiben Iodzahl und Säurezahl? Warum ist daraus noch kein vollständiges Gesundheits- oder Qualitätsurteil ableitbar?",
+        "en": "Compare the fictional fat samples by iodine value and acid value. Explain why these do not establish a complete health or quality judgement."
+      }
+    },
+    {
+      "kind": "reflect",
+      "title": {
+        "de": "3. Deine Idee für den Alltag",
+        "en": "3. Your idea for everyday life"
+      },
+      "intro": {
+        "de": "Entwickle eine eigene Idee und begründe sie. Mehrere Antworten sind möglich; entscheidend ist deine nachvollziehbare Erklärung.",
+        "en": "Develop and justify your own idea. Several answers are possible; what matters is your reasoning."
+      },
+      "text": {
+        "de": "Wähle eine zusätzliche Messung für eine begründete Qualitätsaussage aus.",
+        "en": "Choose an additional measurement needed for a justified quality claim."
+      }
+    }
+  ]
+}

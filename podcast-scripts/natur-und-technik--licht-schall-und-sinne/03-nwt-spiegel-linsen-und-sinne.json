@@ -1,0 +1,38 @@
+{
+  "pathFile": "spiegel-linsen-und-sinne.json",
+  "title": "Kannst du deinen Augen immer trauen?",
+  "coverage": {
+    "screens": ["Warum siehst du dich im Spiegel?", "Eine Lupe lenkt Licht um", "Dein Gehirn deutet die Signale"],
+    "cloze": ["Reflexion", "Richtungen", "Linse", "Brechung", "Netzhaut", "Gehirn", "Täuschung", "Lineal"],
+    "compare": "Den wahrgenommenen Längeneindruck mit einer richtig ausgeführten Linealmessung vergleichen und den Unterschied erklären.",
+    "reflect": "Eine eigene hilfreiche Alltagsanwendung von Spiegeln, Linsen oder vergrößerten Bildern entwerfen und begründen."
+  },
+  "thinkingAfter": [6, 14, 21],
+  "turns": [
+    "Du schaust morgens in den Spiegel und siehst dein Gesicht. Was passiert eigentlich mit dem Licht, bevor es in deinen Augen ankommt?",
+    "Licht von deinem Gesicht trifft auf die glatte Spiegeloberfläche. Der Spiegel wirft es geordnet zurück, und ein Teil dieses Lichts gelangt in deine Augen.",
+    "Dieses Zurückwerfen heißt Reflexion. Du schaust also nicht durch ein Fenster zu einer zweiten Person, sondern siehst ein Bild durch zurückgeworfenes Licht.",
+    "Und die Wand daneben? Auch sie reflektiert Licht. Ihre raue Oberfläche verteilt es aber in viele Richtungen statt so geordnet wie ein glatter Spiegel.",
+    "Darum kannst du eine Wand von verschiedenen Plätzen aus sehen. Ein klares Bild deines Gesichts erkennst du auf ihr normalerweise trotzdem nicht.",
+    "Im Lichtstrahlenmodell verfolgen wir vereinfacht die Richtung des Lichts. Dabei helfen die Beschaffenheit der Oberfläche und die Richtung des einfallenden Lichts beim Erklären.",
+    "Vergleiche jetzt Spiegel und Wand: Beide werfen Licht zurück. Was ist an der Verteilung des zurückgeworfenen Lichts unterschiedlich?",
+    "Vom Spiegel gehen wir zur Lupe. Sie kann ein kleines Blatt größer erscheinen lassen, obwohl das Blatt selbst dadurch nicht größer wird.",
+    "In einer Lupe steckt eine passend geformte Linse aus durchsichtigem Material. Beim Übergang zwischen Luft und Linse kann Licht seine Richtung ändern.",
+    "Diese Richtungsänderung heißt Brechung. Eine Sammellinse kann Licht bündeln; richtig als Lupe verwendet, lässt sie kleine Gegenstände vergrößert erscheinen.",
+    "Auch dein Auge besitzt eine Linse. Sie hilft dabei, ein Bild auf der Netzhaut zu erzeugen. Dort sitzen Zellen, die auf Licht reagieren.",
+    "Bei einer Lupe ist Sicherheit besonders wichtig: Richte Linsen niemals auf die Sonne. Gebündeltes Licht kann Augen verletzen und Feuer auslösen.",
+    "Ein sicherer Versuch wäre, ein Blatt bei gewöhnlichem Licht aus der Nähe zu betrachten. Wo könntest du die Lupe einsetzen, ohne Sonnenlicht zu bündeln?",
+    "Spiegel und Linsen verändern also den Weg des Lichts. Doch was wir wahrnehmen, hängt auch davon ab, wie unser Gehirn Signale deutet.",
+    "Stell dir zwei Linien mit unterschiedlichen Pfeilspitzen vor. Eine kann länger aussehen als die andere. Was würdest du tun, um deine Vermutung zu prüfen?",
+    "Eine Möglichkeit ist, beide Linien sorgfältig mit einem Lineal zu messen. Wenn die Messung gleiche Längen zeigt, kann der unterschiedliche Eindruck eine optische Täuschung sein.",
+    "Die Augen liefern Signale, das Gehirn deutet sie unter anderem mithilfe von Erfahrungen. Das Ergebnis kann täuschen, ohne dass jemand unaufmerksam oder weniger klug ist.",
+    "Ein Messgerät hilft beim Prüfen, wenn du es richtig benutzt. Achte beim Lineal darauf, wo du anlegst, und vergleiche dieselben Endpunkte der Linien.",
+    "Du kannst selbst zwei gleich lange Linien zeichnen und unterschiedliche Pfeilspitzen ergänzen. Lass jemanden die Länge schätzen und prüft anschließend gemeinsam mit dem Lineal.",
+    "Ein Mikroskop erweitert ebenfalls unseren Blick, diesmal auf kleine Strukturen. Es zeigt aber auch nur einen Ausschnitt, nicht automatisch alles über einen Gegenstand.",
+    "Beobachtung, Modell und Messung ergänzen sich. Eine Vermutung ist ein guter Anfang; eine sorgfältige Messung kann zeigen, ob sie zu den gemessenen Längen passt.",
+    "In der Vergleichsaufgabe geht es um den Unterschied zwischen sieht länger aus und ist mit dem Lineal länger gemessen. Wie würdest du ihn erklären?",
+    "Und im Alltag: Wo könnte ein Spiegel, eine Linse oder ein vergrößertes Bild jemandem helfen? Denke dir eine Anwendung aus und begründe deine Wahl.",
+    "Für den Lückentext kannst du den Weg zurückgehen: Reflexion und Richtungen, Linse und Brechung, Netzhaut und Gehirn, Täuschung und Lineal.",
+    "Deine Augen sind wertvoll, auch wenn ein Eindruck einmal täuscht. Neugier, sichere Versuche und sorgfältiges Nachmessen helfen dir, genauer hinzusehen."
+  ]
+}

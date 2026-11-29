@@ -1,0 +1,52 @@
+{
+  "pathFile": "02-b1-n-02.json",
+  "title": "Wie stellt dein Auge auf die Tafel scharf?",
+  "thinkingAfter": [
+    6,
+    13,
+    19
+  ],
+  "coverage": {
+    "screens": [
+      "Warum ist das Auge keine einfache Kamera?",
+      "Was regelt die Pupille?",
+      "Wie wird das nahe Buch scharf?",
+      "Warum braucht das Auge Schutz?",
+      "Was kannst du jetzt erklären?"
+    ],
+    "cloze": [
+      "Hornhaut",
+      "Netzhaut",
+      "Pupille",
+      "Iris",
+      "Akkommodation",
+      "Brechkraft",
+      "Sehnerv",
+      "Kameravergleich"
+    ],
+    "compare": "Pupillenreaktion und Scharfstellen anhand ihrer unterschiedlichen Aufgaben vergleichen.",
+    "reflect": "Einen alltagstauglichen Erklärtext über Sehhilfen ohne Diagnose formulieren."
+  },
+  "turns": [
+    "Vom nahen Buch zur entfernten Tafel: Was muss im Auge geschehen, damit Licht zu einem scharfen Bild beitragen kann?",
+    "Zum Sehen muss Licht ins Auge gelangen. Hornhaut und Linse lenken es, und auf der Netzhaut entsteht ein optisches Bild.",
+    "Sinneszellen wandeln Lichtreize in Signale um. Erst die weitere Verarbeitung ermöglicht eine bewusste Wahrnehmung.",
+    "Verfolge den Weg in Gedanken: Was geschieht an Hornhaut und Linse, und welche Aufgabe hat die Netzhaut?",
+    "Die Pupille ist eine Öffnung in der Iris. Ihre Größe beeinflusst, wie viel Licht ins Auge gelangt.",
+    "Sie stellt das Bild nicht selbst scharf. Eine größere oder kleinere Öffnung ist ein anderer Vorgang als die Veränderung der Linse.",
+    "Eine Kameraöffnung kann als Vergleich für den Lichteinfall helfen. Welche Aufgabe der Pupille beschreibt dieser Vergleich?",
+    "Beim Scharfstellen verändert sich die Form der Augenlinse. Diese Anpassung heißt Akkommodation.",
+    "Für nahes und fernes Sehen wird dadurch die Brechkraft angepasst. Die Netzhaut wird dabei nicht bewusst wie ein Bildschirm verschoben.",
+    "Wenn du vom nahen Buch zur fernen Tafel blickst, welche Struktur verändert ihre Form für das Scharfstellen?",
+    "Bei manchen Sehfehlern können passende Sehhilfen den Lichtweg verändern. Eine genaue Beurteilung ist Aufgabe von Fachleuten.",
+    "Der Sehnerv führt Informationen weiter, während das Gehirn sie verarbeitet. Ein Kameravergleich erklärt nur einen Teil des Sehens.",
+    "Warum erklärt eine Kamera allein noch nicht, wie du eine bekannte Person auf einem Foto erkennst?",
+    "Deine Augen brauchen Schutz: Schaue niemals direkt in die Sonne oder in Laser. Eine Zeichnung genügt für unseren Vergleich.",
+    "Wenn du Veränderungen deines Sehens bemerkst, ist dieser Lernpfad kein Test zur Diagnose. Er erklärt lediglich ein Grundprinzip.",
+    "Für die Aufgabe brauchst du keine persönlichen Sehdaten oder einen Selbsttest. Nutze ein erfundenes Beispiel.",
+    "Vergleiche Pupillenreaktion und Scharfstellen. Was verändert den Lichteinfall, und was passt die Brechkraft an?",
+    "Für den Lückentext helfen Hornhaut, Netzhaut, Pupille, Iris, Akkommodation, Brechkraft, Sehnerv und Kameravergleich.",
+    "Verfasse einen alltagstauglichen Erklärtext für Sehhilfen. Wie könnten sie den Lichtweg verändern, ohne eine persönliche Diagnose zu behaupten?",
+    "Beantworte die Einstiegsfrage mit zwei Fachbegriffen. Welche offene Frage zur Verarbeitung der Signale im Gehirn bleibt noch?"
+  ]
+}

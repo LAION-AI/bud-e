@@ -1,0 +1,286 @@
+{
+  "key": "b1-k02-warum-atmest-du-nach-dem-sprint-schneller",
+  "title": {
+    "de": "Warum atmest du nach dem Sprint schneller?",
+    "en": "Why do you breathe faster after sprinting?"
+  },
+  "summary": {
+    "de": "Nach einem Sprint brauchst du schneller Luft: Entdecke, wie Lunge, Blut und Muskelzellen dabei zusammenarbeiten.",
+    "en": "After a sprint you need air faster: discover how lungs, blood and muscle cells cooperate."
+  },
+  "icon": "🫀",
+  "accent": "rose",
+  "minutes": 20,
+  "screens": [
+    {
+      "key": "entdecken-1",
+      "title": {
+        "de": "Was verändert sich beim Sprint?",
+        "en": "What changes during a sprint?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Nach einem Sprint brauchst du schneller Luft: Entdecke, wie Lunge, Blut und Muskelzellen dabei zusammenarbeiten. Deine Muskeln setzen bei Belastung mehr Energie um. Dafür verändert sich ihre Versorgung. Atemfrequenz bedeutet Atemzüge pro Zeit, Puls beschreibt die fühlbare Druckwelle der Herzschläge. Beide Werte können steigen. Einzelne Messwerte beweisen jedoch weder Fitness noch Krankheit.",
+            "en": "After a sprint you need air faster: discover how lungs, blood and muscle cells cooperate. Active muscles transform more energy. Breathing frequency counts breaths per time, while pulse reflects heart-generated pressure waves. Both may rise. One measurement alone proves neither fitness nor disease."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Was zählt die Atemfrequenz, was der Puls? Warum können beide beim Sprint steigen? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "What do breathing frequency and pulse count, and why might both rise? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-2",
+      "title": {
+        "de": "Wie kommt Luft in Kontakt mit dem Blut?",
+        "en": "How does air meet the blood?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Luft gelangt über die Atemwege zu den Lungenbläschen. Ihre dünnen Wände und die große Oberfläche ermöglichen Gasaustausch. Kapillaren sind feinste Blutgefäße unmittelbar daneben. Luft und Blut vermischen sich dabei nicht einfach; Gase passieren die trennenden Schichten.",
+            "en": "Air reaches the alveoli through airways. Thin walls and a large surface support gas exchange. Capillaries are tiny neighbouring vessels. Blood and air do not simply mix; gases cross separating layers."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Warum helfen dünne Wände und viele Lungenbläschen beim Austausch? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "Why do thin walls and many alveoli help gas exchange? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-3",
+      "title": {
+        "de": "Warum wechseln die Gase die Seite?",
+        "en": "Why do gases cross?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Sauerstoff gelangt durch die dünnen Wände der Lungenbläschen ins Blut; Kohlenstoffdioxid geht überwiegend in die Gegenrichtung. Die unterschiedlichen Gasverhältnisse ermöglichen diesen selbstständigen Austausch. Er heißt Diffusion. Das Blut transportiert die Gase weiter. Lungenbläschen sind also große Austauschflächen, keine Vorratssäcke für eine ganze Sportstunde. Atmen, Austauschen und Transportieren sind drei zusammenhängende, aber verschiedene Aufgaben.",
+            "en": "Oxygen crosses the thin walls of the alveoli into blood; carbon dioxide mainly moves in the opposite direction. Differences in gas conditions enable this spontaneous exchange, called diffusion. Blood transports the gases onward. Alveoli are therefore large exchange surfaces, not storage bags for a whole sports lesson. Breathing, exchange and transport are connected but different tasks."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Zeichne zwei Pfeile: Welchen Weg nehmen Sauerstoff und Kohlenstoffdioxid an der Lunge? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "Draw two arrows showing oxygen and carbon dioxide exchange at the lungs. One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-4",
+      "title": {
+        "de": "Ist Atmen dasselbe wie Zellatmung?",
+        "en": "Is breathing the same as cellular respiration?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Atmung bewegt Luft und ermöglicht Gasaustausch. Zellatmung ist eine Folge chemischer Reaktionen in Zellen: Energiereiche Stoffe werden unter Sauerstoffnutzung umgesetzt. Deshalb können Atmung und Kreislauf bei Belastung zusammen reagieren. Ihre Veränderungen sind verbunden, aber keine identischen Prozesse.",
+            "en": "Breathing moves air and enables gas exchange. Cellular respiration is a sequence of reactions using oxygen inside cells. Breathing and circulation respond together to exercise, but are distinct processes."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Warum ist schnelleres Atmen nicht dasselbe wie schnellere Zellatmung? Verbinde beide Vorgänge. Ein Satz oder eine kleine Skizze reicht.",
+            "en": "Why is faster breathing not the same as faster respiration? Connect the processes. One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "zusammenhaenge",
+      "title": {
+        "de": "Was kannst du jetzt erklären?",
+        "en": "What can you explain now?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Zurück zur Einstiegsfrage: „Warum atmest du nach dem Sprint schneller?“ Die Merktabelle verbindet die vier Erklärungen. Wähle zwei davon und zeige, wie sie dir beim Beantworten helfen.",
+            "en": "Return to the opening question: “Why do you breathe faster after sprinting?” The memory table connects four explanations. Choose two and show how they help you answer it."
+          }
+        },
+        {
+          "kind": "table",
+          "caption": {
+            "de": "Vier Zusammenhänge zum Merken",
+            "en": "Four connections to remember"
+          },
+          "head": [
+            {
+              "de": "Deine Frage",
+              "en": "Your question"
+            },
+            {
+              "de": "Die wichtige Idee",
+              "en": "The important idea"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "de": "Was verändert sich beim Sprint?",
+                "en": "What changes during a sprint?"
+              },
+              {
+                "de": "Deine Muskeln setzen bei Belastung mehr Energie um.",
+                "en": "Active muscles transform more energy."
+              }
+            ],
+            [
+              {
+                "de": "Wie kommt Luft in Kontakt mit dem Blut?",
+                "en": "How does air meet the blood?"
+              },
+              {
+                "de": "Luft gelangt über die Atemwege zu den Lungenbläschen.",
+                "en": "Air reaches the alveoli through airways."
+              }
+            ],
+            [
+              {
+                "de": "Warum wechseln die Gase die Seite?",
+                "en": "Why do gases cross?"
+              },
+              {
+                "de": "Sauerstoff gelangt aus den Lungenbläschen ins Blut, Kohlenstoffdioxid überwiegend umgekehrt.",
+                "en": "Oxygen crosses into blood and carbon dioxide mainly crosses out."
+              }
+            ],
+            [
+              {
+                "de": "Ist Atmen dasselbe wie Zellatmung?",
+                "en": "Is breathing the same as cellular respiration?"
+              },
+              {
+                "de": "Atmung bewegt Luft und ermöglicht Gasaustausch.",
+                "en": "Breathing moves air and enables gas exchange."
+              }
+            ]
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "🧩",
+          "title": {
+            "de": "Dein nächster Schritt",
+            "en": "Your next step"
+          },
+          "text": {
+            "de": "Beantworte die Einstiegsfrage mit zwei passenden Fachbegriffen. Ergänze ein eigenes Beispiel oder eine Frage, die noch offen ist. Danach kommen die drei Abschlussaufgaben.",
+            "en": "Answer the opening question using two relevant terms. Add your own example or an unresolved question. The three final activities follow next."
+          }
+        },
+        {
+          "kind": "sources",
+          "items": [
+            {
+              "label": {
+                "de": "Hamburg: Biologie, Gymnasium",
+                "en": "Hamburg: biology curriculum"
+              },
+              "url": "https://dokumente.hamburg.de/resource/blob/798502/841e2c216f485a6f79d3e6705a65294d/biologie-data.pdf#page=23"
+            },
+            {
+              "label": {
+                "de": "Hamburg: Biologie, Stadtteilschule",
+                "en": "Hamburg: comprehensive school biology"
+              },
+              "url": "https://dokumente.hamburg.de/resource/blob/798368/4a4ae47a31b14fb40d06d07b4ebfe405/biologie-data.pdf#page=26"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "kind": "cloze",
+      "title": {
+        "de": "1. Lückentext",
+        "en": "1. Fill in the blanks"
+      },
+      "intro": {
+        "de": "Ergänze die acht Lücken mit passenden Begriffen aus den Erklärungen. Du darfst zurückblättern.",
+        "en": "Complete the eight gaps using terms from the explanations. You may look back."
+      },
+      "text": {
+        "de": "Zur Erinnerung: Deine ___ setzen bei Belastung mehr Energie um. ___ bedeutet Atemzüge pro Zeit, Puls beschreibt die fühlbare Druckwelle der Herzschläge. Luft gelangt über die Atemwege zu den ___. ___ sind feinste Blutgefäße unmittelbar daneben. ___ gelangt aus den Lungenbläschen ins Blut, Kohlenstoffdioxid überwiegend umgekehrt. ___ erklärt diese Nettobewegungen entlang von Unterschieden der jeweiligen Gasbedingungen. ___ ist eine Folge chemischer Reaktionen in Zellen: Energiereiche Stoffe werden unter Sauerstoffnutzung umgesetzt. Deshalb können Atmung und ___ bei Belastung zusammen reagieren.",
+        "en": "Remember: Active ___ transform more energy. ___ counts breaths per time, while pulse reflects heart-generated pressure waves. Air reaches the ___ through airways. ___ are tiny neighbouring vessels. ___ crosses into blood and carbon dioxide mainly crosses out. ___ explains this net movement. ___ is a sequence of reactions using oxygen inside cells. Breathing and ___ respond together to exercise, but are distinct processes."
+      }
+    },
+    {
+      "kind": "compare",
+      "title": {
+        "de": "2. Erklären und vergleichen",
+        "en": "2. Explain and compare"
+      },
+      "intro": {
+        "de": "Erkläre den Zusammenhang in drei bis fünf Sätzen. Nutze passende Begriffe und begründe deine Antwort.",
+        "en": "Explain the connection in three to five sentences. Use relevant terms and justify your answer."
+      },
+      "text": {
+        "de": "Erkläre den Zusammenhang von Sprint, Sauerstoffbedarf und Bluttransport.",
+        "en": "Explain how sprinting, oxygen demand and blood transport are connected."
+      }
+    },
+    {
+      "kind": "reflect",
+      "title": {
+        "de": "3. Deine Idee für den Alltag",
+        "en": "3. Your idea for everyday life"
+      },
+      "intro": {
+        "de": "Entwickle eine eigene Idee und begründe sie. Mehrere Antworten sind möglich; entscheidend ist deine nachvollziehbare Erklärung.",
+        "en": "Develop and justify your own idea. Several answers are possible; what matters is your reasoning."
+      },
+      "text": {
+        "de": "Ein Trainingsvideo behauptet: „Schneller atmen reicht immer aus, um beliebig lange zu sprinten.“ Prüfe das mit Sauerstoffbedarf, Gasaustausch und Bluttransport. Nenne eine Grenze der Behauptung.",
+        "en": "A training video claims: “Breathing faster always lets you sprint indefinitely.” Check this using oxygen demand, gas exchange and blood transport. Name one limitation."
+      }
+    }
+  ]
+}

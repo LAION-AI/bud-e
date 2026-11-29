@@ -1,0 +1,292 @@
+{
+  "key": "c2-w02-wie-wird-aus-kleinen-molekuelen-eine-lange-kette",
+  "title": {
+    "de": "Wie wird aus kleinen Molekülen eine lange Kette?",
+    "en": "How can small molecules become a long chain?"
+  },
+  "summary": {
+    "de": "Eine dünne Folie besteht aus riesigen Kettenmolekülen. Wie werden aus kleinen Bausteinen solche Ketten, und warum sind nicht alle gleich lang?",
+    "en": "A thin film contains huge chain molecules. How do small building blocks form chains, and why are they not all equally long?"
+  },
+  "icon": "♻️",
+  "accent": "sky",
+  "minutes": 25,
+  "screens": [
+    {
+      "key": "entdecken-1",
+      "title": {
+        "de": "Was ist Polymerisation?",
+        "en": "What is polymerisation?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Eine dünne Folie besteht aus riesigen Kettenmolekülen. Wie werden aus kleinen Bausteinen solche Ketten, und warum sind nicht alle gleich lang? Polymerisation verbindet geeignete Monomere zu Polymeren. Bei einem einfachen Alkenbeispiel verändert sich die Doppelbindung, während neue Verknüpfungen entstehen. Das ist eine chemische Umordnung, nicht nur das Zusammenkleben unveränderter Moleküle. Eine Wiederholungseinheit zeigt den regelmäßigen Strukturteil der Kette.",
+            "en": "A thin film contains huge chain molecules. How do small building blocks form chains, and why are they not all equally long? Polymerisation joins monomers into polymers. In a simple alkene example, double bonds change while links form. A repeat unit describes the recurring chain structure."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Was verändert sich an der Doppelbindung beim einfachen Alkenmodell der Polymerisation? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "What changes in the double bond in a simple alkene polymerisation model? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-2",
+      "title": {
+        "de": "Wie startet eine radikalische Kette?",
+        "en": "How does a radical chain start?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Ein Radikal kann eine geeignete Reaktion anstoßen. Start und Wachstum beschreiben verschiedene Schritte. Die Elektronenverteilung und richtigen Pfeile müssen zum Mechanismus passen. Ein einzelner Startschritt erklärt noch nicht, wie die gesamte Kettenlänge zustande kommt.",
+            "en": "A radical initiates a suitable chain reaction. Initiation and propagation are different. Electron arrows must fit the mechanism; initiation alone does not determine total chain length."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "🔎",
+          "title": {
+            "de": "Prüfzeichnung mit eingebautem Fehler",
+            "en": "Find the error in this proposed drawing"
+          },
+          "text": {
+            "de": "Was unterscheidet Kettenstart von Kettenwachstum? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "What distinguishes chain initiation from chain growth? One sentence or a small sketch is enough."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Beantworte die Frage in der Überschrift mit eigenen Worten. Nutze die Erklärung auf dieser Seite und begründe deinen Gedanken.",
+            "en": "Answer the heading’s question in your own words. Use this page’s explanation and give a reason for your answer."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-3",
+      "title": {
+        "de": "Warum läuft Wachstum nicht unbegrenzt?",
+        "en": "Why does growth not continue indefinitely?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Abbruchreaktionen und weitere Bedingungen begrenzen die Kette. Reale Materialien besitzen häufig eine Verteilung von Kettenlängen. Ein ideales sich wiederholendes Bild ist daher keine vollständige Probe. Eigenschaften hängen nicht allein von der gezeichneten Zahl kleiner Kästchen ab.",
+            "en": "Termination and conditions limit chains. Real samples often contain a distribution of lengths. A repeating diagram does not completely describe the material."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Warum zeigt eine einzige gezeichnete Kettenlänge nicht die ganze Probe? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "Why does one drawn chain length not represent the whole sample? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-4",
+      "title": {
+        "de": "Was unterscheidet Homo- und Copolymere?",
+        "en": "How do homopolymers and copolymers differ?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Homopolymere beruhen auf einer Monomerart, Copolymere auf mehreren. Anordnung und Zusammensetzung können Eigenschaften verändern. Das ist eine weitere Stellgröße neben Länge und Vernetzung. Vergleiche Strukturinformationen, statt aus einem einzigen Handelsnamen jede Materialeigenschaft abzuleiten.",
+            "en": "Homopolymers use one monomer type; copolymers several. Arrangement and composition affect properties alongside length and crosslinking. A trade name alone is insufficient."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Was unterscheidet ein Homopolymer von einem Copolymer? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "What distinguishes a homopolymer from a copolymer? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "zusammenhaenge",
+      "title": {
+        "de": "Was kannst du jetzt erklären?",
+        "en": "What can you explain now?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Zurück zur Einstiegsfrage: „Wie wird aus kleinen Molekülen eine lange Kette?“ Die Merktabelle verbindet die vier Erklärungen. Wähle zwei davon und zeige, wie sie dir beim Beantworten helfen.",
+            "en": "Return to the opening question: “How can small molecules become a long chain?” The memory table connects four explanations. Choose two and show how they help you answer it."
+          }
+        },
+        {
+          "kind": "table",
+          "caption": {
+            "de": "Vier Zusammenhänge zum Merken",
+            "en": "Four connections to remember"
+          },
+          "head": [
+            {
+              "de": "Deine Frage",
+              "en": "Your question"
+            },
+            {
+              "de": "Die wichtige Idee",
+              "en": "The important idea"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "de": "Was ist Polymerisation?",
+                "en": "What is polymerisation?"
+              },
+              {
+                "de": "Polymerisation verbindet geeignete Monomere zu Polymeren.",
+                "en": "Polymerisation joins monomers into polymers."
+              }
+            ],
+            [
+              {
+                "de": "Wie startet eine radikalische Kette?",
+                "en": "How does a radical chain start?"
+              },
+              {
+                "de": "Ein Radikal kann eine geeignete Reaktion anstoßen.",
+                "en": "A radical initiates a suitable chain reaction."
+              }
+            ],
+            [
+              {
+                "de": "Warum läuft Wachstum nicht unbegrenzt?",
+                "en": "Why does growth not continue indefinitely?"
+              },
+              {
+                "de": "Abbruchreaktionen und weitere Bedingungen begrenzen die Kette.",
+                "en": "Termination and conditions limit chains."
+              }
+            ],
+            [
+              {
+                "de": "Was unterscheidet Homo- und Copolymere?",
+                "en": "How do homopolymers and copolymers differ?"
+              },
+              {
+                "de": "Homopolymere beruhen auf einer Monomerart, Copolymere auf mehreren.",
+                "en": "Homopolymers use one monomer type; copolymers several."
+              }
+            ]
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "🧩",
+          "title": {
+            "de": "Dein nächster Schritt",
+            "en": "Your next step"
+          },
+          "text": {
+            "de": "Beantworte die Einstiegsfrage mit zwei passenden Fachbegriffen. Ergänze ein eigenes Beispiel oder eine Frage, die noch offen ist. Danach kommen die drei Abschlussaufgaben.",
+            "en": "Answer the opening question using two relevant terms. Add your own example or an unresolved question. The three final activities follow next."
+          }
+        },
+        {
+          "kind": "sources",
+          "items": [
+            {
+              "label": {
+                "de": "Hamburg: Chemie, Studienstufe",
+                "en": "Hamburg: chemistry, upper secondary"
+              },
+              "url": "https://dokumente.hamburg.de/resource/blob/123042/e19828c45238e198fc9cfc2a73777685/chemie-gyo-2022-data.pdf#page=22"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "kind": "cloze",
+      "title": {
+        "de": "1. Lückentext",
+        "en": "1. Fill in the blanks"
+      },
+      "intro": {
+        "de": "Ergänze die acht Lücken mit passenden Begriffen aus den Erklärungen. Du darfst zurückblättern.",
+        "en": "Complete the eight gaps using terms from the explanations. You may look back."
+      },
+      "text": {
+        "de": "Zur Erinnerung: ___ verbindet geeignete ___ zu Polymeren. Ein ___ kann eine geeignete Reaktion anstoßen. Start und ___ beschreiben verschiedene Schritte. ___ und weitere Bedingungen begrenzen die Kette. Reale Materialien besitzen häufig eine Verteilung von ___. ___ beruhen auf einer Monomerart, ___ auf mehreren.",
+        "en": "Remember: ___ joins ___ into polymers. A ___ initiates a suitable chain reaction. Initiation and ___ are different. ___ and conditions limit chains. Real samples often contain a distribution of ___. ___ use one monomer type; ___ several."
+      }
+    },
+    {
+      "kind": "compare",
+      "title": {
+        "de": "2. Erklären und vergleichen",
+        "en": "2. Explain and compare"
+      },
+      "intro": {
+        "de": "Erkläre den Zusammenhang in drei bis fünf Sätzen. Nutze passende Begriffe und begründe deine Antwort.",
+        "en": "Explain the connection in three to five sentences. Use relevant terms and justify your answer."
+      },
+      "text": {
+        "de": "Eine gezeichnete Polyethen-Wiederholungseinheit enthält weiterhin eine C=C-Doppelbindung zwischen den beiden Kohlenstoffatomen. Verbessere sie zum Muster –CH₂–CH₂– und erkläre die neuen Verknüpfungen zu den Nachbareinheiten.",
+        "en": "A drawn polyethylene repeat unit still contains a C=C bond between its two carbon atoms. Correct it to –CH₂–CH₂– and explain the new connections to neighbouring units."
+      }
+    },
+    {
+      "kind": "reflect",
+      "title": {
+        "de": "3. Deine Idee für den Alltag",
+        "en": "3. Your idea for everyday life"
+      },
+      "intro": {
+        "de": "Entwickle eine eigene Idee und begründe sie. Mehrere Antworten sind möglich; entscheidend ist deine nachvollziehbare Erklärung.",
+        "en": "Develop and justify your own idea. Several answers are possible; what matters is your reasoning."
+      },
+      "text": {
+        "de": "Welche Strukturinformationen braucht man für eine Materialprognose?",
+        "en": "Specify information needed before predicting a polymer’s properties."
+      }
+    }
+  ]
+}

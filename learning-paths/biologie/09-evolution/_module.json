@@ -1,0 +1,14 @@
+{
+  "key": "09-evolution",
+  "title": {
+    "de": "Wie sich Leben verändert",
+    "en": "How life changes"
+  },
+  "description": {
+    "de": "Fossilien, Verwandtschaft und die Geschichte hinter der Vielfalt.",
+    "en": "Fossils, relationships and the history behind diversity."
+  },
+  "icon": "🦎",
+  "accent": "amber",
+  "level": "sek1"
+}

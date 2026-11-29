@@ -1,0 +1,42 @@
+{
+  "pathFile": "04-echo-und-raumakustik.json",
+  "title": "Warum klingt dein Zimmer anders als eine Turnhalle?",
+  "thinkingAfter": [7, 16, 25],
+  "coverage": {
+    "screens": ["Der Schall nimmt mehr als einen Weg", "Viele Rückwürfe werden zu Nachhall", "Warum Kopfhörer Gegenschall erzeugen", "Einen Raum hörbar besser machen"],
+    "cloze": ["reflektiert", "Verzögerung", "Echo", "Nachhall", "Absorption", "Nutzung", "Interferenz", "Phase"],
+    "compare": "Absorption, Schalldämmung und aktive Geräuschunterdrückung anhand ihrer unterschiedlichen Vorgänge und Wirkungsorte vergleichen.",
+    "reflect": "Einen Raum für unterschiedliche Hörbedürfnisse mit zwei akustischen Ideen und einer sichtbaren Informationshilfe entwerfen und die Auswahl begründen."
+  },
+  "turns": [
+    "Ein Zimmer und eine leere Turnhalle können ganz unterschiedlich klingen. Was geschieht mit dem Schall, nachdem eine Stimme zu hören war?",
+    "Ein Teil erreicht das Ohr direkt. Andere Anteile treffen auf Wände, Boden oder Decke und werden reflektiert, also zurückgeworfen.",
+    "Zurückgeworfener Schall kann einen längeren Weg nehmen und später ankommen. Ist die Verzögerung groß und das Signal deutlich genug, hörst du ein getrenntes Echo.",
+    "Ein Echo ist keine neue Stimme. Auch wenn du kein Echo unterscheiden kannst, kann Schall reflektiert werden, etwa wenn Rückwürfe zu früh oder zu schwach ankommen.",
+    "Zeichne zwei Wege vom Mund einer Person zum Ohr einer anderen: einen direkten und einen über die Wand. Welcher längere Weg kommt später an?",
+    "Ein Pfeilbild hilft beim Nachdenken, beschreibt aber nicht jedes Geräusch vollständig. Unebene Flächen verteilen Schall unterschiedlich, und Hindernisse können ihn beugen.",
+    "Auch die Position von Quelle und Ohr spielt eine Rolle. Zeichnungen oder bereitgestellte Aufnahmen genügen; laute Rufe sind nicht nötig.",
+    "In einer Turnhalle gibt es oft viele Rückwürfe aus verschiedenen Richtungen. Sie kommen mit unterschiedlichen Verzögerungen an und können dicht aufeinanderfolgen.",
+    "Verschmelzen solche Rückwürfe, hören wir Nachhall. Wenn die Quelle verstummt, klingt der Schall im Raum ab, statt überall sofort zu verschwinden.",
+    "Ein einzelnes getrenntes Echo und langer Nachhall sind nicht dasselbe. Bei langer Nachhallzeit können frühere Sprachlaute spätere überlagern.",
+    "Das kann Gespräche schwerer verständlich machen. Für manche Musik kann ein gewisser Nachklang dagegen erwünscht sein; gute Akustik hängt von der Nutzung ab.",
+    "Die Nachhallzeit ist ein vereinbartes Maß für das Abklingen, nicht die Zeit bis zum Verschwinden jedes Geräuschs. Sie hängt auch von der Frequenz ab.",
+    "Möbel und schallaufnehmende Materialien verändern den Verlauf. Auch Mikrofon und Standort beeinflussen, was eine Aufnahme vom Raum einfängt.",
+    "Vergleiche einen Musikraum mit einem Raum für ruhige Gespräche. Warum könnte dieselbe akustische Veränderung für beide unterschiedlich bewertet werden?",
+    "Und wie können Kopfhörer mit zusätzlichem Schall bestimmte Geräusche verringern? Dafür betrachten wir die aktive Geräuschunterdrückung.",
+    "Mikrofone erfassen einen Teil der Umgebung. Die Elektronik erzeugt ein passendes Gegensignal, das am Ohr möglichst gegenphasig zum störenden Schall ankommt.",
+    "Das heißt: Verdichtungen des einen Signals treffen ungefähr auf Verdünnungen des anderen. Durch ihre Überlagerung kann die Druckschwankung am Ohr kleiner werden.",
+    "Dieses Beispiel heißt destruktive Interferenz. Der Gegenschall saugt nicht die gesamte Schallenergie aus dem Raum; die Verringerung ist örtlich begrenzt.",
+    "Tiefe, länger anhaltende und gut vorhersagbare Geräusche lassen sich oft leichter verringern als plötzliche oder rasch wechselnde. Räumliche Anordnung und Verzögerungen spielen mit.",
+    "Ohrpolster schirmen zusätzlich passiv ab; das ist keine aktive Interferenz. Geräuschunterdrückung ersetzt keinen geprüften Gehörschutz bei gefährlichem Lärm.",
+    "Für das Verständnis reichen gezeichnete Druckkurven. Gegenläufige Ausschläge können sich am Empfänger verringern, ohne überall im Raum Stille zu erzeugen.",
+    "Harte Flächen reflektieren Schall stark. Geeignete weiche oder poröse Materialien können einen Teil der Schallenergie aufnehmen und in innere Energie umwandeln.",
+    "Diese Aufnahme heißt Absorption. Schalldämmung soll dagegen die Schallübertragung zwischen Bereichen verringern. Sie ist nicht automatisch vollständig; Material und Frequenz spielen eine Rolle.",
+    "Vergleiche Absorption, Schalldämmung und aktive Geräuschunterdrückung. Welcher Vorgang steht jeweils im Mittelpunkt, und warum sind die drei Begriffe nicht austauschbar?",
+    "Für einen Klassenraum kannst du auf Papier weniger große freie Reflexionsflächen und geeignete Absorber planen. Auch die Anordnung der Arbeitsbereiche ist eine Überlegung wert.",
+    "Zeichne ein, wo Schall zurückgeworfen und wo ein Teil aufgenommen wird. Wie könnte dein Entwurf die Verständlichkeit von Sprache verbessern?",
+    "Wichtige Informationen sollten nicht allein vom Hören abhängen. Eine sichtbare Anzeige kann Menschen mit unterschiedlichen Hörbedürfnissen zusätzlich unterstützen.",
+    "Entwirf nun einen Raum für gemeinsames Arbeiten: Verbinde zwei akustische Ideen mit einer sichtbaren Informationshilfe und begründe deine Auswahl.",
+    "So wird Raumakustik zu einer Frage des Zuhörens und der Teilhabe. Es gibt nicht nur eine einzige gute Lösung für jeden Raum."
+  ]
+}

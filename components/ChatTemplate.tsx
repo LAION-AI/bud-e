@@ -3,6 +3,7 @@ import { chatTemplateContent } from "../internalization/content.ts";
 import { joinAudio } from "../utils/audioJoin.ts";
 import SongPlayer from "./SongPlayer.tsx";
 import ClassroomCodeContent from "./ClassroomCodeContent.tsx";
+import SpeechNotesToggle from "./SpeechNotesToggle.tsx";
 
 /* ---------- helpers ---------- */
 function downloadAudioFiles(
@@ -592,12 +593,6 @@ export default function ChatTemplate(props: {
 
   useEffect(() => {}, []);
 
-  // Language-aware defaults for the {}-button
-  const defaultSkipOn =
-    lang === "de" ? "In {} stehenden Text überspringen" : "Skip contents in {}";
-  const defaultSkipOff =
-    lang === "de" ? "Text in {} mit vorlesen" : "Read contents in {}";
-
   return (
     <div class="relative w-full">
       {/* CENTERED toolbar row: sits directly above the chat history */}
@@ -642,27 +637,7 @@ export default function ChatTemplate(props: {
             ))}
         </button>
 
-        {/* Skip JSON / { ... } blocks button */}
-        <button
-          type="button"
-          onClick={onToggleSkipCurlyBracesAction}
-          class={`px-3 py-1 rounded text-sm border transition
-            ${
-              skipCurlyBraces
-                ? "bg-purple-600 text-white border-purple-600"
-                : "bg-white text-gray-700 border-gray-300 hover:bg-gray-50"
-            }`}
-          title={
-            chatTemplateContent[lang]?.skipJsonTooltip ??
-            (lang === "de"
-              ? "Text in geschweiften Klammern { ... } beim Vorlesen überspringen."
-              : "Skip JSON / text inside { ... } when reading aloud.")
-          }
-        >
-          {skipCurlyBraces
-            ? (chatTemplateContent[lang]?.skipJsonOn ?? defaultSkipOn)
-            : (chatTemplateContent[lang]?.skipJsonOff ?? defaultSkipOff)}
-        </button>
+        <SpeechNotesToggle lang={lang} enabled={skipCurlyBraces} onToggle={onToggleSkipCurlyBracesAction} />
 
         <button
           type="button"

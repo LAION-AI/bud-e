@@ -1,0 +1,22 @@
+{"pathFile":"01-c1-q-01.json","title":"Wie zählst du Teilchen, die viel zu klein zum Zählen sind?","coverage":{"screens":["Was zählt ein Mol?","Welche Zahl verbindet Anzahl und Stoffmenge?","Ist ein Mol Wasser dasselbe wie ein Mol Wasserstoff?","Warum hilft diese Einheit?","Was kannst du jetzt erklären?"],"cloze":["Stoffmenge","Mol","Moleküle","Avogadro-Konstante","Teilchenzahl","Wasser","Reaktionsgleichungen","Volumen"],"compare":"Ein Mol Wassermoleküle und ein Mol Kohlenstoffdioxidmoleküle nach Anzahl und unterschiedlicher Masse vergleichen.","reflect":"Einen verständlichen Mol-Merksatz mit begrenzter Dutzend-Analogie formulieren."},"thinkingAfter":[5,12,18],"turns":[
+"Ein Dutzend Eier kannst du zählen. Aber wie beschreibst du eine riesige Anzahl winziger Teilchen in einer abwiegbaren Portion?",
+"Dafür gibt es die Stoffmenge mit der Einheit Mol. Sie beschreibt eine Anzahl benannter Teilchen, nicht für jeden Stoff dieselbe Masse.",
+"Ein Dutzend Eier und ein Dutzend Äpfel enthalten dieselbe Anzahl, wiegen aber nicht automatisch gleich viel. Das hilft als begrenzter Vergleich.",
+"Beim Mol musst du sagen, welche Teilchen du meinst: beispielsweise Atome, Moleküle oder Ionen. Sonst bleibt die Zähleinheit unklar.",
+"Die Avogadro-Konstante verbindet die Teilchenzahl N mit der Stoffmenge n. Ein Mol enthält eine festgelegte Anzahl der benannten Teilchen.",
+"Genau sind es sechs Komma null zwei zwei eins vier null sieben sechs mal zehn hoch dreiundzwanzig Teilchen pro Mol.",
+"Diese große Zahl erklärt, warum selbst alltägliche Stoffportionen sehr viele Teilchen enthalten. Ein Mol ist jedoch kein einzelnes Materialstück.",
+"Ein Mol Wassermoleküle und ein Mol Kohlenstoffdioxidmoleküle enthalten gleich viele Moleküle. Ihre Massen müssen trotzdem nicht gleich sein.",
+"Die Moleküle bestehen aus unterschiedlichen Atomen. Wie beim Dutzend Vergleichsgegenstände bestimmt die Anzahl allein nicht ihre Gesamtmasse.",
+"Wasser und Wasserstoff können ebenfalls bei gleicher Stoffmenge verschiedene Massen besitzen. Nenne dabei jeweils ausdrücklich die gezählte Teilchenart.",
+"Ein Wassermolekül enthält zwei Wasserstoffatome und ein Sauerstoffatom. Ein Mol Wassermoleküle ist deshalb nicht ein Mol sämtlicher enthaltener Atome.",
+"In einem Mol Wassermolekülen sind zusammen drei Mol Atome enthalten: zwei Mol Wasserstoffatome und ein Mol Sauerstoffatome.",
+"Warum ist es wichtig, Molekülanzahl und Anzahl der enthaltenen Atome nicht miteinander zu verwechseln?",
+"Reaktionsgleichungen beschreiben Verhältnisse von Teilchen und damit auch Stoffmengenverhältnisse. Im Labor lassen sich Portionen wiegen oder über Volumen beschreiben.",
+"Der Molbegriff verbindet diese Ebenen. Eine Gleichung und passende Stoffdaten sind nötig, bevor aus einer Teilchenzahl eine Masse wird.",
+"Formuliere einen eigenen Merksatz mit dem Dutzendvergleich. Wo endet die Analogie, und warum braucht die Aussage eine Teilchenart?",
+"Vergleiche nochmals ein Mol Wasser- und ein Mol Kohlenstoffdioxidmoleküle. Was bleibt gleich, und was kann verschieden sein?",
+"Beantworte die Eingangsfrage mit zwei Fachbegriffen und ergänze ein Beispiel oder eine offene Frage.",
+"Im Lückentext helfen Stoffmenge, Mol, Moleküle, Avogadro-Konstante, Teilchenzahl, Wasser, Reaktionsgleichungen und Volumen.",
+"So wird eine gewaltige Teilchenzahl als handhabbare Stoffmenge beschrieben, ohne Anzahl und Masse zu derselben Größe zu erklären."
+]}

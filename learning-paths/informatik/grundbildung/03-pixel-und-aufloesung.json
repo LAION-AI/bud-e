@@ -1,0 +1,629 @@
+{
+  "key": "pixels-and-resolution",
+  "title": {
+    "de": "Pixel und Auflösung",
+    "en": "Pixels and resolution"
+  },
+  "summary": {
+    "de": "Warum YouTube bei schlechtem Empfang plötzlich matschig aussieht, warum Minecraft so klotzig ist und was 4K eigentlich bedeutet.",
+    "en": "Why YouTube suddenly looks mushy on a bad connection, why Minecraft is so blocky, and what 4K actually means."
+  },
+  "icon": "🟦",
+  "accent": "sky",
+  "minutes": 12,
+  "podcast": {
+    "src": "/learning-audio/grundbildung-pixels-and-resolution-de.mp3",
+    "language": "de",
+    "filename": "pixels-and-resolution.mp3",
+    "transcript": "/learning-audio/grundbildung-pixels-and-resolution-de.txt",
+    "durationSeconds": 330.936
+  },
+  "screens": [
+    {
+      "key": "what-is-a-pixel",
+      "title": {
+        "de": "Ein Bild aus Kästchen",
+        "en": "A picture made of squares"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Geh mit der Nase ganz nah an deinen Bildschirm. Näher. Irgendwann verschwindet das Bild und übrig bleiben winzige leuchtende Kästchen in Rot, Grün und Blau. Genau daraus besteht alles, was du je auf einem Bildschirm gesehen hast.",
+            "en": "Put your nose right up against your screen. Closer. At some point the picture disappears and all that is left are tiny glowing squares in red, green and blue. Everything you have ever seen on a screen is made of exactly that."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Ein solches Kästchen heißt Pixel - das Wort ist eine Abkürzung für \"picture element\", also Bildelement. Ein Pixel kann genau eine Farbe zeigen, mehr nicht. Ein Bild entsteht erst dadurch, dass sehr viele Pixel nebeneinander liegen und dein Auge sie aus normaler Entfernung nicht mehr einzeln auseinanderhalten kann.",
+            "en": "One such square is called a pixel - the word is short for \"picture element\". A pixel can show exactly one colour, nothing more. A picture only comes about because a great many pixels lie side by side and, at normal distance, your eye can no longer tell them apart."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "icon": "📐",
+          "title": {
+            "de": "Auflösung",
+            "en": "Resolution"
+          },
+          "text": {
+            "de": "Die Auflösung sagt, wie viele Pixel ein Bild hat: Breite mal Höhe. Ein Full-HD-Bild ist 1920 Pixel breit und 1080 Pixel hoch. 1920 × 1080 macht 2.073.600 Pixel - über zwei Millionen kleine Farbkästchen, und zwar 30- oder 60-mal in jeder Sekunde neu gesetzt, während du ein Video anschaust.",
+            "en": "The resolution says how many pixels a picture has: width times height. A Full HD picture is 1920 pixels wide and 1080 pixels tall. 1920 × 1080 makes 2,073,600 pixels - over two million little colour squares, redrawn 30 or 60 times every second while you watch a video."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Wo du Pixel richtig gut sehen kannst, ohne dir die Nase platt zu drücken: in Minecraft. Die Standardtexturen des Spiels sind 16 × 16 Pixel groß - das sind 256 Pixel für eine ganze Grasblockseite. Ein einziges Bild in 4K hat mehr als 8 Millionen Pixel, also über 32.000 solcher Minecraft-Texturen. Die Klötzchenoptik ist keine technische Not, sondern eine Entscheidung: Sie ist wiedererkennbar, sie ist schnell zu zeichnen, und jeder kann eigene Texturen malen.",
+            "en": "Somewhere you can see pixels really well without flattening your nose: Minecraft. The game's default textures are 16 × 16 pixels - that is 256 pixels for a whole side of a grass block. A single 4K image has more than 8 million pixels, so over 32,000 such Minecraft textures. The blocky look is not a technical necessity but a decision: it is recognisable, it is quick to draw, and anyone can paint their own textures."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "fact",
+          "icon": "🔤",
+          "title": {
+            "de": "Das \"p\" bedeutet nicht Pixel",
+            "en": "The \"p\" does not mean pixel"
+          },
+          "text": {
+            "de": "Bei 1080p steht die Zahl nur für die Höhe in Pixeln, und das p für \"progressive\" - das heißt, jedes Bild wird komplett übertragen und nicht in zwei Hälften wie beim alten Fernsehen. Die Breite ergibt sich aus dem Seitenverhältnis: bei 16:9 sind das 1920.",
+            "en": "In 1080p the number is only the height in pixels, and the p stands for \"progressive\" - meaning every frame is transmitted completely rather than in two halves as on old television. The width follows from the aspect ratio: at 16:9 that is 1920."
+          }
+        }
+      ]
+    },
+    {
+      "key": "colour-depth",
+      "title": {
+        "de": "Von Schwarz-Weiß zu 16,7 Millionen Farben",
+        "en": "From black and white to 16.7 million colours"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Ein Pixel muss seine Farbe irgendwo speichern - und zwar in Bits. Wie viele Bits pro Pixel zur Verfügung stehen, nennt man Farbtiefe. Und weil du aus dem Lernpfad über Bits und Bytes schon weißt, dass jedes zusätzliche Bit die Anzahl der Werte verdoppelt, kannst du die ganze Geschichte der Bildschirmfarben jetzt selbst nachrechnen.",
+            "en": "A pixel has to store its colour somewhere - in bits. How many bits are available per pixel is called colour depth. And since you already know from the bits and bytes path that every extra bit doubles the number of values, you can now work out the entire history of screen colour yourself."
+          }
+        },
+        {
+          "kind": "table",
+          "highlightFirst": true,
+          "caption": {
+            "de": "Jede Zeile hat mehr Bits pro Pixel - und damit doppelt so viele Farben pro zusätzlichem Bit.",
+            "en": "Each row has more bits per pixel - and so twice as many colours per extra bit."
+          },
+          "head": [
+            {
+              "de": "Farbtiefe",
+              "en": "Colour depth"
+            },
+            {
+              "de": "Farben",
+              "en": "Colours"
+            },
+            {
+              "de": "Typisch für",
+              "en": "Typical of"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "de": "1 Bit",
+                "en": "1 bit"
+              },
+              {
+                "de": "2",
+                "en": "2"
+              },
+              {
+                "de": "Schwarz oder Weiß - Apple Macintosh, 1984",
+                "en": "black or white - Apple Macintosh, 1984"
+              }
+            ],
+            [
+              {
+                "de": "4 Bit",
+                "en": "4 bits"
+              },
+              {
+                "de": "16",
+                "en": "16"
+              },
+              {
+                "de": "frühe PC-Grafikkarten (CGA, EGA)",
+                "en": "early PC graphics cards (CGA, EGA)"
+              }
+            ],
+            [
+              {
+                "de": "8 Bit",
+                "en": "8 bits"
+              },
+              {
+                "de": "256",
+                "en": "256"
+              },
+              {
+                "de": "VGA ab 1987 - die Zeit der Pixelkunst",
+                "en": "VGA from 1987 - the age of pixel art"
+              }
+            ],
+            [
+              {
+                "de": "16 Bit",
+                "en": "16 bits"
+              },
+              {
+                "de": "65.536",
+                "en": "65,536"
+              },
+              {
+                "de": "\"High Color\", 1990er Jahre",
+                "en": "\"high colour\", 1990s"
+              }
+            ],
+            [
+              {
+                "de": "24 Bit",
+                "en": "24 bits"
+              },
+              {
+                "de": "16.777.216",
+                "en": "16,777,216"
+              },
+              {
+                "de": "\"True Color\" - Standard bis heute",
+                "en": "\"true colour\" - the standard to this day"
+              }
+            ],
+            [
+              {
+                "de": "30 Bit",
+                "en": "30 bits"
+              },
+              {
+                "de": "1.073.741.824",
+                "en": "1,073,741,824"
+              },
+              {
+                "de": "HDR mit 10 Bit je Grundfarbe",
+                "en": "HDR with 10 bits per primary colour"
+              }
+            ]
+          ]
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Die berühmten 16,7 Millionen Farben kommen so zustande: Jedes Pixel mischt seine Farbe aus Rot, Grün und Blau. Bekommt jede dieser drei Grundfarben ein ganzes Byte, also 256 Helligkeitsstufen, dann sind es 256 × 256 × 256 = 16.777.216 mögliche Mischungen. Das ist mehr, als das menschliche Auge unterscheiden kann - deshalb heißt es \"True Color\", echte Farbe.",
+            "en": "The famous 16.7 million colours come about like this: every pixel mixes its colour from red, green and blue. Give each of these three primaries a whole byte, that is 256 brightness levels, and you get 256 × 256 × 256 = 16,777,216 possible mixtures. That is more than the human eye can tell apart - hence the name \"true colour\"."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "fact",
+          "icon": "🟢",
+          "title": {
+            "de": "Grün bekommt ein Bit geschenkt",
+            "en": "Green gets a bonus bit"
+          },
+          "text": {
+            "de": "Bei der 16-Bit-Farbtiefe geht die Rechnung nicht glatt auf: 16 Bit lassen sich nicht in drei gleiche Teile teilen. Also bekommen Rot und Blau je 5 Bit und Grün 6 Bit. Der Grund ist dein Auge: Es unterscheidet Grüntöne feiner als Rot- oder Blautöne. Die Technik richtet sich nach der Biologie.",
+            "en": "With 16 bit colour the maths does not divide evenly: 16 bits cannot be split into three equal parts. So red and blue get 5 bits each and green gets 6. The reason is your eye: it distinguishes shades of green more finely than shades of red or blue. The technology follows the biology."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Und HDR? Dort bekommt jede Grundfarbe 10 statt 8 Bit, also 1024 Stufen statt 256. Das ergibt gut eine Milliarde Farben. Wichtiger als die schiere Zahl ist aber, dass HDR-Bildschirme hellere Lichter und dunklere Schatten gleichzeitig darstellen können - eine Sonne, die wirklich blendet, und daneben Schatten, in denen man noch etwas erkennt.",
+            "en": "And HDR? There each primary gets 10 bits instead of 8, so 1024 levels instead of 256. That gives a good billion colours. More important than the sheer number, though, is that HDR screens can show brighter highlights and darker shadows at the same time - a sun that really dazzles, and next to it shadows in which you can still make things out."
+          }
+        }
+      ]
+    },
+    {
+      "key": "144p-to-4k",
+      "title": {
+        "de": "Von 144p bis 4K - und was das für dein Datenvolumen heißt",
+        "en": "From 144p to 4K - and what it does to your data"
+      },
+      "blocks": [
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Du kennst die Situation: Das Video läuft, der Zug fährt in einen Tunnel, und plötzlich sieht dein Lieblings-Video aus wie ein Aquarell im Regen. YouTube hat gerade die Auflösung heruntergeschaltet, damit das Video überhaupt weiterläuft. Ein niedrig aufgelöstes Bild hat weniger Pixel, also weniger Daten, also kommt es auch durch eine schlechte Verbindung.",
+            "en": "You know the situation: the video is playing, the train enters a tunnel, and suddenly your favourite clip looks like a watercolour in the rain. YouTube has just dropped the resolution so the video keeps playing at all. A low resolution picture has fewer pixels, so less data, so it gets through a bad connection."
+          }
+        },
+        {
+          "kind": "table",
+          "highlightFirst": true,
+          "caption": {
+            "de": "Die Pixelzahlen sind ausgerechnet: Breite mal Höhe. Der Sprung von Full HD zu 4K vervierfacht die Pixel, weil sich Breite und Höhe beide verdoppeln.",
+            "en": "The pixel counts are simply width times height. The jump from Full HD to 4K quadruples the pixels, because width and height both double."
+          },
+          "head": [
+            {
+              "de": "Name",
+              "en": "Name"
+            },
+            {
+              "de": "Auflösung",
+              "en": "Resolution"
+            },
+            {
+              "de": "Pixel insgesamt",
+              "en": "Total pixels"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "de": "144p",
+                "en": "144p"
+              },
+              {
+                "de": "256 × 144",
+                "en": "256 × 144"
+              },
+              {
+                "de": "36.864",
+                "en": "36,864"
+              }
+            ],
+            [
+              {
+                "de": "360p",
+                "en": "360p"
+              },
+              {
+                "de": "640 × 360",
+                "en": "640 × 360"
+              },
+              {
+                "de": "230.400",
+                "en": "230,400"
+              }
+            ],
+            [
+              {
+                "de": "480p (SD)",
+                "en": "480p (SD)"
+              },
+              {
+                "de": "854 × 480",
+                "en": "854 × 480"
+              },
+              {
+                "de": "409.920",
+                "en": "409,920"
+              }
+            ],
+            [
+              {
+                "de": "720p (HD)",
+                "en": "720p (HD)"
+              },
+              {
+                "de": "1280 × 720",
+                "en": "1280 × 720"
+              },
+              {
+                "de": "921.600",
+                "en": "921,600"
+              }
+            ],
+            [
+              {
+                "de": "1080p (Full HD)",
+                "en": "1080p (Full HD)"
+              },
+              {
+                "de": "1920 × 1080",
+                "en": "1920 × 1080"
+              },
+              {
+                "de": "2.073.600",
+                "en": "2,073,600"
+              }
+            ],
+            [
+              {
+                "de": "1440p (QHD)",
+                "en": "1440p (QHD)"
+              },
+              {
+                "de": "2560 × 1440",
+                "en": "2560 × 1440"
+              },
+              {
+                "de": "3.686.400",
+                "en": "3,686,400"
+              }
+            ],
+            [
+              {
+                "de": "2160p (4K UHD)",
+                "en": "2160p (4K UHD)"
+              },
+              {
+                "de": "3840 × 2160",
+                "en": "3840 × 2160"
+              },
+              {
+                "de": "8.294.400",
+                "en": "8,294,400"
+              }
+            ],
+            [
+              {
+                "de": "4320p (8K UHD)",
+                "en": "4320p (8K UHD)"
+              },
+              {
+                "de": "7680 × 4320",
+                "en": "7680 × 4320"
+              },
+              {
+                "de": "33.177.600",
+                "en": "33,177,600"
+              }
+            ]
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "note",
+          "icon": "🧮",
+          "title": {
+            "de": "Ein Vergleich, der hängen bleibt",
+            "en": "A comparison that sticks"
+          },
+          "text": {
+            "de": "Ein 144p-Bild hat knapp 37.000 Pixel. Ein 4K-Bild hat über 8,29 Millionen. Das ist mehr als das 225-fache. Kein Wunder, dass das eine nach Matsch aussieht und das andere nach Fensterscheibe.",
+            "en": "A 144p frame has just under 37,000 pixels. A 4K frame has over 8.29 million. That is more than 225 times as many. No wonder one looks like mush and the other like a window pane."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Mehr Pixel bedeuten mehr Daten, und das merkst du an deinem Datenvolumen. Netflix gibt für die höchste Qualitätsstufe an: rund 1 Gigabyte pro Stunde in SD, etwa 3 Gigabyte pro Stunde in HD und etwa 7 Gigabyte pro Stunde in Ultra HD. Wer also eine Serienstaffel unterwegs in 4K schaut, ist sein Monatsvolumen schneller los, als die Folge zu Ende ist.",
+            "en": "More pixels mean more data, and you notice that in your data allowance. Netflix states for its highest quality setting: around 1 gigabyte per hour in SD, about 3 gigabytes per hour in HD and about 7 gigabytes per hour in Ultra HD. So watching a season on the move in 4K burns through a monthly allowance faster than the episode ends."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Deshalb empfiehlt YouTube auch je nach Auflösung ganz unterschiedliche Datenraten beim Hochladen: 1 Megabit pro Sekunde reichen für 360p, für 1080p sind es 8 Megabit, für 4K 35 bis 45 Megabit und für 8K bis zu 160 Megabit pro Sekunde. Zwischen dem kleinsten und dem größten Format liegt ungefähr der Faktor 100.",
+            "en": "That is also why YouTube recommends wildly different upload data rates depending on resolution: 1 megabit per second is enough for 360p, 1080p wants 8 megabits, 4K needs 35 to 45 megabits and 8K up to 160 megabits per second. Between the smallest and the largest format lies roughly a factor of 100."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "icon": "👀",
+          "title": {
+            "de": "Wann lohnt sich 4K überhaupt?",
+            "en": "When is 4K worth it at all?"
+          },
+          "text": {
+            "de": "Das hängt davon ab, wie groß der Bildschirm ist und wie weit du weg sitzt. Auf einem Handydisplay aus einem halben Meter Entfernung siehst du zwischen Full HD und 4K kaum einen Unterschied - dein Auge kann die einzelnen Pixel längst nicht mehr trennen. Auf einem großen Fernseher aus zwei Metern schon eher. Die Technik ist also nicht immer besser, nur weil die Zahl größer ist.",
+            "en": "It depends on how big the screen is and how far away you sit. On a phone display at half a metre you can barely tell Full HD from 4K - your eye stopped resolving individual pixels long ago. On a large TV at two metres you might. So the technology is not automatically better just because the number is bigger."
+          }
+        }
+      ]
+    },
+    {
+      "key": "retro-pixels",
+      "title": {
+        "de": "Warum Super Mario so klotzig aussieht",
+        "en": "Why Super Mario looks so blocky"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Wenn du ein altes Super-Mario-Spiel neben ein heutiges Spiel stellst, sieht Mario aus, als wäre er aus Legosteinen gebaut. Das lag nicht an fehlendem Talent der Entwickler, sondern an der Hardware - und wenn du weißt, wie eng die war, wirst du diese Spiele mit anderen Augen sehen.",
+            "en": "Put an old Super Mario game next to a modern one and Mario looks as if he were built from Lego bricks. That was not for lack of talent among the developers but down to the hardware - and once you know how tight it was, you will look at those games differently."
+          }
+        },
+        {
+          "kind": "stats",
+          "entries": [
+            {
+              "value": "256 × 240",
+              "label": {
+                "de": "Auflösung des NES",
+                "en": "NES resolution"
+              },
+              "hint": {
+                "de": "rund 61.000 Pixel - weniger als zwei 144p-Bilder",
+                "en": "about 61,000 pixels - fewer than two 144p frames"
+              }
+            },
+            {
+              "value": "25",
+              "label": {
+                "de": "Farben gleichzeitig auf dem Bildschirm",
+                "en": "colours on screen at once"
+              },
+              "hint": {
+                "de": "aus einer Hardwarepalette von etwa 54",
+                "en": "from a hardware palette of about 54"
+              }
+            },
+            {
+              "value": "160 × 144",
+              "label": {
+                "de": "Game Boy, 1989",
+                "en": "Game Boy, 1989"
+              },
+              "hint": {
+                "de": "23.040 Pixel in vier Graustufen",
+                "en": "23,040 pixels in four shades of grey"
+              }
+            }
+          ]
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Ein Bild auf dem NES hatte also ungefähr so viele Pixel wie ein Achtel eines heutigen Handyfotos - und nur 25 Farben gleichzeitig. Wenn Marios Mütze, sein Hemd und die Wolken am Himmel dieselbe Farbe haben, ist das kein Zufall: Es war schlicht keine andere übrig. Übrigens sind Marios berühmte Latzhose und die Mütze auch deshalb so markant, weil man mit wenigen Pixeln und wenigen Farben eine Figur bauen musste, die man sofort erkennt.",
+            "en": "So a frame on the NES had roughly as many pixels as an eighth of a modern phone photo - and only 25 colours at once. When Mario's cap, his shirt and the clouds in the sky share a colour, that is no coincidence: there simply was no other one left. Incidentally, Mario's famous dungarees and cap are so distinctive partly because a character had to be instantly recognisable using few pixels and few colours."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Heute ist die Grenze nicht mehr die Anzahl der Pixel, sondern was man mit ihnen anstellt: Licht, Spiegelungen, Schatten, Wasser, Haare. Und trotzdem gibt es einen ganzen Zweig von Spielen, die absichtlich pixelig aussehen - weil dieser Stil eine eigene Schönheit hat, so wie ein Mosaik oder ein Kreuzstichbild. Minecraft ist das bekannteste Beispiel: das meistverkaufte Videospiel der Welt, gebaut aus Texturen von 16 × 16 Pixeln.",
+            "en": "Today the limit is no longer the number of pixels but what you do with them: light, reflections, shadows, water, hair. And yet there is a whole branch of games that look pixelated on purpose - because the style has a beauty of its own, like a mosaic or a cross stitch picture. Minecraft is the best known example: the best selling video game in the world, built from 16 × 16 pixel textures."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "tip",
+          "icon": "🎨",
+          "title": {
+            "de": "Zum Selbstausprobieren",
+            "en": "Something to try yourself"
+          },
+          "text": {
+            "de": "Zeichne auf kariertem Papier ein Herz, ein Smiley oder deinen Anfangsbuchstaben in ein Raster von 8 × 8 Kästchen - jedes Kästchen darf nur ganz ausgemalt oder ganz leer sein. Du wirst merken: Genau so haben Menschen in den 1980er Jahren Spielfiguren gebaut. 8 × 8 sind 64 Pixel, und mit 1 Bit pro Pixel passt dein Bild in 8 Byte.",
+            "en": "On squared paper, draw a heart, a smiley or your initial into a grid of 8 × 8 squares - each square may only be fully filled or fully empty. You will notice: this is exactly how people built game characters in the 1980s. 8 × 8 is 64 pixels, and at 1 bit per pixel your picture fits into 8 bytes."
+          }
+        },
+        {
+          "kind": "paragraph",
+          "text": {
+            "de": "Am Ende ist ein Bildschirm nur ein sehr großes kariertes Blatt, auf dem sehr schnell sehr viele Kästchen ausgemalt werden. Wenn du das einmal so siehst, verlierst du ein bisschen Zauber - und gewinnst dafür das gute Gefühl, zu verstehen, was da eigentlich passiert.",
+            "en": "In the end a screen is just a very large piece of squared paper on which very many squares get filled in very quickly. Once you see it that way you lose a little magic - and in exchange you gain the good feeling of understanding what is actually going on."
+          }
+        },
+        {
+          "kind": "sources",
+          "items": [
+            {
+              "label": {
+                "de": "YouTube-Hilfe: empfohlene Datenraten je Auflösung",
+                "en": "YouTube help: recommended bitrates per resolution"
+              },
+              "url": "https://support.google.com/youtube/answer/1722171"
+            },
+            {
+              "label": {
+                "de": "YouTube-Hilfe: unterstützte Video-Auflösungen",
+                "en": "YouTube help: supported video resolutions"
+              },
+              "url": "https://support.google.com/youtube/answer/6375112"
+            },
+            {
+              "label": {
+                "de": "Netflix-Hilfe: Datenverbrauch je Qualitätsstufe",
+                "en": "Netflix help: data usage per quality setting"
+              },
+              "url": "https://help.netflix.com/de/node/87"
+            },
+            {
+              "label": {
+                "de": "Wikipedia: Farbtiefe (1 Bit bis 30 Bit)",
+                "en": "Wikipedia: colour depth (1 bit to 30 bits)"
+              },
+              "url": "https://en.wikipedia.org/wiki/Color_depth"
+            },
+            {
+              "label": {
+                "de": "Wikipedia: Video Graphics Array (VGA, 1987)",
+                "en": "Wikipedia: Video Graphics Array (VGA, 1987)"
+              },
+              "url": "https://en.wikipedia.org/wiki/Video_Graphics_Array"
+            },
+            {
+              "label": {
+                "de": "NESdev-Wiki: Farbpalette des NES",
+                "en": "NESdev wiki: the NES colour palette"
+              },
+              "url": "https://www.nesdev.org/wiki/PPU_palettes"
+            },
+            {
+              "label": {
+                "de": "Wikipedia: Game Boy - 160 × 144 Pixel, vier Graustufen",
+                "en": "Wikipedia: Game Boy - 160 × 144 pixels, four shades"
+              },
+              "url": "https://en.wikipedia.org/wiki/Game_Boy"
+            },
+            {
+              "label": {
+                "de": "Minecraft-Wiki: Standardtexturen mit 16 × 16 Pixeln",
+                "en": "Minecraft wiki: default textures at 16 × 16 pixels"
+              },
+              "url": "https://minecraft.wiki/w/Texture_pack"
+            },
+            {
+              "label": {
+                "de": "Apple History: Macintosh 128K mit 512 × 342 Pixeln",
+                "en": "Apple History: Macintosh 128K with 512 × 342 pixels"
+              },
+              "url": "https://apple-history.com/128k"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "kind": "cloze",
+      "title": {
+        "de": "1. Lückentext: vom Kästchen zum 4K-Bild",
+        "en": "1. Fill in the blanks: from a little square to a 4K picture"
+      },
+      "intro": {
+        "de": "Setze die fehlenden Wörter ein.",
+        "en": "Fill in the missing words."
+      },
+      "text": {
+        "de": "Ein einzelnes Bildkästchen auf dem Bildschirm heißt ___ - kurz für \"picture element\". Wie viele davon ein Bild hat, sagt die ___: Sie wird angegeben als Breite mal ___. Ein Full-HD-Bild misst 1920 mal ___ Pixel. Welche Farbe ein Pixel zeigen kann, hängt davon ab, wie viele ___ dafür zur Verfügung stehen; das nennt man ___. Bekommt jede der drei Grundfarben Rot, ___ und Blau ein ganzes Byte, ergibt das die berühmten 16,7 Millionen Farben. Bei schlechter Verbindung schaltet YouTube auf ___ herunter, die schlechteste Stufe. Mehr Pixel bedeuten immer auch mehr ___, und das merkst du an deinem Datenvolumen.",
+        "en": "A single little square on the screen is called a ___ - short for \"picture element\". How many of them a picture has is given by its ___: written as width times ___. A full HD picture measures 1920 by ___ pixels. Which colour a pixel can show depends on how many ___ are available for it; this is called ___. If each of the three primary colours red, ___ and blue gets a whole byte, that gives the famous 16.7 million colours. On a poor connection YouTube drops down to ___, the worst step there is. More pixels always mean more ___ as well, and you notice that in your data allowance."
+      }
+    },
+    {
+      "kind": "compare",
+      "title": {
+        "de": "2. Vergleiche: dasselbe Problem, vierzig Jahre auseinander",
+        "en": "2. Compare: the same problem, forty years apart"
+      },
+      "intro": {
+        "de": "Setze zwei Grenzen zueinander in Beziehung, die auf den ersten Blick nichts miteinander zu tun haben.",
+        "en": "Relate two limits to each other that look unconnected at first glance."
+      },
+      "text": {
+        "de": "Mario sah auf dem NES klotzig aus, weil die Konsole nur 256 mal 240 Pixel und 25 Farben gleichzeitig darstellen konnte. Heute ist die Auflösung praktisch kein Problem mehr - dafür schaltet dein Handy im Zug auf 144p herunter. Beschreibe, was die beiden Situationen gemeinsam haben und wodurch sie sich unterscheiden. Welche Grenze war es damals, welche ist es heute? Und warum kommt am Ende in beiden Fällen ein gröberes Bild heraus?",
+        "en": "Mario looked blocky on the NES because the console could only show 256 by 240 pixels and 25 colours at once. Today resolution is barely a problem - and yet your phone drops to 144p on the train. Describe what the two situations have in common and where they differ. Which limit was it back then, which is it today? And why does a coarser picture come out at the end in both cases?"
+      },
+      "hint": {
+        "de": "Beide Male fehlt etwas, aber nicht dasselbe. Überlege, wo die Daten jeweils herkommen müssen.",
+        "en": "Something is missing in both cases, but not the same thing. Think about where the data has to come from each time."
+      }
+    },
+    {
+      "kind": "reflect",
+      "title": {
+        "de": "3. Zum Nachdenken: warum wählt jemand freiwillig Klötzchen?",
+        "en": "3. Something to think about: why would anyone choose blocks on purpose?"
+      },
+      "intro": {
+        "de": "Diese Frage hat viele mögliche Antworten.",
+        "en": "This question has many possible answers."
+      },
+      "text": {
+        "de": "Minecraft könnte längst fotorealistisch aussehen - es sieht trotzdem aus wie aus Klötzchen gebaut, und Millionen Menschen lieben es genau dafür. Auch viele neue Spiele werden absichtlich pixelig gestaltet. Woran liegt das? Und was sagt das darüber aus, was ein Bild eigentlich schön oder gut macht - fällt dir das auch außerhalb von Spielen ein, in Musik, Kleidung oder Fotos?",
+        "en": "Minecraft could have looked photorealistic long ago - it still looks as though it were built from blocks, and millions of people love it for exactly that. Plenty of new games are made deliberately pixelated too. Why is that? And what does it say about what actually makes an image beautiful or good - can you think of the same thing outside games, in music, clothes or photographs?"
+      }
+    }
+  ]
+}

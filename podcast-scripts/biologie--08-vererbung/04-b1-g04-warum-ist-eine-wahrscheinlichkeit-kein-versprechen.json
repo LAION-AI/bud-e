@@ -1,0 +1,35 @@
+{
+  "pathFile": "04-b1-g-04.json",
+  "title": "Warum ist eine Wahrscheinlichkeit kein Versprechen?",
+  "coverage": {
+    "screens": ["Müssen vier Samen das Verhältnis genau zeigen?", "Was bedeutet dominant?", "Wie liest du die Kombinationen?", "Warum reichen einfache Regeln nicht immer?", "Was kannst du jetzt erklären?"],
+    "cloze": ["Kreuzungsschema", "Zufall", "Phänotyp", "Genotyp", "homozygot", "heterozygot", "Mendel", "Umwelt"],
+    "compare": "Das fiktive Kreuzungsschema Aa mal Aa und mögliche Abweichungen bei vier Nachkommen erklären.",
+    "reflect": "Eine Werbebehauptung über garantiert genaue Anteile korrigieren und Wahrscheinlichkeit erklären."
+  },
+  "thinkingAfter": [5, 12, 19],
+  "turns": [
+    "Vier Samen liegen vor uns. Muss ihre Entwicklung genau das zeigen, was ein Kreuzungsschema als Verhältnis angibt?",
+    "Nein, denn ein Schema zeigt mögliche Kombinationen und ihre Wahrscheinlichkeiten. Es verspricht keine feste Verteilung in jeder kleinen Gruppe.",
+    "Besonders bei wenigen Samen kann der Zufall auffällige Abweichungen erzeugen. Theoretische Erwartung und konkrete Beobachtung sind unterschiedliche Aussagen.",
+    "Überleg einen Moment: Wie würdest du erklären, dass vier einzelne Ergebnisse nicht genau dem Verhältnis entsprechen müssen?",
+    "Dafür brauchen wir ein paar Begriffe. Ein Allel ist hier eine Variante eines Gens, die wir im Modell betrachten.",
+    "Genotyp bezeichnet die genetische Kombination. Der Phänotyp ist die betrachtete Merkmalsausprägung, die wir beobachten oder beschreiben.",
+    "In einem einfachen dominant-rezessiven Modell prägt das dominante Allel den betrachteten Phänotyp auch neben einem rezessiven Allel.",
+    "Dominant heißt dabei weder besser noch häufiger. Es beschreibt nur diese Beziehung zwischen Allelen für das betrachtete Merkmal.",
+    "Nehmen wir erfundene Pflanzen und kreuzen im Modell beide Male die Kombination A klein a mit A klein a.",
+    "Das große A steht hier für das dominante, das kleine a für das rezessive Allel. Jede Keimzelle trägt einen möglichen Beitrag.",
+    "Zeilen und Spalten des Schemas stehen für diese elterlichen Beiträge. In jedem Feld kombinierst du einen Beitrag mit dem anderen.",
+    "So entstehen die Felder großes A großes A, großes A kleines a, nochmals großes A kleines a und kleines a kleines a.",
+    "Gleiche Allele nennt man homozygot, unterschiedliche heterozygot. Welche Felder sind gleichartig und welche gemischt? Denk kurz selbst nach.",
+    "Unter den Modellannahmen sind die vier Felder gleich wahrscheinlich. Drei tragen den dominanten Phänotyp, eines den rezessiven.",
+    "Das ergibt im Modell drei zu eins für die Phänotypen. Aber vier tatsächliche Nachkommen müssen keineswegs genau drei zu eins ergeben.",
+    "Ein Schema ist nur so hilfreich wie seine Annahmen über den Erbgang. Eine klare Zahl beweist diese Annahmen nicht.",
+    "Mendel untersuchte geeignete Merkmale systematisch. Doch viele menschliche Eigenschaften hängen von mehreren Genen und von Umwelteinflüssen ab.",
+    "Deshalb wäre das einfache Schema keine zuverlässige Vorhersage für Persönlichkeit oder Begabung einer bestimmten Person. Wir verwenden erfundene Pflanzenmerkmale.",
+    "Kehren wir zur Eingangsfrage zurück: Verbinde zwei Fachbegriffe mit deiner Erklärung und ergänze ein Beispiel oder eine offene Frage.",
+    "Im Lückentext helfen dir Kreuzungsschema, Zufall, Phänotyp und Genotyp. Denke auch an homozygot, heterozygot, Mendel und Umwelt.",
+    "Für den Vergleich erkläre das Schema mit den vier Feldern und begründe in eigenen Worten mögliche Abweichungen bei vier Nachkommen.",
+    "Zum Schluss verbessere eine Werbung, die genaue Anteile bei vier Nachkommen immer verspricht. Was sagt eine Wahrscheinlichkeit stattdessen aus?"
+  ]
+}

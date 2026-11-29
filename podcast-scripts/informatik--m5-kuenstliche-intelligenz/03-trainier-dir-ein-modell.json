@@ -1,0 +1,51 @@
+{
+  "pathFile": "03-trainier-dir-ein-modell.json",
+  "title": "Trainier dir ein Modell",
+  "thinkingAfter": [
+    8,
+    18
+  ],
+  "coverage": {
+    "screens": [
+      "In zehn Minuten zum eigenen Modell",
+      "Der Test, der wehtut",
+      "Was gute Beispiele ausmacht",
+      "Dein Modell, deine Verantwortung"
+    ],
+    "cloze": [
+      "Kategorien",
+      "Beispiele",
+      "Wahrscheinlichkeit",
+      "beigebracht",
+      "Kategorie",
+      "Beispielen",
+      "Hintergrund",
+      "Schnee",
+      "beantworten"
+    ],
+    "compare": "Trainiere dasselbe Modell zweimal. Fassung A: Alle Bilder der ersten Kategorie vor einem hellen Hintergrund, alle der zweiten vor einem dunklen. Fassung B: Für beide Kategorien Bilder vor beiden Hintergründen, aus verschiedenen Winkeln. Teste beide Fassungen mit denselben zehn Situationen und notiere, wie oft jede richtig lag. Beschreibe danach, worauf Fassung A tatsächlich geachtet hat, und erkläre, warum sie beim ersten Ausprobieren trotzdem gut aussah. Zeig zum Schluss beiden Fassungen etwas völlig Fremdes und halte fest, was sie antworten.",
+    "reflect": "Dein Modell brauchte dreißig Bilder je Kategorie, große Modelle brauchen Millionen. Ein Kind, dem man einmal ein Zebra zeigt, erkennt danach jedes Zebra - auf einem Foto, als Zeichnung, als Plüschtier. Überleg, was Menschen dabei mitbringen, das ein Modell nicht hat. Und dann die andere Richtung: Gibt es etwas, das du erst nach vielen hundert Wiederholungen gelernt hast - und war es dieselbe Art von Lernen?"
+  },
+  "turns": [
+    "Du trainierst eine Bilderkennung und sie scheint sofort großartig zu funktionieren. Dann wechselst du den Hintergrund, und plötzlich ist alles falsch. Hat sie wirklich den Gegenstand gelernt oder etwas ganz anderes?",
+    "Im Lernpfad kannst du ein kleines eigenes Bildmodell ausprobieren. Du legst Kategorien an und sammelst Beispiele. Verwende unpersönliche Gegenstände oder Hände statt erkennbarer Gesichter und privater Dinge.",
+    "Wenn das Werkzeug Kamerazugriff verlangt, prüfe den angezeigten Hinweis und frage bei Unsicherheit die Lehrkraft. Du musst keine privaten Aufnahmen veröffentlichen, um maschinelles Lernen zu verstehen.",
+    "Für einen einfachen Start brauchst du zwei klar unterscheidbare Kategorien. Sammle ungefähr dreißig unterschiedliche Beispiele je Kategorie, wie im Lernpfad beschrieben. Unterschiedlich ist hier wichtiger als bloß sehr oft dasselbe Bild.",
+    "Das Training passt die Modellwerte an diese Beispiele an. Danach probierst du neue Situationen aus. Die Ausgabe zeigt Werte zu den gelernten Kategorien, oft mit Prozentanzeige.",
+    "Ein hoher angezeigter Wert ist keine Garantie. Das Modell kann bei einem fremden Gegenstand trotzdem eine seiner bekannten Kategorien wählen. Es kennt nicht automatisch die Antwort nichts davon.",
+    "Eine zusätzliche Kategorie für Hintergrund oder anderes kann helfen. Sie löst aber nicht jede denkbare unbekannte Situation. Auch die Beispiele dieser Kategorie sind nur ein begrenzter Ausschnitt der Welt.",
+    "Was erwartest du, wenn eine Tasse vor die Kamera kommt, obwohl du nur zwei Handzeichen trainiert hast? Muss das System erkennen, dass die ganze Frage nicht passt? Formuliere vor dem Test deine Vermutung.",
+    "Beobachte danach die tatsächliche Ausgabe und notiere sie. Dass das Modell eine Antwort gibt, bedeutet nicht, dass es eine sinnvolle Frage erkannt hat. Antwortbereitschaft und Zuverlässigkeit sind verschieden.",
+    "Jetzt der Hintergrundversuch: Kategorie eins wird nur vor einer hellen Wand aufgenommen, Kategorie zwei nur vor einer dunklen. Das Modell könnte den Hintergrund als einfache Abkürzung nutzen.",
+    "Es hat dann ein Muster gelernt, das in deinen Beispielen gut passt, aber nicht die gewünschte Sache beschreibt. Du bemerkst das erst, wenn du Gegenstand und Hintergrund unabhängig voneinander veränderst.",
+    "Solche unerwünschten Begleitmerkmale nennt man oft Scheinkorrelationen. Im Lernbeispiel mit Wölfen und Hunden konnte Schnee ein verräterischer Hintergrund sein. Das ist ein Warnbild, keine allgemeine Aussage über jedes Tiermodell.",
+    "In einer zweiten Trainingsfassung verwendest du beide Hintergründe für beide Kategorien. Ergänze unterschiedliche Winkel und Lichtverhältnisse. So machst du es schwerer, allein den Hintergrund als Entscheidungshilfe zu benutzen.",
+    "Für einen fairen Vergleich testest du beide Fassungen mit denselben zehn neuen Situationen. Verwende diese Tests nicht einfach schon als Trainingsbilder. Sonst prüfst du eher Wiedererkennen als Übertragbarkeit.",
+    "Notiere richtige und falsche Zuordnungen. Beschreibe auch Fälle, bei denen du selbst unsicher bist. Zehn Tests geben einen ersten Eindruck, aber keine umfassende Garantie.",
+    "Teste anschließend etwas völlig Fremdes. Vergleiche, wie sicher die Ausgaben wirken. Eine auffällig hohe Zahl bei einer unpassenden Eingabe ist besonders lehrreich.",
+    "Du kannst das Modell verbessern, indem du gezielt Beispiele für bisherige Schwächen ergänzt. Prüfe danach wieder mit neuen Situationen. Verbessern ist ein Kreislauf aus Vermutung, Versuch und ehrlichem Vergleich.",
+    "Warum erkennen Menschen manches neue Tier nach wenigen Beispielen? Welches Vorwissen bringen sie schon mit? Vergleiche das mit einer Fähigkeit, für die du selbst sehr lange üben musstest.",
+    "Auch große Modelle starten nicht immer bei null: Oft wurde bereits mit vielen anderen Daten vortrainiert. Die Zahl deiner eigenen Beispiele erzählt deshalb nicht allein die ganze Lerngeschichte.",
+    "Dein wichtigstes Ergebnis ist nicht eine perfekte Prozentzahl. Es ist ein überprüfter Unterschied: Ein Modell lernt aus der Auswahl deiner Beispiele. Wer trainiert, gestaltet mit, worauf es später zuverlässig oder unzuverlässig reagiert."
+  ]
+}

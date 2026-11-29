@@ -1,0 +1,52 @@
+{
+  "pathFile": "03-b1-g-03.json",
+  "title": "Warum wird bei jeder Generation nicht alles einfach doppelt?",
+  "thinkingAfter": [
+    6,
+    13,
+    19
+  ],
+  "coverage": {
+    "screens": [
+      "Was wäre ohne Halbierung?",
+      "Was wird neu kombiniert?",
+      "Wie entsteht wieder ein doppelter Satz?",
+      "Ist Fortpflanzung immer geschlechtlich?",
+      "Was kannst du jetzt erklären?"
+    ],
+    "cloze": [
+      "Keimzellen",
+      "Meiose",
+      "Homologe",
+      "Rekombination",
+      "Befruchtung",
+      "Mitose",
+      "Ungeschlechtliche",
+      "Nachkommen"
+    ],
+    "compare": "Meiose, Befruchtung und Mitose im vereinfachten Modell des Chromosomensatzes über Generationen unterscheiden.",
+    "reflect": "Ein anschauliches Kartenmodell zum einfachen und doppelten Satz entwerfen und eine Grenze benennen."
+  },
+  "turns": [
+    "Wenn bei der Befruchtung genetische Beiträge zweier Eltern zusammenkommen, warum verdoppelt sich der Chromosomensatz nicht in jeder Generation?",
+    "Bei geschlechtlicher Fortpflanzung verbinden sich zwei Keimzellen. Hätten beide immer den doppelten Satz gewöhnlicher Körperzellen, würde die Zahl über Generationen anwachsen.",
+    "Die Meiose erzeugt deshalb Zellen mit einem einfachen Chromosomensatz. Das beschreibt eine biologische Funktion und keine bewusste Planung.",
+    "Bei der Befruchtung werden die genetischen Beiträge zweier Keimzellen verbunden. Einfach plus einfach ergibt im vereinfachten Modell wieder einen doppelten Satz.",
+    "Welche Bedeutung haben einfach und doppelt in diesem Zusammenhang? Erkläre die Reihenfolge von Meiose und Befruchtung.",
+    "Homologe Chromosomen tragen entsprechende Gene. Sie können aber unterschiedliche Varianten dieser Gene enthalten.",
+    "Schwesterchromatiden sind dagegen zunächst verbundene Kopien eines Chromosoms. Diese Begriffe beschreiben nicht dasselbe.",
+    "Bei der Verteilung homologer Chromosomen und durch Rekombination können neue Kombinationen entstehen. Das ist keine zufällige Sammlung beliebiger DNA-Stücke.",
+    "Was unterscheidet entsprechende Chromosomen zweier Eltern von den Kopien eines einzigen Chromosoms?",
+    "Mitose verteilt vorbereitete Erbinformation bei üblichen Körperzellteilungen geordnet und erhält dabei den Chromosomensatz.",
+    "Meiose verändert den Satz für die Fortpflanzung und trägt zu neuen Kombinationen bei. Befruchtung führt die Beiträge zweier Keimzellen zusammen.",
+    "Ordne die drei Aufgaben zu: erhalten, halbieren und zusammenführen. Warum sind das verschiedene Vorgänge?",
+    "Fortpflanzung ist nicht immer geschlechtlich. Ungeschlechtliche Vermehrung kann ohne Verschmelzung zweier Keimzellen stattfinden.",
+    "Sie erzeugt häufig ähnliche Nachkommen, während Veränderungen dennoch möglich bleiben. Ein Erdbeerableger ist ein Beispiel für einen solchen Weg.",
+    "Beide Fortpflanzungsweisen können unter verschiedenen Bedingungen unterschiedliche Folgen haben. Keine ist eine Rangstufe für den Wert eines Lebewesens.",
+    "Für die Übungen verwenden wir fiktive Beispiele. Echte Familiengeschichten oder genetische Angaben von Schülerinnen und Schülern sind nicht nötig.",
+    "Für den Lückentext helfen Keimzellen, Meiose, homologe Chromosomen, Rekombination, Befruchtung, Mitose, ungeschlechtliche Vermehrung und Nachkommen.",
+    "Erkläre, wie der Chromosomensatz im Modell über Generationen stabil bleibt. Beginne mit dem einfachen Satz der Keimzellen.",
+    "Entwirf ein Kartenmodell für einfachen und doppelten Satz. Welche Grenze hat dein Modell gegenüber wirklichen Chromosomen und ihrer Verteilung?",
+    "Beantworte die Einstiegsfrage mit zwei Fachbegriffen. Welche allgemeine Frage zur Entstehung neuer Kombinationen bleibt noch offen?"
+  ]
+}

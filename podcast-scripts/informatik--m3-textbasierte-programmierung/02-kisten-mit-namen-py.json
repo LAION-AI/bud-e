@@ -1,0 +1,53 @@
+{
+  "pathFile": "02-kisten-mit-namen.json",
+  "title": "Kisten mit Namen",
+  "thinkingAfter": [
+    8,
+    18
+  ],
+  "coverage": {
+    "screens": [
+      "Ohne Gedächtnis geht gar nichts",
+      "Was in die Kiste passt",
+      "Was das Programm behält"
+    ],
+    "cloze": [
+      "Variable",
+      "Zuweisung",
+      "ersetzt",
+      "rechts",
+      "Datentyp",
+      "int",
+      "str",
+      "bool",
+      "Punkt",
+      "Gedächtnis",
+      "ausgeführt",
+      "Menschen"
+    ],
+    "compare": "Leg eine Variable an, gib sie aus, ändere ihren Wert und gib sie noch einmal aus - alles in einer Zelle. Notiere beide Ausgaben. Schreib danach dieselben vier Zeilen in einer anderen Reihenfolge und lass sie erneut laufen. Erkläre anhand deiner beiden Ergebnisse, warum die Reihenfolge der Zeilen bei Variablen wichtiger ist als bei einer Rechnung auf Papier - und beschreibe, woran man im Notizbuch merkt, dass eine Zelle noch gar nicht ausgeführt wurde.",
+    "reflect": "Eine Variable kennt keine Vergangenheit. Sobald ein neuer Wert hineingeht, ist der alte nicht wiederherstellbar - es sei denn, jemand hat vorher daran gedacht, ihn woanders aufzuheben. Genau diese Entscheidung treffen Programme ständig, auch über dich: Welcher Punktestand wird gespeichert, welcher Chatverlauf bleibt, welches Foto ist nach dem Überschreiben endgültig fort. Überleg, wo dir das schon einmal passiert ist - und wo du froh warst, dass etwas eben nicht aufgehoben wurde."
+  },
+  "turns": [
+    "Dein Spiel merkt sich den Punktestand. Dein kleiner Rechner merkt sich einen Betrag. Wie schafft ein Programm das, ohne jedes Mal von vorne anzufangen? Es braucht Namen für gespeicherte Werte.",
+    "Eine Variable ist so ein Name. Stell sie dir zunächst wie eine beschriftete Kiste vor. Unter dem Namen punkte kannst du beispielsweise die Zahl null speichern und später wieder abrufen.",
+    "Das einzelne Gleichheitszeichen bedeutet in Python eine Zuweisung. Rechts wird ein Wert bestimmt, links steht der Variablenname. Es ist eine Anweisung zum Speichern, keine mathematische Behauptung über eine Gleichung.",
+    "Wenn dort steht: punkte bekommt punkte plus eins, wird zuerst der bisherige Wert gelesen. Dazu kommt eins. Anschließend wird das Ergebnis unter demselben Namen gespeichert.",
+    "Der alte Wert ist über diese Variable dann nicht mehr abrufbar. Wenn du ihn später noch brauchst, musst du ihn vorher gesondert aufheben. Die Kiste ist nur ein Modell, kein automatisch geführtes Tagebuch.",
+    "Mit print kannst du dir den aktuellen Wert anzeigen lassen. Du kannst eine Variable also erst anlegen, ausgeben, verändern und noch einmal ausgeben. Die beiden Ausgaben zeigen dir den zeitlichen Ablauf.",
+    "In dieselbe Art von Variablen passen verschiedene Wertarten. Der Fachbegriff dafür lautet Datentyp. Er sagt etwa, ob du eine ganze Zahl, eine Kommazahl, Text oder einen Wahrheitswert vor dir hast.",
+    "Was könnte besser zu einem Punktestand passen: die Zahl zehn oder der Text zehn? Und was zu einer Postleitzahl? Überlege, ob du damit rechnen oder nur eine Bezeichnung aufbewahren möchtest.",
+    "Eine ganze Zahl heißt in Python int. Für Zahlen mit Nachkommastellen gibt es float. Schreibe im Code den Dezimalpunkt, etwa bei eins Punkt fünf, statt des deutschen Kommas.",
+    "Text heißt str, kurz für Zeichenkette. Dafür brauchst du Anführungszeichen. Der Wahrheitswert heißt bool und kennt die beiden Werte True und False, also wahr und falsch.",
+    "Namen helfen vor allem Menschen. verbleibende_versuche verrät mehr als ein einzelnes x. Verwende passende Namen ohne Leerzeichen. Eine Ziffer darf nicht am Anfang stehen, und Großschreibung verändert den Namen.",
+    "Das Notizbuch hat ein gemeinsames Gedächtnis für seine Codezellen. Eine Variable aus einer oberen Zelle kann unten benutzt werden, wenn die anlegende Zelle vorher wirklich ausgeführt wurde.",
+    "Die Bildschirmposition allein garantiert diese Reihenfolge nicht. Wenn du zuerst unten auf Ausführen klickst, kann der Name noch fehlen. Python kennt nur die Anweisungen, die es bisher tatsächlich ausgeführt hat.",
+    "Dann erscheint möglicherweise ein NameError. Das bedeutet, dass ein verwendeter Name nicht bekannt ist. Prüfe die Schreibweise und ob die benötigte Zelle bereits gelaufen ist.",
+    "Bei unübersichtlichem Hin und Her hilft ein sauberer Neustart der Python-Umgebung. Führe danach die Zellen von oben nach unten aus. So prüfst du, ob der Code ohne versteckte Vorarbeiten funktioniert.",
+    "In deiner Vergleichsaufgabe änderst du bewusst die Reihenfolge von Zuweisung und Ausgabe. Notiere beide Ergebnisse. Begründe, warum die Ausgabe immer den Wert zeigt, der zu diesem Zeitpunkt gespeichert ist.",
+    "Baue anschließend etwas Eigenes, etwa einen Sparrechner mit erfundenen Beträgen. Ein Monatsbetrag und die Zahl der Monate können Variablen sein. Ändere nur einen Ausgangswert und beobachte das neue Ergebnis.",
+    "Wo möchtest du frühere Werte behalten, und wo lieber nicht? Denk an Spielstände, persönliche Nachrichten oder ein überschriebenes Bild. Welchen Unterschied macht es, ob ein Programm eine Vergangenheit speichert?",
+    "Eine Variable allein entscheidet nicht über dauerhafte Speicherung. Dafür braucht ein Programm zusätzliche Schritte. Verwechsle deshalb ein vorhandenes Gedächtnis während der Ausführung nicht mit einer gesicherten Datei.",
+    "Du hast jetzt drei Dinge getrennt: den Namen, den momentanen Wert und dessen Datentyp. Damit kannst du Programme besser lesen, Fehler gezielter suchen und erklären, was sich bei einer Änderung wirklich verändert."
+  ]
+}

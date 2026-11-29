@@ -11,6 +11,13 @@
   "icon": "🪞",
   "accent": "violet",
   "minutes": 20,
+  "podcast": {
+    "src": "/learning-audio/lernweg-fe3221f5-der-spiegel-nicht-der-richter-de-q4d4b5039d0.mp3",
+    "language": "de",
+    "filename": "der-spiegel-nicht-der-richter.mp3",
+    "transcript": "/learning-audio/lernweg-fe3221f5-der-spiegel-nicht-der-richter-de-q4d4b5039d0.txt",
+    "durationSeconds": 250.344
+  },
   "screens": [
     {
       "key": "wie-bias-entsteht",

@@ -11,6 +11,13 @@
   "icon": "🏘️",
   "accent": "emerald",
   "minutes": 12,
+  "podcast": {
+    "src": "/learning-audio/lernweg-018-energie-fuer-dein-quartier-de-q21c8dd7d4d.mp3",
+    "language": "de",
+    "filename": "energie-fuer-dein-quartier.mp3",
+    "transcript": "/learning-audio/lernweg-018-energie-fuer-dein-quartier-de-q21c8dd7d4d.txt",
+    "durationSeconds": 326.184
+  },
   "screens": [
     {
       "key": "ketten",

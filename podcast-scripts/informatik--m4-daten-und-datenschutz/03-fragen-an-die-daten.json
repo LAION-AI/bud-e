@@ -1,0 +1,56 @@
+{
+  "pathFile": "03-fragen-an-die-daten.json",
+  "title": "Fragen an die Daten",
+  "thinkingAfter": [
+    8,
+    18
+  ],
+  "coverage": {
+    "screens": [
+      "Zeig mir nur die, auf die etwas zutrifft",
+      "Der Moment, in dem aus Zeilen eine Person wird",
+      "Wer darf welche Frage stellen",
+      "Eine Frage, ein Preis"
+    ],
+    "cloze": [
+      "Abfrage",
+      "Spalten",
+      "gefiltert",
+      "sortieren",
+      "Gruppieren",
+      "SQL",
+      "Verknüpfung",
+      "vorhanden",
+      "darf"
+    ],
+    "compare": "Erfinde eine Tabelle mit fünf Spalten über Nutzer eines sozialen Netzwerks und schreib acht erfundene Zeilen hinein. Formuliere dann zwei Abfragen in normalen Sätzen: eine, deren Ergebnis eine harmlose Statistik ist, und eine, die genau eine deiner erfundenen Personen übrig lässt. Gib an, wie viele Bedingungen die zweite gebraucht hat. Erkläre danach den Unterschied zwischen beiden, ohne die Wörter „gut“ und „schlecht“ zu benutzen - und beschreibe, ab welcher Zahl übrig bleibender Zeilen aus Statistik ein Steckbrief wird.",
+    "reflect": "Das Ergebnis einer Abfrage ist eine Zahl oder eine Liste, und beides wirkt sachlich - als hätte niemand etwas entschieden. Dabei hat jemand entschieden, welche Spalten es überhaupt gibt, welche verglichen werden und was als Bedingung gilt. Überlege, wo dir schon einmal eine Zahl begegnet ist, die sehr überzeugend wirkte, obwohl die eigentliche Entscheidung vorher gefallen war. Woran könnte man erkennen, dass eine Auswertung eine Meinung transportiert - und wen müsste man dafür fragen dürfen?"
+  },
+  "editorialSources": [
+    "https://commission.europa.eu/law/law-topic/data-protection/information-individuals_en",
+    "https://eur-lex.europa.eu/eli/reg/2016/679/oj",
+    "https://datenschutz-hamburg.de/informationsfreiheit/informationen-zum-hmbtg"
+  ],
+  "turns": [
+    "Eine lange Tabelle starrt dich an. Du suchst aber nur eine einzige Antwort: Welche Bücher wurden mehrfach genannt? Erst eine passende Frage macht aus vielen gespeicherten Angaben etwas Brauchbares.",
+    "Diese gezielte Frage heißt Abfrage. Sie beschreibt, welche Daten du sehen möchtest und unter welchen Bedingungen. Die Datenbank sucht dann nach dem verlangten Ausschnitt.",
+    "Zuerst wählst du die Spalten aus. Für beliebte Titel brauchst du vielleicht den Titel, aber nicht die Privatadresse. Schon diese Auswahl bestimmt, welche Informationen sichtbar werden.",
+    "Danach kannst du Zeilen filtern. Eine Bedingung lässt nur die passenden Einträge durch. Das ähnelt einer Wenn-Frage im Programm: Trifft das Merkmal hier zu oder nicht?",
+    "Mehrere Bedingungen schränken die Auswahl weiter ein. Ein erfundener Wohnort plus Geburtsjahr plus Nutzungszeit kann nur noch wenige Zeilen übrig lassen. So entstehen möglicherweise sehr kleine Gruppen.",
+    "Sortieren verändert dagegen die Reihenfolge. Aufsteigend oder absteigend kann einen großen Unterschied machen, wenn Menschen nur die obersten Ergebnisse ansehen. Eine sachlich wirkende Liste enthält also Entscheidungen.",
+    "Beim Gruppieren fasst du Einträge mit gemeinsamen Merkmalen zusammen. Anschließend kannst du pro Gruppe zählen. So wird aus vielen einzelnen Buchnennungen eine Häufigkeitsübersicht.",
+    "Eine Abfrage liefert nur eine Person statt einer großen Gruppe. Was verändert sich dadurch am möglichen Eingriff in die Privatsphäre? Überlege, ob allein die Zahl der Zeilen schon alles darüber sagt.",
+    "Eine einzelne passende Zeile kann eine Person herausheben. Aber auch größere Gruppen können heikle Informationen enthalten. Es gibt keine allgemeine Gruppengröße, ab der jede Statistik automatisch unbedenklich wird.",
+    "Für viele relationale Datenbanken heißt eine wichtige Abfragesprache SQL. Das ist eine Sprache zum Formulieren von Datenfragen. Für diese Aufgabe kannst du deine Fragen zunächst in normalen deutschen Sätzen notieren.",
+    "Nicht jede Person darf jede technisch mögliche Frage stellen. Zuständigkeit, Anlass und Berechtigungen gehören dazu. Dass Daten vorhanden sind, ist noch keine Erlaubnis zu ihrer beliebigen Nutzung.",
+    "Eine Klassenlehrkraft braucht andere Einblicke als eine Person ohne dienstlichen Anlass. Auch innerhalb einer Schule solltest du fragen, welche Daten für die konkrete Aufgabe wirklich benötigt werden.",
+    "Verknüpfungen können zusätzliche Zusammenhänge sichtbar machen. Sie können aber ebenso Vorurteile befördern, etwa wenn eine Wohngegend pauschal als Erklärung für Leistung behandelt wird. Gemeinsam auftretende Merkmale beweisen keine Ursache.",
+    "Für deinen Versuch erfindest du eine Tabelle mit acht Personen. Verwende nur ausgedachte Angaben. Fünf passende Spalten reichen, um unterschiedliche Fragen daran auszuprobieren.",
+    "Die erste Frage soll eine zusammengefasste Übersicht liefern. Die zweite grenzt eine einzelne erfundene Person ein. Zähle jeweils die übrigen Zeilen und erkläre, welche Bedingungen dafür nötig waren.",
+    "Beschreibe den Unterschied ohne bloß gut und schlecht zu sagen. Wer erfährt was? Über wen? Und für welchen Zweck? Solche Fragen machen deine Begründung genauer.",
+    "Ein Ergebnis hängt auch von der gewählten Ausgangstabelle ab. Was nie erhoben wurde, taucht nicht in der Antwort auf. Eine beeindruckende Zahl kann deshalb auf einer lückenhaften Auswahl beruhen.",
+    "Wo hat dich schon einmal eine Rangliste überzeugt? Überlege, wer die Kriterien gewählt hat und was eine andere Sortierung bewirken würde. Welche Zusatzinformationen brauchst du für ein gerechtes Urteil?",
+    "Du musst dafür keine perfekte Datenbank programmieren. Eine überschaubare erfundene Tabelle reicht, um die Wirkung deiner Entscheidungen sichtbar zu machen. Prüfe deine Abfragen zuerst von Hand.",
+    "Datenfragen sind nie bloß Knopfdruck. Spaltenwahl, Bedingungen und Reihenfolge formen die Antwort. Wer diese Schritte erklären kann, kann Ergebnisse besser nutzen und scheinbar neutrale Zahlen kritischer beurteilen."
+  ]
+}

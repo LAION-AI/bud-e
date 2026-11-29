@@ -1,0 +1,286 @@
+{
+  "key": "b1-g05-wie-kopiert-eine-zelle-ihre-dna",
+  "title": {
+    "de": "Wie kopiert eine Zelle ihre DNA?",
+    "en": "How does a cell copy its DNA?"
+  },
+  "summary": {
+    "de": "Eine Zelle muss ihre Erbinformation kopieren, bevor sie sich teilt. Wie hilft dabei, dass die zwei DNA-Stränge zueinander passen?",
+    "en": "A cell must copy its genetic information before division. How does having two matching DNA strands help?"
+  },
+  "icon": "🧬",
+  "accent": "indigo",
+  "minutes": 20,
+  "screens": [
+    {
+      "key": "entdecken-1",
+      "title": {
+        "de": "Was ist an der DNA aufgebaut?",
+        "en": "What makes up DNA?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Eine Zelle muss ihre Erbinformation kopieren, bevor sie sich teilt. Diese Information steckt in der DNA, einem langen Molekül aus Bausteinen namens Nukleotide. Jeder Baustein enthält Zucker, Phosphat und eine Base. Die vier Basen heißen Adenin (A), Thymin (T), Guanin (G) und Cytosin (C). Ihre Reihenfolge trägt Information. Zwei zusammenpassende Stränge bilden eine Doppelhelix – im Modell wie eine verdrehte Leiter.",
+            "en": "A cell must copy its genetic information before division. The information is carried in DNA, a long molecule made of nucleotides. Each building block contains sugar, phosphate and a base. The four bases are adenine (A), thymine (T), guanine (G) and cytosine (C). Their order carries information. Two matching strands form a double helix, modelled as a twisted ladder."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Welche Aufgabe hat die Reihenfolge der Basen – und was zeigt das Leitermodell nicht? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "What role does base order play, and what does the ladder model leave out? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-2",
+      "title": {
+        "de": "Warum passen die Stränge zueinander?",
+        "en": "Why do the strands match?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Basenpaarung verbindet in der DNA A mit T und G mit C. Diese Zuordnung macht jeden Strang zu einer möglichen Vorlage. Die Stränge sind nicht einfach identische Kopien, sondern ergänzen sich. Reihenfolge und Leserichtung müssen bei genauen Darstellungen berücksichtigt werden.",
+            "en": "Base pairing joins A with T and G with C. Each strand can act as a template. They are complementary, not identical; accurate diagrams must also account for direction."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Ergänze die passenden DNA-Basen zu A–G–T–C. Ein Satz oder eine kleine Skizze reicht.",
+            "en": "Write the matching DNA bases for A–G–T–C. One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-3",
+      "title": {
+        "de": "Was bedeutet halb alt und halb neu?",
+        "en": "What does half old and half new mean?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Bei semikonservativer Replikation werden die Stränge getrennt und passende neue Stränge ergänzt. Jede neue Doppelhelix enthält einen alten und einen neuen Strang. Gemeint ist also nicht eine zufällige Mischung alter und neuer Stückchen. Dieses Modell lässt sich mit geeigneten Befunden prüfen.",
+            "en": "Semiconservative replication produces double helices containing one old and one new strand. It is not a random mixture of fragments. Appropriate evidence can test this model."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Zeichne zwei neue Doppelstränge mit je einer Farbe für alt und neu. Warum ist das „halb alt, halb neu“? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "Draw two new double strands using colours for old and new. Why is this “half old, half new”? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-4",
+      "title": {
+        "de": "Ist RNA dieselbe Kopie?",
+        "en": "Is RNA the same kind of copy?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "RNA unterscheidet sich unter anderem durch Zucker und die Base Uracil statt Thymin. Viele RNA-Moleküle sind einzelsträngig. Replikation verdoppelt DNA für Zellteilungen; Transkription stellt dagegen RNA nach einer DNA-Vorlage her. Gleiche Buchstabenähnlichkeit bedeutet nicht dieselbe Aufgabe.",
+            "en": "RNA differs in sugar and uses uracil instead of thymine. Many RNA molecules are single-stranded. Replication duplicates DNA; transcription produces RNA from DNA. These processes have different roles."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Warum sind DNA-Verdopplung und das Herstellen einer RNA-Abschrift unterschiedliche Aufgaben? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "Why are copying DNA and making an RNA transcript different tasks? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "zusammenhaenge",
+      "title": {
+        "de": "Was kannst du jetzt erklären?",
+        "en": "What can you explain now?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Zurück zur Einstiegsfrage: „Wie kopiert eine Zelle ihre DNA?“ Die Merktabelle verbindet die vier Erklärungen. Wähle zwei davon und zeige, wie sie dir beim Beantworten helfen.",
+            "en": "Return to the opening question: “How does a cell copy its DNA?” The memory table connects four explanations. Choose two and show how they help you answer it."
+          }
+        },
+        {
+          "kind": "table",
+          "caption": {
+            "de": "Vier Zusammenhänge zum Merken",
+            "en": "Four connections to remember"
+          },
+          "head": [
+            {
+              "de": "Deine Frage",
+              "en": "Your question"
+            },
+            {
+              "de": "Die wichtige Idee",
+              "en": "The important idea"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "de": "Was ist an der DNA aufgebaut?",
+                "en": "What makes up DNA?"
+              },
+              {
+                "de": "Die Basenfolge der DNA trägt Erbinformation; die Stränge bilden passende Paare.",
+                "en": "DNA base sequence carries genetic information; its strands form complementary pairs."
+              }
+            ],
+            [
+              {
+                "de": "Warum passen die Stränge zueinander?",
+                "en": "Why do the strands match?"
+              },
+              {
+                "de": "Basenpaarung verbindet in der DNA A mit T und G mit C.",
+                "en": "Base pairing joins A with T and G with C."
+              }
+            ],
+            [
+              {
+                "de": "Was bedeutet halb alt und halb neu?",
+                "en": "What does half old and half new mean?"
+              },
+              {
+                "de": "Bei semikonservativer Replikation werden die Stränge getrennt und passende neue Stränge ergänzt.",
+                "en": "Semiconservative replication produces double helices containing one old and one new strand."
+              }
+            ],
+            [
+              {
+                "de": "Ist RNA dieselbe Kopie?",
+                "en": "Is RNA the same kind of copy?"
+              },
+              {
+                "de": "RNA unterscheidet sich unter anderem durch Zucker und die Base Uracil statt Thymin.",
+                "en": "RNA differs in sugar and uses uracil instead of thymine."
+              }
+            ]
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "🧩",
+          "title": {
+            "de": "Dein nächster Schritt",
+            "en": "Your next step"
+          },
+          "text": {
+            "de": "Beantworte die Einstiegsfrage mit zwei passenden Fachbegriffen. Ergänze ein eigenes Beispiel oder eine Frage, die noch offen ist. Danach kommen die drei Abschlussaufgaben.",
+            "en": "Answer the opening question using two relevant terms. Add your own example or an unresolved question. The three final activities follow next."
+          }
+        },
+        {
+          "kind": "sources",
+          "items": [
+            {
+              "label": {
+                "de": "Hamburg: Biologie, Gymnasium",
+                "en": "Hamburg: biology curriculum"
+              },
+              "url": "https://dokumente.hamburg.de/resource/blob/798502/841e2c216f485a6f79d3e6705a65294d/biologie-data.pdf#page=23"
+            },
+            {
+              "label": {
+                "de": "Hamburg: Biologie, Stadtteilschule",
+                "en": "Hamburg: comprehensive school biology"
+              },
+              "url": "https://dokumente.hamburg.de/resource/blob/798368/4a4ae47a31b14fb40d06d07b4ebfe405/biologie-data.pdf#page=26"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "kind": "cloze",
+      "title": {
+        "de": "1. Lückentext",
+        "en": "1. Fill in the blanks"
+      },
+      "intro": {
+        "de": "Ergänze die acht Lücken mit passenden Begriffen aus den Erklärungen. Du darfst zurückblättern.",
+        "en": "Complete the eight gaps using terms from the explanations. You may look back."
+      },
+      "text": {
+        "de": "Zur Erinnerung: ___ sind Bausteine der DNA. Zwei Stränge bilden zusammen die ___. ___ verbindet in der DNA A mit T und G mit C. Diese Zuordnung macht jeden ___ zu einer möglichen ___. Bei semikonservativer ___ werden die Stränge getrennt und passende neue Stränge ergänzt. ___ unterscheidet sich unter anderem durch Zucker und die Base Uracil statt Thymin. Replikation verdoppelt DNA für Zellteilungen; ___ stellt dagegen RNA nach einer DNA-Vorlage her.",
+        "en": "Remember: ___ build DNA from sugar, phosphate and a base. Two strands form the ___. ___ joins A with T and G with C. Each ___ can act as a ___. Semiconservative ___ produces double helices containing one old and one new strand. ___ differs in sugar and uses uracil instead of thymine. Replication duplicates DNA; ___ produces RNA from DNA."
+      }
+    },
+    {
+      "kind": "compare",
+      "title": {
+        "de": "2. Erklären und vergleichen",
+        "en": "2. Explain and compare"
+      },
+      "intro": {
+        "de": "Erkläre den Zusammenhang in drei bis fünf Sätzen. Nutze passende Begriffe und begründe deine Antwort.",
+        "en": "Explain the connection in three to five sentences. Use relevant terms and justify your answer."
+      },
+      "text": {
+        "de": "Erkläre, warum „halb alt, halb neu“ sich auf Stränge bezieht.",
+        "en": "Explain exactly what the old and new strands mean in semiconservative replication."
+      }
+    },
+    {
+      "kind": "reflect",
+      "title": {
+        "de": "3. Deine Idee für den Alltag",
+        "en": "3. Your idea for everyday life"
+      },
+      "intro": {
+        "de": "Entwickle eine eigene Idee und begründe sie. Mehrere Antworten sind möglich; entscheidend ist deine nachvollziehbare Erklärung.",
+        "en": "Develop and justify your own idea. Several answers are possible; what matters is your reasoning."
+      },
+      "text": {
+        "de": "Ein Modell zeigt nach dem Kopieren eine völlig alte und eine völlig neue DNA-Doppelhelix. Zeichne die semikonservative Replikation richtig und beschrifte die alten und neuen Stränge.",
+        "en": "A model shows one wholly old and one wholly new DNA double helix after copying. Draw semiconservative replication correctly, labelling old and new strands."
+      }
+    }
+  ]
+}

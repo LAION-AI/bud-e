@@ -1,0 +1,339 @@
+{
+  "key": "c2-e01-wie-misst-du-die-energie-einer-reaktion-ohne-sie-zu-sehen",
+  "title": {
+    "de": "Wie misst du die Energie einer Reaktion, ohne sie „zu sehen“?",
+    "en": "How can you measure a reaction's energy?"
+  },
+  "summary": {
+    "de": "Ein Becher wird bei einer Reaktion warm. Wie kannst du daraus eine Energieübertragung abschätzen, ohne die Umgebung zu vergessen?",
+    "en": "A cup gets warm during a reaction. How can you estimate energy transfer without forgetting the surroundings?"
+  },
+  "icon": "📈",
+  "accent": "amber",
+  "minutes": 25,
+  "screens": [
+    {
+      "key": "entdecken-1",
+      "title": {
+        "de": "Ist Temperaturänderung schon die ganze Energie?",
+        "en": "Is temperature change the whole energy story?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Ein Becher wird bei einer Reaktion warm. Wie kannst du daraus eine Energieübertragung abschätzen, ohne die Umgebung zu vergessen? Kalorimetrie nutzt Temperaturänderungen, um Energieübertragung zu bestimmen. System und Umgebung müssen festgelegt werden. Ein offenes System tauscht Stoffe und Energie aus, ein geschlossenes keine Stoffe, ein isoliertes idealisiert weder noch. Diese Grenzen beeinflussen jede Bilanz.",
+            "en": "A cup gets warm during a reaction. How can you estimate energy transfer without forgetting the surroundings? Calorimetry uses temperature change to determine energy transfer. Define system and surroundings. Open, closed and ideal isolated systems exchange matter and energy differently."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Was darf ein geschlossenes System austauschen, was ein isoliertes idealerweise nicht? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "What can a closed system exchange that an ideal isolated system cannot? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-2",
+      "title": {
+        "de": "Welche Angaben braucht die Rechnung?",
+        "en": "What information does the calculation need?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Für ein einfaches Modell gilt Q = m · c · ΔT. Q ist die übertragene Wärmeenergie, m die Masse, ΔT die Temperaturänderung. Die spezifische Wärmekapazität c sagt, wie viel Energie ein Kilogramm des Stoffes für ein Grad Temperaturänderung braucht. Auch das Messgefäß kann Wärme aufnehmen. Darum müssen Masse, Stoffangabe und Einheiten zum selben betrachteten System passen.",
+            "en": "A simple model uses Q = m · c · ΔT. Q is transferred heat, m mass and ΔT temperature change. The specific heat capacity c tells you how much energy one kilogram of the substance needs per degree of temperature change. The measuring vessel can also absorb heat. Mass, substance and units must therefore refer to the same system."
+          }
+        },
+        {
+          "kind": "table",
+          "caption": {
+            "de": "Fiktives Rechenmodell: nur Wärmeaufnahme des Wassers, Verluste ignoriert",
+            "en": "Fictional model: water heat uptake only; losses ignored"
+          },
+          "head": [
+            {
+              "de": "Größe",
+              "en": "Quantity"
+            },
+            {
+              "de": "Gegeben",
+              "en": "Given"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "de": "Wassermasse m",
+                "en": "Water mass m"
+              },
+              {
+                "de": "100 g",
+                "en": "100 g"
+              }
+            ],
+            [
+              {
+                "de": "Spezifische Wärmekapazität c",
+                "en": "Specific heat capacity c"
+              },
+              {
+                "de": "4,18 J/(g·K)",
+                "en": "4.18 J/(g·K)"
+              }
+            ],
+            [
+              {
+                "de": "Temperaturänderung ΔT",
+                "en": "Temperature change ΔT"
+              },
+              {
+                "de": "5 K",
+                "en": "5 K"
+              }
+            ],
+            [
+              {
+                "de": "Modellwert Q = m·c·ΔT",
+                "en": "Model value Q = m·c·ΔT"
+              },
+              {
+                "de": "2090 J",
+                "en": "2090 J"
+              }
+            ]
+          ],
+          "highlightFirst": true
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Welche drei Angaben verknüpft Q = m · c · ΔT? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "Which three quantities does Q = m · c · ΔT combine? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-3",
+      "title": {
+        "de": "Was wird nicht gemessen?",
+        "en": "What might the measurement miss?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Wärmeverluste an die Umgebung können die Auswertung verfälschen. Rühren, Messdauer und Vergleichsbedingungen spielen mit. Eine kleine Temperaturänderung beweist nicht automatisch eine kleine tatsächliche Reaktionswärme. Prüfe das Verfahren, bevor du aus einem Messwert eine allgemeine Stoffeigenschaft ableitest.",
+            "en": "Heat loss, mixing and timing affect each measurement. A small temperature change need not mean small reaction energy. Examine the method before inferring a general property."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Warum kann Wärmeverlust eine Reaktionswärme kleiner erscheinen lassen? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "Why can heat loss make a reaction's heat appear smaller? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-4",
+      "title": {
+        "de": "Was besagt Energieerhaltung?",
+        "en": "What does conservation mean?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Der erste Hauptsatz beschreibt Energieerhaltung unter Berücksichtigung von Austausch. Energie wird umgewandelt, nicht zusätzlich erschaffen. Wärme und Arbeit sind Übertragungsformen. Ein geeignetes Modell berücksichtigt alle relevanten Wege, statt den beobachteten Temperaturanstieg zur einzigen möglichen Energieänderung zu erklären.",
+            "en": "The first law describes energy conservation including exchanges. Heat and work are transfer modes, not newly created energy. Include all relevant pathways, not only observed temperature rise."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Warum sind Wärme und Arbeit Übertragungsformen statt neu erzeugter Energie? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "Why are heat and work forms of transfer rather than newly created energy? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "zusammenhaenge",
+      "title": {
+        "de": "Was kannst du jetzt erklären?",
+        "en": "What can you explain now?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Zurück zur Einstiegsfrage: „Wie misst du die Energie einer Reaktion, ohne sie „zu sehen“?“ Die Merktabelle verbindet die vier Erklärungen. Wähle zwei davon und zeige, wie sie dir beim Beantworten helfen.",
+            "en": "Return to the opening question: “How can you measure a reaction's energy?” The memory table connects four explanations. Choose two and show how they help you answer it."
+          }
+        },
+        {
+          "kind": "table",
+          "caption": {
+            "de": "Vier Zusammenhänge zum Merken",
+            "en": "Four connections to remember"
+          },
+          "head": [
+            {
+              "de": "Deine Frage",
+              "en": "Your question"
+            },
+            {
+              "de": "Die wichtige Idee",
+              "en": "The important idea"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "de": "Ist Temperaturänderung schon die ganze Energie?",
+                "en": "Is temperature change the whole energy story?"
+              },
+              {
+                "de": "Kalorimetrie nutzt Temperaturänderungen, um Energieübertragung zu bestimmen.",
+                "en": "Calorimetry uses temperature change to determine energy transfer."
+              }
+            ],
+            [
+              {
+                "de": "Welche Angaben braucht die Rechnung?",
+                "en": "What information does the calculation need?"
+              },
+              {
+                "de": "Für ein einfaches Modell gilt Q = m · c · ΔT.",
+                "en": "A simple model uses Q = m × c × ΔT."
+              }
+            ],
+            [
+              {
+                "de": "Was wird nicht gemessen?",
+                "en": "What might the measurement miss?"
+              },
+              {
+                "de": "Wärmeverluste an die Umgebung können die Auswertung verfälschen.",
+                "en": "Heat loss, mixing and timing affect each measurement."
+              }
+            ],
+            [
+              {
+                "de": "Was besagt Energieerhaltung?",
+                "en": "What does conservation mean?"
+              },
+              {
+                "de": "Der erste Hauptsatz beschreibt Energieerhaltung unter Berücksichtigung von Austausch.",
+                "en": "The first law describes energy conservation including exchanges."
+              }
+            ]
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "🧩",
+          "title": {
+            "de": "Dein nächster Schritt",
+            "en": "Your next step"
+          },
+          "text": {
+            "de": "Beantworte die Einstiegsfrage mit zwei passenden Fachbegriffen. Ergänze ein eigenes Beispiel oder eine Frage, die noch offen ist. Danach kommen die drei Abschlussaufgaben.",
+            "en": "Answer the opening question using two relevant terms. Add your own example or an unresolved question. The three final activities follow next."
+          }
+        },
+        {
+          "kind": "sources",
+          "items": [
+            {
+              "label": {
+                "de": "Hamburg: Chemie, Studienstufe",
+                "en": "Hamburg: chemistry, upper secondary"
+              },
+              "url": "https://dokumente.hamburg.de/resource/blob/123042/e19828c45238e198fc9cfc2a73777685/chemie-gyo-2022-data.pdf#page=22"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "kind": "cloze",
+      "title": {
+        "de": "1. Lückentext",
+        "en": "1. Fill in the blanks"
+      },
+      "intro": {
+        "de": "Ergänze die acht Lücken mit passenden Begriffen aus den Erklärungen. Du darfst zurückblättern.",
+        "en": "Complete the eight gaps using terms from the explanations. You may look back."
+      },
+      "text": {
+        "de": "Zur Erinnerung: ___ nutzt Temperaturänderungen, um Energieübertragung zu bestimmen. ___ und Umgebung müssen festgelegt werden. Masse, ___ und Temperaturänderung müssen zu denselben betrachteten Stoffen passen. Ein ___ besitzt gegebenenfalls eigene Wärmeaufnahme. ___ an die Umgebung können die Auswertung verfälschen. Prüfe das Verfahren, bevor du aus einem ___ eine allgemeine Stoffeigenschaft ableitest. Der erste Hauptsatz beschreibt ___ unter Berücksichtigung von Austausch. Wärme und ___ sind Übertragungsformen.",
+        "en": "Remember: ___ uses temperature change to determine energy transfer. Define ___ and surroundings. Mass, ___ and temperature change must match the system. The ___ itself may absorb heat. ___, mixing and timing affect each ___. The first law describes energy ___ including exchanges. Heat and ___ are transfer modes, not newly created energy."
+      }
+    },
+    {
+      "kind": "compare",
+      "title": {
+        "de": "2. Erklären und vergleichen",
+        "en": "2. Explain and compare"
+      },
+      "intro": {
+        "de": "Erkläre den Zusammenhang in drei bis fünf Sätzen. Nutze passende Begriffe und begründe deine Antwort.",
+        "en": "Explain the connection in three to five sentences. Use relevant terms and justify your answer."
+      },
+      "text": {
+        "de": "Erkläre den Einfluss einer Wärmeabgabe an die Umgebung.",
+        "en": "Explain how heat loss would affect a simple calorimetric interpretation."
+      }
+    },
+    {
+      "kind": "reflect",
+      "title": {
+        "de": "3. Deine Idee für den Alltag",
+        "en": "3. Your idea for everyday life"
+      },
+      "intro": {
+        "de": "Entwickle eine eigene Idee und begründe sie. Mehrere Antworten sind möglich; entscheidend ist deine nachvollziehbare Erklärung.",
+        "en": "Develop and justify your own idea. Several answers are possible; what matters is your reasoning."
+      },
+      "text": {
+        "de": "Ein Team misst die Erwärmung in einem offenen Becher und berücksichtigt weder das Gefäß noch Wärmeverluste. Entwirf zwei Verbesserungen und erkläre, welche Unsicherheit trotzdem bleibt.",
+        "en": "A team measures warming in an open beaker while ignoring the vessel and heat losses. Propose two improvements and explain which uncertainty remains."
+      }
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "pathFile": "01-b1-s-01.json",
+  "title": "Warum verändert sich nicht jeder Körper zur gleichen Zeit?",
+  "thinkingAfter": [
+    6,
+    13,
+    19
+  ],
+  "coverage": {
+    "screens": [
+      "Müssen alle gleichzeitig gleich aussehen?",
+      "Welche Rolle spielen Hormone?",
+      "Was zeigt ein Zyklusmodell?",
+      "Wo kannst du Fragen klären?",
+      "Was kannst du jetzt erklären?"
+    ],
+    "cloze": [
+      "Pubertät",
+      "Veränderungen",
+      "Hormone",
+      "Zielorgane",
+      "Menstruationszyklus",
+      "Modell",
+      "Information",
+      "Privatsphäre"
+    ],
+    "compare": "Hormonelle Steuerung an einem allgemeinen Beispiel mit Botenstoff und Zielorgan erklären.",
+    "reflect": "Die erfundene Behauptung, alle müssten mit dreizehn gleich weit entwickelt sein, respektvoll überprüfen und beantworten."
+  },
+  "turns": [
+    "In sozialen Medien wirken Körper manchmal, als gäbe es für alle denselben Zeitplan. Stimmt das mit wirklicher Entwicklung überein?",
+    "Menschen entwickeln sich unterschiedlich. Pubertät umfasst körperliche, emotionale und soziale Veränderungen; Zeitpunkt und Verlauf können verschieden sein.",
+    "Zwei gleichaltrige Personen können unterschiedlich weit entwickelt aussehen. Ein solcher Vergleich beweist für sich genommen keine Störung.",
+    "Du musst für diesen Lernpfad keine privaten Angaben machen. Wir betrachten allgemeine Zusammenhänge und respektieren unterschiedliche Entwicklungswege.",
+    "Hormone sind Botenstoffe. Sie beeinflussen passende Zielzellen und Zielorgane sowie deren Entwicklung.",
+    "Dabei wirken verschiedene Steuerungsschritte zusammen. Wie erklärt ein Botenstoff mit passenden Zielzellen mehr als die Aussage, alles geschehe einfach von allein?",
+    "Biologische Geschlechtsmerkmale und gesellschaftliche Erwartungen sind nicht dasselbe. Auch ein einzelnes sichtbares Merkmal beschreibt nicht einen ganzen Körper.",
+    "Respektvolle Sprache hilft, Unterschiede sachlich anzusprechen. Du kannst Fragen stellen, ohne persönliche Erfahrungen preiszugeben.",
+    "Der Menstruationszyklus beschreibt zusammenhängende Veränderungen, unter anderem in Eierstöcken und Gebärmutter.",
+    "Eine schematische Monatskurve ist ein Modell. Länge und Ablauf können variieren und sind kein fester Zeitplan für jeden Körper.",
+    "Ein gezeichneter Zyklus von achtundzwanzig Tagen passt deshalb nicht als allgemeiner Kalender für alle.",
+    "Menstruation ist ein biologischer Vorgang und keine Unreinheit. Eine Kalenderzeichnung ist außerdem keine verlässliche Verhütungsanleitung.",
+    "Warum wäre ein einziges Bild aus Werbung oder sozialen Medien kein geeigneter Entwicklungsmaßstab für alle Menschen?",
+    "Seriöse Information erklärt Begriffe und benennt Grenzen. Bei individuellen Fragen können Beratungsstellen und medizinische Fachpersonen helfen.",
+    "Du darfst Informationen suchen und gleichzeitig deine Privatsphäre schützen. Welche Eigenschaft einer Quelle würdest du vor dem Weitergeben prüfen?",
+    "Eine erfundene Nachricht behauptet: Mit dreizehn müssen alle gleich weit entwickelt sein. Welche Aussage daran passt nicht zum Gelernten?",
+    "Formuliere einen respektvollen Faktencheck und eine freundliche Antwort für einen Gruppenchat. Vermeide Vergleiche mit wirklichen Personen.",
+    "Erkläre hormonelle Steuerung an einem allgemeinen Beispiel: Was ist ein Botenstoff, und warum spielen passende Zielzellen eine Rolle?",
+    "Für den Lückentext helfen Pubertät, Veränderungen, Hormone, Zielorgane, Menstruationszyklus, Modell, Information und Privatsphäre.",
+    "Beantworte die Einstiegsfrage mit zwei Fachbegriffen. Welche eigene allgemeine Frage möchtest du noch offenlassen?"
+  ]
+}

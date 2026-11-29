@@ -11,6 +11,13 @@
   "icon": "🔓",
   "accent": "rose",
   "minutes": 23,
+  "podcast": {
+    "src": "/learning-audio/lernweg-994bc9aa-ueber-menschen-wenig-de-qe9a800ce51.mp3",
+    "language": "de",
+    "filename": "ueber-menschen-wenig.mp3",
+    "transcript": "/learning-audio/lernweg-994bc9aa-ueber-menschen-wenig-de-qe9a800ce51.txt",
+    "durationSeconds": 241.776
+  },
   "screens": [
     {
       "key": "zwei-richtungen",

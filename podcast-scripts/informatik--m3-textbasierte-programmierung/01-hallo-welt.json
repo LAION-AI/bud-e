@@ -1,0 +1,51 @@
+{
+  "pathFile": "01-hallo-welt.json",
+  "title": "Hallo Welt",
+  "thinkingAfter": [
+    8,
+    18
+  ],
+  "coverage": {
+    "screens": [
+      "Eine Zeile, und es passiert etwas",
+      "Was dabei eigentlich passiert",
+      "Wozu man das überhaupt lernt"
+    ],
+    "cloze": [
+      "Python",
+      "print",
+      "Klammern",
+      "Anführungszeichen",
+      "zehn",
+      "aneinander",
+      "siebenunddreißig",
+      "Steuerung",
+      "ausführen",
+      "Browser"
+    ],
+    "compare": "Rechne mit Python aus, wie viele Minuten du in einer normalen Schulwoche im Unterricht sitzt - Stunden pro Tag mal 45 mal fünf Schultage. Notiere das Ergebnis. Setz danach um jede Zahl Anführungszeichen und lass dieselbe Zelle noch einmal laufen. Schreib beide Ausgaben auf und erkläre, warum das Pluszeichen zweimal etwas völlig anderes bedeutet hat. Nenne zum Schluss eine Situation, in der du dir wünschen würdest, dass Python zwei Zahlen aneinanderhängt statt sie zu addieren.",
+    "reflect": "Ein Mensch, dem du „drei plus sieben“ sagst, antwortet zehn - egal, ob du die Zahlen schreibst oder sprichst. Python besteht auf dem Unterschied und liefert sonst kommentarlos 37. Das wirkt kleinlich. Es hat aber einen Grund: Ein Rechner darf nichts raten, sonst wüsste man nie, ob ein Ergebnis stimmt oder nur plausibel aussieht. Überlege, wo dir Genauigkeit im Alltag schon einmal geholfen hat, obwohl sie anstrengend war - und wo sie eher im Weg stand."
+  },
+  "turns": [
+    "Stell dir vor, dein Computer begrüßt dich mit einem Satz, den du selbst bestimmt hast. Kein fertiges Spielmenü, sondern deine Anweisung. Mit einer einzigen Zeile beginnt heute dein erstes Python-Programm.",
+    "Python ist eine Programmiersprache. Damit beschreibst du einem Rechner genau, was er tun soll. Du musst dafür weder besonders schnell tippen noch schon Scratch kennen. Wir beginnen ganz vorne.",
+    "Im Lernpfad wartet ein Notizbuch auf dich. Eine Zelle ist darin ein kleines Feld für Programmcode. Der Code wird hier mit einer zusätzlichen Python-Umgebung direkt im Browser ausgeführt.",
+    "In der ersten Zelle steht bereits die Begrüßung. Klicke hinein und drücke gleichzeitig die Steuerungstaste und Enter. Unter der Zelle erscheint das Ergebnis. Jetzt hast du wirklich ein Programm gestartet.",
+    "Der Befehl für diese Ausgabe heißt print. Er schreibt etwas in den Ausgabebereich, nicht auf einen Papierdrucker. Die Klammern dahinter enthalten das, was ausgegeben werden soll.",
+    "Und woher erkennt Python, dass Hallo ein Text ist? An den Anführungszeichen. Sie markieren den Anfang und das Ende des Textes. Die Zeichen selbst erscheinen normalerweise nicht mit in der Ausgabe.",
+    "Ändere die Begrüßung zu einem erfundenen Namen oder einem freundlichen Satz. Lass die Klammern und Anführungszeichen stehen. Starte die Zelle erneut und prüfe, ob deine Änderung sichtbar wird.",
+    "Was erwartest du bei drei plus sieben? Und was passiert, wenn die Drei und die Sieben jeweils in Anführungszeichen stehen? Überlege erst, bevor du die beiden Beispiele im Lernpfad ausprobierst.",
+    "Ohne Anführungszeichen erkennt Python hier Zahlen. Drei plus sieben wird berechnet und ergibt zehn. Das ist die Rechnung, die du aus dem Mathematikunterricht kennst.",
+    "Mit Anführungszeichen sind es dagegen zwei Texte. Das Plus hängt diese Texte aneinander. Erst die Drei, direkt dahinter die Sieben: Auf dem Bildschirm steht siebenunddreißig, aber es wurde nicht addiert.",
+    "Denk an eine Trikotnummer oder eine Postleitzahl. Ziffern können eine Bezeichnung sein, mit der du gar nicht rechnen möchtest. Aussehen und Bedeutung sind also nicht automatisch dasselbe.",
+    "Das heißt nicht, dass jede Rechnung mit Text funktioniert. Bei den Beispielen musst du genau auf den verwendeten Rechenoperator achten. Das Plus verbindet Texte, andere Operatoren können etwas anderes bewirken oder einen Fehler auslösen.",
+    "Für deine Vergleichsaufgabe berechnest du Unterrichtsminuten pro Woche. Schreibe zuerst auf, welche Zahlen du brauchst: Unterrichtsstunden, Minuten pro Stunde und Schultage. Prüfe, ob das Ergebnis ungefähr plausibel ist.",
+    "Untersuche anschließend die vorgegebenen Textbeispiele. Beschreibe nicht nur die Ausgabe, sondern warum sie entsteht. Anführungszeichen verändern die Art eines Wertes und damit, welche Operation sinnvoll ist.",
+    "Wenn eine Fehlermeldung erscheint, ist dein Versuch nicht gescheitert. Sie ist eine Rückmeldung zum Code. Lies sie und prüfe zuletzt veränderte Zeichen, statt sofort alles gleichzeitig umzuschreiben.",
+    "Die hilfreichste Gewohnheit lautet: eine Sache ändern, wieder ausführen, Ergebnis ansehen. So erkennst du, welche Änderung eine Wirkung hatte. Das ist auch bei großen Programmen wertvoll.",
+    "Ausgabe ist erst der Anfang. Später kann dein Programm Werte speichern, Fragen stellen, zwischen Wegen entscheiden und Schritte wiederholen. Aus wenigen verständlichen Bausteinen werden dann kleine Werkzeuge.",
+    "Wo könnte dir genaue Schreibweise helfen, obwohl sie zunächst nervt? Vielleicht bei einer Adresse, einer Rezeptmenge oder einer Spielregel. Erkläre ein Beispiel, bei dem eine kleine Ungenauigkeit etwas verändert.",
+    "Dabei müssen Menschen weiter mitdenken. Ein Rechner kann eine unpassende Anweisung korrekt ausführen. Deshalb kontrollierst du nicht nur, ob dein Programm läuft, sondern auch, ob es die richtige Aufgabe löst.",
+    "Für heute reicht ein echter Anfang: Du kannst eine Zelle ausführen, einen Text verändern und Zahlen von Text unterscheiden. Aus dem Gerät, das dir Antworten zeigt, wird ein Werkzeug für deine eigenen Ideen."
+  ]
+}

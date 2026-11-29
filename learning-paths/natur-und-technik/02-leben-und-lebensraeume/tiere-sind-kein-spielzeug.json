@@ -11,6 +11,13 @@
   "icon": "🌱",
   "accent": "emerald",
   "minutes": 12,
+  "podcast": {
+    "src": "/learning-audio/lernweg-1ade7b4b-nwt-tiere-sind-kein-spielzeug-de-q9e3bf89f2e.mp3",
+    "language": "de",
+    "filename": "nwt-tiere-sind-kein-spielzeug.mp3",
+    "transcript": "/learning-audio/lernweg-1ade7b4b-nwt-tiere-sind-kein-spielzeug-de-q9e3bf89f2e.txt",
+    "durationSeconds": 217.104
+  },
   "screens": [
     {
       "key": "entdecken-1",

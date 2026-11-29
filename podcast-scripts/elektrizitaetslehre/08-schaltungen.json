@@ -1,0 +1,37 @@
+{
+  "pathFile": "08-reihe-und-parallel.json",
+  "title": "Ein Weg oder mehrere?",
+  "thinkingAfter": [8, 18],
+  "coverage": {
+    "screens": ["Reihe: gemeinsamer Weg, Strom, Teilspannungen und Widerstände", "Parallel: Knoten, Zweige und Strombilanz", "Unabhängig schaltbares Modellzimmer", "Wechselschaltung mit zwei Umschaltern"],
+    "cloze": ["Reihenschaltung", "Parallelschaltung", "Stromstärke", "Spannung", "Knoten", "Gesamtstrom", "Hauptschalter", "Umschalter"],
+    "compare": "Unterbrochener Lampenweg in Reihe versus Parallelzweig",
+    "reflect": "Modellzimmer mit begründeter Wahl der Schalterfunktion"
+  },
+  "turns": [
+    "Eine Lampe fällt aus, und plötzlich ist die ganze gedachte Lichterkette dunkel. In einem anderen Zimmer bleibt die zweite Lampe an. Welche Wege machen den Unterschied?",
+    "In einer Reihenschaltung liegen die Bauteile hintereinander in einem einzigen gemeinsamen Stromweg. Durch jedes fließt im gleichmäßig arbeitenden Kreis dieselbe Stromstärke.",
+    "Wird dieser Weg an irgendeiner Stelle unterbrochen, endet der dauernde Strom im ganzen Kreis. Die zweite Lampe hat dann keinen eigenen vollständigen Rückweg.",
+    "Die Spannung der Quelle verteilt sich auf die Bauteile. Gleiche Teilspannungen gibt es nur bei gleichen Bauteilen unter gleichen Bedingungen. Halbiert wird also nicht automatisch jede Spannung.",
+    "Bei Widerständen in Reihe addieren sich die Einzelwerte zum Gesamtwiderstand. Zwei gleiche Lampen in Reihe verhalten sich deshalb anders als eine einzelne an derselben Quelle.",
+    "Aber das Aussehen einer gekauften Lichterkette beweist ihre Schaltung nicht. Sie kann zusätzliche Zweige und Elektronik enthalten. Wir untersuchen nur das sichere gezeichnete Kleinspannungsmodell.",
+    "Eine Parallelschaltung bietet mehrere Wege. Die Bauteile liegen auf verschiedenen Zweigen zwischen denselben zwei Knoten. Ein Knoten ist eine Stelle, an der leitende Wege zusammentreffen.",
+    "Verfolge gedanklich jeden Zweig von der Quelle durch seine Lampe zurück. Warum muss das Öffnen eines Zweigs den anderen vollständigen Weg nicht zerstören?",
+    "Jeder Zweig besitzt mit der Quelle seinen eigenen Kreis. Wird nur der erste Zweig geöffnet, kann durch den zweiten weiterhin Strom fließen. Deshalb bleibt dessen Lampe an.",
+    "Zwischen denselben zwei Knoten liegt dieselbe Spannung. Darum haben parallele Lampenzweige die gleiche Spannung. Ihre Stromstärken müssen aber nicht gleich groß sein.",
+    "Am Knoten verteilt sich der Strom. Die Summe der Teilströme ergibt den Gesamtstrom. Im gemeinsamen Rückweg kommt wieder zusammen, was sich vorher aufgeteilt hat.",
+    "Ein zusätzlicher Zweig erhöht bei gleichbleibender Quellenspannung den Gesamtstrom. Die Quelle liefert mehr Energie pro Sekunde. Das kann zum Beispiel die Laufzeit einer Batterie verkürzen.",
+    "Echte Batterien halten ihre Spannung unter Belastung nicht immer genau gleich. Doppelt so viele Lampen bedeutet deshalb nicht unter allen Umständen exakt halb so lange Laufzeit.",
+    "Wie würdest du nun zwei Leselampen in einem virtuellen Modellzimmer unabhängig schalten? Jede bekommt einen eigenen Parallelzweig mit einem Schalter in Reihe zur jeweiligen Lampe.",
+    "Ein Hauptschalter vor der Verzweigung kann dagegen beide Lampen gemeinsam ausschalten. Sein Platz entscheidet darüber, ob er einen einzelnen Zweig oder alle Wege unterbricht.",
+    "Passende Bauteile bleiben wichtig. Eine LED ist eine lichtemittierende Diode und braucht eine geeignete Strombegrenzung. Ein Plan für das Modell ist keine Anleitung für die Hausinstallation.",
+    "Jetzt die Treppe: Du möchtest unten einschalten und oben ausschalten. Zwei einfache Schalter in Reihe können das nicht. Ist einer offen, kann der andere den Kreis nicht schließen.",
+    "Überlege kurz, welche zusätzliche Wahl ein Schalter dafür braucht. Würde nur an oder aus reichen, oder müsste er zwischen zwei Wegen umschalten können?",
+    "Eine Wechselschaltung verwendet zwei Umschalter. Jeder verbindet seinen gemeinsamen Anschluss wahlweise mit einem von zwei weiteren Anschlüssen. Zwischen beiden liegen zwei Verbindungswege.",
+    "Je nach Stellung entsteht ein vollständiger Lampenweg oder eine Unterbrechung. Betätigst du genau einen Umschalter, wechselt der Lampenzustand: von an zu aus oder umgekehrt.",
+    "Hebel oben bedeutet darum nicht automatisch Licht an. Verfolge die Leitungen im Modell. Du kannst alle vier Kombinationen der zwei Umschalter auf Papier untersuchen.",
+    "Echte Treppenhausschalter und Netzleitungen bleiben Fachpersonal vorbehalten. Schulmodelle prüft die Lehrkraft. Für deine Entscheidung reichen Simulation und Schaltplan, ohne irgendeine Wohnung zu verändern.",
+    "Merke dir: Reihe bedeutet gleicher Strom im gemeinsamen Weg. Parallel bedeutet gleiche Spannung zwischen denselben Knoten. Teilströme bilden den Gesamtstrom. Hauptschalter und Umschalter erfüllen verschiedene Aufgaben.",
+    "Entwirf jetzt dein Modellzimmer. Welche Lampen sollen einzeln schaltbar sein, welche gemeinsam und welche von zwei Orten aus? Begründe die Entscheidung mit den vollständigen Stromwegen."
+  ]
+}

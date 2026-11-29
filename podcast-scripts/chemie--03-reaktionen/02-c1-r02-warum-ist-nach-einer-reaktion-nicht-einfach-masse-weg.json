@@ -1,0 +1,27 @@
+{
+ "pathFile":"02-c1-r-02.json", "title":"Warum ist nach einer Reaktion nicht einfach Masse weg?",
+ "coverage":{"screens":["Was liegt innerhalb deiner Grenze?","Was erklärt das Dalton-Modell?","Ist ein Element dasselbe wie eine Verbindung?","Wie wird eine Reaktion dargestellt?","Was kannst du jetzt erklären?"],"cloze":["Massenbilanz","Systemgrenze","Dalton-Modell","Atomen","Element","Verbindung","Wortgleichung","Atombilanz"],"compare":"Entweichendes Gas und scheinbaren Massenverlust eines offenen Gefäßes mithilfe der Systemgrenze erklären.","reflect":"Ein sicheres Gedankenexperiment zur Überprüfung der Massenbilanz entwerfen."},
+ "thinkingAfter":[6,13,19],
+ "turns":[
+  "Beim Sprudeln kann Gas entweichen, beim Rosten Sauerstoff hinzukommen. Warum müssen wir für eine Massenbilanz über den Gefäßrand hinausdenken?",
+  "Eine Massenbilanz braucht eine Systemgrenze. In einem offenen Gefäß können Stoffe diese Grenze als Zu- oder Abfluss überschreiten.",
+  "Wiegt der Rückstand nach einem Gasentweichen weniger, ist Masse nicht einfach vernichtet. Ein Teil befindet sich außerhalb der gewählten Grenze.",
+  "Beim Rosten kann umgekehrt Sauerstoff aus der Luft zum betrachteten Material hinzukommen. Auch dieser Zufluss gehört zur Erklärung.",
+  "Das Dalton-Modell beschreibt Stoffe mit Atomen verschiedener Elemente. Bei gewöhnlichen chemischen Reaktionen werden diese Atome neu angeordnet.",
+  "Sein einfaches Kugelbild hilft bei Mengenbeziehungen, erklärt aber weder den inneren Atomaufbau noch jede Bindung. Modelle beantworten bestimmte Fragen.",
+  "Was kann das Kugelbild an der Massenbilanz verständlich machen, und welche Einzelheit lässt es offen?",
+  "Ein Element enthält Atome derselben Protonenzahl. Eine Verbindung umfasst chemisch verknüpfte Elemente in einem bestimmten Verhältnis.",
+  "Ein Gemisch ist davon verschieden. Ob ein Stoff sichtbar gleichförmig wirkt, reicht allein nicht für diese Einordnung.",
+  "Eine Wortgleichung nennt Ausgangsstoffe und Produkte. Eine Formelgleichung kann zusätzlich Teilchenverhältnisse darstellen.",
+  "Dabei muss die Atombilanz stimmen: Bei einer gewöhnlichen chemischen Reaktion stehen auf beiden Seiten gleich viele Atome jeder Art.",
+  "Ein geschlossenes System ist als Gedankenmodell hilfreich, um Zu- und Abflüsse zu betrachten. Erhitze niemals eigenständig ein verschlossenes Gefäß.",
+  "Sicherheit ist wichtiger als ein spektakulärer Versuch. Unsere Aufgabe bleibt ausdrücklich ein Gedankenexperiment ohne eigene Durchführung.",
+  "Eine beschriebene Reaktion findet im offenen Gefäß statt; Gas entweicht, und der Rest wiegt weniger. Wo liegt die fehlende Masse?",
+  "Erkläre den scheinbaren Verlust mit der gewählten Grenze und dem entwichenen Gas. Welche größere Bilanz müsste man gedanklich betrachten?",
+  "Beantworte die Eingangsfrage mit zwei Fachbegriffen und ergänze ein eigenes gedankliches Beispiel oder eine offene Frage.",
+  "Im Lückentext helfen Massenbilanz, Systemgrenze, Dalton-Modell und Atome sowie Element, Verbindung, Wortgleichung und Atombilanz.",
+  "Vergleiche noch einmal den Rückstand im Gefäß mit dem gesamten betrachteten System. Warum widerspricht die geringere Rückstandsmasse nicht der Massenerhaltung?",
+  "Entwirf abschließend ein sicheres Gedankenexperiment zur Überprüfung. Markiere die Grenze und alle angenommenen Zu- und Abflüsse.",
+  "Beschreibe, welche Massen du vergleichen würdest. Ein Modell auf Papier ersetzt dabei keine Sicherheitsfreigabe für echte Gefäße."
+ ]
+}

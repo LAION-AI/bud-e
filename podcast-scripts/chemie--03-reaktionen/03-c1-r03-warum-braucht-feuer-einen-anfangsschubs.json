@@ -1,0 +1,22 @@
+{"pathFile":"03-c1-r-03.json","title":"Warum braucht Feuer einen Anfangsschubs?","coverage":{"screens":["Wohin wird Energie übertragen?","Warum beginnt nicht alles sofort?","Was kann ein Katalysator ändern?","Warum wirkt die Temperatur?","Was kannst du jetzt erklären?"],"cloze":["exotherm","endotherm","Aktivierungsenergie","Energiediagramm","Katalysator","Katalyse","Temperatur","Reaktionsgeschwindigkeit"],"compare":"Aktivierungsenergie und frei werdende Energie als verschiedene Aussagen im Energiediagramm unterscheiden.","reflect":"Die Behauptung eines Energie erzeugenden Katalysators anhand Energieerhaltung prüfen."},"thinkingAfter":[5,12,18],"turns":[
+"Holz liegt ruhig herum. Warum kann eine Reaktion, die Energie abgibt, trotzdem einen Anfangsschubs brauchen?",
+"Zuerst unterscheiden wir System und Umgebung. Exotherm bedeutet Energieabgabe an die Umgebung, endotherm bedeutet Energieaufnahme.",
+"Wärme, Licht oder elektrische Energie können beteiligt sein. Die Energiebilanz sagt allein noch nicht, wie schnell ein Vorgang abläuft.",
+"Eine insgesamt energieabgebende Reaktion kann zunächst langsam sein. Dafür betrachten wir eine notwendige Barriere des Reaktionswegs.",
+"Diese Anfangsbarriere beschreibt die Aktivierungsenergie. Sie ist nicht dieselbe Größe wie die Energiedifferenz zwischen Ausgangs- und Endzustand.",
+"Ein Energiediagramm ordnet Zustände und Barriere. Seine Höhe ist keine räumliche Steigung, über die Teilchen bewusst klettern.",
+"Warum widersprechen sich Startbarriere und spätere Energieabgabe nicht? Stelle dir zwei verschiedene Fragen zur selben Energiebilanz.",
+"Ein Katalysator ermöglicht einen anderen Reaktionsweg mit geringerer Barriere. Katalyse kann dadurch einen Ablauf beschleunigen.",
+"Die Energiedifferenz zwischen Ausgangs- und Endzustand ändert der Katalysator nicht einfach. Energieerhaltung gilt weiterhin.",
+"Eine Behauptung verspricht einen Katalysator, der Energie aus dem Nichts erzeugt. Welche Unterscheidung widerlegt diese Vorstellung?",
+"Ein schnellerer Weg erzeugt keine zusätzliche Energiequelle. Er verändert die Bedingungen des Ablaufs, nicht beliebig die Energiebilanz.",
+"Auch Temperatur beeinflusst die Bewegung und die Häufigkeit geeigneter Zusammenstöße. Dadurch kann sich die Reaktionsgeschwindigkeit ändern.",
+"Eine schnellere Reaktion ist aber nicht automatisch sicherer oder vollständiger. Bedingungen und mögliche Gefahren müssen gemeinsam betrachtet werden.",
+"Für dieses Gespräch nutzen wir nur Gedankenmodelle. Reale chemische Versuche gehören in passende betreute Unterrichtssituationen.",
+"Vergleiche nun Aktivierungsenergie und frei werdende Energie. Welche Größe beschreibt die Barriere, welche die Energiedifferenz?",
+"Formuliere eine kurze Antwort auf das falsche Werbeversprechen. Beziehe den alternativen Reaktionsweg und die Energieerhaltung ein.",
+"Welche Information müsste ein Energiediagramm zusätzlich zeigen, damit seine Pfeile nicht als Bewegung im Raum missverstanden werden?",
+"Beantworte die Ausgangsfrage mit zwei Fachbegriffen und ergänze ein gedankliches Beispiel oder eine offene Frage.",
+"Im Lückentext helfen exotherm, endotherm, Aktivierungsenergie, Energiediagramm, Katalysator, Katalyse, Temperatur und Reaktionsgeschwindigkeit.",
+"Die Anfangsbarriere und die Gesamtbilanz erzählen zusammen mehr als die einfache Aussage, dass bei einer Reaktion Energie freiwerden kann."
+]}

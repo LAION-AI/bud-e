@@ -58,6 +58,13 @@
   "icon": "🌳",
   "key": "vererbung-und-polymorphie",
   "minutes": 21,
+  "podcast": {
+    "src": "/learning-audio/lernweg-d318bc42-vererbung-und-polymorphie-de-qe1bef5e076.mp3",
+    "language": "de",
+    "filename": "vererbung-und-polymorphie.mp3",
+    "transcript": "/learning-audio/lernweg-d318bc42-vererbung-und-polymorphie-de-qe1bef5e076.txt",
+    "durationSeconds": 243.768
+  },
   "screens": [
     {
       "blocks": [

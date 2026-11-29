@@ -11,6 +11,13 @@
   "icon": "✉️",
   "accent": "rose",
   "minutes": 21,
+  "podcast": {
+    "src": "/learning-audio/lernweg-db1ef1f7-dein-recht-auf-auskunft-de-q35f0966660.mp3",
+    "language": "de",
+    "filename": "dein-recht-auf-auskunft.mp3",
+    "transcript": "/learning-audio/lernweg-db1ef1f7-dein-recht-auf-auskunft-de-q35f0966660.txt",
+    "durationSeconds": 236.184
+  },
   "screens": [
     {
       "key": "artikel-fuenfzehn",

@@ -1,0 +1,37 @@
+{
+  "pathFile": "09-ohmsches-gesetz.json",
+  "title": "Was begrenzt den Strom?",
+  "thinkingAfter": [8, 18],
+  "coverage": {
+    "screens": ["Widerstand, Ohm und Drahtbedingungen", "Ohmsches Gesetz und Konstanz", "Kennlinie und mehrere Betriebspunkte", "Virtuelle Diagnose mit kontrolliertem Vergleich"],
+    "cloze": ["Widerstand", "Ohm", "Konstante", "Gesetz", "Querschnitt", "Widerstand", "Kennlinie", "Vergleichs"],
+    "compare": "Konstanter Widerstand versus heißer Glühdraht; mehrere Werte nötig",
+    "reflect": "Sichere virtuelle Kennlinienuntersuchung mit kontrollierter Temperatur"
+  },
+  "turns": [
+    "Zwei Kupferdrähte sehen fast gleich aus, nur einer ist dünner. Muss durch beide gleich viel Strom fließen, wenn dieselbe Spannung anliegt? Genau hier hilft der Widerstand.",
+    "Der elektrische Widerstand beschreibt das Verhältnis von Spannung zu Stromstärke. Sein Formelzeichen ist R. Seine Einheit heißt Ohm. Ein größerer Widerstand bedeutet bei gleicher Spannung weniger Strom.",
+    "Du kannst R berechnen, indem du U durch I teilst, solange I nicht null ist. Aber diese einzelne Rechnung verrät noch nicht, ob der Widerstand immer gleich bleibt.",
+    "Material, Länge, Querschnitt und Temperatur beeinflussen den Widerstand. Querschnitt meint die Dicke der leitenden Fläche. Ein längerer Draht hat bei sonst gleichen Bedingungen mehr Widerstand.",
+    "Ein dickerer Draht hat unter gleichen Bedingungen weniger Widerstand. Für einen fairen Vergleich müssen deshalb Material, Länge und Temperatur gleich bleiben, wenn du nur die Dicke untersuchst.",
+    "Ladung wird im Widerstand nicht vernichtet. Energie kann an das Material übertragen werden, wodurch es wärmer wird. Im Heizgerät erwünscht, im Anschlusskabel oft gerade nicht.",
+    "Wir vergleichen vorgegebene Messwerte oder Simulationen. Drähte absichtlich zu erhitzen ist keine Aufgabe. Auch echte Geräte werden dafür nicht aufgeschraubt oder verändert.",
+    "Nun verdoppelst du in einer Simulation die Spannung. Muss sich die Stromstärke dann ebenfalls verdoppeln? Welche Bedingung müsste dafür gelten? Überleg kurz.",
+    "Das stimmt bei einem ohmschen Bauteil unter gleichbleibenden Bedingungen. Sein Widerstand bleibt eine Konstante, also unverändert. Dann gilt: Spannung gleich Widerstand mal Stromstärke.",
+    "Diese Beziehung mit konstantem R heißt ohmsches Gesetz, nach Georg Simon Ohm. Mehr Spannung führt dabei im selben Verhältnis zu mehr Stromstärke, wenn die Bedingungen gleich bleiben.",
+    "Ein Glühdraht wird im Betrieb aber heißer. Sein Widerstand steigt. Eine LED verhält sich ebenfalls nicht einfach wie ein fester ohmscher Widerstand. Es braucht also eine Prüfung.",
+    "Dazu gehören mehrere zusammengehörige Spannungs- und Stromwerte. Eine Darstellung dieser Werte heißt Kennlinie. Sie zeigt, wie das Bauteil auf unterschiedliche Betriebsbedingungen reagiert.",
+    "Ein Beispiel aus der Simulation: Bei einem Volt fließen null Komma null fünf Ampere. Bei zwei Volt sind es null Komma eins Ampere. Der Quotient bleibt gleich.",
+    "Er beträgt jeweils zwanzig Ohm. Ein dritter passender Messpunkt kann den Zusammenhang weiter stützen. Unter diesen Bedingungen verhält sich das Bauteil wie ein ohmscher Widerstand.",
+    "In einem Diagramm mit Spannung und Stromstärke ergibt sich dann eine Gerade durch den Ursprung. Lies die Achsen genau, bevor du die Steigung deutest.",
+    "Bei einer gekrümmten Kennlinie ist das Verhältnis nicht überall gleich. Auch dort kannst du an einer einzelnen Stelle Spannung durch Stromstärke teilen. Eine feste Konstante folgt daraus aber nicht.",
+    "Eine steigende Kurve allein reicht also nicht als Nachweis. Entscheidend ist, ob Spannung und Stromstärke im gleichen Verhältnis steigen. Auch die Temperatur muss dabei beachtet werden.",
+    "Vergleiche gedanklich einen festen Widerstand mit einem wärmer werdenden Glühdraht. Warum können beide bei mehr Spannung mehr Strom zeigen und sich trotzdem verschieden verhalten?",
+    "Beim festen ohmschen Widerstand bleibt das Verhältnis gleich. Der heiße Glühdraht verändert seinen Widerstand. Deshalb ist mehr Spannung, mehr Strom noch nicht die vollständige Regel.",
+    "Wenn eine virtuelle Lampe zu dunkel ist, beginne nicht mit einer wilden Zahlenänderung. Ist der Kreis geschlossen? Ist die Messung richtig eingezeichnet? Stimmen Quelle und Bauteil?",
+    "Bei sechs Volt und zwanzig Ohm erwartet man beispielsweise null Komma drei Ampere. Ein anderer Wert kann an anderen Bedingungen liegen. Ein offener Schalter verlangt eine andere Erklärung.",
+    "Ändere bei der virtuellen Fehlersuche nur eine Sache auf einmal. Notiere vorher deine Vermutung. Ein größerer Widerstand sollte bei gleicher Spannung weniger Strom ermöglichen.",
+    "Bei echten Geräten ist Fehlersuche Sache von Fachleuten. Sicherungen werden niemals überbrückt. Eine Simulation erlaubt dagegen, Kennlinien ohne heiße Kabel und gefährliche Stromwege zu vergleichen.",
+    "Für deine eigene Untersuchung nenne die kontrollierten Bedingungen des Vergleichs. Welche Temperatur hältst du gleich? Welche Wertepaare sammelst du? Begründe, woran du ohmsches Verhalten erkennen würdest."
+  ]
+}

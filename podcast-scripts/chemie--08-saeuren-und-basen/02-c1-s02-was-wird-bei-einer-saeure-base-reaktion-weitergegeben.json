@@ -1,0 +1,27 @@
+{
+ "pathFile":"02-c1-s-02.json", "title":"Was wird bei einer Säure-Base-Reaktion weitergegeben?",
+ "coverage":{"screens":["Wer gibt ein Proton ab?","Warum ist Wasser beteiligt?","Ist Protonenübertragung dasselbe wie Redox?","Wie wird daraus ein Nachweis?","Was kannst du jetzt erklären?"],"cloze":["Säure","Base","Oxoniumionen","Hydroxidionen","Protolyse","Elektronen","Indikatoren","Ammoniumnachweise"],"compare":"Erklären, weshalb Protonenübertragung nicht automatisch Elektronenübertragung und damit nicht jede Übertragung Redox ist.","reflect":"Eine falsche Beschriftung einer Brønsted-Säure als Elektronenspender korrigieren und Säure-Base und Redox unterscheiden."},
+ "thinkingAfter":[6,13,19],
+ "turns":[
+  "Bei chemischen Reaktionen kann Unterschiedliches übertragen werden. Warum müssen wir genau fragen, ob es um Protonen oder Elektronen geht?",
+  "Nach Brønsted ist eine Säure ein Protonendonator: Sie gibt in der betrachteten Reaktion ein Proton ab.",
+  "Eine Base ist ein Protonenakzeptor: Sie nimmt ein Proton auf. Diese Rollen gelten jeweils für eine konkrete Reaktion.",
+  "Ein Proton ist der positiv geladene Kern eines gewöhnlichen Wasserstoffatoms. Im Wasser liegt es nicht dauerhaft als nacktes freies Teilchen vor.",
+  "Wasser kann ein Proton aufnehmen. Dabei entsteht ein Oxoniumion, geschrieben H drei O mit hochgestelltem Plus.",
+  "Hydroxidionen, geschrieben O H mit hochgestelltem Minus, spielen bei alkalischen Lösungen eine wichtige Rolle.",
+  "Das Plus zwischen Stoffen im Reaktionsschema trennt Beteiligte. Ein hochgestelltes Plus bezeichnet dagegen eine elektrische Ladung.",
+  "Was unterscheidet also das Pluszeichen zwischen zwei Formeln vom Pluszeichen an einem Ion?",
+  "Protolyse bezeichnet die Übertragung eines Protons. Bei Redoxreaktionen werden dagegen Elektronen übertragen.",
+  "Donator und Akzeptor sind deshalb erst eindeutig, wenn klar ist, was übertragen wird. Ein Teilchen kann je nach Zusammenhang verschiedene Rollen haben.",
+  "Eine Protonenübertragung ist nicht automatisch eine Elektronenübertragung. Prüfe die jeweilige Bilanz statt nur einen bekannten Begriff zu erkennen.",
+  "Indikatoren reagieren auf bestimmte Bedingungen und können veränderte Farben zeigen. Ein Nachweismittel muss zur untersuchten Frage passen.",
+  "Ammoniumnachweise nutzen konkrete chemische Zusammenhänge und passende Bedingungen. Ein Schema allein ist noch kein universeller Nachweis.",
+  "Solche Verfahren gehören in betreute Fachraumarbeit mit geeigneter Sicherheit. Reiniger oder unbekannte Lösungen werden nicht zusammengeschüttet.",
+  "Beantworte die Einstiegsfrage mit zwei Fachbegriffen und ergänze ein gedankliches Beispiel oder eine offene Frage.",
+  "Im Lückentext helfen Säure, Base, Oxoniumionen und Hydroxidionen sowie Protolyse, Elektronen, Indikatoren und Ammoniumnachweise.",
+  "Erkläre beim Vergleich, warum nicht jede Übertragung eine Redoxreaktion ist. Nenne jeweils, was übertragen wird.",
+  "Eine Grafik nennt die Brønsted-Säure einen Elektronenspender. Wie lautet die richtige Beschriftung für ihre Rolle?",
+  "Ergänze eine zweite Zeile, die Säure-Base und Redox unterscheidet. Achte dabei auf Protonen und Elektronen.",
+  "So helfen dieselben Wörter für Abgabe und Aufnahme nur dann, wenn wir den konkreten übertragenen Bestandteil nennen."
+ ]
+}

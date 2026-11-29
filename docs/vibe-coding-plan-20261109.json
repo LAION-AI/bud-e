@@ -1,0 +1,93 @@
+{
+  "title": "Vibe Coding: eigene Ideen entwickeln, verstehen und prüfen",
+  "subject": "informatik",
+  "module": "m3-vibe-coding",
+  "level": "sek1",
+  "audience": "Lernende ohne Programmiererfahrung, etwa Jahrgang 8 bis 10",
+  "role": "Ergänzung zur textbasierten Programmierung, keine Behauptung eines eigenständigen Pflichtmoduls im Lehrplan",
+  "language": ["de", "en"],
+  "core": [
+    {
+      "key": "deine-idee-wird-ein-python-browserspiel",
+      "minutes": 25,
+      "pages": 5,
+      "sequence": ["Kleines Spielerlebnis entwerfen und Vibe Coding einordnen", "HTML-Datei, Dateiendung, Browser und Editor unterscheiden", "Echtes Python mit PyScript-Laufzeit in einer HTML-Datei anfordern", "Download oder vollständigen Code korrekt als HTML speichern", "Start, Regel und Neustart testen; Fehler präzise berichten"],
+      "evidence": "Lauffähige erste HTML-Version und ein dokumentierter Funktionstest; bei Zugangssperren Auftrag und Testplan"
+    },
+    {
+      "key": "so-versteht-die-ki-deine-spielidee",
+      "minutes": 25,
+      "pages": 6,
+      "sequence": ["Gewünschtes Spielerlebnis vor dem Code beschreiben", "Zielgruppe, Steuerung, Punktregel und Ende konkretisieren", "Kommentare und Interpreter am Beispiel verstehen", "Vollständige HTML-Datei und zeilenweise Anfänger-Kommentare ausdrücklich anfordern", "Auftrag sprechen oder schreiben und Transkript prüfen", "Eine Änderung pro Version, Rückfragen, Tests und ehrliche KI-Nutzung"],
+      "evidence": "Eigener präziser Auftrag, kleine getestete Version, eine begründete Verbesserung"
+    },
+    {
+      "key": "dein-ki-spiel-verstehen-und-gezielt-aendern",
+      "minutes": 30,
+      "pages": 6,
+      "sequence": ["Sicherungskopie und Windows Öffnen mit inklusive Andere App auswählen", "Doctype, HTML-Tags, CSS, Laufzeit und Python-Startmarkierung finden", "Kommentare, Variablen und Einrückungen an einer Punktregel lesen", "Zahlen und CSS-Pixel anhand der tatsächlichen Verwendung unterscheiden", "Kleine Ausschnitte mit Kontext erklären lassen und Aussagen prüfen", "Wirkung vorhersagen, eine Regel ändern, speichern und neu laden"],
+      "evidence": "Zwei selbst erklärte Codeabschnitte und ein Vergleich von Vorhersage mit beobachteter Änderung"
+    }
+  ],
+  "addons": [
+    {
+      "key": "jupyter-dein-python-experimentierheft",
+      "minutes": 20,
+      "pages": 5,
+      "sequence": ["Text-, Code- und Ausgabezellen kennenlernen", "Spielregeln einzeln ändern und ausführen", "Punktestand berechnen und als Zeichenbalken zeigen", "Gemeinsamen Kernel, Ausführungsreihenfolge und alte Ausgaben erklären", "Datei als .ipynb speichern und importieren; gespeicherte Ausgabe von Live-Zustand unterscheiden"],
+      "evidence": "Eigenes Drei-Zellen-Experiment mit Vorhersage, Erklärung, Export und erneutem Import"
+    },
+    {
+      "key": "python-dateien-und-terminal-als-zusatzweg",
+      "minutes": 20,
+      "pages": 5,
+      "sequence": ["HTML, Notebook und Python-Datei passend auswählen", "Ausführende Laufzeit verstehen, Bytecode nur freiwillig vertiefen", "Mehrzeilige .py-Datei im IDLE-Editor statt in der Shell speichern und starten", "CMD als Textbefehlsfenster, py --version, cd /d und py spiel.py", "Kurze macOS-/Ubuntu-Boxen und bewusste Werkzeugwahl"],
+      "evidence": "Begründete Werkzeugwahl; Ausführung nur bei bereits eingerichteter Python-Umgebung"
+    }
+  ],
+  "structure": {
+    "contentPages": 27,
+    "readerPagesIncludingExercises": 32,
+    "eachScreen": "Lebensnahe Frage oder Einladung, portionierte Erklärung, konkreter nächster Schritt",
+    "eachPath": ["acht in Deutsch und Englisch abgestimmte Lücken", "begründeter Vergleich oder Erklärung", "eigenes Produkt oder Codeanalyse mit reflektierter Entscheidung"],
+    "wordLimit": "Kein künstliches historisches 200-Wörter-Minimum; nötige technische Schritte stehen direkt am Auftrag."
+  },
+  "examples": {
+    "html": "static/vibe-coding/sternenfaenger.html",
+    "download": "/api/download-vibe",
+    "runtime": "Offizielles PyScript 2026.1.1, absichtlich festgelegt für reproduzierbare Unterrichtsdatei",
+    "notebook": "vibe-lab, drei Codezellen: Spielwerte, Rechnung, Punkte-Balken",
+    "gameRules": "Anklicken oder Tastatur: ein Punkt pro Stern, Sieg ab zehn Punkten, Neustart, kleinere Displays werden berücksichtigt"
+  },
+  "technicalAccuracy": [
+    "Eine HTML-Datei führt Python nicht ohne zusätzliche Laufzeit aus.",
+    "Eine einzige eigene Projektdatei kann trotzdem Internet zum Laden externer Laufzeitbibliotheken benötigen.",
+    "Der Tag script type=py ist für den gewählten PyScript-Weg gültig, aber kein universeller Python-Startmarker für jedes Framework.",
+    "CPython kompiliert zu Bytecode; nicht jede Textzeile wird direkt in Maschinencode übersetzt.",
+    "Kommentare sind nicht ausführbar, können aber falsch oder veraltet sein.",
+    "Spracheingabe wandelt Sprache in Text, TTS liest Text vor.",
+    "Dateiendungen ersetzen keine Installation oder Laufzeit; .py kann auch über IDLE und nicht nur im Terminal laufen.",
+    "CSS-Pixel sind nicht immer physische Displaypunkte; Einheiten werden nicht anhand eines Variablennamens erraten.",
+    "Ein gespeichertes Notebook speichert nicht den laufenden Kernelzustand und führt beim Import nicht automatisch Code aus."
+  ],
+  "safetyAndDifferentiation": [
+    "Mindestziel ist eine kleine getestete Version statt eines riesigen Spiels.",
+    "Bei fehlendem KI-Zugang funktioniert das kommentierte Beispiel als Alternative.",
+    "Bei nicht eingerichtetem Python wird das Notebook statt einer eigenmächtigen Installation verwendet.",
+    "Unbekannten Code nicht blind ausführen; keine Passwörter, API-Keys oder fremden personenbezogenen Daten verwenden.",
+    "Keine Sicherheitssperren umgehen; bei gesperrter Laufzeit Lehrkraft fragen.",
+    "KI-Hilfe ehrlich benennen und Aufgabenregeln der Lehrkraft beachten."
+  ],
+  "primaryReferences": [
+    "https://docs.pyscript.net/2026.1.1/",
+    "https://docs.pyscript.net/2026.1.1/user-guide/events/",
+    "https://docs.python.org/3/tutorial/introduction.html",
+    "https://docs.python.org/3/library/idle.html",
+    "https://docs.python.org/3/glossary.html#term-bytecode",
+    "https://docs.python.org/3/tutorial/interpreter.html",
+    "https://docs.jupyter.org/en/latest/",
+    "https://nbformat.readthedocs.io/en/latest/format_description.html",
+    "https://developer.mozilla.org/en-US/docs/Learn_web_development/Getting_started/Environment_setup/Dealing_with_files",
+    "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Styling_basics/Values_and_units"
+  ]
+}

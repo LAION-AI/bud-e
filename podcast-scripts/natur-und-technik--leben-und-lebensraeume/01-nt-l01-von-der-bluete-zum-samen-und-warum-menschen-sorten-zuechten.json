@@ -1,0 +1,51 @@
+{
+  "pathFile": "01-nt-l-01.json",
+  "title": "Von der Blüte zum Samen – und warum Menschen Sorten züchten",
+  "thinkingAfter": [
+    8,
+    18
+  ],
+  "coverage": {
+    "screens": [
+      "Wie wird aus einer Blüte eine Frucht?",
+      "Ist Bestäubung schon Befruchtung?",
+      "Was braucht ein Samen zum Starten?",
+      "Warum gibt es verschiedene Apfelsorten?",
+      "Was kannst du jetzt erklären?"
+    ],
+    "cloze": [
+      "Samen",
+      "Bestäubung",
+      "Befruchtung",
+      "Pollen",
+      "Keimung",
+      "Wasser",
+      "Züchtung",
+      "Tierzucht"
+    ],
+    "compare": "Unterscheide Bestäubung und Samenverbreitung.",
+    "reflect": "Schlage eine sinnvolle Eigenschaft einer neuen Apfelsorte begründet vor."
+  },
+  "turns": [
+    "Du isst einen Apfel und findest kleine Kerne darin. Wie sind sie entstanden? Und würde aus jedem Kern genau derselbe Apfelbaum wachsen? Hinter deinem Pausensnack steckt eine spannende Pflanzenreise.",
+    "Die Kerne sind Samen. In einem Samen steckt die Anlage einer neuen Pflanze. Bevor er entstehen kann, passieren in der Blüte mehrere verschiedene Schritte.",
+    "Pollen heißt der feine Blütenstaub. Insekten können ihn von einer Blüte zu einer anderen tragen. Bei manchen Pflanzen hilft stattdessen der Wind.",
+    "Gelangt passender Pollen an die passende Stelle einer Blüte, nennt man das Bestäubung. Es ist zunächst ein Transport und noch nicht die fertige Bildung eines Samens.",
+    "Danach kann Befruchtung stattfinden. Dabei vereinigen sich zwei Keimzellen. Das sind besondere Zellen, die an der Fortpflanzung beteiligt sind.",
+    "Eine davon stammt aus dem Pollen, die andere liegt in der Samenanlage innerhalb der Blüte. Erst danach kann sich dort ein Samen entwickeln.",
+    "Eine Frucht schützt oft die Samen oder hilft bei ihrer Verbreitung. Beim Apfel sind Fruchtfleisch und Kerne also nicht dieselbe Sache.",
+    "Eine Biene trägt Pollen zur Blüte. Ein Tier trägt später einen Samen an einen anderen Ort. Was wird jeweils transportiert, und warum sind das zwei unterschiedliche Schritte?",
+    "Bei Bestäubung reist Pollen zur Blüte. Bei Samenverbreitung reist der schon entstandene Samen. Aus ihm kann an einem geeigneten Platz eine neue Pflanze heranwachsen.",
+    "Keimung heißt der Beginn dieses Wachstums. Viele Samen benötigen dafür Wasser, eine geeignete Temperatur und Sauerstoff. Die genauen Bedingungen hängen von der Pflanzenart ab.",
+    "Licht brauchen nicht alle Samen gleich zum Keimen. Manche wachsen zunächst aus ihren gespeicherten Vorräten. Wenn später grüne Blätter entstehen, wird Licht für das weitere Wachstum wichtig.",
+    "Du möchtest zwei Samen mit und ohne Wasser vergleichen. Verwende möglichst dieselbe Samenart, denselben Platz und dieselbe Wärme. Dann unterscheidet sich vor allem die untersuchte Wasserversorgung.",
+    "Wähle dabei einen schonenden Versuch mit Erlaubnis. Pflanzen müssen nicht beschädigt werden, damit du etwas lernen kannst. Beobachte über mehrere Tage statt jede Stunde alles umzubauen.",
+    "Warum schmecken Apfelsorten unterschiedlich? Menschen haben Pflanzen mit gewünschten Eigenschaften ausgewählt und weiter vermehrt. Diese Arbeit über Generationen heißt Züchtung.",
+    "Vielleicht werden ein guter Geschmack oder widerstandsfähige Pflanzen gesucht. Dabei gibt es verschiedene Ziele, die nicht immer gleichzeitig am besten erreichbar sind.",
+    "Ein Apfelkern ergibt nicht zuverlässig genau dieselbe Sorte wie der gegessene Apfel. Bei der Fortpflanzung werden erbliche Merkmale neu kombiniert. Darum ist Samen aussäen nicht einfach eine genaue Kopie.",
+    "Auch Tiere werden gezüchtet. Dabei zählt ihr Wohlergehen. Ein besonders auffälliges Aussehen rechtfertigt keine vermeidbaren Schmerzen oder Schwierigkeiten beim Atmen und Bewegen.",
+    "Welche Eigenschaft wünschst du dir für eine neue Apfelsorte? Vielleicht lange Haltbarkeit ohne Verlust des Geschmacks. Begründe, wem das helfen würde und welche weitere Eigenschaft wichtig bleibt.",
+    "Für die Aufgaben trennst du Bestäubung, Befruchtung, Samenbildung und Verbreitung. Eine kleine Zeichnung mit Pfeilen hilft, die Reihenfolge im Kopf zu behalten.",
+    "Beim nächsten Apfel erkennst du mehr als einen Snack. Eine Blüte, die passende Fortpflanzung und menschliche Auswahl stecken in seiner Geschichte. Gute Fragen passen manchmal direkt in deine Hand."
+  ]
+}

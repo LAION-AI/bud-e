@@ -1,0 +1,279 @@
+{
+  "key": "c2-x08-koennen-pflanzen-die-treibstoffe-der-zukunft-liefern",
+  "title": {
+    "de": "Können Pflanzen die Treibstoffe der Zukunft liefern?",
+    "en": "Can plants supply tomorrow's fuels?"
+  },
+  "summary": {
+    "de": "Treibstoff vom Feld klingt nach einem geschlossenen Kreislauf. Warum gehören Flächenbedarf, Herstellung und frühere Nutzung trotzdem in die Bilanz?",
+    "en": "Fuel from a field sounds like a closed cycle. Why must land use, production and previous uses still be included?"
+  },
+  "icon": "🔋",
+  "accent": "teal",
+  "minutes": 25,
+  "screens": [
+    {
+      "key": "entdecken-1",
+      "title": {
+        "de": "Ist nachwachsend automatisch klimaneutral?",
+        "en": "Does renewable automatically mean climate-neutral?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Treibstoff vom Feld klingt nach einem geschlossenen Kreislauf. Warum gehören Flächenbedarf, Herstellung und frühere Nutzung trotzdem in die Bilanz? Nachwachsende Rohstoffe können Kohlenstoff zuvor aus der Atmosphäre aufgenommen haben. Anbau, Verarbeitung und Landnutzung verursachen aber weitere Wirkungen. Eine Bilanz braucht passende Systemgrenzen und Zeiträume. Das Wort Bio ist keine fertige chemische oder ökologische Bewertung.",
+            "en": "Fuel from a field sounds like a closed cycle. Why must land use, production and previous uses still be included? Biomass may have absorbed atmospheric carbon, but cultivation, processing and land use have further effects. Assess boundaries and timescales; bio is not a complete evaluation."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Warum bedeutet nachwachsend nicht automatisch klimaneutral? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "Why does renewable biomass not automatically mean climate neutral? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-2",
+      "title": {
+        "de": "Welche Stoffwege sind möglich?",
+        "en": "Which material pathways are possible?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Biogene Treibstoffe können auf unterschiedlichen Ausgangsstoffen beruhen. Gärung liefert unter anderem Ethanol; Öle können über geeignete weitere Reaktionen zu anderen Treibstoffkomponenten beitragen. Reaktionsweg und Energiebedarf unterscheiden sich. Ein Überblick ist keine Laborrezeptur für eigene Kraftstoffherstellung.",
+            "en": "Biofuels use different feedstocks. Fermentation can produce ethanol; oils can support other fuel pathways. Reactions and energy inputs differ. This is not a home fuel recipe."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Warum haben Ethanol und ölbasierte Treibstoffe nicht denselben Herstellungsweg? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "Why do ethanol and oil-based fuels not share the same production pathway? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-3",
+      "title": {
+        "de": "Warum kann Fläche ein Konflikt sein?",
+        "en": "Why can land use create conflict?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Flächenbedarf kann Nahrungserzeugung, Lebensräume und Energieproduktion in Konkurrenz bringen. Auch Wasser und Düngung gehören zur Betrachtung. Eine hohe Ausbeute pro Feld beantwortet nicht jede Nachhaltigkeitsfrage. Vergleiche ökologische, soziale und technische Kriterien gemeinsam.",
+            "en": "Land demand can create competition between food, habitats and energy production. Water and fertiliser matter. High yield alone cannot settle sustainability; compare ecological, social and technical criteria."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Welche Zielkonflikte kann die Nutzung einer Fläche für Energiepflanzen auslösen? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "Which trade-offs can arise from using land for energy crops? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-4",
+      "title": {
+        "de": "Sind Reststoffe immer ohne Nebenfolgen nutzbar?",
+        "en": "Are residues always consequence-free?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Reststoffe können günstige Ausgangspunkte sein, haben aber möglicherweise andere bisherige Nutzungen. Sammlung, Verarbeitung und Transport brauchen Aufwand. Neue Verfahren benötigen belastbare Daten. Eine Empfehlung darf bedingt sein: unter diesen Annahmen sinnvoll, bei veränderten Bedingungen neu zu prüfen.",
+            "en": "Residues may be useful but have alternative uses and collection costs. New processes need evidence. A conditional recommendation can be justified while remaining open to changed conditions."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Warum sind Reststoffe nicht automatisch ohne bisherige Nutzung oder Transportaufwand? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "Why are residues not automatically free of previous uses or transport needs? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "zusammenhaenge",
+      "title": {
+        "de": "Was kannst du jetzt erklären?",
+        "en": "What can you explain now?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Zurück zur Einstiegsfrage: „Können Pflanzen die Treibstoffe der Zukunft liefern?“ Die Merktabelle verbindet die vier Erklärungen. Wähle zwei davon und zeige, wie sie dir beim Beantworten helfen.",
+            "en": "Return to the opening question: “Can plants supply tomorrow's fuels?” The memory table connects four explanations. Choose two and show how they help you answer it."
+          }
+        },
+        {
+          "kind": "table",
+          "caption": {
+            "de": "Vier Zusammenhänge zum Merken",
+            "en": "Four connections to remember"
+          },
+          "head": [
+            {
+              "de": "Deine Frage",
+              "en": "Your question"
+            },
+            {
+              "de": "Die wichtige Idee",
+              "en": "The important idea"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "de": "Ist nachwachsend automatisch klimaneutral?",
+                "en": "Does renewable automatically mean climate-neutral?"
+              },
+              {
+                "de": "Nachwachsende Rohstoffe können Kohlenstoff zuvor aus der Atmosphäre aufgenommen haben.",
+                "en": "Biomass may have absorbed atmospheric carbon, but cultivation, processing and land use have further effects."
+              }
+            ],
+            [
+              {
+                "de": "Welche Stoffwege sind möglich?",
+                "en": "Which material pathways are possible?"
+              },
+              {
+                "de": "Biogene Treibstoffe können auf unterschiedlichen Ausgangsstoffen beruhen.",
+                "en": "Biofuels use different feedstocks."
+              }
+            ],
+            [
+              {
+                "de": "Warum kann Fläche ein Konflikt sein?",
+                "en": "Why can land use create conflict?"
+              },
+              {
+                "de": "Flächenbedarf kann Nahrungserzeugung, Lebensräume und Energieproduktion in Konkurrenz bringen.",
+                "en": "Land demand can create competition between food, habitats and energy production."
+              }
+            ],
+            [
+              {
+                "de": "Sind Reststoffe immer ohne Nebenfolgen nutzbar?",
+                "en": "Are residues always consequence-free?"
+              },
+              {
+                "de": "Reststoffe können günstige Ausgangspunkte sein, haben aber möglicherweise andere bisherige Nutzungen.",
+                "en": "Residues may be useful but have alternative uses and collection costs."
+              }
+            ]
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "🧩",
+          "title": {
+            "de": "Dein nächster Schritt",
+            "en": "Your next step"
+          },
+          "text": {
+            "de": "Beantworte die Einstiegsfrage mit zwei passenden Fachbegriffen. Ergänze ein eigenes Beispiel oder eine Frage, die noch offen ist. Danach kommen die drei Abschlussaufgaben.",
+            "en": "Answer the opening question using two relevant terms. Add your own example or an unresolved question. The three final activities follow next."
+          }
+        },
+        {
+          "kind": "sources",
+          "items": [
+            {
+              "label": {
+                "de": "Hamburg: Chemie, Studienstufe",
+                "en": "Hamburg: chemistry, upper secondary"
+              },
+              "url": "https://dokumente.hamburg.de/resource/blob/123042/e19828c45238e198fc9cfc2a73777685/chemie-gyo-2022-data.pdf#page=22"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "kind": "cloze",
+      "title": {
+        "de": "1. Lückentext",
+        "en": "1. Fill in the blanks"
+      },
+      "intro": {
+        "de": "Ergänze die acht Lücken mit passenden Begriffen aus den Erklärungen. Du darfst zurückblättern.",
+        "en": "Complete the eight gaps using terms from the explanations. You may look back."
+      },
+      "text": {
+        "de": "Zur Erinnerung: Nachwachsende ___ können Kohlenstoff zuvor aus der Atmosphäre aufgenommen haben. Eine Bilanz braucht passende ___ und Zeiträume. ___ liefert unter anderem ___; Öle können über geeignete weitere Reaktionen zu anderen Treibstoffkomponenten beitragen. ___ kann ___, Lebensräume und Energieproduktion in Konkurrenz bringen. ___ können günstige Ausgangspunkte sein, haben aber möglicherweise andere bisherige Nutzungen. Sammlung, Verarbeitung und ___ brauchen Aufwand.",
+        "en": "Remember: ___ may have absorbed atmospheric carbon, but cultivation, processing and land use have further effects. Assess ___ and timescales; bio is not a complete evaluation. ___ can produce ___; oils can support other fuel pathways. ___ can create competition between ___, habitats and energy production. ___ may be useful but have alternative uses and ___ costs."
+      }
+    },
+    {
+      "kind": "compare",
+      "title": {
+        "de": "2. Erklären und vergleichen",
+        "en": "2. Explain and compare"
+      },
+      "intro": {
+        "de": "Erkläre den Zusammenhang in drei bis fünf Sätzen. Nutze passende Begriffe und begründe deine Antwort.",
+        "en": "Explain the connection in three to five sentences. Use relevant terms and justify your answer."
+      },
+      "text": {
+        "de": "Unterscheide zwei Systemgrenzen einer Bilanz.",
+        "en": "Distinguish two boundaries that could change a biofuel assessment."
+      }
+    },
+    {
+      "kind": "reflect",
+      "title": {
+        "de": "3. Deine Idee für den Alltag",
+        "en": "3. Your idea for everyday life"
+      },
+      "intro": {
+        "de": "Entwickle eine eigene Idee und begründe sie. Mehrere Antworten sind möglich; entscheidend ist deine nachvollziehbare Erklärung.",
+        "en": "Develop and justify your own idea. Several answers are possible; what matters is your reasoning."
+      },
+      "text": {
+        "de": "Ein fiktiver Schulträger will Fahrzeuge mit biogenem Treibstoff betreiben und wirbt mit „automatisch klimaneutral“. Entwirf drei Prüffragen zu Herkunft, Verarbeitung und Flächennutzung. Formuliere ein Urteil, das seine Bedingungen ausdrücklich nennt.",
+        "en": "A fictional school authority plans biofuel vehicles and advertises “automatically climate neutral”. Design three questions about origin, processing and land use. Write a judgement stating its conditions explicitly."
+      }
+    }
+  ]
+}

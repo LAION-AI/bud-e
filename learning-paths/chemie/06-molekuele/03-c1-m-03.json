@@ -1,0 +1,286 @@
+{
+  "key": "c1-m03-warum-schwimmt-eis-und-warum-mischen-sich-oel-und-wasser-schlecht",
+  "title": {
+    "de": "Warum schwimmt Eis und warum mischen sich Öl und Wasser schlecht?",
+    "en": "Why does ice float and oil mix poorly with water?"
+  },
+  "summary": {
+    "de": "Eis schwimmt und Öl trennt sich von Wasser. Was haben diese Alltagsbeobachtungen mit Anziehungen zwischen Molekülen zu tun?",
+    "en": "Ice floats and oil separates from water. How are these everyday observations linked to attractions between molecules?"
+  },
+  "icon": "💧",
+  "accent": "sky",
+  "minutes": 20,
+  "screens": [
+    {
+      "key": "entdecken-1",
+      "title": {
+        "de": "Gibt es Kräfte zwischen ganzen Molekülen?",
+        "en": "Are there forces between molecules?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Eis schwimmt und Öl trennt sich von Wasser. Was haben diese Alltagsbeobachtungen mit Anziehungen zwischen Molekülen zu tun? Zwischenmolekulare Wechselwirkungen unterscheiden sich von Bindungen innerhalb eines Moleküls. Van-der-Waals-Kräfte tragen bei vielen Stoffen zur Anziehung bei. Dipol-Dipol-Wechselwirkungen betreffen permanente Dipole. Entscheidend sind auch Größe und Form; eine starre Rangliste ohne Stoffvergleich kann irreführen.",
+            "en": "Ice floats and oil separates from water. How are these everyday observations linked to attractions between molecules? Intermolecular interactions differ from bonds inside molecules. Dispersion forces and permanent dipole interactions contribute. Size and shape matter, so a rigid universal strength ranking can mislead."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Was unterscheidet Anziehung zwischen Molekülen von Bindung innerhalb eines Moleküls? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "How does attraction between molecules differ from bonding within a molecule? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-2",
+      "title": {
+        "de": "Was ist eine Wasserstoffbrücke?",
+        "en": "What is a hydrogen bond?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Eine Wasserstoffbrücke ist eine besondere Wechselwirkung zwischen geeigneten Partnern. Sie ist nicht einfach eine zusätzliche normale O-H-Bindung im selben Wassermolekül. Solche Wechselwirkungen beeinflussen Siede- und Schmelzverhalten. Energie wird benötigt, um passende Anziehungen zu überwinden.",
+            "en": "A hydrogen bond is a particular interaction between suitable partners, not another ordinary O-H bond inside water. Such attractions affect boiling and melting and require energy to overcome."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Warum ist eine Wasserstoffbrücke nicht einfach eine weitere O–H-Bindung im selben Wassermolekül? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "Why is a hydrogen bond not simply another O–H bond within the same water molecule? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-3",
+      "title": {
+        "de": "Warum ist Eis weniger dicht?",
+        "en": "Why is ice less dense?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Im Eis bildet Wasser eine offenere Struktur als unter geeigneten Bedingungen in der Flüssigkeit. Die Dichteanomalie hängt mit diesen Anordnungen zusammen. Gleiche Masse nimmt dadurch anderes Volumen ein. Eine Zeichnung muss Moleküle, Abstände und Modellgrenzen kennzeichnen; Wasserteilchen blähen sich nicht selbst auf.",
+            "en": "Ice forms a more open structure. Water’s density anomaly reflects arrangement, not swollen molecules. Equal mass can occupy different volumes. Diagrams need clear model limits."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Was verändert sich im Eis: Größe einzelner Wasserteilchen oder ihre Anordnung? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "What changes in ice: the size of individual water particles or their arrangement? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "entdecken-4",
+      "title": {
+        "de": "Warum mischen sich Öl und Wasser schlecht?",
+        "en": "Why do oil and water mix poorly?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Löslichkeit hängt davon ab, welche Wechselwirkungen beim Mischen verändert werden. Die kurze Regel Ähnliches löst Ähnliches ist eine Hilfe, aber kein allgültiges Gesetz. Unterschiedliche Stoffe erfordern konkrete Betrachtung. Wasser ist dadurch eine besondere Ressource, nicht für jede Substanz ein unbegrenzt gutes Lösungsmittel.",
+            "en": "Solubility depends on interactions altered by mixing. Like dissolves like is a limited guide, not a universal law. Water is important but cannot dissolve every substance without limit."
+          }
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "💬",
+          "title": {
+            "de": "Dein Denkstopp",
+            "en": "Pause and think"
+          },
+          "text": {
+            "de": "Warum ist „Ähnliches löst Ähnliches“ eine Hilfsregel und kein Gesetz für jeden Stoff? Ein Satz oder eine kleine Skizze reicht.",
+            "en": "Why is “like dissolves like” a useful guide rather than a law for every substance? One sentence or a small sketch is enough."
+          }
+        }
+      ]
+    },
+    {
+      "key": "zusammenhaenge",
+      "title": {
+        "de": "Was kannst du jetzt erklären?",
+        "en": "What can you explain now?"
+      },
+      "blocks": [
+        {
+          "kind": "lead",
+          "text": {
+            "de": "Zurück zur Einstiegsfrage: „Warum schwimmt Eis und warum mischen sich Öl und Wasser schlecht?“ Die Merktabelle verbindet die vier Erklärungen. Wähle zwei davon und zeige, wie sie dir beim Beantworten helfen.",
+            "en": "Return to the opening question: “Why does ice float and oil mix poorly with water?” The memory table connects four explanations. Choose two and show how they help you answer it."
+          }
+        },
+        {
+          "kind": "table",
+          "caption": {
+            "de": "Vier Zusammenhänge zum Merken",
+            "en": "Four connections to remember"
+          },
+          "head": [
+            {
+              "de": "Deine Frage",
+              "en": "Your question"
+            },
+            {
+              "de": "Die wichtige Idee",
+              "en": "The important idea"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "de": "Gibt es Kräfte zwischen ganzen Molekülen?",
+                "en": "Are there forces between molecules?"
+              },
+              {
+                "de": "Zwischenmolekulare Wechselwirkungen unterscheiden sich von Bindungen innerhalb eines Moleküls.",
+                "en": "Intermolecular interactions differ from bonds inside molecules."
+              }
+            ],
+            [
+              {
+                "de": "Was ist eine Wasserstoffbrücke?",
+                "en": "What is a hydrogen bond?"
+              },
+              {
+                "de": "Eine Wasserstoffbrücke ist eine besondere Wechselwirkung zwischen geeigneten Partnern.",
+                "en": "A hydrogen bond is a particular interaction between suitable partners, not another ordinary O-H bond inside water."
+              }
+            ],
+            [
+              {
+                "de": "Warum ist Eis weniger dicht?",
+                "en": "Why is ice less dense?"
+              },
+              {
+                "de": "Im Eis bildet Wasser eine offenere Struktur als unter geeigneten Bedingungen in der Flüssigkeit.",
+                "en": "Ice forms a more open structure."
+              }
+            ],
+            [
+              {
+                "de": "Warum mischen sich Öl und Wasser schlecht?",
+                "en": "Why do oil and water mix poorly?"
+              },
+              {
+                "de": "Löslichkeit hängt davon ab, welche Wechselwirkungen beim Mischen verändert werden.",
+                "en": "Solubility depends on interactions altered by mixing."
+              }
+            ]
+          ]
+        },
+        {
+          "kind": "callout",
+          "tone": "try",
+          "icon": "🧩",
+          "title": {
+            "de": "Dein nächster Schritt",
+            "en": "Your next step"
+          },
+          "text": {
+            "de": "Beantworte die Einstiegsfrage mit zwei passenden Fachbegriffen. Ergänze ein eigenes Beispiel oder eine Frage, die noch offen ist. Danach kommen die drei Abschlussaufgaben.",
+            "en": "Answer the opening question using two relevant terms. Add your own example or an unresolved question. The three final activities follow next."
+          }
+        },
+        {
+          "kind": "sources",
+          "items": [
+            {
+              "label": {
+                "de": "Hamburg: Chemie, Gymnasium",
+                "en": "Hamburg: chemistry curriculum"
+              },
+              "url": "https://dokumente.hamburg.de/resource/blob/798504/525ea40e785e1788a07082bfd216a72d/chemie-data.pdf#page=26"
+            },
+            {
+              "label": {
+                "de": "Hamburg: Chemie, Stadtteilschule",
+                "en": "Hamburg: comprehensive school chemistry"
+              },
+              "url": "https://dokumente.hamburg.de/resource/blob/798370/d2ebe12ab087b60136959e18fc89074a/chemie-data.pdf#page=29"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "kind": "cloze",
+      "title": {
+        "de": "1. Lückentext",
+        "en": "1. Fill in the blanks"
+      },
+      "intro": {
+        "de": "Ergänze die acht Lücken mit passenden Begriffen aus den Erklärungen. Du darfst zurückblättern.",
+        "en": "Complete the eight gaps using terms from the explanations. You may look back."
+      },
+      "text": {
+        "de": "Zur Erinnerung: Zwischenmolekulare ___ unterscheiden sich von Bindungen innerhalb eines Moleküls. ___ tragen bei vielen Stoffen zur Anziehung bei. Eine ___ ist eine besondere Wechselwirkung zwischen geeigneten Partnern. Sie ist nicht einfach eine zusätzliche normale O-H-Bindung im selben Wassermolekül. Solche Wechselwirkungen beeinflussen Siede- und ___. Im ___ bildet Wasser eine offenere Struktur als unter geeigneten Bedingungen in der Flüssigkeit. Die ___ hängt mit diesen Anordnungen zusammen. ___ hängt davon ab, welche Wechselwirkungen beim Mischen verändert werden. Wasser ist dadurch eine besondere Ressource, nicht für jede Substanz ein unbegrenzt gutes ___.",
+        "en": "Remember: Intermolecular ___ differ from bonds inside molecules. ___ and permanent dipole interactions contribute. A ___ is a particular interaction between suitable partners, not another ordinary O-H bond inside water. Such attractions affect boiling and ___ and require energy to overcome. ___ forms a more open structure. Water’s ___ reflects arrangement, not swollen molecules. ___ depends on interactions altered by mixing. Water is important but cannot ___ every substance without limit."
+      }
+    },
+    {
+      "kind": "compare",
+      "title": {
+        "de": "2. Erklären und vergleichen",
+        "en": "2. Explain and compare"
+      },
+      "intro": {
+        "de": "Erkläre den Zusammenhang in drei bis fünf Sätzen. Nutze passende Begriffe und begründe deine Antwort.",
+        "en": "Explain the connection in three to five sentences. Use relevant terms and justify your answer."
+      },
+      "text": {
+        "de": "Erkläre, warum Wasserstoffbrücken keine weiteren O–H-Bindungen innerhalb des Moleküls sind.",
+        "en": "Distinguish a hydrogen bond between molecules from a covalent O-H bond."
+      }
+    },
+    {
+      "kind": "reflect",
+      "title": {
+        "de": "3. Deine Idee für den Alltag",
+        "en": "3. Your idea for everyday life"
+      },
+      "intro": {
+        "de": "Entwickle eine eigene Idee und begründe sie. Mehrere Antworten sind möglich; entscheidend ist deine nachvollziehbare Erklärung.",
+        "en": "Develop and justify your own idea. Several answers are possible; what matters is your reasoning."
+      },
+      "text": {
+        "de": "Erkläre eine Beobachtung aus Alltag oder Natur mit dem Modell und nenne eine Grenze.",
+        "en": "Explain a related everyday observation and identify a limitation of your model."
+      }
+    }
+  ]
+}

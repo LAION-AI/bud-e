@@ -1,0 +1,49 @@
+{
+  "pathFile": "wasser-verwandelt-sich.json",
+  "title": "Wohin verschwindet die Pfütze?",
+  "thinkingAfter": [
+    8,
+    18
+  ],
+  "coverage": {
+    "screens": [
+      "Dasselbe Wasser, andere Form",
+      "Ein Modell mit winzigen Teilchen",
+      "Das Fenster zeigt den Rückweg"
+    ],
+    "cloze": [
+      "fest",
+      "flüssig",
+      "Wasserdampf",
+      "Aggregatzustände",
+      "Verdunsten",
+      "Kondensation",
+      "Modell",
+      "Wasserkreislauf"
+    ],
+    "compare": "Eine Pfütze verschwindet, an einer kalten Scheibe entstehen Tropfen. Vergleiche die beiden Übergänge. Ist dabei Wasser als Stoff verschwunden?",
+    "reflect": "Wo bemerkst du in deinem Alltag einen Wechsel des Wasserzustands? Beschreibe ihn und erkläre, wie das Wissen dabei helfen kann."
+  },
+  "turns": [
+    "Gestern lag eine Pfütze auf dem Schulhof, heute ist sie verschwunden. Hat sich der Stoff Wasser in nichts aufgelöst? Die Spur führt in die Luft und später vielleicht an eine kalte Fensterscheibe.",
+    "Wasser kann fest, flüssig oder gasförmig vorkommen. Diese drei Formen heißen Aggregatzustände. Eis, flüssiges Wasser und Wasserdampf sind dabei nicht drei völlig verschiedene Stoffe.",
+    "Verdunsten bedeutet, dass Wasser vom flüssigen in den gasförmigen Zustand übergeht. Das funktioniert auch, ohne dass das Wasser kocht. Eine Pfütze braucht also keine heiße Herdplatte.",
+    "Wasserdampf selbst ist unsichtbar. Die sichtbare weiße Wolke über warmem Wasser besteht überwiegend aus kleinen flüssigen Tröpfchen. Weiß sichtbar und gasförmig sind deshalb nicht dasselbe.",
+    "Zum Erklären hilft das Teilchenmodell. Ein Modell ist eine vereinfachte Vorstellung. Du zeichnest kleine Punkte für Wasserteilchen, nicht winzige Eiswürfel oder Teilchen mit Gesichtern.",
+    "Im Eis bleiben die Teilchen ungefähr an geordneten Plätzen und bewegen sich dort. In flüssigem Wasser können sie aneinander vorbeigleiten. Im Gas sind sie viel weiter auseinander.",
+    "Auch feste Stoffe bestehen also nicht aus völlig unbeweglichen Teilchen. Das Modell erklärt Unterschiede der Anordnung und Bewegung. Es ist kein Foto eines einzelnen Wasserteilchens.",
+    "Wenn Wasser erwärmt wird: Werden dann einzelne Teilchen wie Luftballons immer größer? Oder verändert sich etwas an ihrer Bewegung und ihren Abständen? Überlege mit den drei Punktzeichnungen.",
+    "Die Teilchen selbst blähen sich dabei nicht einfach auf. Ihre Bewegung und die Abstände können sich ändern. Der feste, flüssige und gasförmige Zustand wird dadurch besser vorstellbar.",
+    "Schmelzen ist der Übergang von fest zu flüssig. Beim Gefrieren geht es zurück. Bei beiden Übergängen bleibt es Wasser, auch wenn seine sichtbare Form anders wird.",
+    "An einer kalten Fensterscheibe können Tröpfchen entstehen. Wasserdampf aus der Luft kühlt dort ausreichend ab und wird flüssig. Der Übergang heißt Kondensation.",
+    "Die Tropfen müssen also nicht durch das Glas von draußen hereingedrückt worden sein. Auch auf der Innenseite kann Luftfeuchtigkeit zur Quelle werden. Frage, woher das Wasser kommt.",
+    "Das ist die Gegenrichtung zur Verdunstung der Pfütze. Einmal gelangt Wasser gasförmig in die Luft, einmal wird es daraus flüssig. Der Stoff ist nicht einfach verschwunden.",
+    "Draußen gehören solche Vorgänge zum Wasserkreislauf. Wasser verdunstet aus Gewässern und Böden, Pflanzen geben ebenfalls Wasser ab. Später können Wolkentröpfchen entstehen.",
+    "Niederschlag bringt Wasser zurück. Ein Teil versickert im Boden, ein anderer fließt in Bäche und Flüsse. Es gibt viele Wege, nicht nur einen einzigen starren Kreis.",
+    "Dass Wasser im Kreislauf unterwegs ist, bedeutet nicht, dass überall genug sauberes Trinkwasser verfügbar ist. Ort, Qualität und Zugang bleiben wichtig. Verschmutzung verschwindet nicht automatisch durch das Wort Kreislauf.",
+    "Für deine Vergleichsaufgabe beschreibst du Pfütze und Scheibe mit Ausgangszustand und Endzustand. Erkläre, wohin das Wasser gelangt, statt nur zu sagen, dass es weg oder plötzlich da ist.",
+    "Wo bemerkst du selbst einen Zustandswechsel? Vielleicht bei trocknender Wäsche oder einem Eiswürfel. Überlege, wie die Erklärung dir hilft, den Vorgang zu verstehen.",
+    "Beobachte nur sichere Alltagssituationen. Für die Aufgabe brauchst du keine heißen Flüssigkeiten oder eigenständigen Herdversuche. Eine Zeichnung kann denselben Zusammenhang ohne Verbrennungsgefahr zeigen.",
+    "Die verschwundene Pfütze hat jetzt eine Geschichte. Wasser kann unsichtbar weiterreisen und später wieder als Tropfen erscheinen. Wer Zustände unterscheidet, entdeckt Verbindungen zwischen Schulhof, Fenster und Wetter."
+  ]
+}
